@@ -233,6 +233,7 @@
 - [Humors Bodily Fluids Cosmology Comparative](humors-bodily-fluids-cosmology-comparative.md)
 - [Hydromancy Water Divination Comparative](hydromancy-water-divination-comparative.md)
 - [Ice Snow Myths Comparative](ice-snow-myths-comparative.md)
+- [Iconoclasm Aniconism Comparative](iconoclasm-aniconism-comparative.md)
 - [Immortal Bird Phoenix](immortal-bird-phoenix.md)
 - [Incense Sacred Smoke Comparative](incense-sacred-smoke-comparative.md)
 - [Incorrupt Corpse Undying Body Comparative](incorrupt-corpse-undying-body-comparative.md)
