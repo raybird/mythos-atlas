@@ -8,6 +8,7 @@
 | [dido-carthage-foundation](dido-carthage-foundation.md) | dido-carthage-foundation |
 | [el-banquet](el-banquet.md) | el-banquet |
 | [horon-vs-serpent](horon-vs-serpent.md) | horon-vs-serpent |
+| [melqart-geryon-cattle-pillars](melqart-geryon-cattle-pillars.md) | melqart-geryon-cattle-pillars — 金牛與石柱：梅爾卡特的西方遠征 |
 | [melqart-tyre-foundation](melqart-tyre-foundation.md) | melqart-tyre-foundation |
 | [pygmalion-and-galatea](pygmalion-and-galatea.md) | pygmalion-and-galatea |
 | [伊什穆恩死而復活](伊什穆恩死而復活.md) | 伊什穆恩死而復活 |
