@@ -96,13 +96,13 @@ mythos-atlas/
 
 ## 📊 當前狀態
 
-> 自動更新於 2026-11-28 13:17 UTC
+> 自動更新於 2026-11-28 13:26 UTC
 
 | 類別 | 進度 |
 |------|------|
 | 文化體系 | 44/44 |
 | 跨文化主題 | 27/27 |
-| 分析文章 | 659 |
+| 分析文章 | 660 |
 | 已充實文化 | 44/44 |
 | 總頁面數 | 3703 |
 | 總執行次數 | 338 |
@@ -165,8 +165,10 @@ mythos-atlas/
 <!-- ANALYSES_START -->
 
 ## 📝 分析文章
-> 跨文化比較神話學分析文章。共 658 篇。
+> 跨文化比較神話學分析文章。共 660 篇。
 
+- [翼之兆：鳥占、飛行與鳴聲——從 augur 到 siliq 的跨文化神話學](analyses/bird-divination-ornithomancy-augury-comparative.md)
+- [像之禁：破像、無像與被重劃的可見神聖——跨文化神話學](analyses/iconoclasm-aniconism-comparative.md)
 - [朝聖之路：聖地旅程、宇宙中心與被改寫的歸返——跨文化神話學](analyses/pilgrimage-sacred-journey-comparative.md)
 - [赤之質：赭石、朱砂與被塗抹的生命——跨文化神話學](analyses/red-ochre-cinnabar-body-of-earth-comparative.md)
 - [尺之衡：度量、準繩與被量出的宇宙——跨文化神話學](analyses/cubit-plumb-line-measure-cosmic-order-comparative.md)
