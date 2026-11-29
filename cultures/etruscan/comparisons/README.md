@@ -25,6 +25,7 @@
 | [伊特魯里亞冥界之旅與跨文化死後世界](伊特魯里亞冥界之旅與跨文化死後世界.md) | 伊特魯里亞冥界之旅與跨文化死後世界 |
 | [水中甦生的不死儀式跨文化比較](水中甦生的不死儀式跨文化比較.md) | 水中甦生的不死儀式跨文化比較 |
 | [etruscan-mirrors-myth-media-comparative](etruscan-mirrors-myth-media-comparative.md) | 鏡面即正典：伊特魯里亞青銅鏡與神話的隨身媒材 |
+| [voltumna-federal-sanctuary-cross-cultural](voltumna-federal-sanctuary-cross-cultural.md) | 聯邦的聖所：沃爾圖姆納、伊特魯里亞十二民族與聖地共同體的跨文化比較 |
 
 ---
 *Auto-generated on 2026-08-15 16:10 UTC*
