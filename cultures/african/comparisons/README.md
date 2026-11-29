@@ -5,6 +5,7 @@
 | [Ifá占卜系統比較](Ifá占卜系統比較.md) | Ifá占卜系統比較 |
 | [african-moon-origin-of-death](african-moon-origin-of-death.md) | african-moon-origin-of-death |
 | [african-trickster-figures](african-trickster-figures.md) | african-trickster-figures |
+| [earth-priest-land-tenure-cross-cultural](earth-priest-land-tenure-cross-cultural.md) | 地的守護者：非洲地祭司、祖靈與土地權的跨文化比較 |
 | [griot-praise-singer-oral-archive-comparative](griot-praise-singer-oral-archive-comparative.md) | 格里奧與口承檔案：讚頌者、譜系與沒有文字的圖書館 |
 | [plant-born-humanity-comparative](plant-born-humanity-comparative.md) | plant-born-humanity-comparative |
 | [possession-vodun-zar-mount-comparative](possession-vodun-zar-mount-comparative.md) | 神騎其馬：附身儀式與被神佔用的身體 |
