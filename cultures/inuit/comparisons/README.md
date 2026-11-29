@@ -26,6 +26,7 @@
 | [因紐特靈魂觀與全球靈魂多重性比較](因紐特靈魂觀與全球靈魂多重性比較.md) | 因紐特靈魂觀與全球靈魂多重性比較 |
 
 | [伊努克蘇克：人形石堆與跨文化路標聖物比較](inuksuk-stone-cairns-comparative.md) | 伊努克蘇克：人形石堆與跨文化路標聖物比較 |
+| [因紐特海豹獵祭與獵物靈魂歸還跨文化比較](sea-hunt-ritual-prey-soul-return-cross-cultural.md) | 因紐特海豹獵祭與獵物靈魂歸還跨文化比較 |
 
 ---
 *Auto-generated on 2026-09-26 10:51 UTC*
