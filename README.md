@@ -96,15 +96,15 @@ mythos-atlas/
 
 ## 📊 當前狀態
 
-> 自動更新於 2026-11-29 01:19 UTC
+> 自動更新於 2026-11-29 13:09 UTC
 
 | 類別 | 進度 |
 |------|------|
 | 文化體系 | 44/44 |
 | 跨文化主題 | 27/27 |
-| 分析文章 | 663 |
+| 分析文章 | 664 |
 | 已充實文化 | 44/44 |
-| 總頁面數 | 3706 |
+| 總頁面數 | 3709 |
 | 總執行次數 | 338 |
 
 <!-- STATS_END -->
@@ -165,8 +165,9 @@ mythos-atlas/
 <!-- ANALYSES_START -->
 
 ## 📝 分析文章
-> 跨文化比較神話學分析文章。共 663 篇。
+> 跨文化比較神話學分析文章。共 664 篇。
 
+- [開口之手：神像啟動、神性入住與被製造的在場——跨文化神話學](analyses/cult-image-consecration-opening-mouth-comparative.md)
 - [水死者與水的管轄權：從失屍、替身到歸還的跨文化神話學](analyses/drowned-dead-water-jurisdiction-comparative.md)
 - [裂之書：甲骨、肩甲骨卜與火裂——從卜辭到亂數的跨文化神話學](analyses/oracle-bone-scapulimancy-fire-crack-comparative.md)
 - [怒風之名：颱風、颶風與熱帶氣旋——從 juracán 到「風痴」的跨文化神話學](analyses/typhoon-hurricane-cyclone-naming-mythology-comparative.md)
