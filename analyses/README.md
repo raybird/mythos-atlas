@@ -534,6 +534,7 @@
 - [Turtle Myths Comparative](turtle-myths-comparative.md)
 - [Twilight Dusk Deities Comparative](twilight-dusk-deities-comparative.md)
 - [Twin Myths](twin-myths.md)
+- [Typhoon Hurricane Cyclone Naming Mythology Comparative](typhoon-hurricane-cyclone-naming-mythology-comparative.md)
 - [Umbilical Cord Cosmic Connection Comparative](umbilical-cord-cosmic-connection-comparative.md)
 - [Underwater Kingdoms Undersea Worlds Comparative](underwater-kingdoms-undersea-worlds-comparative.md)
 - [Underworld Descent Katabasis Comparative](underworld-descent-katabasis-comparative.md)
