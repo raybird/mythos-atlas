@@ -312,6 +312,7 @@
 - [Olive Tree Myths Comparative](olive-tree-myths-comparative.md)
 - [Omphalos Navel Stone Myths Comparative](omphalos-navel-stone-myths-comparative.md)
 - [One Eyed Beings Comparative](one-eyed-beings-comparative.md)
+- [Oracle Bone Scapulimancy Fire Crack Comparative](oracle-bone-scapulimancy-fire-crack-comparative.md)
 - [Oracle Prophecy Divination Myths](oracle-prophecy-divination-myths.md)
 - [Origin Of Death](origin-of-death.md)
 - [Origin Of Writing Myths](origin-of-writing-myths.md)
