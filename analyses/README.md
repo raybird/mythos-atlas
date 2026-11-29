@@ -665,3 +665,4 @@
 - [Red Ochre Cinnabar Body Of Earth Comparative](red-ochre-cinnabar-body-of-earth-comparative.md)
 - [Pilgrimage Sacred Journey Comparative](pilgrimage-sacred-journey-comparative.md)
 - [Bird Divination Ornithomancy Augury Comparative](bird-divination-ornithomancy-augury-comparative.md)
+- [Drowned Dead Water Jurisdiction Comparative](drowned-dead-water-jurisdiction-comparative.md)
