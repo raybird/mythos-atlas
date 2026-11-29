@@ -26,5 +26,6 @@
 | [pele-and-poliahu](pele-and-poliahu.md) | pele-and-poliahu |
 | [霍圖・馬圖阿的遷徙與建國](霍圖・馬圖阿的遷徙與建國.md) | 霍圖・馬圖阿的遷徙與建國（Hōtū Matuʻa）— 哈烏・馬卡的發現之夢、七人探島、雙舨競速與拉帕努伊建國 |
 | [半神英雄傳奇](半神英雄傳奇.md) | 半神英雄傳奇：Māui、Tāwhaki 與波利尼西亞的 liminal 英雄 |
+| [paikea-whale-rider](paikea-whale-rider.md) | Paikea 鯨騎：從海浪到祖先的遷徙 |
 ---
 *Auto-generated on 2026-08-15 16:10 UTC*
