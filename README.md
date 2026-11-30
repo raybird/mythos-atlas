@@ -96,15 +96,15 @@ mythos-atlas/
 
 ## 📊 當前狀態
 
-> 自動更新於 2026-11-29 13:20 UTC
+> 自動更新於 2026-11-30 01:17 UTC
 
 | 類別 | 進度 |
 |------|------|
 | 文化體系 | 44/44 |
 | 跨文化主題 | 27/27 |
-| 分析文章 | 665 |
+| 分析文章 | 666 |
 | 已充實文化 | 44/44 |
-| 總頁面數 | 3709 |
+| 總頁面數 | 3712 |
 | 總執行次數 | 338 |
 
 <!-- STATS_END -->
@@ -165,8 +165,9 @@ mythos-atlas/
 <!-- ANALYSES_START -->
 
 ## 📝 分析文章
-> 跨文化比較神話學分析文章。共 665 篇。
+> 跨文化比較神話學分析文章。共 666 篇。
 
+- [哭之聲：職業哭喪者、儀式哀歌與被管理的死亡——跨文化神話學](analyses/ritual-lament-keening-professional-mourners-comparative.md)
 - [可搬遷的聖所：帳幕、會幕與被摺疊的主權——跨文化神話學](analyses/portable-sanctuary-tent-tabernacle-comparative.md)
 - [開口之手：神像啟動、神性入住與被製造的在場——跨文化神話學](analyses/cult-image-consecration-opening-mouth-comparative.md)
 - [水死者與水的管轄權：從失屍、替身到歸還的跨文化神話學](analyses/drowned-dead-water-jurisdiction-comparative.md)
