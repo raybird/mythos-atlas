@@ -2,6 +2,7 @@
 
 > 跨文化比較神話學分析文章，探討各文明之間的深層連結。
 
+- [Sacred Spear Lance Piercing Comparative](sacred-spear-lance-piercing-comparative.md)
 - [Abandoned Hero Exposed Child](abandoned-hero-exposed-child.md)
 - [Abduction Myths Comparative](abduction-myths-comparative.md)
 - [Agriculture Origin Myths](agriculture-origin-myths.md)
