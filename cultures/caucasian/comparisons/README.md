@@ -5,6 +5,7 @@
 | [animal-bride-at402](animal-bride-at402.md) | animal-bride-at402 |
 | [barastyr-underworld-comparison](barastyr-underworld-comparison.md) | barastyr-underworld-comparison |
 | [caucasian-cosmic-mountain](caucasian-cosmic-mountain.md) | caucasian-cosmic-mountain |
+| [caucasian-storm-rain-gods-cross-cultural](caucasian-storm-rain-gods-cross-cultural.md) | caucasian-storm-rain-gods-cross-cultural |
 | [divine-smith-comparative](divine-smith-comparative.md) | divine-smith-comparative |
 | [fire-theft-prometheus-caucasian-comparative](fire-theft-prometheus-caucasian-comparative.md) | fire-theft-prometheus-caucasian-comparative |
 | [invulnerable-hero-weakness](invulnerable-hero-weakness.md) | invulnerable-hero-weakness |
@@ -24,6 +25,7 @@
 | [animal-bride-at402](animal-bride-at402.md) | animal-bride-at402 |
 | [barastyr-underworld-comparison](barastyr-underworld-comparison.md) | barastyr-underworld-comparison |
 | [caucasian-cosmic-mountain](caucasian-cosmic-mountain.md) | caucasian-cosmic-mountain |
+| [caucasian-storm-rain-gods-cross-cultural](caucasian-storm-rain-gods-cross-cultural.md) | caucasian-storm-rain-gods-cross-cultural |
 | [divine-smith-comparative](divine-smith-comparative.md) | divine-smith-comparative |
 | [fire-theft-prometheus-caucasian-comparative](fire-theft-prometheus-caucasian-comparative.md) | fire-theft-prometheus-caucasian-comparative |
 | [invulnerable-hero-weakness](invulnerable-hero-weakness.md) | invulnerable-hero-weakness |
@@ -41,6 +43,7 @@
 | [wolf-gods-cross-culture](wolf-gods-cross-culture.md) | wolf-gods-cross-culture |
 
 | [聖火爐神跨文化比較](hearth-fire-deity-cross-cultural.md) | 聖火爐神跨文化比較 |
+| [高加索風暴之神與雨神跨文化比較](caucasian-storm-rain-gods-cross-cultural.md) | 高加索風暴之神與雨神跨文化比較 |
 
 | [縛鏈巨神跨文化比較](bound-titans-cross-cultural.md) | 縛鏈巨神跨文化比較：從阿米拉尼到普羅米修斯 |
 | [誓火與背誓之罰：Safa 與全球誓言神跨文化比較](oath-perjury-cross-cultural.md) | 誓火與背誓之罰：Safa 與全球誓言神跨文化比較 |
