@@ -3,6 +3,7 @@
 | 檔案 | 名稱 |
 |------|------|
 | [ainu-animism-global](ainu-animism-global.md) | ainu-animism-global |
+| [ainu-animal-master-hunt-cross-cultural](ainu-animal-master-hunt-cross-cultural.md) | ainu-animal-master-hunt-cross-cultural |
 | [ainu-culture-heroes-global](ainu-culture-heroes-global.md) | ainu-culture-heroes-global |
 | [ainu-kamuy-vs-shinto-kami](ainu-kamuy-vs-shinto-kami.md) | ainu-kamuy-vs-shinto-kami |
 | [ainu-ramat-soul-afterlife-comparative](ainu-ramat-soul-afterlife-comparative.md) | ainu-ramat-soul-afterlife-comparative |
