@@ -679,3 +679,4 @@
 | 669 | keyhole-lockhole-aperture-comparative.md | 鑰孔之邊：孔、閾限與窺見的禁忌——跨文化神話學（含5列跨文化對照表與參考文獻12筆） |
 | 670 | comb-soul-hair-keeping-comparative.md | 櫛之魂：梳子與頭髮托付的靈界邊界——跨文化神話學（含5列跨文化對照表與參考文獻12筆） |
 | 671 | window-threshold-boundary-comparative.md | 窗之境界：窗戶、窺見與窗邊界之神——跨文化神話學（含5列跨文化對照表與參考文獻12筆） |
+| 672 | wind-chime-spirit-comparative.md | 風鈴之靈：風之聲與靈界召喚——跨文化神話學（含5列跨文化對照表與參考文獻12筆） |
