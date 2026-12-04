@@ -675,3 +675,4 @@
 - [Window Threshold Boundary Comparative](window-threshold-boundary-comparative.md)
 - [Wind Chime Spirit Comparative](wind-chime-spirit-comparative.md)
 - [Eye Spirit Gaze Comparative](eye-spirit-gaze-comparative.md)
+- [Nose Smell Spirit Comparative](nose-smell-spirit-comparative.md)
