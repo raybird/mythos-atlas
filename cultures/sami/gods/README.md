@@ -18,6 +18,7 @@
 | [Rana-Nieida](Rana-Nieida.md) | Rana-Nieida |
 | [Ruohtta](Ruohtta.md) | Ruohtta |
 | [Sarakhkka](Sarakhkka.md) | Sarakhkka |
+| [Sieidi](Sieidi.md) | Sieidi |
 | [Tjaetsieålmaj](Tjaetsieålmaj.md) | Tjaetsieålmaj |
 | [Tiermes](Tiermes.md) | Tiermes |
 | [Uksáhkká](Uksáhkká.md) | Uksáhkká |

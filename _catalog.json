@@ -4447,11 +4447,13 @@
         ]
       },
       "_stories": 10,
+      "_gods": 5,
       "gods": [
         "Ruohtta",
         "Tjaetsieålmaj",
         "Tiermes",
-        "Madder-Attje"
+        "Madder-Attje",
+        "Sieidi"
       ],
       "comparisons": [
         "瘟疫之神跨文化比較",
@@ -4976,6 +4978,20 @@
       "order": 116
     },
     {
+      "id": "thunder-cross-cultural-combined",
+      "name": "五大風暴神跨文化傳奇",
+      "name_en": "Five Great Storm Gods: Cross-Cultural Legends",
+      "cultures_covered": [
+        "Caucasian",
+        "Greek",
+        "Norse",
+        "Hindu",
+        "Slavic"
+      ],
+      "key_observations": "五大風暴神（北歐 Thor、希臘 Zeus、吠陀 Indra、斯拉夫 Perun、高加索 Wacilla/Mardagan/Uastyrdzhi）的跨文化傳奇：皆手持雷電武器、乘戰車/公羊/白象、與混沌之蛇交戰、與雨水與農業豐收相關，源自印歐祖神 *Perkʷunos。",
+      "order": 117
+    },
+    {
       "id": "resurrection-myths",
       "name": "死而復生：救贖與重生的神話原型",
       "name_en": "Resurrection and Rebirth Myths",
@@ -4992,7 +5008,7 @@
         "Chinese"
       ],
       "key_observations": "死而復生神話的核心共通結構：(1)神/英雄死亡(2)哀悼(3)穿越冥界(4)回歸帶來新生命。類型A—季節循環型(埃及歐西里斯、希臘Persephone、美索不達米亞杜姆茲、北歐巴德爾)：死亡與復活反映農耕/自然周期。類型B—英雄穿越型(希臘奧菲斯、日本伊邪那岐、蘇美伊南娜)：英雄入冥界取回死者或知識。類型C—犧牲轉化型(波斯Mithra、瑪雅玉米神、印度Purusha、北歐Odin自懸)：透過死亡創造新世界。",
-      "order": 117
+      "order": 118
     },
     {
       "id": "sacred-waters",
@@ -5013,7 +5029,7 @@
         "Aboriginal"
       ],
       "key_observations": "原初之水(Chaos/Abzu/Nun/Ymir之血/原海)為跨文化創世最普遍的母題之一。類型：(1)創世原水(美索不達米亞Abzu+Tiamat、埃及Nun、希臘Oceanus、中國混沌如雞子)(2)聖河/井的療癒與淨化功能(印度恆河、凱爾特Brigid井、日本禊祓、基督教洗禮)(3)智慧之泉(北歐Mímir井、希臘Hippocrene)(4)冥界水域(希臘Styx/Léthē、埃及冥河、中國黃泉、日本黃泉比良坂)。原水象徵潛能、混沌與未分化狀態——創造即為對原水的分化與秩序化。",
-      "order": 118
+      "order": 119
     },
     {
       "id": "star-myths",
@@ -5032,7 +5048,7 @@
         "Mongolian"
       ],
       "key_observations": "星辰神話連結天文觀測與宇宙觀：(1)星座為神話人物/動物(希臘Andromeda/Cassiopeia、中國星宿體系)(2)星宿影響命運(美索不達米亞占星、印度Nakshatra)(3)祖先化為星辰(波利尼西亞航海星圖、澳洲Songlines星之路)(4)北極星/北斗七星為永恆秩序象徵(中國北辰/北斗、埃及Imperishable Stars、北歐世界樹軸心)。銀河跨文化被視作神路(希臘、埃及、波利尼西亞、中國天河)。Songlines(澳洲原住民)中以星辰與地貌交織為史詩級導航系統。",
-      "order": 119
+      "order": 120
     },
     {
       "id": "earth-diver",
@@ -5051,7 +5067,7 @@
         "Hindu"
       ],
       "key_observations": "大地潛水者(Earth-Diver)爲全球最廣泛分佈的創世母題之一——遍佈北亞、北歐、北美、南美與波羅的海地區。核心結構：(1)創世之初只有無邊汪洋(2)造物主命某動物潛入海底取泥(3)動物反覆下潛(通常是3次)(4)成功取出少量泥土(5)造物主將泥土鋪於水面形成大地。此神話類型的分佈與最後一次冰盛期後北半球擴散的人群相關——可能爲舊石器時代晚期(15000-8000 BCE)的古老遺產。",
-      "order": 120
+      "order": 121
     },
     {
       "id": "chaoskampf",
@@ -5072,7 +5088,7 @@
         "Mapuche"
       ],
       "key_observations": "Chaoskampf(德語「混沌鬥爭」)是印歐語系與西亞最根本的神話主題——英雄/雷神斬殺代表混沌的海洋/蛇形/龍形怪物以建立宇宙秩序。典型敘事：(1)混沌力量(提亞瑪特/Yam/耶夢加得/弗栗多)威脅世界(2)年輕的戰神(馬爾杜克/巴力/索爾/因陀羅)挺身而出(3)史詩戰鬥(4)怪物被擊敗(5)以其屍體創造或維持世界。此主題可能是人類對自然災害(洪水/風暴/火山)的宇宙化表述。",
-      "order": 121
+      "order": 122
     },
     {
       "id": "cosmic-sacrifice",
@@ -5091,7 +5107,7 @@
         "Sumerian"
       ],
       "key_observations": "宇宙獻祭主題的核心：一個原始存在(巨人/巨獸/神)被殺死/獻祭，其身體各部分化爲宇宙萬物。主要類型：(1)巨人型(Ymir→北歐/盤古→中國/Purusha→印度/Gayomart→波斯)(2)海怪型(提亞瑪特→美索不達米亞)(3)女神型(天空之女→易洛魁)(4)神自願型(Odin自懸)。共通要素：殺戮爲創造的必要條件——秩序來自混沌的強制轉化。",
-      "order": 122
+      "order": 123
     },
     {
       "id": "sacred-kingship",
@@ -5112,7 +5128,7 @@
         "Nubian"
       ],
       "key_observations": "聖王概念在世界各大文明中獨立出現但結構驚人相似：(1)王爲神或神之子(埃及法老=荷魯斯/日本天皇=天照後裔/中國天子=天命)(2)王的健康直接關聯土地豐收(3)王權通過神聖婚姻儀式強化(4)王的犧牲關乎宇宙秩序(5)建國神話是王權合法性的根源。聖王概念在文明出現(約公元前3000年)時同步形成。",
-      "order": 123
+      "order": 124
     },
     {
       "id": "culture-hero",
@@ -5135,7 +5151,7 @@
         "Inuit"
       ],
       "key_observations": "文化英雄是世界神話中普遍存在的原型角色——他從神/怪物/遠方盜取或獲得文明必需品並贈予人類。核心贈與類型：(1)火(普羅米修斯/Māui/Mair/渡鴉)(2)農業(伏羲/Basajaun)(3)工具與技術(4)儀式與宗教(5)語言與律法。文化英雄既可是正義的也可是欺騙性的——其共同點爲跨越邊界、挑戰秩序以帶來進步。",
-      "order": 124
+      "order": 125
     },
     {
       "id": "psychopomp",
@@ -5156,7 +5172,7 @@
         "Baltic"
       ],
       "key_observations": "Psychopomp(靈魂引導者)爲宗教學中描述引導死者靈魂到達冥界/來世的存在。跨文化共通特徵：(1)神聖的渡者(Hermes/Charon→希臘、Anubis→埃及、Valkyries→北歐、牛頭馬面→中國)(2)動物嚮導(狗/胡狼/貓頭鷹/烏鴉)(3)橋/河流的守護者(Chinvat橋→波斯、Styx→希臘)。靈魂引導者的存在反映人類對死亡作爲「旅程」的普遍隱喻。",
-      "order": 125
+      "order": 126
     },
     {
       "id": "world-ages-and-cycles",
@@ -5177,7 +5193,7 @@
         "Mesopotamian"
       ],
       "key_observations": "跨文化普遍存在「黃金—白銀—青銅—黑鐵」的退化敘事與循環時間觀。印度四Yuga(864萬年→43.2萬年遞減)、希臘赫西俄德五時代、馬雅五太陽紀、北歐諸神黃昏後的再生、波斯九千年世界周期、伊特魯里亞萬年期——共同揭示人類對時間退化與循環復興的原型認知。關鍵區別：線性vs循環vs螺旋時間觀的文明偏好，及其與社會階層、王權正當性的關聯。",
-      "order": 126
+      "order": 127
     }
   ]
 }
