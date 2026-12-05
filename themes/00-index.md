@@ -14,6 +14,7 @@
 | [dragons-and-serpents](dragons-and-serpents.md) | 龍與巨蛇：跨文化水神 |
 | [earth-diver](earth-diver.md) | 大地潛水者：創世神話的跨文化類型 |
 | [great-flood](great-flood.md) | 大洪水傳說比較研究 |
+| [great-flood-cross-cultural-combined](great-flood-cross-cultural-combined.md) | 大洪水回聲：五大文明的滅世之水與新生傳奇 |
 | [hero-journey](hero-journey.md) | 英雄之旅：神話原型的全球比較 |
 | [language-confusion](language-confusion.md) | 語言變亂：巴別塔與同類神話 |
 | [lost-continents](lost-continents.md) | 失落的陸塊：亞特蘭提斯與神話地 |
@@ -35,4 +36,4 @@
 | [world-tree](world-tree.md) | 世界樹與宇宙樹 |
 
 
-*總計 28 個主題*
+*總計 29 個主題*
