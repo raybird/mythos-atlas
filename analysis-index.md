@@ -682,3 +682,4 @@
 | 672 | wind-chime-spirit-comparative.md | 風鈴之靈：風之聲與靈界召喚——跨文化神話學（含5列跨文化對照表與參考文獻12筆） |
 | 673 | eye-spirit-gaze-comparative.md | 眼之靈：眼睛、凝視與視覺禁忌——跨文化神話學（含5列跨文化對照表與參考文獻12筆） |
 | 674 | nose-smell-spirit-comparative.md | 鼻之靈：嗅覺、氣味與氣之靈——跨文化神話學（含5列跨文化對照表與參考文獻12筆） |
+| 675 | tongue-taste-spirit-comparative.md | 舌之靈：味覺、言說與舌之禁忌——跨文化神話學（含5列跨文化對照表與參考文獻12筆） |
