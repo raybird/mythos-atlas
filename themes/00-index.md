@@ -28,6 +28,7 @@
 | [sacred-marriage](sacred-marriage.md) | 天地父母與神聖婚姻 |
 | [sacred-waters](sacred-waters.md) | 聖水與創世源泉 |
 | [solar-deities](solar-deities.md) | 太陽崇拜與太陽神 |
+| [solar-cross-cultural-combined](solar-cross-cultural-combined.md) | 太陽車的環旅：五大文明的日神傳奇 |
 | [star-myths](star-myths.md) | 星辰神話與天文信仰 |
 | [thunder-gods](thunder-gods.md) | 雷神跨文化比較 |
 | [thunder-cross-cultural-combined](thunder-cross-cultural-combined.md) | 五大風暴神跨文化傳奇 |
@@ -36,4 +37,4 @@
 | [world-tree](world-tree.md) | 世界樹與宇宙樹 |
 
 
-*總計 29 個主題*
+*總計 30 個主題*
