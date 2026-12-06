@@ -22,6 +22,7 @@
 | [聖杯尋找](聖杯尋找.md) | 聖杯尋找 |
 | [芬恩MacCool與鮭魚智慧](芬恩MacCool與鮭魚智慧.md) | 芬恩MacCool與鮭魚智慧 |
 | [莫伊圖拉之戰](莫伊圖拉之戰.md) | 莫伊圖拉之戰 |
+| [珀烛·戴弗得王子與安凡](pwyll-prince-of-dyfed.md) | 珀烛·戴弗得王子與安凡 |
 
 | [唐恩之家（Donn 的沉船與亡者歸宿）](donn-and-the-house-of-donn-shipwreck.md) | donn-and-the-house-of-donn-shipwreck |
 | [恩格斯的夢——榛林少女 Caer Ibormeith 與天鵝之約](aengus-and-the-dream-maiden.md) | aengus-and-the-dream-maiden |

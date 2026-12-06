@@ -1433,7 +1433,8 @@
         "阿爾斯特人的虛弱：Macha的賽馬詛咒",
         "聖派翠克與克羅姆克魯阿赫(偶像毀滅)",
         "唐恩之家(Donn沉船與亡者歸宿)",
-        "恩格斯的夢：Caer Ibormeith 與天鵝之約"
+        "恩格斯的夢：Caer Ibormeith 與天鵝之約",
+        "珀烛·戴弗得王子與安凡"
       ],
       "order": 14,
       "timeline": {
@@ -1464,7 +1465,7 @@
           "basque"
         ]
       },
-      "_stories": 11,
+      "_stories": 12,
       "gods": [
         "Rhiannon",
         "Sulis",
