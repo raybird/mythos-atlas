@@ -19,6 +19,7 @@
 | [language-confusion](language-confusion.md) | 語言變亂：巴別塔與同類神話 |
 | [lost-continents](lost-continents.md) | 失落的陸塊：亞特蘭提斯與神話地 |
 | [lunar-deities](lunar-deities.md) | 月神崇拜與月神話 |
+| [lunar-cross-cultural-combined](lunar-cross-cultural-combined.md) | 月光下的分離：五大文明的月神傳奇 |
 | [magnetic-pole-shift](magnetic-pole-shift.md) | 天傾地陷：地磁極移的神話線索 |
 | [mountain-of-gods](mountain-of-gods.md) | 眾神之山：宇宙軸 |
 | [primordial-giants](primordial-giants.md) | 原始巨人型創世 |
@@ -37,4 +38,4 @@
 | [world-tree](world-tree.md) | 世界樹與宇宙樹 |
 
 
-*總計 30 個主題*
+*總計 31 個主題*
