@@ -684,3 +684,4 @@
 | 674 | nose-smell-spirit-comparative.md | 鼻之靈：嗅覺、氣味與氣之靈——跨文化神話學（含5列跨文化對照表與參考文獻12筆） |
 | 675 | tongue-taste-spirit-comparative.md | 舌之靈：味覺、言說與舌之禁忌——跨文化神話學（含5列跨文化對照表與參考文獻12筆） |
 | 676 | earlobe-earring-spirit-comparative.md | 耳垂之靈：耳環、穿耳與聽覺禁忌——跨文化神話學（含5列跨文化對照表與參考文獻12筆） |
+| 677 | lantern-cross-cultural-comparative.md | 燈籠與上元供燈：跨文化神話比較分析 |
