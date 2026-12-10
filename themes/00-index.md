@@ -8,6 +8,7 @@
 | [afterlife-journey](afterlife-journey.md) | 冥界之旅與死後世界 |
 | [chaoskampf](chaoskampf.md) | 混沌之戰：秩序對抗混亂的宇宙鬥爭 |
 | [cosmic-sacrifice](cosmic-sacrifice.md) | 宇宙獻祭：原始巨人死亡創造世界 |
+| [creation-cross-cultural-combined](creation-cross-cultural-combined.md) | 世界的開端：五大文明的創世傳奇 |
 | [creation-myths](creation-myths.md) | 創世神話比較 |
 | [culture-hero](culture-hero.md) | 文化英雄：盜火、農耕與文明奠基者 |
 | [divine-twins](divine-twins.md) | 雙生神與英雄雙子比較 |
@@ -23,6 +24,7 @@
 | [magnetic-pole-shift](magnetic-pole-shift.md) | 天傾地陷：地磁極移的神話線索 |
 | [mountain-of-gods](mountain-of-gods.md) | 眾神之山：宇宙軸 |
 | [primordial-giants](primordial-giants.md) | 原始巨人型創世 |
+| [psychopomp-cross-cultural-combined](psychopomp-cross-cultural-combined.md) | 冥界的引導者：五大文明的死神傳奇 |
 | [psychopomp](psychopomp.md) | 靈魂引導者：跨文化的死亡中介 |
 | [resurrection-myths](resurrection-myths.md) | 死而復生：救贖與重生的神話原型 |
 | [sacred-kingship](sacred-kingship.md) | 聖王：神聖王權與天命的跨文化比較 |
@@ -38,4 +40,4 @@
 | [world-tree](world-tree.md) | 世界樹與宇宙樹 |
 
 
-*總計 31 個主題*
+*總計 33 個主題*

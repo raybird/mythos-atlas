@@ -27,6 +27,7 @@
 
 | [혜통항룡](혜통항룡.md) | 혜통항룡（惠通降龍） |
 | [赫居世卵生神話](赫居世卵生神話.md) | 赫居世卵生神話（白馬、大卵與新羅王權的太陽譜系） |
+| [plague-god-exorcism-dangal-gut](plague-god-exorcism-dangal-gut.md) | 堂堂本풀이與疫病神送神儀式 |
 
 ---
 *Auto-generated on 2026-08-15 16:10 UTC*
