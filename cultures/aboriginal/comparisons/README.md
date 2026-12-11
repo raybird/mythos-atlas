@@ -18,6 +18,7 @@
 | [moon-death-rebirth-comparative](moon-death-rebirth-comparative.md) | 月之死與再生：澳洲月亮神話的跨文化比較 |
 | [sacred-lawgivers-comparative](sacred-lawgivers-comparative.md) | sacred-lawgivers-comparative |
 | [serpent-deities](serpent-deities.md) | serpent-deities |
+| [seven-sisters-pleiades-cross-cultural](seven-sisters-pleiades-cross-cultural.md) | seven-sisters-pleiades-cross-cultural |
 | [sky-father-comparison](sky-father-comparison.md) | sky-father-comparison |
 | [solitary-creation-lone-creator-comparative](solitary-creation-lone-creator-comparative.md) | 孤獨的創世：無伴侶祖先與單一存在者的開天闢地跨文化比較 |
 | [songlines-world](songlines-world.md) | songlines-world |
