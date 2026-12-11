@@ -35,9 +35,10 @@
 | [star-myths](star-myths.md) | 星辰神話與天文信仰 |
 | [thunder-gods](thunder-gods.md) | 雷神跨文化比較 |
 | [thunder-cross-cultural-combined](thunder-cross-cultural-combined.md) | 五大風暴神跨文化傳奇 |
+| [trickster-cross-cultural-combined](trickster-cross-cultural-combined.md) | 暗影中的機智者：五大文明的騙子傳奇 |
 | [trickster-figures](trickster-figures.md) | 騙子神話比較研究 |
 | [world-ages-and-cycles](world-ages-and-cycles.md) | 宇宙紀元與世界循環 |
 | [world-tree](world-tree.md) | 世界樹與宇宙樹 |
 
 
-*總計 33 個主題*
+*總計 34 個主題*
