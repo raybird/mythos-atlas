@@ -40,6 +40,7 @@
 | [Spenta-Armaiti](Spenta-Armaiti.md) | Spenta-Armaiti |
 | [Spenta-Mainyu](Spenta-Mainyu.md) | Spenta-Mainyu |
 | [Sraosha](Sraosha.md) | Sraosha |
+| [Simurgh](Simurgh.md) | 森姆魯（Simurgh）— 神鳥、智慧、淨化與王權守護 |
 | [Thraetaona](Thraetaona.md) | Thraetaona |
 | [Tishtrya](Tishtrya.md) | Tishtrya |
 | [Vanant](Vanant.md) | Vanant |
