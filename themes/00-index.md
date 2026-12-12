@@ -12,6 +12,7 @@
 | [creation-myths](creation-myths.md) | 創世神話比較 |
 | [culture-hero](culture-hero.md) | 文化英雄：盜火、農耕與文明奠基者 |
 | [divine-twins](divine-twins.md) | 雙生神與英雄雙子比較 |
+| [divine-twins-cross-cultural-combined](divine-twins-cross-cultural-combined.md) | 神聖的雙子：五大文明的雙生神傳奇 |
 | [dragons-and-serpents](dragons-and-serpents.md) | 龍與巨蛇：跨文化水神 |
 | [earth-diver](earth-diver.md) | 大地潛水者：創世神話的跨文化類型 |
 | [great-flood](great-flood.md) | 大洪水傳說比較研究 |
@@ -41,4 +42,4 @@
 | [world-tree](world-tree.md) | 世界樹與宇宙樹 |
 
 
-*總計 34 個主題*
+*總計 35 個主題*
