@@ -48,6 +48,7 @@
 | [simurgh-king-sinuhe](simurgh-king-sinuhe.md) | simurgh-king-sinuhe |
 | [siyavash](siyavash.md) | siyavash |
 | [spenta-amesha-revelation](spenta-amesha-revelation.md) | spenta-amesha-revelation |
+| [sudabeh-siyavash-false-accusation](sudabeh-siyavash-false-accusation.md) | sudabeh-siyavash-false-accusation |
 | [tahmuras-daeva-binder](tahmuras-daeva-binder.md) | tahmuras-daeva-binder |
 | [thrita-first-physician](thrita-first-physician.md) | thrita-first-physician |
 | [tishtrya-apaosha](tishtrya-apaosha.md) | tishtrya-apaosha |
