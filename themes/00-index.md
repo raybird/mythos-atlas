@@ -11,6 +11,7 @@
 | [creation-cross-cultural-combined](creation-cross-cultural-combined.md) | 世界的開端：五大文明的創世傳奇 |
 | [creation-myths](creation-myths.md) | 創世神話比較 |
 | [culture-hero](culture-hero.md) | 文化英雄：盜火、農耕與文明奠基者 |
+| [culture-hero-cross-cultural-combined](culture-hero-cross-cultural-combined.md) | 文化英雄：五大文明的盜火與文明奠基傳奇 |
 | [divine-twins](divine-twins.md) | 雙生神與英雄雙子比較 |
 | [divine-twins-cross-cultural-combined](divine-twins-cross-cultural-combined.md) | 神聖的雙子：五大文明的雙生神傳奇 |
 | [dragons-and-serpents](dragons-and-serpents.md) | 龍與巨蛇：跨文化水神 |
@@ -42,4 +43,4 @@
 | [world-tree](world-tree.md) | 世界樹與宇宙樹 |
 
 
-*總計 35 個主題*
+*總計 36 個主題*
