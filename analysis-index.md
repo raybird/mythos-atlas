@@ -689,3 +689,4 @@
 | 678 | pottery-clay-vessel-creation-comparative.md | 陶器與泥人創世：跨文化神話比較分析
 | 679 | paper-money-banknote-joss-paper-comparative.md | 紙錢與冥紙：跨文化貨幣神話比較分析 |
 | 680 | sail-catch-wind-cross-cultural-comparative.md | 帆與捕風：跨文化航海神話比較分析 |
+| 680 | sail-catch-wind-cross-cultural-comparative.md | 帆與捕風：跨文化航海神話比較分析 |
