@@ -30,6 +30,7 @@
 | [神像擄掠與神意遷移-跨文化比較](神像擄掠與神意遷移-跨文化比較.md) | 神像擄掠與神意遷移：神聖臨在的移動、流亡與歸還 |
 
 | [千神之邦：赫梯神系吸納與跨文化宗教整合比較](thousand-gods-religious-syncretism.md) | 千神之邦：赫梯神系吸納與跨文化宗教整合 |
+| [烏利庫米石巨人與「無生命物質賦予生命」跨文化比較](ullikummi-stone-giant-cross-cultural.md) | ullikummi-stone-giant-cross-cultural |
 
 ---
 *Auto-generated on 2026-08-15 16:10 UTC*
