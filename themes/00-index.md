@@ -41,6 +41,7 @@
 | [trickster-figures](trickster-figures.md) | 騙子神話比較研究 |
 | [world-ages-and-cycles](world-ages-and-cycles.md) | 宇宙紀元與世界循環 |
 | [world-tree](world-tree.md) | 世界樹與宇宙樹 |
+| [world-tree-cross-cultural-combined](world-tree-cross-cultural-combined.md) | 世界樹：五大文明的宇宙軸與三界傳奇 |
 
 
-*總計 36 個主題*
+*總計 37 個主題*

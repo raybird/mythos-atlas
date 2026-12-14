@@ -690,3 +690,4 @@
 | 679 | paper-money-banknote-joss-paper-comparative.md | 紙錢與冥紙：跨文化貨幣神話比較分析 |
 | 680 | sail-catch-wind-cross-cultural-comparative.md | 帆與捕風：跨文化航海神話比較分析 |
 | 680 | sail-catch-wind-cross-cultural-comparative.md | 帆與捕風：跨文化航海神話比較分析 |
+| 681 | bell-casting-bell-founding-cross-cultural-comparative.md | 鑄鐘與鐘鑄工藝：跨文化貨幣神話比較分析 |
