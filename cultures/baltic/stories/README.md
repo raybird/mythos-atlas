@@ -4,6 +4,7 @@
 |------|------|
 | [Ašvieniai拉太陽車](Ašvieniai拉太陽車.md) | Ašvieniai拉太陽車 |
 | [Ašvieniai神馬雙子傳說](Ašvieniai神馬雙子傳說.md) | Ašvieniai神馬雙子傳說 |
+| [Aušrinė 晨星女神](Aušrinė-晨星女神.md) | Aušrinė 晨星女神 |
 | [Birutė與Perkūnas的女祭司](Birutė與Perkūnas的女祭司.md) | Birutė與Perkūnas的女祭司 |
 | [Egle蛇王后](Egle蛇王后.md) | Egle蛇王后 |
 | [Jūratė與Kastytis琥珀傳說](Jūratė與Kastytis琥珀傳說.md) | Jūratė與Kastytis琥珀傳說 |
