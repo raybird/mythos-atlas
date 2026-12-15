@@ -26,6 +26,7 @@
 | [magnetic-pole-shift](magnetic-pole-shift.md) | 天傾地陷：地磁極移的神話線索 |
 | [mountain-of-gods](mountain-of-gods.md) | 眾神之山：宇宙軸 |
 | [primordial-giants](primordial-giants.md) | 原始巨人型創世 |
+| [primordial-giants-cross-cultural-combined](primordial-giants-cross-cultural-combined.md) | 原始巨人型創世：五大文明的身體化宇宙傳奇 |
 | [psychopomp-cross-cultural-combined](psychopomp-cross-cultural-combined.md) | 冥界的引導者：五大文明的死神傳奇 |
 | [psychopomp](psychopomp.md) | 靈魂引導者：跨文化的死亡中介 |
 | [resurrection-myths](resurrection-myths.md) | 死而復生：救贖與重生的神話原型 |
@@ -44,4 +45,4 @@
 | [world-tree-cross-cultural-combined](world-tree-cross-cultural-combined.md) | 世界樹：五大文明的宇宙軸與三界傳奇 |
 
 
-*總計 37 個主題*
+*總計 38 個主題*
