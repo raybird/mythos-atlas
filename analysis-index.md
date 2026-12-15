@@ -692,3 +692,4 @@
 | 680 | sail-catch-wind-cross-cultural-comparative.md | 帆與捕風：跨文化航海神話比較分析 |
 | 681 | bell-casting-bell-founding-cross-cultural-comparative.md | 鑄鐘與鐘鑄工藝：跨文化貨幣神話比較分析 |
 | 682 | acupuncture-needling-cross-cultural-comparative.md | 針灸與鍼刺母題：跨文化身體神話比較分析 |
+| 683 | analyses/midnight-witching-hour-comparative.md | 午夜與女巫時刻：跨文化時間閾限神話比較分析 |
