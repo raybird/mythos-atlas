@@ -47,6 +47,7 @@
 | [olokun](olokun.md) | olokun |
 | [olorun](olorun.md) | olorun |
 | [olosa](olosa.md) | olosa |
+| [Oramfe（Òramfẹ̀ 塵土之神）](Oramfe（Òramfẹ̀ 塵土之神）.md) | Oramfe（Òramfẹ̀ 塵土之神） |
 | [oranmiyan](oranmiyan.md) | oranmiyan |
 | [ori](ori.md) | ori |
 | [orisha-oko](orisha-oko.md) | orisha-oko |
