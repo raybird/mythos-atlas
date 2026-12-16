@@ -19,6 +19,7 @@
 | [great-flood](great-flood.md) | 大洪水傳說比較研究 |
 | [great-flood-cross-cultural-combined](great-flood-cross-cultural-combined.md) | 大洪水回聲：五大文明的滅世之水與新生傳奇 |
 | [hero-journey](hero-journey.md) | 英雄之旅：神話原型的全球比較 |
+| [hero-journey-cross-cultural-combined](hero-journey-cross-cultural-combined.md) | 英雄之旅：五大文明的冒險與試煉傳奇 |
 | [language-confusion](language-confusion.md) | 語言變亂：巴別塔與同類神話 |
 | [lost-continents](lost-continents.md) | 失落的陸塊：亞特蘭提斯與神話地 |
 | [lunar-deities](lunar-deities.md) | 月神崇拜與月神話 |
@@ -45,4 +46,4 @@
 | [world-tree-cross-cultural-combined](world-tree-cross-cultural-combined.md) | 世界樹：五大文明的宇宙軸與三界傳奇 |
 
 
-*總計 38 個主題*
+*總計 39 個主題*
