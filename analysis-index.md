@@ -693,3 +693,4 @@
 | 681 | bell-casting-bell-founding-cross-cultural-comparative.md | 鑄鐘與鐘鑄工藝：跨文化貨幣神話比較分析 |
 | 682 | acupuncture-needling-cross-cultural-comparative.md | 針灸與鍼刺母題：跨文化身體神話比較分析 |
 | 683 | analyses/midnight-witching-hour-comparative.md | 午夜與女巫時刻：跨文化時間閾限神話比較分析 |
+| 684 | analyses/hot-springs-geothermal-waters-comparative.md | 溫泉與地熱溫泉：跨文化療癒之水與地下火焰母題比較 |
