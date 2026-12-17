@@ -7,6 +7,7 @@
 | [README](README.md) | 主題目錄 |
 | [afterlife-journey](afterlife-journey.md) | 冥界之旅與死後世界 |
 | [chaoskampf](chaoskampf.md) | 混沌之戰：秩序對抗混亂的宇宙鬥爭 |
+| [chaoskampf-cross-cultural-combined](chaoskampf-cross-cultural-combined.md) | 混沌之戰：五大文明的秩序對抗混亂傳奇 |
 | [cosmic-sacrifice](cosmic-sacrifice.md) | 宇宙獻祭：原始巨人死亡創造世界 |
 | [creation-cross-cultural-combined](creation-cross-cultural-combined.md) | 世界的開端：五大文明的創世傳奇 |
 | [creation-myths](creation-myths.md) | 創世神話比較 |
@@ -46,4 +47,4 @@
 | [world-tree-cross-cultural-combined](world-tree-cross-cultural-combined.md) | 世界樹：五大文明的宇宙軸與三界傳奇 |
 
 
-*總計 39 個主題*
+*總計 40 個主題*
