@@ -695,3 +695,4 @@
 | 683 | analyses/midnight-witching-hour-comparative.md | 午夜與女巫時刻：跨文化時間閾限神話比較分析 |
 | 684 | analyses/hot-springs-geothermal-waters-comparative.md | 溫泉與地熱溫泉：跨文化療癒之水與地下火焰母題比較 |
 | 685 | analyses/hermit-forest-withdrawal-comparative.md | 隱士與山林隱遁：跨文化退出社會與獨處母題比較 |
+| 686 | analyses/midnight-sun-polar-night-comparative.md | 極晝與極夜：極地時間閾限與不沒落之太陽母題比較 |
