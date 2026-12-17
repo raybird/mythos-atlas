@@ -28,6 +28,7 @@
 | [nabilil-and-the-cicada-song](nabilil-and-the-cicada-song.md) | 拿比里爾與蟬之歌：尼特米魯克峽谷的起源 |
 | [purukupali-first-death](purukupali-first-death.md) | 普魯庫帕利與第一次死亡：提維人的死亡立法 |
 | [yidaki-origin-of-sound](yidaki-origin-of-sound.md) | 尤達基的空洞：白蟻、祖先之聲與澳洲聖號角的起源 |
+| [wandjina-rain-ancestors](wandjina-rain-ancestors.md) | 金伯利雲雨之靈「萬金那（Wandjina）」：祖先創世、岩畫與喚雨儀式 |
 
 ---
 *Auto-generated on 2026-09-28 19:10 UTC*
