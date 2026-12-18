@@ -29,5 +29,7 @@
 | [卡拉拉・伊隆加的開國：盧巴王權的起源](卡拉拉・伊隆加的開國.md) | 卡拉拉・伊隆加的開國：盧巴王權的起源 |
 
 | [黃金寶座的降臨：阿散蒂 Sika Dwa Kofi 與王國靈魂的神話](黃金寶座的降臨.md) | 黃金寶座的降臨：阿散蒂 Sika Dwa Kofi 與王國靈魂的神話 |
+
+| [Gassire 的犧牲與瓦加杜的建國：索農克騎士與都城沉沒](gassire-horseman-and-wagadu-founding.md) | Gassire 的犧牲與瓦加杜的建國：索農克騎士與都城沉沒 |
 ---
 *Auto-generated on 2026-09-09 UTC*
