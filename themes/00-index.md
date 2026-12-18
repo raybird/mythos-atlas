@@ -34,6 +34,7 @@
 | [resurrection-myths](resurrection-myths.md) | 死而復生：救贖與重生的神話原型 |
 | [sacred-kingship](sacred-kingship.md) | 聖王：神聖王權與天命的跨文化比較 |
 | [sacred-marriage](sacred-marriage.md) | 天地父母與神聖婚姻 |
+| [sacred-waters-cross-cultural-combined](sacred-waters-cross-cultural-combined.md) | 聖水與創世源泉：五大文明的生命之水傳奇 |
 | [sacred-waters](sacred-waters.md) | 聖水與創世源泉 |
 | [solar-deities](solar-deities.md) | 太陽崇拜與太陽神 |
 | [solar-cross-cultural-combined](solar-cross-cultural-combined.md) | 太陽車的環旅：五大文明的日神傳奇 |
@@ -47,4 +48,4 @@
 | [world-tree-cross-cultural-combined](world-tree-cross-cultural-combined.md) | 世界樹：五大文明的宇宙軸與三界傳奇 |
 
 
-*總計 40 個主題*
+*總計 41 個主題*
