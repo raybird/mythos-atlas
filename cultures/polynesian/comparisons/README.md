@@ -18,6 +18,7 @@
 | [sacred-beverages-kava-global](sacred-beverages-kava-global.md) | sacred-beverages-kava-global |
 | [sea-gods-ocean-realm-comparison](sea-gods-ocean-realm-comparison.md) | sea-gods-ocean-realm-comparison |
 | [tane-forest-god-comparative](tane-forest-god-comparative.md) | tane-forest-god-comparative |
+| [tapu-sacred-prohibition-cross-cultural](tapu-sacred-prohibition-cross-cultural.md) | 神聖禁忌與解禁——波利尼西亞 tapu 與全球的禁忌體系 |
 | [world-parent-separation-global](world-parent-separation-global.md) | world-parent-separation-global |
 | [波利尼西亞風神跨文化比較](波利尼西亞風神跨文化比較.md) | 波利尼西亞風神跨文化比較 |
 | [snow-and-ice-deities-global](snow-and-ice-deities-global.md) | snow-and-ice-deities-global |
