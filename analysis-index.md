@@ -697,3 +697,4 @@
 | 685 | analyses/hermit-forest-withdrawal-comparative.md | 隱士與山林隱遁：跨文化退出社會與獨處母題比較 |
 | 686 | analyses/midnight-sun-polar-night-comparative.md | 極晝與極夜：極地時間閾限與不沒落之太陽母題比較 |
 | 687 | analyses/drama-stage-performance-comparative.md | 戲劇與舞台表演：跨文化演藝儀式與面具母題比較 |
+| 688 | analyses/stirrup-mounted-warrior-comparative.md | 馬鐙與騎馬武士：騎乘技術與武士母題的跨文化比較 |
