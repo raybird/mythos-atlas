@@ -698,3 +698,4 @@
 | 686 | analyses/midnight-sun-polar-night-comparative.md | 極晝與極夜：極地時間閾限與不沒落之太陽母題比較 |
 | 687 | analyses/drama-stage-performance-comparative.md | 戲劇與舞台表演：跨文化演藝儀式與面具母題比較 |
 | 688 | analyses/stirrup-mounted-warrior-comparative.md | 馬鐙與騎馬武士：騎乘技術與武士母題的跨文化比較 |
+| 689 | analyses/ritual-masking-sacred-masks-comparative.md | 神聖面具與儀式蒙面：跨文化偽裝與神聖顯現母題比較 |
