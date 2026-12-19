@@ -24,6 +24,8 @@
 | [風暴雷神跨文化比較](風暴雷神跨文化比較.md) | 風暴雷神跨文化比較 |
 | [紋身起源神話跨文化比較](紋身起源神話跨文化比較.md) | 紋身起源神話跨文化比較 |
 | [火的盜取與起源神話跨文化比較](火的盜取與起源神話跨文化比較.md) | 火的盜取與起源神話跨文化比較 |
+| [Patupaiarehe 光精靈——毛利隱居種族的跨文化比較](patupaiarehe-cross-cultural-comparison.md) | Patupaiarehe 光精靈——毛利隱居種族的跨文化比較 |
+| [毛利月亮女神與月曆——Marama 與 Rona 的跨文化比較](moon-goddess-lunar-calendar-cross-cultural.md) | 毛利月亮女神與月曆——Marama 與 Rona 的跨文化比較 |
 
 ---
 *Auto-generated on 2026-08-15 16:10 UTC*
