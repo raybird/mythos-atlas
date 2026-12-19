@@ -701,3 +701,4 @@
 | 689 | analyses/ritual-masking-sacred-masks-comparative.md | 神聖面具與儀式蒙面：跨文化偽裝與神聖顯現母題比較 |
 | 690 | analyses/cheese-milk-curd-comparative.md | 奶酪與乳酪凝固：跨文化乳食母題與乳製品神話比較 |
 | 691 | sun-moon-pursuit-comparative.md | 日月追逐：太陽與月亮的天際兄妹——跨文化「天體追逐母題」比較分析 |
+| 692 | analyses/weaning-solid-food-comparative.md | 斷乳與固體食物的起源：跨文化乳食過渡母題比較 |
