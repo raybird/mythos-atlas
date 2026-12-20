@@ -25,6 +25,7 @@
 | [trau-cau-legend](trau-cau-legend.md) | trau-cau-legend |
 | [trong-thuy-my-chau](trong-thuy-my-chau.md) | trong-thuy-my-chau |
 | [trum-troi-creation](trum-troi-creation.md) | trum-troi-creation |
+| [山神與土地神——越南山靈與村社守護](mountain-spirit-village-guardian.md) | 山神與土地神——越南山靈與村社守護 |
 
 ---
 *Auto-generated on 2026-08-15 16:10 UTC*
