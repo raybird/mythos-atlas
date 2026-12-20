@@ -704,3 +704,4 @@
 | 692 | analyses/weaning-solid-food-comparative.md | 斷乳與固體食物的起源：跨文化乳食過渡母題比較 |
 | 693 | analyses/lying-in-taboo-comparative.md | 產房與月子禁忌：跨文化生育過渡母題比較 |
 | 694 | cosmic-dualism-comparative.md | 善惡宇宙二元論：光明與黑暗的原型對立——跨文化神話比較分析 |
+| 695 | analyses/cremation-burial-comparative.md | 火葬與土葬：跨文化喪葬處置母題比較 |

@@ -1,5 +1,5 @@
 {
-  "new_index": 692,
+  "new_index": 695,
   "theme_index": 41,
   "enrich_log": [
     "aboriginal",
@@ -739,7 +739,10 @@
     "analyses/stirrup-mounted-warrior-comparative.md",
     "analyses/ritual-masking-sacred-masks-comparative.md",
     "analyses/cheese-milk-curd-comparative.md",
-    "sun-moon-pursuit-comparative.md"
+    "sun-moon-pursuit-comparative.md",
+    "analyses/weaning-solid-food-comparative.md",
+    "analyses/lying-in-taboo-comparative.md",
+    "cosmic-dualism-comparative.md"
   ],
-  "runs": 339
+  "runs": 340
 }
