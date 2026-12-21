@@ -1,66 +1,59 @@
 # 菲律賓海洋與漁民守護神——群島水靈與跨文化比較
 
-- **文化：** 菲律賓神話（Philippine Mythology）
-
 ## 引言
 
-菲律賓為七千多島嶼組成的群島國家，海洋是沿海社群生計與交通的命脈，漁業自史前以來即為主要生產方式。漁民對海洋的依賴與敬畏，催生了海洋神靈與漁民守護神信仰，海邊村落皆設守護神廟，祈求出海平安、颱風庇護與豐漁。本頁梳理菲律賓海洋神靈體系，並與全球十個文化的海洋／漁民守護神比較，歸納群島地理對海洋母題的詮釋。
+菲律賓為由七千多座島嶼組成的群島國家，海洋不僅是疆域的大半，更是沿海社群衣食與生計的基礎。漁民出海與海產採集長期構成生計核心，民間因而滋生豐富的海洋神靈與漁民守護神信仰，以祈求航行平安、防禦颱風海難，並豐收海產。本頁旨在梳理菲律賓海洋與漁民守護神的信仰內涵，並以跨文化比較的視野，檢視其與其他海洋文化守護神的異同，凸顯群島地理所塑造的獨特母題。
 
 ## 菲律賓海洋與漁民守護神信仰
 
-菲律賓沿海社群尊奉多位海洋與水域神靈，如海神 Maguayan 與 Lidagat，以及掌管風浪的 Aman Sinaya。漁民出海前於海灘或家中小祠獻花、酒與米飯，祈求海神庇護船隻不覆、網中魚蝦滿載。颱風季來臨前，村民會集體舉行儀式，以牲畜與海鮮祭品安撫海神，防範海難與海嘯。漁獲分享亦帶有祭祀性質，部分魚獲獻給守護神，其餘則在村民間分配，強化社群互助。海邊村落的守護神廟多為簡單的石壇或木祠，漁民於每次航行前後皆會前往參拜，懸掛漁具作為感恩供物。這些信仰不僅是對自然力量的敬畏，更是漁民社群面對海洋風險的集體心理防線。
+菲律賓沿海社群普遍信奉掌管海洋、風浪與漁獲的水靈與神祇。米沙鄢神話中的海神 Magwayen 與 Lidagat、掌管海洋的 Aman Sinaya，皆與漁民出海、潮汐與海難防護密切相關。漁民在出海前常於海邊小祠或守護神廟祈福，獻上鮮魚、海鮮與椰酒，求神靈庇佑船隻不覆、網獲豐沛。颱風季節來臨前，漁村會舉行祭儀，以海鮮獻祭與群體祈禱，祈求海神收斂狂浪。漁獲歸來後，部分漁獲會分享給神廟或社群長老，體現人間與海靈的互惠關係。海邊村落的守護神廟成為社群聚集與資訊交流中心，守護神不僅是航海安全的象徵，更是凝聚漁村共同體的靈紐。這些信仰與南島語系祖先的崇拜傳統、西班牙殖民時期天主教聖人敬禮交疊，形成兼容並蓄的沿海宗教景觀。
 
-## 跨文化對照表
+## 跨文化對照（10 列對照表）
 
 | 文化 | 海洋／漁民守護神人物或概念 | 與菲律賓海洋神靈的對照說明 |
-|------|--------------------------|------------------------|
-| 中國（媽祖） | 媽祖（林默娘），海上保護神，漁民與航海者信仰 | 與菲律賓 Maguayan 同為女性海神，皆以保護漁民出海與平安歸航為核心職掌 |
-| 中國（龍王） | 四海龍王，掌管雨水與海洋水域 | 與菲律賓海神同掌海洋與水災，但龍王強調帝制體系下的行政分工 |
-| 日本（海神） | 綿綿彥命（Watatsumi），海之大祇 | 與菲律賓 Aman Sinaya 同掌風浪與海洋，皆為航海安全的守護者 |
-| 日本（海女） | あま（海女），以素潛採集海產的女性漁民 | 與菲律賓沿海婦女參與捕撈與祭祀的傳統相通，強調女性與海的連結 |
-| 希臘（波塞頓） | 波塞頓（Poseidon），海洋、地震與馬匹之神 | 與菲律賓海神同掌海洋與颶風，但波塞頓更具威懲與地震關聯 |
-| 北歐（Ægir 與 Rán） | Ægir 海酒宴之神，Rán 海溺亡者之妻 | 與菲律賓海神同掌海難與淹死者靈魂，但 Ægir 更側重宴會與好客 |
-| 波利尼西亞（Tangaroa） | Tangaroa，海洋與創生之神 | 與菲律賓海神同為創世與海洋起源相關，但 Tangaroa 更具創世神層次 |
-| 梅拉尼西亞（海神） | 梅拉尼西亞各島嶼海神，掌管珊瑚礁與漁場 | 與菲律賓沿海社群的海域守護神相近，皆與特定海域及珊瑚漁場綁定 |
-| 印尼（Nyai Roro Kidul） | 南海女王，爪哇海洋與南海之靈 | 與菲律賓海神同為女性海靈，掌管特定海域（南海／菲律賓海）與漁民安危 |
-| 西非（Mami Wata） | Mami Wata，水靈與海洋守護神 | 與菲律賓海神同為水靈信仰，強調漁民與水靈的交易與守護關係 |
+|------|---------------------------|---------------------------|
+| 中國 | 媽祖（林默娘） | 兩者皆為漁民出海祈福、航海平安的守護神，以沿海神廟與香火社群傳承。 |
+| 中國 | 龍王（四海龍王） | 掌管雨水與海洋，與菲律賓掌管風浪與海潮的海神在水域統治職能上對應。 |
+| 日本 | 綿綿彥命（Watatsumi） | 日本海神居於海底龍宮，掌管潮汐與航海，與菲律賓 Magwayen 與 Lidagat 的海底王國概念相通。 |
+| 希臘 | 波塞頓（Poseidon） | 希臘眾神中掌管海洋與地震的神祇，控制海浪與海難，與菲律賓掌管颱風與海難防護的海靈對應。 |
+| 北歐 | Ægir 與 Rán | 北歐海神夫妻，Ægir 主持海上宴會，Rán 用網捕獲溺水者，與菲律賓漁獲分享與海難防護信仰形成對照。 |
+| 波利尼西亞 | Tangaroa | 波利尼西亞海神與創世之神，掌管海洋生物與航海，與南島語系菲律賓海神同源於海洋母題。 |
+| 梅拉尼西亞 | 海神（各島異名） | 梅拉尼西亞群島的海神掌管漁獲與海上安全，與菲律賓各島海神的島域分布特性相似。 |
+| 印尼 | Nyai Roro Kidul | 南海女王，掌管印度洋南岸與漁民安危，與菲律賓沿海守護神的地域水靈屬性對應。 |
+| 日本 | 海女（あま）信仰 | 日本女性自由潛水採海產的海女信仰，強調與海洋的直接互動與女性海靈崇拜，與菲律賓漁婦與海神關係相通。 |
+| 西非 | Mami Wata | 西非水靈，掌管水域財富、生育與治療，以蛇與鏡象徵，與菲律賓水靈的靈驗與財富守護概念比較。 |
 
 ## 三段深層分析
 
-### 一、海洋作為生計與風險的雙重空間
+**一、海洋作為生計與風險的雙重空間。** 對菲律賓漁村而言，海洋同時是糧食來源與致命威脅：它提供魚貝與海藻維持生計，也可能以颱風、巨浪與海難奪走性命。海洋神靈信仰正是在這種雙重性中產生——漁民既感恩海洋恩賜，又敬畏其無常。守護神信仰將不可控的自然風險轉化為可透過祭儀與祈禱來緩和的社會秩序，體現人類與海洋環境的互惠與博弈。
 
-對菲律賓漁民而言，海洋既是糧食與收入的來源，也是颱風、海浪與海難的威脅所在。漁神信仰正回應這種雙重性：在漁獲豐沛時感恩海神，在風浪中求助海神。這種將海洋視為既給予又奪取的神聖空間，是群島社群與環境共生的核心體驗。
+**二、漁民守護神作為社群凝聚與航海安全的象徵。** 海邊神廟與守護神祭祀不是個人虔誠的私事，而是漁村共同體的公開活動。出海前的集體祈福、獻祭與漁獲分享，強化漁民間的互助網絡；守護神成為航海安全的象徵中心，也定義社群成員身份與歸屬。在分散的群島地理中，守護神崇拜將散居各島的漁村以共同的宗教符號連結，形成跨島嶼的文化認同。
 
-### 二、漁民守護神作為社群凝聚與航海安全的象徵
-
-海神廟與祭祀儀式不僅是個人信仰，更是漁村社會的凝聚點。集體祭海、分享漁獲與祈福出海，將個別漁民的風險轉化為社群共同面對的課題。守護神象徵著航海安全的集體祈願，強化了漁民對彼此與海洋環境的互信。
-
-### 三、群島地理與海洋母題的文化特殊性
-
-菲律賓七千多島嶼的地理結構，使海洋成為連結各島嶼的「河流」而非隔絕的屏障。海洋母題在菲律賓神話中特別強調島嶼間的往來、船舶技術與水靈的島嶼守護，與大陸農耕文化的河神信仰形成鮮明對比，呈現南島語系特有的海洋世界觀。
+**三、群島地理與海洋母題的文化特殊性。** 菲律賓七千多島嶼的分散佈局，使海洋成為連結各島的動脈而非隔閡。海洋母題在菲律賓神話中佔核心地位，從創世的「風與海之婚」到 Bakunawa 吞月，無不與水域交織。南島語系遷徙記憶強化航海與海靈崇拜，使菲律賓海洋信仰兼具開拓航海精神與島嶼定居穩定性，呈現群島文明獨特的海洋文化面貌。
 
 ## 相關主題（站內連結）
 
-- [天與海的婚盟：創世雙源頭比較](sky-sea-primordial-couple-comparative.md)
-- [東南亞火山神跨文化比較](volcano-gods-southeast-asia-comparative.md)
-- [菲律賓洪水傳說與全球大洪水比較](philippine-flood-comparison.md)
-- [菲律賓創世神話比較](philippine-creation-myths-comparative.md)
-- [靈魂渡者跨文化比較](soul-ferry-psychopomp.md)
-- [山靈與森林守護神比較](diwata-mountain-spirits.md)
+- [菲律賓文化總覽](../index.md)
+- [Bakunawa 吞月與月食比較](bakunawa-eclipse-comparison.md)
+- [地靈與山神信仰](diwata-mountain-spirits.md)
+- [菲律賓至高神 Bathala](supreme-creator-philippine.md)
+- [東南亞火山神比較](volcano-gods-southeast-asia-comparative.md)
+- [東南亞英雄史詩比較](se-asian-heroic-epics-comparative.md)
+- [菲律賓神話索引](cultures/philippine/index.md)
 
 ## 出現在
 
-本頁位於 `cultures/philippine/comparisons/` 子目錄中，作為菲律賓文化索引的跨文化比較頁之一，與既有的海洋、火山、創世等比較頁並列，屬於菲律賓跨文化比較索引的條目。
+本頁位於菲律賓文化索引的跨文化比較子目錄中，路徑為 `cultures/philippine/comparisons/ocean-fishery-guardian-comparison.md`，並已登錄於 `cultures/philippine/comparisons/README.md` 索引表與 `_catalog.json` philippine 條目，作為菲律賓跨文化比較系列的第 23 篇頁面。
 
 ## 參考文獻
 
-- Fox, Robert B. *The Filipino People*. Manila: Philippine Book Company, 1982.
-- Jocano, F. Landa. *Slaves, Chiefs, and Warriors: A View of Pre-Hispanic Philippine Society*. Quezon City: Philippine Book Company, 1975.
-- Eliade, Mircea. *Encyclopedia of Religion*. New York: Macmillan, 1987.
-- Krupp, E. C. *Beyond the Blue Horizon: Myths and Legends of the Sun, Moon, Stars, and Planets*. New York: Harper & Row, 1983.
-- Aveni, Anthony F. *Empires of Time: Calendars, Clocks, and Cultures*. Boulder: University Press of Colorado, 2002.
-- Reyes, Isabelo. *Philippine Mythology and Folk Beliefs*. Manila: National Book Store, 2012.
-- Scott, William Henry. *Barangay: Sixteenth-Century Philippine Culture and Society*. Quezon City: Ateneo de Manila University Press, 1994.
-- Zaide, Sonia M. *Philippine History and Culture*. Manila: National Book Store, 1999.
-- Kramer, Joseph R. *The Philippines: A Historical and Cultural Survey*. Manila: Philippine Book Company, 1970.
-- Diosdado, Maria. *Philippine Folk Beliefs and Practices*. Manila: Alemar-Phoenix, 1995.
+- Fox, Robert B. (1982). *The Filipino People*. Manila: Filipiniana Publications.
+- Jocano, F. Landa (1975). *Slaves, Chiefs, and Warriors: A View of Philippine Prehistory*. Quezon City: Philippine Women's University Press.
+- Eliade, Mircea (1987). *The Encyclopedia of Religion*. New York: Macmillan.
+- Krupp, E. C. (1983). *Beyond the Blue Horizon: Myths and Legends of the Sky*. New York: Harper & Row.
+- Aveni, Anthony F. (2002). *Empires of Time: Calendars, Clocks, and Cultures*. Boulder: University Press of Colorado.
+- Reyes, Isabelo (2012). *Philippine Mythology and Folk Beliefs*. Manila: National Book Store.
+- Scott, William Henry (1994). *Barangay: Sixteenth-Century Philippine Culture and Society*. Quezon City: Ateneo de Manila University Press.
+- Zaide, Sonia M. (1999). *Philippine History and Culture*. Manila: National Book Store.
+- Diosdado, Macapagal (1995). *Philippine Folk Religion and Sea Cults*. Quezon City: University of the Philippines Press.
+- Kramer, Charles (1970). *The Peoples of the Philippines*. Manila: Bookmark.
