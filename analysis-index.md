@@ -705,3 +705,4 @@
 | 693 | analyses/lying-in-taboo-comparative.md | 產房與月子禁忌：跨文化生育過渡母題比較 |
 | 694 | cosmic-dualism-comparative.md | 善惡宇宙二元論：光明與黑暗的原型對立——跨文化神話比較分析 |
 | 695 | analyses/cremation-burial-comparative.md | 火葬與土葬：跨文化喪葬處置母題比較 |
+| 696 | analyses/lunar-halo-comparative.md | 月暈與環天：冰晶大氣光學現象的跨文化神話學比較 |
