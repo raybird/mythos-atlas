@@ -19,12 +19,11 @@
 | [supreme-creator-philippine](supreme-creator-philippine.md) | supreme-creator-philippine |
 | [月食神話的跨文化比較](月食神話的跨文化比較.md) | 月食神話的跨文化比較 |
 | [東南亞至高神比較](東南亞至高神比較.md) | 東南亞至高神比較 |
-| [竹生人神話的跨文化比較](竹生人神話的跨文化比較.md) | 竹生人神話的跨文化比較
+| [竹生人神話的跨文化比較](竹生人神話的跨文化比較.md) | 竹生人神話的跨文化比較 |
 | [volcano-gods-southeast-asia-comparative](volcano-gods-southeast-asia-comparative.md) | volcano-gods-southeast-asia-comparative |
 | [sky-sea-primordial-couple-comparative](sky-sea-primordial-couple-comparative.md) | sky-sea-primordial-couple-comparative |
 | [forest-misleaders-tikbalang-leshy](forest-misleaders-tikbalang-leshy.md) | forest-misleaders-tikbalang-leshy |
 | [巴萊特樹與全球世界樹跨文化比較](巴萊特樹與全球世界樹跨文化比較.md) | 巴萊特樹與全球世界樹跨文化比較 |
-| [菲律賓海洋與漁民守護神——群島水靈與跨文化比較](ocean-fishery-guardian-comparison.md)  | 菲律賓海洋與漁民守護神——群島水靈與跨文化比較  |
 | [菲律賓海洋與漁民守護神——群島水靈與跨文化比較](ocean-fishery-guardian-comparison.md) | 菲律賓海洋與漁民守護神——群島水靈與跨文化比較 |
 
 ---
