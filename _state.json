@@ -1,5 +1,5 @@
 {
-  "new_index": 696,
+  "new_index": 698,
   "theme_index": 41,
   "enrich_log": [
     "aboriginal",
@@ -743,7 +743,9 @@
     "analyses/weaning-solid-food-comparative.md",
     "analyses/lying-in-taboo-comparative.md",
     "cosmic-dualism-comparative.md",
-    "analyses/lunar-halo-comparative.md"
+    "analyses/cremation-burial-comparative.md",
+    "analyses/lunar-halo-comparative.md",
+    "divine-starvation-sacrificial-famine-comparative.md"
   ],
-  "runs": 340
+  "runs": 341
 }

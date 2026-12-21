@@ -707,3 +707,4 @@
 | 695 | analyses/cremation-burial-comparative.md | 火葬與土葬：跨文化喪葬處置母題比較 |
 | 696 | analyses/lunar-halo-comparative.md | 月暈與環天：冰晶大氣光學現象的跨文化神話學比較 |
 | 695 | divine-starvation-sacrificial-famine-comparative.md | 神祇飢餓與獻祭斷絕：LAMMA 篡位與神羣飢餓的跨文化母題分析 |
+| 697 | analyses/hibernation-comparative.md | 冬眠與季節性昏睡：跨文化動物冬眠與人類冬眠母題比較 |
