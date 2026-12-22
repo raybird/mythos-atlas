@@ -1,5 +1,5 @@
 {
-  "new_index": 698,
+  "new_index": 701,
   "theme_index": 41,
   "enrich_log": [
     "aboriginal",
@@ -745,7 +745,10 @@
     "cosmic-dualism-comparative.md",
     "analyses/cremation-burial-comparative.md",
     "analyses/lunar-halo-comparative.md",
-    "divine-starvation-sacrificial-famine-comparative.md"
+    "divine-starvation-sacrificial-famine-comparative.md",
+    "analyses/hibernation-comparative.md",
+    "analyses/frost-comparative.md",
+    "rudra-shiva-destroyer-healer-comparative.md"
   ],
-  "runs": 341
+  "runs": 342
 }
