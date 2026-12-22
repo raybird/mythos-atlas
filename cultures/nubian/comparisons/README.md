@@ -25,6 +25,7 @@
 | [solar-youth-deities](solar-youth-deities.md) | solar-youth-deities |
 | [war-goddesses-comparative](war-goddesses-comparative.md) | war-goddesses-comparative |
 | [warrior-queens-global](warrior-queens-global.md) | warrior-queens-global |
+| [solar-barge-cross-cultural](solar-barge-cross-cultural.md) | 努比亞太陽船/日航神話跨文化比較 |
 
 ---
 *Auto-generated on 2026-08-15 16:10 UTC*
