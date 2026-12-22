@@ -708,3 +708,4 @@
 | 696 | analyses/lunar-halo-comparative.md | 月暈與環天：冰晶大氣光學現象的跨文化神話學比較 |
 | 695 | divine-starvation-sacrificial-famine-comparative.md | 神祇飢餓與獻祭斷絕：LAMMA 篡位與神羣飢餓的跨文化母題分析 |
 | 697 | analyses/hibernation-comparative.md | 冬眠與季節性昏睡：跨文化動物冬眠與人類冬眠母題比較 |
+| 698 | analyses/frost-comparative.md | 霜與凍結：跨文化霜降與冰封母題比較 |
