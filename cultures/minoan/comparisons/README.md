@@ -23,6 +23,7 @@
 | [snake-goddess-global-comparative](snake-goddess-global-comparative.md) | snake-goddess-global-comparative |
 | [thalassocracy-sea-myths](thalassocracy-sea-myths.md) | thalassocracy-sea-myths |
 | [thera-eruption-myth](thera-eruption-myth.md) | thera-eruption-myth |
+| [世界之樹/宇宙之軸跨文化比較](world-tree-cosmic-axis-cross-cultural.md) | 世界之樹/宇宙之軸跨文化比較 |
 | [雙斧聖器跨文化比較](雙斧聖器跨文化比較.md) | 雙斧聖器跨文化比較 |
 
 ---
