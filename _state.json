@@ -1,5 +1,5 @@
 {
-  "new_index": 701,
+  "new_index": 704,
   "theme_index": 41,
   "enrich_log": [
     "aboriginal",
@@ -748,7 +748,10 @@
     "divine-starvation-sacrificial-famine-comparative.md",
     "analyses/hibernation-comparative.md",
     "analyses/frost-comparative.md",
-    "rudra-shiva-destroyer-healer-comparative.md"
+    "rudra-shiva-destroyer-healer-comparative.md",
+    "analyses/rain-comparative.md",
+    "analyses/lightning-comparative.md",
+    "sacred-animal-foundation-comparative.md"
   ],
-  "runs": 342
+  "runs": 343
 }
