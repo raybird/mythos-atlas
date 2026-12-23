@@ -25,6 +25,7 @@
 
 | [馬普切夢兆與全球夢占比較](馬普切夢兆與全球夢占比較.md) | 馬普切夢兆與全球夢占比較：pewma 作為跨界通訊 |
 | [kutral-sacred-fire-cross-cultural.md](kutral-sacred-fire-cross-cultural.md) | 家屋火塘與聖火——馬普切 Kütral 與全球火崇拜跨文化比較 |
+| [世界之樹/宇宙之軸跨文化比較](world-tree-cosmic-axis-cross-cultural.md) | 世界之樹/宇宙之軸跨文化比較 |
 
 ---
 *Auto-generated on 2026-08-16 16:06 UTC*
