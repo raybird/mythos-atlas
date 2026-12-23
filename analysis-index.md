@@ -711,3 +711,4 @@
 | 698 | analyses/frost-comparative.md | 霜與凍結：跨文化霜降與冰封母題比較 |
 | 699 | rudra-shiva-destroyer-healer-comparative.md | 樓陀羅毀滅兼醫治：雙面狂暴神的跨文化母題分析 |
 | 700 | analyses/rain-comparative.md | 雨與降水：跨文化雨水與降水母題比較 |
+| 701 | analyses/lightning-comparative.md | 閃電與電光：跨文化電閃與雷電母題比較 |
