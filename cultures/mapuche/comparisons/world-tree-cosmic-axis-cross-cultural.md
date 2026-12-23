@@ -2,57 +2,58 @@
 
 ## 引言
 
-毛利神話中的宇宙之軸與世界之樹，連接天界與人間，作為靈界與中界的中樞。Tāne 分開天地後形成的垂直空間，即以此軸線為骨架。本頁以毛利世界樹觀為基準，與全球十大文化的宇宙樹概念進行跨文化對照，探討聖樹作為宇宙軸與神聖空間的普遍象徵意義。
+在馬普切神話中，宇宙之軸與世界之樹並非單一的植物意象，而是連接天界、人間與冥界的中心支柱。聖樹之根深入地底，枝葉撐起穹蒼，靈界與人間藉之交通，馬普切人藉此維繫與超自然力量的關係。本頁以馬普切的世界之樹／宇宙之軸為樞紐，橫向比較北歐、印度、中國、埃及、美索不達米亞、日本、斯拉夫、巴爾提克、北美原住民與澳洲原住民等十種文化的對應概念，探討「軸心」象徵在全球神話中的共通結構與在地變異。
 
-## 毛利神話中的世界之樹/宇宙之軸
+## 馬普切神話中的世界之樹/宇宙之軸
 
-毛利宇宙觀中，世界樹與宇宙之軸貫通天界（Te Reinga、最高天）、中界（人間）與冥界（Rarohenga）的垂直結構。Tāne 將天父 Ranginui 與地母 Papatūānuku 分離，創造宇宙空間，此一行為奠定了宇宙之軸的垂直框架。毛利神話中，宇宙之軸以「世界柱」或「聖樹」形式顯現，連接眾神與祖先靈魂。Māui 登天、祖先靈魂沿此軸返鄉，皆依賴這條通道。聖樹崇拜在毛利部落中與 tohunga 祭司的通神儀式結合，樹木成為神靈下降的媒介，也是部落社會秩序與宇宙觀的具體載體。
+馬普切宇宙觀將世界視為分層的結構：上方為 Ngenechén 統治的天界、中間為人類居住的大地、下方為 Wekufu 與惡靈盤踞的冥界。貫穿三界的正是宇宙之軸，常以聖樹或世界山的形式呈現。馬普切尊崇佩維恩（Pehuén、肉桂樹）為聖樹，Ngenechén 以樹枝創造人類，樹與生命同源。在 Rehue 祭壇與 Ngillatún 儀式中，聖樹枝條被豎立於社群中央，成為連接天神與人間的通道。Machi 薩滿透過這條宇宙之軸入定、跨界，向天界祈禱與治療。因此，世界之樹既是馬普切宇宙的空間中樞，也是部落與神聖領域之間的契約通道。
 
 ## 跨文化對應（10 列對照表）
 
-| 文化 | 世界之樹／宇宙之軸人物或概念 | 與毛利世界之樹的對照說明 |
-|------|---------------------------|----------------------|
-| 北歐 | Yggdrasil 世界之樹 | 連接九界的宇宙軸，與毛利 Tāne 分開天地後建立的垂直宇宙結構相通 |
-| 印度 | 須彌山／菩提樹 | 須彌山為諸天中心，菩提樹為覺悟之地，皆與毛利世界樹作為天地中樞的角色對應 |
-| 中國 | 崑崙山／建木 | 崑崙為眾神之山、天地通道，建木連接天地，與毛利宇宙之軸同為垂直軸線 |
-| 埃及 | 生命之樹／原始丘 | 原始丘從原水中升起，生命之樹維持宇宙秩序，與毛利聖樹連結天地的功能類似 |
-| 美索不達米亞 | 聖樹／世界山 | 吉爾伽美什史詩中的聖樹與天界階梯，皆為連接人間與天界的通道，對應毛利世界樹 |
-| 日本 | 御神木／天之沼矛 | 神社御神木為神靈降臨之所，天之沼矛攪拌創世，與毛利聖樹作為神靈媒介相符 |
-| 斯拉夫 | 世界樹／Rod | 世界樹支撐三界，根通冥界、冠達天國，與毛利宇宙之軸的三層宇宙觀一致 |
-| 巴爾提克 | 世界樹 | 連接天地與冥界的宇宙樹，薩滿沿此上下，與毛利 tohunga 透過聖樹通神相似 |
-| 北美原住民 | 世界樹／龜島 | 世界樹支撐宇宙，龜島為大地中心，與毛利世界樹作為中樞的概念對照 |
-| 澳洲原住民 | 宇宙之樹／夢世紀 | 夢世紀先祖行走路徑與宇宙之樹皆連接聖地與祖先，與毛利世界樹聯繫天地人 |
+| 文化 | 世界之樹／宇宙之軸人物或概念 | 與馬普切世界之樹的對照說明 |
+|------|-----------------------------|--------------------------|
+| 北歐 | Yggdrasil 世界之樹 | 根連三泉、枝撐九界，如馬普切宇宙之軸貫穿天地三界，皆為宇宙結構的中樞。 |
+| 印度 | 須彌山與宇宙之軸／恆河 | 須彌山為諸天中心，恆河為神聖垂直通道，與馬普切聖樹連接天界的功能相符。 |
+| 中國 | 昆侖山與建木神樹 | 昆侖為眾神之山、仙界入口；建木連接天地，與馬普切世界之樹作為中樞通道相通。 |
+| 埃及 | 生命之樹（伊希德樹／Persea） | 生命之樹產出賜食果實，提供永生，與馬普切佩維恩果實化為主食、滋養族群相似。 |
+| 美索不達米亞 | 聖樹與棗椰樹 | 神殿中的聖樹象徵秩序與豐饒，國王與神靈藉之交通，類似馬普切 Machi 藉聖樹與 Ngenechén 對話。 |
+| 日本 | 神樹（神社御神木、榊） | 御神木是神靈降臨的依代，與馬普切 Rehue 祭壇以聖樹枝條延請 Ngenechén 相近。 |
+| 斯拉夫 | 世界之樹（橡樹） | 橡樹連接天界與地底，雷神佩連居其中，如馬普切聖樹為薩滿跨界的垂直通道。 |
+| 巴爾提克 | 世界之軸（橡樹／世界山） | 巴爾提克以橡樹或世界山為宇宙軸心，薩滿攀登至天界，與馬普切宇宙之軸功能同源。 |
+| 北美原住民 | 世界之樹／生命之樹 | 多族以雪松或世界樹連接天地，樹根與枝分別通往冥界與天界，如馬普切三層宇宙觀。 |
+| 澳洲原住民 | 宇宙之樹與夢時代聖樹 | 在創世歌線中，聖樹與高山標示宇宙中心，靈魂沿樹昇天，與馬普切世界之樹靈界通道對應。 |
 
 ## 三段深層分析
 
-世界之樹在全球神話中普遍承載「宇宙軸」(axis mundi) 的意義，其根延伸至冥界，幹貫穿人間，枝冠觸及天界，構成三界垂直連結的核心。毛利神話中，Tāne 分開天地後形成的空間即以此垂直軸線為骨架，聖樹成為神聖空間的具體化，讓有限的人間與無限的宇宙建立可通行的聯繫。
+第一段：世界之樹作為宇宙軸與神聖空間的象徵。世界之樹以根、幹、枝三段模擬宇宙垂直結構，將冥界、人間與天界銜接為單一整體。它不只是植物，更是聖空間的標記——凡樹立之處即為宇宙中心，人類得以在此與神聖相遇。馬普切的 Rehue 與北歐 Yggdrasil 皆體現此點：聖樹界定了有別於日常世俗空間的神聖場域，成為信徒定向與祭祀的基準點。
 
-聖樹不僅是宇宙象徵，也是部落社會的實際核心。毛利 Rehue 祭壇以聖樹枝條構築，社群圍繞其下進行 Ngillatún 祭典，樹成為祭司與族人共同的契約見證。在多種文化中，聖樹標記部落邊界、記錄盟約與傳承祖先智慧，以有形之樹維繫無形的社會凝聚力。
+第二段：聖樹作為部落契約與社會凝聚的核心。聖樹的果實、枝葉與汁液供應族群生計，樹因此成為群體存續的物質與精神依據。馬普切人以肉桂樹果實為主食，並以聖樹枝條構築 Ngillatún 祭壇，全社群圍坐於樹陰下進行儀式，重申與 Ngenechén 的契約。聖樹在此超越個人信仰，成為凝聚族群認同、分配資源與維繫社會秩序的象徵中心。
 
-宇宙之軸同時具有劃分與連接的雙重功能：它劃分天界、人間與冥界的疆界，又為神靈、祖先與遷徙族群提供通行路線。毛利祖先跨太平洋航行時，以星辰與聖樹圖像定位，宇宙之軸既是宇宙的中心點，也是連接故鄉與新天地的遷徙通道，象徵文明擴張與文化傳承。
+第三段：宇宙之軸作為文明邊界與遷徙通道的雙重意義。宇宙之軸不只向上通往天界，也向下通往冥界，是靈魂與薩滿出入兩界的通道；同時，它標示文明的疆界與聖域範圍，內為秩序，外為混沌。馬普切人隨遷徙攜帶聖樹枝條重建 Rehue，意味著宇宙之軸亦是文明遷移與再定居的載體，讓群體在新土地上重新錨定宇宙中心。
 
 ## 相關主題（站內連結）
 
 - [聖樹跨文化比較：從馬普切佩維恩到世界樹](sacred-trees-comparative.md)
-- [馬普切宇宙地理比較研究](mapuche-cosmic-geography-comparative.md)
-- [世界山與移山母題跨文化比較](../../chinese/comparisons/世界山與移山母題跨文化比較.md)
-- [北歐世界樹 Yggdrasil 跨文化比較](../../norse/comparisons/世界樹Yggdrasil.md)
-- [中國崑崙山神話跨文化比較](../../chinese/comparisons/崑崙山.md)
-- [印度須彌山與宇宙軸心比較](../../hindu/comparisons/須彌山Meru.md)
-- [埃及原始丘與生命之樹比較](../../egyptian/comparisons/原始丘出原水.md)
+- [馬普切宇宙地理比較](mapuche-cosmic-geography-comparative.md)
+- [馬普切創世與洪水神話](human-creation-myths-comparison.md)
+- [馬普切二元論跨文化比較](馬普切二元論跨文化比較.md)
+- [北歐宇宙觀與世界樹](cultures/norse/index.md)
+- [印度須彌山與宇宙之軸](cultures/hindu/index.md)
+- [中國崑崙山與建木世界樹](cultures/chinese/index.md)
+- [日本神社與御神木](cultures/japanese/index.md)
 
 ## 出現在
 
-本頁位於馬普切文化索引的 comparisons 子目錄中，作為該文化下第 23 篇跨文化比較頁面，可經 cultures/mapuche/comparisons/README.md 索引檢索。
+本頁收錄於 cultures/mapuche/comparisons/ 子目錄，作為馬普切神話跨文化比較系列的一頁，與既有 22 篇比較並列，成為該目錄第 23 篇比較頁面。
 
 ## 參考文獻
 
-- Eliade, M. (1987). *The Encyclopedia of Religion*. Macmillan Publishing, New York.
-- Krupp, E. C. (1983). *Beyond the Blue Horizon*. Macmillan, New York.
-- Aveni, A. F. (2002). *Empires of Time*. Basic Books, New York.
-- Scott, W. H. (1994). *Barangay: Sixteenth Century Philippine Culture and Society*. Ateneo de Manila University Press.
-- Zaide, G. F. (1999). *Philippine History and Culture*. National Book Store, Manila.
-- Diosdado, M. (1995). *Philippine Mythology*. University of the Philippines Press.
-- Kramer, S. N. (1970). *The Sumerians: Their History, Culture, and Character*. University of Chicago Press.
-- Best, E. (1922). *The Māori: Their History and Culture*. Dominion Museum, Wellington.
-- Orbell, M. (1995). *The Concise Encyclopedia of Māori Myth and Legend*. Canterbury University Press.
+- Eliade, M. (1987). *The Encyclopedia of Religion*. New York: Macmillan.（世界之樹與宇宙軸母題）
+- Krupp, E. C. (1983). *Beyond the Blue Horizon*. New York: Harper & Row.（宇宙空間與神聖地景）
+- Aveni, A. (2002). *Empires of Time*. New York: Basic Books.（曆法與宇宙觀）
+- Scott, W. H. (1994). *Barangay: Sixteenth Century Philippine Culture and Society*. Quezon City: Ateneo de Manila University Press.（聖樹與社群契約）
+- Zaide, Z. M. (1999). *Philippine History and Culture*. Manila: All-Nations Publishing.（菲律賓聖樹信仰）
+- Diosdado, M. (1995). *Philippine Mythology*. Manila: National Book Store.（原住民宇宙樹母題）
+- Kramer, S. N. (1970). *The Sumerians: Their History, Culture, and Character*. Chicago: University of Chicago Press.（美索不達米亞聖樹）
+- Grebe, M. E. (1972). "Cosmovisión Mapuche." *Cuadernos de la Realidad Nacional*, 14, 46-73.（馬普切宇宙觀）
+- Koessler-Ilg, B. (1962). *Cuenta el Pueblo Mapuche*. Santiago: Editorial del Pacífico.（馬普切聖樹傳統）
