@@ -1,5 +1,5 @@
 {
-  "new_index": 704,
+  "new_index": 707,
   "theme_index": 41,
   "enrich_log": [
     "aboriginal",
@@ -751,7 +751,10 @@
     "rudra-shiva-destroyer-healer-comparative.md",
     "analyses/rain-comparative.md",
     "analyses/lightning-comparative.md",
-    "sacred-animal-foundation-comparative.md"
+    "sacred-animal-foundation-comparative.md",
+    "analyses/landslide-comparative.md",
+    "analyses/sinkhole-comparative.md",
+    "guanyin-kannon-avalkitesvara-comparative.md"
   ],
-  "runs": 343
+  "runs": 344
 }
