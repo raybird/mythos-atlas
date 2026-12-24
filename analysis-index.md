@@ -714,3 +714,4 @@
 | 701 | analyses/lightning-comparative.md | 閃電與電光：跨文化電閃與雷電母題比較 |
 | 700 | sacred-animal-foundation-comparative.md | 聖獸啟基：白馬大王與動物顯現指定城基的跨文化母題分析 |
 | 702 | analyses/landslide-comparative.md | 山崩與崩塌：跨文化山體崩塌與地質母題比較 |
+| 703 | analyses/sinkhole-comparative.md | 塌陷與地陷：跨文化地面塌陷與地窟母題比較 |
