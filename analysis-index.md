@@ -717,3 +717,4 @@
 | 703 | analyses/sinkhole-comparative.md | 塌陷與地陷：跨文化地面塌陷與地窟母題比較 |
 | 704 | guanyin-kannon-avalkitesvara-comparative.md | 觀音／千手觀音：東亞慈悲菩薩的跨文化傳播與地域變體 |
 | 705 | analyses/geyser-comparative.md | 間歇泉與地熱噴泉：跨文化地熱與涌泉母題比較 |
+| 706 | analyses/dust-storm-comparative.md | 沙塵暴與塵暴：跨文化大氣塵暴母題比較 |
