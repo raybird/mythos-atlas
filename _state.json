@@ -1,5 +1,5 @@
 {
-  "new_index": 707,
+  "new_index": 710,
   "theme_index": 41,
   "enrich_log": [
     "aboriginal",
@@ -754,7 +754,10 @@
     "sacred-animal-foundation-comparative.md",
     "analyses/landslide-comparative.md",
     "analyses/sinkhole-comparative.md",
-    "guanyin-kannon-avalkitesvara-comparative.md"
+    "guanyin-kannon-avalkitesvara-comparative.md",
+    "analyses/dust-storm-comparative.md",
+    "analyses/geyser-comparative.md",
+    "primordial-giant-cosmic-sacrifice-comparative.md"
   ],
-  "runs": 344
+  "runs": 345
 }
