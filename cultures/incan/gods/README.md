@@ -6,6 +6,7 @@
 | [Catequil](Catequil.md) | Catequil |
 | [Cavillaca](Cavillaca.md) | Cavillaca |
 | [Chasca](Chasca.md) | Chasca |
+| [Coniraya](Coniraya.md) | Coniraya |
 | [Huari](Huari.md) | Huari |
 | [Illapa](Illapa.md) | Illapa |
 | [Inti](Inti.md) | Inti |
