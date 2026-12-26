@@ -1,5 +1,5 @@
 {
-  "new_index": 710,
+  "new_index": 712,
   "theme_index": 41,
   "enrich_log": [
     "aboriginal",
@@ -755,9 +755,11 @@
     "analyses/landslide-comparative.md",
     "analyses/sinkhole-comparative.md",
     "guanyin-kannon-avalkitesvara-comparative.md",
-    "analyses/dust-storm-comparative.md",
     "analyses/geyser-comparative.md",
-    "primordial-giant-cosmic-sacrifice-comparative.md"
+    "analyses/dust-storm-comparative.md",
+    "primordial-giant-cosmic-sacrifice-comparative.md",
+    "analyses/spirit-medium-comparative.md",
+    "founding-king-head-token-comparative.md"
   ],
-  "runs": 345
+  "runs": 346
 }

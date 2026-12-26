@@ -721,3 +721,4 @@
 | 707 | primordial-giant-cosmic-sacrifice-comparative.md | 原始巨人型創世：宇宙獻祭與原始存在肢解——跨文化母題分析 |
 | 708 | analyses/spirit-medium-comparative.md | 降童與靈媒：跨文化附身與降神母題比較 |
 | 723 | founding-king-head-token-comparative.md | 開國者帶回首級：斬首首級作為王權憑證的跨文化母題分析 |
+| 724 | analyses/urban-legend-comparative.md | 都市傳說與當代傳說：跨文化都市傳說母題比較 |
