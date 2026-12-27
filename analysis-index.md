@@ -724,3 +724,4 @@
 | 724 | founding-king-head-token-comparative.md | 開國者帶回首級：斬首首級作為王權憑證的跨文化母題分析 |
 | 725 | analyses/urban-legend-comparative.md | 都市傳說與當代傳說：跨文化都市傳說母題比較 |
 | 726 | analyses/tsunami-comparative.md | 海嘯與大浪母題：跨文化海底巨浪神話比較 |
+| 727 | analyses/sunrise-sunset-comparative.md | 日出與日落母題：跨文化晨昏之光神話比較 |
