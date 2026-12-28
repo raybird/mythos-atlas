@@ -57,6 +57,7 @@
 | [chista](chista.md) | chista |
 | [dahaka](dahaka.md) | dahaka |
 | [fravashi](fravashi.md) | fravashi |
+| [Gavaevodata](gavaevodata-primordial-bull.md) | 原始牡牛（Gavaevodata）— 波斯創世第一生命與一切獸穀之源 |
 | [gopat-shah](gopat-shah.md) | gopat-shah |
 | [jamshid](jamshid.md) | jamshid |
 | [manthra-spenta](manthra-spenta.md) | 聖言曼怛羅（Manthra Spenta）— 神聖言語、誦念與啟示之力 |
