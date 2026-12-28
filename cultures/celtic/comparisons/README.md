@@ -20,6 +20,7 @@
 | [大洪水(神族戰爭淹沒)](大洪水(神族戰爭淹沒).md) | 大洪水(神族戰爭淹沒) |
 | [德魯伊跨文化比較](德魯伊跨文化比較.md) | 德魯伊跨文化比較 |
 | [魔法大鍋跨文化比較](魔法大鍋跨文化比較.md) | 魔法大鍋跨文化比較 |
+| [Cernunnos 角身神跨文化比較](cernunnos-horned-god-cross-cultural.md) | Cernunnos 角身神跨文化比較 |
 
 | [死亡之神的位格：唐恩與全球冥府之主跨文化比較](death-lords-donn-cross-cultural.md) | death-lords-donn-cross-cultural |
 | [三相女神跨文化比較：Brígit–Boann–Morrígan 與全球 Triformis](triple-goddess-triformis-cross-cultural.md) | triple-goddess-triformis-cross-cultural |
