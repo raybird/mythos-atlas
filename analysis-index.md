@@ -725,3 +725,4 @@
 | 725 | analyses/urban-legend-comparative.md | 都市傳說與當代傳說：跨文化都市傳說母題比較 |
 | 726 | analyses/tsunami-comparative.md | 海嘯與大浪母題：跨文化海底巨浪神話比較 |
 | 727 | analyses/sunrise-sunset-comparative.md | 日出與日落母題：跨文化晨昏之光神話比較 |
+| 728 | analyses/lighthouse-beacon-comparative.md | 燈塔與海燈母題：跨文化航海之光神話比較 |
