@@ -728,3 +728,4 @@
 | 728 | analyses/sunrise-sunset-comparative.md | 日出與日落母題：跨文化晨昏之光神話比較 |
 | 729 | analyses/lighthouse-beacon-comparative.md | 燈塔與海燈母題：跨文化航海之光神話比較 |
 | 730 | analyses/glacier-comparative.md | 冰川母題：跨文化冰封之河神話比較 |
+| 731 | analyses/city-wall-comparative.md | 城牆與圍牆母題：跨文化邊界與保護之牆神話比較 |
