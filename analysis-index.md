@@ -731,3 +731,4 @@
 | 730 | analyses/glacier-comparative.md | 冰川母題：跨文化冰封之河神話比較 |
 | 731 | analyses/city-wall-comparative.md | 城牆與圍牆母題：跨文化邊界與保護之牆神話比較 |
 | 732 | analyses/ink-comparative.md | 墨水母題：跨文化書寫之墨神話比較 |
+| 734 | analyses/writing-brush-comparative.md | 毛筆與書寫之筆：跨文化書寫工具神話比較 |
