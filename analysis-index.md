@@ -732,3 +732,4 @@
 | 731 | analyses/city-wall-comparative.md | 城牆與圍牆母題：跨文化邊界與保護之牆神話比較 |
 | 732 | analyses/ink-comparative.md | 墨水母題：跨文化書寫之墨神話比較 |
 | 734 | analyses/writing-brush-comparative.md | 毛筆與書寫之筆：跨文化書寫工具神話比較 |
+| 735 | analyses/divine-image-captivity-theological-migration-comparative.md | 神像擄掠與神意遷移：神聖臨在的移動、流亡與歸還跨文化比較研究 |
