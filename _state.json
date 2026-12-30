@@ -1,5 +1,5 @@
 {
-  "new_index": 720,
+  "new_index": 723,
   "theme_index": 41,
   "enrich_log": [
     "chinese",
@@ -191,6 +191,7 @@
     "divine-chariots-solar-vehicles-comparative.md",
     "divine-child-comparative.md",
     "divine-council-celestial-court-comparative.md",
+    "divine-image-captivity-theological-migration-comparative.md",
     "divine-incarnation-avatara-comparative.md",
     "divine-incest-sibling-marriage-comparative.md",
     "divine-language-sacred-speech-comparative.md",
@@ -336,6 +337,7 @@
     "incorrupt-corpse-undying-body-comparative.md",
     "indo-european-myth-connections.md",
     "initiation-rites-of-passage.md",
+    "ink-comparative.md",
     "insects-myths-comparative.md",
     "insomnia-sleepless-vigil-night-watch-comparative.md",
     "intestines-entrails-bowels-comparative.md",
@@ -764,10 +766,11 @@
     "wounded-healer-comparative.md",
     "wounded-sovereign-fisher-king-comparative.md",
     "wrinkles-time-inscription-comparative.md",
+    "writing-brush-comparative.md",
     "yawn-gap-contagion-comparative.md",
     "youngest-child-hero-comparative.md",
     "zodiac-astrology-myths-comparative.md",
     "聖林跨文化神聖樹林崇拜比較分析.md"
   ],
-  "runs": 349
+  "runs": 350
 }
