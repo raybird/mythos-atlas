@@ -1,57 +1,58 @@
-# Ixazaluoh（虛空女神）
+# 伊莎·阿薩爾·沃 (Ix Azal Uoh)
 
-- **文化：** 瑪雅神話 (Mayan Mythology)
-- **職掌：** 原始虛空、創世前的混沌、原初之水、陰性創造原則
+- **文化：** 馬雅神話 (Maya Mythology)／殖民時期記錄的尤卡坦馬雅信仰
+- **職掌：** 棉布織造的發明者與女神
+- **別名：** Ix azal voh（科戈柳多原拼法）、Ixazaluoh、Ixazalvoh
 
 ## 概述
 
-Ixazaluoh（亦作 Ix Azal Uoh）為瑪雅宇宙論中最原初的陰性力量，代表創造發生之前的虛空狀態。她與男性創造神 Itzamna（或 Hunab Ku）構成了宇宙的原初二元對立——在時間開始之前，只有 Ixazaluoh 的虛空之海與 Itzamna 的創造意志存在。她的名字在猶加敦瑪雅語中的詞根可能與「水」、「露珠」或「虛無」相關。與希臘神話中的 Chaos 不同——Ixazaluoh 並非混亂的化身，而是「尚未分化的潛能之海」，是等待被賦予形式的原始物質。她的存在常見於殖民時期瑪雅文獻（如 Landa 的記錄以及 Brasseur de Bourbourg 的重新建構），但因古典時期銘文中相關片段有限，其細節主要經由殖民時期書面化傳統與民族誌重建而流傳。
+伊莎·阿薩爾·沃是尤卡坦馬雅的織布女神。我們對她的認識幾乎全部來自一句話：方濟會士迭戈·洛佩斯·德·科戈柳多（Diego López de Cogolludo）在十七世紀寫成、一六八八年出版的《尤卡坦史》（*Historia de Yucatán*）第四卷第八章說，馬雅人相信有一位比其他神更大的神，也稱為**金恰豪**（Kinchahau，即太陽神基尼奇·阿豪 Kinich Ahau）；他結了婚，妻子發明了織造棉布的方法，因此人們把她當作女神崇拜，稱她為 *Ix azal voh*。
 
-## 神話事蹟
+除此之外，現存文獻沒有留下她的神話情節、神廟或祭典。這一頁說明能夠確定的部分，並交代常見說法從何而來。
 
-### 創世前的虛空
+## 科戈柳多筆下的女神群
 
-在瑪雅創世敘事中，Ixazaluoh 代表第一階段的宇宙狀態——《波波爾·烏》（Popol Vuh）的開篇「尚未有天地，尚未有海洋，尚未有人類」描述的正是 Ixazaluoh 的領域。她不是被創造的存在——她是創造發生的「場所」本身。Itzamna 在此虛空之上以言語和思想召喚出世界與人類，但 Ixazaluoh 仍然是宇宙持續存在的基礎——世界漂浮於她之上。
+科戈柳多的同一章是一份馬雅「發明者與守護神」的清單，把技藝分派給不同的神。與她並列的有：
 
-### 二元合一
+- **伊察姆納（Itzamná）：** 主神之子，文字的發明者。
+- **伊什切貝利亞什（Ixchebelyax）：** 發明繪畫，以及在布上織出圖樣的方法。
+- **伊希切爾（Ixchel）：** 醫藥女神。
+- **伊什坎萊奧什（Ix Kanleox）：** 眾神之母。
 
-Ixazaluoh 與 Itzamna 的關係並非鬥爭或征服（如 Marduk 擊敗 Tiamat），而是一種創造性的互補。Itzamna 代表形式、秩序、陽性、天界；Ixazaluoh 代表物質、潛能、陰性、水域。二者的結合（而非對抗）使宇宙從可能性轉變為現實。瑪雅宇宙觀中的「天空——虛空——大地」三層結構中，Ixazaluoh 佔據中間的過渡層——從虛無到具現的橋樑。
+這份清單把紡織拆成兩件事：織出棉布屬於伊莎·阿薩爾·沃，織進圖案屬於伊什切貝利亞什。棉布在尤卡坦不只是衣料，也是貢賦與交易的物資，由女性在家中以腰織機織成，因此會有專門的神話來源並不奇怪。
 
-### 與月亮的關聯
+更早的蘭達（Diego de Landa）《尤卡坦風物志》也列出一組女神偶像的名字，包括 Aixchel、Ixchebeliax、Ixbunié 與 Ixbunieta，並說穆赫雷斯島（Isla Mujeres）因這些女神像得名；名單裡沒有伊莎·阿薩爾·沃。
 
-部分學者將 Ixazaluoh 視為 Ix Chel 的前身或原型——Ix Chel 作為月神與彩虹女神的許多特質（水域連結、生育、編織命運）可以追溯至 Ixazaluoh 的原初虛空角色。在此解釋中，Ixazaluoh 的「虛空之水」在創世後分化為各類水域神祇：Ix Chel 掌管月亮與潮汐、Chac Chel 掌管暴雨與彩虹——原始一元的陰性本質在創世後分散為多個特定功能的女神。
+## 名字與蜘蛛
+
+*Ix* 是女性前綴，其餘部分有不同讀法。湯普森（J. Eric S. Thompson）主張原文有誤，應改為 Ix Zacal Nok，意思和織布有關。陶布（Karl Taube）認為這項改動沒有充分理由：*uoh* 似乎是一種大型蜘蛛（狼蛛）的名稱，尤卡坦馬雅語的 *chiuoh*、*cohuoh* 都是這類蜘蛛；殖民時期咒語集《巴卡布儀式》（*Ritual of the Bacabs*）裡也有「誰是他的母親？天上的 woh」這樣的句子。
+
+若這個讀法成立，織布女神的名字就帶著一隻蜘蛛。陶布把它放進更大的脈絡：抄本中的老年女神（學界編號 O 女神）常以紡錘或棉線為頭飾，紡織、接生與醫藥往往集中在同一群年長女神身上，而蜘蛛是會自己結網的織者。
+
+## 需要更正的說法
+
+- **「胡納布·庫之妻」：** 科戈柳多說她的丈夫是稱為金恰豪的大神。同一作者在另一章才談到無形無像的唯一神胡納布·庫（見 [胡納布·庫](Hunab-Ku.md)），並沒有替後者配上妻子。
+- **「水之女神」：** 二手神名錄常有此說，但科戈柳多的原文只提到織布。
+- **「原初虛空中的女性創造原理」：** 本站舊頁曾寫她以呼吸與黑暗孕育宇宙。原始資料中沒有這樣的敘述，已刪除。
 
 ## 跨文化對應
 
-| 文化 | 對應存在 | 共享特徵 |
-|------|---------|---------|
-| 希臘 | 卡俄斯（Chaos） | 創世前的原始虛空狀態，但 Chaos 為「裂隙」或「混亂」，Ixazaluoh 更接近「潛能之水」 |
-| 美索不達米亞 | 提亞瑪特（Tiamat） | 原初鹹水女神，被 Marduk 擊敗後分裂為天地——與 Ixazaluoh 的差異在於需要被征服 |
-| 埃及 | 努恩（Nun） | 原初之水，無形式、無生命的潛在海洋，與 Ixazaluoh 最接近的對應 |
-| 中國 | 混沌（Hùndùn） | 無面無孔的原初存在，被鑿七竅而死——同樣是「未被分化」的狀態 |
-| 北歐 | 金恩加鴻溝（Ginnungagap） | 冰火之間的原始虛空，萬物從中誕生 |
-| 印度 | 原水（Āpaḥ） | 梨俱吠陀中創世前的原始水域，慾望（Kāma）在其中萌生 |
-| 波利尼西亞 | 波（Po） | 黑暗虛空，萬物潛藏其中 |
+- **雅典娜與阿剌克涅（Athena／Arachne，希臘羅馬）：** 奧維德《變形記》第六卷裡，織布高手阿剌克涅被變為蜘蛛，也把織工與蜘蛛連在一起。若 *uoh* 確指狼蛛，兩者便有相同的聯想，但馬雅方面沒有對應的競賽故事。
+- **蜘蛛祖母（Spider Grandmother，北美西南部）：** 納瓦霍與普韋布洛傳統中，蜘蛛女性傳授紡織，與「女神發明織布」的主題最接近。
 
 ## 相關神祇
 
-- **Itzamna／Hunab Ku：** 創造之神，Ixazaluoh 的對應伴侶
-- **Ix Chel：** 月神與彩虹女神，被認為繼承了 Ixazaluoh 的水域與陰性面向
-- **Chac Chel：** 老年彩虹與洪水女神，Ixazaluoh 的毀滅性延伸
-- **Tepeu 與 Gucumatz：** 創世者，在 Ixazaluoh 的虛空之上構思世界
+- **[基尼奇·阿豪](Kinich-Ahau.md)：** 科戈柳多所說的丈夫
+- **[伊察姆納](Itzamna.md)：** 同章所記的文字發明者
+- **[伊什切貝利亞什](Ix-Chebel-Yax.md)：** 繪畫與織紋的發明者
+- **[伊希切爾](Ix-Chel.md)：** 醫藥、接生與紡織相關的女神
 
 ## 出現在
 
-- Brasseur de Bourbourg 的瑪雅文獻重建
-- Landa 的 *Relación de las cosas de Yucatán*（間接記載）
-- 部分殖民時期瑪雅典籍（Chilam Balam）
-- 現代瑪雅宇宙論重建（Thompson, Taube 等學者）
+- 科戈柳多《尤卡坦史》第四卷第八章
 
-## 參考來源
+## 參考文獻
 
-- Brasseur de Bourbourg, Charles Étienne. *Histoire des nations civilisées du Mexique et de l'Amérique-Centrale*. 1857-1859.
-- Landa, Diego de. *Relación de las cosas de Yucatán*. 1566.（殖民時期瑪雅信仰記錄）
-- Taube, Karl. *The Major Gods of Ancient Yucatán*. Dumbarton Oaks, 1992.
-- Thompson, J. Eric S. *Maya History and Religion*. University of Oklahoma Press, 1970.
-- Freidel, David; Schele, Linda; Parker, Joy. *Maya Cosmos: Three Thousand Years on the Shaman's Path*. William Morrow, 1993.
-- Recinos, Adrián. *Popol Vuh: The Sacred Book of the Ancient Quiché Maya*. University of Oklahoma Press, 1950.
+- López de Cogolludo, Diego. *Historia de Yucatán*, lib. IV, cap. VIII. 3rd ed., vol. 1. Mérida, 1867.
+- Landa, Diego de. *Relation des choses de Yucatan* [Relación de las cosas de Yucatán]. Edited and translated by Brasseur de Bourbourg. Paris: Arthus Bertrand, 1864.
+- Taube, Karl A. *The Major Gods of Ancient Yucatan*. Studies in Pre-Columbian Art and Archaeology 32. Dumbarton Oaks, 1992.

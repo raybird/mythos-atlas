@@ -33,7 +33,6 @@
 | [ogun-palm-wine](ogun-palm-wine.md) | ogun-palm-wine |
 | [ogun-seven-year-road](ogun-seven-year-road.md) | ogun-seven-year-road |
 | [ogun-shango-conflict](ogun-shango-conflict.md) | ogun-shango-conflict |
-| [olokun-anger-flood](olokun-anger-flood.md) | olokun-anger-flood |
 | [olokun-flood](olokun-flood.md) | olokun-flood |
 | [oranmiyan-bribed-oracle-opa](oranmiyan-bribed-oracle-opa.md) | oranmiyan-bribed-oracle-opa |
 | [oranmiyan-departure](oranmiyan-departure.md) | oranmiyan-departure |
@@ -41,7 +40,6 @@
 | [orisha-oko-farming](orisha-oko-farming.md) | orisha-oko-farming |
 | [orunmila-exile](orunmila-exile.md) | orunmila-exile |
 | [orunmila-ifa-origin](orunmila-ifa-origin.md) | orunmila-ifa-origin |
-| [orunmila-ifá](orunmila-ifá.md) | orunmila-ifá |
 | [osahun-saves-world](osahun-saves-world.md) | osahun-saves-world |
 | [oshossi-hunting](oshossi-hunting.md) | oshossi-hunting |
 | [oshun-brings-orishas-to-earth](oshun-brings-orishas-to-earth.md) | oshun-brings-orishas-to-earth |

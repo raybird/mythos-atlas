@@ -1,3 +1,6 @@
 *.log
 __pycache__/
 *.pyc
+
+# 排程健康檢查留下的備份
+_state.json.bak*

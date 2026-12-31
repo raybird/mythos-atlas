@@ -1,63 +1,91 @@
-# 莫伊圖拉第二戰 (Cath Maige Tuired II)
+# 莫伊圖拉之戰 (Cath Maige Tuired)
 
-- **文化：** 凱爾特神話 (Celtic Mythology)
-- **相關事件：** Tuatha Dé Danann 對 Fomoire 的最終決戰
-- **關鍵人物：** Lugh、Dagda、Nuada、Balor、Bres
-- **意義：** 權力回歸、正義戰勝暴政、神聖王權的重建
+- **文化：** 凱爾特神話 (Celtic Mythology) — 愛爾蘭神話循環 (Mythological Cycle)
+- **核心文獻：** 《莫伊圖拉第二戰》(*Cath Maige Tuired*)，孤本，見大英圖書館 Harley MS 5280
+- **關鍵人物：** 努阿達 (Núadu)、布雷斯 (Bres)、盧格 (Lug)、達格達 (Dagda)、摩莉甘 (Morrígan)、巴洛爾 (Balor)
+- **意義：** 不稱職的國王被推翻，各種技藝的持有者合力守住愛爾蘭
 
 ## 故事背景
 
-第一次莫伊圖拉之戰（*Cath Maige Tuired*）後，Bres（半人半 Fomoire）被推翻，Nuada 恢復王位。然而 Bres 並未放棄野心——他加入 Fomoire 陣營，鼓動其父 Balor（邪眼巨人）率大軍入侵愛爾蘭。Balor 的軍隊由 Fomoire 的戰士與背叛的 Tuatha Dé Danann（以 Bres 為首）組成，聲稱要奪回被逐出的王位。
+愛爾蘭傳說中有兩場「莫伊圖拉之戰」。Mag Tuired 一般解作「柱之平原」，兩處戰場都在康諾特 (Connacht)：第一戰在今梅奧郡的康村 (Cong) 一帶，由達努神族 (Tuatha Dé Danann) 對抗先來的菲爾博格人 (Fir Bolg)；第二戰在今斯萊戈郡的阿羅湖 (Lough Arrow) 附近，由達努神族對抗弗摩爾人 (Fomoire)。第一戰另有一篇近代早期愛爾蘭語的故事《康村的莫伊圖拉之戰》(*Cath Muige Tuired Cunga*)；一般談「莫伊圖拉之戰」，指的多半是第二戰。
+
+第二戰的故事只存於一份十六世紀抄本，學者通常認為它是十二世紀左右以九世紀材料編成的。弗摩爾人在文中從北方的洛赫蘭 (Lochlainn) 與赫布里底群島率船隊來犯，格雷 (Elizabeth A. Gray) 指出這樣的寫法帶有愛爾蘭人遭受維京侵擾的經驗；她同時強調，敵人其實也是親戚——布雷斯、盧格都是兩族通婚所生。因此這場戰爭雖常被概括成「秩序對混沌」，故事本身更關心的是親族義務、待客之道與王者的資格。
 
 ## 情節
 
-### 戰前準備
+### 四座城與四件寶物
 
-Lugh（光之神、技藝之神）在第一次戰後成為 Tuatha Dé Danann 的實際領袖。他召集所有戰士與德魯伊，為決戰做準備。戰前 Lugh 試圖爭取 Bres 的支持，承諾若 Bres 反水，將讓他重獲 Tuatha Dé Danann 的地位——但 Bres 拒絕了。
+故事開場時，達努神族在世界北方的島嶼上學習祕術。他們從四座城帶來四件寶物：法利亞斯 (Falias) 的法爾之石 (Lia Fáil)，會在愛爾蘭每一位合法國王腳下呼喊；戈里亞斯 (Gorias) 的長矛屬於盧格；芬迪亞斯 (Findias) 的劍屬於努阿達；穆里亞斯 (Murias) 的大鍋屬於達格達，沒有人會餓著離開它。
 
-Dagda 與 Morrígan（戰爭女神）在戰前夜結合，作為土地—王權神聖婚姻的儀式，確保土地對戰爭的支持。Morrígan 宣告了著名的「戰前預言」（*Cath Maige Tuired 的預言*），預言 Fomoire 的敗亡。
+### 第一戰：努阿達失去手臂
 
-### 戰鬥開始
+達努神族登陸後立刻燒掉自己的船，斷絕退路，煙霧瀰漫，後人因此說他們乘雲霧而來。依第一戰的故事，雙方談判破裂後激戰四日。菲爾博格的勇士斯倫 (Sreng) 斬下國王努阿達的手，菲爾博格王奧赫 (Eochaid mac Eirc) 則戰死。最後達努神族讓菲爾博格人保有康諾特，雙方議和。
 
-兩軍在 Mag Tuired（莫伊圖拉平原，今愛爾蘭西北部）對峙。戰鬥以 Tuatha Dé Danann 的精銳英雄逐一對決 Fomoire 首領的方式展開：
+身體有缺損的人不能為王，努阿達只好退位。醫者迪安・凱赫特 (Dían Cécht) 在銅匠克雷德涅 (Crédne) 協助下，為他裝上一隻活動自如的銀手，他因此得名「銀手努阿達」。後來迪安・凱赫特之子米亞赫 (Míach) 念咒「關節接關節，筋接筋」，用九天九夜讓原來的手長好；父親嫉妒他的醫術，四次揮劍將他殺死。米亞赫的墳上長出三百六十五種藥草，妹妹艾爾梅德 (Airmed) 依藥性分類，迪安・凱赫特又把它們打亂，從此無人完全知曉草藥的效用。
 
-- **Cian vs. Balor：** Lugh 的父親 Cian 在戰鬥中遭遇 Balor。Cian 以長矛刺穿 Balor 的邪眼——根據預言，Balor 的眼睛只能被自己的孫子射穿。Cian 此舉雖違背預言，但展示了凡人也能挑戰命運。
-- **Nuada 的犧牲：** Nuada（Tuatha Dé Danann 的前國王）在戰鬥中被 Balor 的邪眼殺死，其目光灼傷了他的身體。
-- **Lugh vs. Balor：** Lugh 與 Balor 的最終對決是整個故事的高潮。Lugh 以投石器將一顆魔法石彈射入 Balor 的邪眼——石彈穿透眼眶，從後腦飛出，擊中 Balor 自己的 Fomoire 戰士。Balor 的死亡象徵了 Fomoire 力量的崩潰。
+### 布雷斯的統治
 
-### Bres 的結局
+眾人改立布雷斯為王。他的母親埃麗烏 (Ériu) 是達努神族，父親埃拉塔 (Elatha) 是弗摩爾王；立他為王，本來是想鞏固兩族的同盟。布雷斯卻是失職的國王：弗摩爾諸王向愛爾蘭徵收貢賦，戰士奧格瑪 (Ogma) 被派去扛柴，達格達被派去築堡壘。故事對他的指控很具體——貴族去作客，「刀子沒有沾上油脂，口中沒有麥酒的氣味」，也看不到詩人與樂師表演。
 
-Bres 在戰鬥中被 Lugh 擒獲。Lugh 面臨是否殺死他的抉擇——殺死戰俘在凱爾特法律中可能帶來厄運。Bres 懇求寬恕，並聲稱若被釋放將教導 Tuatha Dé Danann 以農業與豐饒的知識（何時耕種、何時收穫、何時儲存）。Lugh 同意了，但 Bres 教導的知識被認為是不完整的——他故意隱瞞了關鍵資訊，使 Tuatha Dé Danann 的農業永遠不夠完美。這解釋了為何愛爾蘭的豐收總是不穩定。
+詩人科爾普雷 (Coirpre) 來訪，被安置在沒有火、沒有床鋪的黑暗小屋，只得到三塊乾餅。他次日離開時作詩咒道：願這就是布雷斯的境況。文中說這是愛爾蘭的第一首諷刺詩，布雷斯從此只有衰敗。達努神族要求他退位，他請求延後七年，暗中投奔父親。埃拉塔問他為何失去王位，他承認是因為自己的不公與傲慢。父親不贊成他以不義奪回國土，但仍把他送往巴洛爾與因德赫 (Indech) 處集結軍隊。
 
-### 戰後重建
+### 盧格來到塔拉
 
-Nuada 死後，Lugh 正式成為 Tuatha Dé Danann 的國王。他建立了為期四十年的黃金時代——和平、豐饒與藝術繁榮。Lugh 的統治被視為凱爾特理想國王的典範：慷慨、多才多藝、公正、且永遠守護人民。
+努阿達復位後在塔拉 (Tara) 設宴。青年盧格來到門前，守門人說沒有技藝的人不得入內。盧格依序報上木匠、鐵匠、勇士、豎琴手、詩人與史家、術士、醫者等本領，每一項塔拉都已有人；他便反問：有沒有一個人兼具所有技藝？他因此得名「薩米爾達納赫」(Samildánach，諸藝兼備者)。努阿達見識他的本領後，把王座讓給他坐了十三天，由他籌劃戰事。
+
+盧格逐一詢問各人能貢獻什麼：鐵匠戈伊布紐 (Goibniu) 負責鍛造百發百中的矛頭，木匠盧赫塔 (Luchta) 製矛桿與盾，克雷德涅製鉚釘，迪安・凱赫特治療傷者，詩人科爾普雷則要施行諷刺咒 (glám dícenn) 使敵人羞愧喪志。這段點名說明，達努神族是靠各種技藝的合作取勝。
+
+### 達格達的戰前任務
+
+臨近薩溫節 (Samain) 時，達格達在烏新河 (Unshin) 邊遇見洗濯中的摩莉甘，兩人結合。她告訴他弗摩爾人登陸的地點，並答應奪去因德赫「心中的血與勇氣的腎」。
+
+盧格又派達格達去敵營拖延時間。弗摩爾人知道他愛吃粥，就用國王的大鍋煮了八十加侖的牛奶與等量的麥粉和油脂，加入整隻的山羊、綿羊與豬，倒進地洞裡，要他吃完，否則處死。達格達用大到可以躺進兩個人的勺子吃得一乾二淨，還用手指刮乾淨洞底。他挺著大肚子離開，身後拖行的巨棒犁出一道可作省界的深溝。
+
+### 作坊、療傷泉與魯阿丹之死
+
+開戰後，弗摩爾人發現己方的武器鈍了就無法修復，達努神族的武器卻隔天就恢復如新：戈伊布紐三錘打成矛頭，盧赫塔三削製成矛桿，克雷德涅三擊做好鉚釘。重傷者被投入名為斯萊內 (Sláine) 的泉中，在醫者的咒歌聲裡復原。
+
+弗摩爾人派魯阿丹 (Rúadán) 去刺殺戈伊布紐；他是布雷斯與達格達之女布里格 (Bríg) 的兒子。他向母系親族討來一支矛，反手刺中戈伊布紐；鐵匠拔出矛擲回，魯阿丹重傷而死。布里格為兒子哀號，文中說這是愛爾蘭第一次聽見哭喪的聲音。弗摩爾人隨後每人投一塊石頭，把療傷泉填平。
+
+### 盧格與巴洛爾
+
+眾人怕失去盧格，派九位養父看守他，他仍然脫身到陣前。他單腳站立、閉起一眼，繞行軍隊念咒激勵士氣。混戰中，努阿達與馬赫 (Macha) 死在巴洛爾手下。
+
+巴洛爾有一隻只在戰場上睜開的毒眼，要四個人用眼皮上的環把它拉起；看見這隻眼的軍隊會失去抵抗力。它的毒性來自他年少時窺看父親的德魯伊煮製魔藥，被藥煙熏了眼睛。盧格是巴洛爾之女所生，也就是他的外孫。巴洛爾命人抬起眼皮，要「看看那個跟我說話的多嘴傢伙」。眼皮一掀開，盧格的投石便把那隻眼打穿到腦後，使它反過來望向弗摩爾人自己的軍隊。巴洛爾倒下時壓死二十七名部下。摩莉甘吟詩鼓舞將士，弗摩爾人被趕入海中。
+
+### 布雷斯的條件
+
+布雷斯被擒後求饒，先後提出讓愛爾蘭的牛永遠有奶、讓人每一季都能收成。法官馬爾特涅 (Máeltne) 都不接受：布雷斯管不了牛的壽命與生育，而一年之中春耕、夏長、秋收、冬食已經合宜。盧格最後只要求他說出耕作的時機，布雷斯答道：犁田、播種、收割都在星期二。他因此獲釋。
+
+尾聲中，盧格、達格達與奧格瑪追回被擄走的豎琴。達格達依序彈奏哀樂、歡樂與催眠曲，三人趁敵人熟睡時脫身。摩莉甘向全愛爾蘭宣告勝利，唱出「和平上達於天」的詩句，接著又預言一個夏天無花、母牛無奶、人人背叛的末世。勝利之後並沒有永遠的黃金時代。
+
+## 其他版本
+
+巴洛爾得知自己將死於外孫之手、把女兒關進高塔的情節，不在上述中世紀文本中，而是出自十九世紀採錄的民間故事，場景多設在托里島 (Tory Island)。盧格繼任為王、在位四十年的說法，則屬於《入侵之書》一系的偽史傳統。
 
 ## 跨文化平行
 
-| 凱爾特莫伊圖拉之戰 | 跨文化平行 | 文化 |
-|---|---|---|
-| 兩大神族之戰 | 泰坦之戰（Titans vs. Olympians） | 希臘 |
-| 兩大神族之戰 | 阿修羅 vs. 提婆（Devas） | 印度 |
-| 兩大神族之戰 | 阿薩神族 vs. 華納神族 | 北歐 |
-| Balor 的邪眼 | 美杜莎的石化之眼 | 希臘 |
-| Lugh 的投石器 | 大衛戰歌利亞 | 希伯來 |
-| Bres 的背叛 | 猶大的背叛 | 基督教 |
-| 魔法石彈 | 因陀羅之杵（Vajra） | 印度 |
-| 戰後黃金時代 | 奧丁的英靈殿時代 | 北歐 |
+- **北歐：阿薩神族與華納神族 (Æsir–Vanir)** — 兩者都寫兩個神族由衝突走向通婚與交換；愛爾蘭版本則是通婚在先，衝突在後。
+- **希臘：珀爾修斯與阿克里西俄斯** — 外祖父因預言囚禁女兒，仍死於外孫之手。這與托里島民間故事相合，與中世紀文本的寫法不同。
+- **希伯來：大衛與歌利亞** — 《撒母耳記上》17 章同樣由年輕戰士以投石擊倒敵方巨漢。
+- **希臘：泰坦之戰 (Titanomachy)** — 赫西俄德的宙斯一方也得到特殊工匠（獨眼巨人）的武器相助，但戰敗的泰坦被囚於塔爾塔羅斯，沒有布雷斯這種以農業知識換取性命的談判。
 
 ## 相關主題
 
-- 眾神之戰（Gods vs. Titans）
-- 邪眼 / 诅咒之眼
-- 背叛者與贖罪
-- 正當統治（*fír flatha*）
-- 神聖王權
-- 英雄的犧牲
+- [混沌之戰 (Chaoskampf)](../../../themes/chaoskampf.md)
+- [神聖王權](../../../themes/sacred-kingship.md)
+- [邪眼的跨文化比較](../../../analyses/evil-eye-comparative.md)
+- [巴洛爾的邪眼](balor-of-the-evil-eye.md)
 
 ## 參考文獻
 
-- John T. Koch & John Carey（eds.）《The Celtic Heroic Age》, 2003
-- Jarlath Gallagher（trans.）《Cath Maige Tuired: The Second Battle of Mag Tuired》, 1999
-- Proinsias Mac Cana《Celtic Mythology》, 1970
-- Mark Williams《Ire's Islands and Other Mythical Lands》, 2019
+- Gray, Elizabeth A. (ed. & trans.). *Cath Maige Tuired: The Second Battle of Mag Tuired*. Irish Texts Society 52, 1982.（全文見 CELT, University College Cork, T300010）
+- Stokes, Whitley (ed. & trans.). "The Second Battle of Moytura." *Revue Celtique* 12 (1891).
+- Fraser, J. (ed. & trans.). "The First Battle of Moytura." *Ériu* 8 (1916): 1–63.
+- Gray, Elizabeth A. "Tuatha Dé and Fomoiri in Cath Maige Tuired." In Emily Lyle (ed.), *Myth and History in Celtic and Scandinavian Traditions*.
+- Williams, Mark. *Ireland's Immortals: A History of the Gods of Irish Myth*. Princeton University Press, 2016.
+- Koch, John T. & John Carey (eds.). *The Celtic Heroic Age*. 4th ed. Celtic Studies Publications, 2003.
+- Mac Cana, Proinsias. *Celtic Mythology*. Hamlyn, 1970.
+- Ó hÓgáin, Dáithí. *The Lore of Ireland: An Encyclopaedia of Myth, Legend and Romance*. Boydell Press, 2006.
+- Rees, Alwyn & Brinley Rees. *Celtic Heritage: Ancient Tradition in Ireland and Wales*. Thames & Hudson, 1961.
+- Cross, Tom Peete & Clark Harris Slover (eds.). *Ancient Irish Tales*. Henry Holt, 1936.

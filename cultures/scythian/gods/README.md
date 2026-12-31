@@ -17,7 +17,6 @@
 | [Kultana](Kultana.md) | Kultana |
 | [Lipoxais](Lipoxais.md) | Lipoxais |
 | [Neuri 的化狼變形](Neuri-wolf-changes.md) | Neuri 的化狼變形 |
-| [Oitosyros](Oitosyros.md) | Oitosyros |
 | [Papaios](Papaios.md) | Papaios |
 | [Tabiti](Tabiti.md) | Tabiti |
 | [Targitaus](Targitaus.md) | Targitaus |

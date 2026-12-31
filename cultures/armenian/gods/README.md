@@ -3,7 +3,6 @@
 | 檔案 | 名稱 |
 |------|------|
 | [Aralez](Aralez.md) | Aralez |
-| [Areg](Areg.md) | Areg |
 | [Grogh](Grogh.md) | Grogh |
 | [Khaldi](Khaldi.md) | Khaldi |
 | [Theispas](Theispas.md) | Theispas |

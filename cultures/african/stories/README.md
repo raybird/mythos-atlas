@@ -8,7 +8,6 @@
 | [Ogun開路與鐵器時代](Ogun開路與鐵器時代.md) | Ogun開路與鐵器時代 |
 | [Olokun的海洋王國](Olokun的海洋王國.md) | Olokun的海洋王國 |
 | [Orpheus式冥界之旅(非洲版本)](Orpheus式冥界之旅(非洲版本).md) | Orpheus式冥界之旅(非洲版本) |
-| [Oshun的鏡子](Oshun的鏡子.md) | Oshun的鏡子 |
 | [anansi-wisdom-box](anansi-wisdom-box.md) | anansi-wisdom-box |
 | [dogon-creation-myth](dogon-creation-myth.md) | dogon-creation-myth |
 | [kintu-nambi](kintu-nambi.md) | kintu-nambi |
@@ -30,6 +29,6 @@
 
 | [黃金寶座的降臨：阿散蒂 Sika Dwa Kofi 與王國靈魂的神話](黃金寶座的降臨.md) | 黃金寶座的降臨：阿散蒂 Sika Dwa Kofi 與王國靈魂的神話 |
 
-| [Gassire 的犧牲與瓦加杜的建國：索農克騎士與都城沉沒](gassire-horseman-and-wagadu-founding.md) | Gassire 的犧牲與瓦加杜的建國：索農克騎士與都城沉沒 |
+| [Gassire 的犧牲與瓦加杜的建國：索農克騎士與都城沉沒](gassires-lute.md) | Gassire 的犧牲與瓦加杜的建國：索農克騎士與都城沉沒 |
 ---
 *Auto-generated on 2026-09-09 UTC*

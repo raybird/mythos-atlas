@@ -9,7 +9,6 @@
 | [Fælværa](Fælværa.md) | Fælværa |
 | [Khamyts](Khamyts.md) | Khamyts |
 | [Kurdalagon](Kurdalagon.md) | Kurdalagon |
-| [Mardagan](Mardagan.md) | Mardagan |
 | [Naf](Naf.md) | Naf |
 | [Safa-Hearth-God](Safa-Hearth-God.md) | Safa-Hearth-God |
 | [Satana-Nart-Wisdom](Satana-Nart-Wisdom.md) | Satana-Nart-Wisdom |

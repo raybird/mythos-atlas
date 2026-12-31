@@ -24,7 +24,6 @@
 | [阿拉伯黑石崇拜與跨文化聖石](阿拉伯黑石崇拜與跨文化聖石.md) | 阿拉伯黑石崇拜與跨文化聖石 |
 | [偶像破壞與聖所肅清跨文化比較](偶像破壞與聖所肅清跨文化比較.md) | 偶像破壞與聖所肅清跨文化比較 |
 | [flood-refuge-cave-origins-comparative](flood-refuge-cave-origins-comparative.md) | flood-refuge-cave-origins-comparative |
-| [水神與河流神跨文化比較](water-river-god-cross-cultural.md) | 水神與河流神跨文化比較 |
 | [努比亞太陽船/日航神話跨文化比較](../../nubian/comparisons/solar-barge-cross-cultural.md) | 努比亞太陽船/日航神話跨文化比較 |
 
 ---

@@ -48,7 +48,6 @@
 | [simurgh-king-sinuhe](simurgh-king-sinuhe.md) | simurgh-king-sinuhe |
 | [siyavash](siyavash.md) | siyavash |
 | [spenta-amesha-revelation](spenta-amesha-revelation.md) | spenta-amesha-revelation |
-| [sudabeh-siyavash-false-accusation](sudabeh-siyavash-false-accusation.md) | sudabeh-siyavash-false-accusation |
 | [tahmuras-daeva-binder](tahmuras-daeva-binder.md) | tahmuras-daeva-binder |
 | [thrita-first-physician](thrita-first-physician.md) | thrita-first-physician |
 | [tishtrya-apaosha](tishtrya-apaosha.md) | tishtrya-apaosha |
@@ -69,7 +68,6 @@
 | [zarir-bastwar-vengeance](zarir-bastwar-vengeance.md) | 七歲的復仇——扎里爾之死、巴斯瓦爾與《扎里爾紀念》 |
 ---
 *Auto-generated on 2026-08-15 16:10 UTC*
-- [亞歷山大焚書傳奇](%E4%BA%9E%E6%AD%B7%E5%B1%B1%E5%A4%A7%E7%84%9A%E6%9B%B8%E5%82%B3%E5%A5%87.md)
 | [費里敦與佐哈克的傳說](費里敦與佐哈克的傳說.md) | 費里敦與佐哈克的傳說 |
 
 ---

@@ -13,7 +13,6 @@
 | [debate-copper-silver](debate-copper-silver.md) | debate-copper-silver |
 | [dumuzi-dream](dumuzi-dream.md) | dumuzi-dream |
 | [emesh-enten-debate](emesh-enten-debate.md) | emesh-enten-debate |
-| [enki-and-ninhursag-dilmun](enki-and-ninhursag-dilmun.md) | enki-and-ninhursag-dilmun |
 | [enki-and-world-order](enki-and-world-order.md) | enki-and-world-order |
 | [enki-enlil-divine-lottery](enki-enlil-divine-lottery.md) | enki-enlil-divine-lottery |
 | [enki-journey-to-nippur](enki-journey-to-nippur.md) | enki-journey-to-nippur |
@@ -38,13 +37,11 @@
 | [inanna-and-bilulu](inanna-and-bilulu.md) | inanna-and-bilulu |
 | [inanna-and-shukaletuda](inanna-and-shukaletuda.md) | inanna-and-shukaletuda |
 | [inanna-and-the-huluppu-tree](inanna-and-the-huluppu-tree.md) | inanna-and-the-huluppu-tree |
-| [inanna-cedar-mountain](inanna-cedar-mountain.md) | inanna-cedar-mountain |
 | [inanna-courtship](inanna-courtship.md) | inanna-courtship |
 | [inanna-descent-to-underworld](inanna-descent-to-underworld.md) | inanna-descent-to-underworld |
 | [inanna-dumuzi](inanna-dumuzi.md) | inanna-dumuzi |
 | [inanna-ebih](inanna-ebih.md) | inanna-ebih |
 | [inanna-enki-theft-of-me](inanna-enki-theft-of-me.md) | inanna-enki-theft-of-me |
-| [inanna-mount-ebih](inanna-mount-ebih.md) | inanna-mount-ebih |
 | [inanna-sacred-marriage](inanna-sacred-marriage.md) | inanna-sacred-marriage |
 | [journey-of-nanna-to-nippur](journey-of-nanna-to-nippur.md) | journey-of-nanna-to-nippur |
 | [kesh-temple-hymn](kesh-temple-hymn.md) | kesh-temple-hymn |

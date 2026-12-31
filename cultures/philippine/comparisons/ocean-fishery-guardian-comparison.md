@@ -1,59 +1,75 @@
-# 菲律賓海洋與漁民守護神——群島水靈與跨文化比較
+# 菲律賓的海神與漁撈信仰：十六、十七世紀文獻比較
 
-## 引言
+- **文化：** 菲律賓神話 (Philippine Mythology)
+- **比較範圍：** 比薩亞 (Visayan)、他加祿 (Tagalog) 沿海社會，以及兩者與內陸居民的差別
 
-菲律賓為由七千多座島嶼組成的群島國家，海洋不僅是疆域的大半，更是沿海社群衣食與生計的基礎。漁民出海與海產採集長期構成生計核心，民間因而滋生豐富的海洋神靈與漁民守護神信仰，以祈求航行平安、防禦颱風海難，並豐收海產。本頁旨在梳理菲律賓海洋與漁民守護神的信仰內涵，並以跨文化比較的視野，檢視其與其他海洋文化守護神的異同，凸顯群島地理所塑造的獨特母題。
+## 概述
 
-## 菲律賓海洋與漁民守護神信仰
+菲律賓群島的居民靠海為生，海洋信仰卻沒有留下本地人自己寫的經典。今天能讀到的早期材料，幾乎都出自西班牙官員與傳教士之手。最重要的是米格爾·德·洛阿爾卡 (Miguel de Loarca) 在 1582 年寫成的《菲律賓群島記》，以及耶穌會士科林 (Francisco Colín) 在 1663 年出版的著作。
 
-菲律賓沿海社群普遍信奉掌管海洋、風浪與漁獲的水靈與神祇。米沙鄢神話中的海神 Magwayen 與 Lidagat、掌管海洋的 Aman Sinaya，皆與漁民出海、潮汐與海難防護密切相關。漁民在出海前常於海邊小祠或守護神廟祈福，獻上鮮魚、海鮮與椰酒，求神靈庇佑船隻不覆、網獲豐沛。颱風季節來臨前，漁村會舉行祭儀，以海鮮獻祭與群體祈禱，祈求海神收斂狂浪。漁獲歸來後，部分漁獲會分享給神廟或社群長老，體現人間與海靈的互惠關係。海邊村落的守護神廟成為社群聚集與資訊交流中心，守護神不僅是航海安全的象徵，更是凝聚漁村共同體的靈紐。這些信仰與南島語系祖先的崇拜傳統、西班牙殖民時期天主教聖人敬禮交疊，形成兼容並蓄的沿海宗教景觀。
+本頁只比較這些文獻確實記下的內容：海洋如何出現在創世故事裡、漁民守哪些規矩、死在海上的人去了哪裡。各地的神名與故事並不相同，不能合成一套「菲律賓海神體系」。
 
-## 跨文化對照（10 列對照表）
+## 三種海洋觀
 
-| 文化 | 海洋／漁民守護神人物或概念 | 與菲律賓海洋神靈的對照說明 |
-|------|---------------------------|---------------------------|
-| 中國 | 媽祖（林默娘） | 兩者皆為漁民出海祈福、航海平安的守護神，以沿海神廟與香火社群傳承。 |
-| 中國 | 龍王（四海龍王） | 掌管雨水與海洋，與菲律賓掌管風浪與海潮的海神在水域統治職能上對應。 |
-| 日本 | 綿綿彥命（Watatsumi） | 日本海神居於海底龍宮，掌管潮汐與航海，與菲律賓 Magwayen 與 Lidagat 的海底王國概念相通。 |
-| 希臘 | 波塞頓（Poseidon） | 希臘眾神中掌管海洋與地震的神祇，控制海浪與海難，與菲律賓掌管颱風與海難防護的海靈對應。 |
-| 北歐 | Ægir 與 Rán | 北歐海神夫妻，Ægir 主持海上宴會，Rán 用網捕獲溺水者，與菲律賓漁獲分享與海難防護信仰形成對照。 |
-| 波利尼西亞 | Tangaroa | 波利尼西亞海神與創世之神，掌管海洋生物與航海，與南島語系菲律賓海神同源於海洋母題。 |
-| 梅拉尼西亞 | 海神（各島異名） | 梅拉尼西亞群島的海神掌管漁獲與海上安全，與菲律賓各島海神的島域分布特性相似。 |
-| 印尼 | Nyai Roro Kidul | 南海女王，掌管印度洋南岸與漁民安危，與菲律賓沿海守護神的地域水靈屬性對應。 |
-| 日本 | 海女（あま）信仰 | 日本女性自由潛水採海產的海女信仰，強調與海洋的直接互動與女性海靈崇拜，與菲律賓漁婦與海神關係相通。 |
-| 西非 | Mami Wata | 西非水靈，掌管水域財富、生育與治療，以蛇與鏡象徵，與菲律賓水靈的靈驗與財富守護概念比較。 |
+| 項目 | 比薩亞沿海居民 | 比薩亞山地居民 | 他加祿人 |
+|------|----------------|----------------|----------|
+| 主要來源 | 洛阿爾卡 1582 | 洛阿爾卡 1582 | 科林 1663；十七世紀的傳教士辭典 |
+| 與海有關的神靈 | 卡普坦 (Captan)、馬瓜延 (Maguayen) | 沒有記下海神名 | 海的阿尼托 (anito)；阿曼·西納亞 (Aman Sinaya)；海伊克 (Haik) |
+| 海的由來或角色 | 陸風與海風結合，生出一根蘆葦，人類由此而來 | 鳶挑撥海與天相鬥，天把島嶼投到海上 | 人們把漁獲與航行託付給海的阿尼托 |
+| 漁具的起源 | 潘達關 (Pandaguan) 發明漁具 | 未記載 | 西納亞發明漁具 |
 
-## 三段深層分析
+## 比薩亞：漁具、鯊魚與死亡
 
-**一、海洋作為生計與風險的雙重空間。** 對菲律賓漁村而言，海洋同時是糧食來源與致命威脅：它提供魚貝與海藻維持生計，也可能以颱風、巨浪與海難奪走性命。海洋神靈信仰正是在這種雙重性中產生——漁民既感恩海洋恩賜，又敬畏其無常。守護神信仰將不可控的自然風險轉化為可透過祭儀與祈禱來緩和的社會秩序，體現人類與海洋環境的互惠與博弈。
+洛阿爾卡說，沿海居民相信有兩位神：卡普坦與馬瓜延。陸風與海風結為夫妻，產下一根蘆葦。卡普坦種下蘆葦，蘆葦裂開，走出男子西卡拉克 (Sicalac) 與女子西卡瓦伊 (Sicavay)。兩人是兄妹，不敢成婚，於是去問海裡的鮪魚、空中的鴿子，最後問了地震，得到允許才結合。
 
-**二、漁民守護神作為社群凝聚與航海安全的象徵。** 海邊神廟與守護神祭祀不是個人虔誠的私事，而是漁村共同體的公開活動。出海前的集體祈福、獻祭與漁獲分享，強化漁民間的互助網絡；守護神成為航海安全的象徵中心，也定義社群成員身份與歸屬。在分散的群島地理中，守護神崇拜將散居各島的漁村以共同的宗教符號連結，形成跨島嶼的文化認同。
+他們的兒子潘達關最早發明海上的捕魚工具（英譯作漁網，西班牙原文 corrales 指魚柵）。他第一次使用就捕到一條鯊魚，拖上岸後，鯊魚死了。潘達關為牠哀哭，責怪神明讓牠死去，因為在那之前從來沒有誰死過。卡普坦派蒼蠅去查死者是誰，蒼蠅不敢去，改派象鼻蟲，才知道死的是鯊魚。他不滿人為一條魚辦喪禮，便與馬瓜延造出雷電，擊死潘達關。
 
-**三、群島地理與海洋母題的文化特殊性。** 菲律賓七千多島嶼的分散佈局，使海洋成為連結各島的動脈而非隔閡。海洋母題在菲律賓神話中佔核心地位，從創世的「風與海之婚」到 Bakunawa 吞月，無不與水域交織。南島語系遷徙記憶強化航海與海靈崇拜，使菲律賓海洋信仰兼具開拓航海精神與島嶼定居穩定性，呈現群島文明獨特的海洋文化面貌。
+潘達關在冥界待了三十天，神明憐憫他，讓他回到人間。這時妻子盧布盧班已與別人同居，還拒絕回家，說死者不會重返人世。潘達關一怒之下回到冥界。人們相信，如果她當時肯回來，所有死者都能復生。
 
-## 相關主題（站內連結）
+這個故事把三件事綁在一起：漁具的發明、第一次捕獲，以及死亡為何不能挽回。漁撈在這裡是一種改變世界的行為，並不只是一門受神保佑的生計。
 
+## 他加祿：漁具的發明者與漁民的禁忌
+
+關於他加祿海神，早期資料很零碎。史考特 (William Henry Scott) 整理殖民初期的辭典後指出，人們第一次弄濕漁網或魚鉤時，會呼喚「阿曼·西納亞」，意思是「西納亞的父親」，而西納亞是漁具的發明者。另一位海神是海伊克，航海者舉行隆重的儀式，向他祈求好天氣。
+
+科林沒有寫出海神的名字，但記下了具體的規矩：
+
+- 漁網第一次撈到的魚、新魚柵第一次捕到的魚，漁民不會取用，怕以後再也捕不到。
+- 在漁民家裡，新網捕到魚之前，不可以談論它。
+- 航海的人不可帶陸上的動物上船，連名字也不能說；走陸路的人則不可提起海上的事物。
+- 出航時先讓船左右搖晃，依搖動的情形判斷吉凶。
+
+這些規矩都落在「第一次」與「出發之前」。漁民不必進神廟，敬畏就表現在說話與動手的分寸上。洛阿爾卡也說比薩亞人沒有固定的祈禱時間與地點，只在生病、播種、作戰時舉行祭儀。「菲律賓沿海遍布海神神廟」的說法沒有依據。
+
+## 死在海上的人
+
+洛阿爾卡把死者的去處分得很細。被刀刺死、被鱷魚吃掉或中箭而死的人，會沿著彩虹升天，成為神。溺死者的靈魂則永遠留在海裡。親人會豎起一根高高的蘆葦，掛上死者的衣物，男人掛男裝，女人掛女裝，直到腐朽為止。
+
+如果溺死者的親屬病了，女祭司 (baylana) 會帶他們乘船出海，在她指定的地方把一箱衣物投入水中，祈求祖先相助。海在這裡是死者居住的地方，可以送禮，也可以交涉。沿海居民的馬瓜延則用船載運亡靈前往冥界，同一位神既參與創世，也擔任擺渡人。詳見[亡靈擺渡人比較](soul-ferry-psychopomp.md)。
+
+## 現代通行版本的問題
+
+今天的網站與教科書常把這些神靈排成整齊的神譜，其中有幾點需要留意：
+
+- **阿曼·西納亞的性別與族屬。** aman 的意思是「父親」，早期記錄中的他是男性，屬於他加祿傳統。把她畫成海洋女神，或說成比薩亞的神，都是後來的說法。
+- **阿曼尼卡布萊 (Amanikable)。** 他在 1613 年的他加祿語辭典中是獵人的守護者。「暴躁的海神」這個形象見於二十世紀的重述。
+- **巴塔拉與海神爭戰的創世故事。** 現代版本常讓至高神巴塔拉 (Bathala) 與海神爭戰，再由鳥促成島嶼誕生。洛阿爾卡記下的對應情節沒有這兩個神名，只說鳶挑起海與天的爭鬥，而且屬於比薩亞的山地居民。
+
+人類學者霍卡諾 (F. Landa Jocano) 在 1968 年整理菲律賓神靈時，便是按族群分列各自的神系，沒有合成單一的全國神譜。
+
+## 相關頁面
+
+- [阿曼·西納亞](../gods/AmanSinaya.md)
+- [馬瓜延](../gods/Magwayen.md)
+- [卡普坦](../gods/Kaptan.md)
+- [風與海的婚姻](../stories/marriage-of-wind-and-sea.md)
+- [天空與海洋原初配偶比較](sky-sea-primordial-couple-comparative.md)
 - [菲律賓文化總覽](../index.md)
-- [Bakunawa 吞月與月食比較](bakunawa-eclipse-comparison.md)
-- [地靈與山神信仰](diwata-mountain-spirits.md)
-- [菲律賓至高神 Bathala](supreme-creator-philippine.md)
-- [東南亞火山神比較](volcano-gods-southeast-asia-comparative.md)
-- [東南亞英雄史詩比較](se-asian-heroic-epics-comparative.md)
-- [菲律賓神話索引](cultures/philippine/index.md)
-
-## 出現在
-
-本頁位於菲律賓文化索引的跨文化比較子目錄中，路徑為 `cultures/philippine/comparisons/ocean-fishery-guardian-comparison.md`，並已登錄於 `cultures/philippine/comparisons/README.md` 索引表與 `_catalog.json` philippine 條目，作為菲律賓跨文化比較系列的第 23 篇頁面。
 
 ## 參考文獻
 
-- Fox, Robert B. (1982). *The Filipino People*. Manila: Filipiniana Publications.
-- Jocano, F. Landa (1975). *Slaves, Chiefs, and Warriors: A View of Philippine Prehistory*. Quezon City: Philippine Women's University Press.
-- Eliade, Mircea (1987). *The Encyclopedia of Religion*. New York: Macmillan.
-- Krupp, E. C. (1983). *Beyond the Blue Horizon: Myths and Legends of the Sky*. New York: Harper & Row.
-- Aveni, Anthony F. (2002). *Empires of Time: Calendars, Clocks, and Cultures*. Boulder: University Press of Colorado.
-- Reyes, Isabelo (2012). *Philippine Mythology and Folk Beliefs*. Manila: National Book Store.
-- Scott, William Henry (1994). *Barangay: Sixteenth-Century Philippine Culture and Society*. Quezon City: Ateneo de Manila University Press.
-- Zaide, Sonia M. (1999). *Philippine History and Culture*. Manila: National Book Store.
-- Diosdado, Macapagal (1995). *Philippine Folk Religion and Sea Cults*. Quezon City: University of the Philippines Press.
-- Kramer, Charles (1970). *The Peoples of the Philippines*. Manila: Bookmark.
+- Loarca, Miguel de. *Relación de las Yslas Filipinas* (1582), ch. 7–8. In Emma Helen Blair and James Alexander Robertson, eds., *The Philippine Islands, 1493–1898*, vol. 5. Arthur H. Clark, 1903. https://www.gutenberg.org/ebooks/16501
+- Colín, Francisco. *Labor evangélica* (1663), §§106–110 摘譯。In Blair and Robertson, eds., *The Philippine Islands, 1493–1898*, vol. 40. Arthur H. Clark, 1906. https://www.gutenberg.org/ebooks/30253
+- Scott, William Henry. *Barangay: Sixteenth-Century Philippine Culture and Society*. Ateneo de Manila University Press, 1994.
+- Jocano, F. Landa. "Notes on Philippine Divinities." *Asian Studies* 6, no. 2 (1968).
+- Potet, Jean-Paul G. *Ancient Beliefs and Customs of the Tagalogs*. Lulu Press, 2017.

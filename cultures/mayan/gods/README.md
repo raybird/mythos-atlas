@@ -15,9 +15,7 @@
 | [God-L](God-L.md) | God-L |
 | [Hachakyum](Hachakyum.md) | Hachakyum |
 | [Hero-Twins](Hero-Twins.md) | Hero-Twins |
-| [Hun-Hunahpu](Hun-Hunahpu.md) | Hun-Hunahpu |
 | [Hun-Pic-Tok](Hun-Pic-Tok.md) | Hun-Pic-Tok |
-| [Hunab Ku](Hunab Ku.md) | Hunab Ku |
 | [Hunab-Ku](Hunab-Ku.md) | Hunab-Ku |
 | [Hunahpu](Hunahpu.md) | Hunahpu |
 | [Huracan](Huracan.md) | Huracan |
@@ -25,7 +23,6 @@
 | [Ix-Chebel-Yax](Ix-Chebel-Yax.md) | Ix-Chebel-Yax |
 | [Ix-Chel](Ix-Chel.md) | Ix-Chel |
 | [Ix-Tab](Ix-Tab.md) | Ix-Tab |
-| [Ixazaluoh-feminine-creation](Ixazaluoh-feminine-creation.md) | Ixazaluoh-feminine-creation |
 | [Ixazaluoh](Ixazaluoh.md) | Ixazaluoh |
 | [Ixik-Kab](Ixik-Kab.md) | Ixik-Kab |
 | [Ixpiyacoc](Ixpiyacoc.md) | Ixpiyacoc |
@@ -54,20 +51,16 @@
 | [cit-bolon-tum](cit-bolon-tum.md) | cit-bolon-tum |
 | [ek-chuaj](ek-chuaj.md) | ek-chuaj |
 | [hun-batz](hun-batz.md) | hun-batz |
-| [hun-hunahpu-maize-lord](hun-hunahpu-maize-lord.md) | hun-hunahpu-maize-lord |
 | [hun-hunahpu](hun-hunahpu.md) | hun-hunahpu |
 | [jacawitz](jacawitz.md) | jacawitz |
 | [kawiil](kawiil.md) | kawiil |
-| [kawil-god-of-lightning](kawil-god-of-lightning.md) | kawil-god-of-lightning |
 | [kawil](kawil.md) | kawil |
 | [pawahtun](pawahtun.md) | pawahtun |
 | [wayob-companion-spirits](wayob-companion-spirits.md) | wayob-companion-spirits |
 | [九夜主Bolon-Ti-Ku](九夜主Bolon-Ti-Ku.md) | 九夜主Bolon-Ti-Ku |
 | [卡瑪佐茲](卡瑪佐茲.md) | 卡瑪佐茲 |
-| [托希爾](托希爾.md) | 托希爾 |
 | [渾渾阿普](渾渾阿普.md) | 渾渾阿普 |
 | [瓦約伯——瑪雅守護靈伴](瓦約伯——瑪雅守護靈伴.md) | 瓦約伯——瑪雅守護靈伴 |
-| [艾克楚亞](艾克楚亞.md) | 艾克楚亞 |
 | [阿坎](阿坎.md) | 阿坎 |
 | [Tohil](Tohil.md) | Tohil |
 

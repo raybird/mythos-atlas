@@ -1,42 +1,50 @@
-# Nanabozho（大兔神／文化英雄）
+# Nanabozho（納納博卓）
 
 - **文化：** 美洲原住民神話 (Indigenous American Mythologies)
-- **職掌：** 文化英雄、欺騙者、世界改造者、Anishinaabe 的祖先
+- **職掌：** 文化英雄、變形者、騙子、洪水後重造大地者
 
 ## 概述
 
-Nanabozho（亦稱 Manabozho、Nanabush、Great Hare、Great Rabbit）是北美五大湖地區 Anishinaabe（Ojibwe、Odawa、Potawatomi）神話中最重要的文化英雄與欺騙者。Nanabozho 的名字意為「大兔子」——祂以野兔或白尾兔的形態或屬性出現，但能夠變身為人類或其他動物。祂是原始神靈的孫子、人類與靈界的橋樑。Nanabozho 的神話覆蓋了五大湖到草原地帶的廣大區域——在不同語言中祂的名稱發音不同，但故事結構高度一致。Nanabozho 的功能與 Coyote 相似（同為欺騙者＋文化英雄），但 Nanabozho 更偏向文化英雄（教導人類技能）而 Coyote 偏向欺騙者（製造混亂）。
+Nanabozho 是五大湖地區阿尼希納貝（Anishinaabe）各族，包括奧吉布瓦（Ojibwe）、渥太華（Odawa）與波塔瓦托米（Potawatomi）故事中的中心人物。他的名字依方言、語法與記錄者的拼寫有許多形式：Nenabozho、Wenabozho、Manabozho、Nanabush、Nenebuc 等。他常以兔子的樣子出現，另稱 Mishaabooz（大兔），也能變成其他動物或人。
+
+他既是英雄，也是笑柄。早期記錄者斯庫克拉夫特（Henry Rowe Schoolcraft）寫道，他的智慧與力量勝過所有人，需要時卻又十分單純，「總是別人捉弄與嘲笑的對象」；他能與鳥獸蟲魚交談，稱牠們爲「我的兄弟」。
+
+## 出生
+
+斯庫克拉夫特1839年發表的版本說，他的外祖母是月亮的女兒，被情敵從湖邊的藤蔓鞦韆推下，掉到地上。她告誡女兒提防西風，女兒一時疏忽，被西風侵犯而喪命，只留下嬰兒 Manabozho，由外祖母撫養。他喊她「Noko」；奧吉布瓦語的 nookomis 意思就是「我的祖母」。
+
+斯佩克（Frank G. Speck）1915年出版的蒂馬加米（Timagami）版本不同：少女因看見太陽而必須去與太陽同住，她吩咐父親把木碗倒扣在火前。老人每天早晨掀開來看，最後碗下坐著 Nenebuc 與四個兄弟。兄弟分赴四方，他則留下來看顧世界，讓風吹得恰到好處。
 
 ## 神話事蹟
 
-Nanabozho 最著名的神話系列是祂的十二次大功——與希臘 Heracles 的十二任務平行，但內容完全不同。核心故事包括：
+**與西風之戰：** 在斯庫克拉夫特的版本裡，他長大後前往西方見父親，套出對方唯一害怕的是一種黑石。得知西風害死母親後，他以黑石與父親搏鬥多日，把他追到世界的邊緣。西風求和，說四方已經分給他的兄弟，他可以去替大地上的人除滅巨蛇與怪物。在蒂馬加米的版本裡，他因強風使祖父捕不到魚，打斷了西風的一支角；風嚇得完全停止，水變得混濁，他只好再去商量：風要有，但不要太多。
 
-**盜火**：在人類沒有火的時候，Nanabozho 前往西方太陽落下的地方偷取火焰。祂變身為一隻白兔潛入太陽神的帳篷，以爪抓取一塊燃燒的木柴逃回人間。逃脫過程中祂的尾巴被火焰燒到——從此兔子的尾巴是短的。
+**大山貓與洪水：** 他射傷了水中大山貓的女王（原文 micibiziw，即 Mishibizhiw）。途中遇見一位搖著響器、正要去替她治病的老婦，發現她其實是隻大蟾蜍；他殺了蟾蜍，披上牠的皮混進洞中，假裝治療，把箭推得更深。女王一死，洞中湧出大水，淹沒世界。
 
-**大地重造**：當洪水淹沒世界時，Nanabozho 坐在一塊浮木上漂流。祂派遣各種動物潛入水中取回泥土——海狸失敗了、水獺失敗了、麝鼠成功從水底帶回了一小撮泥土（耳中）。Nanabozho 以這撮泥土重新創造了世界——這就是「大地潛水者」（Earth Diver）創世神話的原型敘事之一。
+**重造大地：** 他把樹木綁成筏，救起游來的動物。河狸潛不到底；麝鼠下去很久，浮起時已經淹死，卻仍抓著一點泥。他把泥土烘乾，大地便重新出現；因爲沒有完全烘乾，至今有些地方仍是沼澤。
 
-**教導人類**：Nanabozho 教導 Anishinaabe 人如何採集樺樹皮製作獨木舟、如何以楓糖漿的製作方法、如何辨識藥用植物（特別是 Ginseng）、如何在冬季通過追蹤雪地足跡狩獵。祂也制定了 Midewiwin（偉大的醫藥社團）的儀式結構。
+**錯過的宴席：** 他煮好一頭肥熊準備請客，嫌兩棵樹摩擦的聲音吵，爬上去阻止，腳卻被夾住，眼睜睜看著客人把油脂分光。他變成螞蟻鑽進熊的頭骨找剩下的腦，變回人形後頭就卡在裡面，只能一路摸著樹問路。
 
-**與 Mishepeshu 的戰鬥**：Nanabozho 殺死了湖底的水怪 Mishepeshu（大獅頭蛇身怪物）——此戰鬥解釋了五大湖的地形形成。水怪被殺死時翻滾的身體創作了 Superior 湖的形狀，其血液化為該地區的銅礦床。
+**離去：** 他派烏鴉繞行世界，烏鴉違命吃了死魚，因此由白變黑。最後他向西而去，躺在那裡唱歌，以敲打屋柱代替擊鼓；世界終結前三年他才會起身，再次巡視動物與奧吉布瓦人。
+
+## 版本與改寫
+
+斯庫克拉夫特自己說，幾乎沒有兩個人講的細節完全相同，但主要情節少有人遺漏。因此不宜把各地故事排成一套固定的「任務」清單。
+
+朗費羅（Henry Wadsworth Longfellow）1855年的長詩〈海華沙之歌〉改編了多則 Nanabozho 故事，並加入自己的創作，主角卻用了海華沙（Hiawatha）的名字。歷史與傳說中的海華沙另有其人，見[海華沙與大和平法](../stories/hiawatha-great-law.md)。當代阿尼希納貝學者利安·辛普森（Leanne Simpson）則以他的貪婪與學習，說明人如何建立互惠的關係。
 
 ## 跨文化對應
 
-- **希臘：** Heracles — 十二大功、擊敗怪物、為人類帶來文明；但 Nanabozho 的角色更接近欺騙者與神的混合物
-- **北美原住民：** Coyote — 大盆地與平原區的對應欺騙者；Nanabozho 比 Coyote 更常被稱為「祖先」而非「精靈」
-- **西非：** Eshu — 文化英雄＋欺騙者的混合角色，同樣既是神的信使又是搗蛋者
-- **北歐：** Loki — 引發混亂但也協助諸神解決問題的雙面角色，最終導致 Ragnarok
-- **印度：** Krishna — 童年時的調皮（偷奶油）與成年後的英雄行為；與 Nanabozho 的「小調皮＋大英雄」雙面性平行
+- **北美：** 平原的 [Iktomi](Iktomi.md) 與西南的 [Coyote](Coyote.md) 同樣兼具騙子與文化英雄的面貌，但屬於不同民族，不宜當成同一位神
+- **西非：** Anansi 同樣又聰明又貪吃，常在自己的詭計中吃虧
+- **西亞：** 諾亞與阿特拉哈西斯的洪水由神降下；此處洪水是主角自己的行動引起的，再靠動物的犧牲來補救
 
-## 相關神祇
+## 相關條目
 
-- **Great Spirit（Gitche Manitou）：** 至高靈力，Nanabozho 的祖父與力量來源
-- **Coyote：** 平行角色，在平原區取代 Nanabozho 的許多功能
-- **Spider Grandmother：** 智慧給予者，協助 Nanabozho 完成某些任務
-- **Nokomis：** Nanabozho 的祖母，智慧與自然知識的教導者
+- [Nanabozho 與大洪水](../stories/nanabozho-great-flood.md)、[米希佩舒](米希佩舒.md)、[雷鳥](雷鳥.md)
 
-## 出現在
+## 參考文獻
 
-- 五大湖地區 Anishinaabe 口傳傳統（Ojibwe、Odawa、Potawatomi）
-- Henry Rowe Schoolcraft 1830 年代的田野收集——Longfellow 的《Hiawatha 之歌》即改編自 Nanabozho 神話
-- Midewiwin（偉大的醫藥社團）儀式經文
-- 現代 Anishinaabe 文學（如 Louise Erdrich 的作品中反覆出現 Nanabozho 的形象）
+- Schoolcraft, Henry Rowe. "Manabozho; or, The Great Incarnation of the North." In *Algic Researches*, vol. I, 134ff. Harper & Brothers, 1839.
+- Speck, Frank G. *Myths and Folk-lore of the Timiskaming Algonquin and Timagami Ojibwa*, ch. II (1). Geological Survey of Canada, Memoir 71. Ottawa, 1915.
+- Barnouw, Victor. *Wisconsin Chippewa Myths & Tales*. University of Wisconsin Press, 1977.

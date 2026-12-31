@@ -1,38 +1,45 @@
 # Bathala（至高神／造物主）
 
 - **文化：** 菲律賓神話 (Philippine Mythology)
-- **職掌：** 至高神、造物主、天空、宇宙秩序
+- **職掌：** 至高神、造物主、萬物的保護者
 
 ## 概述
 
-Bathala（也作 Bathala Maykapal，意為「創造者之神」）為他加祿族（Tagalog）神話中的至高存在。在西班牙傳教士的早期記錄中，Bathala 被描述為全知全能、無所不在的造物主——祂創造了天空、大地、海洋與最初的人類。根據《Boxer Codex》（1590 年）等殖民時期文獻的記載，Bathala 在菲律賓諸島的原始信仰中地位極高，人類的所有祭儀均以祂為最終對象。然而 Bathala 並非一直干預人間事務——在某些版本的神話中，人類的祈禱需要藉由較低階的神靈傳遞，祂本人則居住在遙遠的天界，類似於非洲至高神（Olorun/Olódùmarè）「遠離人間」的模式。
+Bathala 是十六世紀他加祿人（Tagalog）的至高神。西班牙文獻寫作 Batala（洛阿爾卡，1582）、Badhala（普拉森西亞，1589）、Bachtala（《謨區查抄本》Boxer Codex，約1590）等。普拉森西亞（Juan de Plasencia）解釋這個名號「似乎意爲全能者，或萬物的創造者」。常見的稱號 Maykapal 則意爲「塑造者」，字根 kapal 指把泥土或蠟捏成團。
 
-Bathala 的誕生傳說相當獨特：最初世界只有廣闊的天空與無邊的海洋，一隻巨鳥在天地之間飛翔，攪動風暴引發天空與海洋的戰爭。從泡沫與浪花中誕生了 Bathala 與 Ulilang Kaluluwa（長蛇神）。二者長期鬥爭後，Bathala 最終獲勝，以椰子樹與棕櫚樹創造大地。此創世故事具有鮮明的南島語系特色——椰子與棕櫚作為島嶼生命的核心資源，在神話中承擔了創造的角色。
+多數學者認爲名字來自梵語 bhaṭṭāra（尊貴的主），經由馬來世界傳入，與馬來語、爪哇語的 batara 同源。這個詞當時也用來稱呼預兆之鳥與彗星，未必是專有的神名；黎剎（José Rizal）與德洛斯雷耶斯（Isabelo de los Reyes）都曾懷疑它是傳教士抄寫、放大的結果。
 
-## 神話事蹟
+## 十六世紀的信仰
 
-Bathala 與 Ulilang Kaluluwa 的鬥爭是菲律賓創世神話的核心敘事。Ulilang Kaluluwa（字面意為「長長的靈魂」）是一條巨大的蛇神，祂與 Bathala 各自宣稱對宇宙的控制權。二者之間的戰爭持續了漫長的歲月——最後 Bathala 以智慧與力量擊敗 Ulilang Kaluluwa，將其驅逐至深淵。此後 Bathala 以椰子樹的枝幹與棕櫚葉創造大地，並以泥土塑造人類。
+洛阿爾卡（Miguel de Loarca）記錄了他加祿人與神溝通的方式：他們崇拜 Batala，認爲他是萬物之主，造了人與村落；但他太過崇高，凡人不能直接對他說話，要透過他的使者 anito 代爲轉達。使者各有職責，掌管雨水、收成、樹木與海洋，人死後的祖先之靈也前去侍奉 Batala。因此日常的獻祭多半以 anito 爲對象，由女祭司 catalonan 主持。
 
-在另一個神話版本中，Bathala 與天空之神 Kaptan 和海神 Maguayan 之間的互動構成了宇宙秩序的基礎。Bathala 派遣飛鳥向人類傳達祂的誡命——但鳥類在某次任務中失誤，導致人類從此失去了與神直接溝通的能力。此失落的訊息主題與多個南島語系神話有驚人的相似性。
+普拉森西亞另外記載，正直而勇敢的人死後前往安息之地 maca；只有 Bathala 住在天上，從那裡治理一切；惡人則到受苦的 casanaan。這些天堂與地獄的描述，可能已經受到傳教士自身觀念的影響。
+
+預兆也是他與人溝通的方式。普拉森西亞說，出門時若遇見蛇、老鼠，或聽見名叫 tigmamanukin 的鳥鳴叫，就可能折返；這種鳥有兩種叫聲，一種主凶，一種主吉，聽見吉聲才繼續上路。
+
+## 近代的神譜
+
+今日常見的 Bathala 家族，主要來自人類學家霍卡諾（F. Landa Jocano）1960年代的整理：他與一位凡人妻子生下月亮女神 [Mayari](Mayari.md)、晨之女神 Hana 與星辰女神 [Tala](Tala.md)，妻子死後把三個女兒帶到天上；掌管耕地、季節、失物與戀人的諸神，都是他宮廷中的一員。十六世紀文獻提到其中一些名字，卻沒有說明彼此的親屬關係。
+
+另一則流傳甚廣的創世故事說，宇宙間原有三位神：Bathala、巨蛇 Ulilang Kaluluwa（「孤獨的靈魂」）與有翼的 Galang Kaluluwa（「漫遊的靈魂」）。巨蛇向 Bathala 挑戰，戰敗後屍體被焚燒；後來成爲朋友的有翼神死去，葬在巨蛇的灰燼上，墓中長出第一棵椰子樹，樹幹像蛇，果實像有翼神的臉。Bathala 於是以椰子樹的各部分供人類建屋和取食。這個故事見於二十世紀的神話選集，早期西班牙文獻中並沒有。
+
+## 不宜混淆的系統
+
+Kaptan 與 Maguayan 是米沙鄢人的神，出自洛阿爾卡所記的班乃島沿海傳說，與他加祿人的 Bathala 屬於不同族群。把他們放進同一座萬神殿，是近代教科書編纂「菲律賓神話」時的作法。
 
 ## 跨文化對應
 
-- **波利尼西亞：** 唐加羅亞（Tangaroa）— 同為南島語系的至高造物主，也是從混沌中創造世界。
-- **非洲約魯巴：** Olorun/Olódùmarè — 至高神遠離人間的模式極為相似，均需透過較低神靈傳遞。
-- **美索不達米亞：** 安（An）— 天空神、至高權威，但較少直接干預。
-- **中國：** 昊天上帝 — 至高神、不輕易直接介入的有為模式。
-- **印度教：** 梵天（Brahma）— 創造者的角色，但在活躍崇拜方面同樣邊緣化。
+- **爪哇、巴里：** Batara Guru 是濕婆的在地化形象，名號與 Bathala 同源
+- **巴塔克（蘇門答臘）：** 創造神 Mulajadi 的名字與《謨區查抄本》中 Bathala 的別名 Mulayari 相近
+- **約魯巴：** Olódùmarè 同樣高居天上，日常祈求透過其他神靈轉達
 
-## 相關神祇
+## 相關條目
 
-- **Ulilang Kaluluwa：** 長蛇神，Bathala 的對手
-- **Kaptan：** 天空神（米沙鄢信仰中的對應至高存在）
-- **Maguayan：** 海神（米沙鄢信仰）
-- **Lakapati：** 豐收之神，Bathala 的子女之一
+- [Dian Masalanta](Dian-Masalanta.md)、[Lakapati](Lakapati.md)、[Kaptan](Kaptan.md)
 
-## 出現在
+## 參考文獻
 
-- 《Boxer Codex》（1590）
-- 西班牙傳教士 Juan de Plasencia 記錄
-- 他加祿族口傳傳統
-- 菲律賓民族誌比較研究
+- Loarca, Miguel de. *Relación de las Yslas Filipinas* (1582). 收於 Blair, Emma H., and Robertson, James A. (eds.), *The Philippine Islands, 1493–1898*, vol. 5. Cleveland, 1903.
+- Plasencia, Juan de. "Customs of the Tagalogs" (1589). 收於 Blair, Emma H., and Robertson, James A. (eds.), *The Philippine Islands, 1493–1898*, vol. 7, 185–196. Cleveland, 1903.
+- Souza, George Bryan, and Turley, Jeffrey S. (eds.). *The Boxer Codex: Transcription and Translation of an Illustrated Late Sixteenth-Century Spanish Manuscript*. Brill, 2016.
+- Jocano, F. Landa. "Notes on Philippine Divinities." *Asian Studies* 6(2), 1968: 169–182.

@@ -1,61 +1,79 @@
-# Patupaiarehe 光精靈——毛利隱居種族的跨文化比較
+# 帕圖派阿雷赫：毛利霧中族群的跨文化比較
 
-## 引言
+- **文化：** 毛利神話（Māori Mythology）
+- **原名：** 帕圖派阿雷赫（Patupaiarehe）；相關名稱有圖雷胡（Tūrehu）
+- **母題：** 隱居族群、霧與夜、懼怕火和日光、從異族取得技藝
 
-Patupaiarehe 是毛利神話中的淺膚金髮隱居精靈，居於紐西蘭深山與迷霧籠罩的高地。他們晝伏夜出，因陽光會灼傷其淺色皮膚，故只在黃昏、夜晚或陰雨天現身。本頁目的在於跨文化比較，檢視 Patupaiarehe 與世界各地類似的隱居精靈母題，揭示「光澈與隱避」雙重象徵在不同文明中的變體，並探究光精靈作為前住民記憶的敘事功能。
+## 概述
 
-## 毛利神話中的 Patupaiarehe
+帕圖派阿雷赫是毛利傳統中住在山林裡的超自然族群。他們多在夜間或起霧時活動，吹奏動聽的笛子，有自己的部落、首領和聚落，也會與人類結婚或衝突。英文常把他們譯成 fairies，但他們沒有維多利亞時代小仙子的翅膀，也不一定嬌小。
 
-Patupaiarehe 的外貌特徵是淺膚、金髮或紅髮、藍眼睛，這與典型的毛利人外貌截然不同。他們居於深山幽谷與迷霧高地，晝間躲藏，只在黃昏、夜晚或陰雨天出沒。Patupaiarehe 擅長吹奏笛子（koauau）與演奏樂器，聲音悠揚誘人，有時誘導人類迷路。他們與毛利人的關係複雜：偶爾治療病人或傳授知識，但也可能綁架婦女或使人生病。Patupaiarehe 忌諱食物（特別是紅色食物與火），畏懼火焰與聖歌。關於 Patupaiarehe 的記錄主要來自 George Grey 的《Polynesian Mythology》（1855）與 Edward Tregear 的《Maori-Polynesian Comparative Dictionary》（1891），兩書均將他們記錄為毛利傳統中的「淺膚先住民」或隱居精靈。
+故事通常說他們膚色淺、頭髮偏紅或金，身上沒有刺青。各部族的描述並不一致：圖霍埃（Ngāi Tūhoe）說他們體型小，旺阿努伊（Whanganui）傳統則說高達兩公尺以上。把他們固定成「金髮藍眼的矮小精靈」，會抹去這些地方差異。
 
-## 跨文化對照表
+## 毛利傳統
 
-| 文化 | 精靈/隱居種族人物或概念 | 與 Patupaiarehe 的對照說明 |
-|------|------------------------|------------------------|
-| 毛利（紐西蘭） | Patupaiarehe | 淺膚金髮隱居精靈，居於深山迷霧，避陽、吹奏笛子，與人類關係兩極 |
-| 歐洲（凱爾特/日耳曼） | Elves（精靈） | 淺膚美麗、隱居於森林與山丘，擅長魔法與音樂，與人類有複雜交集 |
-| 冰島 | Huldufólk（隱藏人） | 隱形或隱居於岩石與丘陵，與人類社會平行存在，避免直接接觸 |
-| 日本 | 天狗（Tengu） | 居於深山、具超自然能力、誘惑或考驗人類，與 Patupaiarehe 的山居特質相通 |
-| 希臘 | Nymphs（宁芙） | 居於山澤林泉的自然精靈，美麗年輕，與人類有浪漫或敵對關係 |
-| 斯拉夫 | Leshy | 森林守護精靈，居於深林、迷惑行路者、具有變形能力 |
-| 凱爾特 | Aos Sí（西德） | 居於土丘與仙境的隱居種族，與人類世界相鄰但分離，晝伏夜出 |
-| 巴西 | Curupira | 亞馬遜雨林守護精靈，腳掌反向迷惑入侵者，保護自然不受侵犯 |
-| 澳洲原住民 | Mimis | 居於岩石縫隙的纖細精靈，只在夜間出現，教導人類狩獵與繪畫 |
-| 北歐 | Dvergar（矮人） | 居於地下與山石中的隱居種族，擅長鍛造，避陽光（曝光者化為石頭） |
+### 居住地與習性
 
-## 三段深層分析
+北島的恩戈恩戈塔哈山（Ngongotahā）、皮龍基亞山（Pirongia）、莫埃豪山（Moehau）與烏雷韋拉山區，都是有名的帕圖派阿雷赫領地。考恩（James Cowan）記錄羅托魯阿的傳說，稱恩戈恩戈塔哈山頂住著上千名帕圖派阿雷赫。他們穿染紅的麻衣，吃森林食物和湖中的小魚，不喜歡烹煮時冒出的蒸氣；人類一打開地爐，他們就躲起來。
 
-### 1. 光精靈作為「被遺忘的前住民」敘事功能
+霧氣是他們的掩護。許多故事說日光對他們有害，火焰、熟食和氣味也能把他們趕走。這些東西同時代表人類村落的生活。
 
-Patupaiarehe 的淺膚與金髮，使他們在毛利傳說中被詮釋為「被遺忘的前住民」——即在毛利人抵達紐西蘭之前已居於此地的隱居種族。這種敘事功能類似於歐洲的「隱居精靈」作為前農耕居民的殘留記憶。透過將他們塑造為避陽、避人、只在邊緣出現的存在，毛利神話在口傳傳統中保存了對「先人即他者」的模糊記憶，同時建立了人類與超自然者之間的邊界認同。
+### 卡胡庫拉得到漁網
 
-### 2. 隱居地帶作為文明邊界的象徵
+格雷（George Grey）《波利尼西亞神話》收錄卡胡庫拉（Kahukura）的故事。他夜裡在海邊看見一群異族拉網捕魚。因為膚色白，他混進隊伍而沒有被發現。輪到穿魚時，他故意把繩結打鬆，讓魚一再滑落，拖延到天亮。日光照出他的臉，異族發現他是人類，丟下漁網逃走。卡胡庫拉由此學會編網。
 
-Patupaiarehe 居於深山與迷霧地帶，這些地理空間在毛利世界觀中正好是人類聚落與荒野的交界。迷霧與深林不僅是物理避難所，更象徵文明可及範圍的極限。精靈出沒於這些邊界地帶，凸顯了「已開化的村落」與「未開化的自然」之間的分界。當人類闖入迷霧山林時，便進入了精靈的領域，規則與秩序皆不同——隱居地帶因此成為文化邊界的具象化。
+### 特卡納瓦留下的首飾
 
-### 3. 精靈母題中的恐怖與吸引雙重性
+同書另一則故事中，懷卡托首領特卡納瓦（Te Kanawa）在山上過夜，一群帕圖派阿雷赫圍著火光旁的人唱歌。他害怕受到傷害，取下耳飾和頸飾獻給他們。他們只帶走飾物的影子，把實物留在原地。故事說明他們喜愛美物，卻未必需要人類所知的物質。
 
-Patupaiarehe 同時具備恐怖與吸引的雙重性：他們的笛聲悠揚誘人，卻可能導人迷路；他們偶爾治療病人，卻也可能綁架婦女或使人生病。這種矛盾反映了精靈母題的普遍結構——超自然者既是知識與療癒的源泉，也是未知與危險的化身。人類對 Patupaiarehe 同時懷有嚮往與恐懼，正體現了對邊界之外力量的複雜態度。
+### 伊亨加逃離山頂
 
-## 相關主題（站內連結）
+探險者伊亨加（Īhenga）進入恩戈恩戈塔哈山的聚落時，一位帕圖派阿雷赫女子想與他結婚。他喝下對方以葫蘆遞來的水，感到不安，往山下逃去，並在身上塗抹氣味濃烈的鯊魚油，追趕者才停下。
 
-- [毛利神話總覽](../index.md)
-- [Tāne-mahuta 森林神](../gods/Tane-mahuta.md)
-- [Hine-nui-te-pō 死亡女神](../gods/Hine-nui-te-po.md)
-- [Māui 半神傳說](../gods/Maui.md)
-- [海洋少女與水岸精靈跨文化比較](sea-maiden-water-spirits-comparative.md)
-- [提基與祖先人像跨文化比較](tiki-ancestor-images-comparative.md)
+### 希內雷希亞教授織布
 
-## 出現在
+豪拉基（Hauraki）傳統說，來自莫埃豪山的女子希內雷希亞（Hinerehia）愛上人類男子，與他生兒育女。她只在夜間織布。村中婦女想學她的技術，請祭司遮住晨光、使鳥暫不鳴叫，讓她誤以為天還沒亮。她發現受騙後，傷心地乘雲回到山上，技術卻留給了人類。
 
-本頁位於毛利文化索引的「跨文化比較」子目錄中（cultures/maori/comparisons/），作為對 Patupaiarehe 隱居精靈母題的跨文化檢視，與既有的毛利跨文化比較頁並列。
+## 跨文化對照
+
+| 傳統 | 隱居族群 | 相近之處 | 重要差異 |
+|---|---|---|---|
+| 毛利 | 帕圖派阿雷赫 | 住山林，愛音樂，與人通婚，也會傷人 | 有明確的部落、首領與地名 |
+| 愛爾蘭 | 仙丘族（aos sí） | 住在特定土丘；侵犯領地會招來報復 | 常與神族圖哈德達南（Tuatha Dé Danann）相連 |
+| 冰島與北歐 | 隱形族（huldufólk） | 與人類社會平行，可自行決定是否現身 | 多住岩石與山丘，生活像看不見的鄰居 |
+| 夏威夷 | 梅內胡內（Menehune） | 夜間工作，天亮時必須停手 | 以建築魚塘、神廟聞名，後期形象多為矮小工匠 |
+
+### 夜晚的技術
+
+卡胡庫拉與梅內胡內的故事都把日出設成期限。梅內胡內若無法在一夜之間完成工程，便放棄未完成的建物；帕圖派阿雷赫一見天亮，便丟下漁網。人類得到的技術或地景因此帶有「夜裡來過的人」的痕跡。
+
+### 相愛，但不能完全成為一家人
+
+希內雷希亞的故事接近世界各地的異類婚姻：丈夫、孩子和技術都不足以讓她永遠留在人間。人類用欺騙取得技術，家庭也因此破裂。這裡的重點不只是「仙女教人織布」，還包括知識取得時沒有徵得同意。
+
+### 隱形鄰居的規則
+
+愛爾蘭仙丘族與帕圖派阿雷赫都把某些山丘、林地變成必須謹慎進入的地方。莫埃豪山的一則故事說，五名獵人拿走掛在樹上的葫蘆，並闖入異族種植的地區，後來全部喪命。這類故事教人辨認地界，也提醒獵人不要任意取走眼前的物品。
+
+## 他們是「歐洲人先到」的證據嗎？
+
+不是。淺色頭髮和皮膚屬於故事對異族的描寫，沒有考古或遺傳證據能把它轉換成某個白人族群。部分毛利口傳確實說，帕圖派阿雷赫或圖雷胡在毛利祖先到來前已住在土地上；這表示他們在故事中的先住地位，不能直接視為人口史。
+
+毛利語用烏魯克胡（urukehu）稱呼天生髮色偏紅或較淺的毛利人，民間有時說他們具有帕圖派阿雷赫血統。這個說法把少見但自然存在的外貌編入家族記憶，也說明兩個族群在故事裡並非永遠隔絕。
+
+## 相關頁面
+
+- [卡胡庫拉與漁網](../stories/kahukura-netmaker.md)
+- [瑪塔奧拉與尼瓦蕾卡](../stories/mataora-niwareka.md)
+- [海中少女與水靈比較](sea-maiden-water-spirits-comparative.md)
+- [紡織女神比較](weaving-goddesses-comparative.md)
 
 ## 參考文獻
 
-- Grey, George, *Polynesian Mythology*, London: John Murray, 1855.
-- Tregear, Edward, *The Maori-Polynesian Comparative Dictionary*, Wellington: Lyon and Blair, 1891.
-- Best, Elsdon, *The Maori as He Was: A Brief Account of Maori Life as it was in Pre-European Days*, Wellington: Dominion Museum, 1924.
-- Orbell, Margaret, *The Illustrated Encyclopedia of Maori Myth and Legend*, Christchurch: Canterbury University Press, 1995.
-- Eliade, Mircea (ed.), *Encyclopedia of Religion*, New York: Macmillan, 1987.
-- Krupp, E. C., *Echoes of the Ancient Skies: The Astronomy of Lost Civilizations*, New York: Harper & Row, 1983.
-- Aveni, Anthony F., *Between Earth and Sky: Relationships Between the Heavens and Human Culture*, Boulder: University Press of Colorado, 2002.
+- Cowan, James. *Fairy Folk Tales of the Maori*. Whitcombe and Tombs, 1925.（第 2 章恩戈恩戈塔哈山）
+- Cowan, James. "The Patu-paiarehe: Notes on Maori Folk-Tales of the Fairy People. Part II." *Journal of the Polynesian Society* 30, no. 119 (1921): 142–151.
+- Grey, George. *Polynesian Mythology, and Ancient Traditional History of the New Zealand Race*. John Murray, 1855.
+- Tregear, Edward. *The Maori-Polynesian Comparative Dictionary*. Lyon and Blair, 1891.（「Patupaiarehe」條，328 頁）
+- Wikaira, Martin. "Patupaiarehe and Ponaturi." *Te Ara: The Encyclopedia of New Zealand*, 2007. <https://teara.govt.nz/en/patupaiarehe/page-1>
+- Royal, Te Ahukaramū Charles. "First Peoples in Māori Tradition." *Te Ara: The Encyclopedia of New Zealand*, 2005. <https://teara.govt.nz/en/first-peoples-in-maori-tradition/page-5>
+- Thrum, Thomas G. *Hawaiian Folk Tales*. A. C. McClurg, 1907.（梅內胡內）

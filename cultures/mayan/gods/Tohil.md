@@ -1,61 +1,55 @@
 # 托希爾 (Tohil)
 
-- **文化：** 馬雅神話 (Mayan Mythology)
-- **族系：** 基切（K'iche'）馬雅萬神殿
-- **職掌：** 火、太陽、戰爭、守護神、祭祀契約之主
+- **文化：** 馬雅神話 (Maya Mythology)／基切馬雅（K'iche' Maya）
+- **職掌：** 基切王族的守護神，火的賜予者；與雷雨、戰爭及獻祭相關
+- **別名：** Tojil、托希爾、托伊爾
 
 ## 概述
 
-托希爾（Tohil，基切語意為「打火石」或「取火者」）是《波波爾·烏》（*Popol Vuh*）第三部中出現的基切馬雅核心神祇。祂的地位特殊——既是創世後賦予人類火種的文化英雄神，也是基切部落的氏族守護神（patron deity），同時在後古典時期的殖民記錄中被視為暴烈而嗜血的神明。托希爾與創世神 Tepeu 與 Gucumatz（羽蛇）同列，但祂的職責更偏向人間：祂教導人類取火、烹煮與祭祀，並以此作為人類生存與神靈饋贈之間的契約基礎。祂的名字本身即指「取火的燧石」，暗示馬雅人以燧石打火的技術起源與神話的高度結合。
+托希爾是後古典期基切人最重要的守護神，屬於基切三大支系之首卡維克（Kaweq）。《波波爾·烏》（Popol Vuh）說，基切始祖在圖蘭（Tulan，「七洞、七峽」）各自領到自己的神：巴蘭·基澤（Balam Quitze）背負托希爾，巴蘭·阿卡布（Balam Acab）背負阿維利什（Auilix），馬胡庫塔（Mahucutah）背負哈卡維茨（Hacavitz）。塔姆布（Tamub）與伊洛卡布（Ilocab）兩支也奉托希爾，拉比納爾人（Rabinal）則稱這位神為「一托赫」（One Toh）。
 
-托希爾在《波波爾·烏》中還被賦予「納瓦」（nawal，守護化身）的雙重身分：祂既是神明，也是四位先祖的部落守護者。當先祖們穿越群山抵達新的家園時，托希爾隨行護衛，並要求人類以血與火持續供奉祂——這成為基切人祭祀傳統的根基。
-
-## 神格特徵
-
-托希爾的形象在古典與後古典時期的表現並不一致。後古典基切傳統中，祂常與太陽結合，被描繪為吞噬獵物後吐出火焰的神獸；殖民時期文獻（如《波波爾·烏》英譯者 Tedlock 的分析）則指出托希爾被天主教傳教士與阿茲特克的 Huitzilopochtli 相提並論，因兩者皆為部落守護神、皆要求人祭，且名字皆與「火／刀」相關。祂的三位一體化身——Tohil、Avilix、Hacavitz——對應基切人遷徙路線上的三座聖山，構成了地理與神聖空間的具體連結。
+名字的來源有兩種主要說法：一說來自基切語 *toj*，意為「償付、債、貢納」，也是二百六十日曆中的日名，正合他索取獻祭的性格；另一說聯繫到「雷」的詞根。特德洛克（Dennis Tedlock）等人還把他與單腿的閃電神[卡維爾](kawiil.md)及[胡拉坎](Huracan.md)相比。
 
 ## 神話事蹟
 
-### 賜火與祭祀契約
+### 火的代價
 
-在《波波爾·烏》中，四位先祖 Balam Quitzé、Balam Acab、Mahucutah 與 Iqui Balam 被創造後，處於寒冷與黑暗中。托希爾賜予火焰，但要求人類定期供奉祭品。當雨神 Chaac 試圖以暴雨熄滅火焰時，托希爾以斗篷護住火種並與 Chaac 達成協議：人類保留火焰，但需同時祭祀雨水與火。此後，人類的祭祀儀式中永遠同時包含火祭與水祭——這一雙重元素正是馬雅農業與宇宙觀的核心隱喻。
+眾部族在圖蘭受寒時，只有巴蘭·基澤等人從托希爾那裡得到了火。後來大雨與冰雹把火打滅，托希爾便在鞋中旋轉鑽動，重新鑽出火來。其他部族凍得發抖，前來求火；此時語言已經分歧，他們連請求都說不清楚。
 
-### 納瓦之爭與部落守護
+一位長著蝙蝠翅膀、自稱來自希巴爾巴（Xibalba）的使者現身，勸基切始祖不要白白給火。托希爾開出條件：各部族必須在肩下與腋下「給他哺乳」，並且擁抱他。求火的人以為這是奉養與結盟的比喻，答應了；敘述者接著說明，那指的是剖開胸膛、取出心臟。只有卡克奇克爾人（Kaqchikel）沒有低頭，他們在煙霧中偷走火種。故事把基切人的政治霸權寫成一筆債：接受火的人，必須以血償付。
 
-先祖們離開山居之地後，托希爾要求基切人不再敬拜其他神明，只供奉祂。祂以此維護基切部落的獨立性——當其他部落試圖與基切人聯姻、結盟或探詢其守護神祇時，基切人始終守口如瓶。托希爾甚至化身為一位乞食的少年，暗中考驗族人對祂的忠誠，確認基切人即使在困境中也不會背叛祂。這一「考驗式守護」的母題，使托希爾有別於單純的恩惠之神，成為一位要求嚴格、獎懲分明的契約之神。
+### 第一次日出
 
-### 火的被竊與戰功
+始祖背著神離開圖蘭，忍飢等待黎明，把三位神安置在山林裡；托希爾所在的山就叫帕·托希爾（Pa Tohil）。太陽第一次升起時，大地被曬乾，托希爾、阿維利什與哈卡維茨連同猛獸一起化為石頭。此後始祖向石像獻祭，神則以少年形象與他們說話，教他們先用鹿皮代替自己受祭。《波波爾·烏》在這裡還說，托希爾就是墨西哥人稱為約爾夸特·克察爾夸特（Yolcuat Quetzalcoatl）的神。
 
-當其他部落得知基切人擁有神聖之火後，派遣少女前來竊取火種。托希爾識破計謀，指示基切人以一種特殊的樹皮包裹火種，使少女們帶走的只是冒煙而不燃燒的假火。少女們被認為「觸碰了神聖之物」而招致災禍，其部落因此衰落。托希爾由此彰顯祂既是文明的賜予者，也是族群的界線守護者——祂的火焰區分了「我們」與「他們」。
+### 兩位少女與彩繪斗篷
+
+祭品由鳥獸之血漸漸變為人血。基切始祖暗中擄走落單的路人，偽裝成美洲豹所為。各部族發現真相後，派出兩位美麗的少女什塔赫（Xtah）與什普奇（Xpuch），到「托希爾的浴場」河邊引誘化為少年的三神。神並未上當，反而命始祖畫了三件斗篷，圖案是美洲豹、鷹與黃蜂，交給少女帶回當作信物。各部族的首領試穿時，前兩件無事，第三件上的黃蜂卻活了過來，把人螫得慘叫。敵人的計謀因此失敗，隨後的圍攻也被擊退。
+
+### 庫馬爾卡赫的神殿
+
+基切人後來在庫馬爾卡赫（Q'umarkaj，又名烏塔特蘭 Utatlán）建都，托希爾神殿是城中最高的建築：四面有階梯，外覆彩繪灰泥，十九世紀的旅行者仍看得見美洲豹圖像。《波波爾·烏》記載領主在神前長期齋戒，為子民祈求。這座遺址使托希爾成為少數能把神話、王權與實際建築對應起來的基切神祇。
 
 ## 跨文化對應
 
-| 文化 | 對應神祇／概念 | 共享特徵 |
-|------|-------------|---------|
-| 希臘 | Prometheus（普羅米修斯） | 為人類取得火焰，但希臘版本為「盜火」，馬雅版本為「祈火」 |
-| 印度 | Agni（阿耆尼） | 居於祭祀中心，作為人神之間的媒介 |
-| 中國 | 遂人氏 | 鑽木取火的文明英雄，火焰象徵文明的轉折 |
-| 阿茲特克 | Huitzilopochtli（維齊洛波奇特利） | 部落守護神、戰爭之神、要求人祭，殖民者曾將兩者並列 |
-| 波斯 | Atar（阿塔爾） | 火作為神聖元素，火祭儀式居於宗教核心 |
-| 北歐 | Loki 盜火／Thjálfi | 火作為考驗與契約的象徵，但無對應的部落守護神 |
+- **克察爾科亞特爾（Quetzalcoatl，墨西哥中部）：** 兩者的等同是《波波爾·烏》自己提出的，反映後古典期高地馬雅王族對「圖蘭」的共同起源宣稱。
+- **普羅米修斯（Prometheus，希臘）：** 都講人類如何得到火，方向卻相反。普羅米修斯為人類盜火而自己受罰；托希爾擁有火，要人類付出代價。偷火的角色在基切故事裡屬於卡克奇克爾人。
 
 ## 相關神祇
 
-- 協作者：Tepeu 與 Gucumatz（創世神，與托希爾同屬基切創世敘事）、Chaac（雨神，與托希爾訂定水火契約）
-- 守護對象：四位先祖 Balam Quitzé、Balam Acab、Mahucutah、Iqui Balam
-- 化身兄弟：Avilix 與 Hacavitz（三座聖山的守護神）
-- 對應者：Huitzilopochtli（阿茲特克，殖民者並列比較）
+- **[哈卡維茨](jacawitz.md)、阿維利什（Auilix）：** 與他並列的基切守護神
+- **[卡維爾](kawiil.md)：** 古典期閃電與王權之神，部分學者視為前身或近親
+- **[胡拉坎](Huracan.md)：** 《波波爾·烏》創世段落的「一腿」天心之神
 
 ## 出現在
 
-- *Popol Vuh*（波波爾·烏）第三部——賜火、納瓦之爭與火的被竊
-- *Popol Vuh*, trans. Dennis Tedlock, 1985（英文權威譯本）
-- *Popol Vuh: The Sacred Book of the Maya*, trans. Allen J. Christenson, 2003
+- 《波波爾·烏》後半部：圖蘭領神、鑽火、第一次日出、少女與斗篷
+- 相關故事頁：[托希爾賜火](../stories/tohil-fire-origin.md)
 
 ## 參考文獻
 
-- *Popol Vuh*, trans. Dennis Tedlock. Simon & Schuster, 1985.
-- *Popol Vuh: The Sacred Book of the Maya*, trans. Allen J. Christenson. O Books, 2003.
-- Karl Taube. *Aztec and Maya Myths*. University of Texas Press, 1993.
-- Mary Miller & Karl Taube. *An Illustrated Dictionary of the Gods and Symbols of Ancient Mexico and the Maya*. Thames & Hudson, 1993.
-- Michael D. Coe. *The Maya*. 9th ed. Thames & Hudson, 2011.
+- Christenson, Allen J., trans. *Popol Vuh: The Sacred Book of the Maya*. University of Oklahoma Press, 2007.（Mesoweb 提供電子版）
+- Recinos, Adrián, trans. *Popol Vuh: The Sacred Book of the Ancient Quiché Maya*. English version by Delia Goetz and Sylvanus G. Morley. University of Oklahoma Press, 1950.
+- Tedlock, Dennis, trans. *Popol Vuh: The Definitive Edition of the Mayan Book of the Dawn of Life*. Simon & Schuster, 1985.
+- Orellana, Sandra L. "Idols and Idolatry in Highland Guatemala." *Ethnohistory* 28, no. 2 (1981).
+- Taube, Karl A. *The Major Gods of Ancient Yucatan*. Studies in Pre-Columbian Art and Archaeology 32. Dumbarton Oaks, 1992.

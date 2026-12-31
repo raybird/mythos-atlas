@@ -1,62 +1,67 @@
-# 山神與土地神——越南山靈與村社守護
+# 山神如何成為村社守護神：越南的城隍信仰 (Thành hoàng làng)
 
 - **文化：** 越南神話 (Vietnamese Mythology)
+- **關鍵詞：** 城隍 (thành hoàng)、亭 (đình)、敕封 (sắc phong)、傘圓山聖
 
-## 引言
+## 概述
 
-越南民間信仰中，山神（Thần Sơn）與土地神（Thần Đất，又稱 Thổ Địa）長期守護村社與山林，是紅河三角與高山地區農耕社會的核心靈祇。山神主掌山巒、樹木與野獸，土地神則保佑耕作、田疇與村社疆界。每逢春秋祭祀，村民於 Đền Thần（村社廟）與山神廟舉行醮祭，祈求風調雨順、五穀豐登。本頁梳理越南山靈信仰的來源、社會功能與象徵意義，並透過跨文化對照，檢視不同文明如何概念化山靈與土地守護神，以期凸顯越南「人地契約」與社區認同的特殊面貌。
+越南北部的傳統村莊大多有一座「亭」(đình)。它是村民議事、宴飲和辦慶典的公共建築，裡面供奉村社的守護神「城隍」。名稱借自中國的城隍，對象與功能卻大不相同：中國城隍守護城池，並在陰間審理亡魂；越南的城隍守護村落，不管死後審判。
 
-## 越南山神與土地神信仰
+城隍的來歷很多，有開村的先祖、有功的將領，也有山、河等自然神。本頁討論其中一條線索：住在高山上的神，如何走進平原的村亭，成為每個村子自己的保護者。
 
-在越南各村，Đền Thần（村社廟）是社區精神中心，供奉社神（Thần Xã）與本地護山神。山神廟多建於村外山丘或林間，祭祀如 Tản Viên Sơn Thánh（傘圓山聖）與地方山神，祈求護佑山林、防禦水災與野獸侵擾，並與農田灌溉相關。土地神（Thổ Địa）則鎮守每一寸田疇與宅基，農民播種與收穫時先祭土地，祈求土壤肥沃與收成豐收。年節祭祀中，春祭與秋祭最為重要，村社長老主持祭禮，將山神與土地神的恩德與村民記憶連結，強化村社凝聚力與「本土」的歸屬感。社神信仰與山靈崇拜交織，形成越南農耕社會特有的「人地契約」宗教結構。
+## 山上的神：傘圓
 
-## 跨文化對應（10 列對照表）
+最有代表性的例子是[傘圓山聖](../gods/tan-vien-son-thanh.md)。他住在河內西方的巴維山 (Ba Vì)，也就是故事裡的山精 (Sơn Tinh)。雄王為公主招親時，他比水精早一步送到聘禮，娶得公主。水精從此年年興起大水攻山，總是無法取勝，情節見[山精與水精之戰](son-tinh-thuy-tinh-war.md)。
 
-| 文化 | 山神／土地神人物或概念 | 與越南山神／土地神的對照說明 |
-|------|----------------------|--------------------------|
-| 中國 | 土地公／社稷 | 土地公主掌一方水土與村社福祉，社稷社稷祭祀土地與穀物，與越南 Thổ Địa 與社神信仰功能近似，皆以農田與社區為祭祀中心。 |
-| 日本 | 氏神／山神 | 日本氏神鎮守氏族聚落，山神（如大山咋神）護佑山林與農業；與越南村社（Đền Thần）及山神廟在「地縁社群守護」上相通。 |
-| 希臘 | Pan | Pan 是牧羊人、田野與山林之神，居於阿卡迪亞山間，掌管野性與生育；與越南山神對山林與農田的守護相對應，但 Pan 更偏向狄俄倪索斯式的狂歡。 |
-| 北歐 | Landvættir | Landvættir 是守護特定土地、森林與水域的土地精靈，北歐人於土地邊界祭祀以求庇護；與越南村社邊界祭祀與土地神護佑疆界的觀念平行。 |
-| 斯拉夫 | Domovoi | Domovoi 是守護家園與宅基的精靈，居於爐邊，保護家庭成員與家畜；與越南 Thổ Địa 守護宅基與田地的家宅地祇功能相近，範圍較偏向室內。 |
-| 印度 | grāmadevatā | grāmadevatā 是村莊女神，守護村界與農耕，村民於村邊立石或小祠祭祀；與越南 Đền Thần 村社廟與社神祭祀高度相似。 |
-| 埃及 | 山神 | 埃及山神如對應沙漠邊境與採石場的保護神靈，掌管山礦與邊境安全；與越南山神護佑山林與山礦資源相近，但埃及更強調法王權威下的資源控管。 |
-| 美洲原住民 | 山靈 | 多族群（如納瓦霍、印加）將山視為神聖祖先（Apu）與守護靈，山靈掌管水源與農業；與越南山神作為山林水源守護的觀念一致，皆視山為活靈。 |
-| 凱爾特 | aos sí | aos sí 是居於土墳（sidhe）與山丘的精靈，守護土地與自然界；與越南山神與土地神皆居於山丘與田野、守護社群的觀念相通。 |
-| 波利尼西亞 | 地主神 | 波利尼西亞地主神（如各島的土地守護神）掌管土地肥沃與人類生存權利，必須先獲得地主神許可才可耕作；與越南農民祭土地神以求耕作保佑的「人地契約」相似。 |
+這個故事說明平原居民為何需要他。紅河三角洲年年受洪水威脅，能讓山隨水漲高的神，自然也是擋水的神。
 
-## 三段深層分析
+十四世紀的《粵甸幽靈集》（李濟川編，1329 年序）已經蒐集各地受朝廷封號的神靈。傘圓後來列入「四不死」，與扶董天王、褚童子、柳杏公主並稱。巴維山上有下、中、上三座祠。中祠同時供奉傘圓與兩位夥伴：[高山大王](../gods/cao-son-dai-vuong.md)和貴明大王。
 
-1) 山神與土地神作為農耕社會的生產守護者：越南紅河三角洲的稻作社會高度依賴季節性洪水與土壤肥力，山神與土地神分別掌管山林水源與田疇產出，成為農民面對天災與蟲災時的精神支柱。春耕前祭土地神、秋收後感恩山神，將農曆節氣與宗教儀式綁定，使農耕生產週期轉化為社會可預測的節慶與祭祀週期，降低農業風險的不確定性。
+## 走進村亭
 
-2) 村社祭祀作為社會認同與邊界劃分：Đền Thần 村社廟不僅是祭祀場所，更是劃定「內部村民」與「外人」的邊界標誌。參與村社祭祀者即為社區成員，非成員不得越過村界與祭祀範圍。山神與土地神的共同崇拜將個別農戶編入村社集體，強化血緤與地緤的雙重認同，並透過祭祀輪值與祭品分擔，維持社區內部的社會秩序與互助網絡。
+山神成為村社守護神，不需要搬離原來的山。平原的村莊在亭裡設立神位，把他請為本村的城隍，同一位神因此可以同時守護許多村子。各村的城隍彼此沒有上下統屬的關係，供奉同一位神的鄰村，有時會聯合舉辦祭典。
 
-3) 山靈信仰中的自然崇拜與人地契約：越南山靈信仰本質上是對自然力的擬人化與契約化——人類透過祭祀向山神與土地神「繳納」敬意，換取土地與山林的庇護與產出。這種人地契約將自然資源納入道德與宗教秩序，禁止濫伐濫墾，暗含生態永續的倫理；同時，契約一旦破損（如忽視祭祀），即被視為招致災難，強化社群對自然的敬畏與克制。
+河內巴維縣的西塘亭 (Đình Tây Đằng) 是著名的例子。這座木構建築屬於十六世紀莫朝時期，供奉傘圓、高山與貴明三位神。鄰近的瑞飄亭 (Đình Thụy Phiêu) 則留有 1531 年的紀年。山上的三神組合，就這樣原封不動地坐進了村裡的公共大廳。
 
-## 相關主題（站內連結）
+這種轉變改變了神的工作。在山上，他管的是山林與洪水；在村亭裡，他還要見證村規、分配座次、裁決糾紛，並在年度祭典中接受全村的供奉。祭典通常抬著神轎遊行，也有祭水、角力、唱戲和下人棋。
 
-- [山精水精之戰：季風與洪水的神話起源](son-tinh-thuy-tinh-war.md)
-- [土地神／家宅地祇 —— 越南土地神與家宅地祇](../gods/ong-dia-tho-dia.md)
-- [傘圓山聖（Tản Viên Sơn Thánh）](../gods/tan-vien-son-thanh.md)
-- [扶董天王的覺醒：少年英雄救國](thanh-giong.md)
-- [昇龍（Thăng Long, 1010）：金龍見於御舟與一座都城的一千年定名](thang-long-1010.md)
+## 朝廷的手
+
+### 十五世紀的整頓
+
+城隍制度的成形，與後黎朝 (1428–1788) 的宗教政策關係密切。戈爾季延科 (Elena Gordienko) 指出，「城隍」一詞大約從十五世紀起才普遍用來稱呼鄉村的守護神。朝廷重整各地祠祀，要求神靈符合儒家的功德標準。動物形的神、名聲可疑的亡靈，原則上不能進入村亭。
+
+各地神靈的事蹟由官員上報，再由朝廷文臣改寫成漢文「神譜」。1572 年阮炳 (Nguyễn Bính) 編寫了大批神譜，十八世紀阮賢 (Nguyễn Hiền) 又加以抄錄增補。自然神往往因此得到父母、出生地和戰功，變得像歷史人物。山神協助雄王抵禦外敵之類的情節，應放在這個過程中理解。
+
+### 敕封
+
+皇帝以「敕封」授予或確認神的名號，寫在畫有雲龍的厚紙上。阮朝把神靈分為上等、中等、下等三級。敕封平時收藏在亭的內殿，祭典時才請出來。最後一批敕封發於 1924 年，此後制度便告終止。
+
+從朝廷看來，封神等於把地方信仰納入國家秩序。從村民看來，敕封則證明自己的神受到皇帝承認。兩種目的並存，村裡也常保留官方神譜沒有寫進去的故事和禁忌。
+
+## 近代的中斷與復興
+
+1938 年，法國遠東學院向各地村莊發出問卷，收到一萬三千多份關於村神的報告，成為今天研究的重要材料。1945 年以後，北越政府把城隍祭祀視為迷信，許多亭廢棄或毀於戰火。1980 年代經濟改革之後，村民重新修亭、恢復祭典。今天看到的儀式有古老的成分，也有近幾十年重新編排的部分，不宜當成從未改變的傳統。
+
+## 山神與土地神的差別
+
+城隍容易與[土地神](../gods/ong-dia-tho-dia.md)混淆。土地神管一塊地或一戶人家，多半沒有個人事蹟；城隍則守護整個村社，有名號、神譜和敕封。至於都城也有自己的守護神，例如昇龍的[龍肚白馬神](../gods/Long-Do-Bach-Ma.md)。
+
+所以，「山神」說的是神的來歷，「城隍」說的是他擔任的職位。山神可以成為城隍，將軍和開村先祖也可以。許多山神始終只在山上受祭，並未成為村社的守護者。
+
+## 相關頁面
+
+- [傘圓山聖](../gods/tan-vien-son-thanh.md)
+- [高山大王](../gods/cao-son-dai-vuong.md)
+- [越南四不死](../comparisons/four-immortals.md)
+- [山岳崇拜比較](../comparisons/mountain-worship-cross-cultural.md)
 - [越南文化總覽](../index.md)
-- [山靈崇拜跨文化比較](../comparisons/mountain-worship-cross-cultural.md)
-- [眾山之神主題](../../../themes/mountain-of-gods.md)
-
-## 出現在
-
-本頁收錄於 `cultures/vietnamese/stories/` 子目錄，是越南文化索引故事中的「山神／土地神與村社守護」條目，連結至越南文化總覽與跨文化比較索引，亦與山神（Sơn Tinh）、土地神（Thổ Địa／Ông Địa）等神祇頁交叉參照。
 
 ## 參考文獻
 
-1. Overmyer, Daniel L. (1986). *Folk Buddhist Religion in a Vietnamese Village*. Berkeley: University of California Press.
-2. Kishimoto, Mioyo (2003). *Village Religion in Vietnam: The Transformation of a Social Order*. Kyoto: Kyoto University Press.
-3. Geertz, Clifford (1973). *The Interpretation of Cultures: Selected Essays*. New York: Basic Books.
-4. Eliade, Mircea (1987). *The Encyclopedia of Religion*. New York: Macmillan Publishing Company.
-5. Spiro, Melford E. (1982). *Buddhism and Society: A Great Tradition and Its Burmese Vicissitudes* (2nd ed.). Berkeley: University of California Press.
-6. Dardess, John (1983). *Confucianism and Autocracy: Professional Elites in the Founding of the Ming Dynasty*. Berkeley: University of California Press.
-7. Werner, E. (1963). *Vietnamese Social Structure: The Village and the City*. Saigon: Institute of Social Research.
-8. Hanks, Lucien (1962). *Merchants and the Mandarins: The Politics of Trade in a Vietnamese Province*. Ithaca: Cornell University Press.
-9. Hanks, Lucien & Hanks, Dumas (1972). *Village Vietnam*. Ithaca: Cornell University Press.
-10. Vickery, Michael (1998). *Cambodia: History and Society*. Chiang Mai: Silkworm Books.
+- Gordienko, Elena. "Vietnamese Tutelary Spirits (Thành Hoàng): History of the Cult and Its Current State." *Man and Culture*, no. 5 (2022): 62–76. https://doi.org/10.25136/2409-8744.2022.5.38950
+- Nguyễn Văn Khoan. "Essai sur le đình et le culte du génie tutélaire des villages au Tonkin." *Bulletin de l'École française d'Extrême-Orient* 30 (1930).
+- Dror, Olga. *Cult, Culture, and Authority: Princess Liễu Hạnh in Vietnamese History*. University of Hawaiʻi Press, 2007.
+- Nguyễn Gia Hùng. *The Cult of Village Guardian Deities in Contemporary Vietnam: The Re-invention of a Tradition*. Thesis, University of Wollongong. https://ro.uow.edu.au/theses/4762
+- Lý Tế Xuyên（李濟川）編，*Việt điện u linh tập*（《粵甸幽靈集》），1329 年序。
+- Bình An. "Tu bổ, tôn tạo đền Thượng, đền Trung: Bảo tồn, gìn giữ và phát huy các giá trị văn hoá, kiến trúc xứ Đoài." *Kiến trúc Việt Nam*, no. 248–249 (2024).

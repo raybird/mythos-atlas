@@ -1,66 +1,59 @@
-# K'awiil (卡威爾) — 雷電、王權與王朝延續之神
+# 卡維爾 (K'awiil / God K)
 
-- **文化：** 馬雅神話 (Mayan Mythology)
-- **職掌：** 雷電、王權正統、戰爭、豐收、王朝延續
-- **象徵：** 雙頭蛇杖、長鼻蛇頭、火焰從額頭冒出、石槌雷電
-- **阿茲特克對應名：** Tlaloc（特拉洛克）部分特徵重疊
+- **文化：** 馬雅神話 (Maya Mythology)
+- **職掌：** 閃電、王權與世系、種子與豐饒
+- **別名：** K'awil、Kawil；學界編號「K 神」（God K）；帕倫克三神之一的 GII；後古典期尤卡坦稱阿·博隆·查卡布（Ah Bolon Dzacab）
 
 ## 概述
 
-K'awiil（卡威爾，又譯卡威爾、K'inich K'awiil）是古典期馬雅文明中最具政治意義的神祇之一。其名字源自馬雅語 k'ahk'（火）與 wi'il（延伸），合意為「火焰延伸者」，引申為「擁有權力的人」或「雷電持有者」。在古典期（約 250-900 CE）的馬雅銘文與藝術表現中，K'awiil 是與王權合法性最密切相關的神祇——幾乎所有馬雅國王在即位、戰勝或舉行重大儀式時，都會描繪自己手持 K'awiil 的雙頭蛇杖，以此宣示其統治乃受神所授。
+卡維爾是古典期馬雅銘文與圖像中最常見的神之一。他容易辨認：鼻吻長而上翹，額頭嵌著一面鏡子，鏡中插入冒煙的火炬、石斧或雪茄，一條腿是**蛇**。單腿與冒煙的斧刃都指向閃電——劈開天空的火，落地時留下燧石般的斧頭。
 
-K'awiil 的典型形象極具辨識度：他的右腿常以一條蜿蜒的蛇替代（或從膝蓋以下化為蛇形），額頭或鼻樑上冒出一根雙頭蛇，蛇身從頭部向兩側延伸形成蛇杖。他的鼻子異常長且向下彎曲，有時帶有火焰裝飾。在帕倫克（Palenque）、蒂卡爾（Tikal）、科潘（Copán）等主要馬雅城邦的石碑、楣梁與玉器中，K'awiil 的形象反覆出現，且幾乎總是與統治者的個人形象並列——這暗示 K'awiil 既是保護神，也是王權本身的神格化身。
+十九世紀末至二十世紀初，舍爾哈斯（Paul Schellhas）以字母替抄本神祇編號，他得到的是「K」，因此稱為 K 神；「GII」則是他在帕倫克（Palenque）三位守護神中的編號，兩套系統不可混用。一九八〇年代，斯圖爾特（David Stuart）依據奇琴伊察的音節拼寫，讀出神名 *k'awiil*。這個詞的意思仍在討論，有人解為「有力者」，也有人從祭品與充裕的食物著眼。
 
-## 神話事蹟
+## 形象與職掌
 
-### 王權授予與雷電之力
+### 握在王者手中的閃電
 
-在馬雅宇宙觀中，雷電是天界與地界之間最直接的能量交流。K'awiil 作為雷電之神，掌握著劈開天空、降下暴雨的力量——而這正是農業文明生死攸關的能力。古典期銘文記載，國王在即位典禮上會經歷一場「K'awiil 降靈」儀式：國王手持蛇杖（象徵 K'awiil），蛇杖的蛇頭張口吐出火焰或閃電，代表神力注入統治者體內。科潘第十五代國王「18 紙兔」(18 Rabbit / Waxaklajuun Ubaah K'awiil) 的石碑上，國王雙手各持 K'awiil 杖，蛇杖從地面升起，象徵王權從大地深處獲得力量。
+古典期石碑上的國王經常手持一件小型的卡維爾像，學界稱為「人偶權杖」（Manikin Scepter）。陶布（Karl Taube）等人指出，它其實是一把閃電斧：神的身體是斧柄，額上的石刃是斧頭，蛇足是握把。提卡爾（Tikal）一九五號墓出土四尊外覆灰泥的木雕卡維爾，頭部就裝成斧刃的樣子，胸前捧著鏡子。雨神[恰克](Chaac.md)也常揮舞這樣的斧頭，因此卡維爾既是一位神，也是另一位神的武器。
 
-在戰爭場景中，K'awiil 的蛇杖被用作武器。蒂卡爾的戰爭石碑描繪國王用蛇杖擊敗敵人，蛇杖噴出的火焰吞噬戰敗者。這不僅是軍事勝利的記錄，更是宇宙秩序（由 K'awiil 代表的神聖王權）戰勝混沌力量的神話重演。
+銘文中，「抓握卡維爾」的字組用來表示統治者即位或取得王權。王名也常納入他的名字，最有名的是科潘（Copán）第十三任國王**瓦沙克拉胡恩·烏巴赫·卡維爾**（Waxaklajuun Ubaah K'awiil，舊稱「十八兔」）。他在六九五年即位，七三八年被基里瓜（Quiriguá）國王俘獲斬首。
 
-### 與玉米循環的關聯
+### 蛇口中的祖先
 
-部分學者認為 K'awiil 與玉米的生長週期存在深層聯繫。雷電帶來的暴雨是玉米豐收的必要條件，而 K'awiil 的蛇形腿部可能象徵地下根系或水脈。在尤卡坦半島的口傳傳統中，雨季的第一聲雷被稱為「K'awiil 的呼吸」，標誌著農耕季節的開始。一些後古典期的陶器描繪 K'awiil 站在玉米田中，蛇杖指向地面，暗示他同時掌管著地上的作物與天上的雷雨。
+卡維爾的蛇足常延伸成大蛇，從張開的蛇口吐出祖先或神靈。亞斯奇蘭（Yaxchilan）二十五號門楣記錄六八一年的一次儀式，動詞是「召喚卡維爾」（*tzak k'awiil*）；畫面上，一位持矛戰士從巨蛇口中現身，面對仰望的王室女性。閃電在這裡成了連接人間與祖先世界的通道，也說明了為何他與王朝世系的關係如此緊密。
 
-### 冥界旅程與再生
+### 種子與食物
 
-在某些地區的傳統中，K'awiil 被認為會在夜間穿越冥界 Xibalba，為死者帶來最後的審判。他的蛇形腿被解讀為冥界通道的化身——死者在冥界旅程中需要經過一條蛇形隧道，而 K'awiil 就是守衛這條隧道的神祇。在帕倫克銘文的宇宙觀描述中，K'awiil 出現在冥界第三層，象徵死亡與再生之間的轉化力量。
+在帕倫克，葉形十字神廟（Temple of the Foliated Cross）紀念 GII 的誕生，神廟的主題是玉米與水生植物。後古典期《德勒斯登抄本》（Dresden Codex）把 K 神與玉米字符畫在一起；尤卡坦的《奇蘭巴蘭書》裡，博隆·查卡布則帶著一包種子。中美洲不少民族相傳，玉米原本藏在山岩內，由閃電劈開才得以取出，把雷電與糧食放在同一位神身上就有了神話上的理由。
+
+## 後古典期的變化
+
+蘭達（Diego de Landa）記載，在名為「坎」（Kan）的年份，尤卡坦人要在新年儀式中製作並供奉博隆·查卡布的像。這個名稱通常解作「九代」或「多代」，正與世系的意義相連；塞勒（Eduard Seler）最早提出他就是 K 神，這個看法已被普遍接受。《德勒斯登抄本》第二十五頁的新年場面畫有同一位神。後古典期的 K 神往往不再有蛇足，額上的煙斧也少見，但長鼻仍在。
+
+古典期銘文另有一種八百一十九日的循環，把日期與四方、四色配在一起，文中的主角就是卡維爾。它的天文意義至今仍有不同解釋。
 
 ## 跨文化對應
 
-| 馬雅 K'awiil | 對應神祇 | 文化 | 共通點 |
-|---|---|---|---|
-| 雷電與王權結合 | Indra（因陀羅） | 印度 | 雷神同時為戰神與王權保護者 |
-| 蛇杖作為王權象徵 | Uraeus（蛇形冠飾） | 埃及 | 蛇象徵神聖王權 |
-| 雷電帶來暴雨 | Thor（索爾） | 北歐 | 雷神掌管風雨與農業 |
-| 雙頭蛇形象 | Apophis/Apep（巨蛇） | 埃及 | 蛇形生物連結宇宙各界 |
-| 雷電與農業豐收 | Tlaloc（特拉洛克） | 阿茲特克 | 雨神直接關聯作物生長 |
-| 雷電劈開天地 | Perkūnas（佩爾庫納斯） | 波羅的海 | 雷神以力量分離天界與地下 |
-| 王權由神授予 | Mandate of Heaven（天命） | 中國 | 統治者受天命而治 |
+- **特斯卡特利波卡（Tezcatlipoca，墨西哥中部）：** 名字意為「冒煙的鏡子」，常失去一足，以鏡或蛇代替，也與王權有關。兩者的圖像相近，陶布等人都討論過；但他的動物分身是美洲豹，卡維爾則與蛇相連，兩神並不等同。
+- **托希爾（Tohil，基切馬雅）：** [托希爾](Tohil.md)掌火與雷雨，並是王族的守護神。特德洛克（Dennis Tedlock）認為 K 神是他的前身，根據之一是「火炬／黑曜石」等詞的諧音。
+- **因陀羅的金剛杵（Vajra，印度）：** 同樣把閃電做成可握的武器，並用以象徵主權。這是主題相似，沒有歷史關聯。
 
 ## 相關神祇
 
-- **Itzamna（伊薩姆納）**：至高創世神，K'awiil 的上級神格
-- **Chaac（查克）**：雨神，與 K'awiil 共同掌管降水，但 Chaac 更側重農業降雨
-- **Ah Puch（阿普奇）**：死神，K'awiil 在冥界的對應
-- **Hunab Ku（胡納布庫）**：至高唯一神，K'awiil 的力量最終源頭
-- **Ix Chel（伊希切爾）**：月亮女神，部分版本中與 K'awiil 配對
-- **Bacab（巴卡布）**：四根天柱之神，支撐天空的四位兄弟
+- **[恰克](Chaac.md)：** 以卡維爾為閃電斧的雨神
+- **[胡拉坎](Huracan.md)：** 《波波爾·烏》中的「一腿」閃電之神，常與卡維爾的單腿比較
+- **[伊察姆納](Itzamna.md)：** 古典期圖像中常與卡維爾同場的老神
 
 ## 出現在
 
-- 蒂卡爾 (Tikal) 石碑群 — 王權授予場景
-- 科潘 (Copán) 碑林 — 國王手持蛇杖浮雕
-- 帕倫克 (Palenque) 銘文 — 冥界旅程敘事
-- 波南帕克 (Bonampak) 壁畫 — 戰爭場景中的雷電意象
-- 德勒斯登手抄本 (Dresden Codex) — 曆法儀式中的雷電周期
-- 伯納德諾·德·薩哈根《新西班牙通史》(Florentine Codex) — 後期口傳記錄
+- 提卡爾、帕倫克、亞斯奇蘭、科潘等地的石碑、門楣與陶器
+- 《德勒斯登抄本》新年頁
+- 蘭達《尤卡坦風物志》坎年新年儀式
 
 ## 參考文獻
 
-- Linda Schele & David Freidel. *A Forest of Kings: The Untold Story of the Ancient Maya*. William Morrow, 1990.
-- Karl Taube. "The Birth of an Obsidian Lord: The Iconography of the Classic Maya Supernatural." *Third Palenque Round Table*, 1985.
-- Simon Martin & Nikolai Grube. *Chronicle of the Maya Kings and Queens*. Thames & Hudson, 2000.
-- Michael D. Coe. *Breaking the Maya Code*. Thames & Hudson, 1992.
-- David Stuart. "The Idea of Loss in Classic Maya Inscriptions." *The Art of Urbanism: How Mesoamerican Cities Represented Themselves in Architecture and Imagery*, 2008.
+- Taube, Karl A. *The Major Gods of Ancient Yucatan*. Studies in Pre-Columbian Art and Archaeology 32. Dumbarton Oaks, 1992.
+- Valencia Rivera, Rogelio. *K'awiil: El dios maya del rayo, la abundancia y los gobernantes*. Archaeopress, 2022.
+- Valencia Rivera, Rogelio. "K'awiil y el calendario maya de 819 días." *Estudios de Cultura Maya* 53 (2019).
+- Martin, Simon, and Nikolai Grube. *Chronicle of the Maya Kings and Queens*. 2nd ed. Thames & Hudson, 2008.
+- Schellhas, Paul. *Representation of Deities of the Maya Manuscripts*. Papers of the Peabody Museum 4.1. Peabody Museum, Harvard University, 1904.

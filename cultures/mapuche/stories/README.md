@@ -8,7 +8,6 @@
 | [Chonchon飛頭傳說](Chonchon飛頭傳說.md) | Chonchon飛頭傳說 |
 | [Colo-Colo蛇鼠傳說](Colo-Colo蛇鼠傳說.md) | Colo-Colo蛇鼠傳說 |
 | [El-Cuero湖中怪獸](El-Cuero湖中怪獸.md) | El-Cuero湖中怪獸 |
-| [Küyen七日之瘡](Küyen七日之瘡.md) | Küyen七日之瘡 |
 | [Lautaro智取西班牙人](Lautaro智取西班牙人.md) | Lautaro智取西班牙人 |
 | [Machi降伏水狐蛇](Machi降伏水狐蛇.md) | Machi降伏水狐蛇 |
 | [machitun-machi-healing](machitun-machi-healing.md) | machitun-machi-healing |

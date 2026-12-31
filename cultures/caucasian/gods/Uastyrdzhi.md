@@ -1,64 +1,74 @@
-# 烏亞斯特爾吉（Uastyrdzhi / Wasgergi）— 高加索戰神與旅者守護神
+# 瓦斯提爾吉 (Uastyrdzhi / Wastyrdžy)
 
-- **文化：** 高加索神話 — 納爾特史詩（Caucasian, Ossetian/Circassian Mythology）
-- **職掌：** 戰神、旅者保護者、誓約守護者、狼之主、男性力量之神
+- **文化：** 高加索神話 — 奧塞提亞傳統 (Ossetian Mythology)
+- **原文：** 奧塞提亞語鐵方言 (Iron) Уастырджи；迪戈爾方言 (Digor) Уасгерги
+- **職掌：** 男性、旅人與戰士的保護者，誓約的監督者
+- **對應聖人：** 聖喬治 (Saint George)
 
 ## 概述
 
-Uastyrdzhi（奧塞提亞語：Уастырджи，切爾克斯語：Wasgergi）是高加索納爾特神話中最重要的男性神祇之一，地位僅次於創世神 Xwycau。他是戰士的保護者、旅者的嚮導、誓約的見證者。基督教化後，Uastyrdzhi 被等同於聖喬治（Saint George）——但他在民間信仰中的實際功能遠超基督教聖人的範疇。
+瓦斯提爾吉是奧塞提亞人最重要的神靈之一，形象是騎白馬、留長鬚的騎士。名字本身就是「聖喬治」：前半的 uas-／wac- 帶有「神聖」的意思，後半是喬治的當地讀法。
 
-在奧塞提亞人的傳統中，Uastyrdzhi 被稱為「男性的神」——女性在祈禱時不可直呼其名，而以「Lægty Dzuar」（男性的守護者）代稱。此禁忌反映了他在性別角色中的極端分野：他賜予男性戰士勇氣與力量，保護男性旅者遠離危險，同時懲罰那些違背誓約或侵犯榮譽者。他的鬍鬚不可剃除，他的像徵物為劍與白馬——這些元素後來全部被併入聖喬治的圖像學。
+他保護離家在外的男人，也就是旅行者、戰士、獵人，甚至劫掠者。他也監督誓言。女性不可直呼他的名字，要改稱「男人的聖者」(Лæгты дзуар, Lægty Dzuar)。
+
+名字來自基督教，角色卻不完全像教會裡的聖人。伊朗學研究常把他與古伊朗的密特拉 (Mithra) 比較，因為兩者都掌管誓約，也都與戰士有關。這種連結可以解釋一些特徵，但沒有直接文獻證明他就是改名的密特拉。
 
 ## 神話事蹟
 
-### 納爾特英雄的庇護者
+### 德澤拉莎的墓中
 
-Uastyrdzhi 在納爾特史詩中扮演關鍵的保護者角色。當納爾特英雄們出征時，必須向他獻祭白馬或公羊，以獲得戰鬥的庇護。他時常騎著白馬巡遊高加索山脈，幫助迷路的旅者、懲罰強盜與不義之徒。納爾特人出征前的祈禱詞中必呼喚他的名字：「Uastyrdzhi，白馬的騎士，指引我的劍鋒，堅固我的盾牌。」
+瓦斯提爾吉在納爾特史詩 (Nart sagas) 中並不總是正派的保護者。最著名的一則故事與水神[頓貝特爾](donbettyr.md)的女兒[德澤拉莎](Dzerassa.md)有關。
 
-### 狼群的統治者
+他垂涎德澤拉莎，生前未能得逞。德澤拉莎臨終前吩咐兒子們看守她的墓。瓦斯提爾吉趁守衛離開，進入墓室，與死者結合。過了一段時間，墓中傳出嬰兒的哭聲，人們發現了[薩塔娜](Satana-Nart-Wisdom.md)。她後來成為納爾特人最有智慧的女主人。同一座墓裡還生出良馬與獵犬。
 
-Uastyrdzhi 與狼的連結極其密切。傳說中他是狼群的主人——狼不攻擊祭品上刻有 Uastyrdzhi 標記的人。在奧塞提亞民間信仰中，狼被稱為「Uastyrdzhi 的狗」——若狼群襲擊家畜，被視為 Uastyrdzhi 的懲罰。此信仰與北歐奧丁的狼（Geri 與 Freki）以及阿波羅的狼屬性形成有趣的平行。
+史詩最重要的女性，出自這樣一次越界。故事沒有替他辯護，也沒有把他當成聖人來美化。它把騎士的力量、死亡與生育連在一起。詳見[德澤拉莎的眼淚](../stories/dzerassa-nart-birth.md)。
 
-### 誓約的見證者
+### 旅途中的騎士
 
-Uastyrdzhi 是至高誓約的見證者與執行者。在傳統奧塞提亞訴訟中，當事人須在 Uastyrdzhi 的聖所（Dzuar）前發誓——若發假誓，Uastyrdzhi 將以狼群或戰亂降災。此功能使他不僅是軍事保護神，更是社會秩序的守護者，與希臘的 Zeus Horkios（誓約宙斯）或羅馬的 Dius Fidius 完全平行。
+在其他傳說裡，他常突然現身，為納爾特英雄指路、作客，或把他們帶到遠方。奧塞提亞人出門前向他祈求平安，道路旁也有他的聖所。阿拉吉爾峽谷的奧塞提亞軍用公路上，有一座現代雕像把他塑造成從山壁躍出的騎士。
 
-### 聖喬治的融合
+## 聖所與節日
 
-公元四世紀基督教傳入高加索後，Uastyrdzhi 的形象與聖喬治屠龍傳說發生融合。但值得注意的是，融合保留了大部分本土元素：白馬、庇護旅者、戰士形象——新增的「屠龍」功能則被解釋為 Uastyrdzhi 對抗混沌力量的延續。在北奧塞提亞，聖喬治節（11月23日）至今以 Uastyrdzhi 的名義慶祝，祭祀儀式融合了基督教祈禱與傳統的動物犧牲。
+- **吉奧爾古巴 (Джиоргуыба)。** 十一月舉行的節日，也成為奧塞提亞語中十一月的名稱。人們獻祭一歲的公牛。早在祭典之前，牛的右角就被切去，表示牠已屬於瓦斯提爾吉。
+- **雷科姆 (Реком)。** 北奧塞提亞採伊河谷的木造聖所，六月中旬有重要祭典。
+- **赫塔格聖林 (Хетаджы къох)。** 位於阿拉吉爾附近。傳說阿蘭王子赫塔格為躲避追兵逃到這裡，樹林移來掩護他。七月的祭典至今仍吸引大批信眾。
 
-## 跨文化對應
+三處場合都以男性為主。圖伊特指出，阿布哈茲、奧塞提亞與喬治亞多數地區的聖所，傳統上都限制育齡女性接近。
 
-| 高加索（Uastyrdzhi） | 對應神祇 | 文化 | 共享要素 |
-|---------------------|---------|------|---------|
-| 白馬騎士、戰士之盾 | 聖喬治（St. George） | 基督教 | 屠龍、白馬、保護戰士 |
-| | Odin（奧丁） | 北歐 | 狼為侍從、巡遊世界、戰士之魂 |
-| | Mars（瑪爾斯） | 羅馬 | 戰神、男性力量、農業保護 |
-| | Indra（因陀羅） | 印度吠陀 | 戰神、雷電、保護戰士階級 |
-| 誓約見證者 | Zeus Horkios | 希臘 | 誓約的監督與復仇 |
-| 旅者保護者 | Hermes（荷米斯） | 希臘 | 道路之神、旅者庇護 |
-| 狼群之主 | Apollo Lykaios（阿波羅） | 希臘 | 狼的屬性、牧群保護 |
-| 聖喬治節祭祀 | 傳統戰神崇拜 | 全球 | 男性成年禮、戰士入門儀式 |
+## 聖喬治在高加索
 
-## 相關神祇
+瓦斯提爾吉不是孤立的例子。人類學者圖伊特 (Kevin Tuite) 比較高加索各地後發現，喬治亞的吉奧爾吉 (Giorgi)、斯瓦涅季的 Ǯgəræg、阿布哈茲的 Airg，都保護離開家園、到外地求取利益的男人。獵人、旅行者、戰士和盜馬賊都在此列。
 
-- Xwycau（造物主，Uastyrdzhi 的上級）
-- Washtin（戰神／命運之神，與 Uastyrdzhi 功能重疊）
-- Tutyr（狼神，Uastyrdzhi 的從屬）
-- Fælværa（牛羊保護神，與動物保護相關聯）
-- Donbettyr（水神，Uastyrdzhi 保護陸路，Donbettyr 為水路）
-- Sosruko（納爾特英雄，Uastyrdzhi 的人間化身之一）
+在這些傳統裡，家屋、灶火與女性屬於內部，山林、道路與掠奪屬於外部。騎馬的聖者掌管的正是外部。這也能說明女性為何與他的名字保持距離。
 
-## 出現在
+奧塞提亞語還可以用複數稱呼他，好像有許多位瓦斯提爾吉，分屬不同的聖所或家族。把他想成一位只有單一傳記的神，反而不合當地的用法。
 
-- 納爾特史詩（作為保護神多次介入）
-- 奧塞提亞傳統祈禱詞（出征前必呼之名）
-- 聖喬治節（11月23日，融合基督教與本土儀式）
-- 高加索地區的誓約儀式與訴訟傳統
+卡巴爾達語也有借自同一名稱的形式。不過，本頁描述的神話與祭儀屬於奧塞提亞傳統，不能直接套用到切爾克斯人身上。
+
+## 常見的混淆
+
+- **他不是狼群之主。** 奧塞提亞傳統中掌管狼的是[圖提爾](Tutyr.md)，名稱與推羅的聖狄奧多祿有關。牧人向圖提爾祈求，請他約束狼群。
+- **屠龍不是他的主要故事。** 聖像中的聖喬治常在屠龍，民間故事裡的瓦斯提爾吉則以騎馬、旅行和保護男性為主。
+- **他不是最高神。** 位居眾神之上的是[赫維曹](Xwycau.md)，瓦斯提爾吉是介於至高神與人之間的眾多聖者之一。
+- **希臘的宙斯與荷米斯只有局部相似。** 前者監督誓言，後者保護旅人。兩項功能集中在同一位騎士身上，是高加索傳統的特色。
+
+## 今天的信仰
+
+蘇聯解體後，瓦斯提爾吉崇拜明顯復興，成為奧塞提亞民族認同的重要象徵。部分人士推動「瓦茨丁」(Uatsdin) 信仰，把民間習俗整理成承自斯基泰人與阿蘭人的本土宗教。福爾茲 (Richard Foltz) 認為，這種復興與國族建構關係密切。東正教會的態度則有保留：他們尊崇聖喬治，但不接受獻祭與部分民間禁忌。
+
+許多奧塞提亞人不覺得需要二選一。對他們來說，瓦斯提爾吉與聖喬治可以是同一位，也可以在不同場合有不同的意義。
+
+## 相關頁面
+
+- [圖提爾](Tutyr.md)
+- [巴拉斯提爾](Barastyr.md)
+- [誓火與背誓之罰](../comparisons/oath-perjury-cross-cultural.md)
+- [狼神比較](../comparisons/wolf-gods-cross-culture.md)
 
 ## 參考文獻
 
-- Dumézil, Georges. *Romans de Scythie et d'alentour*. Payot, 1978.（烏亞斯特爾吉的詳細比較分析）
-- Tuite, Kevin. *The Meaning of the Nart: The Social Context of a Caucasian Epic*. University of Chicago, 1996.
-- 北奧塞提亞國立大學民俗學檔案（聖喬治節田野調查記錄）
-- Charachidzé, Georges. *La Mémoire indo-européenne du Caucase*. Hachette, 1985.（烏亞斯特爾吉的印歐根源）
+- Salbiev, Tamerlan, and Richard Foltz. "Uastyrdži." *Encyclopaedia Iranica*. https://www.iranicaonline.org/articles/uastyrdzi/
+- Tuite, Kevin. "Representations of George and His Female Counterpart in Caucasus Vernacular Religion and Folklore." *Contemporary Issues of Literary Studies* 14 (2020). https://cils.openjournals.ge/index.php/cils/article/view/3920
+- Charachidzé, Georges. "The Religion and Myths of the Ossets." In *American, African, and Old European Mythologies*, edited by Yves Bonnefoy. University of Chicago Press, 1993.
+- Foltz, Richard. "Scythian Neo-Paganism in the Caucasus: The Ossetian Uatsdin as a 'Nature Religion'." *Journal for the Study of Religion, Nature and Culture* 13, no. 3 (2019): 314–332.
+- Colarusso, John, and Tamirlan Salbiev, eds. *Tales of the Narts: Ancient Myths and Legends of the Ossetians*. Translated by Walter May. Princeton University Press, 2016.

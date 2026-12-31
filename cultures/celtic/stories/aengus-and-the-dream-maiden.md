@@ -62,7 +62,7 @@
 - 另一世界與彼岸（對照 [另一世界與冥界跨文化比較](../comparisons/otherworld-afterlife-cross-cultural.md)）
 - 主權神女的血統（對照 [凱爾特主權女神與跨文化神聖王權女性比較](../comparisons/sovereignty-goddess-comparative.md)）
 - 變身與不可婚配的禁令（對照 [魔法大鍋跨文化比較](../comparisons/魔法大鍋跨文化比較.md)）
-- 神族戰爭的後果（對照 [莫伊圖拉之戰](莫伊圖拉之戰.md)）
+- 神族戰爭的後果（對照 [莫伊圖拉之戰](second-battle-of-mag-tuired.md)）
 
 ## 參考文獻
 

@@ -1,67 +1,78 @@
-# 西藏死者之書——巴度度中陰與死亡轉生
+# 《中陰聞教得度》：四十九日的亡者旅程 (Bardo Thödol)
 
 - **文化：** 西藏神話 (Tibetan Mythology)
+- **原文：** 藏語 བར་དོ་ཐོས་གྲོལ (bar do thos grol)，意為「在中間狀態藉由聽聞而解脫」
+- **通稱：** 《西藏度亡經》、《西藏生死書》（後者容易與索甲仁波切的同名現代著作混淆）
+- **所屬文獻：** 噶瑪林巴伏藏《寂靜忿怒尊密意自解脫》(Zab chos zhi khro dgongs pa rang grol)
 
-## 引言
+## 概述
 
-《西藏死者之書》（巴度度，Bardo Thödol，全名《巴度度解脫之聞法自在本尊大手印》）是西藏佛教關於死亡中陰與轉生的經典，相傳由蓮花生大士所藏、卡瑪林巴（Karma-gling-pa）於 14 世紀發現。本頁目的在於梳理巴度度過程中亡者所經歷的各種狀態，並與全球各文化的死亡來世觀進行跨文化比較，凸顯死亡作為過渡而非終結的共通智慧。
+《中陰聞教得度》是寧瑪派的度亡文本，在臨終者或亡者身旁誦讀。「中陰」(bar do) 指兩個狀態之間的過渡，最常用來指死亡與再生之間的一段時間。
 
-## 巴度度中陰的四十二日與六種巴度
+文本相信亡者仍能聽見聲音，所以一再呼喚他的名字，告訴他眼前出現的是什麼、該怎麼辦。全書反覆說明同一件事：光、聲音、慈悲的佛與可怕的忿怒尊，都是自己心識的顯現。只要認出來，就能當下解脫。
 
-巴度度（Bardo）指死亡後至投胎前的中間狀態，傳統上為期四十九日，分為中陰巴度、眾生相巴度與求生巴度三大階段。中陰巴度（約前七日）亡者分離肉體，聽聞往生咒與經文指導；眾生相巴度（約第二至第三七）顯現光明與恐怖相，業力顯現於心境；求生巴度（約第四至第七七）亡者投胎求生，生者誦經超度可助其解脫。六種巴度更廣泛涵蓋生、夢、定、死、中陰、極等全人生轨迹，其中死亡中陰為業力成熟與轉生的關鍵期。聆聽經文被認為能讓亡者認清光明本性，避免投入惡趣。
+## 文本的來歷
 
-## 跨文化對應（10 列對照表）
+### 傳統的說法
 
-| 文化 | 死亡中陰／來世過渡人物或概念 | 與巴度度的對照說明 |
-|------|----------------------------|-------------------|
-| 埃及 | 《亡者之書》、心臟稱重儀式、安努比斯 | 亡者需經冥界審判，心臟與羽毛稱重決定來世，類似巴度度中業力顯現與光明相考驗 |
-| 希臘 | 俄耳甫斯與冥界之旅、卡戎渡靈 | 亡者渡過冥河、經過審判與試煉，呼應巴度度中亡者穿越中陰的過渡過程 |
-| 日本 | 黃泉國、伊邪那美、須佐之男命 | 伊邪那岐赴黃泉尋妻、黃泉比良坂的過渡，與巴度度中陰的過渡狀態相對照 |
-| 中國 | 招魂（《招魂》）、超度（《地藏經》） | 招魂召回亡魂、地藏菩薩度脫地獄眾生，與巴度度超度儀式相通 |
-| 墨西哥 | 亡靈節（Día de los Muertos） | 生者與亡靈的年度重聚，體現生死界線的暫時性與中陰的連結 |
-| 印加 | 安第斯祖先崇拜、Supay 冥界 | 祖先靈魂守護後裔、Supay 統治冥界礦藏，類似巴度度中亡者與生者的關係 |
-| 蘇美爾 | 《吉爾伽美什》恩基都冥界、Ereshkigal | 恩基都下冥界敘述冥界狀態，與巴度度中亡者的中間狀態對照 |
-| 印度 | 《薄伽梵歌》業力與轉生 | 業力決定轉生、輪迴不息，與巴度度業力顯現與求生巴度直接對應 |
-| 斯堪的納維亞 | 幫寧（Hel）與霜之國（Niflheim） | 幫寧統治病死老死者之國，類似巴度度中不同業力導向的不同來世歸宿 |
-| 愛爾蘭 | 《塔納》中間世界（Otherworld） | 象牙塔（Tech Duinn）為亡者集結之所，類似巴度度中亡者暫時停留的中陰狀態 |
+依寧瑪派傳統，這部教法由八世紀的[蓮花生](../gods/Padmasambhava.md)所作，弟子[伊喜措嘉](../gods/Yeshe-Tsogyal.md)筆錄，藏在藏地的岡波達山。十四世紀時，伏藏師噶瑪林巴 (Karma Lingpa) 將它取出。這類埋藏後再被發現的經典稱為「伏藏」(gter ma)，參見[伏藏傳統比較](../comparisons/hidden-teachings-comparison.md)。
 
-## 三段深層分析
+### 史學的看法
 
-### 死亡作為過渡而非終結，中陰作為業力顯現的關鍵期
+目前可以追溯的文本歷史，從噶瑪林巴的時代開始。奎瓦斯 (Bryan J. Cuevas) 研究後指出，它原本不是一本獨立的書，而是大型儀軌集的一部分，內容經過數代傳承者整理，才逐漸成為固定的喪葬用書。
 
-在巴度度觀中，死亡並非存在的終結，而是意識從肉體分離後進入中間狀態的過渡期。四十九日中陰期是業力種子成熟、顯現為各種光景與心境的關鍵時期。亡者在沒有肉體束縛的狀態下，其生前累積的業力直接投射為光明或恐怖的相，決定最終的轉生去向。此觀點凸顯了生前修行與臨終正念的重要性——死亡不是消滅，而是意識轉換維度的過程，中陰則是業力力量最為顯現、最具轉化潛能的門檻。
+中陰的觀念則早得多。說一切有部等部派承認死亡與再生之間有「中有」，上座部則否認。《俱舍論》與《大毘婆沙論》記錄了中有最長七個七日的說法，四十九日的喪期便與此有關。
 
-### 聆聽與指導：生者對死者的語言責任與超度倫理
+## 亡者的旅程
 
-巴度度經文強調生者對亡者誦經與指導的責任。亡者在中陰期仍能聽聞生者的聲音，經文的誦讀能提醒亡者認清光明本性、避免被恐怖相嚇倒而投入惡趣。這確立了生者對死者的語言倫理：生者的語言不僅是紀念，更是實質的超度行為，能影響亡者的來世去向。此超度倫理體現了生死關係的連續性與生者對亡者的持續責任，超越了死亡帶來的永恆分離。
+### 一、臨終中陰：明光
 
-### 光明與恐怖相：心靈投射與自我解脫的象徵結構
+呼吸停止時，亡者會遇見最初的「明光」。這是心的本性，沒有形狀，也沒有邊界。上師或同門在旁邊提醒：這就是你自己的心，安住其中。修行純熟的人在此解脫。錯過以後，第二次較微弱的明光還會出現。
 
-巴度度中顯現的光明相（本智光明）與恐怖相（業力顯現的忿怒神相），並非外在實體，而是亡者心靈的投射。認清光明相即為自性解脫，畏懼恐怖相則導致輪迴。此象徵結構揭示了佛教「唯心所現」的見解——外在景象皆由內在心證所造，解救之道在於自我覺悟而非外力拯救。光明與恐怖相的對比，構成了中陰解脫的核心象徵架構，教導亡者與生者直面心靈的光明與陰影。
+### 二、法性中陰：寂靜尊與忿怒尊
 
-## 相關主題（站內連結）
+如果沒有認出明光，亡者會昏迷大約三天半，再醒來時已進入法性中陰。
 
-- [格薩爾王史詩](gesar-epic.md)
-- [岡仁波齊朝聖](mount-kailash.md)
-- [蓮花生八相](padmasambhava-eight-manifestations.md)
-- [四和合友](four-harmonious-friends.md)
-- [香巴拉與蓮花生封閉的秘境](香巴拉與蓮花生封閉的秘境.md)
-- [米拉日巴苦修傳奇](米拉日巴苦修傳奇.md)
-- [桑耶寺建立](桑耶寺建立.md)
-- [赤傑曲巴創世](赤傑曲巴創世.md)
+頭幾天，寂靜尊逐日出現，伴隨五方佛的強烈光芒。每道強光旁邊，都有一道柔和暗淡的光通往六道輪迴。亡者往往害怕明亮的智慧之光，反而想親近暗淡的光。誦讀者會勸他：不要怕強光，也不要貪戀弱光。第七日出現的是持明尊。
 
-## 出現在
+第八日到第十四日，飲血的忿怒尊現身，頭戴骷髏，周身火焰。文本強調，他們就是先前寂靜尊的另一種樣貌。看懂的人知道不必逃跑，看不懂的人只會更加驚慌。
 
-本頁位於西藏文化索引的 stories 子目錄中，作為 tibetan-book-of-the-dead-bardo.md，與西藏其他神話故事並列於 cultures/tibetan/stories/。
+### 三、投生中陰：業鏡與胎門
+
+仍未解脫的亡者得到一個意生身，能穿牆越壁，也能看見親人哭泣，卻無法與他們說話。他被業力的狂風驅趕，找不到落腳的地方。
+
+這時會出現審判的場面。與生俱來的善神用白石子計算善行，惡神用黑石子計算惡行。亡者害怕得說謊：「我沒有做過壞事。」死主便查看業鏡，一切行為都清楚映在鏡中。獄卒用繩子套住他的脖子，將他砍碎，他卻死不了，身體一再復原。
+
+就在最恐怖的地方，文本再次提醒：你的身體是意識所成，本性是空，空不能傷害空；死主也只是自己的顯現。
+
+最後，亡者看見男女交合的景象，並受到牽引。誦讀者教他五種關閉胎門的方法。如果仍然必須投生，則教他選擇適合修行的家庭。這段旅程以四十九日為限。
+
+## 三種還是六種中陰
+
+上面三個階段是與死亡有關的中陰。文本還列出生處中陰、夢境中陰與禪定中陰，合稱六中陰。可見「中間狀態」不只發生在死後：做夢、禪修與活著的每一刻，都有機會認出心的本性。平日的練習，正是為了死亡時不至於慌亂。
+
+## 走向西方
+
+1927 年，美國人伊凡斯-溫茲 (W. Y. Evans-Wentz) 編輯出版《西藏度亡經》，實際的英譯者是錫金學者卡孜·達瓦桑珠 (Kazi Dawa-Samdup)。英文書名 *The Tibetan Book of the Dead* 仿照《埃及死者之書》，並不是藏文原題的翻譯。伊凡斯-溫茲還用神智學解釋書中的象徵，影響了幾代讀者。
+
+洛佩茲 (Donald S. Lopez Jr.) 因此認為，這本書的名氣主要是在西方形成的，它在美國宗教史中的地位，與它在藏地的實際使用並不相同。1975 年弗里曼特爾與邱陽創巴的新譯偏重心理層面；2005 年久美多傑 (Gyurme Dorje) 的譯本則收入更完整的儀軌，讓讀者看見原來的脈絡。
+
+## 與其他死後審判的異同
+
+埃及《死者之書》把心臟與真理的羽毛放在天平上，中國的地獄十王則逐殿審理。西藏文本也有清點善惡的場面，但它把審判者解釋成亡者自己的投影。得救的關鍵不在於通過審判，而在於看穿審判。這一點使它和外表相似的冥界故事有根本差別。詳見[靈魂審判比較](../../../analyses/psychostasia-judgment-of-the-dead.md)。
+
+## 相關頁面
+
+- [蓮花生](../gods/Padmasambhava.md)
+- [閻魔德迦](../gods/閻魔德迦.md)
+- [轉世與來世觀比較](../comparisons/reincarnation-afterlife-comparison.md)
+- [天葬比較](../comparisons/sky-burial-celestial-offering-comparative.md)
 
 ## 參考文獻
 
-- Evans-Wentz, W.Y. (1927). *The Tibetan Book of the Dead: Or the After-Death Experiences on the Bardo Plane, according to Lama Kazi Dawa-Samdup's English Rendering*. Oxford University Press, Oxford.
-- Karma-gling-pa (14th century). *The Tibetan Book of the Dead (Bardo Thödol)*. Tibet.（原著，經文傳承於西藏寧瑪派）
-- Dalai Lama (1994). *The Tibetan Book of the Dead: Or the After-Death Experiences on the Bardo Plane, according to Lama Kazi Dawa-Samdup's English Rendering*. Introduction by His Holiness the Dalai Lama. Compass, New York.
-- Fremantle, F., & Trungpa, C. (1975). *The Tibetan Book of the Dead: The Great Book of Natural Liberation Through Understanding in the Between*. Shambhala, Boston.
-- Eliade, M. (1987). *Encyclopedia of Religion*. Macmillan, New York.
-- Hopkins, J. (1996). *Death, Intermediate State, and Rebirth in Tibetan Buddhism*. Snow Lion, Ithaca.
-- Fowler, M. (2002). *Buddhism: Beliefs and Practices*. Sussex Academic Press, Brighton.
-- 《地藏經》。唐代，實叉難那譯。中華書局。
-- 《亡者之書》（埃及）。古王國—新王國，紙草文書。大英博物館藏。
+- Evans-Wentz, W. Y., ed. *The Tibetan Book of the Dead*. Translated by Kazi Dawa-Samdup. Oxford University Press, 1927.
+- Fremantle, Francesca, and Chögyam Trungpa, trans. *The Tibetan Book of the Dead: The Great Liberation through Hearing in the Bardo*. Shambhala, 1975.
+- Dorje, Gyurme, trans. *The Tibetan Book of the Dead: The Great Liberation by Hearing in the Intermediate States*. Edited by Graham Coleman and Thupten Jinpa. Penguin Books, 2005.
+- Cuevas, Bryan J. *The Hidden History of the Tibetan Book of the Dead*. Oxford University Press, 2003.
+- Cuevas, Bryan J. "Predecessors and Prototypes: Towards a Conceptual History of the Buddhist Antarābhava." *Numen* 43, no. 3 (1996): 263–302.
+- Lopez, Donald S., Jr. *The Tibetan Book of the Dead: A Biography*. Princeton University Press, 2011.

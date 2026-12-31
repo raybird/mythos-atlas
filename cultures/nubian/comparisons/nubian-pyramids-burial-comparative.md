@@ -66,5 +66,4 @@
 - C. Bonnet, *The Kerma Culture*, Geneva, 2014
 - L. Török, *The Image of the Ordered World in Ancient Nubian Art*, Brill, 2002
 - W. Y. Adams, *Nubia: Corridor to Africa*, Princeton University Press, 1977
-- 井上秀雄《古代ヌビア王國の研究》，東京大學出版會，1985
 - S. Wenig, *Africa in Antiquity: The Arts of Ancient Nubia and the Sudan*, Brooklyn Museum, 1978

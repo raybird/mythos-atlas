@@ -1,51 +1,70 @@
-# 阿伊努 狩獵之神與動物主人母題跨文化比較
+# 阿伊努的動物之主與狩獵倫理：跨文化比較
 
-阿伊努的狩獵信仰圍繞「動物主人」（Animal Master / Kamuy 的獸類主管）展開：獵人取得獵物後，必須將骨骼妥善處理並歸還於河或海，否則獸類主人會憤怒而不再派遣獵物前來。這種「取用—歸還—再生」的循環，是阿伊努狩獵宗教的核心，也與全球「動物主人／萬獸之母」母題結構平行。
+## 主題說明
 
-## 跨文化對應
+許多狩獵民族相信，野獸和魚不是無主的資源，而是歸某位神靈管轄。獵人能不能滿載而歸，取決於這位「動物之主」（master of animals）是否願意放出動物，而祂的態度又取決於人類怎麼對待獵物。阿伊努（Ainu）的神謠把這層關係講得格外具體：鹿和魚被粗魯對待，會哭著回去告狀，天上的神就不再把牠們送下來。
 
-| 文化 | 神祇／存在 | 職掌 | 獵物處理儀式 | 跨文化對應 ↔ | 主要來源 |
-|------|-----------|------|------------|-----------|---------|
-| 阿伊努 | 動物主人（Kamuy） | 獸類與魚類的釋放與收回 | 骨骼歸還河海、熊送儀式（Iyomante） | ↔ 希臘 Artemis、凱爾特 Cernunnos | John Batchelor《阿伊努與其民俗》、Emiko Ohnuki-Tierney《阿伊努的世界觀》 |
-| 希臘 | Artemis（阿爾忒彌絲） | 狩獵、野獸、曠野 | 守護鹿與熊，懲處濫獵者 | ↔ 阿伊努 動物主人 | 荷馬《伊利亞德》、歌德《伊菲格尼亞》 |
-| 凱爾特 | Cernunnos（克努諾斯） | 萬獸之主、豐饒、角神 | 與鹿及角獸同在，掌管獸類豐衰 | ↔ 阿伊努 動物主人 | 皮萊柱（Pillar of the Boatmen）、Miranda Green《凱爾特諸神》 |
-| 北歐 | Skaði（斯卡蒂） | 冬季、狩獵、山地 | 滑雪獵弓，居於厭山之巔 | ↔ 阿伊戈狩獵靈 | 《詩體埃達》、《散文埃達》 |
-| 西西伯利亞 | 熊之靈（Khantal） | 熊與獸類 | 熊祭儀與骨骼歸還 | ↔ 阿伊努 Iyomante | 瑟爾庫特《薩滿教》 |
-| 美洲原住民 | 梅璐多／動物主人 | 野豬、鹿與獸類 | 獵後祈禱與骨骼處理 | ↔ 阿伊努 動物主人 | A. Irving Hallowell《歐布威族動物主人觀念》 |
-| 印度 | Pashupati（帕舒帕蒂） | 萬獸之主、濕婆化身 | 坐於動物之間，掌管獸類 | ↔ 阿伊努 動物主人 | 摩亨佐-達羅印章、《阿闥婆吠陀》 |
-| 日本 | 山之神（Yama-no-Kami） | 山地獸類與狩獵 | 獵戶祭山神、禁忌與獸戒 | ↔ 阿伊努 動物主人 | 《古事記》、民俗學田野調查 |
-| 非洲薩南 | 獵人之神（Kaggen / 螳螂神） | 獵物創造與引導 | 螳螂神創造彌羚，分配獵物 | ↔ 阿伊努 動物主人 | Wilhelm Bleek《布ッシュ曼神話》 |
-| 蘇美爾 | 古加拉納／獸之守護 | 園林與獸類 | 吉爾伽美什與野人恩基度 | ↔ 阿伊努 動物主人 | 《吉爾伽美什史詩》 |
+本頁先看阿伊努文本，再與因紐特、克里、喬治亞和亞馬遜的例子對照。熊的送靈儀式另有專頁，見[熊崇拜的全球比較](bear-cult-global.md)與[送熊祭](../stories/iyomante-bear-festival.md)。
 
-## 共同特徵
+## 阿伊努的文本
 
-1. **動物主人概念**：獸類不屬於獵人，而歸屬於一位超自然的「主人」——阿伊努的 Kamuy 與北美原住民的動物主人皆掌控獸類的出沒與豐衰（A. Irving Hallowell 的「動物主人觀念」）。
+### 貓頭鷹神查明饑荒的原因
 
-2. **骨骼歸還儀式**：獵物骨骼須妥善歸還河流或大海，使靈魂復歸並再生新身體——阿伊努的熊骨歸還、西西伯利亞熊祭與北美原住民獵後骨骼處理皆具此結構。
+知里幸惠（Chiri Yukie）編譯的《阿伊努神謠集》（1923）收錄十三首神謠，第七首由守護村落的貓頭鷹神自述。人間鬧饑荒，貓頭鷹神要派使者到天上交涉。使者必須聽完六天六夜的口信。烏鴉聽到第三天、松鴉聽到第四天就打起瞌睡，都被貓頭鷹神打死；最後是河烏青年聽到底，立刻飛上天去。
 
-3. **禁忌與節制**：濫獵或褻瀆動物主人將招致獸群絕跡——阿伊努狩獵禁忌、希臘 Artemis 懲處濫獵者、凱爾特 Cernunnos 的豐衰掌控，皆體現「節制取用」的宗教倫理。
+使者帶回的答案是：天上的鹿神和魚神商量好，不再把鹿和魚放下來。人類捕到鹿，用木頭敲牠的頭，剝了皮就把鹿頭丟在樹林裡；捕到魚，用腐爛的木頭打死牠。鹿光著身子哭著回到鹿神那裡，魚銜著爛木頭回到魚神那裡，兩位神因此動怒。
 
-4. **祭儀送熊（Iyomante）**：阿伊努將幼熊飼養後送回神界，以獻肉與禮儀回報動物主人，此獨特的「送神儀式」使阿伊努的動物主人母題比希臘 Artemis 更具具體祭祀實踐。
+貓頭鷹神於是在夢中教導人類。人們從此把打魚的棒子做得像祭祀用的木幣（inau）一樣漂亮，也把鹿頭裝飾起來祭拜。魚銜著美麗的木幣高興地回去，鹿也頂著修整一新的頭高興地回去，鹿神和魚神重新放出動物，饑荒結束。
 
-## 阿伊努 狩獵母題的獨特處
+### 誰是動物之主
 
-阿伊努的「動物主人」不只是抽象的萬獸之主，而是與日常狩獵緊密連結的 Kamuy。獵人每次出獵前祈禱，獵後將骨骼懸掛於樹上或投入河流，相信獸靈會歸報動物主人並告知受禮之情。熊送儀式（Iyomante）更將獵物上升為神與人的契約：熊被視為 Kamuy 訪人間的化身，宰殺後以盛大祭儀送回神界，換取來年的豐饒。這種「取用—歸還—再生」的循環，使阿伊努狩獵宗教區於純粹的獵獸實踐，更接近一種與動物主人的宗教契約。
+岡田勇樹（2019）比對多種神謠後指出，鹿由掌管鹿的神送到人間，阿伊努語稱 yuk-kor-kamuy；鮭魚由掌管魚的神送來，稱 cep-kor-kamuy。神謠裡的饑荒，常常起因於這些神停止供應，再由狩獵女神或水神出面調停。山田仁史（2019）整理阿伊努的同類觀念，提到動物之主會把動物收在倉庫或袋子裡，也能從鬃毛、鱗片或骨頭中變出新的動物，並懲罰濫捕的人。
+
+熊的情形不太一樣。熊本身就是披著熊皮來訪的神，獵熊等於迎接客人，儀式要把祂的靈魂連同禮物送回神的世界（山田孝子 2018）。鹿和魚的神謠重點則在主管神與人類之間的約定。
+
+## 跨文化對照
+
+| 文化 | 動物之主 | 動物為何消失 | 如何恢復 |
+|:--|:--|:--|:--|
+| 阿伊努 | 天上的鹿神、魚神 | 人類粗暴處理鹿頭，用爛木頭打魚 | 改用合乎禮儀的器具，祭拜鹿頭 |
+| 伊格盧利克因紐特 | 海底女神塔卡納克阿普蘇克（Takánakapsâluk） | 人們違反禁忌，罪過化為污垢纏在她髮上 | 薩滿潛入海底替她梳髮，眾人當眾坦承過失 |
+| 岩地克里（Rock Cree） | 動物自身的靈與支配牠們的存在 | 獵物的遺骸沒有得到尊重 | 妥善處置遺骸，動物死後會再生 |
+| 喬治亞高地（斯瓦涅季） | 山中女神達莉（Dali） | 獵人違反女神的種種禁忌 | 遵守禁忌，就能確保獵獲 |
+| 德薩納（Desana，亞馬遜西北） | 動物之主瓦伊馬赫瑟（Vaí-mahsë） | 動物之主不肯放出動物 | 薩滿與祂交涉 |
+
+### 因紐特的海底女神
+
+拉斯穆森（Knud Rasmussen）在伊格盧利克人之間記錄的薩滿海底之行，情節和貓頭鷹神謠最能互相對照。海獸被關在女神燈旁的水池裡；人類犯的過失變成髒污，纏住她的頭髮，而她沒有手指，無法自己梳理。薩滿替她梳好頭髮，她才說出是哪些禁忌被破壞，並放出海獸。兩邊都是使者去見動物的主人，問明原因，再由人類改正行為。差別在於過失的內容：因紐特文本多半是產後、流產之類的禁忌，阿伊努神謠直接指向處理獵物的方式。
+
+### 骨頭與再生
+
+哈洛威爾（A. Irving Hallowell）1926 年研究北半球的熊儀式，指出歐亞與北美許多民族都有一套對待獵物遺骸的規矩。布萊特曼（Robert Brightman）研究的岩地克里人也相信，動物死後可以再生，前提是遺骸得到尊重。阿伊努神謠裡鹿頭必須裝飾祭拜，屬於相近的思路：身體的一部分被妥善送回，動物才會再來。
+
+### 女神與獵人的契約
+
+[達莉](../../caucasian/gods/Dali.md)是山羊、鹿等有蹄動物的女主人，傳說住在高山洞穴裡，主要見於斯瓦涅季（Svaneti）的敘事歌和輪舞歌。守禁忌的獵人能得到豐收，違反的人會受重罰；她有時也是獵人的情人。這裡的動物之主帶有情愛與嫉妒的色彩，和阿伊努天上神明開會、派使者交涉的模式很不同。
+
+## 分析
+
+幾個文化的共通點，是把資源匱乏解釋成關係破裂，而不只是運氣或氣候。因此補救的方法也在關係上：道歉、梳頭、裝飾鹿頭、節制獵捕。
+
+但不宜直接把這些故事讀成古代的生態保育思想。布萊特曼就用克里人的信仰，質疑「原住民天生是保育者」的看法：相信動物會再生，未必會讓獵人減少捕殺。阿伊努神謠要求的是禮節，並沒有規定可以捕多少。至於這些相似是同源、傳播還是各自發展，目前也沒有共識；山田仁史主張把阿伊努放進北亞到北美的範圍比較，但仍以對照為主。
 
 ## 相關條目
 
-- [熊祭祀與動物崇拜](bear-cult-global.md)
-- [鮭魚與河流靈魂](sacred-salmon-comparative.md)
-- [火竈女神與全球爐火崇拜](fire-goddess-global.md)
+- [熊崇拜的全球比較](bear-cult-global.md)
+- [神聖鮭魚比較](sacred-salmon-comparative.md)
+- [狩獵女神比較](hunt-goddess-global.md)
+- [動物之主的比較分析](../../../analyses/master-of-animals-comparative.md)
 
 ## 參考文獻
 
-- John Batchelor. *The Ainu and Their Folklore*. London: Religious Tract Society, 1901.
-- Emiko Ohnuki-Tierney. *The Ainu: A Worldview of the Ainu People*. Chicago: University of Chicago Press, 1981.
-- A. Irving Hallowell. "Bear Ceremonialism in the Northern Hemisphere", *American Anthropologist*, 1926.
-- A. Irving Hallowell. "Ojibwa Ontology, Behavior, and World View", *Contributions to Anthropology*, 1960.
-- Wilhelmiina B. (ed.). *Shamanism in Siberia*. Helsinki: Finnish Literary Society, 1962.
-- Miranda J. Green. *Dictionary of Celtic Myth and Legend*. London: Thames & Hudson, 1997.
-- 《古事記》（Kojiki）。日本：太安萬侶撰，712 年。
-- 《詩體埃達》（Poetic Edda）。冰島：13 世紀。
-- Kevin Tuite. "Lightning, Sacrifice, and Possession in the Traditional Religions of the Caucasus", *Anthropos*, 2004.
-- Milne, L. J. *The Ainu of Northern Japan*. Tokyo: Tuttle, 1972.
+- 知里幸惠編譯《アイヌ神謡集》。郷土研究社，1923。（第七首，貓頭鷹神自述的神謠）
+- 岡田勇樹「カムユカラにえがかれるサケとシカ」『札幌大学総合論叢』47，2019。
+- Yamada, Hitoshi. "Supernatural Gamekeepers among the Ainu and Their Possible Parallels." Paper presented at the 84th Annual Meeting of the Society for American Archaeology, 2019.
+- Yamada, Takako. "The Ainu Bear Ceremony and the Logic behind Hunting the Deified Bear." *Journal of Northern Studies* 12, no. 1 (2018): 35–51.
+- Rasmussen, Knud. *Intellectual Culture of the Iglulik Eskimos*. Report of the Fifth Thule Expedition 1921–24, vol. VII, no. 1. Gyldendal, 1929.
+- Hallowell, A. Irving. "Bear Ceremonialism in the Northern Hemisphere." *American Anthropologist* 28 (1926): 1–175.
+- Brightman, Robert A. *Grateful Prey: Rock Cree Human-Animal Relationships*. University of California Press, 1993.
+- Tuite, Kevin. "The Meaning of Dæl: Symbolic and Spatial Associations of the South Caucasian Goddess of Game Animals." In *Language, Culture and the Individual: A Tribute to Paul Friedrich*, edited by Catherine O'Neil, Mary Scoggin, and Kevin Tuite, 165–188. 2006.
+- Reichel-Dolmatoff, Gerardo. *Amazonian Cosmos: The Sexual and Religious Symbolism of the Tukano Indians*. University of Chicago Press, 1971.

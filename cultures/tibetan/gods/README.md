@@ -13,11 +13,9 @@
 | [Vajrayogini](Vajrayogini.md) | Vajrayogini |
 | [Yeshe-Tsogyal](Yeshe-Tsogyal.md) | Yeshe-Tsogyal |
 | [dorje-legpa](dorje-legpa.md) | dorje-legpa |
-| [palden-lhamo-detailed](palden-lhamo-detailed.md) | palden-lhamo-detailed |
 | [palden-lhamo](palden-lhamo.md) | palden-lhamo |
 | [pehar](pehar.md) | pehar |
 | [shenrab-miwo-detailed](shenrab-miwo-detailed.md) | shenrab-miwo-detailed |
-| [吉祥天母](吉祥天母.md) | 吉祥天母 |
 | [瑪哈嘎拉](瑪哈嘎拉.md) | 瑪哈嘎拉 |
 | [觀世音](觀世音.md) | 觀世音 |
 | [長壽五姊妹](長壽五姊妹.md) | 長壽五姊妹 |

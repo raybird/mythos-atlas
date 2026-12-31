@@ -1,33 +1,43 @@
 # Ngenechén (Ngünechen)
 
 - **文化：** 馬普切神話 (Mapuche Mythology)
-- **職掌：** 造物主、宇宙統一體、秩序與生命之源
+- **職掌：** 人之主、社群的守護者；近代以來的至高神
 
 ## 概述
 
-Ngenechén（亦拼寫為 Ngünechen，意為「人之主」或「萬物之主」）為馬普切神話中的至高造物主。祂不是一個人格化的擬人神祇，而是一種瀰漫於宇宙中的統一力量——同時包含善與惡、男與女、創造與毀滅的雙重性。Ngenechén 從一片虛無中創造天地，先以白色與黑色的力量區分光明與黑暗，再以肉桂樹的枝條塑造人類。人類的身體挺拔如樹，靈魂則來自天上的星辰。Ngenechén 亦制定 Admapu（宇宙法則），規範人類在自然與社會中的行為準則。若人類違背 Admapu，Ngenechén 便放任 Wekufu（混沌惡靈）破壞平衡，或派遣 Kai-Kai Filú 以洪水懲罰。
+Ngenechén（Ngünechen）由 ngen（主人、看顧者）與 che（人）組成，意爲「人之主」。祂是今日馬普切祈禱中最常呼喚的神，許多馬普切基督徒也以這個名字稱呼上帝。
 
-## 神話事蹟
+祂並非單一的男性天父。禱詞常以四個稱謂呼喚祂：Fücha（老翁）、Kushe（老嫗）、Weche Wentru（青年男子）、Üllcha Domo（年輕女子）。同一位神由男女、老少四個面向合成，與馬普切儀式重視「四」與成對的觀念一致。許多地區也用親屬稱謂 Chaw（父親）、Ñuke（母親）。
 
-Ngenechén 創造世界後退居幕後，不直接干預人間事務，而是通過 Pillán（善靈）與 Ngen（自然守護靈）間接治理。此「退隱至高神」（Deus Otiosus）的模式與許多文化的最高神相似——祂創造世界後便遠離人類。馬普切的 Machi（薩滿）在 Guillatún 祈禱儀式中呼喚 Ngenechén 時，必須以極為尊敬的語言，在祈禱中先唸誦祂的十個神聖名字，以示敬畏。Ngenechén 的另一面向是「毀滅者」——當人類累積過多罪行時，祂會以地震、洪水或疾病表達不悅。馬普切人相信，宇宙的和平取決於人類對 Admapu 的遵守，而 Ngenechén 則是此秩序的最終守護者。
+## 祂是古老的創世神嗎？
+
+這是馬普切宗教研究爭論最久的問題之一。
+
+- **早期文獻不見其名：** 十六、十七世紀的西班牙傳教士反覆提到 [Pillán](Pillán.md) 與 Huecufu，卻沒有描述名叫 Ngenechén 的至高神。福斯特（Rolf Foerster）指出，這個神名最早見於十九世紀嘉布遣會士尼薩（Octaviano de Nizza）的馬普切語文法書，書中說祂住在太陽裡，看見萬物、掌管生死，人們尊敬祂，卻不舉行祭祀。羅薩萊斯（Diego de Rosales）甚至說，智利的印第安人沒有關於創世的記憶
+- **基督教影響說：** 蓋瓦拉（Tomás Guevara）、拉查姆（Ricardo Latcham）與梅特羅（Alfred Métraux）認爲，祂的創世者與至高神身分受到基督教影響，在十八、十九世紀逐漸取代 Pillán
+- **不合一神論：** 法倫（Louis Faron）與葛雷貝（María Ester Grebe）認爲，把祂說成全能的創造者，與馬普切人實際的信仰並不相符。法倫調查的社群把祂視爲馬普切人的守護者，不負責其他民族
+- **當代的看法：** 馬普切作者的見解也不同。阿隆凱奧（Martín Alonqueo）把四個稱謂解釋爲同一位創造之父的四種形式；庫拉凱奧（Domingo Curaqueo）則反對把祂等同於基督教的唯一神，認爲那是耶穌會士爲了傳教而採用的翻譯
+
+因此「Ngenechén 從虛無中創造天地」只能視爲晚近的一種說法，不宜當成古老神話。
+
+## 祈禱與儀式
+
+Ngenechén 沒有篇幅很長的神話，祂主要出現在禱詞裡。社群祈禱大典 ngillatun 是最重要的場合：社群在祭場聚集二至四天，獻上穀物、發酵飲料 mudai 與羊隻，祈求雨水、收成、健康與子孫。阿隆凱奧記錄的禱詞說：「主啊，這裡是你使大地長出的種子的果實」，把你賜給我們維生的禮物再獻給你。一個社群往往輪流作東，邀請鄰近社群參加，因此儀式也維繫了聯姻與結盟的關係。乾旱、地震或久雨時，也會臨時舉行。祭儀的正當性來自相互義務：人若中斷祈禱，忘記祖先的習俗（admapu），災難就可能降臨；1960年大地震後，許多人就是這樣理解的。
 
 ## 跨文化對應
 
-- **印加：** Viracocha — 同為退隱造物主，以洪水毀滅第一代人類後重新創造
-- **圖皮-瓜拉尼：** Nhanderuvuçú — 以言創世後退居遠方，直接對應「退隱至高神」
-- **北美原住民：** Great Spirit — 超越性的至高力量，不直接干預但維持宇宙秩序
-- **約魯巴：** Olodumare — 創造世界後將日常管理交給 Orishas 眾神
-- **中國：** 昊天上帝 — 抽象的最高意志，但非人格神
+- **印加：** 維拉科查（Viracocha）是造物主，西班牙編年史家同樣常以基督教上帝的模式描述祂，早期面貌因此難以還原
+- **阿爾岡昆語系民族：** Gitche Manitou（大靈）原是廣泛的靈力概念，經傳教士採用後成爲「上帝」的譯名，過程與 Ngenechén 相似
+- **約魯巴：** Olódùmarè 位於眾神 òrìṣà 之上，很少有專門的祭壇；Ngenechén 則正是集體祭儀的主要對象，並不是退隱不問世事的神
 
-## 相關神祇
+## 相關條目
 
-- **Pillán：** 善靈，Ngenechén 的執行者
-- **Wekufu：** 惡靈，Ngenechén 的對立面
-- **Trentren Filú：** 與 Kai-Kai 對抗的山蛇，Ngenechén 的保護力量
-- **Antü：** 太陽神，Ngenechén 的光芒展現
+- [Pillán](Pillán.md)、[Ngen](Ngen.md)、[Antü](Antü.md)
+- [ngillatun 祭典的起源](../stories/ngillatun-festival-origin.md)
 
-## 出現在
+## 參考文獻
 
-- 馬普切口傳傳統核心
-- Guillatún 祈禱儀式
-- Machi 薩滿傳承中的神聖名諱
+- Foerster, Rolf. *Introducción a la religiosidad mapuche*. Editorial Universitaria, 1993, pp. 67–74、92–100（神系；〈Ngenechén, ¿un Dios creador y único?〉；ngillatun）.
+- Faron, Louis C. *Hawks of the Sun: Mapuche Morality and Its Ritual Attributes*. University of Pittsburgh Press, 1964.
+- Bacigalupo, Ana Mariella. *Shamans of the Foye Tree: Gender, Power, and Healing among Chilean Mapuche*. University of Texas Press, 2007.
+- Rosales, Diego de. *Historia general de el Reyno de Chile, Flandes Indiano*（17世紀手稿）, t. I, lib. I, cap. I. Valparaíso, 1877.

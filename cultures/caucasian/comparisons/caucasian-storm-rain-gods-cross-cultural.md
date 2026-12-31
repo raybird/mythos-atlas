@@ -1,60 +1,67 @@
-# 高加索風暴之神與雨神跨文化比較 (Caucasian Storm Gods and Rain Deities Cross-Cultural Comparison)
+# 高加索的雷神與祈雨：跨文化比較
 
-## 概述
+## 主題說明
 
-高加索地區——尤其是奧塞提亞、切爾克斯、阿布哈茲與喬治亞——保存了豐富的風暴與雨神信仰，集中於納爾特史詩（Nart sagas）與奧塞提亞口傳傳統。納爾特神話中的雷電與農業之神 Uacilla（Wacilla）與聖喬治基督教化後的 Uastyrdzhi，分別掌管雷電降雨與戰神誓約職掌。這些神祇掌管雷電、降雨與農業豐饒，與全球風雨之神共有明顯的結構平行。本文比較高加索風暴神系與全球十大風雨之神，探討其共享母題與在地差異。
+北高加索各族都有掌管雷電的神，但祂們不只是「天上發脾氣的神」。在奧塞梯、切爾克斯和阿布哈茲的習俗裡，被雷打死的人往往被看成受神揀選，族人圍著遺體唱歌跳舞，而不是照常哀悼。雷神也管莊稼：同一位神能降雨，也能降冰雹。
 
-## 跨文化對應
+本頁比較高加索幾位雷神，再對照斯拉夫的佩倫（Perun）與吠陀的因陀羅（Indra）。
 
-| 文化 | 風雨之神 | 職掌 | 武器／象徵 | 跨文化對應 ↔ | 主要來源 |
-|------|---------|------|-----------|------------|---------|
-| 高加索（奧塞提亞） | Mardagan（瑪爾達幹） | 雷神、戰神、農耕保護 | 錘〔出處待查證〕、馬 | ↔ Uastyrdzhi、Ζευς | 納爾特史詩、Colarusso (2002) |
-| 高加索（奧塞提亞） | Uastyrdzhi（烏斯秋爾吉） | 聖喬治化戰神、旅人守護、誓約守護 | 馬、白旗 | ↔ Mardagan、聖喬治 | 納爾特史詩、Dumézil (1930) |
-| 高加索（奧塞提亞） | Uacilla（Wacilla） | 雷電、降雨、農耕保護 | 雷車、鞭子、公牛 | ↔ 聖伊利亞(Elijah)、Ζευς | 納爾特史詩、Tuite (2004) |
-| 希臘 | Ζευς (Zeus) | 天空、雷電、眾神之王 | 雷電、鷹 | ↔ Mardagan、Uastyrdzhi | 赫西俄德《神譜》、荷馬《伊利亞德》 |
-| 北歐 | Þórr (Thor) | 雷電、風暴、人類保護 | 妙爾尼爾 (Mjölnir) | ↔ Mardagan | 《詩體埃達》、《散文埃達》 |
-| 印度 | Indra (因陀羅) | 雨神、戰神、眾神之王 | 金剛雷 (Vajra) | ↔ Mardagan、Uastyrdzhi | 《梨俱吠陀》I:32, IV:18 |
-| 赫梯 | Teshub (泰舒布) | 風暴之神、山神 | 雙頭斧 | ↔ Mardagan | 赫梯楔形文字文獻、Tarhunza傳統 |
-| 美索不達米亞 | Adad (阿達德) | 風暴、雨神 | 雷電、公牛 | ↔ Mardagan | 《吉爾伽美什史詩》、Enuma Elish |
-| 斯拉夫 | Perun (佩倫) | 雷電、風暴、戰爭 | 雷錘、橡樹 | ↔ Mardagan、Perkunas | 《初始編年史》、斯拉夫民間信仰 |
-| 波羅的地 | Perkunas (佩爾庫納斯) | 雷電、雨水、農業 | 斧頭、橡樹 | ↔ Perun、Mardagan | 立陶宛民間傳說、Daukantas (1822) |
-| 西非約魯巴 | Ṣàngó (尚戈) | 雷電、雨水、正義 | 雙頭斧 | ↔ Mardagan、Teshub | 約魯巴口傳傳統、Ifá corpus |
+## 高加索的雷神
 
-## 核心分析
+### 奧塞梯：瓦齊拉
 
-### 一、雷錘與馬：高加索風暴神的獨特圖像
+[瓦齊拉](../gods/Uacilla.md)（Uacilla）的名字來自基督教的聖以利亞（Elijah），祂掌管雷、雨和冰雹，也保護莊稼，因此又有「穀物的瓦齊拉」之稱。最重要的聖地在達爾加夫斯谷地旁的塔烏山（Tbau），節日落在五旬節後第三週的星期一。十九世紀初的記載說，人們宰殺山羊，把連著頭的羊皮掛上高竿，祈求以利亞降雨。被雷擊死的人，則被說成中了祂的箭。
 
-Uacilla（Wacilla）據說騎馬策雷而行，這與 Kevin Tuite 對奧塞提亞傳說的記述相符（Tuite 2004）。Uastyrdzhi 為「白馬騎士」，是旅人與誓約的守護神；Mardagan 的雷錘仍留待查證。這與北歐 Thor 駕駛山羊拉車、希臘 Zeus 乘坐鷹車形成對比。高加索風暴神以馬為聖獸，反映了高加索草原遊牧文化中馬匹的中心地位。這種「雷神＋聖馬」的圖像組合，在鄰近的希臘與北歐神話中並不常見，顯示出高加索地區獨特的地區化發展（Dumézil 1930: 78-85; Colarusso 2002: 112-118）。
+以利亞與雷雨的關係有聖經依據：他使以色列久旱不雨，後來又求得大雨（《列王紀上》17–18 章），最後乘火馬車升天（《列王紀下》2 章）。瓦齊拉應視為當地雷神信仰與基督教先知結合後的形象，不能直接當成基督教以前的神名。
 
-### 二、降雨與農業：從風暴神到糧食守護神
+### 切爾克斯：希布列
 
-高加索風暴神不僅掌管雷電，也與降雨與農耕緊密連繫。Uacilla 被祭祀以求豐收與適時降雨，這與印度 Indra、美索不達米亞 Adad 及波羅的地 Perkunas 皆同。在納爾特史詩中，雨水常被描述為天神對人間的恩賜，與希臘 Zeus 以雨水示意神意（如《伊利亞德》中的雨占卜）形成平行。這表明風暴神從「純粹的破壞力量」演進為「農業社會的糧食守護神」的跨文化普遍過程（West 1997: 145-152; Jaimoukha 2005: 88-94）。
+切爾克斯人（Circassian，自稱阿迪格）的雷神叫希布列（Shible）。十五世紀初，巴伐利亞人席爾特貝格（Johannes Schiltberger）已經提到，當地人把雷擊死者放進棺材，掛在高樹上。十九世紀的旅行者則描述連續數日的祭典：搭起四柱祭臺，獻上公牛和羊，把羊皮掛在竿上；如果有人死於雷擊，也會舉行同樣的慶典，因為那是神的恩寵。科拉魯索（John Colarusso）英譯的納爾特傳說集，就收有一首獻給雷神的圓舞曲。
 
-### 三、誓約與正義：風暴神作為社會秩序守護者
+### 阿布哈茲與車臣、印古什
 
-Uastyrdzhi 是誓約與信任的守護神——違背對 Uastyrdzhi 的誓言者將遭雷擊〔出處待查證〕。這與希臘 Zeus 作為誓言之神（Zeus Horkios）、斯拉夫 Perun 作為條約見證者、西非 Ṣàngó 作為正義之神形成明顯對應。風暴的突然性與不可預測性，使風雨之神成為社會契約與道德秩序的自然象徵，這一功能在高加索、地中海與非洲神話中皆有體現（Bernabé 2004: 201-208; Thompson 1955: 112-119）。
+阿布哈茲的雷神叫阿菲（Afy）。車臣和印古什傳統裡，掌管雷電的是塞拉（Sela），英雄普哈馬特（Pkharmat）從祂那裡盜火給人類，因此被鎖在山上。這個情節和希臘的普羅米修斯、喬治亞的阿米拉尼屬於同一類型。
+
+### 巴特拉茲：帶著雷暴特徵的英雄
+
+納爾特史詩的[巴特拉茲](../stories/batradz-steel-body.md)（Batradz）不是神，卻有明顯的雷暴特徵：他全身是鋼，燒得通紅，住在天上，再像閃電一樣落到地面。杜梅齊爾（Georges Dumézil）以來的研究者常把他和風暴神話放在一起討論，也有人拿他和吠陀的因陀羅相比。
+
+## 雷擊死者的儀式
+
+圖伊特（Kevin Tuite）2004 年的長文，比較了西高加索與喬治亞東北山區對雷擊的反應。他整理出一組反覆出現的做法：眾人圍著被雷擊中的人或地點跳圓舞，唱出含有 čoppa 一詞的歌；死者不照普通喪禮處理，死去的地方成為聖地；被雷擊中卻活下來的人，可能成為與神溝通的人。雷擊在這裡是一種召喚，而不是懲罰。
+
+## 跨文化對照
+
+| 項目 | 高加索 | 斯拉夫：佩倫 | 吠陀：因陀羅 |
+|:--|:--|:--|:--|
+| 武器 | 雷箭 | 雷電 | 金剛杵（vajra） |
+| 與雨的關係 | 直接祈雨，也懼怕冰雹 | 雷雨之神 | 殺死弗栗多（Vṛtra），釋放被困的水 |
+| 與聖以利亞 | 瓦齊拉的名字就來自以利亞 | 基督教化後，雷電職能多由以利亞承接 | 無 |
+| 社會功能 | 農作、雷擊者的儀式 | 見證誓約 | 戰士與君王的典範 |
+
+### 佩倫與以利亞
+
+斯拉夫的情形和奧塞梯最接近。《往年紀事》記載，十世紀羅斯與拜占庭訂約時，信奉舊神的羅斯人以佩倫起誓；945 年的條約裡，已受洗的羅斯人則在聖以利亞教堂宣誓。佩倫的誓約功能與以利亞並列出現，正好呈現過渡時期的面貌。奧塞梯人的情況更進一步，連神名都換成了以利亞。奧塞梯的誓約傳統見[誓約與偽誓比較](oath-perjury-cross-cultural.md)。
+
+### 因陀羅：雨來自戰鬥
+
+《梨俱吠陀》1.32 描述因陀羅以金剛杵打死盤踞的蛇怪弗栗多，水於是奔流而出。這裡的雨是戰勝的結果。高加索的祈雨重點卻在請求與款待：獻上羊皮、唱歌、跳舞。巴特拉茲雖然有戰士性格，但他的故事也沒有把雨當成戰利品。
+
+## 分析
+
+三地的雷神都有基督教或後來宗教的疊加，因此常有人想剝去外層，還原出一位共同的印歐雷神。這樣做要很小心。奧塞梯語屬於伊朗語支，切爾克斯語、阿布哈茲語和車臣語卻不是印歐語，而對雷擊者的特殊儀式恰恰跨越了這條語言界線。圖伊特的比較顯示，這套習俗更像是高加索山區長期共處形成的共同文化，而不是某一語族的遺產。
 
 ## 相關條目
 
-- [納爾特英雄全球比較](nart-heroes-global.md) — 納爾特英雄群與全球英雄母題的對照
-- [神聖鍛冶與造劍比較](divine-smith-comparative.md) — 高加索與全球神聖鍛造母題
-- [納爾特大鍋比較](nart-cauldron-comparative.md) — 魔法大鍋 Nartyamonga 與凱爾特聖杯
-- [Sosruko 盜火](../stories/sosruko-steals-fire.md) — 文化英雄與火焰母題
-- [阿米拉尼被縛](../stories/amirani-bound.md) — 縛鏈英雄與普羅米修斯平行
+- [瓦齊拉](../gods/Uacilla.md)
+- [巴特拉茲的鋼鐵之身](../stories/batradz-steel-body.md)
+- [誓約與偽誓比較](oath-perjury-cross-cultural.md)
 
 ## 參考文獻
 
-- Colarusso, J. (2002). *Nart Sagas from the Caucasus*. Princeton: Princeton University Press.
-- Dumézil, G. (1930). *Légendes sur les Nartes*. Paris: Librairie Ancienne Honoré Champion.
-- Hesiod (8th c. BCE/2006). *Theogony and Works and Days* (M. L. West, Trans.). Oxford: Oxford University Press.
-- *The Poetic Edda* (13th c./2014). Translated by Jackson Crawford. Indianapolis: Hackett.
-- *The Rig Veda* (c. 1200 BCE/1889). Translated by Ralph T. H. Griffith. Varanasi: Motilal Banarsidass.
-- Jaimoukha, A. (2005). *The Chechens: A Handbook*. London: RoutledgeCurzon.
-- *The Epic of Gilgamesh* (c. 2100 BCE/1999). Translated by Andrew George. London: Penguin Classics.
-- Bernabé, A. (2004). "Zeus Horkios and the Oath in Greek Religion." *Kernos*, 17, 195-210.
-- Thompson, S. (1955). *Motif-Index of Folk-Literature, Vol. 6*. Indiana: Indiana University Press.
-- Daukantas, S. (1822). *Darbai senovės lietuvių žmonės kalbose*. Vilnius: Gubernial Printing House.
-- Mallory, J. P. (1997). *In Search of the Indo-Europeans*. London: Thames & Hudson.
-- West, M. L. (1997). *The East Face of Helicon*. Oxford: Clarendon Press.
-- Gamkrelidze, T. V., & Ivanov, V. V. (1995). *Indo-European and the Indo-Europeans*. Berlin: Mouton de Gruyter.
-- Tuite, Kevin. "Lightning, Sacrifice, and Possession in the Traditional Religions of the Caucasus", Anthropos, 2004.
+- Tuite, Kevin. "Lightning, Sacrifice, and Possession in the Traditional Religions of the Caucasus." *Anthropos* 99 (2004): 143–159, 481–497.
+- Colarusso, John, trans. *Nart Sagas from the Caucasus: Myths and Legends from the Circassians, Abazas, Abkhaz, and Ubykhs*. Princeton University Press, 2002.
+- Colarusso, John, and Tamirlan Salbiev, eds. *Tales of the Narts: Ancient Myths and Legends of the Ossetians*. Translated by Walter May. Princeton University Press, 2016.
+- Jaimoukha, Amjad. *The Chechens: A Handbook*. RoutledgeCurzon, 2005.
+- 《往年紀事》（*Povest' vremennykh let*），907、945、971 年羅斯與拜占庭條約各條。
+- 《梨俱吠陀》（Ṛgveda）1.32。

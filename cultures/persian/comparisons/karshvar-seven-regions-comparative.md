@@ -68,7 +68,7 @@
 - [巴卡布與宇宙天柱](../../mayan/comparisons/bacabs-cosmic-pillars.md)
 - [蘇美神廟與宇宙山](../../sumerian/comparisons/temple-cosmic-mountain-comparison.md)
 - [斯基泰與波斯神話比較](../../scythian/comparisons/斯基泰與波斯神話比較.md)
-- [大禹治水](../../chinese/stories/大禹治水.md)
+- [大禹治水](../../chinese/stories/鯀禹治水.md)
 - [天沼矛創世與國土生成](../../japanese/stories/天沼矛創世與國土生成.md)
 - [世界的分割：神之子嗣的宇宙份額（分析）](../../../analyses/division-of-the-world-divine-sons-comparative.md)
 - [方位的神聖秩序（分析）](../../../analyses/sacred-orientation-four-directions-comparative.md)

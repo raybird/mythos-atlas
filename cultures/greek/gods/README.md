@@ -3,7 +3,6 @@
 | 檔案 | 名稱 |
 |------|------|
 | [Demeter](Demeter.md) | Demeter |
-| [demeter](demeter.md) | demeter |
 | [克洛諾斯](克洛諾斯.md) | 克洛諾斯 |
 | [勒托](勒托.md) | 勒托 |
 | [厄洛斯](厄洛斯.md) | 厄洛斯 |
