@@ -10,11 +10,15 @@ Checks:
   3. Citation check — each entry has ≥1 source reference
   4. Optional statistical diff — run generate_stats.py and compare to committed
   5. Regeneration safety — generated files cannot silently delete manual content
+  6. Content quality — length, reference count, garbled names, near-duplicates,
+     case-only filename collisions (see quality_checks.py)
 """
 
 import json, os, re, sys, subprocess, glob
 from pathlib import Path
 from urllib.parse import unquote
+
+import quality_checks
 
 ROOT = Path(__file__).resolve().parent.parent
 CATALOG = ROOT / '_catalog.json'
@@ -28,6 +32,7 @@ REFERENCES_DIR = ROOT / 'references'
 GENERATE_STATS = ROOT / 'scripts' / 'generate_stats.py'
 STATS_DIR = ROOT / 'stats'
 CITATION_BASELINE = ROOT / 'scripts' / 'citation_baseline.txt'
+MAX_CITATION_BASELINE = 135  # 只能調低；新頁面缺文獻要補文獻，不是加進基準線
 
 # Top-level directories excluded from content checks. These hold development
 # and planning records rather than published mythology content, so their
@@ -296,9 +301,9 @@ def run_citation_checks():
             continue
         check_citations_in_file(f, '分析文章')
 
-    # Theme pages are cross-cutting motif summaries that cite through the
-    # culture pages they link to, so they carry no reference section of
-    # their own and are deliberately not checked here.
+    for f in sorted(THEMES_DIR.glob('*.md')):
+        if f.name not in ('README.md', '00-index.md'):
+            check_citations_in_file(f, '主題頁面')
 
     # Check all culture sub-pages
     for pattern, label in ENTRY_DIRS:
@@ -414,26 +419,28 @@ def main():
 
     global CITATION_BASELINED
     CITATION_BASELINED = load_citation_baseline()
+    if len(CITATION_BASELINED) > MAX_CITATION_BASELINE:
+        err(f'citation_baseline.txt 有 {len(CITATION_BASELINED)} 筆，超過上限 {MAX_CITATION_BASELINE}')
 
     # Build list of all .md files for link checking
     all_md = {f for f in ROOT.rglob('*.md') if not is_excluded(f)}
 
     # ── Section 1: Format Validation ──
-    print('\n[1/5] Format Validation')
+    print('\n[1/6] Format Validation')
     print('─' * 40)
     for f in sorted(all_md):
         check_heading_hierarchy(f)
         check_broken_links(f, all_md)
 
     # ── Section 2: Orphan Check ──
-    print('\n[2/5] Orphan Check')
+    print('\n[2/6] Orphan Check')
     print('─' * 40)
     check_orphan_themes()
     check_orphan_analyses()
     check_orphan_culture_comparisons()
 
     # ── Section 3: Citation Check ──
-    print('\n[3/5] Citation Check')
+    print('\n[3/6] Citation Check')
     print('─' * 40)
     run_citation_checks()
     if CITATION_BASELINED:
@@ -447,7 +454,7 @@ def main():
                 print(f'        ...另有 {len(stale) - 20} 筆')
 
     # ── Section 4: Optional Statistical Comparison ──
-    print('\n[4/5] Statistical Comparison')
+    print('\n[4/6] Statistical Comparison')
     print('─' * 40)
     if with_stats:
         run_stats_comparison()
@@ -455,9 +462,14 @@ def main():
         print('  [*] Skipped (use --with-stats for local stats regeneration)')
 
     # ── Section 5: Regeneration Safety ──
-    print('\n[5/5] Regeneration Safety')
+    print('\n[5/6] Regeneration Safety')
     print('─' * 40)
     check_regen_safety()
+
+    # ── Section 6: Content Quality ──
+    print('\n[6/6] Content Quality')
+    print('─' * 40)
+    quality_checks.run(err)
 
     # ── Summary ──
     print('\n' + '═' * 60)

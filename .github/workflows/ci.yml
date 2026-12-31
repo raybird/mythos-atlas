@@ -24,19 +24,13 @@ jobs:
       - name: Run content checks
         run: python scripts/ci_checks.py
 
-      - name: Run enrichment standard tests
+      - name: Run all tests
         run: |
-          python scripts/test_egyptian_enrichment.py
-          python scripts/test_phoenician_enrichment.py
-          python scripts/test_inuit_enrichment.py
-          python scripts/test_celtic_enrichment.py
-          python scripts/test_scythian_enrichment.py
-          python scripts/test_african_enrichment.py
-          python scripts/test_polynesian_enrichment.py
-          python scripts/test_chinese_enrichment.py
+          ls scripts/test_*.py | xargs -P 4 -I{} sh -c \
+            'out=$(python "$1" 2>&1) && echo "ok   $1" || { echo "FAIL $1"; echo "$out"; exit 1; }' _ {}
 
   stats:
-    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
