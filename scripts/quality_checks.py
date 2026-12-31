@@ -25,7 +25,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BASELINE = ROOT / 'scripts' / 'quality_baseline.txt'
-MAX_BASELINE = 454  # 由 --write-baseline 之後手動調低；調高等於放寬標準
+MAX_BASELINE = 277  # 由 --write-baseline 之後手動調低；調高等於放寬標準
 
 #          種類          中文字數下限  文獻筆數下限
 LIMITS = {'analyses': (2000, 5), 'themes': (800, 3), 'cultures': (600, 2)}

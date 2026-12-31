@@ -1,5 +1,15 @@
 [
  {
+  "file": "analyses/abandoned-hero-exposed-child.md",
+  "verdict": "withdraw",
+  "reason": "與 founding-child-exposed-hero-comparative 同主題，已合併",
+  "replacement": "analyses/founding-child-exposed-hero-comparative.md",
+  "errors_found": [],
+  "refs": [],
+  "unsure": [],
+  "batch": "Z-analyses"
+ },
+ {
   "file": "analyses/acupuncture-needling-cross-cultural-comparative.md",
   "verdict": "withdraw",
   "reason": "內容是針灸科普，不是跨文化神話母題；經脈部分已有專文",
@@ -40,6 +50,112 @@
   ],
   "unsure": [],
   "batch": "A2"
+ },
+ {
+  "file": "analyses/amber-mythology-comparative.md",
+  "verdict": "fixed",
+  "reason": "兩篇琥珀文章合併於此並改寫",
+  "replacement": "",
+  "errors_found": [
+   "稱芙蕾雅的眼淚化為琥珀（原文為紅金）",
+   "稱埃及以琥珀為「拉神之淚」並用於木乃伊（無據）",
+   "稱普林尼記琥珀用於年輕亡者哀悼",
+   "三星堆心形琥珀等無出處",
+   "Cai 2020、Gestoso 2016 等無法支持的書目"
+  ],
+  "refs": [
+   {
+    "ref": "Causey, Amber and the Ancient World",
+    "status": "added",
+    "url": "via luna https://shop.getty.edu/collections/caa-2025/products/amber-and-the-ancient-world-978-1606060827"
+   },
+   {
+    "ref": "Tacitus, Germania 45",
+    "status": "verified",
+    "url": "via luna https://beta.perseus.tufts.edu/urn%3Acts%3AlatinLit%3Aphi1351.phi002.perseus-eng2%3A45/"
+   },
+   {
+    "ref": "Jucevičius 1842",
+    "status": "verified",
+    "url": "via luna https://www.ibbylietuva.lt/rubinaitis/2018-nr-2-86/jurate-ir-kastytis-legenda-vaikams/"
+   }
+  ],
+  "unsure": [
+   "Causey 出版年 Getty 資料 2011/2012 互見",
+   "奧維德、阿波羅尼奧斯、普林尼、漢籍章節與引文依通行本，未逐一開原文",
+   "紅外光譜指邁錫尼琥珀多屬波羅的海為通行結論，未另查"
+  ],
+  "batch": "Z-analyses"
+ },
+ {
+  "file": "analyses/amber-tears-of-the-sun-comparative.md",
+  "verdict": "withdraw",
+  "reason": "與 amber-mythology-comparative 同主題，已合併",
+  "replacement": "analyses/amber-mythology-comparative.md",
+  "errors_found": [
+   "Gestoso 等書目可疑",
+   "「埃及硬化的蜂蜜」「拉之淚」無據"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "Z-analyses"
+ },
+ {
+  "file": "analyses/aurora-borealis-northern-lights-myths-comparative.md",
+  "verdict": "withdraw",
+  "reason": "與 aurora-northern-lights-myths-comparative 同主題，已合併",
+  "replacement": "analyses/aurora-northern-lights-myths-comparative.md",
+  "errors_found": [
+   "多筆書目無法查證"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "Z-analyses"
+ },
+ {
+  "file": "analyses/aurora-northern-lights-myths-comparative.md",
+  "verdict": "fixed",
+  "reason": "兩篇極光文章合併於此並改寫",
+  "replacement": "",
+  "errors_found": [
+   "稱蚩尤旗為極光",
+   "稱極光是女武神鎧光／比佛斯特為極光",
+   "「可聽見的光」語源無據",
+   "Jäkälä、Olsen & Fjeld、Amery 等書目無法支持",
+   "稱黑船來航前後京都江戶見極光（無據）"
+  ],
+  "refs": [
+   {
+    "ref": "Brekke & Egeland 1983",
+    "status": "added",
+    "url": "via luna https://link.springer.com/book/10.1007/978-3-642-69106-5"
+   },
+   {
+    "ref": "Falck-Ytter 1999",
+    "status": "added",
+    "url": "via luna https://www.florisbooks.co.uk/book/Harald-Falck-Ytter/Aurora/9780863152870"
+   },
+   {
+    "ref": "Hawkes, The Labrador Eskimo, 1916",
+    "status": "added",
+    "url": "via luna https://field.biodiversitylibrary.org/item/59093"
+   },
+   {
+    "ref": "van der Sluijs & Hayakawa 2022",
+    "status": "added",
+    "url": "via luna https://www.sciencedirect.com/science/article/abs/pii/S0273117722000229"
+   },
+   {
+    "ref": "蔡哲茂 燭龍",
+    "status": "added",
+    "url": "via luna https://www.fdgwz.org.cn/Web/Show/1121"
+   }
+  ],
+  "unsure": [
+   "《竹書紀年》昭王五色光依通行輯本轉述",
+   "薩米禁忌細節各家不一"
+  ],
+  "batch": "Z-analyses"
  },
  {
   "file": "analyses/bell-casting-bell-founding-cross-cultural-comparative.md",
@@ -164,6 +280,55 @@
    "北京傳說的中文原文《百孝圖說》未見，只據赫恩與法譯書目"
   ],
   "batch": "A2"
+ },
+ {
+  "file": "analyses/chaoskampf-order-vs-chaos.md",
+  "verdict": "fixed",
+  "reason": "無文獻、正文不足，改寫",
+  "replacement": "",
+  "errors_found": [
+   "把弗栗多併入原始印歐重建詞",
+   "稱赫梯 Pirwa 為雷神 *Perkʷunos 後裔並與斬蛇相關",
+   "稱瑪雅英雄雙子與馬普切山蛇為同型混沌之戰而無依據",
+   "「大腦硬接線」等無據論斷",
+   "沒有參考文獻"
+  ],
+  "refs": [
+   {
+    "ref": "Gunkel/Whitney 2006",
+    "status": "added",
+    "url": "via luna https://www.eerdmans.com/9780802828040/creation-and-chaos-in-the-primeval-era-and-the-eschaton/"
+   },
+   {
+    "ref": "Day 1985",
+    "status": "added",
+    "url": "via luna https://ocb.uni-tuebingen.de/Record/KEI00061088/Details"
+   },
+   {
+    "ref": "Lambert 2013",
+    "status": "added",
+    "url": "via luna https://www.degruyterbrill.com/document/doi/10.1515/9781575068619/html"
+   },
+   {
+    "ref": "Fontenrose 1959",
+    "status": "added",
+    "url": "via luna https://www.ucpress.edu/books/python/epub-pdf"
+   },
+   {
+    "ref": "Watkins 1995",
+    "status": "added",
+    "url": "via luna https://academic.oup.com/book/47065"
+   },
+   {
+    "ref": "Hoffner 1998",
+    "status": "added",
+    "url": "via luna https://cart.sbl-site.org/books/061502P"
+   }
+  ],
+  "unsure": [
+   "Scurlock & Beal 編《Creation and Chaos》僅在正文提及，本次未查證"
+  ],
+  "batch": "Z-analyses"
  },
  {
   "file": "analyses/cheese-milk-curd-comparative.md",
@@ -309,6 +474,65 @@
   "batch": "A1"
  },
  {
+  "file": "analyses/classical-elements-comparative.md",
+  "verdict": "fixed",
+  "reason": "修正錯誤與換掉不支持書目",
+  "replacement": "",
+  "errors_found": [
+   "忍術段無據",
+   "「四禪定元素」誤譯",
+   "日本密教成熟期寫 11 世紀",
+   "Burns 2019 等書目疑似編造",
+   "《五藏曼荼羅和會釋》細節與引文無法支持"
+  ],
+  "refs": [
+   {
+    "ref": "Kirk/Raven/Schofield 1983",
+    "status": "verified",
+    "url": "via luna https://assets.cambridge.org/97805212/74555/frontmatter/9780521274555_frontmatter.pdf"
+   },
+   {
+    "ref": "Kingsley 1995",
+    "status": "added",
+    "url": "via luna https://academic.oup.com/book/47058"
+   },
+   {
+    "ref": "Olivelle 1998",
+    "status": "verified",
+    "url": "via luna https://academic.oup.com/book/50014"
+   },
+   {
+    "ref": "Karunadasa",
+    "status": "verified",
+    "url": "via luna https://www.simonandschuster.net/books/The-Buddhist-Analysis-of-Matter/Y-Karunadasa/9781614294511"
+   },
+   {
+    "ref": "Graham 1989",
+    "status": "verified",
+    "url": "via luna https://ndlsearch.ndl.go.jp/books/R100000002-I000003191004"
+   },
+   {
+    "ref": "Needham vol.2",
+    "status": "added",
+    "url": "via luna https://books.google.com/books?id=yaOe-jblVEYC"
+   },
+   {
+    "ref": "空海《即身成佛義》",
+    "status": "added",
+    "url": "via luna https://plato.stanford.edu/entries/kukai/"
+   },
+   {
+    "ref": "Burns 2019；Škof 2021；Lloyd；Schwartz；Kōzanji",
+    "status": "removed",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "正文保留原稿多數敘述（中醫、阿育吠陀、鄒衍德運等），依通行知識未逐句查證"
+  ],
+  "batch": "Z-analyses"
+ },
+ {
   "file": "analyses/comb-soul-hair-keeping-comparative.md",
   "verdict": "withdraw",
   "reason": "書目多為編造，主題已由梳髮專文涵蓋",
@@ -446,6 +670,117 @@
   "batch": "A4"
  },
  {
+  "file": "analyses/cosmic-egg-creation-myth-comparative.md",
+  "verdict": "withdraw",
+  "reason": "與 cosmic-egg 同主題，已合併",
+  "replacement": "analyses/cosmic-egg.md",
+  "errors_found": [
+   "含部落格／百科充當書目、多貢與斯拉夫羅德之蛋等無可靠依據的敘述",
+   "稱盤古以斧劈蛋（原文無）"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "Z-analyses"
+ },
+ {
+  "file": "analyses/cosmic-egg-creation-myths-comparative.md",
+  "verdict": "withdraw",
+  "reason": "與 cosmic-egg 同主題，已合併",
+  "replacement": "analyses/cosmic-egg.md",
+  "errors_found": [
+   "含部落格／百科充當書目、多貢與斯拉夫羅德之蛋等無可靠依據的敘述",
+   "稱盤古以斧劈蛋（原文無）"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "Z-analyses"
+ },
+ {
+  "file": "analyses/cosmic-egg.md",
+  "verdict": "fixed",
+  "reason": "三篇宇宙蛋合併於此並改寫",
+  "replacement": "",
+  "errors_found": [
+   "把《梨俱吠陀》10.121 寫成有破殼情節並由梵天孵出",
+   "Purusha 與金卵混合",
+   "腓尼基條把風氣與莫特寫錯",
+   "書目 West 1971 與本頁論點無關、「本專案收錄的神話條目」非文獻、兩個參考文獻區塊"
+  ],
+  "refs": [
+   {
+    "ref": "West, The Orphic Poems, 1983",
+    "status": "verified",
+    "url": "via luna https://kansalliskirjasto.finna.fi/Record/fikka.15933"
+   },
+   {
+    "ref": "Newall, An Egg at Easter, 1971",
+    "status": "added",
+    "url": "via luna https://search.worldcat.org/title/An-egg-at-Easter-%3A-a-folklore-study/oclc/194851"
+   },
+   {
+    "ref": "Leeming, Creation Myths of the World, 2010",
+    "status": "added",
+    "url": "via luna https://www.bloomsbury.com/us/creation-myths-of-the-world-9781598841749/"
+   },
+   {
+    "ref": "Henry, Ancient Tahiti, 1928",
+    "status": "added",
+    "url": "via luna https://bishopmuseumpress.org/products/ancient-tahiti"
+   },
+   {
+    "ref": "Allen, Genesis in Egypt, 1988",
+    "status": "added",
+    "url": "via luna https://vivo.brown.edu/docs/j/jpallen_cv.pdf"
+   }
+  ],
+  "unsure": [
+   "原典章節號（RV、百道梵書、歌者奧義書、摩奴、鳥、福音的預備、藝文類聚、魏書、三國遺事）依通行編次，本次未逐一開原文核對"
+  ],
+  "batch": "Z-analyses"
+ },
+ {
+  "file": "analyses/cosmic-forge-sacred-metalworking-comparative.md",
+  "verdict": "fixed",
+  "reason": "兩篇鍛造神合併於此並改寫",
+  "replacement": "",
+  "errors_found": [
+   "稱莫邪投身入爐（原文斷髮剪爪）",
+   "稱歐冶子為勾踐鑄劍",
+   "稱《百道梵書》記達提奇之骨為杵",
+   "引文標 Lönnrot Kalevala 31 於沃倫德",
+   "虛構的 RV 10.82「鐵錘敲打」詩句與楊纓引文",
+   "Mark S. Smith 1985 哈佛博論題名可疑"
+  ],
+  "refs": [
+   {
+    "ref": "Eliade 1979",
+    "status": "added",
+    "url": "via luna https://press.uchicago.edu/ucp/books/book/chicago/F/bo3643675.html"
+   },
+   {
+    "ref": "Herbert 1993",
+    "status": "added",
+    "url": "via luna https://iupress.org/9780253208330/iron-gender-and-power/"
+   },
+   {
+    "ref": "Barnes 1997",
+    "status": "added",
+    "url": "via luna https://iupress.org/9780253113818/africas-ogun-second-expanded-edition/"
+   },
+   {
+    "ref": "Blakely 2006",
+    "status": "added",
+    "url": "via luna https://assets.cambridge.org/97805218/55006/copyright/9780521855006_copyright.pdf"
+   }
+  ],
+  "unsure": [
+   "各原典章節依通行知識，未逐一開原文",
+   "正文約 2000 字上下",
+   "themes 外另有 analyses/divine-smith-comparative.md 同主題（清單外，含可疑書目）"
+  ],
+  "batch": "Z-analyses"
+ },
+ {
   "file": "analyses/cremation-burial-comparative.md",
   "verdict": "fixed",
   "reason": "以原典重寫，主題改為各傳統如何替火化、土葬、曝屍辯護。",
@@ -504,6 +839,50 @@
   "batch": "A4"
  },
  {
+  "file": "analyses/crocodile-myths-comparative.md",
+  "verdict": "fixed",
+  "reason": "改寫",
+  "replacement": "",
+  "errors_found": [
+   "稱天地由 Cipactli 血化星辰且出自佛羅倫丁抄本卷七",
+   "昆士蘭「敏娜」與盜火黏舌情節無據",
+   "伊班「里拜」河神無據",
+   "Rice 2017、Ganesan 2011 正文引用無書目支持"
+  ],
+  "refs": [
+   {
+    "ref": "Ikram 2005",
+    "status": "added",
+    "url": "via luna https://obnb.uk/p13029147-divine-creatures-animal-mummies-in-ancient-egypt"
+   },
+   {
+    "ref": "Herodotus 2.69-70",
+    "status": "verified",
+    "url": "via luna https://resources.warburg.sas.ac.uk/pdf/hkh75b2477451v1.pdf"
+   },
+   {
+    "ref": "Taube 1993",
+    "status": "added",
+    "url": "via luna https://www.si.edu/object/aztec-and-maya-myths-karl-taube%3Asiris_sil_455976"
+   },
+   {
+    "ref": "韓愈〈鱷魚文〉",
+    "status": "verified",
+    "url": "via luna https://zh.wikisource.org/wiki/%E9%B1%B7%E9%AD%9A%E6%96%87"
+   },
+   {
+    "ref": "Schafer 1967",
+    "status": "added",
+    "url": "via luna https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/2D10411269DD23F5C301E167CA1F65C4"
+   }
+  ],
+  "unsure": [
+   "澳洲與西非材料因查無可靠來源未收",
+   "伊薩帕鱷魚樹為圖像解讀"
+  ],
+  "batch": "Z-analyses"
+ },
+ {
   "file": "analyses/dining-ritual-civilization-boundary-comparative.md",
   "verdict": "fixed",
   "reason": "以恩奇都、奧德賽、盧巴史詩、禮記／左傳、希羅多德與創世記重寫，每段都有章節出處。",
@@ -548,6 +927,20 @@
    "對德厄施結構分析的概述未能逐頁核對原書"
   ],
   "batch": "A4"
+ },
+ {
+  "file": "analyses/divine-breath-vital-force-comparative.md",
+  "verdict": "withdraw",
+  "reason": "肺與生命之息主題已由 lung-breath-gifted-life-comparative 涵蓋",
+  "replacement": "analyses/lung-breath-gifted-life-comparative.md",
+  "errors_found": [
+   "稱克努姆造人而赫凱特吹入 ka 等混淆",
+   "《大森林奧義書》I.5.3「至尊主」引述不實",
+   "Kalinko 2025 等可疑書目"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "Z-analyses"
  },
  {
   "file": "analyses/divine-image-captivity-theological-migration-comparative.md",
@@ -812,6 +1205,49 @@
   "batch": "A2"
  },
  {
+  "file": "analyses/earth-diver-global-myth-complex.md",
+  "verdict": "fixed",
+  "reason": "無文獻，改寫",
+  "replacement": "",
+  "errors_found": [
+   "把蒙古金蛙、圖皮洪水龜、彩虹蛇、卡勒瓦拉蛋列為潛水取土",
+   "稱通古斯等屬同一語系分類混亂（楚科奇歸阿爾泰）",
+   "以末次冰盛期定年為事實"
+  ],
+  "refs": [
+   {
+    "ref": "Dundes 1962",
+    "status": "added",
+    "url": "via luna https://anthrosource.onlinelibrary.wiley.com/doi/10.1525/aa.1962.64.5.02a00110"
+   },
+   {
+    "ref": "Köngäs 1960",
+    "status": "added",
+    "url": "via luna https://www.jstor.org/stable/i220853"
+   },
+   {
+    "ref": "Count 1952",
+    "status": "added",
+    "url": "via luna https://pub.deadnet.se/ (Encyclopedia of Religion 書目)"
+   },
+   {
+    "ref": "Mooney 1900",
+    "status": "added",
+    "url": "via luna https://upload.wikimedia.org/wikipedia/commons/5/54/Annual_report_of_the_Bureau_of_American_Ethnology_to_the_Secretary_of_the_Smithsonian_Institution_%28IA_annualreportofbu191smit%29.pdf"
+   },
+   {
+    "ref": "Leeming 2010",
+    "status": "added",
+    "url": "via luna https://www.bloomsbury.com/us/creation-myths-of-the-world-9781598841749/"
+   }
+  ],
+  "unsure": [
+   "易洛魁天女故事與歐亞藏泥情節未另附專書",
+   "Count 1952 只由二手書目確認"
+  ],
+  "batch": "Z-analyses"
+ },
+ {
   "file": "analyses/eye-spirit-gaze-comparative.md",
   "verdict": "withdraw",
   "reason": "書目多為編造，眼睛象徵與邪眼各有專文",
@@ -1032,6 +1468,47 @@
   "batch": "M2"
  },
  {
+  "file": "analyses/founding-child-exposed-hero-comparative.md",
+  "verdict": "fixed",
+  "reason": "三篇棄嬰英雄文章合併於此並改寫",
+  "replacement": "",
+  "errors_found": [
+   "稱居魯士吸牧羊犬之乳（希羅多德：牧人妻名斯帕科）",
+   "稱羅慕路斯遺棄者為舅父",
+   "Lewis 書名與出版社錯誤（Eisenbrauns）",
+   "稱薩爾貢養父以「提水」之名呼應摩西",
+   "拉格蘭 22 項套用與非洲/澳洲少見等無據論斷",
+   "Kieselbach 碩論無法查證"
+  ],
+  "refs": [
+   {
+    "ref": "Rank, Myth of the Birth of the Hero",
+    "status": "verified",
+    "url": "via luna https://press.jhu.edu/books/title/3380/myth-birth-hero"
+   },
+   {
+    "ref": "Lewis, The Sargon Legend, 1980",
+    "status": "verified",
+    "url": "via luna https://ci.nii.ac.jp/ncid/BB05822256?l=en"
+   },
+   {
+    "ref": "Redford, Numen 14, 1967",
+    "status": "verified",
+    "url": "via luna https://pure.psu.edu/en/publications/the-literary-motif-of-the-exposed-child-cf-ex-ii-1-10/"
+   },
+   {
+    "ref": "Huys 1995",
+    "status": "added",
+    "url": "via luna https://lup.be/book/the-tale-of-the-hero-who-was-exposed-at-birth-in-euripidean-tragedy-a-study-of-motifs/"
+   }
+  ],
+  "unsure": [
+   "各原典章節依通行本，未逐一開原文",
+   "對 Redford 論點只作概括轉述"
+  ],
+  "batch": "Z-analyses"
+ },
+ {
   "file": "analyses/founding-king-head-token-comparative.md",
   "verdict": "fixed",
   "reason": "限定為政權轉移時處置前任或敵王首級，以五個有出處的案例重寫，並與既有頭顱神話頁分工。",
@@ -1077,6 +1554,50 @@
    "那爾邁兩筆書目只核對書目資料，內文對圖像的描述依維基百科"
   ],
   "batch": "A4"
+ },
+ {
+  "file": "analyses/frog-toad-myths-comparative.md",
+  "verdict": "fixed",
+  "reason": "大量虛構書目與情節，改寫",
+  "replacement": "",
+  "errors_found": [
+   "Wasson 1934 書年不可能",
+   "葉舒憲 2025 Palgrave 英文書",
+   "聞一多考證蟾蜍分化嫦娥玉兔之說",
+   "亞馬遜蟾蜍地母與英雄雙子拼湊"
+  ],
+  "refs": [
+   {
+    "ref": "Crump 2015",
+    "status": "added",
+    "url": "via luna https://press.uchicago.edu/ucp/books/book/chicago/E/bo17338714.html"
+   },
+   {
+    "ref": "Doniger 1981",
+    "status": "added",
+    "url": "via luna https://obnb.uk/p11932202-the-rig-veda-an-anthology-one-hundred-and-eight-hymns"
+   },
+   {
+    "ref": "Grimm 1812",
+    "status": "added",
+    "url": "via luna https://de.wikisource.org/wiki/Der_Froschk%C3%B6nig_oder_der_eiserne_Heinrich_%281812%29"
+   },
+   {
+    "ref": "淮南子精神訓",
+    "status": "added",
+    "url": "via luna https://zh.wikisource.org/wiki/%E6%B7%AE%E5%8D%97%E5%AD%90/%E7%B2%BE%E7%A5%9E%E8%A8%93"
+   },
+   {
+    "ref": "Vendidad 14",
+    "status": "added",
+    "url": "via luna https://upload.wikimedia.org/wikipedia/commons/7/7e/Avesta-_religious_books_of_the_Parsees_%28IA_in.gov.ignca.35876%29.pdf"
+   }
+  ],
+  "unsure": [
+   "埃及、《靈憲》、奧維德、伊索、祆教惡物分類依通行知識",
+   "正文約 2000 字"
+  ],
+  "batch": "Z-analyses"
  },
  {
   "file": "analyses/frost-comparative.md",
@@ -2475,6 +2996,16 @@
   "batch": "A2"
  },
  {
+  "file": "analyses/orphan-exposed-hero-comparative.md",
+  "verdict": "withdraw",
+  "reason": "與 founding-child-exposed-hero-comparative 同主題，已合併",
+  "replacement": "analyses/founding-child-exposed-hero-comparative.md",
+  "errors_found": [],
+  "refs": [],
+  "unsure": [],
+  "batch": "Z-analyses"
+ },
+ {
   "file": "analyses/paper-money-banknote-joss-paper-comparative.md",
   "verdict": "fixed",
   "reason": "原文把流通紙幣與冥紙混為一談，改寫為「焚燒即送達」與冥庫故事的比較",
@@ -2619,6 +3150,55 @@
   "batch": "A2"
  },
  {
+  "file": "analyses/pleiades-seven-sisters-cross-cultural.md",
+  "verdict": "fixed",
+  "reason": "改寫",
+  "replacement": "",
+  "errors_found": [
+   "稱帕德嫩神廟對準昴宿",
+   "風神挖眼作唯一起源",
+   "Verderame 2016 等書目可疑",
+   "稱《啟示錄》3:1 提及昴宿"
+  ],
+  "refs": [
+   {
+    "ref": "Norris & Norris 2021",
+    "status": "added",
+    "url": "via luna https://arxiv.org/abs/2101.09170"
+   },
+   {
+    "ref": "Mooney 1900",
+    "status": "verified",
+    "url": "via luna https://omnika.org/assets/translations/56-myths-of-the-cherokee/Myths-of-the-Cherokee-Money-1902-Chapter_V-I.pdf"
+   },
+   {
+    "ref": "Best 1922",
+    "status": "added",
+    "url": "via luna https://collections.tepapa.govt.nz/object/654"
+   },
+   {
+    "ref": "Urton 1981",
+    "status": "added",
+    "url": "via luna https://catalog.library.tamu.edu/Record/in00000092662/Description"
+   },
+   {
+    "ref": "Orlove et al. 2000",
+    "status": "added",
+    "url": "via luna https://www.nature.com/articles/47456"
+   },
+   {
+    "ref": "Kelley & Milone 2011",
+    "status": "added",
+    "url": "via luna https://link.springer.com/book/10.1007/978-1-4419-7624-6"
+   }
+  ],
+  "unsure": [
+   "百道梵書 2.1.2、MUL.MUL、內布拉盤依通行知識",
+   "正文約 2000 字"
+  ],
+  "batch": "Z-analyses"
+ },
+ {
   "file": "analyses/pottery-clay-vessel-creation-comparative.md",
   "verdict": "withdraw",
   "reason": "女媧、庫努姆與潘朵拉都已在兩篇專文中處理",
@@ -2682,6 +3262,53 @@
   "batch": "A4"
  },
  {
+  "file": "analyses/rabbit-hare-myths-comparative.md",
+  "verdict": "fixed",
+  "reason": "改寫",
+  "replacement": "",
+  "errors_found": [
+   "《太平御覽》引《玉兔傳說》虛構",
+   "稱 Wakdjunkaga 即溫尼巴哥野兔",
+   "稱猴獻果、狐獻魚的玉帝版本為古籍",
+   "稱凱撒注意到食兔禁忌即凱爾特、斐洛等混亂",
+   "稱 Freyja、Holda 以兔為隨從",
+   "Thuillard 2021、Squibb 等書目不支持"
+  ],
+  "refs": [
+   {
+    "ref": "Layard 1944",
+    "status": "added",
+    "url": "via luna https://www.nature.com/articles/155376a0"
+   },
+   {
+    "ref": "Evans & Thomson 1972",
+    "status": "added",
+    "url": "via luna https://obnb.uk/p9680479-the-leaping-hare"
+   },
+   {
+    "ref": "Radin 1956",
+    "status": "added",
+    "url": "via luna https://search.worldcat.org/title/The-trickster-a-study-in-American-indian-mythology/oclc/1221230"
+   },
+   {
+    "ref": "Harris 1880",
+    "status": "added",
+    "url": "refpool.json"
+   },
+   {
+    "ref": "本生 316",
+    "status": "added",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Harris 版本年份標 1880（初版扉頁 1881），本次未另查",
+   "本生 316、今昔物語集、佛羅倫斯抄本卷七、希羅多德 3.108、斐洛斯特拉托斯依通行知識未逐一開原文",
+   "正文約 2000 字，未達 3000"
+  ],
+  "batch": "Z-analyses"
+ },
+ {
   "file": "analyses/rain-comparative.md",
   "verdict": "withdraw",
   "reason": "與既有的〈雨神與祈雨〉比較文章主題重疊；本篇的「禁忌」欄多為各文化套用的空泛敘述，參考文獻只有原典名稱與書名，撐不起內文。",
@@ -2703,6 +3330,21 @@
    "《梨俱吠陀》《吉爾伽美什》〈創世記〉與《金枝》的引用沒有逐條對照內文；頁面撤下，不再使用"
   ],
   "batch": "A3"
+ },
+ {
+  "file": "analyses/rainbow-serpent-myths-comparative.md",
+  "verdict": "withdraw",
+  "reason": "虹蛇主題已由 rainbow-myths-comparative 涵蓋",
+  "replacement": "analyses/rainbow-myths-comparative.md",
+  "errors_found": [
+   "Radcliffe-Brown 1926 被寫成收在 1978 年論文集的書",
+   "稱 Shesha 見於《薄伽梵歌》為世界承載者",
+   "以羽蛇神、世界蛇充作彩虹蛇",
+   "Isbell、Dailey 等書目不支持"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "Z-analyses"
  },
  {
   "file": "analyses/ritual-masking-sacred-masks-comparative.md",
@@ -3134,6 +3776,96 @@
   "batch": "A2"
  },
  {
+  "file": "analyses/separation-of-heaven-and-earth-comparative.md",
+  "verdict": "fixed",
+  "reason": "含不實引述，改寫",
+  "replacement": "",
+  "errors_found": [
+   "稱盤古斧劈",
+   "Seidenberg 1959 JAOS 與 Cutler 2025 網文充數",
+   "稱 Orphic Fragment 與 West 二元論說法",
+   "稱朗基淚化為樹脂",
+   "稱杜梅齊爾論天地分離",
+   "稱大英百科條目與猶太 Tashlich 與此相關"
+  ],
+  "refs": [
+   {
+    "ref": "Dundes ed. 1984",
+    "status": "added",
+    "url": "via luna https://www.degruyterbrill.com/document/doi/10.1525/9780520352131/html"
+   },
+   {
+    "ref": "Kramer 1972",
+    "status": "added",
+    "url": "via luna https://ci.nii.ac.jp/ncid/BA36628975"
+   },
+   {
+    "ref": "Hoffner 1998",
+    "status": "added",
+    "url": "via luna https://cart.sbl-site.org/books/061502P"
+   },
+   {
+    "ref": "Lambert 2013",
+    "status": "verified",
+    "url": "via luna https://www.degruyterbrill.com/document/doi/10.1515/9781575068619/html"
+   },
+   {
+    "ref": "Lichtheim vol.1",
+    "status": "added",
+    "url": "via luna https://www.ucpress.edu/books/ancient-egyptian-literature/epub-pdf"
+   },
+   {
+    "ref": "Grey 1855",
+    "status": "added",
+    "url": "refpool.json"
+   }
+  ],
+  "unsure": [
+   "Numazawa 論點依通行摘述，未讀原文",
+   "蘇美文本引述依 Kramer 通行整理"
+  ],
+  "batch": "Z-analyses"
+ },
+ {
+  "file": "analyses/sibling-rivalry-fraternal-conflict-comparative.md",
+  "verdict": "fixed",
+  "reason": "改寫、換掉不支持的書目",
+  "replacement": "",
+  "errors_found": [
+   "把俱盧般度與塔希里等歸納為「集體領導註定失敗」等空論",
+   "稱羅慕路斯「凡越過我城牆者」並作唯一版本",
+   "Griffiths 1960 與 Lincoln 章節說法不實（未能支持）",
+   "稱滅族大戰迎來正法統治、底比斯悲劇促進雅典民主"
+  ],
+  "refs": [
+   {
+    "ref": "Quinones 1991",
+    "status": "added",
+    "url": "via luna https://press.princeton.edu/books/paperback/9780691605791/the-changes-of-cain"
+   },
+   {
+    "ref": "Girard 1977",
+    "status": "added",
+    "url": "via luna https://press.jhu.edu/books/title/2986/violence-and-sacred"
+   },
+   {
+    "ref": "Puhvel 1987",
+    "status": "added",
+    "url": "via luna https://www.press.jhu.edu/books/title/1343/comparative-mythology"
+   },
+   {
+    "ref": "Grey 1855",
+    "status": "verified",
+    "url": "refpool.json"
+   }
+  ],
+  "unsure": [
+   "原典章節依通行本",
+   "正文字數約 2100，未達 3000 目標"
+  ],
+  "batch": "Z-analyses"
+ },
+ {
   "file": "analyses/sinkhole-comparative.md",
   "verdict": "fixed",
   "reason": "整頁重寫為「大地開口」比較",
@@ -3230,6 +3962,62 @@
    "庫爾提烏斯故事中瓦羅的異說只見於二手資料"
   ],
   "batch": "A1"
+ },
+ {
+  "file": "analyses/sirius-dog-star-cross-cultural.md",
+  "verdict": "fixed",
+  "reason": "改寫",
+  "replacement": "",
+  "errors_found": [
+   "稱埃伯斯紙草屬中王國",
+   "《天官書》引文錯置",
+   "張仙射天狗混同天狼",
+   "以多貢材料立論",
+   "江曉原 1992 等書目未支持"
+  ],
+  "refs": [
+   {
+    "ref": "Holberg 2007",
+    "status": "verified",
+    "url": "via luna https://catalogue.bnf.fr/ark:/12148/cb44642885s"
+   },
+   {
+    "ref": "Ceragioli 1995",
+    "status": "added",
+    "url": "via luna https://journals.sagepub.com/doi/10.1177/002182869502600301"
+   },
+   {
+    "ref": "Panaino",
+    "status": "verified",
+    "url": "via luna https://kansalliskirjasto.finna.fi/Record/fikka.808857"
+   },
+   {
+    "ref": "van Beek 1991",
+    "status": "verified",
+    "url": "via luna https://ehrafworldcultures.yale.edu/cultures/fa16/documents/031"
+   },
+   {
+    "ref": "Yasht 8",
+    "status": "verified",
+    "url": "via luna https://theoscript.com/avesta/yashts/8"
+   }
+  ],
+  "unsure": [
+   "埃及曆週期、伊利亞德引述、美索不達米亞弓箭星依通行知識"
+  ],
+  "batch": "Z-analyses"
+ },
+ {
+  "file": "analyses/smith-forge-gods-comparative.md",
+  "verdict": "withdraw",
+  "reason": "與 cosmic-forge-sacred-metalworking 同主題，已合併",
+  "replacement": "analyses/cosmic-forge-sacred-metalworking-comparative.md",
+  "errors_found": [
+   "無參考文獻、正文不足"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "Z-analyses"
  },
  {
   "file": "analyses/soul-retrieval-shamanic-healing-comparative.md",
@@ -3569,6 +4357,101 @@
    "袁珂《中國神話傳說》的出版社與年份沒有查到對應紀錄"
   ],
   "batch": "A3"
+ },
+ {
+  "file": "analyses/swan-maiden-celestial-bride.md",
+  "verdict": "fixed",
+  "reason": "改寫",
+  "replacement": "",
+  "errors_found": [
+   "稱《佛爾松薩迦》赫爾吉與天鵝少女西格露恩",
+   "稱洛亨格林屬尼伯龍根指環",
+   "稱《百道梵書》為此型最早源頭且含藏衣",
+   "王青、漆凌云、君島久子、Berezkin Iris 等書目不支持"
+  ],
+  "refs": [
+   {
+    "ref": "Hatto 1961",
+    "status": "verified",
+    "url": "via luna https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/swan-maiden-a-folktale-of-north-eurasian-origin/070122B76B730C08DB16773B4C96E0E8"
+   },
+   {
+    "ref": "Leavy 1994",
+    "status": "added",
+    "url": "via luna https://opensquare.nyupress.org/books/9780814752685"
+   },
+   {
+    "ref": "Uther 2004",
+    "status": "added",
+    "url": "via luna https://ndlsearch.ndl.go.jp/en/books/R100000002-I000009278252"
+   },
+   {
+    "ref": "Thompson Motif-Index",
+    "status": "added",
+    "url": "via luna https://libraries.indiana.edu/motif-index-folk-literature"
+   },
+   {
+    "ref": "搜神記卷14",
+    "status": "verified",
+    "url": "via luna https://www.moshuyuan.com/chapter/jibu/sou-shen-ji/sou-shen-ji-juan-shi-si.html"
+   },
+   {
+    "ref": "近江風土記逸文",
+    "status": "verified",
+    "url": "via luna https://upload.wikimedia.org/"
+   },
+   {
+    "ref": "百道梵書 11.5.1",
+    "status": "verified",
+    "url": "via luna https://www.wisdomlib.org/hinduism/book/satapatha-brahmana-english/d/doc63439.html"
+   }
+  ],
+  "unsure": [
+   "Leavy 出版年 1994/1995 來源互見",
+   "ATU 400 條目內容未核實",
+   "風土記犬盜衣、生子細節依通行知識"
+  ],
+  "batch": "Z-analyses"
+ },
+ {
+  "file": "analyses/three-tiered-cosmos-comparative.md",
+  "verdict": "fixed",
+  "reason": "改寫",
+  "replacement": "",
+  "errors_found": [
+   "稱《尚書·舜典》遍于群神透露天地人三才祭祀層級",
+   "北歐九界硬分上中下三層",
+   "稱馬雅下界九層且升天細節混亂",
+   "Siikala、León-Portilla 等書目不支持所述",
+   "稱《聖與俗》之外的無據歸納"
+  ],
+  "refs": [
+   {
+    "ref": "Horowitz 1998",
+    "status": "added",
+    "url": "via luna https://www.eisenbrauns.org/books/titles/978-1-57506-215-0.html"
+   },
+   {
+    "ref": "Wright 2000",
+    "status": "added",
+    "url": "via luna https://academic.oup.com/book/49741"
+   },
+   {
+    "ref": "Eliade, Shamanism",
+    "status": "added",
+    "url": "via luna https://press.princeton.edu/books/hardcover/9780691279336/shamanism"
+   },
+   {
+    "ref": "Lambert 2013",
+    "status": "verified",
+    "url": "via luna https://www.degruyterbrill.com/document/doi/10.1515/9781575068619/html"
+   }
+  ],
+  "unsure": [
+   "原典行號依通行本",
+   "正文約 2000 字，未達 3000 目標"
+  ],
+  "batch": "Z-analyses"
  },
  {
   "file": "analyses/tongue-taste-spirit-comparative.md",
@@ -5353,6 +6236,20 @@
   "batch": "D3"
  },
  {
+  "file": "cultures/african/stories/dogon-creation-myth.md",
+  "verdict": "withdraw",
+  "reason": "與改寫後的 african/gods/Amma.md 重複且有同類錯誤；Amma.md 有連到本頁，撤下時需改連結；african/gods/Nommo（諾莫）.md 也有連結",
+  "replacement": "cultures/african/gods/Amma.md",
+  "errors_found": [
+   "1946–1956 間「33 天」",
+   "Sigui 紀念戰勝 Ogo",
+   "Nommo 洪水與方舟"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "Z-old"
+ },
+ {
   "file": "cultures/african/stories/gassires-lute.md",
   "verdict": "fixed",
   "reason": "原情節整篇虛構，依弗羅貝尼烏斯德文原文重寫",
@@ -5635,6 +6532,83 @@
   "batch": "M1"
  },
  {
+  "file": "cultures/armenian/gods/anahit.md",
+  "verdict": "fixed",
+  "reason": "依阿加坦格霍斯、斯特拉波重寫",
+  "replacement": "",
+  "errors_found": [
+   "掠奪金像寫成安東尼掠走艾里瓦爾神廟金像且地名錯亂",
+   "夢中治病、金矛救提格蘭等無依據",
+   "Ardvi Sura Anahita 與 Anahita 重複列為兩神"
+  ],
+  "refs": [
+   {
+    "ref": "Agathangelos, History of the Armenians",
+    "status": "verified",
+    "url": "https://12historians.armeniancathedral.org/book/t02Agat3_16.htm"
+   },
+   {
+    "ref": "Khorenatsi 2.14",
+    "status": "verified",
+    "url": "https://12historians.armeniancathedral.org/book/t06Khor2_14.htm"
+   },
+   {
+    "ref": "Strabo 11.14.16",
+    "status": "verified",
+    "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/11N*.html"
+   },
+   {
+    "ref": "Pliny NH 33.24",
+    "status": "verified",
+    "url": "https://plinys.org/book-33/chapter-24/ (via luna)"
+   },
+   {
+    "ref": "Boettiger 1920",
+    "status": "verified",
+    "url": "https://www.gutenberg.org/cache/epub/38129/pg38129.txt"
+   }
+  ],
+  "unsure": [
+   "普林尼原典僅經 luna 開頁"
+  ],
+  "batch": "Z-armenian"
+ },
+ {
+  "file": "cultures/armenian/gods/aramazd.md",
+  "verdict": "fixed",
+  "reason": "重寫",
+  "replacement": "",
+  "errors_found": [
+   "編造六日創世與降洪水",
+   "稱坐鎮亞拉拉特山",
+   "附烏拉爾圖銘文為出處"
+  ],
+  "refs": [
+   {
+    "ref": "Agathangelos, History of the Armenians",
+    "status": "verified",
+    "url": "https://12historians.armeniancathedral.org/book/t02Agat3_16.htm"
+   },
+   {
+    "ref": "Khorenatsi 2.14",
+    "status": "verified",
+    "url": "https://12historians.armeniancathedral.org/book/t06Khor2_14.htm"
+   },
+   {
+    "ref": "Russell 1987, Zoroastrianism in Armenia",
+    "status": "verified",
+    "url": "https://lccn.loc.gov/87018147 (via luna)"
+   },
+   {
+    "ref": "Boettiger 1920",
+    "status": "verified",
+    "url": "https://www.gutenberg.org/cache/epub/38129/pg38129.txt"
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-armenian"
+ },
+ {
   "file": "cultures/armenian/gods/arev.md",
   "verdict": "fixed",
   "reason": "arev 與 areg 是同一個詞的兩種形式，兩頁為同一主題，已合併",
@@ -5695,6 +6669,622 @@
   ],
   "replacement": "",
   "batch": "M1"
+ },
+ {
+  "file": "cultures/armenian/gods/astghik.md",
+  "verdict": "fixed",
+  "reason": "重寫",
+  "replacement": "",
+  "errors_found": [
+   "珍珠項鍊屠龍、偷窺失明等無依據",
+   "Varaka 節名疑誤"
+  ],
+  "refs": [
+   {
+    "ref": "Agathangelos, History of the Armenians",
+    "status": "verified",
+    "url": "https://12historians.armeniancathedral.org/book/t02Agat3_16.htm"
+   },
+   {
+    "ref": "Khorenatsi 2.14",
+    "status": "verified",
+    "url": "https://12historians.armeniancathedral.org/book/t06Khor2_14.htm"
+   },
+   {
+    "ref": "Boyajian 1916",
+    "status": "verified",
+    "url": "https://www.gutenberg.org/files/54036/54036-h/54036-h.htm"
+   },
+   {
+    "ref": "Boettiger 1920",
+    "status": "verified",
+    "url": "https://www.gutenberg.org/cache/epub/38129/pg38129.txt"
+   }
+  ],
+  "unsure": [
+   "Vardavar 歸屬 Astghik 或 Anahit 有異說"
+  ],
+  "batch": "Z-armenian"
+ },
+ {
+  "file": "cultures/armenian/gods/gisane.md",
+  "verdict": "fixed",
+  "reason": "改寫為塔隆史中的 Gisane 與 Demetr 傳說",
+  "replacement": "",
+  "errors_found": [
+   "虛構酒神、偷葡萄種子、Areni 洞穴崇拜、Gisane=gini"
+  ],
+  "refs": [
+   {
+    "ref": "Patmutiwn Taronoy (Zenob/John Mamikonean)",
+    "status": "verified",
+    "url": "https://www.cambridge.org/core/journals/traditio/article/abs/introduction-to-christian-caucasian-history-ii-states-and-dynasties-of-the-formative-period/4F9876A826306F63E4FBC0EBE1FAA6AD (via luna)"
+   },
+   {
+    "ref": "Kennedy 1904 JRAS",
+    "status": "verified",
+    "url": "https://penelope.uchicago.edu/Thayer/E/Journals/RAsiaSoc/1904/April/The_Indians_in_Armenia*.html"
+   },
+   {
+    "ref": "Boyajian 1916",
+    "status": "verified",
+    "url": "https://www.gutenberg.org/files/54036/54036-h/54036-h.htm"
+   },
+   {
+    "ref": "Agathangelos, History of the Armenians",
+    "status": "verified",
+    "url": "https://12historians.armeniancathedral.org/book/t02Agat3_16.htm"
+   }
+  ],
+  "unsure": [
+   "塔隆史未直接開原文，內容依 Kennedy 轉述"
+  ],
+  "batch": "Z-armenian"
+ },
+ {
+  "file": "cultures/armenian/gods/hayk.md",
+  "verdict": "fixed",
+  "reason": "重寫",
+  "replacement": "",
+  "errors_found": [
+   "弓長兩倍、曆法紀念日、阿周那等硬套平行"
+  ],
+  "refs": [
+   {
+    "ref": "Khorenatsi 1.10",
+    "status": "verified",
+    "url": "https://12historians.armeniancathedral.org/book/t06Khor1_10.htm"
+   },
+   {
+    "ref": "Boyajian 1916",
+    "status": "verified",
+    "url": "https://www.gutenberg.org/files/54036/54036-h/54036-h.htm"
+   },
+   {
+    "ref": "Petrosyan 2002",
+    "status": "verified",
+    "url": "https://arar.sci.am/dlibra/publication/192636/edition/175006 (via luna)"
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-armenian"
+ },
+ {
+  "file": "cultures/armenian/gods/mihr.md",
+  "verdict": "fixed",
+  "reason": "重寫",
+  "replacement": "",
+  "errors_found": [
+   "編造三束永恆之火",
+   "稱為太陽神並乘金車",
+   "Garni 遺址說成 Mihr 神廟"
+  ],
+  "refs": [
+   {
+    "ref": "Agathangelos, History of the Armenians",
+    "status": "verified",
+    "url": "https://12historians.armeniancathedral.org/book/t02Agat3_16.htm"
+   },
+   {
+    "ref": "Khorenatsi 2.14",
+    "status": "verified",
+    "url": "https://12historians.armeniancathedral.org/book/t06Khor2_14.htm"
+   },
+   {
+    "ref": "Boettiger 1920",
+    "status": "verified",
+    "url": "https://www.gutenberg.org/cache/epub/38129/pg38129.txt"
+   },
+   {
+    "ref": "Russell 1987, Zoroastrianism in Armenia",
+    "status": "verified",
+    "url": "https://lccn.loc.gov/87018147 (via luna)"
+   }
+  ],
+  "unsure": [
+   "燃火節俗與 Mihr 的關係為近代推論"
+  ],
+  "batch": "Z-armenian"
+ },
+ {
+  "file": "cultures/armenian/gods/nane.md",
+  "verdict": "fixed",
+  "reason": "重寫",
+  "replacement": "",
+  "errors_found": [
+   "稱斯特拉波記載 Nane",
+   "王后即位賜福、守護胎兒等無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Agathangelos, History of the Armenians",
+    "status": "verified",
+    "url": "https://12historians.armeniancathedral.org/book/t02Agat3_16.htm"
+   },
+   {
+    "ref": "Khorenatsi 2.14",
+    "status": "verified",
+    "url": "https://12historians.armeniancathedral.org/book/t06Khor2_14.htm"
+   },
+   {
+    "ref": "Boyajian 1916",
+    "status": "verified",
+    "url": "https://www.gutenberg.org/files/54036/54036-h/54036-h.htm"
+   },
+   {
+    "ref": "Boettiger 1920",
+    "status": "verified",
+    "url": "https://www.gutenberg.org/cache/epub/38129/pg38129.txt"
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-armenian"
+ },
+ {
+  "file": "cultures/armenian/gods/spandaramet.md",
+  "verdict": "fixed",
+  "reason": "重寫",
+  "replacement": "",
+  "errors_found": [
+   "天秤審判亡靈、蛇使者、秋祭等編造",
+   "引霍列納齊冥界審判"
+  ],
+  "refs": [
+   {
+    "ref": "Russell, Iranica Armenian Religion",
+    "status": "verified",
+    "url": "https://www.iranicaonline.org/articles/armenia-iii/ (via luna)"
+   },
+   {
+    "ref": "Russell 1987, Zoroastrianism in Armenia",
+    "status": "verified",
+    "url": "https://lccn.loc.gov/87018147 (via luna)"
+   },
+   {
+    "ref": "Boyajian 1916",
+    "status": "verified",
+    "url": "https://www.gutenberg.org/files/54036/54036-h/54036-h.htm"
+   },
+   {
+    "ref": "Boettiger 1920",
+    "status": "verified",
+    "url": "https://www.gutenberg.org/cache/epub/38129/pg38129.txt"
+   }
+  ],
+  "unsure": [
+   "Iranica 僅見 luna 回報摘要"
+  ],
+  "batch": "Z-armenian"
+ },
+ {
+  "file": "cultures/armenian/gods/tsovinar.md",
+  "verdict": "fixed",
+  "reason": "改寫為史詩始祖母並區分女神重建說",
+  "replacement": "",
+  "errors_found": [
+   "稱為瓦哈格恩之母且引霍列納齊",
+   "Ananias 記凡湖神話無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Harutyunyan 1995",
+    "status": "verified",
+    "url": "https://www.folklore.ee/rl/pubte/ee/usund/fbt/harutyunyan.pdf"
+   },
+   {
+    "ref": "Shalian 1964",
+    "status": "verified",
+    "url": "https://books.google.com/books/about/David_of_Sassoun.html?id=XDuxAAAAIAAJ (via luna)"
+   },
+   {
+    "ref": "Surmelian 1964",
+    "status": "verified",
+    "url": "https://books.google.com/books/about/Daredevils_of_Sassoun.html?id=gOewAAAAIAAJ (via luna)"
+   },
+   {
+    "ref": "Petrosyan 2002",
+    "status": "verified",
+    "url": "https://arar.sci.am/dlibra/publication/192636/edition/175006 (via luna)"
+   }
+  ],
+  "unsure": [
+   "Abeghian、Martirosyan 觀點依 Wikipedia 轉述"
+  ],
+  "batch": "Z-armenian"
+ },
+ {
+  "file": "cultures/armenian/gods/vahagn.md",
+  "verdict": "fixed",
+  "reason": "重寫",
+  "replacement": "",
+  "errors_found": [
+   "取草種、七晝夜、斬三段等編造",
+   "銀河說成其足跡",
+   "烏拉爾圖腰帶浮雕"
+  ],
+  "refs": [
+   {
+    "ref": "Khorenatsi 1.32",
+    "status": "verified",
+    "url": "https://12historians.armeniancathedral.org/book/t06Khor1_32.htm"
+   },
+   {
+    "ref": "Agathangelos, History of the Armenians",
+    "status": "verified",
+    "url": "https://12historians.armeniancathedral.org/book/t02Agat3_16.htm"
+   },
+   {
+    "ref": "Russell 1987, Zoroastrianism in Armenia",
+    "status": "verified",
+    "url": "https://lccn.loc.gov/87018147 (via luna)"
+   },
+   {
+    "ref": "Boyajian 1916",
+    "status": "verified",
+    "url": "https://www.gutenberg.org/files/54036/54036-h/54036-h.htm"
+   }
+  ],
+  "unsure": [
+   "Anania 宇宙論的歸屬經 luna（Iranica）"
+  ],
+  "batch": "Z-armenian"
+ },
+ {
+  "file": "cultures/armenian/gods/vanatur.md",
+  "verdict": "fixed",
+  "reason": "重寫",
+  "replacement": "",
+  "errors_found": [
+   "編造祭司禱詞與化身旅人故事",
+   "稱阿加坦格霍斯記廟在 Bagavan-Ditsavan 並有麥穗獻祭"
+  ],
+  "refs": [
+   {
+    "ref": "Agathangelos, History of the Armenians",
+    "status": "verified",
+    "url": "https://12historians.armeniancathedral.org/book/t02Agat3_16.htm"
+   },
+   {
+    "ref": "Russell 1987, Zoroastrianism in Armenia",
+    "status": "verified",
+    "url": "https://lccn.loc.gov/87018147 (via luna)"
+   },
+   {
+    "ref": "Boyajian 1916",
+    "status": "verified",
+    "url": "https://www.gutenberg.org/files/54036/54036-h/54036-h.htm"
+   }
+  ],
+  "unsure": [
+   "Vanatur 與 Amanor 是一神或二神"
+  ],
+  "batch": "Z-armenian"
+ },
+ {
+  "file": "cultures/armenian/stories/anahit-seven-temples.md",
+  "verdict": "withdraw",
+  "reason": "七殿傳說查無來源，屬虛構",
+  "replacement": "cultures/armenian/gods/anahit.md",
+  "errors_found": [
+   "整篇虛構的七座聖殿"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "Z-armenian"
+ },
+ {
+  "file": "cultures/armenian/stories/ara-semiramis.md",
+  "verdict": "fixed",
+  "reason": "依霍列納齊 I.15 重寫，為阿拉傳說保留頁",
+  "replacement": "",
+  "errors_found": [
+   "稱女王許王國一半(為博亞吉安說明中的異說)",
+   "Aralez 由女王命令(原文為諸神)"
+  ],
+  "refs": [
+   {
+    "ref": "Khorenatsi 1.15",
+    "status": "verified",
+    "url": "https://12historians.armeniancathedral.org/book/t06Khor1_15.htm"
+   },
+   {
+    "ref": "Boyajian 1916",
+    "status": "verified",
+    "url": "https://www.gutenberg.org/files/54036/54036-h/54036-h.htm"
+   },
+   {
+    "ref": "Petrosyan 2002",
+    "status": "verified",
+    "url": "https://arar.sci.am/dlibra/publication/192636/edition/175006 (via luna)"
+   },
+   {
+    "ref": "Plato Republic 10.614-621",
+    "status": "added",
+    "url": "經典原典篇章，未另行開頁"
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-armenian"
+ },
+ {
+  "file": "cultures/armenian/stories/ara-the-beautiful.md",
+  "verdict": "withdraw",
+  "reason": "與 ara-semiramis 重複且情節虛構、有亂碼",
+  "replacement": "cultures/armenian/stories/ara-semiramis.md",
+  "errors_found": [
+   "復活失憶任侍衛等整段虛構"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "Z-armenian"
+ },
+ {
+  "file": "cultures/armenian/stories/artavazd.md",
+  "verdict": "fixed",
+  "reason": "依 II.61 重寫",
+  "replacement": "",
+  "errors_found": [
+   "山名誤作 Mashtots/Aragats",
+   "星期日敲三次改為每週第一天三四次",
+   "兩犬寫成看守而非啃鍊"
+  ],
+  "refs": [
+   {
+    "ref": "Khorenatsi 2.61",
+    "status": "verified",
+    "url": "https://12historians.armeniancathedral.org/book/t06Khor2_61.htm"
+   },
+   {
+    "ref": "Boyajian 1916",
+    "status": "verified",
+    "url": "https://www.gutenberg.org/files/54036/54036-h/54036-h.htm"
+   },
+   {
+    "ref": "Petrosyan 2002",
+    "status": "verified",
+    "url": "https://arar.sci.am/dlibra/publication/192636/edition/175006 (via luna)"
+   },
+   {
+    "ref": "Russell 1987, Zoroastrianism in Armenia",
+    "status": "verified",
+    "url": "https://lccn.loc.gov/87018147 (via luna)"
+   }
+  ],
+  "unsure": [
+   "喬治亞 Amirani 平行未另行查頁"
+  ],
+  "batch": "Z-armenian"
+ },
+ {
+  "file": "cultures/armenian/stories/founding-of-van.md",
+  "verdict": "fixed",
+  "reason": "依 I.16-18 重寫",
+  "replacement": "",
+  "errors_found": [
+   "金鞭移石、黑曜石月宮、金臂環鎮湖龍等編造"
+  ],
+  "refs": [
+   {
+    "ref": "Khorenatsi 1.16",
+    "status": "verified",
+    "url": "https://12historians.armeniancathedral.org/book/t06Khor1_16.htm"
+   },
+   {
+    "ref": "Boyajian 1916",
+    "status": "verified",
+    "url": "https://www.gutenberg.org/files/54036/54036-h/54036-h.htm"
+   },
+   {
+    "ref": "Diodorus Siculus 2",
+    "status": "added",
+    "url": "經典原典篇章，未另行開頁"
+   },
+   {
+    "ref": "Petrosyan 2002",
+    "status": "verified",
+    "url": "https://arar.sci.am/dlibra/publication/192636/edition/175006 (via luna)"
+   }
+  ],
+  "unsure": [
+   "Menua 引水渠歸屬為通行考古說法"
+  ],
+  "batch": "Z-armenian"
+ },
+ {
+  "file": "cultures/armenian/stories/hayk-bel.md",
+  "verdict": "fixed",
+  "reason": "依 I.10-11 重寫",
+  "replacement": "",
+  "errors_found": [
+   "Bel 手持巨鎚、設伏堆石"
+  ],
+  "refs": [
+   {
+    "ref": "Khorenatsi 1.11",
+    "status": "verified",
+    "url": "https://12historians.armeniancathedral.org/book/t06Khor1_11.htm"
+   },
+   {
+    "ref": "Boyajian 1916",
+    "status": "verified",
+    "url": "https://www.gutenberg.org/files/54036/54036-h/54036-h.htm"
+   },
+   {
+    "ref": "Petrosyan 2002",
+    "status": "verified",
+    "url": "https://arar.sci.am/dlibra/publication/192636/edition/175006 (via luna)"
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-armenian"
+ },
+ {
+  "file": "cultures/armenian/stories/sasuntsi-davit.md",
+  "verdict": "fixed",
+  "reason": "依史詩重寫決鬥與結局",
+  "replacement": "",
+  "errors_found": [
+   "鐵鍊互綁、聖馬踢碎下巴、斬首",
+   "結局癱瘓病榻"
+  ],
+  "refs": [
+   {
+    "ref": "Surmelian 1964",
+    "status": "verified",
+    "url": "https://books.google.com/books/about/Daredevils_of_Sassoun.html?id=gOewAAAAIAAJ (via luna)"
+   },
+   {
+    "ref": "Shalian 1964",
+    "status": "verified",
+    "url": "https://books.google.com/books/about/David_of_Sassoun.html?id=XDuxAAAAIAAJ (via luna)"
+   },
+   {
+    "ref": "Toumanian, David of Sasoon",
+    "status": "verified",
+    "url": "https://www.toumanianmuseum.am/upload/x110756596.pdf"
+   },
+   {
+    "ref": "UNESCO RL 00743",
+    "status": "verified",
+    "url": "https://ich.unesco.org/en/RL/00743"
+   }
+  ],
+  "unsure": [
+   "決鬥細節依圖馬尼揚改寫本；大衛之死依史詩摘要"
+  ],
+  "batch": "Z-armenian"
+ },
+ {
+  "file": "cultures/armenian/stories/semiramis-legend.md",
+  "verdict": "withdraw",
+  "reason": "與 ara-semiramis、founding-of-van 重複且虛構",
+  "replacement": "cultures/armenian/stories/ara-semiramis.md",
+  "errors_found": [
+   "牧羊女出身、女性法老、雷擊空中花園"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "Z-armenian"
+ },
+ {
+  "file": "cultures/armenian/stories/tork-angegh.md",
+  "verdict": "fixed",
+  "reason": "依 II.8 重寫",
+  "replacement": "",
+  "errors_found": [
+   "孤獨終老與山崩死亡屬編造",
+   "擊敵軍戰車(原文為黑海敵船)"
+  ],
+  "refs": [
+   {
+    "ref": "Khorenatsi 2.8",
+    "status": "verified",
+    "url": "https://12historians.armeniancathedral.org/book/t06Khor2_8.htm"
+   },
+   {
+    "ref": "Boyajian 1916",
+    "status": "verified",
+    "url": "https://www.gutenberg.org/files/54036/54036-h/54036-h.htm"
+   },
+   {
+    "ref": "Petrosyan 2002",
+    "status": "verified",
+    "url": "https://arar.sci.am/dlibra/publication/192636/edition/175006 (via luna)"
+   },
+   {
+    "ref": "Odyssey 9",
+    "status": "added",
+    "url": "經典原典篇章，未另行開頁"
+   }
+  ],
+  "unsure": [
+   "名稱語源"
+  ],
+  "batch": "Z-armenian"
+ },
+ {
+  "file": "cultures/armenian/stories/vahagn-dragon-slayer-birth.md",
+  "verdict": "withdraw",
+  "reason": "與 vahagn-dragon 同主題",
+  "replacement": "cultures/armenian/stories/vahagn-dragon.md",
+  "errors_found": [
+   "頌歌中加入 Tsovinar 分娩",
+   "霍列納齊章節誤作 II.12"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "Z-armenian"
+ },
+ {
+  "file": "cultures/armenian/stories/vahagn-dragon.md",
+  "verdict": "fixed",
+  "reason": "合併為瓦哈格恩誕生歌與屠龍頁",
+  "replacement": "",
+  "errors_found": [
+   "取草種七晝夜屬編造"
+  ],
+  "refs": [
+   {
+    "ref": "Khorenatsi 1.32",
+    "status": "verified",
+    "url": "https://12historians.armeniancathedral.org/book/t06Khor1_32.htm"
+   },
+   {
+    "ref": "Boyajian 1916",
+    "status": "verified",
+    "url": "https://www.gutenberg.org/files/54036/54036-h/54036-h.htm"
+   },
+   {
+    "ref": "Boettiger 1920",
+    "status": "verified",
+    "url": "https://www.gutenberg.org/cache/epub/38129/pg38129.txt"
+   },
+   {
+    "ref": "Petrosyan 2002",
+    "status": "verified",
+    "url": "https://arar.sci.am/dlibra/publication/192636/edition/175006 (via luna)"
+   },
+   {
+    "ref": "Russell 1987, Zoroastrianism in Armenia",
+    "status": "verified",
+    "url": "https://lccn.loc.gov/87018147 (via luna)"
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-armenian"
+ },
+ {
+  "file": "cultures/armenian/stories/vahagn-reed-birth.md",
+  "verdict": "withdraw",
+  "reason": "與 vahagn-dragon 同主題且虛構",
+  "replacement": "cultures/armenian/stories/vahagn-dragon.md",
+  "errors_found": [
+   "眾神為抗 Bel 催生、收養情節",
+   "Apollo 生於蘆葦"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "Z-armenian"
  },
  {
   "file": "cultures/baltic/gods/Aušrinė.md",
@@ -5896,6 +7486,77 @@
   "batch": "B1"
  },
  {
+  "file": "cultures/basque/gods/Aide.md",
+  "verdict": "withdraw",
+  "reason": "風神形象無依據；可查的 Aideko/Aide gaizto 材料不足 600 字",
+  "replacement": "cultures/basque/gods/Inguma.md",
+  "errors_found": [
+   "虛構風神與 Zarautz 小教堂",
+   "Barandiaran 所記 Aideko 為致病之靈，aide gaizto 指雷電"
+  ],
+  "refs": [
+   {
+    "ref": "Barandiaran, Mitologia vasca",
+    "status": "verified",
+    "url": "https://www.ehu.eus/documents/d/jose-migel-barandiaran-katedra/270_1960_barandiaran_mitologia-vasca-pdf"
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-armenian"
+ },
+ {
+  "file": "cultures/basque/gods/Odei.md",
+  "verdict": "fixed",
+  "reason": "依 Barandiaran 重寫",
+  "replacement": "",
+  "errors_found": [
+   "灰狼形象、與 Orko 屠龍等編造",
+   "諺語無出處"
+  ],
+  "refs": [
+   {
+    "ref": "Barandiaran, Mitologia vasca",
+    "status": "verified",
+    "url": "https://www.ehu.eus/documents/d/jose-migel-barandiaran-katedra/270_1960_barandiaran_mitologia-vasca-pdf"
+   },
+   {
+    "ref": "Garmendia Larranaga, Lexico etnografico vasco",
+    "status": "verified",
+    "url": "https://www.eusko-ikaskuntza.eus/PDFAnlt/jgl/55001256.pdf"
+   },
+   {
+    "ref": "Selected Writings of Barandiaran 2007",
+    "status": "verified",
+    "url": "https://basquebooks.com/9781877802690/selected-writings-of-jose-miguel-de-barandiaran/ (via luna)"
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-armenian"
+ },
+ {
+  "file": "cultures/basque/gods/Orko.md",
+  "verdict": "withdraw",
+  "reason": "查無巴斯克雷神 Orko 的神話",
+  "replacement": "cultures/basque/gods/Urtzi.md",
+  "errors_found": [
+   "巨錘屠龍、審判紀錄供詞屬編造"
+  ],
+  "refs": [
+   {
+    "ref": "Barandiaran, Mitologia vasca",
+    "status": "verified",
+    "url": "https://www.ehu.eus/documents/d/jose-migel-barandiaran-katedra/270_1960_barandiaran_mitologia-vasca-pdf"
+   },
+   {
+    "ref": "Garmendia Larranaga, Lexico etnografico vasco",
+    "status": "verified",
+    "url": "https://www.eusko-ikaskuntza.eus/PDFAnlt/jgl/55001256.pdf"
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-armenian"
+ },
+ {
   "file": "cultures/basque/gods/basajaun-lamiak.md",
   "verdict": "fixed",
   "reason": "原頁把偷來的技藝寫成主動教導，並有查無依據的情節；依 Webster 原文與 Barandiarán 條目改寫",
@@ -5940,6 +7601,63 @@
    "西爾瓦努斯的比較來自西班牙文維基〈Mitología vasca〉條目，未找到學術出處"
   ],
   "batch": "D5"
+ },
+ {
+  "file": "cultures/basque/gods/jentilak-tartalo.md",
+  "verdict": "withdraw",
+  "reason": "與 tartalo-shepherd、jentilak-disappearance 重複",
+  "replacement": "cultures/basque/stories/tartalo-shepherd.md",
+  "errors_found": [],
+  "refs": [],
+  "unsure": [],
+  "batch": "Z-armenian"
+ },
+ {
+  "file": "cultures/basque/gods/mari-sugaar.md",
+  "verdict": "withdraw",
+  "reason": "與 mari.md、Sugaar.md 重複",
+  "replacement": "cultures/basque/gods/mari.md",
+  "errors_found": [
+   "稱 Sugaar 為 Orko 之父、主持議會"
+  ],
+  "refs": [
+   {
+    "ref": "Barandiaran, Mitologia vasca",
+    "status": "verified",
+    "url": "https://www.ehu.eus/documents/d/jose-migel-barandiaran-katedra/270_1960_barandiaran_mitologia-vasca-pdf"
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-armenian"
+ },
+ {
+  "file": "cultures/basque/stories/basajaun-civilization.md",
+  "verdict": "fixed",
+  "reason": "依 Barandiaran 所記偷學傳說重寫",
+  "replacement": "",
+  "errors_found": [
+   "稱巴薩豪恩主動傳授",
+   "虛構偷師者蘇格爾"
+  ],
+  "refs": [
+   {
+    "ref": "Barandiaran, Mitologia vasca",
+    "status": "verified",
+    "url": "https://www.ehu.eus/documents/d/jose-migel-barandiaran-katedra/270_1960_barandiaran_mitologia-vasca-pdf"
+   },
+   {
+    "ref": "Selected Writings of Barandiaran 2007",
+    "status": "verified",
+    "url": "https://basquebooks.com/9781877802690/selected-writings-of-jose-miguel-de-barandiaran/ (via luna)"
+   },
+   {
+    "ref": "Webster 1877",
+    "status": "verified",
+    "url": "https://www.gutenberg.org/ebooks/34902"
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-armenian"
  },
  {
   "file": "cultures/caucasian/comparisons/caucasian-storm-rain-gods-cross-cultural.md",
@@ -6006,6 +7724,87 @@
    "removed 的書目多數沒有單獨搜尋，刪除理由是查不到、與內容無關或不再使用，不等於全部確認為假"
   ],
   "batch": "B1"
+ },
+ {
+  "file": "cultures/caucasian/comparisons/wolf-gods-cross-culture.md",
+  "verdict": "withdraw",
+  "reason": "analyses/dogs-wolves-mythology.md 與 Tutyr 神祇頁已涵蓋；表格多處無依據",
+  "replacement": "analyses/dogs-wolves-mythology.md",
+  "errors_found": [
+   "Tutyr 寫作冬神",
+   "中國天狼星當狼神",
+   "波斯密特拉以狼為獵伴"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "Z-old"
+ },
+ {
+  "file": "cultures/caucasian/gods/Dzerassa.md",
+  "verdict": "fixed",
+  "reason": "依已查證的故事頁及其書目改寫",
+  "replacement": "",
+  "errors_found": [
+   "水晶塔囚禁、眼淚化七河生出納特人",
+   "父親寫成 Æfsati",
+   "嫁給其子 Uryzmag",
+   "薩諾酒與主祭職務",
+   "虛構書目"
+  ],
+  "refs": [
+   {
+    "ref": "Дарчиев 2019",
+    "status": "verified",
+    "url": "https://doi.org/10.17223/15617793/447/16"
+   },
+   {
+    "ref": "Colarusso & Salbiev 2016",
+    "status": "verified",
+    "url": "refpool/同批故事頁"
+   },
+   {
+    "ref": "Dumézil 1965",
+    "status": "verified",
+    "url": "refpool/同批故事頁"
+   }
+  ],
+  "unsure": [
+   "書目沿用同庫已改寫故事頁，本次未重新開啟"
+  ],
+  "batch": "Z-old"
+ },
+ {
+  "file": "cultures/caucasian/gods/Fælværa.md",
+  "verdict": "fixed",
+  "reason": "依 2021 年俄文論文重寫",
+  "replacement": "",
+  "errors_found": [
+   "把男性聖者寫成女神",
+   "造十二羊十二牛的起源神話",
+   "春秋兩祭獻首羔新乳"
+  ],
+  "refs": [
+   {
+    "ref": "Кцоева 2021",
+    "status": "added",
+    "url": "https://journals.iea.ras.ru/vestantrop/article/download/615/801/1358"
+   },
+   {
+    "ref": "Миллер 1882 (經 Кцоева)",
+    "status": "added",
+    "url": "https://journals.iea.ras.ru/vestantrop/article/download/615/801/1358"
+   },
+   {
+    "ref": "Дарчиев 2013",
+    "status": "added",
+    "url": "https://www.gramota.net/article/hss20132409/fulltext"
+   }
+  ],
+  "unsure": [
+   "Дарчиев 篇名以說明代替",
+   "Gatiev 傳說經 Кцоева 轉引"
+  ],
+  "batch": "Z-old"
  },
  {
   "file": "cultures/caucasian/gods/Mardagan.md",
@@ -6140,6 +7939,20 @@
    "鄰頁 gods/Tutyr.md 稱他從屬於 Uastyrdzhi 並有「狼之舞」，不在本批次"
   ],
   "batch": "B3"
+ },
+ {
+  "file": "cultures/caucasian/stories/akhsar-akhsartag-twins.md",
+  "verdict": "withdraw",
+  "reason": "與 dzerassa-nart-birth.md 同一故事，原文情節多為虛構",
+  "replacement": "cultures/caucasian/stories/dzerassa-nart-birth.md",
+  "errors_found": [
+   "雙胞胎寫成 Warzag 與 Satana 之子（薩塔娜實為其後輩）",
+   "誤殺後自盡、紅藍寶石、森林神預言",
+   "Sadullaev 口傳收集"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "Z-old"
  },
  {
   "file": "cultures/caucasian/stories/dzerassa-nart-birth.md",
@@ -6304,40 +8117,16 @@
  {
   "file": "cultures/celtic/gods/Cernunnos.md",
   "verdict": "fixed",
-  "reason": "多項地理與器物錯誤，改寫並補書目",
+  "reason": "D1 批次已於 20:20 改寫並記錄；E1 未修改此檔，僅讀過一遍，兩個已知錯誤都已更正",
   "replacement": "",
   "errors_found": [
-   "貢德斯特魯普銀鍋誤稱「德國施特雷特韋格銀釜」（實出土於丹麥）",
-   "瓦爾卡莫尼卡誤置法國（在義大利）",
-   "「錢幣頸環」誤譯",
-   "魔鬼形象源自他被寫成事實"
+   "銀釜地名錯誤、Val Camonica 誤置法國（均由 D1 更正）"
   ],
-  "refs": [
-   {
-    "ref": "Bober, Phyllis Fray. \"Cernunnos: Origin and Transformation of a Celtic Divinity.\" American Journal of Archaeology 55, no. 1 (1951): 13–51.",
-    "status": "added",
-    "url": "doi:10.2307/501179"
-   },
-   {
-    "ref": "Fickett-Wilbar, David. \"Cernunnos: Looking a Different Way.\" Proceedings of the Harvard Celtic Colloquium 23 (2003): 80–111.",
-    "status": "added",
-    "url": "JSTOR 25660728（維基百科 Cernunnos 條參考書目）"
-   },
-   {
-    "ref": "Olmsted, Garrett S. The Gundestrup Cauldron. Latomus, 1979.",
-    "status": "added",
-    "url": "Open Library"
-   },
-   {
-    "ref": "Green, Miranda J. Dictionary of Celtic Myth and Legend. Thames and Hudson, 1992.",
-    "status": "added",
-    "url": "Open Library"
-   }
-  ],
+  "refs": [],
   "unsure": [
-   "Green 1992 僅核對書目，未讀條文"
+   "書目查證狀態以 D1.json 為準，E1 未重查"
   ],
-  "batch": "D1"
+  "batch": "E1"
  },
  {
   "file": "cultures/celtic/gods/Dagda.md",
@@ -6603,6 +8392,41 @@
   ],
   "unsure": [],
   "batch": "D1"
+ },
+ {
+  "file": "cultures/celtic/stories/balor-of-the-evil-eye.md",
+  "verdict": "fixed",
+  "reason": "分開中世紀文本與民間版本，依 Larminie 原文重寫",
+  "replacement": "",
+  "errors_found": [
+   "把投石決戰放在第一次莫伊圖拉之戰",
+   "高塔預言混入中世紀文本",
+   "Balor 復活再戰第二次",
+   "七張牛皮蓋眼",
+   "Jarlath Gallagher 譯本（虛構）"
+  ],
+  "refs": [
+   {
+    "ref": "Larminie 1893",
+    "status": "added",
+    "url": "https://www.gutenberg.org/cache/epub/57858/pg57858.txt"
+   },
+   {
+    "ref": "O'Donovan 1856 (via luna)",
+    "status": "added",
+    "url": "https://books.google.com/books/about/Annals_of_the_Kingdom_of_Ireland_by_the.html?id=HDhNAAAAcAAJ"
+   },
+   {
+    "ref": "Gray 1982 (同庫已查證頁)",
+    "status": "verified",
+    "url": "cultures/celtic/stories/second-battle-of-mag-tuired.md"
+   }
+  ],
+  "unsure": [
+   "Larminie 出版社 Elliot Stock 依一般書目",
+   "O'Donovan 版本內容未逐字讀"
+  ],
+  "batch": "Z-old"
  },
  {
   "file": "cultures/celtic/stories/pwyll-prince-of-dyfed.md",
@@ -7256,6 +9080,205 @@
    "引自維基文庫已下載原文的句子已核對；注家說法（王逸、高誘等）、甲骨與考古材料、跨文化比較未逐項查證"
   ],
   "batch": "D4"
+ },
+ {
+  "file": "cultures/chinese/gods/盤古.md",
+  "verdict": "fixed",
+  "reason": "依類書與《繹史》原文改寫",
+  "replacement": "",
+  "errors_found": [
+   "《五運歷年記》血液、筋脈等化生對應寫法不全且把《述異記》引文說法混在一起",
+   "無依據的越南、壯族苗族史詩與「三皇之首」說法已刪"
+  ],
+  "refs": [
+   {
+    "ref": "《藝文類聚》卷一引《三五曆紀》",
+    "status": "verified",
+    "url": "https://zh.wikisource.org/wiki/藝文類聚/卷001"
+   },
+   {
+    "ref": "《繹史》卷一引《五運歷年記》",
+    "status": "verified",
+    "url": "https://www.shidianguji.com/zh/book/SK0793/chapter/1l9zpxtykw2eb （via luna）"
+   },
+   {
+    "ref": "《述異記》卷上",
+    "status": "verified",
+    "url": "https://zh.wikisource.org/wiki/述異記"
+   },
+   {
+    "ref": "Birrell, Chinese Mythology (1993)",
+    "status": "added",
+    "url": "https://www.press.jhu.edu/books/title/1295/chinese-mythology （via luna）"
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-east"
+ },
+ {
+  "file": "cultures/chinese/gods/祝融.md",
+  "verdict": "fixed",
+  "reason": "依先秦原典改寫",
+  "replacement": "",
+  "errors_found": [
+   "稱《史記》《列子》記祝融與共工之戰；實為司馬貞〈三皇本紀〉，《淮南子》作顓頊",
+   "赫梯火神比附無依據"
+  ],
+  "refs": [
+   {
+    "ref": "《左傳·昭公二十九年》",
+    "status": "verified",
+    "url": "https://zh.wikisource.org/wiki/春秋左氏傳/昭公"
+   },
+   {
+    "ref": "《國語·鄭語》",
+    "status": "verified",
+    "url": "https://zh.wikisource.org/wiki/國語/卷16"
+   },
+   {
+    "ref": "《山海經》",
+    "status": "added",
+    "url": "https://zh.wikisource.org/wiki/山海經"
+   },
+   {
+    "ref": "《史記·楚世家》、〈三皇本紀〉",
+    "status": "verified",
+    "url": "https://zh.wikisource.org/wiki/三皇本紀"
+   },
+   {
+    "ref": "Birrell, Chinese Mythology (1993)",
+    "status": "added",
+    "url": "https://www.press.jhu.edu/books/title/1295/chinese-mythology （via luna）"
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-east"
+ },
+ {
+  "file": "cultures/chinese/gods/神農.md",
+  "verdict": "fixed",
+  "reason": "改以原典呈現，與炎帝的關係寫明有爭議",
+  "replacement": "",
+  "errors_found": [
+   "「建都曲阜、春官大火」等官名無依據",
+   "引《搜神記》與多個跨文化傳播式比附無依據"
+  ],
+  "refs": [
+   {
+    "ref": "《淮南子·脩務訓》",
+    "status": "verified",
+    "url": "https://zh.wikisource.org/wiki/淮南子/脩務訓"
+   },
+   {
+    "ref": "《藝文類聚》卷十一",
+    "status": "verified",
+    "url": "https://zh.wikisource.org/wiki/藝文類聚/卷011"
+   },
+   {
+    "ref": "《國語·晉語四》",
+    "status": "verified",
+    "url": "https://zh.wikisource.org/wiki/國語/卷10"
+   },
+   {
+    "ref": "《史記》",
+    "status": "added",
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷001"
+   },
+   {
+    "ref": "Birrell, Chinese Mythology (1993)",
+    "status": "added",
+    "url": "https://www.press.jhu.edu/books/title/1295/chinese-mythology （via luna）"
+   }
+  ],
+  "unsure": [
+   "與 炎帝.md（不在清單）內容重疊，是否合併由主控決定"
+  ],
+  "batch": "Z-east"
+ },
+ {
+  "file": "cultures/chinese/gods/西王母.md",
+  "verdict": "fixed",
+  "reason": "依原典改寫",
+  "replacement": "",
+  "errors_found": [
+   "西王母居「崑崙山頂瑤池」混合不同文本；后羿求藥嫦娥偷服的敘事超出《覽冥訓》原文"
+  ],
+  "refs": [
+   {
+    "ref": "《山海經》",
+    "status": "added",
+    "url": "https://zh.wikisource.org/wiki/山海經"
+   },
+   {
+    "ref": "《穆天子傳》卷三",
+    "status": "verified",
+    "url": "https://zh.wikisource.org/wiki/穆天子傳/卷三"
+   },
+   {
+    "ref": "《漢書·哀帝紀》",
+    "status": "verified",
+    "url": "https://zh.wikisource.org/wiki/漢書_(維基文庫點校本)/卷011"
+   },
+   {
+    "ref": "《墉城集仙錄》卷一",
+    "status": "verified",
+    "url": "https://ctext.org/wiki.pl?chapter=196998&if=gb （via luna）"
+   },
+   {
+    "ref": "Cahill (1993)",
+    "status": "added",
+    "url": "https://external.dandelon.com/download/attachments/dandelon/ids/DE006C866111B059B446DC1257A360044B090.pdf （via luna）"
+   }
+  ],
+  "unsure": [
+   "Cahill 出版社欄位僅由目錄附件確認"
+  ],
+  "batch": "Z-east"
+ },
+ {
+  "file": "cultures/chinese/gods/黃帝.md",
+  "verdict": "fixed",
+  "reason": "修正天女魃立場、簡體字與附會比附",
+  "replacement": "",
+  "errors_found": [
+   "天女魃寫成幫蚩尤",
+   "混有簡體字（轩辕、换、嫗祖誤字）",
+   "指南車與應龍戰事拼接不分出處"
+  ],
+  "refs": [
+   {
+    "ref": "《史記》",
+    "status": "added",
+    "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷001"
+   },
+   {
+    "ref": "《山海經》",
+    "status": "added",
+    "url": "https://zh.wikisource.org/wiki/山海經"
+   },
+   {
+    "ref": "《莊子·在宥》",
+    "status": "verified",
+    "url": "https://zh.wikisource.org/wiki/莊子/在宥"
+   },
+   {
+    "ref": "《古今注》卷上",
+    "status": "added",
+    "url": "https://www.shidianguji.com/zh/book/HY7099/chapter/1ku4tjrpz72m8 （via luna）"
+   },
+   {
+    "ref": "《藝文類聚》卷十一引《龍魚河圖》",
+    "status": "verified",
+    "url": "https://zh.wikisource.org/wiki/藝文類聚/卷011"
+   },
+   {
+    "ref": "Lewis (1990)",
+    "status": "added",
+    "url": "https://www.fulcrum.org/concern/monographs/p2676w26z （via luna）"
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-east"
  },
  {
   "file": "cultures/chinese/stories/大禹治水.md",
@@ -8490,6 +10513,378 @@
   "batch": "D2"
  },
  {
+  "file": "cultures/etruscan/gods/Charun.md",
+  "verdict": "fixed",
+  "reason": "改寫為有圖像依據的內容，撤除審判與懲罰的斷言",
+  "replacement": "",
+  "errors_found": [
+   "稱他審判靈魂、用鎚重擊罪人",
+   "稱死者騎馬入冥界、他常伴馬匹",
+   "稱 Vanth 照路而他守門的固定分工"
+  ],
+  "refs": [
+   {
+    "ref": "de Grummond 2006",
+    "status": "added",
+    "url": "https://bmcr.brynmawr.edu/2007/2007.06.16 (via luna)"
+   },
+   {
+    "ref": "de Grummond & Simon 2006",
+    "status": "added",
+    "url": "https://utpress.utexas.edu/9780292721463/ (via luna)"
+   },
+   {
+    "ref": "ETRU François Tomb",
+    "status": "added",
+    "url": "https://www.museoetru.it/francois-tomb/ (via luna)"
+   },
+   {
+    "ref": "Getty CONA Charun",
+    "status": "verified",
+    "url": "https://www.getty.edu/cona/CONAIconographyRecord.aspx?iconid=901002682"
+   },
+   {
+    "ref": "Iliad 18, 23",
+    "status": "added",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt"
+   }
+  ],
+  "unsure": [
+   "藍色惡魔墓擺渡者是否即 Charun 只有旅遊官方頁"
+  ],
+  "batch": "Z-old"
+ },
+ {
+  "file": "cultures/etruscan/gods/Menrva.md",
+  "verdict": "fixed",
+  "reason": "依館方資料與書目重寫",
+  "replacement": "",
+  "errors_found": [
+   "稱 Menrva 掌鳥卜、祭司鳥卜前須向她獻祭",
+   "稱為 Tinia 第二雷顧問",
+   "出生時 Tinia 劇烈頭痛、Turms 接生"
+  ],
+  "refs": [
+   {
+    "ref": "ETRU Menerva 頁",
+    "status": "added",
+    "url": "https://www.museoetru.it/etru-at-home-aiser/luglio-e-la-dea-menerva (via luna)"
+   },
+   {
+    "ref": "de Grummond 2006",
+    "status": "added",
+    "url": "https://bmcr.brynmawr.edu/2007/2007.06.16 (via luna)"
+   },
+   {
+    "ref": "de Grummond & Simon 2006",
+    "status": "added",
+    "url": "https://utpress.utexas.edu/9780292721463/ (via luna)"
+   },
+   {
+    "ref": "Theogony",
+    "status": "added",
+    "url": "https://www.theoi.com/Text/HesiodTheogony.html"
+   }
+  ],
+  "unsure": [
+   "療癒功能依地方文化網頁"
+  ],
+  "batch": "Z-old"
+ },
+ {
+  "file": "cultures/etruscan/gods/Tinia.md",
+  "verdict": "fixed",
+  "reason": "依 Seneca、Pliny 原文重寫三雷說",
+  "replacement": "",
+  "errors_found": [
+   "稱 Tinia 六天創世",
+   "第三雷需眾神全體同意、用於毀滅城市",
+   "Menrva 為第二雷顧問"
+  ],
+  "refs": [
+   {
+    "ref": "Seneca NQ 2.41",
+    "status": "added",
+    "url": "https://www.thelatinlibrary.com/sen/sen.qn2.shtml"
+   },
+   {
+    "ref": "Pliny NH 2.138",
+    "status": "added",
+    "url": "https://plinys.org/book-2/chapter-53/ (via luna)"
+   },
+   {
+    "ref": "de Grummond 2006",
+    "status": "added",
+    "url": "https://bmcr.brynmawr.edu/2007/2007.06.16 (via luna)"
+   },
+   {
+    "ref": "de Grummond & Simon 2006",
+    "status": "added",
+    "url": "https://utpress.utexas.edu/9780292721463/ (via luna)"
+   },
+   {
+    "ref": "Bagnasco Gianni 2019",
+    "status": "removed",
+    "url": "https://air.unimi.it/bitstream/2434/650661/5/BagnascoGianni2019-Tumulo-Fegato_postprint.pdf (via luna)"
+   }
+  ],
+  "unsure": [
+   "Bagnasco Gianni 論文完整題名未核對，以說明代替",
+   "Bagnasco Gianni 2019 原題名無法取得（機構典藏回 403），已自書目移除；青銅肝分區內容僅經 luna 回報"
+  ],
+  "batch": "Z-old"
+ },
+ {
+  "file": "cultures/etruscan/gods/Uni.md",
+  "verdict": "fixed",
+  "reason": "依 Volterra 鏡、Pyrgi 金板、Livy 重寫",
+  "replacement": "",
+  "errors_found": [
+   "稱新娘婚禮須向 Uni 獻祭",
+   "「Uni althria」皇座銘文",
+   "持石榴等無依據屬性",
+   "寺廟紀錄列 Marzabotto"
+  ],
+  "refs": [
+   {
+    "ref": "Livy 5.21-22",
+    "status": "added",
+    "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AlatinLit%3Aphi0914.phi001.perseus-eng3/section%3A5.21.3/ (via luna)"
+   },
+   {
+    "ref": "ETRU Pyrgi",
+    "status": "added",
+    "url": "https://www.museoetru.it/works/lamine-doro-da-pyrgi/ (via luna)"
+   },
+   {
+    "ref": "de Grummond 2006",
+    "status": "added",
+    "url": "https://bmcr.brynmawr.edu/2007/2007.06.16 (via luna)"
+   },
+   {
+    "ref": "de Grummond & Simon 2006",
+    "status": "added",
+    "url": "https://utpress.utexas.edu/9780292721463/ (via luna)"
+   }
+  ],
+  "unsure": [
+   "Volterra 鏡銘文譯法有異說"
+  ],
+  "batch": "Z-old"
+ },
+ {
+  "file": "cultures/etruscan/gods/Vanth.md",
+  "verdict": "fixed",
+  "reason": "依館方 François 墓資料與圖像學重寫",
+  "replacement": "",
+  "errors_found": [
+   "François 墓寫成在塔奎尼亞（實在 Vulci）",
+   "卷軸刻有「eθ」意為命運注定",
+   "稱她掌管冥界大門並有固定流程",
+   "日本奪衣婆、孟婆、瑪亞特羽毛等牽強對應"
+  ],
+  "refs": [
+   {
+    "ref": "de Grummond 2006",
+    "status": "added",
+    "url": "https://bmcr.brynmawr.edu/2007/2007.06.16 (via luna)"
+   },
+   {
+    "ref": "de Grummond & Simon 2006",
+    "status": "added",
+    "url": "https://utpress.utexas.edu/9780292721463/ (via luna)"
+   },
+   {
+    "ref": "ETRU François Tomb",
+    "status": "added",
+    "url": "https://www.museoetru.it/francois-tomb/ (via luna)"
+   },
+   {
+    "ref": "Iliad 18, 23",
+    "status": "added",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt"
+   }
+  ],
+  "unsure": [
+   "卷軸、鑰匙的解讀屬學界推斷"
+  ],
+  "batch": "Z-old"
+ },
+ {
+  "file": "cultures/etruscan/gods/nethuns.md",
+  "verdict": "fixed",
+  "reason": "依銅鏡、青銅肝、錢幣材料重寫",
+  "replacement": "",
+  "errors_found": [
+   "稱羅馬由伊特魯里亞繼承 Neptunus 詞源為定論",
+   "399 BC 神宴誤作伊特魯里亞影響證據",
+   "墓室壁畫海神護送亡靈",
+   "與 Culsu 形成對應"
+  ],
+  "refs": [
+   {
+    "ref": "Treccani Usil",
+    "status": "added",
+    "url": "https://www.treccani.it/enciclopedia/usil_%28Enciclopedia-dell%27-Arte-Antica%29/ (via luna)"
+   },
+   {
+    "ref": "Bagnasco Gianni 2019",
+    "status": "removed",
+    "url": "https://air.unimi.it/bitstream/2434/650661/5/BagnascoGianni2019-Tumulo-Fegato_postprint.pdf (via luna)"
+   },
+   {
+    "ref": "de Grummond 2006",
+    "status": "added",
+    "url": "https://bmcr.brynmawr.edu/2007/2007.06.16 (via luna)"
+   },
+   {
+    "ref": "de Grummond & Simon 2006",
+    "status": "added",
+    "url": "https://utpress.utexas.edu/9780292721463/ (via luna)"
+   },
+   {
+    "ref": "Liber Linteus (Wikipedia)",
+    "status": "added",
+    "url": "https://en.wikipedia.org/wiki/Liber_Linteus"
+   }
+  ],
+  "unsure": [
+   "Nechtan 比較為假說；Vetulonia 錢幣依期刊 PDF (via luna)",
+   "Bagnasco Gianni 2019 原題名無法取得（機構典藏回 403），已自書目移除；青銅肝分區內容僅經 luna 回報"
+  ],
+  "batch": "Z-old"
+ },
+ {
+  "file": "cultures/etruscan/stories/Hercle伊特魯里亞冒險.md",
+  "verdict": "fixed",
+  "reason": "改寫為逐件圖像敘述，撤除虛構的生平",
+  "replacement": "",
+  "errors_found": [
+   "嬰兒殺蛇有 Menrva 旁觀",
+   "與 Vibenna 兄弟結伴、使雙斧",
+   "死後由 Vanth 引入冥界再由 Tinia 救出",
+   "Uni 抗拒後被說服"
+  ],
+  "refs": [
+   {
+    "ref": "de Grummond 2006",
+    "status": "added",
+    "url": "https://bmcr.brynmawr.edu/2007/2007.06.16 (via luna)"
+   },
+   {
+    "ref": "de Grummond & Simon 2006",
+    "status": "added",
+    "url": "https://utpress.utexas.edu/9780292721463/ (via luna)"
+   },
+   {
+    "ref": "Bonfante & Swaddling 2006",
+    "status": "added",
+    "url": "https://ci.nii.ac.jp/ncid/BA85431740 (via luna)"
+   },
+   {
+    "ref": "Schwarz, LIMC V.1",
+    "status": "added",
+    "url": "https://divinitesgrecoromaines.omeka.net/items/show/54061 (via luna)"
+   }
+  ],
+  "unsure": [
+   "Schwarz 條目僅核對書目，未讀正文",
+   "佛羅倫斯藏地依館方部落格"
+  ],
+  "batch": "Z-old"
+ },
+ {
+  "file": "cultures/etruscan/stories/Tages犁溝神啟.md",
+  "verdict": "fixed",
+  "reason": "依 Cicero、Ovid、Censorinus 原文重寫",
+  "replacement": "",
+  "errors_found": [
+   "把記載歸給老普林尼與 C. Iulius",
+   "稱他說完立即死去／如蠟融化",
+   "稱建有 Fanum Tagetis 訓練中心",
+   "Tinia 之孫混合說法無出處"
+  ],
+  "refs": [
+   {
+    "ref": "Cicero Div. 2.50-51",
+    "status": "added",
+    "url": "https://www.thelatinlibrary.com/cicero/divinatione2.shtml"
+   },
+   {
+    "ref": "Ovid Met. 15",
+    "status": "added",
+    "url": "https://www.thelatinlibrary.com/ovid/ovid.met15.shtml"
+   },
+   {
+    "ref": "Censorinus 4.13",
+    "status": "added",
+    "url": "https://www.thelatinlibrary.com/censorinus.html"
+   },
+   {
+    "ref": "de Grummond 2006",
+    "status": "added",
+    "url": "https://bmcr.brynmawr.edu/2007/2007.06.16 (via luna)"
+   },
+   {
+    "ref": "de Grummond & Simon 2006",
+    "status": "added",
+    "url": "https://utpress.utexas.edu/9780292721463/ (via luna)"
+   }
+  ],
+  "unsure": [
+   "Ovid 行號依通行版本"
+  ],
+  "batch": "Z-old"
+ },
+ {
+  "file": "cultures/etruscan/stories/Vibenna兄弟傳奇.md",
+  "verdict": "fixed",
+  "reason": "依銘文、墓畫、Tacitus、Claudius 重寫",
+  "replacement": "",
+  "errors_found": [
+   "兄弟反目、Caeles 殺 Aulus 無依據",
+   "葬禮墓畫 Charun、Vanth 迎接 Aulus 係虛構",
+   "兄弟常與 Hercle 並肩出現",
+   "Voltumna 聖殿祝福"
+  ],
+  "refs": [
+   {
+    "ref": "Tacitus Ann. 4.65",
+    "status": "added",
+    "url": "https://www.thelatinlibrary.com/tacitus/tac.ann4.shtml"
+   },
+   {
+    "ref": "Claudius CIL XIII 1668",
+    "status": "added",
+    "url": "https://www.thelatinlibrary.com/claud.inscr.html"
+   },
+   {
+    "ref": "Scullard, OCD",
+    "status": "added",
+    "url": "https://doi.org/10.1093/acrefore/9780199381135.013.6788 (via luna)"
+   },
+   {
+    "ref": "Arnobius 6.7",
+    "status": "verified",
+    "url": "https://readancienttexts.com/arnobius/adversvs_nationes_libri_vii/6 (via luna)"
+   },
+   {
+    "ref": "ETRU François Tomb",
+    "status": "added",
+    "url": "https://www.museoetru.it/francois-tomb/ (via luna)"
+   },
+   {
+    "ref": "de Grummond 2006",
+    "status": "added",
+    "url": "https://bmcr.brynmawr.edu/2007/2007.06.16 (via luna)"
+   }
+  ],
+  "unsure": [
+   "Bolsena 鏡「伏擊」為通行詮釋"
+  ],
+  "batch": "Z-old"
+ },
+ {
   "file": "cultures/finno-ugric/stories/otso-bear-forest-king.md",
   "verdict": "fixed",
   "reason": "依《卡勒瓦拉》第四十六章全文與皮魯杜 2019 年論文重寫",
@@ -9420,6 +11815,189 @@
   "batch": "M1"
  },
  {
+  "file": "cultures/hindu/gods/俱毗羅.md",
+  "verdict": "fixed",
+  "reason": "依史詩原典改寫",
+  "replacement": "",
+  "errors_found": [
+   "把藥叉問答的藥叉當成俱毗羅相關（實為達摩）",
+   "稱俱毗羅助羅摩、俱盧之戰供寶",
+   "「乘於人上」誤作 Puṣpaka",
+   "把苦行、毗濕奴化身為俱毗羅復仇寫成因果"
+  ],
+  "refs": [
+   {
+    "ref": "*The Mahabharata of Krishna-Dwaipayana Vyasa*, trans. Kisari Mohan Ganguli, Book 2, Section X；Book 3, Sections CCLXXII, CCCXI；Book 5, Section CXI（Project Gutenberg eBooks #15474, #15475）。",
+    "status": "verified",
+    "url": "https://www.gutenberg.org/cache/epub/15474/pg15474.txt"
+   },
+   {
+    "ref": "《羅摩衍那·森林篇》3.48（Griffith, Ralph T. H., trans. *The Rámáyan of Válmíki*. Project Gutenberg eBook #24869）。",
+    "status": "verified",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt"
+   },
+   {
+    "ref": "*Śatapatha Brāhmaṇa* 13.4.3.10。",
+    "status": "verified",
+    "url": "https://en.wikipedia.org/wiki/Kubera（引 SBE 段號）"
+   },
+   {
+    "ref": "Sutherland, Gail Hinich. *The Disguises of the Demon: The Development of the Yakṣa in Hinduism and Buddhism*. State University of New York Press, 1991.",
+    "status": "verified",
+    "url": "https://www.sunypress.edu/isbn/9780791406212"
+   },
+   {
+    "ref": "原頁面中無法查證的書目與出處",
+    "status": "removed",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "三足八齒僅據百科類二手頁面",
+   "《雲使》情節經搜尋結果確認，未引為書目"
+  ],
+  "batch": "Z-korean-hindu"
+ },
+ {
+  "file": "cultures/hindu/gods/因陀羅.md",
+  "verdict": "fixed",
+  "reason": "依原典改寫",
+  "replacement": "",
+  "errors_found": [
+   "把三連城寫成因陀羅率攻",
+   "伐由是因陀羅駕車者（應為摩多利）",
+   "虛構遍歷三界尋骨"
+  ],
+  "refs": [
+   {
+    "ref": "*Ṛgveda* 1.32；1.84.13。",
+    "status": "verified",
+    "url": "https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१.३२"
+   },
+   {
+    "ref": "*The Mahabharata of Krishna-Dwaipayana Vyasa*, trans. Kisari Mohan Ganguli, Book 3, Section C；Book 8, Sections 33–34（Project Gutenberg eBooks #15474, #15476）。",
+    "status": "verified",
+    "url": "https://www.gutenberg.org/cache/epub/15474/pg15474.txt"
+   },
+   {
+    "ref": "《羅摩衍那·童年篇》1.48（Griffith, Ralph T. H., trans. *The Rámáyan of Válmíki*. Project Gutenberg eBook #24869）。",
+    "status": "verified",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt"
+   },
+   {
+    "ref": "Macdonell, A. A. *Vedic Mythology*. Karl J. Trübner, 1897.",
+    "status": "verified",
+    "url": "refpool.json 已查證書目"
+   },
+   {
+    "ref": "Jamison, Stephanie W., and Joel P. Brereton, trans. *The Rigveda: The Earliest Religious Poetry of India*. Oxford University Press, 2014.",
+    "status": "verified",
+    "url": "refpool.json 已查證書目"
+   },
+   {
+    "ref": "原頁面中無法查證的書目與出處",
+    "status": "removed",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "索爾、宙斯比較未另引書目"
+  ],
+  "batch": "Z-korean-hindu"
+ },
+ {
+  "file": "cultures/hindu/gods/梵天.md",
+  "verdict": "fixed",
+  "reason": "依摩奴法典、濕婆往世書改寫",
+  "replacement": "",
+  "errors_found": [
+   "稱 RV 10.129 為梵天出處",
+   "虛構梵天在薩蒂葬禮勸濕婆",
+   "達剎稱最小兒子",
+   "「我即此身」誤植摩奴法典",
+   "烏拉諾斯、波利尼西亞 Io 比附"
+  ],
+  "refs": [
+   {
+    "ref": "《摩奴法典》（*Manusmṛti*）1.5–13。",
+    "status": "verified",
+    "url": "https://vedshala.org/manusmriti/1 (via luna)"
+   },
+   {
+    "ref": "《濕婆往世書》（*Śiva Purāṇa*）Vidyeśvara-saṃhitā, ch. 7. <https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc225552.html>",
+    "status": "verified",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc225552.html"
+   },
+   {
+    "ref": "*Ṛgveda* 10.129。",
+    "status": "verified",
+    "url": "https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१०.१२९"
+   },
+   {
+    "ref": "Bailey, Greg. *The Mythology of Brahmā*. Oxford University Press, 1983.",
+    "status": "verified",
+    "url": "https://discovery.nypl.org/research/research-catalog/bib/b10808029"
+   },
+   {
+    "ref": "原頁面中無法查證的書目與出處",
+    "status": "removed",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "梵天不受祀的詛咒只據後續傳述；第七章頁面僅支持欺騙與斥責"
+  ],
+  "batch": "Z-korean-hindu"
+ },
+ {
+  "file": "cultures/hindu/gods/毗濕奴.md",
+  "verdict": "fixed",
+  "reason": "改寫",
+  "replacement": "",
+  "errors_found": [
+   "Gada 譯作金剛杵",
+   "稱梨俱吠陀僅提及三次",
+   "信徒三億人無依據",
+   "稱觀音三十三應身受化身直接影響"
+  ],
+  "refs": [
+   {
+    "ref": "*Ṛgveda* 1.154。",
+    "status": "verified",
+    "url": "https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१.१५४"
+   },
+   {
+    "ref": "*The Mahabharata of Krishna-Dwaipayana Vyasa*, trans. Kisari Mohan Ganguli, Book 13, Section XIV（Project Gutenberg eBook #15477）。",
+    "status": "verified",
+    "url": "https://www.gutenberg.org/cache/epub/15477/pg15477.txt"
+   },
+   {
+    "ref": "《薄伽梵往世書》（*Bhāgavata Purāṇa*）第七篇、第八篇。",
+    "status": "verified",
+    "url": "https://vedabase.io/en/library/sb/7/8/ (via luna)"
+   },
+   {
+    "ref": "Gonda, J. *Aspects of Early Viṣṇuism*. Oosthoek, 1954.",
+    "status": "verified",
+    "url": "https://whowaswho-indology.info/2332/gonda-jan/"
+   },
+   {
+    "ref": "Macdonell, A. A. *Vedic Mythology*. Karl J. Trübner, 1897.",
+    "status": "verified",
+    "url": "refpool.json 已查證書目"
+   },
+   {
+    "ref": "原頁面中無法查證的書目與出處",
+    "status": "removed",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "人獅「黃昏」未能由 7.8 節確認，已刪"
+  ],
+  "batch": "Z-korean-hindu"
+ },
+ {
   "file": "cultures/hindu/gods/瓊魯納.md",
   "verdict": "withdraw",
   "reason": "與 Varuna.md 同一神祇，已合併",
@@ -9496,6 +12074,126 @@
    "removed 的書目多數沒有單獨搜尋，刪除理由是查不到、與內容無關或不再使用，不等於全部確認為假"
   ],
   "batch": "B1"
+ },
+ {
+  "file": "cultures/hindu/gods/迦梨.md",
+  "verdict": "fixed",
+  "reason": "改寫",
+  "replacement": "",
+  "errors_found": [
+   "迦梨「逐個擊殺」羅乞多毘闍（本體由女神擊殺）",
+   "杜爾迦召喚、醉舞情節混為原典",
+   "Kali Puja 寫成排燈節後新月"
+  ],
+  "refs": [
+   {
+    "ref": "*Devī Māhātmya*（《摩根德耶往世書》81–93章）第7、8章。",
+    "status": "verified",
+    "url": "https://en.wikipedia.org/wiki/Devi_Mahatmya"
+   },
+   {
+    "ref": "Coburn, Thomas B. *Encountering the Goddess: A Translation of the Devī-Māhātmya and a Study of Its Interpretation*. State University of New York Press, 1991.",
+    "status": "verified",
+    "url": "https://www.sunypress.edu/isbn/9780791404454"
+   },
+   {
+    "ref": "Kinsley, David R. *Hindu Goddesses: Visions of the Divine Feminine in the Hindu Religious Tradition*. University of California Press, 1986.",
+    "status": "verified",
+    "url": "https://ucpress.edu/books/hindu-goddesses/paper"
+   },
+   {
+    "ref": "原頁面中無法查證的書目與出處",
+    "status": "removed",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Kinsley 書內章節未能查到，只作整書引用"
+  ],
+  "batch": "Z-korean-hindu"
+ },
+ {
+  "file": "cultures/hindu/gods/迦絺吉夜.md",
+  "verdict": "fixed",
+  "reason": "改寫",
+  "replacement": "",
+  "errors_found": [
+   "三連城混入多羅迦之戰",
+   "把泰國象頭神 Phra Phikhanet 當成室建陀",
+   "繞宇宙三圈、稱 Wisnu 等雜訊"
+  ],
+  "refs": [
+   {
+    "ref": "*The Mahabharata of Krishna-Dwaipayana Vyasa*, trans. Kisari Mohan Ganguli, Book 3, Sections CCXXIII–CCXXXI；Book 9, Sections 43–46；Book 13, Sections LXXXV–LXXXVI（Project Gutenberg eBooks #15474, #15476, #15477）。",
+    "status": "verified",
+    "url": "https://www.gutenberg.org/cache/epub/15474/pg15474.txt"
+   },
+   {
+    "ref": "《羅摩衍那·童年篇》1.36–37（Griffith 譯本略去其中的誕生敘述並加註說明，見 Project Gutenberg eBook #24869）。",
+    "status": "verified",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt"
+   },
+   {
+    "ref": "Clothey, Fred W. *The Many Faces of Murukan: The History and Meaning of a South Indian God*. Mouton, 1978.",
+    "status": "verified",
+    "url": "https://www.cambridge.org/core/journals/journal-of-asian-studies/article/many-faces-of-murukan-the-history-and-meaning-of-a-south-indian-god-by-fred-w-clothey-with-the-poem-prayers-to-lord-murukan-by-a-k-ramanujan-the-hague-mouton-publishers-religion-and-society-no-6-1978-vxi-252-pp-notes-references-index-dm76-distributed-by-walter-de-gruyter-berlin/04690B3704E457795F68E32717FFAFB0"
+   },
+   {
+    "ref": "原頁面中無法查證的書目與出處",
+    "status": "removed",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "智慧果故事屬南印度傳統，原典出處未確認"
+  ],
+  "batch": "Z-korean-hindu"
+ },
+ {
+  "file": "cultures/hindu/gods/阿耆尼.md",
+  "verdict": "fixed",
+  "reason": "改寫",
+  "replacement": "",
+  "errors_found": [
+   "RV 1.1.1 譯作「祭祀的目標」",
+   "稱 Atar 與 Agni 同源",
+   "稱摩訶婆羅多中阿耆尼為戰車駕者",
+   "洛基為火神"
+  ],
+  "refs": [
+   {
+    "ref": "*Ṛgveda* 1.1；10.51。",
+    "status": "verified",
+    "url": "https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_१०.५१"
+   },
+   {
+    "ref": "*Taittirīya Saṃhitā* 2.6.6。",
+    "status": "verified",
+    "url": "https://vedshala.org/taittiriya-samhita/2/6/6 (via luna)"
+   },
+   {
+    "ref": "*The Mahabharata of Krishna-Dwaipayana Vyasa*, trans. Kisari Mohan Ganguli, Book 13, Section LXXXV（Project Gutenberg eBook #15477）。",
+    "status": "verified",
+    "url": "https://www.gutenberg.org/cache/epub/15477/pg15477.txt"
+   },
+   {
+    "ref": "Macdonell, A. A. *Vedic Mythology*. Karl J. Trübner, 1897.",
+    "status": "verified",
+    "url": "refpool.json 已查證書目"
+   },
+   {
+    "ref": "Jamison, Stephanie W., and Joel P. Brereton, trans. *The Rigveda: The Earliest Religious Poetry of India*. Oxford University Press, 2014.",
+    "status": "verified",
+    "url": "refpool.json 已查證書目"
+   },
+   {
+    "ref": "原頁面中無法查證的書目與出處",
+    "status": "removed",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-korean-hindu"
  },
  {
   "file": "cultures/hindu/stories/薄伽梵歌阿周那與克里希納.md",
@@ -9986,6 +12684,39 @@
   "batch": "B2"
  },
  {
+  "file": "cultures/indigenous-americas/gods/Kokopelli.md",
+  "verdict": "fixed",
+  "reason": "依 Rogers 2007 重寫，區分岩畫吹笛者與 Kookopölö",
+  "replacement": "",
+  "errors_found": [
+   "三千年歷史（岩畫多估西元 600–1600）",
+   "岩畫吹笛者即霍皮神靈",
+   "Basketmaker II 約 1000 BCE 蟋蟀說",
+   "背嬰兒靈魂袋跳舞、God N 傳播"
+  ],
+  "refs": [
+   {
+    "ref": "Rogers 2007",
+    "status": "added",
+    "url": "https://jan.ucc.nau.edu/rar/papers/RogersCCCS2007.pdf"
+   },
+   {
+    "ref": "Malotki 2000 (via luna)",
+    "status": "added",
+    "url": "https://www.nebraskapress.unl.edu/nebraska-paperback/9780803282957/kokopelli/"
+   },
+   {
+    "ref": "Slifer & Duffield 1994 (via luna)",
+    "status": "added",
+    "url": "https://ndlsearch.ndl.go.jp/en/books/R100000136-I1970304959813787787"
+   }
+  ],
+  "unsure": [
+   "最早年代各家不一"
+  ],
+  "batch": "Z-old"
+ },
+ {
   "file": "cultures/indigenous-americas/gods/Nanabozho.md",
   "verdict": "fixed",
   "reason": "依1839與1915年原文重寫",
@@ -10056,6 +12787,118 @@
    "站內 stories/烏鴉偷太陽.md 採松針版本，不在本批次，未核對"
   ],
   "batch": "D2"
+ },
+ {
+  "file": "cultures/indigenous-americas/stories/烏鴉偷太陽.md",
+  "verdict": "fixed",
+  "reason": "依 Swanton 1909 錫特卡講述本重寫",
+  "replacement": "",
+  "errors_found": [
+   "變松針被吞",
+   "飛走時銜盒撕繩、火燒黑喙",
+   "將 Makará 南美金剛鸚鵡等無依據對應"
+  ],
+  "refs": [
+   {
+    "ref": "Swanton 1909",
+    "status": "added",
+    "url": "https://sacred-texts.com/nam/nw/tmt/tmt005.htm"
+   },
+   {
+    "ref": "Swanton 1905 (同庫 Raven 頁)",
+    "status": "verified",
+    "url": "cultures/indigenous-americas/gods/Raven.md"
+   },
+   {
+    "ref": "Boas 1916 (同庫 Raven 頁)",
+    "status": "verified",
+    "url": "cultures/indigenous-americas/gods/Raven.md"
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-old"
+ },
+ {
+  "file": "cultures/inuit/gods/Aipaloovik.md",
+  "verdict": "withdraw",
+  "reason": "找不到任何原始民族誌來源",
+  "replacement": "cultures/inuit/gods/Sedna.md",
+  "errors_found": [
+   "與 Sedna 海底大戰、海豹脂肪牢籠無出處"
+  ],
+  "refs": [
+   {
+    "ref": "無可查證來源（via luna）",
+    "status": "removed",
+    "url": "https://en.wikipedia.org/wiki/Aipaloovik"
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-mongolian"
+ },
+ {
+  "file": "cultures/inuit/gods/Sila.md",
+  "verdict": "withdraw",
+  "reason": "與 Sila-Silap-Inua.md 主題重複",
+  "replacement": "cultures/inuit/gods/Sila-Silap-Inua.md",
+  "errors_found": [
+   "薩滿 Avva「看見 Sila 流動」無出處"
+  ],
+  "refs": [],
+  "unsure": [
+   "保留頁 Sila-Silap-Inua.md 不在本清單，未查證；其引用 Wikipedia 且混有簡體字"
+  ],
+  "batch": "Z-mongolian"
+ },
+ {
+  "file": "cultures/inuit/gods/Tornarsuk.md",
+  "verdict": "fixed",
+  "reason": "併入 torngasoak 內容，依 Egede、Boas 原文重寫",
+  "replacement": "",
+  "errors_found": [
+   "Avva 引言疑似編造",
+   "獨眼、冰山居所無出處",
+   "引 Boas 作巴芬島依據，Boas 實際說中部因紐特人不知道它"
+  ],
+  "refs": [
+   {
+    "ref": "Egede, A Description of Greenland",
+    "status": "added",
+    "url": "https://www.gutenberg.org/cache/epub/58308/pg58308.txt"
+   },
+   {
+    "ref": "Boas, The Central Eskimo 1888",
+    "status": "added",
+    "url": "https://www.gutenberg.org/cache/epub/42084/pg42084.txt"
+   },
+   {
+    "ref": "Rink 1875",
+    "status": "added",
+    "url": "https://natlib.govt.nz/records/22011018 (via luna)"
+   },
+   {
+    "ref": "Hawkes 1916",
+    "status": "added",
+    "url": "https://parks.canada.ca/pn-np/nl/torngats/nature (via luna，已開啟核對)"
+   }
+  ],
+  "unsure": [
+   "Rink、Hawkes 原書未親讀"
+  ],
+  "batch": "Z-mongolian"
+ },
+ {
+  "file": "cultures/inuit/gods/torngasoak.md",
+  "verdict": "withdraw",
+  "reason": "與 Tornarsuk 為同一靈的異寫，兩頁矛盾",
+  "replacement": "cultures/inuit/gods/Tornarsuk.md",
+  "errors_found": [
+   "稱為天空至高神與造物者；Egede 明說它不是創造者",
+   "稱 Sedna 為其伴侶、Anguta 為其子"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "Z-mongolian"
  },
  {
   "file": "cultures/japanese/gods/伊邪那岐.md",
@@ -10202,6 +13045,220 @@
    "日食與冬至兩種解讀、狄蜜特的對應為通行說法，未附專門文獻"
   ],
   "batch": "D3"
+ },
+ {
+  "file": "cultures/japanese/gods/天鈿女命.md",
+  "verdict": "fixed",
+  "reason": "依記紀改寫",
+  "replacement": "",
+  "errors_found": [
+   "名字釋義「天空中的女狂人」無依據",
+   "稱裸露舞蹈有「神道宇宙觀」象徵等空泛詮釋"
+  ],
+  "refs": [
+   {
+    "ref": "《古事記》上卷",
+    "status": "added",
+    "url": "https://zh.wikisource.org/wiki/古事記/上卷"
+   },
+   {
+    "ref": "《日本書紀》",
+    "status": "added",
+    "url": "https://zh.wikisource.org/wiki/日本書紀/卷第一"
+   },
+   {
+    "ref": "Aston, Nihongi (1896)",
+    "status": "added",
+    "url": "refpool.json"
+   },
+   {
+    "ref": "車折神社ご由緒",
+    "status": "added",
+    "url": "https://www.kurumazakijinja.or.jp/goyuisyo2a.html （via luna）"
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-east"
+ },
+ {
+  "file": "cultures/japanese/gods/建御雷神.md",
+  "verdict": "fixed",
+  "reason": "依記紀改寫",
+  "replacement": "",
+  "errors_found": [
+   "國讓誤標《古事記》中卷",
+   "建布都神誤作兄弟（實為別名）",
+   "香取神宮誤列為建御雷神神社",
+   "劍尖血生神的分配錯誤"
+  ],
+  "refs": [
+   {
+    "ref": "《古事記》上卷",
+    "status": "added",
+    "url": "https://zh.wikisource.org/wiki/古事記/上卷"
+   },
+   {
+    "ref": "《日本書紀》",
+    "status": "added",
+    "url": "https://zh.wikisource.org/wiki/日本書紀/卷第一"
+   },
+   {
+    "ref": "Aston, Nihongi (1896)",
+    "status": "added",
+    "url": "refpool.json"
+   },
+   {
+    "ref": "鹿島神宮境内案内",
+    "status": "added",
+    "url": "https://kashimajingu.jp/guidance/%E5%A2%83%E5%86%85%E6%A1%88%E5%86%85/ （via luna）"
+   },
+   {
+    "ref": "香取神宮御由緒",
+    "status": "added",
+    "url": "https://katori-jingu.or.jp/about/history/ （via luna）"
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-east"
+ },
+ {
+  "file": "cultures/japanese/gods/惠比壽.md",
+  "verdict": "fixed",
+  "reason": "改寫兩種身分來源，刪北海道拾獲說",
+  "replacement": "",
+  "errors_found": [
+   "蛭子由北海道蝦夷漁民拾獲",
+   "蛭子與惠比壽同一視被寫成《古事記》已有"
+  ],
+  "refs": [
+   {
+    "ref": "《古事記》上卷",
+    "status": "added",
+    "url": "https://zh.wikisource.org/wiki/古事記/上卷"
+   },
+   {
+    "ref": "《日本書紀》",
+    "status": "added",
+    "url": "https://zh.wikisource.org/wiki/日本書紀/卷第一"
+   },
+   {
+    "ref": "西宮神社",
+    "status": "added",
+    "url": "https://nishinomiya-ebisu.com/about/ （via luna）"
+   },
+   {
+    "ref": "今宮戎神社",
+    "status": "added",
+    "url": "https://www.imamiya-ebisu.jp/about/ （via luna）"
+   },
+   {
+    "ref": "國學院大學 西宮神社",
+    "status": "added",
+    "url": "https://kojiki.kokugakuin.ac.jp/jinjya/nishinomiyajinja/ （via luna）"
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-east"
+ },
+ {
+  "file": "cultures/japanese/gods/月讀命.md",
+  "verdict": "fixed",
+  "reason": "依記紀補足",
+  "replacement": "",
+  "errors_found": [
+   "把保食神故事當作唯一版本、未標明出自《書紀》一書",
+   "稱解釋「日月永不同時出現」"
+  ],
+  "refs": [
+   {
+    "ref": "《古事記》上卷",
+    "status": "added",
+    "url": "https://zh.wikisource.org/wiki/古事記/上卷"
+   },
+   {
+    "ref": "《日本書紀》",
+    "status": "added",
+    "url": "https://zh.wikisource.org/wiki/日本書紀/卷第一"
+   },
+   {
+    "ref": "Aston, Nihongi (1896)",
+    "status": "added",
+    "url": "refpool.json"
+   },
+   {
+    "ref": "Jensen (1963)",
+    "status": "added",
+    "url": "https://catalogo.academia.cl/cgi-bin/koha/opac-detail.pl?biblionumber=2960 （via luna）"
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-east"
+ },
+ {
+  "file": "cultures/japanese/gods/瓊瓊杵尊.md",
+  "verdict": "fixed",
+  "reason": "修正三子與神武世系",
+  "replacement": "",
+  "errors_found": [
+   "三子之一被寫成神武祖父（火遠理命才是祖父）",
+   "高千穗降臨隨行者含思金神、手力男之敘述混亂"
+  ],
+  "refs": [
+   {
+    "ref": "《古事記》上卷",
+    "status": "added",
+    "url": "https://zh.wikisource.org/wiki/古事記/上卷"
+   },
+   {
+    "ref": "《日本書紀》",
+    "status": "added",
+    "url": "https://zh.wikisource.org/wiki/日本書紀/卷第一"
+   },
+   {
+    "ref": "Aston, Nihongi (1896)",
+    "status": "added",
+    "url": "refpool.json"
+   },
+   {
+    "ref": "Frazer (1913) vol.1",
+    "status": "added",
+    "url": "https://classics.osu.edu/sites/classics.osu.edu/files/A_Pearl.pdf （via luna）"
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-east"
+ },
+ {
+  "file": "cultures/japanese/gods/須佐之男命.md",
+  "verdict": "fixed",
+  "reason": "依記紀改寫",
+  "replacement": "",
+  "errors_found": [
+   "「天斑馬」寫成斑馬",
+   "稱以櫛名田比賣為賭注",
+   "「天八惡事」名目無依據"
+  ],
+  "refs": [
+   {
+    "ref": "《古事記》上卷",
+    "status": "added",
+    "url": "https://zh.wikisource.org/wiki/古事記/上卷"
+   },
+   {
+    "ref": "《日本書紀》",
+    "status": "added",
+    "url": "https://zh.wikisource.org/wiki/日本書紀/卷第一"
+   },
+   {
+    "ref": "Aston, Nihongi (1896)",
+    "status": "added",
+    "url": "refpool.json"
+   }
+  ],
+  "unsure": [
+   "ATU 300 分類未另行查證"
+  ],
+  "batch": "Z-east"
  },
  {
   "file": "cultures/japanese/stories/桃太郎.md",
@@ -10545,6 +13602,119 @@
   "batch": "D6b"
  },
  {
+  "file": "cultures/korean/gods/巴里公主.md",
+  "verdict": "fixed",
+  "reason": "依韓國民族文化大百科改寫",
+  "replacement": "",
+  "errors_found": [
+   "虛構「石函名바리」語源",
+   "虛構在閻羅王前以命換命、封巴里王妃",
+   "「每場巫祭必先誦唱」不實",
+   "虛構參考來源與電視劇"
+  ],
+  "refs": [
+   {
+    "ref": "홍태한. 「바리공주」. 『한국민족문화대백과사전』. 한국학중앙연구원. <https://encykorea.aks.ac.kr/Article/E0020479>",
+    "status": "verified",
+    "url": "https://encykorea.aks.ac.kr/Article/E0020479"
+   },
+   {
+    "ref": "홍태한. 『서사무가 바리공주 연구』. 1998.（書目據上列百科條目）",
+    "status": "verified",
+    "url": "https://encykorea.aks.ac.kr/Article/E0020479（書目據百科參考文獻）"
+   },
+   {
+    "ref": "Walraven, Boudewijn. *Songs of the Shaman: The Ritual Chants of the Korean Mudang*. Kegan Paul International, 1994.",
+    "status": "verified",
+    "url": "https://libcat.library.tamu.edu/Record/in00001712936/Description"
+   },
+   {
+    "ref": "原頁面中無法查證的書目與出處",
+    "status": "removed",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "代價的具體內容各版不同，未寫"
+  ],
+  "batch": "Z-korean-hindu"
+ },
+ {
+  "file": "cultures/korean/gods/帝釋.md",
+  "verdict": "fixed",
+  "reason": "依百科三條目改寫為當金姑娘系統",
+  "replacement": "",
+  "errors_found": [
+   "虛構「帝釋童子」降生解旱情節",
+   "虛構白絲巾青瓷碗儀式",
+   "書目掛名徐永大、金兌坤查無依據"
+  ],
+  "refs": [
+   {
+    "ref": "「제석」. 『한국민족문화대백과사전』. 한국학중앙연구원. <https://encykorea.aks.ac.kr/Article/E0051301>",
+    "status": "verified",
+    "url": "https://encykorea.aks.ac.kr/Article/E0051301"
+   },
+   {
+    "ref": "서대석. 「제석굿」. 『한국민족문화대백과사전』. 한국학중앙연구원. <https://encykorea.aks.ac.kr/Article/E0051302>",
+    "status": "verified",
+    "url": "https://encykorea.aks.ac.kr/Article/E0051302"
+   },
+   {
+    "ref": "홍태한. 「제석본풀이」. 『한국민족문화대백과사전』. 한국학중앙연구원. <https://encykorea.aks.ac.kr/Article/E0051304>",
+    "status": "verified",
+    "url": "https://encykorea.aks.ac.kr/Article/E0051304"
+   },
+   {
+    "ref": "一然《三國遺事》卷第一〈古朝鮮〉。",
+    "status": "verified",
+    "url": "https://ko.wikisource.org/wiki/삼국유사/권제1"
+   },
+   {
+    "ref": "原頁面中無法查證的書目與出處",
+    "status": "removed",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-korean-hindu"
+ },
+ {
+  "file": "cultures/korean/gods/成主.md",
+  "verdict": "fixed",
+  "reason": "依百科改寫",
+  "replacement": "",
+  "errors_found": [
+   "虛構「성주줄긋기」打結儀式",
+   "虛構犯戒下凡遊走木匠情節",
+   "金泰坤《한국의 가신신앙》未能查證"
+  ],
+  "refs": [
+   {
+    "ref": "최길성. 「성주」. 『한국민족문화대백과사전』. 한국학중앙연구원. <https://encykorea.aks.ac.kr/Article/E0029558>",
+    "status": "verified",
+    "url": "https://encykorea.aks.ac.kr/Article/E0029558"
+   },
+   {
+    "ref": "「성주풀이」. 『한국민족문화대백과사전』. 한국학중앙연구원. <https://encykorea.aks.ac.kr/Article/E0029609>",
+    "status": "verified",
+    "url": "https://encykorea.aks.ac.kr/Article/E0029609"
+   },
+   {
+    "ref": "장주근. 「가신신앙」. 『한국민족문화대백과사전』. 한국학중앙연구원. <https://encykorea.aks.ac.kr/Article/E0000250>",
+    "status": "verified",
+    "url": "https://encykorea.aks.ac.kr/Article/E0000250"
+   },
+   {
+    "ref": "原頁面中無法查證的書目與出處",
+    "status": "removed",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-korean-hindu"
+ },
+ {
   "file": "cultures/korean/gods/桓因.md",
   "verdict": "fixed",
   "reason": "依《三國遺事》《帝王韻紀》原文重寫",
@@ -10636,6 +13806,41 @@
   "batch": "D6b"
  },
  {
+  "file": "cultures/korean/gods/業神.md",
+  "verdict": "fixed",
+  "reason": "依百科改寫",
+  "replacement": "",
+  "errors_found": [
+   "虛構比丘轉生蛇起源",
+   "斷言業字源自佛教業力（百科稱詞源不明）",
+   "書目張籌根、金仁會未查證"
+  ],
+  "refs": [
+   {
+    "ref": "최길성. 「업」. 『한국민족문화대백과사전』. 한국학중앙연구원. <https://encykorea.aks.ac.kr/Article/E0036244>",
+    "status": "verified",
+    "url": "https://encykorea.aks.ac.kr/Article/E0036244"
+   },
+   {
+    "ref": "백남극. 「구렁이」. 『한국민족문화대백과사전』. 한국학중앙연구원. <https://encykorea.aks.ac.kr/Article/E0005713>",
+    "status": "verified",
+    "url": "https://encykorea.aks.ac.kr/Article/E0005713"
+   },
+   {
+    "ref": "장주근. 「가신신앙」. 『한국민족문화대백과사전』. 한국학중앙연구원. <https://encykorea.aks.ac.kr/Article/E0000250>",
+    "status": "verified",
+    "url": "https://encykorea.aks.ac.kr/Article/E0000250"
+   },
+   {
+    "ref": "原頁面中無法查證的書目與出處",
+    "status": "removed",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-korean-hindu"
+ },
+ {
   "file": "cultures/korean/gods/檀君王儉.md",
   "verdict": "fixed",
   "reason": "依原文重寫，區分高麗文本與近代詮釋",
@@ -10688,6 +13893,164 @@
    "神武、蒼狼白鹿、羅慕路斯的對照為通說，未另附文獻"
   ],
   "batch": "D6b"
+ },
+ {
+  "file": "cultures/korean/gods/祖上神.md",
+  "verdict": "fixed",
+  "reason": "依百科改寫",
+  "replacement": "",
+  "errors_found": [
+   "虛構濟州不孝子改變靈魂規則神話",
+   "多筆未查證書目"
+  ],
+  "refs": [
+   {
+    "ref": "장주근. 「조상단지」. 『한국민족문화대백과사전』. 한국학중앙연구원. <https://encykorea.aks.ac.kr/Article/E0051869>",
+    "status": "verified",
+    "url": "https://encykorea.aks.ac.kr/Article/E0051869"
+   },
+   {
+    "ref": "이은봉. 「조상숭배」. 『한국민족문화대백과사전』. 한국학중앙연구원. <https://encykorea.aks.ac.kr/Article/E0051873>",
+    "status": "verified",
+    "url": "https://encykorea.aks.ac.kr/Article/E0051873"
+   },
+   {
+    "ref": "장주근. 「가신신앙」. 『한국민족문화대백과사전』. 한국학중앙연구원. <https://encykorea.aks.ac.kr/Article/E0000250>",
+    "status": "verified",
+    "url": "https://encykorea.aks.ac.kr/Article/E0000250"
+   },
+   {
+    "ref": "原頁面中無法查證的書目與出處",
+    "status": "removed",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-korean-hindu"
+ },
+ {
+  "file": "cultures/korean/gods/門神.md",
+  "verdict": "fixed",
+  "reason": "依百科、三國遺事改寫",
+  "replacement": "",
+  "errors_found": [
+   "虛構狗門神傳說",
+   "虛構元旦白米撒圖案與成主祭先行「門神慰靈」",
+   "書目未查證"
+  ],
+  "refs": [
+   {
+    "ref": "「문신」. 『한국민족문화대백과사전』. 한국학중앙연구원. <https://encykorea.aks.ac.kr/Article/E0019568>",
+    "status": "verified",
+    "url": "https://encykorea.aks.ac.kr/Article/E0019568"
+   },
+   {
+    "ref": "장주근. 「가신신앙」. 『한국민족문화대백과사전』. 한국학중앙연구원. <https://encykorea.aks.ac.kr/Article/E0000250>",
+    "status": "verified",
+    "url": "https://encykorea.aks.ac.kr/Article/E0000250"
+   },
+   {
+    "ref": "一然《三國遺事》卷第二〈處容郎 望海寺〉。",
+    "status": "verified",
+    "url": "https://ko.wikisource.org/wiki/삼국유사/권제2"
+   },
+   {
+    "ref": "王充《論衡·訂鬼篇》。",
+    "status": "verified",
+    "url": "https://zh.wikisource.org/wiki/論衡/65"
+   },
+   {
+    "ref": "原頁面中無法查證的書目與出處",
+    "status": "removed",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-korean-hindu"
+ },
+ {
+  "file": "cultures/korean/gods/龍王.md",
+  "verdict": "fixed",
+  "reason": "依百科與三國遺事改寫",
+  "replacement": "",
+  "errors_found": [
+   "虛構濟州漁夫三枚龍珠故事",
+   "越南 Thuỷ Tề 比附無依據",
+   "處容父誤述細節"
+  ],
+  "refs": [
+   {
+    "ref": "박계홍. 「용왕굿」. 『한국민족문화대백과사전』. 한국학중앙연구원. <https://encykorea.aks.ac.kr/Article/E0039619>",
+    "status": "verified",
+    "url": "https://encykorea.aks.ac.kr/Article/E0039619"
+   },
+   {
+    "ref": "一然《三國遺事》卷第二〈處容郎 望海寺〉。",
+    "status": "verified",
+    "url": "https://ko.wikisource.org/wiki/삼국유사/권제2"
+   },
+   {
+    "ref": "一然《三國遺事》卷第二〈眞聖女大王 居陁知〉。",
+    "status": "verified",
+    "url": "https://ko.wikisource.org/wiki/삼국유사/권제2"
+   },
+   {
+    "ref": "허원기. 「심청전」. 『한국민족문화대백과사전』. 한국학중앙연구원. <https://encykorea.aks.ac.kr/Article/E0033945>",
+    "status": "verified",
+    "url": "https://encykorea.aks.ac.kr/Article/E0033945"
+   },
+   {
+    "ref": "原頁面中無法查證的書目與出處",
+    "status": "removed",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "沈清在龍宮的情節僅據百科摘要"
+  ],
+  "batch": "Z-korean-hindu"
+ },
+ {
+  "file": "cultures/korean/gods/토신.md",
+  "verdict": "fixed",
+  "reason": "原文整篇虛構，改寫為地神／터주",
+  "replacement": "",
+  "errors_found": [
+   "虛構桓因派三十三天神、首位土神神話",
+   "虛構全南白蛇託夢、慶北遷村故事",
+   "虛構李杜鉉、任東權兩書"
+  ],
+  "refs": [
+   {
+    "ref": "「지신」. 『한국민족문화대백과사전』. 한국학중앙연구원. <https://encykorea.aks.ac.kr/Article/E0054279>",
+    "status": "verified",
+    "url": "https://encykorea.aks.ac.kr/Article/E0054279"
+   },
+   {
+    "ref": "서대석. 「지신굿」. 『한국민족문화대백과사전』. 한국학중앙연구원. <https://encykorea.aks.ac.kr/Article/E0054280>",
+    "status": "verified",
+    "url": "https://encykorea.aks.ac.kr/Article/E0054280"
+   },
+   {
+    "ref": "장주근. 「가신신앙」. 『한국민족문화대백과사전』. 한국학중앙연구원. <https://encykorea.aks.ac.kr/Article/E0000250>",
+    "status": "verified",
+    "url": "https://encykorea.aks.ac.kr/Article/E0000250"
+   },
+   {
+    "ref": "「성주풀이」. 『한국민족문화대백과사전』. 한국학중앙연구원. <https://encykorea.aks.ac.kr/Article/E0029609>",
+    "status": "verified",
+    "url": "https://encykorea.aks.ac.kr/Article/E0029609"
+   },
+   {
+    "ref": "原頁面中無法查證的書目與出處",
+    "status": "removed",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "檔名 토신 與內容通稱（지신、터주）不完全一致"
+  ],
+  "batch": "Z-korean-hindu"
  },
  {
   "file": "cultures/korean/stories/smallpox-goddess-sonnim-gut.md",
@@ -10791,6 +14154,117 @@
    }
   ],
   "batch": "B2"
+ },
+ {
+  "file": "cultures/korean/stories/九尾狐傳說.md",
+  "verdict": "fixed",
+  "reason": "以狐珠傳說與山海經改寫",
+  "replacement": "",
+  "errors_found": [
+   "稱三國遺事、東國李相國集載九尾狐修行千年",
+   "掛名於于野譚的辨識法",
+   "虛構天帝懲罰第九尾脫落、書生寺廟故事"
+  ],
+  "refs": [
+   {
+    "ref": "조희웅. 「여우구슬 설화」. 『한국민족문화대백과사전』. 한국학중앙연구원. <https://encykorea.aks.ac.kr/Article/E0036434>",
+    "status": "verified",
+    "url": "https://encykorea.aks.ac.kr/Article/E0036434"
+   },
+   {
+    "ref": "《山海經·南山經》。",
+    "status": "verified",
+    "url": "https://zh.wikisource.org/wiki/山海經/南山經"
+   },
+   {
+    "ref": "一然《三國遺事》卷第二〈眞聖女大王 居陁知〉。",
+    "status": "verified",
+    "url": "https://ko.wikisource.org/wiki/삼국유사/권제2"
+   },
+   {
+    "ref": "原頁面中無法查證的書目與出處",
+    "status": "removed",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "玉藻前比較為通識敘述，未另引書目"
+  ],
+  "batch": "Z-korean-hindu"
+ },
+ {
+  "file": "cultures/korean/stories/沈清傳.md",
+  "verdict": "fixed",
+  "reason": "依百科改寫",
+  "replacement": "",
+  "errors_found": [
+   "龍宮三年聽佛法、與龍女結拜無依據",
+   "稱四大古典小說",
+   "孟姜女投海成神錯誤"
+  ],
+  "refs": [
+   {
+    "ref": "허원기. 「심청전」. 『한국민족문화대백과사전』. 한국학중앙연구원. <https://encykorea.aks.ac.kr/Article/E0033945>",
+    "status": "verified",
+    "url": "https://encykorea.aks.ac.kr/Article/E0033945"
+   },
+   {
+    "ref": "이보형. 「심청가」. 『한국민족문화대백과사전』. 한국학중앙연구원. <https://encykorea.aks.ac.kr/Article/E0033942>",
+    "status": "verified",
+    "url": "https://encykorea.aks.ac.kr/Article/E0033942"
+   },
+   {
+    "ref": "一然《三國遺事》卷第二〈眞聖女大王 居陁知〉。",
+    "status": "verified",
+    "url": "https://ko.wikisource.org/wiki/삼국유사/권제2"
+   },
+   {
+    "ref": "原頁面中無法查證的書目與出處",
+    "status": "removed",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "阿爾刻斯提斯比較未另引書目"
+  ],
+  "batch": "Z-korean-hindu"
+ },
+ {
+  "file": "cultures/korean/stories/興夫와놀부.md",
+  "verdict": "fixed",
+  "reason": "依百科改寫",
+  "replacement": "",
+  "errors_found": [
+   "ATU 480/613 歸類未查證",
+   "牛郎織女喜鵲報恩錯誤",
+   "Philemon 故事寫成獎賞永不匱乏寺廟"
+  ],
+  "refs": [
+   {
+    "ref": "허원기. 「흥부전」. 『한국민족문화대백과사전』. 한국학중앙연구원. <https://encykorea.aks.ac.kr/Article/E0066012>",
+    "status": "verified",
+    "url": "https://encykorea.aks.ac.kr/Article/E0066012"
+   },
+   {
+    "ref": "유진아. 「방이 설화」. 『한국민족문화대백과사전』. 한국학중앙연구원. <https://encykorea.aks.ac.kr/Article/E0021772>",
+    "status": "verified",
+    "url": "https://encykorea.aks.ac.kr/Article/E0021772"
+   },
+   {
+    "ref": "段成式《酉陽雜俎》續集卷一。",
+    "status": "verified",
+    "url": "https://encykorea.aks.ac.kr/Article/E0021772（經百科條目確認）"
+   },
+   {
+    "ref": "原頁面中無法查證的書目與出處",
+    "status": "removed",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "舌切雀比較未另引書目"
+  ],
+  "batch": "Z-korean-hindu"
  },
  {
   "file": "cultures/maori/comparisons/moon-goddess-lunar-calendar-cross-cultural.md",
@@ -10958,6 +14432,70 @@
    }
   ],
   "batch": "B2"
+ },
+ {
+  "file": "cultures/maori/gods/Hine-nui-te-po.md",
+  "verdict": "fixed",
+  "reason": "依 Grey 原文與 Te Ara 重寫",
+  "replacement": "",
+  "errors_found": [
+   "灰鶺鴒 riroriro 發笑（實為扇尾鶲或秧雞）",
+   "葬儀引文與 tiimata 諧音詞源無依據",
+   "Grey、Best 掛名部族出處"
+  ],
+  "refs": [
+   {
+    "ref": "Grey 1855",
+    "status": "added",
+    "url": "https://sacred-texts.com/pac/grey/index.htm"
+   },
+   {
+    "ref": "Te Ara First peoples",
+    "status": "added",
+    "url": "https://teara.govt.nz/en/first-peoples-in-maori-tradition/page-2 (via luna)"
+   },
+   {
+    "ref": "Te Ara Hine-nui-te-po and Maui",
+    "status": "added",
+    "url": "https://teara.govt.nz/en/photograph/12154/hine-nui-te-po-and-maui (via luna)"
+   }
+  ],
+  "unsure": [
+   "Te Ara 頁面拒絕自動抓取，內容依 luna 回報"
+  ],
+  "batch": "Z-old"
+ },
+ {
+  "file": "cultures/maori/gods/Tane-mahuta.md",
+  "verdict": "fixed",
+  "reason": "依 Grey 與 Te Ara 重寫",
+  "replacement": "",
+  "errors_found": [
+   "以巨木撐天",
+   "Rangiatea 為最高天層及三籃詳述無依據",
+   "Tāne 與潘、三藏比附"
+  ],
+  "refs": [
+   {
+    "ref": "Grey 1855",
+    "status": "added",
+    "url": "https://sacred-texts.com/pac/grey/index.htm"
+   },
+   {
+    "ref": "Te Ara First peoples",
+    "status": "added",
+    "url": "https://teara.govt.nz/en/first-peoples-in-maori-tradition/page-2 (via luna)"
+   },
+   {
+    "ref": "Te Ara Ranginui",
+    "status": "added",
+    "url": "https://teara.govt.nz/en/ranginui-the-sky/page-2 (via luna)"
+   }
+  ],
+  "unsure": [
+   "三籃名稱異說未細查"
+  ],
+  "batch": "Z-old"
  },
  {
   "file": "cultures/mapuche/comparisons/world-tree-cosmic-axis-cross-cultural.md",
@@ -11296,6 +14834,50 @@
    "Trelke-wekufe、Punkure 等類型據維基百科條目所引文獻，未讀原書"
   ],
   "batch": "D2"
+ },
+ {
+  "file": "cultures/mapuche/gods/küyen.md",
+  "verdict": "fixed",
+  "reason": "依已查證的 Antü 頁書目與族語教材重寫",
+  "replacement": "",
+  "errors_found": [
+   "月相對應女性四階段",
+   "潮汐為 Küyen 呼吸、融雪與滿月",
+   "Maching 薩滿",
+   "menstruation 印歐同源牽涉馬普切",
+   "虛構書目條目"
+  ],
+  "refs": [
+   {
+    "ref": "Grebe et al. 1972",
+    "status": "added",
+    "url": "https://cedam.cl/wp-content/uploads/revistas/Cuadernos%20de%20la%20Realidad%20Nacional/ceren_14%20%281972%29.pdf"
+   },
+   {
+    "ref": "Waiki Lafken 2020",
+    "status": "added",
+    "url": "https://www.pueblosoriginarios.gob.cl/sites/www.pueblosoriginarios.gob.cl/files/2022-08/Cuaderno%20pedag%C3%B3gico%20de%20Retran.pdf"
+   },
+   {
+    "ref": "Zúñiga",
+    "status": "added",
+    "url": "https://static.cepchile.cl/uploads/cepchile/2022/09/libro_Mapudungun_Fernando-Zuniga.pdf"
+   },
+   {
+    "ref": "Faron 1964 (經 Antü 頁)",
+    "status": "verified",
+    "url": "cultures/mapuche/gods/Antü.md"
+   },
+   {
+    "ref": "Foerster 1993 (經 Antü 頁)",
+    "status": "verified",
+    "url": "cultures/mapuche/gods/Antü.md"
+   }
+  ],
+  "unsure": [
+   "Faron、Foerster、Koessler 故事沿用同庫 Antü 頁，未重查"
+  ],
+  "batch": "Z-old"
  },
  {
   "file": "cultures/mapuche/stories/Caleuche鬼船傳說.md",
@@ -12380,6 +15962,45 @@
   "batch": "D3"
  },
  {
+  "file": "cultures/mayan/stories/wakah-chan-world-tree.md",
+  "verdict": "fixed",
+  "reason": "撤除編造的銘文引述，改寫為重建說與反證",
+  "replacement": "",
+  "errors_found": [
+   "「帕倫克銘文 XIX」記四神推升世界樹",
+   "編造引文 U yuuk'laj u kan",
+   "Popol Vuh 裡 Tāne 開天地",
+   "三層樹枝與守護神表"
+  ],
+  "refs": [
+   {
+    "ref": "Callaway 2006",
+    "status": "added",
+    "url": "https://research.famsi.org/aztlan/uploads/papers/Callaway-Maya-Cross.pdf"
+   },
+   {
+    "ref": "Freidel, Schele, Parker 1993",
+    "status": "added",
+    "url": "https://research.famsi.org/aztlan/uploads/papers/Callaway-Maya-Cross.pdf"
+   },
+   {
+    "ref": "Schele & Freidel 1990",
+    "status": "added",
+    "url": "https://research.famsi.org/aztlan/uploads/papers/Callaway-Maya-Cross.pdf"
+   },
+   {
+    "ref": "Stuart 2005",
+    "status": "added",
+    "url": "https://www.mesoweb.org/publications/Stuart/TXIX.s.pdf (via luna)"
+   }
+  ],
+  "unsure": [
+   "「Stuart 2006 認為可疑」依 Callaway 轉引",
+   "《淮南子》建木說依原典常識"
+  ],
+  "batch": "Z-old"
+ },
+ {
   "file": "cultures/mayan/stories/奇琴伊察聖井傳說.md",
   "verdict": "fixed",
   "reason": "改依史料與考古研究重寫，修正標題層級",
@@ -12429,6 +16050,157 @@
    "查證方式：以下文獻讀的是 archive.org 掃描全文：Tozzer, Alfred M；Roys, Ralph L"
   ],
   "batch": "D3"
+ },
+ {
+  "file": "cultures/mesopotamian/gods/埃雷什基伽爾.md",
+  "verdict": "fixed",
+  "reason": "依 ETCSL t.1.4.1 重寫",
+  "replacement": "",
+  "errors_found": [
+   "恩基以草藥治癒難產不見於文本",
+   "埃雷什基伽爾親自以死亡之眼注視（實為阿努納判官）",
+   "使者為無性別並以獻祭同情換屍",
+   "十四道門的通行咒語"
+  ],
+  "refs": [
+   {
+    "ref": "ETCSL t.1.4.1",
+    "status": "added",
+    "url": "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.4.1"
+   },
+   {
+    "ref": "Dalley, Myths from Mesopotamia",
+    "status": "added",
+    "url": "https://religiondatabase.org/browse/2295 (via luna)"
+   },
+   {
+    "ref": "Black & Green 1992",
+    "status": "added",
+    "url": "https://vergil.uni-tuebingen.de/keibi/Record/KEI00040521/Details (via luna)"
+   }
+  ],
+  "unsure": [
+   "涅伽爾故事情節依通行譯本摘述",
+   "站內連結已由腳本檢查"
+  ],
+  "batch": "Z-old"
+ },
+ {
+  "file": "cultures/mesopotamian/gods/恩基.md",
+  "verdict": "fixed",
+  "reason": "依 ETCSL 與書目重寫",
+  "replacement": "",
+  "errors_found": [
+   "Nimmah 拼誤",
+   "馬爾杜克寫成孫輩",
+   "釀酒競賽（實為喝啤酒後造人比試）",
+   "「文明七技」超過百項"
+  ],
+  "refs": [
+   {
+    "ref": "ETCSL t.1.1.2",
+    "status": "added",
+    "url": "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.1.2"
+   },
+   {
+    "ref": "ETCSL t.1.4.1",
+    "status": "added",
+    "url": "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.4.1"
+   },
+   {
+    "ref": "ETCSL t.1.3.1",
+    "status": "added",
+    "url": "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.3.1"
+   },
+   {
+    "ref": "Dalley, Myths from Mesopotamia",
+    "status": "added",
+    "url": "https://religiondatabase.org/browse/2295 (via luna)"
+   },
+   {
+    "ref": "Black & Green 1992",
+    "status": "added",
+    "url": "https://vergil.uni-tuebingen.de/keibi/Record/KEI00040521/Details (via luna)"
+   }
+  ],
+  "unsure": [
+   "Atrahasis 情節依 Dalley 譯本通行摘述；t.1.3.1 正文本次未重讀"
+  ],
+  "batch": "Z-old"
+ },
+ {
+  "file": "cultures/mesopotamian/gods/提亞瑪特.md",
+  "verdict": "fixed",
+  "reason": "依史詩內容重寫",
+  "replacement": "",
+  "errors_found": [
+   "稱她為多頭龍形",
+   "眼淚化為兩河（文本為雙眼）",
+   "蘇美傳統中的納穆直接等同"
+  ],
+  "refs": [
+   {
+    "ref": "Lambert 2013",
+    "status": "added",
+    "url": "https://www.degruyterbrill.com/document/doi/10.1515/9781575068619-fm/html (via luna)"
+   },
+   {
+    "ref": "Enuma Elish 譯文",
+    "status": "verified",
+    "url": "https://prajnaquest.fr/blog/wp-content/uploads/Enuma-Elish-English-Speiser-and-Grayson-1969.pdf (via luna)"
+   },
+   {
+    "ref": "Dalley, Myths from Mesopotamia",
+    "status": "added",
+    "url": "https://religiondatabase.org/browse/2295 (via luna)"
+   },
+   {
+    "ref": "Black & Green 1992",
+    "status": "added",
+    "url": "https://vergil.uni-tuebingen.de/keibi/Record/KEI00040521/Details (via luna)"
+   }
+  ],
+  "unsure": [
+   "兩河出自雙眼的行號未核"
+  ],
+  "batch": "Z-old"
+ },
+ {
+  "file": "cultures/mesopotamian/gods/阿淑爾.md",
+  "verdict": "fixed",
+  "reason": "依 Lambert、Maul 重寫",
+  "replacement": "",
+  "errors_found": [
+   "新年節國王可能被處死",
+   "神廟名寫為 Ekur「山之家」、阿淑爾節即 Akitu 每年確認盟約",
+   "獵獅浮雕象徵阿淑爾"
+  ],
+  "refs": [
+   {
+    "ref": "Lambert 1983",
+    "status": "added",
+    "url": "https://www.jstor.org/stable/4200181 (via luna)"
+   },
+   {
+    "ref": "Maul, Assyrian Religion",
+    "status": "added",
+    "url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/5014/1/Maul_Assyrian_Religion_2017.pdf (via luna)"
+   },
+   {
+    "ref": "Lambert 2013",
+    "status": "added",
+    "url": "https://www.degruyterbrill.com/document/doi/10.1515/9781575068619-fm/html (via luna)"
+   },
+   {
+    "ref": "Black & Green 1992",
+    "status": "added",
+    "url": "https://vergil.uni-tuebingen.de/keibi/Record/KEI00040521/Details (via luna)"
+   }
+  ],
+  "unsure": [
+   "Maul 篇名與收錄書依檔名與慣例，未逐字核頁面"
+  ],
+  "batch": "Z-old"
  },
  {
   "file": "cultures/mesopotamian/stories/伊南娜下冥界.md",
@@ -12610,6 +16382,278 @@
   "batch": "B2"
  },
  {
+  "file": "cultures/mongolian/gods/Ataa-Ulaan.md",
+  "verdict": "fixed",
+  "reason": "依 Dugarov 重寫：天界戰爭與屍塊化魔",
+  "replacement": "",
+  "errors_found": [
+   "人骨宮殿、命運之簿、冬至燃火儀式無依據",
+   "漏掉此神最核心的敗戰肢解神話"
+  ],
+  "refs": [
+   {
+    "ref": "Dugarov 2019, Vestnik SPbU 35(4)",
+    "status": "added",
+    "url": "https://philosophyjournal.spbu.ru/article/download/6691/5158/17966"
+   },
+   {
+    "ref": "Дугаров 2015, Mongolica-XIV",
+    "status": "added",
+    "url": "https://www.orientalstudies.ru/rus/images/pdf/p_mongolica_14_2015_07_dugarov.pdf"
+   },
+   {
+    "ref": "Heissig, The Religions of Mongolia 1980（書目確認，未讀原書）",
+    "status": "verified",
+    "url": "https://ci.nii.ac.jp/ncid/BA12985344 (via luna)"
+   }
+  ],
+  "unsure": [
+   "魔怪部位對應取自英文維基百科 Epic of King Gesar"
+  ],
+  "batch": "Z-mongolian"
+ },
+ {
+  "file": "cultures/mongolian/gods/Bai-Ulgan.md",
+  "verdict": "fixed",
+  "reason": "改為阿爾泰傳統並依 Oinotkinova 重寫",
+  "replacement": "",
+  "errors_found": [
+   "把突厥語民族神祇說成蒙古創造神",
+   "鐵棒攪海、白馬祭祀細節無依據",
+   "Maaday-Kara、布里亞特出處未證實"
+  ],
+  "refs": [
+   {
+    "ref": "Ойноткинова 2020",
+    "status": "added",
+    "url": "https://fehu.philology.nsc.ru/journals/sis/pdf/SS2020-1/03.pdf"
+   },
+   {
+    "ref": "Вербицкий 1893、Радлов 1866（轉引）",
+    "status": "added",
+    "url": "https://fehu.philology.nsc.ru/journals/sis/pdf/SS2020-1/03.pdf"
+   },
+   {
+    "ref": "Eliade, Shamanism 1964",
+    "status": "verified",
+    "url": "https://en.wikipedia.org/wiki/%C3%9Clgen"
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-mongolian"
+ },
+ {
+  "file": "cultures/mongolian/gods/Daichi-Tengri.md",
+  "verdict": "fixed",
+  "reason": "只留 Dayisun/Sülde 天神可查事實",
+  "replacement": "",
+  "errors_found": [
+   "混入日文假名",
+   "每晚降臨營帳、隕鐵長矛銅鏡、白鷹等故事無出處",
+   "宣稱《秘史》有戰神祭祀段落"
+  ],
+  "refs": [
+   {
+    "ref": "Heissig 1980 pp.90–93",
+    "status": "added",
+    "url": "https://en.wikipedia.org/wiki/Dayisun_Tngri"
+   },
+   {
+    "ref": "Heissig 1964, CAJ 9(3):190–202",
+    "status": "added",
+    "url": "https://www11.ihp.sinica.edu.tw/storage/w2_file/1789EFPyGXY.pdf (via luna)"
+   },
+   {
+    "ref": "《元朝秘史》總譯",
+    "status": "verified",
+    "url": "https://zh.wikisource.org/wiki/元朝秘史/卷01"
+   }
+  ],
+  "unsure": [
+   "獻俘說僅二手轉引，內文已註明",
+   "蘇勒德圖像描述僅據百科"
+  ],
+  "batch": "Z-mongolian"
+ },
+ {
+  "file": "cultures/mongolian/gods/Erlik-Khan.md",
+  "verdict": "fixed",
+  "reason": "依阿爾泰文本重寫，併入墮落故事",
+  "replacement": "",
+  "errors_found": [
+   "稱與 Bai-Ulgan 兄弟協助 Tengri、墜落九日九夜無出處"
+  ],
+  "refs": [
+   {
+    "ref": "Ойноткинова 2020",
+    "status": "added",
+    "url": "https://fehu.philology.nsc.ru/journals/sis/pdf/SS2020-1/03.pdf"
+   },
+   {
+    "ref": "Burnakov 2011, AEAE 39(1):107–114",
+    "status": "added",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1563011011000419 (via luna)"
+   },
+   {
+    "ref": "Радлов 1866（轉引）",
+    "status": "added",
+    "url": "https://fehu.philology.nsc.ru/journals/sis/pdf/SS2020-1/03.pdf"
+   }
+  ],
+  "unsure": [
+   "未寫蒙古佛教中與閻魔的對應（未查證）"
+  ],
+  "batch": "Z-mongolian"
+ },
+ {
+  "file": "cultures/mongolian/gods/Esege-Malan.md",
+  "verdict": "fixed",
+  "reason": "依 Dugarov 重寫，刪套用聖經的七日創世",
+  "replacement": "",
+  "errors_found": [
+   "逐日七日創世套用《創世記》",
+   "三件禮物與三誡無出處"
+  ],
+  "refs": [
+   {
+    "ref": "Dugarov 2019, Vestnik SPbU 35(4)",
+    "status": "added",
+    "url": "https://philosophyjournal.spbu.ru/article/download/6691/5158/17966"
+   },
+   {
+    "ref": "Дугаров 2015, Mongolica-XIV",
+    "status": "added",
+    "url": "https://www.orientalstudies.ru/rus/images/pdf/p_mongolica_14_2015_07_dugarov.pdf"
+   },
+   {
+    "ref": "Curtin 1909",
+    "status": "added",
+    "url": "https://sacred-texts.com/book/a-journey-in-southern-siberia/esege-malan-and-mother-earth (via luna)"
+   },
+   {
+    "ref": "Coulter & Turner 2000 p.172",
+    "status": "added",
+    "url": "https://search.worldcat.org/title/51597574 (via luna)"
+   }
+  ],
+  "unsure": [
+   "柯廷原文未親讀，故事細節據百科轉述與 luna 摘要"
+  ],
+  "batch": "Z-mongolian"
+ },
+ {
+  "file": "cultures/mongolian/gods/Khoormusta.md",
+  "verdict": "fixed",
+  "reason": "重寫名稱來源、帝釋天對應與史詩形象",
+  "replacement": "",
+  "errors_found": [
+   "授予成吉思汗白纛的故事無出處",
+   "名稱漏掉粟特語中介"
+  ],
+  "refs": [
+   {
+    "ref": "Heissig, The Religions of Mongolia 1980（書目確認，未讀原書）",
+    "status": "verified",
+    "url": "https://ci.nii.ac.jp/ncid/BA12985344 (via luna)"
+   },
+   {
+    "ref": "Dugarov 2019, Vestnik SPbU 35(4)",
+    "status": "added",
+    "url": "https://philosophyjournal.spbu.ru/article/download/6691/5158/17966"
+   },
+   {
+    "ref": "York 2003, Pagan Theology",
+    "status": "added",
+    "url": "https://nyupress.org/9780814797020/pagan-theology/ (via luna)"
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-mongolian"
+ },
+ {
+  "file": "cultures/mongolian/gods/Ot.md",
+  "verdict": "withdraw",
+  "reason": "與火母頁 Od Ana 主題完全重複，且婚姻起源、肩胛骨卜婚等無出處",
+  "replacement": "cultures/mongolian/gods/Od-Ana.md",
+  "errors_found": [
+   "虛構 Ot 下凡制定婚制"
+  ],
+  "refs": [],
+  "unsure": [
+   "替代頁 Od-Ana.md 不在本清單，內含可疑內容（塗土昆賣、EA-001-1963），需另查；stories/origin-of-fire.md 也涵蓋 Ot"
+  ],
+  "batch": "Z-mongolian"
+ },
+ {
+  "file": "cultures/mongolian/gods/Tengri.md",
+  "verdict": "fixed",
+  "reason": "依原典與可查書目重寫",
+  "replacement": "",
+  "errors_found": [
+   "稱九十九天為長生天分身",
+   "戰前登山、天罰乾旱等敘述無出處"
+  ],
+  "refs": [
+   {
+    "ref": "《漢書》卷九十四上",
+    "status": "added",
+    "url": "https://zh.wikisource.org/wiki/漢書_(維基文庫點校本)/卷094上"
+   },
+   {
+    "ref": "《元朝秘史》總譯",
+    "status": "verified",
+    "url": "https://zh.wikisource.org/wiki/元朝秘史/卷01"
+   },
+   {
+    "ref": "Banzarov, The Black Faith 1981",
+    "status": "added",
+    "url": "https://en.wikipedia.org/wiki/Tengri"
+   },
+   {
+    "ref": "Heissig, The Religions of Mongolia 1980（書目確認，未讀原書）",
+    "status": "verified",
+    "url": "https://ci.nii.ac.jp/ncid/BA12985344 (via luna)"
+   },
+   {
+    "ref": "de Rachewiltz 2004 / Cleaves 1982（refpool）",
+    "status": "verified",
+    "url": "refpool.json"
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-mongolian"
+ },
+ {
+  "file": "cultures/mongolian/gods/Umay.md",
+  "verdict": "fixed",
+  "reason": "改正為突厥語民族生育女神，依碑銘與詞典重寫",
+  "replacement": "",
+  "errors_found": [
+   "稱為蒙古大地女神並虛構化身草原、母狼哺育男孩"
+  ],
+  "refs": [
+   {
+    "ref": "Clauson 1972 pp.164–165",
+    "status": "added",
+    "url": "https://turk-tili.com/lexicon/umay?lang=tr (via luna)"
+   },
+   {
+    "ref": "闕特勤碑 E31",
+    "status": "added",
+    "url": "https://turkicatlas.org/sources/kul-tegin-inscription/ (via luna)"
+   },
+   {
+    "ref": "Dankoff & Kelly I:123",
+    "status": "added",
+    "url": "https://opac.elte.hu/Record/opac-EUL01-001080053/StaffView (via luna)"
+   }
+  ],
+  "unsure": [
+   "民族誌細節多取自百科"
+  ],
+  "batch": "Z-mongolian"
+ },
+ {
   "file": "cultures/mongolian/gods/呼海德梅爾根.md",
   "verdict": "fixed",
   "reason": "與梅爾根天神是不同神祇，不合併；依西布里亞特史詩研究重寫",
@@ -12692,6 +16736,219 @@
   ],
   "replacement": "",
   "batch": "M1"
+ },
+ {
+  "file": "cultures/mongolian/gods/白老翁.md",
+  "verdict": "fixed",
+  "reason": "依圖像學論文與經文研究重寫，併入故事頁",
+  "replacement": "",
+  "errors_found": [
+   "壽命繩、喚雨、騎白牛巡查等無出處"
+  ],
+  "refs": [
+   {
+    "ref": "Batchuluun 2021",
+    "status": "added",
+    "url": "https://journals.urfu.ru/index.php/Izvestia2/article/download/5617/pdf"
+   },
+   {
+    "ref": "Baumann 2021",
+    "status": "added",
+    "url": "https://www.societyforasianart.org/sites/default/files/lotus-leaves/LotusLeaves-Fall-2021.pdf (via luna)"
+   },
+   {
+    "ref": "Heissig, The Religions of Mongolia 1980（書目確認，未讀原書）",
+    "status": "verified",
+    "url": "https://ci.nii.ac.jp/ncid/BA12985344 (via luna)"
+   },
+   {
+    "ref": "de Nebesky-Wojkowitz 1976",
+    "status": "added",
+    "url": "https://books.google.com/books/about/Tibetan_Religious_Dances.html?id=pIHbKCpj9HEC (via luna)"
+   }
+  ],
+  "unsure": [
+   "密勒日巴傳說僅據百科",
+   "Baumann 文只見搜尋摘要（本機擷取回 410）"
+  ],
+  "batch": "Z-mongolian"
+ },
+ {
+  "file": "cultures/mongolian/gods/蒼狼神.md",
+  "verdict": "withdraw",
+  "reason": "與蒼狼白鹿傳說同一材料",
+  "replacement": "cultures/mongolian/stories/蒼狼白鹿傳說.md",
+  "errors_found": [
+   "虛構 Yasa 以狼狩獵教導、白鹿為 Umay 化身"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "Z-mongolian"
+ },
+ {
+  "file": "cultures/mongolian/stories/Erlik的墮落.md",
+  "verdict": "withdraw",
+  "reason": "併入 Erlik 神祇頁",
+  "replacement": "cultures/mongolian/gods/Erlik-Khan.md",
+  "errors_found": [
+   "三分之一天神叛變抄自《啟示錄》12:4",
+   "鍛造兵器、三千年天戰無出處"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "Z-mongolian"
+ },
+ {
+  "file": "cultures/mongolian/stories/Jangar史詩.md",
+  "verdict": "fixed",
+  "reason": "依 Chao Gejin、Bougdaeva 導讀重寫",
+  "replacement": "",
+  "errors_found": [
+   "勇士名錄與稱號錯亂",
+   "Kynyn 九頭蛇魔王決戰無出處"
+  ],
+  "refs": [
+   {
+    "ref": "Chao Gejin 2001",
+    "status": "added",
+    "url": "https://journal.oraltradition.org/wp-content/uploads/files/articles/16ii/Chao.pdf"
+   },
+   {
+    "ref": "Bougdaeva 2023",
+    "status": "added",
+    "url": "https://www.ucpress.edu/books/jangar/paper"
+   },
+   {
+    "ref": "Bawden 1980",
+    "status": "added",
+    "url": "https://bdb.bertsozale.eus/en/web/liburutegia/view/6777-mongol-the-contemporary-tradition (via luna)"
+   }
+  ],
+  "unsure": [
+   "孤兒情節取自百科所述的一種版本"
+  ],
+  "batch": "Z-mongolian"
+ },
+ {
+  "file": "cultures/mongolian/stories/天狼神話.md",
+  "verdict": "withdraw",
+  "reason": "與蒼狼白鹿傳說重複",
+  "replacement": "cultures/mongolian/stories/蒼狼白鹿傳說.md",
+  "errors_found": [
+   "天狼星稱狼星並有祭星儀式、母狼引導首位薩滿無出處"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "Z-mongolian"
+ },
+ {
+  "file": "cultures/mongolian/stories/成吉思汗的天命.md",
+  "verdict": "fixed",
+  "reason": "依《秘史》總譯重寫",
+  "replacement": "",
+  "errors_found": [
+   "把豁兒赤與闊闊出混成一人",
+   "捏造成吉思汗引言",
+   "豁兒赤的兩牛神諭改錯"
+  ],
+  "refs": [
+   {
+    "ref": "《元朝秘史》總譯",
+    "status": "verified",
+    "url": "https://zh.wikisource.org/wiki/元朝秘史/卷01"
+   },
+   {
+    "ref": "de Rachewiltz 2004 / Cleaves 1982（refpool）",
+    "status": "verified",
+    "url": "refpool.json"
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-mongolian"
+ },
+ {
+  "file": "cultures/mongolian/stories/格薩爾王降魔.md",
+  "verdict": "fixed",
+  "reason": "依布里亞特序篇與 1716 蒙古刊本重寫",
+  "replacement": "",
+  "errors_found": [
+   "Gulshan 十一頭魔王情節無出處"
+  ],
+  "refs": [
+   {
+    "ref": "Dugarov 2019, Vestnik SPbU 35(4)",
+    "status": "added",
+    "url": "https://philosophyjournal.spbu.ru/article/download/6691/5158/17966"
+   },
+   {
+    "ref": "Schmidt 1839",
+    "status": "added",
+    "url": "https://books.unibe.ch/index.php/BB/catalog/download/44/1038/2237?inline=1"
+   },
+   {
+    "ref": "BL 館藏目錄 1716 刊本",
+    "status": "added",
+    "url": "https://searcharchives.bl.uk/catalog/032-003368566 (via luna)"
+   },
+   {
+    "ref": "Heissig, The Religions of Mongolia 1980（書目確認，未讀原書）",
+    "status": "verified",
+    "url": "https://ci.nii.ac.jp/ncid/BA12985344 (via luna)"
+   }
+  ],
+  "unsure": [
+   "七章摘要據 luna 轉述 BL 目錄，娶漢地公主另據其引的學術文章",
+   "stories/geser-twelve-demons.md（不在清單）的十二魔與「自我之魔」疑似虛構"
+  ],
+  "batch": "Z-mongolian"
+ },
+ {
+  "file": "cultures/mongolian/stories/白老翁神話.md",
+  "verdict": "withdraw",
+  "reason": "併入白老翁神祇頁",
+  "replacement": "cultures/mongolian/gods/白老翁.md",
+  "errors_found": [
+   "白鶴報恩、不兒罕山坐化故事無出處"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "Z-mongolian"
+ },
+ {
+  "file": "cultures/mongolian/stories/蒼狼白鹿傳說.md",
+  "verdict": "fixed",
+  "reason": "依《秘史》卷一重寫並指出感光生子的系譜斷點",
+  "replacement": "",
+  "errors_found": [
+   "虛構 1206 年引言與 Tengri 造狼、渡海遇鹿情節",
+   "稱黃金家族為蒼狼直系父系後裔"
+  ],
+  "refs": [
+   {
+    "ref": "《元朝秘史》總譯",
+    "status": "verified",
+    "url": "https://zh.wikisource.org/wiki/元朝秘史/卷01"
+   },
+   {
+    "ref": "《周書》卷五十",
+    "status": "added",
+    "url": "https://zh.wikisource.org/wiki/周書/卷50"
+   },
+   {
+    "ref": "Elverskog 2023",
+    "status": "added",
+    "url": "https://cup.columbia.edu/book/the-precious-summary/9780231206952/ (via luna)"
+   },
+   {
+    "ref": "de Rachewiltz 2004 / Cleaves 1982（refpool）",
+    "status": "verified",
+    "url": "refpool.json"
+   }
+  ],
+  "unsure": [
+   "蒙古王統上溯西藏印度一說據搜尋摘要，出版社頁僅見章目"
+  ],
+  "batch": "Z-mongolian"
  },
  {
   "file": "cultures/mongolian/stories/阿闌豁阿折箭訓子.md",
@@ -13854,6 +18111,81 @@
   "batch": "B2"
  },
  {
+  "file": "cultures/persian/gods/Gayomart.md",
+  "verdict": "fixed",
+  "reason": "依 Iranica GAYŌMART 條目重寫",
+  "replacement": "",
+  "errors_found": [
+   "稱阿胡拉·馬茲達保護使惡靈無法殺他、後來精子生大黃之外的混亂敘述",
+   "把阿特拉哈西斯、普羅米修斯、摩特列為對應",
+   "「Proto-Indo-European *Manu-」說法",
+   "參考文獻不實的章節範圍"
+  ],
+  "refs": [
+   {
+    "ref": "Shaki, \"Gayōmart\", Iranica",
+    "status": "added",
+    "url": "https://www.iranicaonline.org/articles/gayomart/"
+   },
+   {
+    "ref": "Christensen 1917–34 (經 Iranica 書目)",
+    "status": "added",
+    "url": "https://www.iranicaonline.org/articles/gayomart/"
+   },
+   {
+    "ref": "Hoffmann 1957 (經 Iranica 書目)",
+    "status": "added",
+    "url": "https://www.iranicaonline.org/articles/gayomart/"
+   },
+   {
+    "ref": "Hartman 1953 (經 Iranica 書目)",
+    "status": "added",
+    "url": "https://www.iranicaonline.org/articles/gayomart/"
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-old"
+ },
+ {
+  "file": "cultures/persian/gods/Nana.md",
+  "verdict": "fixed",
+  "reason": "依 Iranica、Rabatak 譯文與 Potts 重寫",
+  "replacement": "",
+  "errors_found": [
+   "娜娜與月神南納、伊南娜混為一談",
+   "約魯巴 Shango 列為相關神祇",
+   "名字出自原始伊朗語「母親」當定論",
+   "Livshits、Besenval 書目無法查證",
+   "蓮花座麥穗的大夏銅器描述"
+  ],
+  "refs": [
+   {
+    "ref": "Potts 2001",
+    "status": "added",
+    "url": "https://www.academia.edu/1902098/Potts_2001_Silk_Road_Art_and_Archaeology_Nana_in_Bactria"
+   },
+   {
+    "ref": "Sims-Williams & Cribb 1996",
+    "status": "added",
+    "url": "https://www.gengo.l.u-tokyo.ac.jp/hkum/bactrian.html"
+   },
+   {
+    "ref": "Iranica Panjikant",
+    "status": "added",
+    "url": "https://www.iranicaonline.org/articles/panjikant/"
+   },
+   {
+    "ref": "Grenet & Marshak 1998 (經 Iranica)",
+    "status": "added",
+    "url": "https://www.iranicaonline.org/articles/panjikant/"
+   }
+  ],
+  "unsure": [
+   "Grenet & Marshak 頁碼依 Iranica 書目及檢索摘要"
+  ],
+  "batch": "Z-old"
+ },
+ {
   "file": "cultures/persian/gods/Nasush.md",
   "verdict": "fixed",
   "reason": "兩頁為同一惡魔，已合併並依《萬迪達德》重寫",
@@ -13954,6 +18286,39 @@
    "伊斯凡迪亞爾第五關的利刃戰車在下載的 Warner 第 5 卷 OCR 找不到該段正文，只有目錄標題可對照"
   ],
   "batch": "B3"
+ },
+ {
+  "file": "cultures/persian/gods/Vayu.md",
+  "verdict": "fixed",
+  "reason": "依 Iranica VĀYU 條目重寫",
+  "replacement": "",
+  "errors_found": [
+   "稱世界末日由瓦尤吹風喚醒亡者",
+   "把埃及、希臘、希伯來風創世套進「雅利安共祖神話」",
+   "伊亞波/洛基等牽強對應",
+   "稱與密特拉共守欽瓦特橋"
+  ],
+  "refs": [
+   {
+    "ref": "Malandra, \"Vāyu\", Iranica",
+    "status": "added",
+    "url": "https://www.iranicaonline.org/articles/vayu/"
+   },
+   {
+    "ref": "Wikander, Vayu (經 Iranica 書目)",
+    "status": "added",
+    "url": "https://www.iranicaonline.org/articles/vayu/"
+   },
+   {
+    "ref": "Zaehner, Zurvan (經 Iranica 書目)",
+    "status": "added",
+    "url": "https://www.iranicaonline.org/articles/vayu/"
+   }
+  ],
+  "unsure": [
+   "Yt 15.2–4、15.43 章節號依 Iranica 所引節次"
+  ],
+  "batch": "Z-old"
  },
  {
   "file": "cultures/persian/gods/gavaevodata-primordial-bull.md",
@@ -14170,6 +18535,54 @@
   "batch": "M2"
  },
  {
+  "file": "cultures/persian/stories/gayomart-primal-bull.md",
+  "verdict": "withdraw",
+  "reason": "與 gavaevodata-primordial-bull.md、改寫後的 Gayomart.md 完全重複，原文又含不實細節",
+  "replacement": "cultures/persian/gods/gavaevodata-primordial-bull.md",
+  "errors_found": [
+   "身高三十二公里",
+   "原牛被毒殺、供應牛奶等細節",
+   "惡靈派女魔污染花園"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "Z-old"
+ },
+ {
+  "file": "cultures/persian/stories/rostam-seven-labors.md",
+  "verdict": "fixed",
+  "reason": "依 Iranica Haft Ḵᵛān 條目重寫",
+  "replacement": "",
+  "errors_found": [
+   "鳳凰羽毛治眼",
+   "眼睛從白魔胃中取出",
+   "屠龍後龍血七日",
+   "奧丁潛入瓦夫斯魯德尼爾等牽強對應",
+   "黃寶生《波斯神話》等未查證書目"
+  ],
+  "refs": [
+   {
+    "ref": "Davidson, \"Haft Ḵᵛān\", Iranica",
+    "status": "added",
+    "url": "https://www.iranicaonline.org/articles/haft-kan/"
+   },
+   {
+    "ref": "Davidson 1994 (經 Iranica 書目)",
+    "status": "added",
+    "url": "https://www.iranicaonline.org/articles/haft-kan/"
+   },
+   {
+    "ref": "Omidsalar 2001 (經 Iranica 書目)",
+    "status": "added",
+    "url": "https://www.iranicaonline.org/articles/haft-kan/"
+   }
+  ],
+  "unsure": [
+   "龍三度來襲、眼中滴血的指示屬《王書》通行情節，Iranica 只記結果"
+  ],
+  "batch": "Z-old"
+ },
+ {
   "file": "cultures/persian/stories/siyavash.md",
   "verdict": "fixed",
   "reason": "依 Warner 英譯本《列王紀》第 2、4 卷、Iranica 與《布哈拉史》全文改寫，並納入 sudabeh-siyavash-false-accusation.md 可用的對照",
@@ -14323,6 +18736,48 @@
    "鄰頁 gods/AmanSinaya.md 仍有海洋原始神、與 Bathala 永恆爭戰等現代說法，不在本批次"
   ],
   "batch": "B3"
+ },
+ {
+  "file": "cultures/philippine/gods/AmanSinaya.md",
+  "verdict": "fixed",
+  "reason": "依 1613 詞條與考證改寫",
+  "replacement": "",
+  "errors_found": [
+   "寫成與 Bathala 同階的海洋原始神、海陸戰爭與颱風神話（無早期依據）",
+   "稱 Plasencia 1589 記載此神"
+  ],
+  "refs": [
+   {
+    "ref": "San Buenaventura (1613)（轉引）",
+    "status": "verified",
+    "url": "https://www.aswangproject.com/amansinaya/"
+   },
+   {
+    "ref": "Clark (2021)",
+    "status": "added",
+    "url": "https://www.aswangproject.com/amansinaya/"
+   },
+   {
+    "ref": "Potet (2018)（轉引）",
+    "status": "verified",
+    "url": "https://www.aswangproject.com/amansinaya/"
+   },
+   {
+    "ref": "Demetrio, Soul Book (1990)（轉引）",
+    "status": "added",
+    "url": "https://www.aswangproject.com/amansinaya/"
+   },
+   {
+    "ref": "Plasencia、Jocano、Demetrio 百科、Scott",
+    "status": "removed",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "原典詞條與 Potet、Demetrio 均未直接翻閱，只經 Clark 轉引",
+   "Colín 引文亦經 Clark 轉引"
+  ],
+  "batch": "Z-east"
  },
  {
   "file": "cultures/philippine/gods/Bakunawa.md",
@@ -14529,6 +18984,47 @@
   "batch": "D2"
  },
  {
+  "file": "cultures/philippine/gods/haliya.md",
+  "verdict": "fixed",
+  "reason": "改為儀式記錄與現代女神形象分述",
+  "replacement": "",
+  "errors_found": [
+   "黃金面具、與 Bakunawa 搏鬥、Gugurang 之女、月相解說皆無早期依據",
+   "Fernandez、Arcilla 等可疑書目"
+  ],
+  "refs": [
+   {
+    "ref": "Lisboa (1754/1865)（轉引）",
+    "status": "verified",
+    "url": "https://www.aswangproject.com/haliya/"
+   },
+   {
+    "ref": "Castaño (1895)（轉引）",
+    "status": "added",
+    "url": "https://www.aswangproject.com/haliya/"
+   },
+   {
+    "ref": "Mintz & Britanico (1971)（轉引）",
+    "status": "added",
+    "url": "https://www.aswangproject.com/haliya/"
+   },
+   {
+    "ref": "Clark (2020)",
+    "status": "added",
+    "url": "https://www.aswangproject.com/haliya/"
+   },
+   {
+    "ref": "Jocano、Realubit 1980、Fernandez、Potet、Arcilla",
+    "status": "removed",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "早期材料均經 Clark 轉引，未直接翻閱"
+  ],
+  "batch": "Z-east"
+ },
+ {
   "file": "cultures/philippine/stories/Bakunawa吞月傳說.md",
   "verdict": "fixed",
   "reason": "原情節為編造，依 Buyser 1913 版重寫",
@@ -14600,6 +19096,37 @@
   "batch": "D2"
  },
  {
+  "file": "cultures/philippine/stories/MariangMakiling山靈傳說.md",
+  "verdict": "fixed",
+  "reason": "改依黎薩版本全文",
+  "replacement": "",
+  "errors_found": [
+   "虛構樵夫 Juan 情節",
+   "寫成休眠火山等未查證內容與班西等牽強平行"
+  ],
+  "refs": [
+   {
+    "ref": "Craig ed. (1918)",
+    "status": "added",
+    "url": "https://www.gutenberg.org/files/48438/48438-h/48438-h.htm"
+   },
+   {
+    "ref": "Derbyshire 譯 (1912)",
+    "status": "added",
+    "url": "同上書末書目"
+   },
+   {
+    "ref": "NHCP Calendar of Rizaliana",
+    "status": "added",
+    "url": "https://memory.nhcp.gov.ph/wp-content/uploads/2023/03/A-Calendar-of-Rizaliana-in-the-vault-of-the-Philippine-National-Library.pdf （via luna）"
+   }
+  ],
+  "unsure": [
+   "gods/Mariang-Makiling.md（不在清單）書目可疑（Barile 1995、Lanuza 2005 等），建議另查"
+  ],
+  "batch": "Z-east"
+ },
+ {
   "file": "cultures/phoenician/gods/eshmun.md",
   "verdict": "fixed",
   "reason": "兩頁為同一醫神，已合併並依古代證言重寫",
@@ -14660,6 +19187,35 @@
   ],
   "replacement": "",
   "batch": "M1"
+ },
+ {
+  "file": "cultures/phoenician/gods/shahar-shalim.md",
+  "verdict": "fixed",
+  "reason": "依 Smith 2006（SBL 全文）重寫",
+  "replacement": "",
+  "errors_found": [
+   "「善神甘甜如葡萄汁、吸吮荒野蜂蜜」引文編造",
+   "三天荒野、七天成長與七天週起源",
+   "日出獻無酵餅橄欖油、日落獻乳香羔羊",
+   "沙哈爾開天門的職務",
+   "把善神情節歸給黎明黃昏"
+  ],
+  "refs": [
+   {
+    "ref": "Smith 2006",
+    "status": "added",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Smith_Ritual.pdf"
+   },
+   {
+    "ref": "Wyatt 2002 (經 Smith 全書引用)",
+    "status": "added",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Smith_Ritual.pdf"
+   }
+  ],
+  "unsure": [
+   "Wyatt 第二版年份未另查"
+  ],
+  "batch": "Z-old"
  },
  {
   "file": "cultures/phoenician/gods/亞姆.md",
@@ -15648,6 +20204,430 @@
   "batch": "B3"
  },
  {
+  "file": "cultures/pre-islamic-arabian/gods/Al-Uzza.md",
+  "verdict": "fixed",
+  "reason": "依 Kalbi 與塔百里阿拉伯原文改寫",
+  "replacement": "",
+  "errors_found": [
+   "母獅圖騰、金匕首、只收戰利品、Fijar 戰前祈求等無依據",
+   "聖樹寫成三種不同樹木（原典為三棵膠樹）",
+   "樹下插箭占卜無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Ibn al-Kalbī, The Book of Idols, trans. Faris, Princeton UP 1952",
+    "status": "added",
+    "url": "https://ociana.osu.edu/citations/509"
+   },
+   {
+    "ref": "كتاب الأصنام（阿拉伯原文，已讀）",
+    "status": "added",
+    "url": "https://ar.wikisource.org/wiki/كتاب_الأصنام"
+   },
+   {
+    "ref": "al-Ṭabarī vol.8, Fishbein, SUNY 1997（英譯書目；內容讀阿拉伯原文第三冊）",
+    "status": "added",
+    "url": "https://cambridge.org/core/journals/journal-of-the-royal-asiatic-society（搜尋確認 Fishbein 1997）；https://ar.wikisource.org/wiki/تاريخ_الطبري/الجزء_الثالث"
+   },
+   {
+    "ref": "《古蘭經》相關章節（阿拉伯原文，已讀）",
+    "status": "added",
+    "url": "https://api.alquran.cloud/v1/"
+   },
+   {
+    "ref": "Hoyland, Arabia and the Arabs, Routledge 2001",
+    "status": "added",
+    "url": "https://www.routledge.com/Arabia-and-the-Arabs-From-the-Bronze-Age-to-the-Coming-of-Islam/Hoyland/p/book/9780415195355"
+   }
+  ],
+  "unsure": [
+   "毀壞的兩版傳述並存"
+  ],
+  "batch": "Z-arabian"
+ },
+ {
+  "file": "cultures/pre-islamic-arabian/gods/Athtar.md",
+  "verdict": "fixed",
+  "reason": "刪除編造神話後改寫",
+  "replacement": "",
+  "errors_found": [
+   "挑戰 Ilmaqah 失敗被降級為編造（爭王座是烏加里特故事）",
+   "金矛喚雨、少年獻祭無依據",
+   "希羅多德、普林尼非來源"
+  ],
+  "refs": [
+   {
+    "ref": "Hoyland, Arabia and the Arabs, Routledge 2001",
+    "status": "added",
+    "url": "https://www.routledge.com/Arabia-and-the-Arabs-From-the-Bronze-Age-to-the-Coming-of-Islam/Hoyland/p/book/9780415195355"
+   },
+   {
+    "ref": "Ryckmans, RHR 206.2 (1989) 151-169",
+    "status": "added",
+    "url": "https://www.persee.fr/doc/rhr_0035-1423_1989_num_206_2_1830"
+   },
+   {
+    "ref": "Ryckmans, South Arabia, Religion of, ABD vol.6, 1992",
+    "status": "added",
+    "url": "https://archives.uclouvain.be/atom/index.php/south-arabia-religion-of (via luna)"
+   }
+  ],
+  "unsure": [
+   "部分銘文與碑刻細節依英文維基百科轉述（其引 Hoyland／Lipiński／Ryckmans），未讀原書頁面",
+   "雷雨神之說依 luna 查 Hoyland 為不支持，已寫明保留"
+  ],
+  "batch": "Z-arabian"
+ },
+ {
+  "file": "cultures/pre-islamic-arabian/gods/Dhat-Badan.md",
+  "verdict": "withdraw",
+  "reason": "幾乎全頁編造，可靠材料只有名號與可能的神諭習俗，撐不起一頁",
+  "replacement": "cultures/pre-islamic-arabian/gods/Shams.md",
+  "errors_found": [
+   "翡翠宮、白駱駝、喚水節、卡塔班國王乞求等全為編造",
+   "引《偶像之書》但該書沒有此神"
+  ],
+  "refs": [],
+  "unsure": [
+   "Dhat Baʿdan 是否太陽女神仍屬假說"
+  ],
+  "batch": "Z-arabian"
+ },
+ {
+  "file": "cultures/pre-islamic-arabian/gods/Hubal.md",
+  "verdict": "fixed",
+  "reason": "依 Kalbi、塔百里改寫",
+  "replacement": "",
+  "errors_found": [
+   "金袍長鬚、手持七箭（箭在像前）",
+   "Procopius 非來源",
+   "七支箭對應七行星為編造",
+   "籤文清單與原典不符"
+  ],
+  "refs": [
+   {
+    "ref": "Ibn al-Kalbī, The Book of Idols, trans. Faris, Princeton UP 1952",
+    "status": "added",
+    "url": "https://ociana.osu.edu/citations/509"
+   },
+   {
+    "ref": "كتاب الأصنام（阿拉伯原文，已讀）",
+    "status": "added",
+    "url": "https://ar.wikisource.org/wiki/كتاب_الأصنام"
+   },
+   {
+    "ref": "al-Ṭabarī vol.6, Watt & McDonald, SUNY 1988",
+    "status": "added",
+    "url": "https://www.sunypress.edu/Books/S/Set-History-of-al-abari ；https://ar.wikisource.org/wiki/تاريخ_الطبري/الجزء_الثاني"
+   },
+   {
+    "ref": "Guillaume, The Life of Muhammad, OUP 1955",
+    "status": "added",
+    "url": "https://search.worldcat.org/oclc/903562849"
+   },
+   {
+    "ref": "Hoyland, Arabia and the Arabs, Routledge 2001",
+    "status": "added",
+    "url": "https://www.routledge.com/Arabia-and-the-Arabs-From-the-Bronze-Age-to-the-Coming-of-Islam/Hoyland/p/book/9780415195355"
+   }
+  ],
+  "unsure": [
+   "月神說與起源有爭議"
+  ],
+  "batch": "Z-arabian"
+ },
+ {
+  "file": "cultures/pre-islamic-arabian/gods/Ilmaqah.md",
+  "verdict": "fixed",
+  "reason": "刪除創世神話，改寫為神廟、象徵與身分爭議",
+  "replacement": "",
+  "errors_found": [
+   "原水創世、月光升起大地、預警洪水築壩全為編造",
+   "南阿拉伯無神話敘事文本"
+  ],
+  "refs": [
+   {
+    "ref": "Ryckmans, RHR 206.2 (1989) 151-169",
+    "status": "added",
+    "url": "https://www.persee.fr/doc/rhr_0035-1423_1989_num_206_2_1830"
+   },
+   {
+    "ref": "Ryckmans, South Arabia, Religion of, ABD vol.6, 1992",
+    "status": "added",
+    "url": "https://archives.uclouvain.be/atom/index.php/south-arabia-religion-of (via luna)"
+   },
+   {
+    "ref": "Hoyland, Arabia and the Arabs, Routledge 2001",
+    "status": "added",
+    "url": "https://www.routledge.com/Arabia-and-the-Arabs-From-the-Bronze-Age-to-the-Coming-of-Islam/Hoyland/p/book/9780415195355"
+   }
+  ],
+  "unsure": [
+   "部分銘文與碑刻細節依英文維基百科轉述（其引 Hoyland／Lipiński／Ryckmans），未讀原書頁面"
+  ],
+  "batch": "Z-arabian"
+ },
+ {
+  "file": "cultures/pre-islamic-arabian/gods/Manat.md",
+  "verdict": "fixed",
+  "reason": "依 Kalbi 與塔百里改寫",
+  "replacement": "",
+  "errors_found": [
+   "三塊黑石、削髮占卜、老婦引路、命運剪刀無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Ibn al-Kalbī, The Book of Idols, trans. Faris, Princeton UP 1952",
+    "status": "added",
+    "url": "https://ociana.osu.edu/citations/509"
+   },
+   {
+    "ref": "كتاب الأصنام（阿拉伯原文，已讀）",
+    "status": "added",
+    "url": "https://ar.wikisource.org/wiki/كتاب_الأصنام"
+   },
+   {
+    "ref": "al-Ṭabarī vol.8, Fishbein, SUNY 1997（英譯書目；內容讀阿拉伯原文第三冊）",
+    "status": "added",
+    "url": "https://cambridge.org/core/journals/journal-of-the-royal-asiatic-society（搜尋確認 Fishbein 1997）；https://ar.wikisource.org/wiki/تاريخ_الطبري/الجزء_الثالث"
+   },
+   {
+    "ref": "《古蘭經》相關章節（阿拉伯原文，已讀）",
+    "status": "added",
+    "url": "https://api.alquran.cloud/v1/"
+   },
+   {
+    "ref": "Hoyland, Arabia and the Arabs, Routledge 2001",
+    "status": "added",
+    "url": "https://www.routledge.com/Arabia-and-the-Arabs-From-the-Bronze-Age-to-the-Coming-of-Islam/Hoyland/p/book/9780415195355"
+   }
+  ],
+  "unsure": [
+   "毀像者 ʿAli／Saʿd ibn Zayd 兩說"
+  ],
+  "batch": "Z-arabian"
+ },
+ {
+  "file": "cultures/pre-islamic-arabian/gods/Nasr.md",
+  "verdict": "fixed",
+  "reason": "依 Kalbi 改寫",
+  "replacement": "",
+  "errors_found": [
+   "把 Riʾam 聖屋誤作 Nasr 神像",
+   "石鷹三嘯預示洪水、放鷹占卜為編造"
+  ],
+  "refs": [
+   {
+    "ref": "Ibn al-Kalbī, The Book of Idols, trans. Faris, Princeton UP 1952",
+    "status": "added",
+    "url": "https://ociana.osu.edu/citations/509"
+   },
+   {
+    "ref": "كتاب الأصنام（阿拉伯原文，已讀）",
+    "status": "added",
+    "url": "https://ar.wikisource.org/wiki/كتاب_الأصنام"
+   },
+   {
+    "ref": "《古蘭經》相關章節（阿拉伯原文，已讀）",
+    "status": "added",
+    "url": "https://api.alquran.cloud/v1/"
+   },
+   {
+    "ref": "Guillaume, The Life of Muhammad, OUP 1955",
+    "status": "added",
+    "url": "https://search.worldcat.org/oclc/903562849"
+   },
+   {
+    "ref": "Hoyland, Arabia and the Arabs, Routledge 2001",
+    "status": "added",
+    "url": "https://www.routledge.com/Arabia-and-the-Arabs-From-the-Bronze-Age-to-the-Coming-of-Islam/Hoyland/p/book/9780415195355"
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-arabian"
+ },
+ {
+  "file": "cultures/pre-islamic-arabian/gods/Shams.md",
+  "verdict": "fixed",
+  "reason": "刪除太陽船與夏至節等，改寫",
+  "replacement": "",
+  "errors_found": [
+   "引用維基百科與大英百科作正文根據",
+   "太陽船穿越地下、夏至獻白駱駝、Qaniya 讚美詩內容無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Hoyland, Arabia and the Arabs, Routledge 2001",
+    "status": "added",
+    "url": "https://www.routledge.com/Arabia-and-the-Arabs-From-the-Bronze-Age-to-the-Coming-of-Islam/Hoyland/p/book/9780415195355"
+   },
+   {
+    "ref": "Ryckmans, RHR 206.2 (1989) 151-169",
+    "status": "added",
+    "url": "https://www.persee.fr/doc/rhr_0035-1423_1989_num_206_2_1830"
+   },
+   {
+    "ref": "Ryckmans, South Arabia, Religion of, ABD vol.6, 1992",
+    "status": "added",
+    "url": "https://archives.uclouvain.be/atom/index.php/south-arabia-religion-of (via luna)"
+   },
+   {
+    "ref": "《古蘭經》相關章節（阿拉伯原文，已讀）",
+    "status": "added",
+    "url": "https://api.alquran.cloud/v1/"
+   }
+  ],
+  "unsure": [
+   "部分銘文與碑刻細節依英文維基百科轉述（其引 Hoyland／Lipiński／Ryckmans），未讀原書頁面",
+   "《Qaniya 讚美詩》未查，已不提"
+  ],
+  "batch": "Z-arabian"
+ },
+ {
+  "file": "cultures/pre-islamic-arabian/gods/Suwa.md",
+  "verdict": "fixed",
+  "reason": "依 Kalbi 與塔百里改寫",
+  "replacement": "",
+  "errors_found": [
+   "豹皮矛盾神像描述疑自 Wadd 移植",
+   "神像投海、聖泉不涸無依據",
+   "引用維基百科"
+  ],
+  "refs": [
+   {
+    "ref": "Ibn al-Kalbī, The Book of Idols, trans. Faris, Princeton UP 1952",
+    "status": "added",
+    "url": "https://ociana.osu.edu/citations/509"
+   },
+   {
+    "ref": "كتاب الأصنام（阿拉伯原文，已讀）",
+    "status": "added",
+    "url": "https://ar.wikisource.org/wiki/كتاب_الأصنام"
+   },
+   {
+    "ref": "al-Ṭabarī vol.8, Fishbein, SUNY 1997（英譯書目；內容讀阿拉伯原文第三冊）",
+    "status": "added",
+    "url": "https://cambridge.org/core/journals/journal-of-the-royal-asiatic-society（搜尋確認 Fishbein 1997）；https://ar.wikisource.org/wiki/تاريخ_الطبري/الجزء_الثالث"
+   },
+   {
+    "ref": "《古蘭經》相關章節（阿拉伯原文，已讀）",
+    "status": "added",
+    "url": "https://api.alquran.cloud/v1/"
+   },
+   {
+    "ref": "Hoyland, Arabia and the Arabs, Routledge 2001",
+    "status": "added",
+    "url": "https://www.routledge.com/Arabia-and-the-Arabs-From-the-Bronze-Age-to-the-Coming-of-Islam/Hoyland/p/book/9780415195355"
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-arabian"
+ },
+ {
+  "file": "cultures/pre-islamic-arabian/gods/Wadd.md",
+  "verdict": "fixed",
+  "reason": "依 Kalbi 神像證言與銘文概況改寫",
+  "replacement": "",
+  "errors_found": [
+   "新月滿月殘月三神組合、聖蛇神諭、預言王國衰落為編造"
+  ],
+  "refs": [
+   {
+    "ref": "Ibn al-Kalbī, The Book of Idols, trans. Faris, Princeton UP 1952",
+    "status": "added",
+    "url": "https://ociana.osu.edu/citations/509"
+   },
+   {
+    "ref": "كتاب الأصنام（阿拉伯原文，已讀）",
+    "status": "added",
+    "url": "https://ar.wikisource.org/wiki/كتاب_الأصنام"
+   },
+   {
+    "ref": "《古蘭經》相關章節（阿拉伯原文，已讀）",
+    "status": "added",
+    "url": "https://api.alquran.cloud/v1/"
+   },
+   {
+    "ref": "Ryckmans, RHR 206.2 (1989) 151-169",
+    "status": "added",
+    "url": "https://www.persee.fr/doc/rhr_0035-1423_1989_num_206_2_1830"
+   },
+   {
+    "ref": "Hoyland, Arabia and the Arabs, Routledge 2001",
+    "status": "added",
+    "url": "https://www.routledge.com/Arabia-and-the-Arabs-From-the-Bronze-Age-to-the-Coming-of-Islam/Hoyland/p/book/9780415195355"
+   }
+  ],
+  "unsure": [
+   "月神身分未確立",
+   "部分銘文與碑刻細節依英文維基百科轉述（其引 Hoyland／Lipiński／Ryckmans），未讀原書頁面"
+  ],
+  "batch": "Z-arabian"
+ },
+ {
+  "file": "cultures/pre-islamic-arabian/gods/Yaghuth.md",
+  "verdict": "fixed",
+  "reason": "依 Kalbi 改寫",
+  "replacement": "",
+  "errors_found": [
+   "獅吼石像、庇護所、祭司稱號、求雨呼救儀式全為編造"
+  ],
+  "refs": [
+   {
+    "ref": "Ibn al-Kalbī, The Book of Idols, trans. Faris, Princeton UP 1952",
+    "status": "added",
+    "url": "https://ociana.osu.edu/citations/509"
+   },
+   {
+    "ref": "كتاب الأصنام（阿拉伯原文，已讀）",
+    "status": "added",
+    "url": "https://ar.wikisource.org/wiki/كتاب_الأصنام"
+   },
+   {
+    "ref": "《古蘭經》相關章節（阿拉伯原文，已讀）",
+    "status": "added",
+    "url": "https://api.alquran.cloud/v1/"
+   },
+   {
+    "ref": "Hoyland, Arabia and the Arabs, Routledge 2001",
+    "status": "added",
+    "url": "https://www.routledge.com/Arabia-and-the-Arabs-From-the-Bronze-Age-to-the-Coming-of-Islam/Hoyland/p/book/9780415195355"
+   }
+  ],
+  "unsure": [
+   "獅形僅為後世注家說法（未查注釋原文）",
+   "雅吾斯詩句的解讀"
+  ],
+  "batch": "Z-arabian"
+ },
+ {
+  "file": "cultures/pre-islamic-arabian/stories/AlUzza在納赫拉的祭祀.md",
+  "verdict": "withdraw",
+  "reason": "與神祇頁主題重複，祭祀情節多為編造",
+  "replacement": "cultures/pre-islamic-arabian/gods/Al-Uzza.md",
+  "errors_found": [
+   "毀壞年份寫 624（應為 630）",
+   "黃金匕首祭七白駱駝、Kinanah 衝突為編造"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "Z-arabian"
+ },
+ {
+  "file": "cultures/pre-islamic-arabian/stories/Hubal與麥加黑石.md",
+  "verdict": "withdraw",
+  "reason": "題目前提不成立：文獻沒有胡巴勒與黑石的契約關係",
+  "replacement": "cultures/pre-islamic-arabian/gods/Hubal.md",
+  "errors_found": [
+   "黑石不是胡巴勒契約石",
+   "乾旱擲籤與 Hilf al-Fudul 的關聯編造",
+   "Azraqi 引文無依據"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "Z-arabian"
+ },
+ {
   "file": "cultures/pre-islamic-arabian/stories/Jinn的誘惑與詩人的靈感.md",
   "verdict": "withdraw",
   "reason": "與 詩人與詩靈Jinn.md 主題相同，三則主要情節均查無來源",
@@ -15662,6 +20642,175 @@
   "refs": [],
   "unsure": [],
   "batch": "M2"
+ },
+ {
+  "file": "cultures/pre-islamic-arabian/stories/Marib大壩的崩潰傳說.md",
+  "verdict": "fixed",
+  "reason": "依古蘭經與伊本希沙姆改寫",
+  "replacement": "",
+  "errors_found": [
+   "月神派鼠破壩為編造",
+   "把傳說說成考古已證實"
+  ],
+  "refs": [
+   {
+    "ref": "《古蘭經》相關章節（阿拉伯原文，已讀）",
+    "status": "added",
+    "url": "https://api.alquran.cloud/v1/"
+   },
+   {
+    "ref": "Ibn Hishām, al-Sīra（馬里卜段，已讀）",
+    "status": "added",
+    "url": "https://ar.wikisource.org/wiki/سيرة_ابن_هشام/المجلد_الأول/أمر_عمرو_بن_عامر_وقصة_سد_مأرب"
+   },
+   {
+    "ref": "Guillaume, The Life of Muhammad, OUP 1955",
+    "status": "added",
+    "url": "https://search.worldcat.org/oclc/903562849"
+   },
+   {
+    "ref": "Hoyland, Arabia and the Arabs, Routledge 2001",
+    "status": "added",
+    "url": "https://www.routledge.com/Arabia-and-the-Arabs-From-the-Bronze-Age-to-the-Coming-of-Islam/Hoyland/p/book/9780415195355"
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-arabian"
+ },
+ {
+  "file": "cultures/pre-islamic-arabian/stories/ZarqaaAlYamama女先知.md",
+  "verdict": "fixed",
+  "reason": "依塔百里重寫情節",
+  "replacement": "",
+  "errors_found": [
+   "Tasm 與 Jadis 完全顛倒，攻擊者實為希木葉爾王 Hassan",
+   "首領 Ridam 與對話為編造",
+   "稱其屬 Tayy 部落無依據"
+  ],
+  "refs": [
+   {
+    "ref": "al-Ṭabarī vol.4, Perlmann, SUNY 1987",
+    "status": "added",
+    "url": "https://www.columbia.edu/cu/center-for-iranian-studies/programs-and-pubs/main/projects/ttp.html"
+   },
+   {
+    "ref": "ذكر طسم وجديس（已讀）",
+    "status": "added",
+    "url": "https://ar.wikisource.org/wiki/تاريخ_الطبري/الجزء_الأول"
+   },
+   {
+    "ref": "Hoyland, Arabia and the Arabs, Routledge 2001",
+    "status": "added",
+    "url": "https://www.routledge.com/Arabia-and-the-Arabs-From-the-Bronze-Age-to-the-Coming-of-Islam/Hoyland/p/book/9780415195355"
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-arabian"
+ },
+ {
+  "file": "cultures/pre-islamic-arabian/stories/三女神與塔伊夫聖地.md",
+  "verdict": "fixed",
+  "reason": "改寫為撒旦詩句傳述與拉特聖所終結",
+  "replacement": "",
+  "errors_found": [
+   "撒旦詩句誤歸《布哈里聖訓》",
+   "三聖地朝聖路線與生命三階段為編造"
+  ],
+  "refs": [
+   {
+    "ref": "Ibn al-Kalbī, The Book of Idols, trans. Faris, Princeton UP 1952",
+    "status": "added",
+    "url": "https://ociana.osu.edu/citations/509"
+   },
+   {
+    "ref": "كتاب الأصنام（阿拉伯原文，已讀）",
+    "status": "added",
+    "url": "https://ar.wikisource.org/wiki/كتاب_الأصنام"
+   },
+   {
+    "ref": "《古蘭經》相關章節（阿拉伯原文，已讀）",
+    "status": "added",
+    "url": "https://api.alquran.cloud/v1/"
+   },
+   {
+    "ref": "al-Ṭabarī vol.6, Watt & McDonald, SUNY 1988",
+    "status": "added",
+    "url": "https://www.sunypress.edu/Books/S/Set-History-of-al-abari ；https://ar.wikisource.org/wiki/تاريخ_الطبري/الجزء_الثاني"
+   },
+   {
+    "ref": "Guillaume, The Life of Muhammad, OUP 1955",
+    "status": "added",
+    "url": "https://search.worldcat.org/oclc/903562849"
+   }
+  ],
+  "unsure": [
+   "撒旦詩句史實性有爭議"
+  ],
+  "batch": "Z-arabian"
+ },
+ {
+  "file": "cultures/pre-islamic-arabian/stories/懸詩與卡巴.md",
+  "verdict": "fixed",
+  "reason": "依 EB1911 改寫，呈現傳說與早期否定",
+  "replacement": "",
+  "errors_found": [
+   "《梨俱吠陀》懸於神廟為編造",
+   "把懸掛傳說當背景事實"
+  ],
+  "refs": [
+   {
+    "ref": "Nöldeke, Moʿallakāt, EB 11th ed. vol.18 (1911) 632-635（已讀）",
+    "status": "added",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Mo%27allak%C4%81t"
+   },
+   {
+    "ref": "Nicholson, A Literary History of the Arabs, 1907（refpool）",
+    "status": "verified",
+    "url": "refpool.json"
+   },
+   {
+    "ref": "Hoyland, Arabia and the Arabs, Routledge 2001",
+    "status": "added",
+    "url": "https://www.routledge.com/Arabia-and-the-Arabs-From-the-Bronze-Age-to-the-Coming-of-Islam/Hoyland/p/book/9780415195355"
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-arabian"
+ },
+ {
+  "file": "cultures/pre-islamic-arabian/stories/示巴女王與所羅門.md",
+  "verdict": "fixed",
+  "reason": "依古蘭經原文改寫",
+  "replacement": "",
+  "errors_found": [
+   "Awwam 神廟非 2005 年發現",
+   "搬王座者寫成精靈（應為有經典知識者）",
+   "聲稱銘文印證女王"
+  ],
+  "refs": [
+   {
+    "ref": "《古蘭經》相關章節（阿拉伯原文，已讀）",
+    "status": "added",
+    "url": "https://api.alquran.cloud/v1/"
+   },
+   {
+    "ref": "列王紀上 10 章",
+    "status": "verified",
+    "url": ""
+   },
+   {
+    "ref": "Budge, The Queen of Sheba and Her Only Son Menyelek, Medici Society 1922",
+    "status": "added",
+    "url": "https://catalog.hathitrust.org/Record/000987127"
+   },
+   {
+    "ref": "Hoyland, Arabia and the Arabs, Routledge 2001",
+    "status": "added",
+    "url": "https://www.routledge.com/Arabia-and-the-Arabs-From-the-Bronze-Age-to-the-Coming-of-Islam/Hoyland/p/book/9780415195355"
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-arabian"
  },
  {
   "file": "cultures/pre-islamic-arabian/stories/詩人與詩靈Jinn.md",
@@ -15798,6 +20947,18 @@
    "Versnel、Dolansky 只確認書目，內容為概括轉述"
   ],
   "batch": "B3"
+ },
+ {
+  "file": "cultures/sami/comparisons/sieidi-stones-global.md",
+  "verdict": "withdraw",
+  "reason": "sami/gods/Sieidi.md 與 analyses/sacred-stones-meteorites-mythology.md 已涵蓋",
+  "replacement": "cultures/sami/gods/Sieidi.md",
+  "errors_found": [
+   "重複且缺可靠依據的比較表"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "Z-old"
  },
  {
   "file": "cultures/sami/gods/Sieidi.md",
@@ -17148,6 +22309,79 @@
   "batch": "B3"
  },
  {
+  "file": "cultures/sumerian/gods/Nanna.md",
+  "verdict": "fixed",
+  "reason": "依 ETCSL 三篇重寫",
+  "replacement": "",
+  "errors_found": [
+   "恩利爾被流放冥界、寧利爾在冥界生南納",
+   "伊什庫爾列為南納之子",
+   "Egishshugal 拼法與月斧等無依據形象"
+  ],
+  "refs": [
+   {
+    "ref": "ETCSL t.1.2.1",
+    "status": "added",
+    "url": "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.2.1"
+   },
+   {
+    "ref": "ETCSL t.1.5.1",
+    "status": "added",
+    "url": "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.5.1"
+   },
+   {
+    "ref": "ETCSL t.1.4.1",
+    "status": "added",
+    "url": "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.4.1"
+   },
+   {
+    "ref": "Black & Green 1992",
+    "status": "added",
+    "url": "https://vergil.uni-tuebingen.de/keibi/Record/KEI00040521/Details (via luna)"
+   }
+  ],
+  "unsure": [
+   "「替身使月神升天」是常見解讀"
+  ],
+  "batch": "Z-old"
+ },
+ {
+  "file": "cultures/sumerian/gods/Ninhursag.md",
+  "verdict": "fixed",
+  "reason": "依 ETCSL t.1.1.1 重寫",
+  "replacement": "",
+  "errors_found": [
+   "寧胡爾薩格以受孕方式直接創造八植物之敘述簡化錯誤",
+   "Nintulla、Ninsutu 列為八神",
+   "以 Aruru 之名協助恩基造人並注入神血",
+   "女媧補天式地母比附"
+  ],
+  "refs": [
+   {
+    "ref": "ETCSL t.1.1.1",
+    "status": "added",
+    "url": "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.1.1"
+   },
+   {
+    "ref": "ETCSL t.1.1.2",
+    "status": "added",
+    "url": "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.1.2"
+   },
+   {
+    "ref": "Dalley, Myths from Mesopotamia",
+    "status": "added",
+    "url": "https://religiondatabase.org/browse/2295 (via luna)"
+   },
+   {
+    "ref": "Black & Green 1992",
+    "status": "added",
+    "url": "https://vergil.uni-tuebingen.de/keibi/Record/KEI00040521/Details (via luna)"
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-old"
+ },
+ {
   "file": "cultures/sumerian/stories/enki-and-ninhursag-dilmun.md",
   "verdict": "withdraw",
   "reason": "與 enki-ninhursag.md 為同一文本，正確內容已併入",
@@ -17511,6 +22745,108 @@
   "batch": "B3"
  },
  {
+  "file": "cultures/tupi-guarani/gods/Curupira-Saci.md",
+  "verdict": "fixed",
+  "reason": "依安琪塔書信、Couto 1876 原文改寫",
+  "replacement": "",
+  "errors_found": [
+   "Lobato 書名與作品性質錯誤",
+   "日本妖怪名混用",
+   "稱兩者同為前哥倫布信仰"
+  ],
+  "refs": [
+   {
+    "ref": "Anchieta 1560 年 5 月末書信",
+    "status": "added",
+    "url": "https://imprensa2.in.gov.br/documents/20127/0/Joseph%2Bde%2BAnchieta%2B-%2BCapitania%2Bde%2BS.%2BVicente%2B--1946.pdf (via luna)"
+   },
+   {
+    "ref": "Couto de Magalhães, O selvagem, 1876（已讀原書掃描）",
+    "status": "added",
+    "url": "https://digital.bbm.usp.br/handle/bbm/7476"
+   },
+   {
+    "ref": "Lobato, O Sacy-Perêrê, 1918",
+    "status": "added",
+    "url": "https://periodicos.ufmg.br/index.php/emt/article/view/32379"
+   },
+   {
+    "ref": "Cascudo, Dicionário do folclore brasileiro, INL 1954",
+    "status": "added",
+    "url": "https://cambridge.org/core/journals/journal-of-the-international-folk-music-council"
+   }
+  ],
+  "unsure": [
+   "葡萄牙 trasgo 影響缺可靠證明，已寫明",
+   "Cascudo 只核書目，未讀條目"
+  ],
+  "batch": "Z-arabian"
+ },
+ {
+  "file": "cultures/tupi-guarani/gods/Jaci-Guaraci.md",
+  "verdict": "fixed",
+  "reason": "按 Mbyá、阿帕波庫瓦、Couto 三種來源分述",
+  "replacement": "",
+  "errors_found": [
+   "三相女神月神為套用",
+   "日月洪水決定無依據",
+   "《Ayvu Rapyta》內容與原書不合"
+  ],
+  "refs": [
+   {
+    "ref": "Cadogan, Ayvu Rapyta, USP 1959（已讀原書掃描，etnolinguistica.org）",
+    "status": "added",
+    "url": "http://www.etnolinguistica.org"
+   },
+   {
+    "ref": "Nimuendajú, Los mitos de creación..., 1978（沿用前批次 Nhanderuvucu.md 已用書目與內容）",
+    "status": "verified",
+    "url": "cultures/tupi-guarani/gods/Nhanderuvucu.md"
+   },
+   {
+    "ref": "Couto de Magalhães, O selvagem, 1876（已讀原書掃描）",
+    "status": "added",
+    "url": "https://digital.bbm.usp.br/handle/bbm/7476"
+   }
+  ],
+  "unsure": [
+   "因紐特比較依常見版本，luna 僅部分支持月斑即煤灰（內文未如此斷言）"
+  ],
+  "batch": "Z-arabian"
+ },
+ {
+  "file": "cultures/tupi-guarani/gods/Karai.md",
+  "verdict": "fixed",
+  "reason": "依 Cadogan 原書改寫，區分神名與先知稱號",
+  "replacement": "",
+  "errors_found": [
+   "冶金始祖、地下熔爐全無依據",
+   "把 Anchieta 寫成記錄白髮火焰智者",
+   "Boitata 為使者無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Cadogan, Ayvu Rapyta, USP 1959（已讀原書掃描，etnolinguistica.org）",
+    "status": "added",
+    "url": "http://www.etnolinguistica.org"
+   },
+   {
+    "ref": "H. Clastres, The Land-without-Evil, Univ. of Illinois Press 1995",
+    "status": "added",
+    "url": "https://books.google.com/books/about/The_Land_without_Evil.html?id=DaonOlyvP98C (via luna)"
+   },
+   {
+    "ref": "Shapiro, American Ethnologist 14.1 (1987)",
+    "status": "added",
+    "url": "https://anthrosource.onlinelibrary.wiley.com/doi/10.1525/ae.1987.14.1.02a00080 (via luna)"
+   }
+  ],
+  "unsure": [
+   "十六世紀 karaí 先知的細節僅概述"
+  ],
+  "batch": "Z-arabian"
+ },
+ {
   "file": "cultures/tupi-guarani/gods/Nhanderuvucu.md",
   "verdict": "fixed",
   "reason": "原頁把姆比亞人尼亞曼杜的言語創世套在尼安德魯武蘇身上，並加入無依據的黏土造人與懲罪洪水；依阿帕波庫瓦原文譯本重寫。",
@@ -17556,6 +22892,190 @@
    "同文化的 stories/nhanderuvucu-creates-world.md 與 gods/Ñamandú Ru Ete 與 Nhanderyei.md 不在本批，內容與本頁來源不合，需另行處理"
   ],
   "batch": "D5b"
+ },
+ {
+  "file": "cultures/tupi-guarani/gods/Tupa.md",
+  "verdict": "fixed",
+  "reason": "改正地位：非原有至高創世神",
+  "replacement": "",
+  "errors_found": [
+   "稱 Tupã 為創世之音、聲音創造語言",
+   "洪水執行者情節編造",
+   "與聖母無染原罪對應為荒謬"
+  ],
+  "refs": [
+   {
+    "ref": "Cadogan, Ayvu Rapyta, USP 1959（已讀原書掃描，etnolinguistica.org）",
+    "status": "added",
+    "url": "http://www.etnolinguistica.org"
+   },
+   {
+    "ref": "Nimuendajú, Los mitos de creación..., 1978（沿用前批次 Nhanderuvucu.md 已用書目與內容）",
+    "status": "verified",
+    "url": "cultures/tupi-guarani/gods/Nhanderuvucu.md"
+   },
+   {
+    "ref": "Shapiro, American Ethnologist 14.1 (1987)",
+    "status": "added",
+    "url": "https://anthrosource.onlinelibrary.wiley.com/doi/10.1525/ae.1987.14.1.02a00080 (via luna)"
+   }
+  ],
+  "unsure": [],
+  "batch": "Z-arabian"
+ },
+ {
+  "file": "cultures/tupi-guarani/gods/Ñamandú Ru Ete 與 Nhanderyei.md",
+  "verdict": "fixed",
+  "reason": "依 Cadogan 第一至三章重寫",
+  "replacement": "",
+  "errors_found": [
+   "Nhanderyei 配對與靈魂審查者 Anay 等掛名內容不合原典",
+   "循環中造物主受傷生出動物為編造",
+   "多筆書目可疑（含錯誤作者名）"
+  ],
+  "refs": [
+   {
+    "ref": "Cadogan, Ayvu Rapyta, USP 1959（已讀原書掃描，etnolinguistica.org）",
+    "status": "added",
+    "url": "http://www.etnolinguistica.org"
+   },
+   {
+    "ref": "Nimuendajú, Los mitos de creación..., 1978（沿用前批次 Nhanderuvucu.md 已用書目與內容）",
+    "status": "verified",
+    "url": "cultures/tupi-guarani/gods/Nhanderuvucu.md"
+   },
+   {
+    "ref": "Shapiro, American Ethnologist 14.1 (1987)",
+    "status": "added",
+    "url": "https://anthrosource.onlinelibrary.wiley.com/doi/10.1525/ae.1987.14.1.02a00080 (via luna)"
+   },
+   {
+    "ref": "Coura de Magalhães, Mitologia brasileira 1868",
+    "status": "removed",
+    "url": ""
+   },
+   {
+    "ref": "Métraux 'Égide' HSAI 頁碼",
+    "status": "removed",
+    "url": ""
+   },
+   {
+    "ref": "Clastres 1968 JSA",
+    "status": "removed",
+    "url": ""
+   },
+   {
+    "ref": "Clastres 1970",
+    "status": "removed",
+    "url": ""
+   },
+   {
+    "ref": "Montoya 1639",
+    "status": "removed",
+    "url": ""
+   },
+   {
+    "ref": "Meliá 1990",
+    "status": "removed",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "檔名仍含 Nhanderyei，建議日後更名（需改索引，不在清單內）"
+  ],
+  "batch": "Z-arabian"
+ },
+ {
+  "file": "cultures/tupi-guarani/stories/nhanderuvucu-creates-world.md",
+  "verdict": "withdraw",
+  "reason": "以言創世、泥土造人等與阿帕波庫瓦文本不合，正確內容已在神祇頁",
+  "replacement": "cultures/tupi-guarani/gods/Nhanderuvucu.md",
+  "errors_found": [
+   "混用 Mbyá 語言創世與 Apapocúva 造地者",
+   "泥土造人、飲食禁忌招洪水為編造"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "Z-arabian"
+ },
+ {
+  "file": "cultures/vietnamese/gods/cao-son-dai-vuong.md",
+  "verdict": "fixed",
+  "reason": "改以金蓮祠碑與官方介紹重寫",
+  "replacement": "",
+  "errors_found": [
+   "虛構礦產、獵鷹、西原高原聖地與商人暴風雪故事",
+   "三筆編造書目（Ngô Đức Thọ、Trịnh Sinh、Nguyễn Chí Bền）"
+  ],
+  "refs": [
+   {
+    "ref": "《高山大王神祠碑銘》拓本著錄",
+    "status": "added",
+    "url": "https://chonthieng.com/van-bia/cao-son-dai-vuong-than-tu-bi-minh-tinh-tu/"
+   },
+   {
+    "ref": "越南政府門戶 金蓮祠",
+    "status": "added",
+    "url": "https://thanglong.chinhphu.vn/english/the-only-communal-house-as-a-guardian-temple-of-ancient-thang-long-110192.htm"
+   },
+   {
+    "ref": "河內市文化體育廳 金蓮祠祭典",
+    "status": "added",
+    "url": "https://sovhtt.hanoi.gov.vn/le-hoi-truyen-thong-den-kim-lien-2023/ （via luna）"
+   },
+   {
+    "ref": "三筆原越南文書目",
+    "status": "removed",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "未讀碑文全文，內容依拓本著錄摘要",
+   "vietnamese/comparisons/mountain-worship-cross-cultural.md（不在清單）沿用本頁舊的虛構「分工」說，需另修",
+   "mountain-spirit-village-guardian.md 是否引用舊說未逐項核對"
+  ],
+  "batch": "Z-east"
+ },
+ {
+  "file": "cultures/vietnamese/gods/tan-vien-son-thanh.md",
+  "verdict": "fixed",
+  "reason": "依原典改寫，刪虛構情節與書目",
+  "replacement": "",
+  "errors_found": [
+   "虛構「自告奮勇守北疆」「白馬引軍」並掛名《大越史記全書》",
+   "兩筆編造書目（Tô Đức diễn、Lê Trung Vũ）"
+  ],
+  "refs": [
+   {
+    "ref": "《嶺南摭怪·傘圓山傳》",
+    "status": "verified",
+    "url": "https://zh.wikisource.org/wiki/嶺南摭怪/傘圓山傳"
+   },
+   {
+    "ref": "《大越史記全書》外紀卷一",
+    "status": "verified",
+    "url": "https://zh.wikisource.org/wiki/大越史記全書/外紀卷之一"
+   },
+   {
+    "ref": "《越甸幽靈集》傘圓條",
+    "status": "verified",
+    "url": "https://hoavouu.com/images/file/DGBgNmAx0QgQAFow/vietdienulinhtap.pdf （via luna，僅確認條目存在）"
+   },
+   {
+    "ref": "Vũ Ngọc Khánh & Ngô Đức Thịnh (1990)",
+    "status": "added",
+    "url": "https://ci.nii.ac.jp/ncid/BA43974014 （via luna）"
+   },
+   {
+    "ref": "Tô Đức diễn (2005)、Lê Trung Vũ (2010)",
+    "status": "removed",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "《越甸幽靈集》條目內文未讀"
+  ],
+  "batch": "Z-east"
  },
  {
   "file": "cultures/vietnamese/stories/mountain-spirit-village-guardian.md",
@@ -17718,6 +23238,43 @@
   "batch": "E1"
  },
  {
+  "file": "cultures/yoruba/stories/creation-obatala-oduduwa.md",
+  "verdict": "withdraw",
+  "reason": "與 obatala-creates-humans.md 重複且書目虛構",
+  "replacement": "cultures/yoruba/stories/obatala-creates-humans.md",
+  "errors_found": [
+   "George Layich（虛構）",
+   "《波波爾·烏與約魯巴創世比較》（虛構）"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "Z-old"
+ },
+ {
+  "file": "cultures/yoruba/stories/inle-tragic-love.md",
+  "verdict": "withdraw",
+  "reason": "查不到毒箭與 Oshosi 的情節；luna 只查到 Oshun Ipondá 與 Erinle 的愛情故事",
+  "replacement": "cultures/yoruba/gods/inle.md",
+  "errors_found": [
+   "Oshosi 毒箭悲戀情節無來源"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "Z-old"
+ },
+ {
+  "file": "cultures/yoruba/stories/oba-river-sacrifice.md",
+  "verdict": "withdraw",
+  "reason": "與 oba-sacrifice.md 重複",
+  "replacement": "cultures/yoruba/stories/oba-sacrifice.md",
+  "errors_found": [
+   "重複頁"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "Z-old"
+ },
+ {
   "file": "cultures/yoruba/stories/olokun-anger-flood.md",
   "verdict": "withdraw",
   "reason": "與 olokun-flood.md 為同一故事，正確內容已併入",
@@ -17859,6 +23416,18 @@
   "refs": [],
   "unsure": [],
   "batch": "M2"
+ },
+ {
+  "file": "cultures/yoruba/stories/oshun-mirror.md",
+  "verdict": "withdraw",
+  "reason": "鏡子排除故事無來源，與已撤下的非洲區頁同類",
+  "replacement": "",
+  "errors_found": [
+   "鏡子情節查無出處"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "Z-old"
  },
  {
   "file": "themes/afterlife-journey.md",

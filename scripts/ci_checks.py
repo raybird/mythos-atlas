@@ -32,7 +32,7 @@ REFERENCES_DIR = ROOT / 'references'
 GENERATE_STATS = ROOT / 'scripts' / 'generate_stats.py'
 STATS_DIR = ROOT / 'stats'
 CITATION_BASELINE = ROOT / 'scripts' / 'citation_baseline.txt'
-MAX_CITATION_BASELINE = 135  # 只能調低；新頁面缺文獻要補文獻，不是加進基準線
+MAX_CITATION_BASELINE = 0  # 只能調低；新頁面缺文獻要補文獻，不是加進基準線
 
 # Top-level directories excluded from content checks. These hold development
 # and planning records rather than published mythology content, so their

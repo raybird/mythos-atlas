@@ -4,265 +4,40 @@
 
 ## 這一輪做了什麼
 
-- 改寫 310 頁，撤下 92 頁（已併入或改指到替代頁）。
-- 尚未處理 153 頁，內容保持原樣；其中缺文獻的頁面仍列在 `scripts/citation_baseline.txt`。
+- 改寫 444 頁，撤下 131 頁（已併入或改指到替代頁）。
+- 原缺文獻清單與可疑頁都已處理，`scripts/citation_baseline.txt` 降到 0 筆；`scripts/quality_baseline.txt` 還有 277 筆舊缺口（字數或文獻不足）。
+- 剩下三件事：下面的可疑頁、書目複查、品質基準線。
 
 ## 接手時要知道的事
 
+- 第二輪的搜尋改用 Codex luna（使用者指定），紀錄中批次名稱以 Z- 開頭的就是第二輪；書目網址多由 luna 提供，未逐一開啟核對。
 - 查證規則見 `AGENTS.md`「書目必須查證後才能寫」。查不到就不要寫。
 - 2026-12-31 這一輪的 WebSearch 額度（整個 session 1,000 次）中途用完，之後有一段時間改用腳本查 Open Library、Crossref 與 archive.org。這種做法違反額度規定，已停用，不要沿用。
 - 用那種方式查到的書目仍留在頁面上，清單見最後一節，額度恢復後應以 WebSearch 複查。
-- 未處理的頁面不少連情節都可疑，不要只補書目，要先核對正文。
+- 下列可疑頁連情節都可能有問題，不要只補書目，要先核對正文。
 
-## 尚未處理的頁面（153 頁）
+## 可疑頁面（16 頁）
 
-「線索」是讀過原頁或原典後記下的疑點，改稿前仍要查證。
+這些頁面有文獻區塊，是查證別頁時發現的。說明是讀過後記下的疑點，改稿前仍要查證。
 
-### analyses
+- `analyses/divine-smith-comparative.md`：與合併後的鍛造神文章同主題，書目可疑，建議撤下。
+- `cultures/chinese/gods/炎帝.md`：與神農頁主題重疊；斷腸草等說法未查。
+- `cultures/inuit/gods/Sila-Silap-Inua.md`：是 Sila 的保留頁，引用維基百科且混有簡體字。
+- `cultures/korean/stories/巴里公主.md`：疑有虛構情節與未查證書目。
+- `cultures/korean/stories/帝釋本풀이.md`：疑有虛構情節與未查證書目（如「金進士夫婦」版本）。
+- `cultures/mongolian/gods/Od-Ana.md`：是 Ot 的替代頁，內有可疑內容（塗土昆賣、EA-001-1963）。
+- `cultures/mongolian/stories/geser-twelve-demons.md`：十二魔與「自我之魔」疑似虛構。
+- `cultures/philippine/gods/Mariang-Makiling.md`：Barile 1995、Lanuza 2005 等書目可疑。
+- `cultures/pre-islamic-arabian/gods/Al-Lat.md`：同上。
+- `cultures/tupi-guarani/gods/Caipora.md`：同上。
+- `cultures/tupi-guarani/stories/curupira-judgment.md`：同上。
+- `cultures/tupi-guarani/stories/saci-perere-mischief.md`：同上。
+- `cultures/tupi-guarani/stories/sun-moon-brothers.md`：疑有編造內容或可疑書目。
+- `cultures/vietnamese/comparisons/mountain-worship-cross-cultural.md`：沿用了虛構的「傘圓與高山分工」說法。
+- `cultures/yoruba/stories/oba-sacrifice.md`：被當成替代頁，但書目看起來可疑。
+- `cultures/yoruba/stories/obatala-creates-humans.md`：同上。
 
-- `analyses/chaoskampf-order-vs-chaos.md`
-- `analyses/classical-elements-comparative.md`
-- `analyses/crocodile-myths-comparative.md`
-- `analyses/divine-breath-vital-force-comparative.md`
-- `analyses/earth-diver-global-myth-complex.md`
-- `analyses/frog-toad-myths-comparative.md`
-- `analyses/pleiades-seven-sisters-cross-cultural.md`
-- `analyses/rabbit-hare-myths-comparative.md`
-- `analyses/rainbow-serpent-myths-comparative.md`
-- `analyses/separation-of-heaven-and-earth-comparative.md`
-- `analyses/sibling-rivalry-fraternal-conflict-comparative.md`
-- `analyses/sirius-dog-star-cross-cultural.md`
-- `analyses/swan-maiden-celestial-bride.md`
-- `analyses/three-tiered-cosmos-comparative.md`
-- `analyses/cosmic-egg-creation-myths-comparative.md`
-- `analyses/cosmic-egg-creation-myth-comparative.md`
-- `analyses/cosmic-egg.md`
-- `analyses/amber-mythology-comparative.md`
-- `analyses/amber-tears-of-the-sun-comparative.md`
-- `analyses/abandoned-hero-exposed-child.md`
-- `analyses/founding-child-exposed-hero-comparative.md`
-- `analyses/orphan-exposed-hero-comparative.md`
-- `analyses/smith-forge-gods-comparative.md`
-- `analyses/cosmic-forge-sacred-metalworking-comparative.md`
-- `analyses/aurora-northern-lights-myths-comparative.md`
-- `analyses/aurora-borealis-northern-lights-myths-comparative.md`
-
-### cultures/armenian
-
-- `cultures/armenian/gods/anahit.md`
-- `cultures/armenian/gods/aramazd.md`
-- `cultures/armenian/gods/astghik.md`
-- `cultures/armenian/gods/gisane.md`：酒神說沒有依據；Zenob 寫的是印度王子兄弟 Gisane 與 Demetr。
-- `cultures/armenian/gods/hayk.md`
-- `cultures/armenian/gods/mihr.md`
-- `cultures/armenian/gods/nane.md`
-- `cultures/armenian/gods/spandaramet.md`
-- `cultures/armenian/gods/tsovinar.md`
-- `cultures/armenian/gods/vahagn.md`
-- `cultures/armenian/gods/vanatur.md`
-- `cultures/armenian/stories/anahit-seven-temples.md`：「七殿」傳說找不到來源，可能撤下，改用 anahit.md。
-- `cultures/armenian/stories/ara-semiramis.md`
-- `cultures/armenian/stories/artavazd.md`：被囚的山應是 Masis（亞拉拉特山）。
-- `cultures/armenian/stories/founding-of-van.md`
-- `cultures/armenian/stories/hayk-bel.md`
-- `cultures/armenian/stories/sasuntsi-davit.md`：決鬥經過與結局和史詩不符。
-- `cultures/armenian/stories/tork-angegh.md`：孤獨而死的結局疑似編造。
-- `cultures/armenian/stories/vahagn-dragon.md`
-
-### cultures/basque
-
-- `cultures/basque/gods/Aide.md`：「聖地牙哥（Zarautz）」是錯誤地名。
-- `cultures/basque/gods/Odei.md`
-- `cultures/basque/gods/Orko.md`：查不到這位雷神的神話，巨錘、屠龍情節疑似編造，可能撤下。
-- `cultures/basque/gods/jentilak-tartalo.md`
-- `cultures/basque/gods/mari-sugaar.md`
-
-### cultures/chinese
-
-- `cultures/chinese/gods/盤古.md`
-- `cultures/chinese/gods/祝融.md`
-- `cultures/chinese/gods/神農.md`
-- `cultures/chinese/gods/西王母.md`
-- `cultures/chinese/gods/黃帝.md`：把天女魃寫成幫蚩尤，並混有簡體字。
-
-### cultures/etruscan
-
-- `cultures/etruscan/gods/Charun.md`
-- `cultures/etruscan/gods/Menrva.md`
-- `cultures/etruscan/gods/Tinia.md`
-- `cultures/etruscan/gods/Uni.md`
-- `cultures/etruscan/gods/Vanth.md`：François 墓在 Vulci，不在塔奎尼亞。
-- `cultures/etruscan/gods/nethuns.md`
-- `cultures/etruscan/stories/Hercle伊特魯里亞冒險.md`
-- `cultures/etruscan/stories/Tages犁溝神啟.md`
-- `cultures/etruscan/stories/Vibenna兄弟傳奇.md`：「兄弟反目」沒有依據。
-
-### cultures/hindu
-
-- `cultures/hindu/gods/俱毗羅.md`：同時寫「獨腿、三足」；資助羅摩、在俱盧之戰提供寶物可疑。
-- `cultures/hindu/gods/因陀羅.md`
-- `cultures/hindu/gods/梵天.md`
-- `cultures/hindu/gods/毗濕奴.md`：把 Gada（杵）譯成金剛杵，並說《梨俱吠陀》只提及他三次。
-- `cultures/hindu/gods/迦梨.md`
-- `cultures/hindu/gods/迦絺吉夜.md`：把濕婆摧毀三連城混入多羅迦之戰，又把泰國象頭神 Phra Phikhanet 當成他。
-- `cultures/hindu/gods/阿耆尼.md`
-
-### cultures/indigenous-americas
-
-- `cultures/indigenous-americas/gods/Kokopelli.md`：「三千年歷史」與已查到的年代（約八世紀起）不符；把岩畫吹笛者和霍皮族神靈混為一人。
-
-### cultures/inuit
-
-- `cultures/inuit/gods/Aipaloovik.md`：與 Sedna 爭奪海洋、海豹脂肪牢籠疑似編造。 沒找到原始文獻，可能撤下。
-- `cultures/inuit/gods/Sila.md`：與同資料夾的 Sila-Silap-Inua.md 主題重複，需一併決定留哪頁。
-- `cultures/inuit/gods/Tornarsuk.md`：薩滿 Avva 的引言疑似編造；與 torngasoak.md 是同一個靈的異寫，兩頁說法矛盾，建議合併。 Boas 1888 明說中部愛斯基摩人不知道 Tornarsuk，原頁引他當巴芬島依據不成立。
-- `cultures/inuit/gods/torngasoak.md`
-
-### cultures/japanese
-
-- `cultures/japanese/gods/天鈿女命.md`
-- `cultures/japanese/gods/建御雷神.md`：國讓誤標在《古事記》中卷，原文在上卷。
-- `cultures/japanese/gods/惠比壽.md`：由北海道漁民拾獲的說法沒有可靠依據。
-- `cultures/japanese/gods/月讀命.md`
-- `cultures/japanese/gods/瓊瓊杵尊.md`：把三子誤作神武天皇的祖父。
-- `cultures/japanese/gods/須佐之男命.md`：把「天斑馬」（毛色斑駁的馬）寫成斑馬。
-
-### cultures/korean
-
-- `cultures/korean/gods/巴里公主.md`
-- `cultures/korean/gods/帝釋.md`
-- `cultures/korean/gods/成主.md`
-- `cultures/korean/gods/業神.md`
-- `cultures/korean/gods/祖上神.md`
-- `cultures/korean/gods/門神.md`
-- `cultures/korean/gods/龍王.md`
-- `cultures/korean/gods/토신.md`
-- `cultures/korean/stories/九尾狐傳說.md`
-- `cultures/korean/stories/沈清傳.md`
-- `cultures/korean/stories/興夫와놀부.md`
-
-### cultures/maori
-
-- `cultures/maori/gods/Hine-nui-te-po.md`
-- `cultures/maori/gods/Tane-mahuta.md`
-
-### cultures/mayan
-
-- `cultures/mayan/stories/wakah-chan-world-tree.md`：引述的帕倫克銘文疑似編造。
-
-### cultures/mesopotamian
-
-- `cultures/mesopotamian/gods/埃雷什基伽爾.md`：「恩基以草藥治癒難產」不見於 ETCSL t.1.4.1。
-- `cultures/mesopotamian/gods/恩基.md`：「寧瑪赫」英文誤拼 Nimmah；馬爾杜克應為兒子，不是孫輩；ETCSL t.1.1.2 是兩神喝酒後比賽造人，不是釀酒競賽。
-- `cultures/mesopotamian/gods/提亞瑪特.md`：「多頭龍形」在《埃努瑪·埃利什》找不到依據。
-- `cultures/mesopotamian/gods/阿淑爾.md`：「國王可能在新年儀式被處死」沒有依據。
-
-### cultures/mongolian
-
-- `cultures/mongolian/gods/Ataa-Ulaan.md`：人骨宮殿與命運之簿疑似套用其他神話。
-- `cultures/mongolian/gods/Bai-Ulgan.md`
-- `cultures/mongolian/gods/Daichi-Tengri.md`：混入日文假名。
-- `cultures/mongolian/gods/Erlik-Khan.md`
-- `cultures/mongolian/gods/Esege-Malan.md`：逐日列出的七日創世疑似套用聖經。
-- `cultures/mongolian/gods/Khoormusta.md`
-- `cultures/mongolian/gods/Ot.md`
-- `cultures/mongolian/gods/Tengri.md`
-- `cultures/mongolian/gods/Umay.md`
-- `cultures/mongolian/gods/白老翁.md`
-- `cultures/mongolian/gods/蒼狼神.md`：可能併入蒼狼白鹿傳說。
-- `cultures/mongolian/stories/Erlik的墮落.md`：三分之一天神叛變疑似套用聖經傳統。
-- `cultures/mongolian/stories/Jangar史詩.md`
-- `cultures/mongolian/stories/天狼神話.md`：可能併入蒼狼白鹿傳說。
-- `cultures/mongolian/stories/成吉思汗的天命.md`：把豁兒赤和闊闊出（帖卜·騰格里）混成一人。
-- `cultures/mongolian/stories/格薩爾王降魔.md`
-- `cultures/mongolian/stories/白老翁神話.md`：可能併入白老翁頁。
-- `cultures/mongolian/stories/蒼狼白鹿傳說.md`：1206 年的成吉思汗引言疑似編造；情節不像《蒙古秘史》開篇。可能與蒼狼神、天狼神話兩頁重複。
-
-### cultures/persian
-
-- `cultures/persian/gods/Nana.md`
-- `cultures/persian/gods/Vayu.md`
-- `cultures/persian/stories/rostam-seven-labors.md`：用鳳凰羽毛治眼沒有依據。
-- `cultures/persian/stories/gayomart-primal-bull.md`：伽約馬特身高三十二公里、原牛被毒殺等細節與《班達希申》不符。
-
-### cultures/philippine
-
-- `cultures/philippine/stories/MariangMakiling山靈傳說.md`：樵夫 Juan 的情節在已查到的版本裡找不到，疑似編造。
-- `cultures/philippine/gods/AmanSinaya.md`
-
-### cultures/pre-islamic-arabian
-
-- `cultures/pre-islamic-arabian/gods/Al-Uzza.md`：毀像為回曆 8 年齋月 25 日，即 630-01-16（Tabari vol.8 pp.187-188）；母獅圖騰、金匕首、只收戰利品等無依據；三箭詞屬 Dhu al-Khalasa（Kalbi p.41）。
-- `cultures/pre-islamic-arabian/gods/Athtar.md`：挑戰 Ilmaqah 失敗被降級為編造（登上 Baal 王座失敗是烏加里特故事）；希羅多德、普林尼非來源（Ryckmans, in Daum）。
-- `cultures/pre-islamic-arabian/gods/Dhat-Badan.md`：幾乎全頁編造（翡翠宮、白駱駝、喚水節）；可靠材料很少，考慮 withdraw 或短篇重寫（Hoyland 2001 pp.159-160）。
-- `cultures/pre-islamic-arabian/gods/Hubal.md`：七箭在神像前而非手中，箭文見 Kalbi pp.23-24、Guillaume pp.66-68；金袍、長鬚、七行星、Procopius 為誤；月神說有爭議。
-- `cultures/pre-islamic-arabian/gods/Ilmaqah.md`：月神身分有爭議，Ryckmans 主張太陽神；南阿拉伯沒有神話文本，創世、月金冠、預警洪水皆編造。
-- `cultures/pre-islamic-arabian/gods/Manat.md`：位於 Qudayd 的 al-Mushallal（Kalbi pp.12-14）；毀像者有 'Ali 與 Sa'd ibn Zayd 兩說；三黑石、命運剪刀無依據。
-- `cultures/pre-islamic-arabian/gods/Nasr.md`：把 Ri'am 神廟誤作 Nasr 像（Kalbi pp.10-11 分述）；鳥占立王無依據。
-- `cultures/pre-islamic-arabian/gods/Shams.md`：引用維基百科；太陽在南阿拉伯為女神、希木葉爾國家神；太陽船、至日節無依據。
-- `cultures/pre-islamic-arabian/gods/Suwa.md`：豹皮、矛、盾的描述疑自 Wadd 移植並改動；投海情節無依據；毀像者為 'Amr ibn al-'As（Tabari vol.8 p.188）；引用維基百科。
-- `cultures/pre-islamic-arabian/gods/Wadd.md`：月神身分未確立（Ryckmans）；神像描述見 Kalbi pp.47-49；滿月新月三神、聖蛇神諭無依據。
-- `cultures/pre-islamic-arabian/gods/Yaghuth.md`：獅吼石像、庇護所、祭司家族無依據；獅形僅見後世注家；Kalbi pp.9, 49 與 Bukhari 4920。
-- `cultures/pre-islamic-arabian/stories/AlUzza在納赫拉的祭祀.md`：624 年錯，應為 630；三種不同樹木、樹下插箭無依據；黑女人情節見 Kalbi pp.21-22，Ibn Ishaq 版本沒有。
-- `cultures/pre-islamic-arabian/stories/Hubal與麥加黑石.md`：黑石不是 Hubal 契約石；乾旱故事與 Hilf al-Fudul 關聯編造；置石仲裁見 Guillaume pp.84-87。
-- `cultures/pre-islamic-arabian/stories/Marib大壩的崩潰傳說.md`：月神派鼠編造；老鼠與 'Amr ibn 'Amir 見 Guillaume p.693；《古蘭經》34:15-17。
-- `cultures/pre-islamic-arabian/stories/ZarqaaAlYamama女先知.md`：Tasm／Jadis 與攻擊者顛倒：暴君屬 Tasm，Jadis 復仇，Hassan ibn Tubba' 率希木葉爾軍來攻（Tabari vol.4 pp.151-154）。
-- `cultures/pre-islamic-arabian/stories/三女神與塔伊夫聖地.md`：撒旦詩句誤歸 Bukhari；出自 Ibn Ishaq／Tabari（Guillaume pp.165-167），真偽有爭議；Bukhari 只記眾人叩首。
-- `cultures/pre-islamic-arabian/stories/懸詩與卡巴.md`：懸掛卡巴說早受 al-Nahhas 否定（Nicholson pp.101-102）；《梨俱吠陀》懸於神廟為誤；Ibn 'Abd Rabbih 段落未查。
-- `cultures/pre-islamic-arabian/stories/示巴女王與所羅門.md`：Awwam 神廟非 2005 年發現，1951-52 已發掘；搬王座者是有經典知識者而非精靈（《古蘭經》27:39-40）；沒有銘文提到女王。
-
-### cultures/sami
-
-- `cultures/sami/comparisons/sieidi-stones-global.md`
-
-### cultures/sumerian
-
-- `cultures/sumerian/gods/Nanna.md`
-- `cultures/sumerian/gods/Ninhursag.md`
-
-### cultures/tupi-guarani
-
-- `cultures/tupi-guarani/gods/Curupira-Saci.md`：Saci 殖民時期編年史未載，Cascudo 認為約出現於 18 世紀末至 19 世紀；Curupira 首見 Anchieta 1560-05-30 信；Lobato 書名錯；日本妖怪混用。
-- `cultures/tupi-guarani/gods/Jaci-Guaraci.md`：日月兄妹兼夫妻、主管動植物的神譜出自 Couto de Magalhães《O Selvagem》1876，Cascudo 指為其建構；阿帕波庫瓦哥哥居天頂；三相女神無依據。
-- `cultures/tupi-guarani/gods/Karai.md`：未完成。冶金始祖說尚未找到依據；karai 為先知稱號（Métraux），姆比亞 Karai 神與火焰相關，Cadogan 原文尚未核對。
-- `cultures/tupi-guarani/gods/Tupa.md`：不是至高創世神：Métraux pp.39-43 稱其為雷的精靈且無崇拜，傳教士借名譯上帝；阿帕波庫瓦版為尼安德魯武蘇所造的小兒子。
-
-### cultures/vietnamese
-
-- `cultures/vietnamese/gods/tan-vien-son-thanh.md`
-- `cultures/vietnamese/gods/cao-son-dai-vuong.md`
-
-### cultures/yoruba
-
-- `cultures/yoruba/stories/inle-tragic-love.md`：情節疑似編造，尚未查證。
-- `cultures/yoruba/stories/oba-river-sacrifice.md`：可能與 oba-sacrifice.md 重複。
-
-## 批次以外的可疑頁面（20 頁）
-
-這些頁面有文獻區塊，不在原本的缺文獻清單裡，是查證別頁時發現的。
-
-- `cultures/african/stories/dogon-creation-myth.md`：與已改寫的 Amma 頁有同類錯誤。
-- `cultures/armenian/stories/ara-the-beautiful.md`：情節與霍列納齊不符，並混入亂碼。
-- `cultures/armenian/stories/semiramis-legend.md`：情節與霍列納齊不符，並混入亂碼。
-- `cultures/armenian/stories/vahagn-dragon-slayer-birth.md`：情節與霍列納齊不符。
-- `cultures/armenian/stories/vahagn-reed-birth.md`：情節與霍列納齊不符。
-- `cultures/basque/stories/basajaun-civilization.md`：主動傳授農耕與名叫「蘇格爾」的偷師者沒有依據。
-- `cultures/caucasian/comparisons/wolf-gods-cross-culture.md`：仍把圖提爾寫成冬神。
-- `cultures/caucasian/gods/Dzerassa.md`：與改寫前的德澤拉莎故事頁是同一套編造內容。
-- `cultures/caucasian/gods/Fælværa.md`：把男性聖者寫成女神。
-- `cultures/caucasian/stories/akhsar-akhsartag-twins.md`：與查到的史詩內容不符。
-- `cultures/celtic/stories/balor-of-the-evil-eye.md`：與第二次馬格圖雷德之戰頁改寫前有同類錯誤。
-- `cultures/indigenous-americas/stories/烏鴉偷太陽.md`：版本與改寫後的 Raven 頁不一致，來源未核對。
-- `cultures/mapuche/gods/küyen.md`：與已撤下的「Küyen 七日之瘡」有類似的無來源內容。
-- `cultures/persian/gods/Gayomart.md`：可疑，未查證。
-- `cultures/philippine/gods/haliya.md`：有類似的無來源內容。
-- `cultures/phoenician/gods/shahar-shalim.md`：引文與祭祀細節疑似編造。
-- `cultures/tupi-guarani/gods/Ñamandú Ru Ete 與 Nhanderyei.md`：與已讀的原始記錄不合。
-- `cultures/tupi-guarani/stories/nhanderuvucu-creates-world.md`：與 Nimuendajú 記錄的阿帕波庫瓦文本不合。
-- `cultures/yoruba/stories/creation-obatala-oduduwa.md`：可疑，未查證。
-- `cultures/yoruba/stories/oshun-mirror.md`：與已撤下的非洲區「Oshun 的鏡子」同類，情節疑似編造。
-
-## 應以 WebSearch 複查書目的頁面（246 頁）
+## 應以 WebSearch 複查書目的頁面（245 頁）
 
 數字是「需複查的筆數／該頁已採用的筆數」。包含額度用完前就以 DOI 頁面確認的書目，紀錄無法逐筆區分。
 
@@ -310,7 +85,6 @@
 - `cultures/caucasian/gods/Uastyrdzhi.md`（1/5）
 - `cultures/caucasian/stories/dzerassa-nart-birth.md`（4/5）
 - `cultures/celtic/gods/Brigid.md`（6/6）
-- `cultures/celtic/gods/Cernunnos.md`（3/4）
 - `cultures/celtic/gods/Dagda.md`（3/4）
 - `cultures/celtic/gods/Epona.md`（1/4）
 - `cultures/celtic/gods/Lugh.md`（3/6）
