@@ -30,6 +30,7 @@
 
 | [安尼塔與哈圖沙的詛咒：毀城者的誓言與城市的復活](anitta-hattusa-curse.md) | 安尼塔與哈圖沙的詛咒：毀城者的誓言與城市的復活 |
 | [哈圖西里三世自辯書：伊什塔爾的夢與王權的神聖裁決](hattusili-iii-apology.md) | 哈圖西里三世自辯書：伊什塔爾的夢與王權的神聖裁決 |
+| [梯杜柳拉一世的事蹟：風暴神的指令與茲南札之禍](suppiluliuma-deeds-zannanza-affair.md) | 梯杜柳拉一世的事蹟：風暴神的指令與茲南札之禍 |
 
 ---
 *Auto-generated on 2026-08-15 16:10 UTC*
