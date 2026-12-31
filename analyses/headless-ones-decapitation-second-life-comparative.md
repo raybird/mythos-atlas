@@ -90,5 +90,5 @@
 - [Head Skull Myths Comparative](head-skull-myths-comparative.md)——頭顱作為聖物、戰利品與容器；本文補足「無首」的反面。
 - [Wild Hunt Spectral Procession](wild-hunt-spectral-procession.md)——無頭騎士作為亡靈行伍之一員。
 - [Sparagmos Dismemberment](sparagmos-dismemberment-comparative.md)——身體分解的極致；斷首作為「局部移除」。
-- [Fallen Bound Gods](fallen-bound-gods.md)——被壓制的神；刑天之頑抗作為同族敘事。
+- [Fallen Bound Gods](bound-gods-divine-imprisonment-comparative.md)——被壓制的神；刑天之頑抗作為同族敘事。
 - [Vengeance Retribution](vengeance-retribution-myths-comparative.md)——復仇與後的義；無頭者的「另一主人」往往即為義或罰。

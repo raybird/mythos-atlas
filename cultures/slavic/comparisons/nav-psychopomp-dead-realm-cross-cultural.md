@@ -33,7 +33,7 @@
 
 ### 深層分析二：Veles 的雙重職能——財富之神也是渡亡之神
 
-Veles 同時掌管牲畜、財富、魔法與死者，這種組合在印歐神話中並不罕見。希臘 Hermes 既是商旅神也是 Psychopompos；北歐 Odin 既與財富/智慧相關，也收取戰死者。Veles 的特殊之處在於，他不是把亡魂「送到另一個封閉王國」，而是讓亡魂處於**可滲透的 Nav**。他與 Perun 的對立也不是善惡二元論，而是秩序與流動、天界雷霆與地底水土的循環對抗（參見[斯拉夫—印歐雷神](indo-european-thunder-gods.md)）。
+Veles 同時掌管牲畜、財富、魔法與死者，這種組合在印歐神話中並不罕見。希臘 Hermes 既是商旅神也是 Psychopompos；北歐 Odin 既與財富/智慧相關，也收取戰死者。Veles 的特殊之處在於，他不是把亡魂「送到另一個封閉王國」，而是讓亡魂處於**可滲透的 Nav**。他與 Perun 的對立也不是善惡二元論，而是秩序與流動、天界雷霆與地底水土的循環對抗（參見[斯拉夫—印歐雷神](../../../analyses/thunder-gods.md)）。
 
 當 Veles 在冬季佔上風、Perun 在春季以雷霆恢復秩序，死者領域與生命領域的距離也隨之變化。這使 Nav 不只是死後地理，而是一種**季節性宇宙學**：死亡不是終點，而是循環中必須存在的低谷。
 
@@ -48,7 +48,7 @@ Nav 與 Yav 的邊界不是牆，而是需要維護的門檻。斯拉夫喪葬�
 - [Perun 與 Veles 之戰](../stories/perun-veles-battle.md) — 秩序與冥界的循環衝突
 - [羅斯的喪葬哭喪](../stories/羅斯的喪葬哭喪.md) — 邊界維護的儀式技術
 - [斯拉夫世界樹比較](斯拉夫世界樹比較.md) — Prav-Yav-Nav 三界模型
-- [斯拉夫—印歐雷神](indo-european-thunder-gods.md) — Perun 的雷神類型
+- [斯拉夫—印歐雷神](../../../analyses/thunder-gods.md) — Perun 的雷神類型
 - [斯拉夫水靈與林靈跨文化比較](slavic-water-forest-spirits-comparative.md) — 邊界居民
 - [Veles](../gods/Veles.md)
 - [Perun](../gods/Perun.md)

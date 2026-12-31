@@ -1,30 +1,55 @@
-# 跨文化比較：羅馬與希臘神話的 Interpretatio Romana
+# 跨文化比較：羅馬與希臘諸神的對應
 
-## 羅馬—希臘對應表
+羅馬人很早接觸義大利南部的希臘城市，逐步把自己的神與希臘神相配。對應表方便閱讀文學作品，卻不表示兩邊的神原本相同。
 
-| 羅馬 | 希臘 | 功能 | 關鍵差異 |
-|------|------|------|---------|
-| Jupiter | Zeus | 天空/雷神 | Jupiter 更國家化、較少人性弱點 |
-| Juno | Hera | 婚姻/家庭 | Juno 更具政治性（Juno Regina） |
-| Minerva | Athena | 智慧/工藝 | Minerva 失去戰爭面向 |
-| Mars | Ares | 戰爭 | Mars 地位更高（羅馬之父） |
-| Venus | Aphrodite | 愛/美 | Venus 為羅馬祖先（Venus Genetrix） |
-| Diana | Artemis | 狩獵/月 | Diana 為平民崇拜核心 |
-| Apollo | Apollo | 預言/藝術 | 羅馬未改名，直接引進 |
-| Ceres | Demeter | 農業 | 有自己的祕密儀式（Ceres 祭） |
-| Vulcan | Hephaestus | 火/鍛造 | 地位低於希臘版本 |
-| Mercury | Hermes | 商業/旅行 | Mercury 強調商業面 |
-| Neptune | Poseidon | 海 | Neptune 常與淡水泉祭祀 |
-| Pluto | Hades | 冥界 | 羅馬 Pluto 兼具財富神格 |
+## 常見對應
 
-## 關鍵差異
+| 羅馬 | 希臘 | 羅馬傳統中值得注意之處 |
+|---|---|---|
+| Jupiter | Zeus | 同源於印歐「天父」；卡比托利歐祭祀與國家征兆 |
+| Juno | Hera | Lucina、Regina、Moneta 等多種祭祀 |
+| Minerva | Athena | 與工藝行會關係密切 |
+| Mars | Ares | 受尊為民族之父，兼護農田 |
+| Venus | Aphrodite | Aeneas 之母、尤利烏斯家族的祖神 |
+| Diana | Artemis | 阿文提諾山與阿里西亞聖林 |
+| Ceres | Demeter | 與平民階層的政治認同相連 |
+| Vulcanus | Hephaestus | 偏重火的破壞力，神廟設在城外 |
+| Mercurius | Hermes | 突出商業 |
+| Neptunus | Poseidon | 本土傳統偏淡水 |
+| Saturnus | Kronos | 流亡到拉丁姆的教化之君 |
+| Dis Pater | Hades | 公共祭祀有限 |
+| Apollo | Apollōn | 直接引進，沿用原名 |
 
-1. **國家宗教取向**：羅馬神祇更具政治與軍事功能，缺乏希臘神話的敘事性
-2. **Interpretatio Romana**：羅馬征服一地後將當地神祇等同於羅馬神祇，此宗教政策促進了帝國整合
-3. **祖先神話**：Venus 為 Aeneas 之母、Mars 為 Romulus 之父，將羅馬政治家族與神直接連結
+Janus 與 Quirinus 沒有合適的希臘對應。
+
+## Interpretatio 的意思
+
+interpretatio Romana 一語出自塔西佗《日耳曼尼亞志》43：他說某日耳曼部族供奉的兄弟神，「按羅馬的解讀」是卡斯托爾與波魯克斯，同時指出當地沒有神像，也看不出外來影響。這是用自己熟悉的名稱描述異族神祇。凱撒《高盧戰記》6.17 也以墨丘利、阿波羅、戰神、朱庇特、密涅瓦稱呼高盧人的神。行省銘文中常見羅馬名與本地稱號並列，例如巴斯的 Sulis Minerva，實際運作是雙向的協商，未必是單方面的改名。
+
+## 神話與祭儀
+
+今日所讀的許多「羅馬神話」是奧維德等詩人以希臘情節寫成。羅馬自身的敘事更常以歷史形式出現：Aeneas、羅慕路斯、努瑪的故事解釋城市與儀式的由來。宗教實踐重視按正確程序獻祭、許願與觀兆。不過「羅馬沒有神話」的舊說也過於簡化，Faunus、Janus 等都有本土故事。
+
+## 閱讀建議
+
+遇到拉丁作品中的神名時，可分三層看：詩人沿用的希臘情節、羅馬城中實際的祭祀、以及地方傳統。例如 Mars 與 Venus 的戀情屬於第一層，十月馬祭屬於第二層，兩者不必互相解釋。
+
+## 引進與改造的例子
+
+Apollo 在西元前五世紀因瘟疫而獲得神廟，一開始就以治病者受祭，後來才被奧古斯都提升為個人守護神。可見「引進」之後，神的重要性仍隨羅馬本身的政治需要改變。
+
+## 引進與改造的例子
+
+Apollo 在西元前五世紀因瘟疫而獲得神廟，一開始就以治病者受祭，後來才被奧古斯都提升為個人守護神。可見「引進」之後，神的重要性仍隨羅馬本身的政治需要改變。
+
+## 相關條目
+
+- [Apollo 比較](Apollo-greek-roman-comparative.md)
+- [伊特魯里亞影響](etruscan-influence.md)
 
 ## 參考文獻
 
-- 喬治·杜梅齊爾《羅馬人的神話》
-- W. Warde Fowler《羅馬人的宗教經驗》
-- 西塞羅《論神性》
+- Tacitus. *Germania* 43.
+- Caesar. *Gallic War* 6.17.
+- Cicero. *De Natura Deorum* 2.60–69.
+- Beard, Mary, John North, and Simon Price. *Religions of Rome*. Cambridge University Press, 1998.

@@ -12,7 +12,6 @@
 | [musical-heroes-comparative](musical-heroes-comparative.md) | musical-heroes-comparative |
 | [nart-cauldron-comparative](nart-cauldron-comparative.md) | nart-cauldron-comparative |
 | [nart-greek-epic](nart-greek-epic.md) | nart-greek-epic |
-| [nart-heroes-global](nart-heroes-global.md) | nart-heroes-global |
 | [nart-indian-epic-comparison](nart-indian-epic-comparison.md) | nart-indian-epic-comparison |
 | [setenaya-great-mother-comparison](setenaya-great-mother-comparison.md) | setenaya-great-mother-comparison |
 | [sole-weakness-global](sole-weakness-global.md) | sole-weakness-global |
@@ -31,7 +30,6 @@
 | [musical-heroes-comparative](musical-heroes-comparative.md) | musical-heroes-comparative |
 | [nart-cauldron-comparative](nart-cauldron-comparative.md) | nart-cauldron-comparative |
 | [nart-greek-epic](nart-greek-epic.md) | nart-greek-epic |
-| [nart-heroes-global](nart-heroes-global.md) | nart-heroes-global |
 | [nart-indian-epic-comparison](nart-indian-epic-comparison.md) | nart-indian-epic-comparison |
 | [setenaya-great-mother-comparison](setenaya-great-mother-comparison.md) | setenaya-great-mother-comparison |
 | [sole-weakness-global](sole-weakness-global.md) | sole-weakness-global |

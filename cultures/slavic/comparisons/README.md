@@ -4,7 +4,6 @@
 |------|------|
 | [belobog-chernobog-dualism](belobog-chernobog-dualism.md) | belobog-chernobog-dualism |
 | [giant-earth-weight-comparative](giant-earth-weight-comparative.md) | giant-earth-weight-comparative |
-| [indo-european-thunder-gods](indo-european-thunder-gods.md) | indo-european-thunder-gods |
 | [slavic-baltic-norse](slavic-baltic-norse.md) | slavic-baltic-norse |
 | [slavic-domestic-spirits](slavic-domestic-spirits.md) | slavic-domestic-spirits |
 | [slavic-fate-goddesses](slavic-fate-goddesses.md) | slavic-fate-goddesses |

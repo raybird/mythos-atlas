@@ -15,7 +15,6 @@
 | [lamiak-golden-comb.md](lamiak-golden-comb.md) | lamiak-golden-comb |
 | [lamiak-night-bridge.md](lamiak-night-bridge.md) | lamiak-night-bridge |
 | [mairuak-megaliths.md](mairuak-megaliths.md) | mairuak-megaliths |
-| [mari-cave.md](mari-cave.md) | mari-cave |
 | [mari-weaves-storm.md](mari-weaves-storm.md) | mari-weaves-storm |
 | [olentzero-akelarre.md](olentzero-akelarre.md) | olentzero-akelarre |
 | [olentzero-last-jentil.md](olentzero-last-jentil.md) | olentzero-last-jentil |

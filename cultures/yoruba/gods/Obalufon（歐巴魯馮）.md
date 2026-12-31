@@ -1,31 +1,44 @@
-# Obalufon（歐巴魯馮）
+# Obalufon（歐巴魯馮）— Ife 的早期君王與神化祖先
 
-## 屬性
+- **文化：** 約魯巴神話 (Yoruba Mythology)
+- **身分：** 傳說中的 Ife 君王，死後受祀
+- **關聯：** 加冕、和平、鑄銅、串珠與織布
 
-Obalufon（亦稱 Obalufon Alaiyemore）是約魯巴（Yoruba）伊費（Ife）傳統中的**工藝、藝術與和平之王之神**。與奧杜杜瓦（Oduduwa）以降的王權神話並行，Obalufon 代表另一條權力源流：**以工匠之手、面具之靈與治癒之力治國**，而非以征戰立國。他既是神祇，也是傳說中的歷史君王——伊費王朝早期多位國王交替使用 Obalufon / Oduduwa 之名，象徵兩股治國風範的輪替。
+## 兩位 Obalufon
 
-其名詞源常被拆解為 *oba*（王）+ *lufon*/**alaiyemore**（「在世者之主」或「先知先覺者」），暗示他同時是王者、匠人與預言者。Obalufon 亦被視為**烏來德面具**（Ulike/Ila-Mu）傳統的起源神：伊費著名的黃銅彩色面具（lajuwa／複合頭像）上，一再出現 Obalufon 的標誌性容貌，被研究者視為「王室面具文化之父」。
+口述傳統中有父子兩代：Obalufon I（Ogbogbodirin）繼 Odudua 之後為王，治績不振，國家開始分裂；其子 Obalufon II，別名 Alaiyemore，是 Ife 第三位統治者，以「兩度為王」著稱。這些是口述歷史，年代與細節不能當作確證的史實。
 
-## 神話事蹟
+## Obalufon II 的故事
 
-- **青銅與黃銅的發現**：Obalufon 與煉銅術深深相連，伊費出土的大量高品質黃銅頭像被歸於其庇佑；他被稱頌為「黃銅的發現者」與造型藝術的啟蒙者，伊費工匠尊其為祖師。
-- **和平之王的治世**：相傳他用堆積小山丘、拋擲棕櫚葉等智慧方式化解伊費與鄰城的紛爭，以「示弱取信」代替戰爭；此形象與奧貢（Ogun）的刀劍開路、香戈（Shango）的雷電威權形成治國典範的對照。
-- **面具與治癒**：烏來德面具在伊費承載占卜、醫治與祖先溝通的功能，Obalufon 也被奉為醫治之神之一，吞劍起死等巫術工匠神話與其關聯。
+依 Suzanne Preston Blier 整理的 Ife 傳述，Obalufon II 被 Oranmiyan 廢黜，其後復位，使城中各派和解。爭端背後是 Odudua 一系外來勢力與本地居民的衝突。傳說本地人一方的婦女 Moremi 讓自己被俘，藉此得知對方虛實；她後來協助 Obalufon 重返王位，部分說法並稱兩人成婚。復位後的治世以安定見稱。
 
-## 跨文化對應
+## 崇拜與加冕
 
-| 文化 | 神祇 | 對應面向 |
-|------|------|---------|
-| 希臘 | 赫菲斯托斯（Hephaistos） | 工匠始祖、神工冶煉、貌醜而巧 |
-| 埃及 | 普塔（Ptah） | 工藝與創造之神、聖職司 | 
-| 印度 | 毘首羯磨（Viśvakarman） | 宇宙工匠、一切技藝之神 |
-| 芬蘭 | 伊爾馬里寧（Ilmarinen） | 鍛造天空、技藝始祖 |
-| 日本 | 天目一箇神 | 鍛冶與工藝之祖神 |
+Obalufon 被視為良政之神，也是串珠、鑄銅與織布工藝的守護者。Ife 的加冕儀式中，王冠從 Obalufon 神龕請出，再於 Obatala 神廟授予新王；其祭司家族在典禮中扮演重要角色。
+
+## 銅面具
+
+Ife 有一件真人大小、以近乎純銅鑄成的面具，工藝極精，常被定年於 12 至 15 世紀。1937 年 Ife 王發表時指它是 Obalufon II，並稱它鑄成後一直供奉在王宮的 Omirin 室祭壇上；傳述又以他為當地鑄銅的創始者。Blier 認為面具可能用於加冕儀式。學者對其原始用途看法不一：Frank Willett 曾提出葬儀假說，後來表示其功能並不確定。身分認定主要依王室傳述，沒有同時代文字佐證。
+
+## 名稱與史料
+
+Blier 指出名字中的 Oba 即「王」，顯示這位人物與 Ife 統治緊密相連；別名 Alaiyemore 則牽涉 Ife 本地居民與外來勢力的爭端。相關敘述主要靠口述傳統、王室說法與神龕儀式保存，她認為各說之間有相當的一致性，但也提醒用口述材料追溯史事有其限制。
+
+Ife 周邊的鑄銅與陶塑人像常被放在同一脈絡中討論，但能否指認特定人物，仍須逐件判斷。
+
+## 跨文化比較
+
+| 傳統 | 與王權和工藝相關的神化君王 | 可比之處 |
+|---|---|---|
+| 約魯巴 | Obalufon | 和平復位，工藝守護 |
+| 約魯巴 | Shango | Oyo 王死後成為雷神 |
+| 中國 | 黃帝 | 傳說君王，後世歸以諸多發明 |
+
+Obalufon 與 Shango 同屬由王成神的例子，性格一重調和，一重雷霆威力。
+
+相關頁面：[Odùduwà](oduduwa.md)、[Obatala](obatala.md)、[Oranmiyan](oranmiyan.md)。
 
 ## 參考文獻
 
-1. Willett, Frank. *Ife in the History of West African Sculpture*. London: Thames & Hudson, 1967.
-2. Blier, Suzanne Preston. "Kings, Crowns, and Rights of Succession: Obalufon Arts at Ife and Other Yoruba Centers." *The Art Bulletin* 57 (1985).——Obalufon 面具與伊費加冕禮制、十六王國王冠的直接專論
-3. Blier, Suzanne Preston. "Art in Ancient Ife, Birthplace of the Yoruba." *African Arts* 45, no. 4 (2012).
-4. Beier, Ulli. *The Origin of the Yoruba*. Lagos: Nigerian Publishing Company, 1971.
-5. Idowu, E. Bolaji. *Olodumare: God in Yoruba Belief*. London: Longman, 1973.
+- Blier, Suzanne Preston. "Kings, Crowns, and Rights of Succession: Obalufon Arts at Ife and Other Yoruba Centers." *The Art Bulletin* 67, no. 3 (1985): 383–401（[PDF](https://www.suzanneprestonblier.com/uploads/1/2/5/9/125984883/blier_1985_kings_crowns_and_rights_of_succession_obalufon_arts_at_ife_and_other_yoruba_centers_1.pdf)）。
+- Blier, Suzanne Preston. *Art and Risk in Ancient Yoruba: Ife History, Power, and Identity, c. 1300*. Cambridge University Press, 2015。

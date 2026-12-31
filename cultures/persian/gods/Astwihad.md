@@ -46,7 +46,7 @@
 - **斯拉奧沙 (Sraosha) 與拉什努 (Rashnu)**：善方的程序官——引路與秤量，正是切線者的鏡像對抗
 - **達埃納 (Daena)**：靈魂在橋頭遇見的良心化身——執行官切斷身體，良心卻以生前所為的形貌迎接靈魂
 
-延伸閱讀：[弗拉肖凱雷提：宇宙的最終更新](../stories/frashokereti-final-renovation.md)（死亡職位的裁撤公告）；[analyses/demons-evil-spirits-comparative.md](../../../analyses/demons-evil-spirits-comparative.md)（惡魔的跨文化分工）；[analyses/origin-of-death.md](../../../analyses/origin-of-death.md)（「死亡為何進入世界」的比較神話學）。
+延伸閱讀：[弗拉肖凱雷提：宇宙的最終更新](../stories/frashokereti-final-renovation.md)（死亡職位的裁撤公告）；[analyses/demons-evil-spirits-comparative.md](../../../analyses/demons-evil-spirits-comparative.md)（惡魔的跨文化分工）；[analyses/origin-of-death.md](../../../analyses/deaths-mistake-premature-mortality-comparative.md)（「死亡為何進入世界」的比較神話學）。
 
 ## 參考來源
 

@@ -64,7 +64,7 @@
 ## 相關主題
 
 - 納斯塔森碑（[stories/nastasen-dream-investiture.md](../stories/nastasen-dream-investiture.md)）
-- 神權與王權的界面（[comparisons/sacred-kingship-global.md](sacred-kingship-global.md)）
+- 神權與王權的界面（[comparisons/sacred-kingship-global.md](../gods/Royal-Cult.md)）
 - 邊境神與邊境守護（[comparisons/frontier-fortress-gods-global.md](frontier-fortress-gods-global.md)）
 - 聖婚作為政治聯盟（[comparisons/divine-consort-alliance-comparative.md](divine-consort-alliance-comparative.md)）
 - 巡遊與節慶的神學（[stories/apedemak-victory.md](../stories/apedemak-victory.md)）

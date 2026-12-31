@@ -35,7 +35,7 @@
 - **安 An（蘇美）**：地位最高卻很少行動的天神，實權交給恩利爾；不過安有神廟與祭祀。
 - **昊天上帝（中國）**：同樣是崇高而少有情節的天，但由天子定期祭祀，約魯巴則沒有任何人代表眾人祭祀奧洛倫。
 
-更廣的討論見[非洲至高神比較](../comparisons/非洲至高神比較.md)與[退居的至高神](../comparisons/remote-supreme-deity-pattern.md)。
+更廣的討論見[非洲至高神比較](../comparisons/remote-supreme-deity-pattern.md)與[退居的至高神](../comparisons/remote-supreme-deity-pattern.md)。
 
 ## 相關神祇
 
@@ -43,7 +43,7 @@
 - **[奧倫米拉](Orunmila.md)**：掌握他對命運的安排。
 - **[埃舒](埃舒.md)**：在神與人之間傳遞祭品與訊息。
 
-另見約魯巴專區的[奧洛倫](../../yoruba/gods/olorun.md)與[奧洛杜馬雷](../../yoruba/gods/olodumare.md)。
+另見約魯巴專區的[奧洛倫](../../yoruba/gods/olodumare.md)與[奧洛杜馬雷](../../yoruba/gods/olodumare.md)。
 
 ## 出現在
 

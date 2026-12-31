@@ -180,9 +180,9 @@ Mircea Eliade 在《比宗教中的模式》（Patterns in Comparative Religion,
 | [世界樹](cosmic-tree-world-tree.md) | 建木、Yggdrasil 為天梯的「有機原型」 |
 | [宇宙橋](cosmic-bridge-myths-comparative.md) | Bifröst 為天梯的「水平變體」 |
 | [三層宇宙](three-tiered-cosmos-comparative.md) | 天梯是三層宇宙結構的垂直連接線 |
-| [聖山](sacred-mountains.md) | 崑崙、須彌為天梯的「山岳原型」 |
+| [聖山](world-mountain-axis-mundi-comparative.md) | 崑崙、須彌為天梯的「山岳原型」 |
 | [語言混淆](language-confusion-myths.md) | 巴別塔為「被懲罰的天梯」 |
-| [死亡起源](origin-of-death.md) | 天梯斷裂常與死亡的出現同步 |
+| [死亡起源](deaths-mistake-premature-mortality-comparative.md) | 天梯斷裂常與死亡的出現同步 |
 | [聖殿建築](sacred-architecture-temple-myths.md) | 神塔、金字塔為天梯的建築化投射 |
 | [薩滿教](shamanism-in-myth.md) | 薩滿攀樹升天為天梯的個體實踐版本 |
 

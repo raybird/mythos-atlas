@@ -126,7 +126,7 @@
 - [四季流轉——跨文化神話中的季節神祇比較分析](seasonal-deities-comparative.md)
 - [銜尾蛇與永恆循環：跨文化神話中的 Ouroboros 與迴歸時間觀](ouroboros-eternal-return.md)
 - [亡者的年度歸訪：跨文化亡靈節慶比較分析](festivals-of-the-dead-comparative.md)
-- [災變年代學：神話背後的時間層](mythological-catastrophe-timeline.md)
+- [災變年代學：神話背後的時間層](flood-myths-geological-origins.md)
 
 ## 參考文獻
 

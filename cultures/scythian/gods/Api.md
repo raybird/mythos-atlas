@@ -1,48 +1,40 @@
-# Api — 斯基泰地母
+# Api（阿庇）— 斯基泰的大地女神
 
 - **文化：** 斯基泰神話 (Scythian Mythology)
-- **職掌：** 大地、水、生育
-- **希臘對應：** Gaia
-- **梵文對應：** Prithvi
+- **職掌：** 大地（現代研究認為也與水有關）
+- **希臘對應：** Gaia（蓋亞）
 
-## 概述
+## 史料
 
-Api（或 Apia）是斯基泰神話中的地母神，同時也掌管原始水域。希羅多德將其與希臘的 Gaia（大地女神）等同，並指出斯基泰人認為 Api 是 Papaios 的妻子。在創世序列中，Api 與 Papaios 居於第二層級，僅次於 Tabiti。她既是大地之母，也是 Borysthenes（第聶伯河）河神的女兒——這使她在斯基泰人的世界觀中同時連結土地與水域。
+關於 Api，最直接的材料只有希羅多德（Herodotus）《歷史》卷四第 59 節的一小段。他列出斯基泰人所祭的神：最重要的是 Hestia，其次是 Zeus 與大地，並說斯基泰人認為大地是 Zeus 的妻子；接著才是 Apollo、天上的 Aphrodite、Heracles 與 Ares。他隨後給出斯基泰語名稱：Hestia 叫 Tabiti，Zeus 叫 Papaios，大地叫 Api。
 
-## 神話事蹟
+同一節還說，斯基泰人除了 Ares 之外，不為諸神立神像、祭壇或神廟。因此 Api 沒有可以確認的神像或聖所，希羅多德也沒有為她講述任何獨立的故事。
 
-Api 與 Papaios 的聖婚是斯基泰創世神話的核心情節。兩者結合生育了始祖英雄 Targitaus，後者成為斯基泰人的祖先。在第一個起源神話版本中，Targitaus 被描述為「Zeus（Papaios）與 Borysthenes 河神之女（即 Api）的兒子」，將大地、河流與天父三者串聯為一體。
+## 與起源傳說的關係
 
-在第二個起源神話（蛇足女神版本）中，半蛇半人的女神可能為 Api 的另一化身——蛇足女神被稱為「這片土地的女主人」，她與 Heracles（即 Targitaus 的希臘對應）結合生了三位斯基泰分支民族的祖先。蛇足女神的蛇尾形象象徵她與大地的深層連結（蛇為地底生物），同時呼應希臘的 Echidna。
+卷四第 5 節記斯基泰人自述：此地第一個人是 Targitaos，他的父母是 Zeus 與 Borysthenes 河（今聶伯河）的女兒；希羅多德本人表示不相信。原文只稱這位母親是「河的女兒」，沒有說她就是 Api。第 8 至 10 節另記黑海希臘人的版本：Heracles 在洞中遇到上身為女、下身為蛇的生物，生下三子。她自稱獨掌這片土地，但原文同樣沒有給她名字。
 
-## 跨文化對應
+有些研究者把這兩位女性和 Api 聯繫起來，認為她們反映同一位與土地、河水相關的女性神格。這是現代的推論，不是古典作者的說法。
 
-| 文化 | 對應神祇 | 共通點 |
-|------|----------|--------|
-| 希臘 | Gaia | 地母、眾神之母 |
-| 印度 | Prithvi | 大地女神、與天父配對 |
-| 蘇美 | Ki（或 Ninhursag） | 地母、生育 |
-| 埃及 | Nut（或 Geb） | 天地配對 |
-| 中國 | 后土 | 大地之神 |
-| 北歐 | Jörð | 大地女神、索爾之母 |
+## 名稱與性格
 
-Api 的名稱在斯基泰語中與「水」同源，暗示她與原始水域的深層關聯。這呼應了斯基泰創世中水元素的核心地位——大地自水中浮現，Api 作為地母同時是水之化身。
+Askold Ivantchik 在《伊朗百科全書》的條目中指出，斯基泰神名多半可追溯到伊朗語根，可信程度高低不一；Api 通常被理解為水與大地的神祇。常見的詞源解釋把這個名字和伊朗語的「水」（*āp-）連在一起。這樣一來，Api 可能兼有「大地」與「水」兩面，而希羅多德以 Gaia 翻譯她時只呈現了前一面。詞源本身是構擬，不能單憑它補出神話情節。
 
-## 相關神祇
+## 跨文化比較
 
-- Papaios（天父，配偶）
-- Tabiti（至高女神）
-- Targitaus（子）
-- 蛇足女神（可能的化身）
+「天父與地母成對」的格局可以和幾個傳統對照，但只能作類型比較：
 
-## 出現在
+| 傳統 | 配對 | 出處 |
+|---|---|---|
+| 斯基泰 | Papaios 與 Api | 《歷史》4.59 |
+| 希臘 | Ouranos 與 Gaia | 赫西俄德《神譜》 |
+| 吠陀印度 | Dyaus 與 Prithivi | 《梨俱吠陀》 |
 
-- 希羅多德《歷史》卷四
-- 斯基泰創世神話
-- 金器天降神話（背景）
+需要注意的是，希羅多德把 Api 的丈夫對應為 Zeus，而在希臘神譜裡 Gaia 的配偶是 Ouranos，不是 Zeus。可見希臘語對譯只取了各神最顯著的特徵，兩套親屬關係並不逐一相合。
 
-## 參考來源
+相關頁面：[Papaios](Papaios.md)、[Targitaus](Targitaus.md)、[蛇足女神](蛇足女神.md)。
 
-- Herodotus, *Histories* 4.59
-- Dumézil, G. *The Destiny of the Warrior*
-- 希羅多德《歷史》王以鑄譯本
+## 參考文獻
+
+- Herodotus. *Histories* 4.5–10, 4.59. Trans. G. C. Macaulay, 1890（[Project Gutenberg](https://www.gutenberg.org/ebooks/2707)）。
+- Ivantchik, Askold. "Scythians iii. Spiritual Culture, Religion, and Art." *Encyclopaedia Iranica*, 2018（[線上版](https://www.iranicaonline.org/articles/scythians/scythians-iii-spiritual-culture-religion-and-art/)）。

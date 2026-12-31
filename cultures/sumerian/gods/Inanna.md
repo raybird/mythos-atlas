@@ -1,35 +1,50 @@
-# Inanna — 愛情與戰爭之星
+# Inanna（伊南娜）— 愛與戰爭的女神
 
-Inanna（阿卡德語 Ishtar）是蘇美神話中最複雜且最具活力的女神，司掌愛情、美貌、性、戰爭與金星。
+- **文化：** 蘇美神話
+- **阿卡德對應：** Ishtar
+- **聖城：** 烏魯克
+- **天體：** 金星
 
-## 神格與屬性
+## 性格
 
-- **類別：** 愛情女神、戰爭女神、金星神
-- **象徵：** 金星（晨星/昏星）、八芒星、蘆葦束、獅子
-- **聖城：** 烏魯克（Eanna 神廟）
-- **對應：** 阿卡德 Ishtar、腓尼基 Astarte、希臘 Aphrodite、羅馬 Venus
+Inanna（ETCSL 作 Inana）掌性愛、戰爭與金星，是蘇美文學中故事最多的女神。她既是新娘與情人，也是令諸山戰慄的戰士。
 
-## 神話敘事
+## 下冥界
 
-### 下冥界
-Inanna 為擴張權力而下冥界，經歷七門剝奪——每過一門卸下一件服飾與權力象徵。最終赤裸裸跪於冥后 Ereshkigal 面前，遭審判後被殺，屍體懸掛於壁上。三日後其侍從 Ninšubur 求援於諸神，Enki 以泥土製作兩個無性生物帶食物與生命之水至冥界救回 Inanna。惟冥界要求以替代者交換，Inanna 返鄉後發現丈夫杜穆茲未悲傷，遂將他交付冥界——後來同意半年替代，成為季節神話。
+《Inana 下冥界》中，她捨棄各城神廟，帶上七項神力與飾物前往姊妹 Ereshkigala 的國度，事先囑咐侍臣 Ninshubur：若不歸返就向諸神求救。她過七道門，每門被取去一件服飾，最後赤身被七位判官注視而死，屍體掛在鉤上。三天三夜後 Ninshubur 求援，只有 Enki 出手：他用指甲縫裡的泥造出 kurgara 與 galatura，帶著生命之草與生命之水救活她。
 
-### 聖婚儀式
-蘇美最重要的宗教儀式之一是 Inanna 與杜穆茲的聖婚。國王每年代表杜穆茲與 Inanna 的女祭司進行性禮儀式，象徵土地豐饒與王權正統。
+冥界規定離開者須交出替身。她在返途中放過為她服喪的人，卻發現丈夫 Dumuzid 衣飾華麗端坐如常，便把他交給惡鬼。最終安排為 Dumuzid 與其姊妹各在冥界半年。
 
-### 金星戰士
-Inanna 同時是戰神。史詩「Inanna 與 Ebih」中，她獨自征服不服從的山脈。她的戰鬥口號「戰爭是我的舞蹈，雨水是我的矛」展現了她是何等好戰的女神。
+## 奪取神力與征山
 
-## 跨文化對應
+《Inana 與 Enki》中，她到 Eridu 作客，接受醉中的 Enki 贈與大批 me，乘天舟運回烏魯克。《Inana 與 Ebih》中，Ebih 山不向她俯首，她不顧 An 的勸阻，摧毀此山。
 
-| 蘇美 Inanna | 對應神祇 | 文化 |
+## 聖婚
+
+Ur III 至 Isin 王朝的讚歌描寫君王以 Dumuzi 的身分與女神結合，以求國土豐饒，例如 Iddin-Dagan 的讚歌。這類儀式實際如何舉行，是否有女祭司代表女神，學界仍有爭論，不宜斷言每年舉行真人性儀。
+
+## 解讀
+
+下冥界故事結尾的替身安排，常被拿來解釋季節更替。這篇文本本身的重點是冥界的規則：離開者必須有人替代，連天后也不例外。Dumuzid 被選中，原因是他沒有表現哀悼。半年輪替的說法來自殘缺的結尾段落，把它直接讀成植物枯榮的神話，需要保留。
+
+傳世作品中，Ur 大祭司 Enheduanna 名下的讚歌《對 Inanna 的頌揚》是研究這位女神的重要材料；歌中祭司在流亡之際向女神求助，顯示個人的信仰與政治衝突如何交織。
+
+金星的晨昏兩相，也使她常被呼作清晨與傍晚的女主人。
+
+## 跨文化比較
+
+| 傳統 | 女神 | 可比之處 |
 |---|---|---|
-| 金星/愛情/戰爭女神 | Ishtar / Astarte / Aphrodite / Venus | 近東/歐洲 |
-| 下冥界→死而復活 | 歐西里斯 | 埃及 |
-| 聖婚儀式 | 聖婚（Hieros Gamos） | 多地文化 |
-| 七門剝奪 | 七層煉獄淨化 | 但丁《神曲》 |
+| 阿卡德 | Ishtar | 同一女神傳統，有下冥界故事 |
+| 腓尼基 | Astarte | 愛與戰爭 |
+| 希臘 | Aphrodite | 愛與金星；與 Adonis 的半年分離情節相近 |
+
+相關頁面：[冥界下降](../comparisons/underworld-descent.md)。
 
 ## 參考文獻
 
-- Diane Wolkstein & Samuel Noah Kramer《Inanna: Queen of Heaven and Earth》
-- 伊南娜下冥界史詩泥板
+- "Inana's descent to the nether world" (t.1.4.1). *The Electronic Text Corpus of Sumerian Literature*, University of Oxford（[原文與英譯](https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.4.1)）。
+- "Inana and Enki" (t.1.3.1). *The Electronic Text Corpus of Sumerian Literature*, University of Oxford（[原文與英譯](https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.3.1)）。
+- "Inana and Ebiḫ" (t.1.3.2). *The Electronic Text Corpus of Sumerian Literature*, University of Oxford（[原文與英譯](https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.3.2)）。
+- "A šir-namursaĝa to Ninsiana for Iddin-Dagan (Iddin-Dagan A)" (t.2.5.3.1). *The Electronic Text Corpus of Sumerian Literature*, University of Oxford（[原文與英譯](https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.2.5.3.1)）。
+- Black, Jeremy, and Anthony Green. *Gods, Demons and Symbols of Ancient Mesopotamia: An Illustrated Dictionary*. British Museum Press, 1992.

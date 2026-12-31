@@ -98,7 +98,7 @@
 
 把這幾批材料並列後，可以看到圓環引出的問題相當有限：它圈住了誰、是否完整、有幾層。亞述學者、漢代注家與亞里斯多德都盯著環上的缺口，得出的卻分別是國王平安、圍城可解與風將從那邊來。暈的「意義」並不附在光學現象上，它來自觀看者當時正在擔心的事。
 
-相關文章：[太陽神話](sun-myths.md)、[月亮神話](moon-myths.md)、[神諭、預言與占卜](oracle-prophecy-divination-myths.md)。
+相關文章：[太陽神話](../themes/solar-deities.md)、[月亮神話](moon-myths.md)、[神諭、預言與占卜](oracle-prophecy-divination-myths.md)。
 
 ## 參考文獻
 

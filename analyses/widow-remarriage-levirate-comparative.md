@@ -130,7 +130,7 @@ Nuer 的做法是這個母題最徹底的迴避。依 E. E. Evans-Pritchard 的�
 
 申命記 25 的結構值得單獨抽取。條款預設了拒絕，並為拒絕設定了執行機制，而**機制的執行者是寡婦**：她脫鞋、吐唾、宣告。若條款只是想保證服從，最有效的方式是由公權或男性親屬執行；文本卻把權力交給當事人，等於承認「必須由受損的一方親手完成羞辱，才能使羞辱生效為社會事實」。
 
-三個細節都可讀出這個意圖：吐唾的對象是「臉面」（pānāw），即公開的社會身份，不是身體；宣告句「這個人是這樣的人」把判斷權交給寡婦發言；結尾「大腿被打開」是對生育與性能力的公開標記。換言之，這不是暴力，而是**儀式化的社會除籍**——它把「不繼承」寫成一項公開可讀的特徵，因此無法被家族內部私下了結。相關的禁忌打破與世代污穢邏輯，可對照本專案[禁忌打破神話](taboo-breaking-myths-comparative.md)與[被詛咒的血脈](cursed-bloodlines-generational-curse-comparative.md)。
+三個細節都可讀出這個意圖：吐唾的對象是「臉面」（pānāw），即公開的社會身份，不是身體；宣告句「這個人是這樣的人」把判斷權交給寡婦發言；結尾「大腿被打開」是對生育與性能力的公開標記。換言之，這不是暴力，而是**儀式化的社會除籍**——它把「不繼承」寫成一項公開可讀的特徵，因此無法被家族內部私下了結。相關的禁忌打破與世代污穢邏輯，可對照本專案[禁忌打破神話](taboo-transgression-comparative.md)與[被詛咒的血脈](cursed-bloodlines-generational-curse-comparative.md)。
 
 ### 3. 誰的貞節：血脈的不對稱
 
@@ -215,7 +215,7 @@ Ovid, *Metamorphoses* I 的人類世代序列末尾，銅器與鐵器兩段合�
 - [神聖的亂倫：兄妹婚與近親婚姻母題](divine-incest-sibling-marriage-comparative.md)——血內婚，與本文處理的姻親交接構成正反兩端。
 - [聖婚（Hieros Gamos）：神聖婚姻的跨文化比較](sacred-marriage-across-cultures.md)——把寡婦的處置放回「婚姻作為宇宙論事件」的框架。
 - [神聖王權：跨文化比較](sacred-kingship-comparative.md)——寡婦守護繼承人作為王權合法化的一條路徑。
-- [第一場喪禮：喪葬儀式起源的跨文化神話比較](first-funeral-burial-rites-myths-comparative.md)——喪期計時的儀式背景。
+- [第一場喪禮：喪葬儀式起源的跨文化神話比較](cremation-burial-comparative.md)——喪期計時的儀式背景。
 - [不安的亡魂：跨文化幽靈神話比較分析](ghosts-restless-dead-comparative.md)——salan 幽靈配偶在亡魂觀中的位置。
-- [禁忌打破神話](taboo-breaking-myths-comparative.md)——申命記羞辱儀式作為制度性除籍的對照。
+- [禁忌打破神話](taboo-transgression-comparative.md)——申命記羞辱儀式作為制度性除籍的對照。
 - [血盟神話：跨文化比較分析](blood-covenant-myths-comparative.md)——《尼雅爾薩迦》以婚約清償血債的另一種解釋。

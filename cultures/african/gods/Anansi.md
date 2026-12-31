@@ -32,7 +32,7 @@
 - **阿索（Aso）**：阿南西的妻子，許多計策的真正提供者。
 - **恩蒂庫馬（Ntikuma）**：阿南西的兒子。
 
-更廣的比較見[騙子神主題](../../../themes/trickster-figures.md)與[非洲騙子神比較](../comparisons/非洲騙子神比較.md)。
+更廣的比較見[騙子神主題](../../../themes/trickster-figures.md)與[非洲騙子神比較](../comparisons/african-trickster-figures.md)。
 
 ## 出現在
 

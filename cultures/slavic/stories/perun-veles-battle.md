@@ -1,37 +1,41 @@
-# Perun 與 Veles 之戰 — 斯拉夫宇宙鬥爭
+# Perun 與 Veles 之戰 — 一個重建的神話
 
-## 故事背景
+## 性質說明
 
-Perun 與 Veles 的永恆鬥爭是斯拉夫神話最核心的敘事，構成了宇宙秩序與混沌交替的基本節奏。此神話通過每年冬春交替時節的儀式被反覆演繹。
+雷神佩倫追擊蛇形對手 Veles，是現代介紹斯拉夫神話時最常見的故事。必須先說明：沒有任何中世紀斯拉夫文獻敘述過這場戰鬥。它是蘇聯語言學家 V. V. Ivanov 與 V. N. Toporov 在 20 世紀依比較方法重建的「基本神話」。
 
-## 神話敘事
+## 重建出的情節
 
-### 天界秩序
-Perun 高居世界樹頂端的天界，統轄天空、雷電與正義。Veles 則蟄伏於樹根之下的冥界，掌管水、牲畜與財富。
+依這一重建，雷神居於高處（山上、樹頂），對手居於低處（水邊、樹根）。對手奪走牲畜，或在某些版本中奪走雷神的家人或雨水。雷神持雷電追擊，對手不斷躲藏，藏身於樹、石、人、獸之中。雷神一一擊打，最後將對手擊敗，被奪之物得到釋放，雨水降下；對手退回水中或地下，並未永遠消滅，故事因此可以循環。
 
-### 偷竊
-一年初始，Veles 化為巨蛇攀爬世界樹，偷竊 Perun 的兒子或牲畜（一說偷竊降雨之水）。他吞食萬物，將秩序化為混沌。大地陷入混亂與乾旱。
+以上是綜合多種材料拼出的大綱，各學者的復原細節不一，不應當作一篇傳世故事引用。
 
-### 追擊
-Perun 發現失竊後，駕馭四馬戰車（一說騎牡羊）持雷霆戰斧從天追擊。Veles 不斷變形逃逸：化為蛇躲入樹洞、化為馬奔入森林、化為人藏於村莊。Perun 的每一次雷擊都劈開 Veles 的藏身之處。
+重建的吸引力在於它能把零散現象串起來：條約中兩神並舉、雷神居高而牲畜神像不在山丘上、基督教化後聖伊利亞承接雷神形象。但每一項單獨看都有別的解釋。
 
-### 決戰與降雨
-Perun 最終以雷電劈開最後一棵樹（或岩石），擊中 Veles。Veles 墜入冥界，Perun 釋放被竊的雨水降臨大地。春季隨之降臨，萬物復甦。Veles 雖敗但未曾被消滅，仍蟄伏於樹根與水底，等待下一次循環。
+## 依據的材料
 
-## 文化意義
+| 材料 | 提供什麼 | 限度 |
+|---|---|---|
+| 《往年紀事》條約 | 佩倫與牲畜神 Volos 並舉受誓 | 沒有說兩神敵對 |
+| 立陶宛民間故事 | Perkūnas 追打躲藏的 Velnias | 屬波羅的，不是斯拉夫 |
+| 斯拉夫民歌、咒語、謎語 | 雷擊蛇或惡物的母題 | 採集時代晚，多已基督教化 |
+| 《梨俱吠陀》 | Indra 殺 Vritra、釋放河水 | 印歐比較，相距遙遠 |
 
-此神話不僅解釋冬春交替的氣候變遷，更是正義戰勝混沌的道德寓言。Perun 與 Veles 的二元對立反映了斯拉夫人將宇宙理解為持續鬥爭而非靜態秩序的哲學觀。
+## 學界評價
+
+Ivanov 與 Toporov 1974 年的研究使這一模型廣為人知，Gieysztor 等人的斯拉夫神話綜述也加以討論。批評者質疑用普遍原型串聯零散相似點的方法，認為這樣幾乎能在任何材料中找到所要的結構。介紹時應把它視為一個有影響力的假說。
+
+通俗讀物常進一步添上世界樹、四馬戰車、每年固定日期的爭鬥等細節，這些超出了文獻所能支持的範圍。
 
 ## 跨文化平行
 
-| 元素 | 斯拉夫 | 對應文化 |
-|---|---|---|
-| 雷神屠蛇釋水 | 因陀羅斬 Vrtra | 印度 |
-| 蛇神偷竊觸發鬥爭 | Loki 偷竊 Freyja 項鍊 | 北歐 |
-| 變形追逐 | Proteus 與 Menelaus | 希臘 |
-| 秩序 vs 混沌戰鬥 | Marduk vs Tiamat | 巴比倫 |
+雷神或風暴神戰勝蛇形怪物的故事在印歐語系內外都很常見：吠陀的 Indra 與 Vritra、北歐的 Thor 與 Jörmungandr、赫梯的風暴神與 Illuyanka。其中只有部分包含「奪牛」或「釋水」的情節，結局也不同：Thor 與世界蛇在諸神黃昏同歸於盡，Indra 則一擊分出勝負。
 
-## 參考來源
+相關頁面：[Perun](../gods/Perun.md)、[Veles](../gods/Veles.md)、[雷神與雷電神話](../../../analyses/thunder-gods.md)。
 
-- 普洛柯比烏斯《哥德戰爭史》
-- Boris Uspenskij《Perun 與 Veles 二元對立》
+## 參考文獻
+
+- Ivanov, V. V., and V. N. Toporov. *Issledovaniia v oblasti slavianskikh drevnostei*. Nauka, 1974。
+- Gieysztor, Aleksander. *Mitologia Słowian*. Wydawnictwa Artystyczne i Filmowe, 1982。
+- Cross, Samuel Hazzard, and Olgerd P. Sherbowitz-Wetzor, trans. *The Russian Primary Chronicle: Laurentian Text*. Mediaeval Academy of America, 1953，907 年條（[PDF](https://www.mgh-bibliothek.de/dokumente/a/a011458.pdf)）。
+- West, M. L. *Indo-European Poetry and Myth*. Oxford University Press, 2007（"Storm and Stream" 章）。

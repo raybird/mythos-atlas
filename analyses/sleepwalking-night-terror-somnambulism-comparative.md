@@ -133,7 +133,7 @@
 
 - [夜魔與魅魔：夢中交合與睡眠癱瘓的跨文化神話比較分析](nightmare-incubus-succubus-cross-cultural.md)
 - [不寐之夜：失眠、守夜與夜間清醒的跨文化神話學](insomnia-sleepless-vigil-night-watch-comparative.md)
-- [睡眠與夢：跨文化神話中的夜間意識](sleep-dreams-mythology.md)
+- [睡眠與夢：跨文化神話中的夜間意識](dream-mythology-comparative.md)
 - [夢境神話：跨文化比較分析](dream-mythology-comparative.md)
 - [聖睡托夢：跨文化神話中的夢境孵化儀式](dream-incubation-sacred-sleep.md)
 - [宇宙神夢：世界作為神聖夢境的跨文化比較](cosmic-dream-world-as-divine-dreaming-comparative.md)

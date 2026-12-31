@@ -15,7 +15,6 @@
 | [earth-diver-creation-comparative](earth-diver-creation-comparative.md) | earth-diver-creation-comparative |
 | [hunting-goddesses-comparison](hunting-goddesses-comparison.md) | hunting-goddesses-comparison |
 | [inuit-creation-comparative](inuit-creation-comparative.md) | inuit-creation-comparative |
-| [ocean-goddesses-global](ocean-goddesses-global.md) | ocean-goddesses-global |
 | [polar-bear-arctic-comparison](polar-bear-arctic-comparison.md) | polar-bear-arctic-comparison |
 | [sila-wind-consciousness-cross-culture](sila-wind-consciousness-cross-culture.md) | sila-wind-consciousness-cross-culture |
 | [sun-moon-myths-world](sun-moon-myths-world.md) | sun-moon-myths-world |

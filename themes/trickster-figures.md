@@ -70,7 +70,7 @@
 ## 延伸閱讀
 
 - [騙子原型：越界者、混沌製造者與文化英雄](../analyses/trickster-archetype-comparative.md)
-- [騙子原型：神話中的界線跨越者](../analyses/trickster-across-cultures.md)
+- [騙子原型：神話中的界線跨越者](../analyses/trickster-archetype-comparative.md)
 - [文化英雄：盜火、農耕與文明奠基者](culture-hero.md)
 - [約魯巴神話 (Yoruba Mythology)](../cultures/yoruba/index.md)
 - [北歐神話 (Norse Mythology)](../cultures/norse/index.md)

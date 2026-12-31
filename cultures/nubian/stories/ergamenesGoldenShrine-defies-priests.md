@@ -69,7 +69,7 @@
 
 ## 相關主題
 
-- [神聖王權的跨文化比較](../comparisons/sacred-kingship-global.md)
+- [神聖王權的跨文化比較](../gods/Royal-Cult.md)
 - [外來征服者與神授王權](../comparisons/foreign-conqueror-divine-investiture-comparative.md)
 - [納帕塔的阿蒙](../gods/Amun-of-Napata.md)
 - [王室崇拜](../gods/Royal-Cult.md)

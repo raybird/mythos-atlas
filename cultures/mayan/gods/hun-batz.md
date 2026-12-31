@@ -1,43 +1,40 @@
-# Hun Batz — 渾巴茨（吼猴神）
+# Hun Batz（一吼猴）與 Hun Chouen
 
-Hun Batz（渾巴茨）是瑪雅神話中的吼猴神，司掌藝術、書寫、繪畫、舞蹈與編織。他與其孿生兄弟 Hun Chouen（渾楚恩）同為藝術與知識的守護神，在《波波爾·烏》神話中扮演重要角色。
+- **文化：** 基切 (K'iche') 馬雅神話
+- **身分：** 藝匠與樂師的守護者
 
-## 神格與屬性
+## 概述
 
-- **類別：** 藝術神、書寫神、舞蹈守護神
-- **象徵：** 吼猴、畫筆、書卷、樂器
-- **對應方位：** 與 Hun Chouen 共同守護藝術領域
+Hun Batz 與 Hun Chouen 是 Hun Hunahpu 和妻子 Xbaquiyalo 所生的兩個兒子，也就是英雄雙子 Hunahpu、Xbalanque 的異母兄長。《波波爾·烏》稱讚他們通曉一切技藝：吹笛、歌唱、書寫繪畫、雕刻、做玉石與金銀工。batz' 指吼猴。
 
-## 神話敘事
+## 故事
 
-### 孿生藝術之神
-Hun Batz 與 Hun Chouen 為 Hun Hunahpú（一戌阿普）與其妻所生之子，是英雄雙子 Hunahpú 與 Xbalanqué 同父異母的兄長。二位兄長擅長吹奏笛子、歌唱與繪畫，在藝術領域享有盛名。他們的技藝來自父親的傳承，在當時的人類與神靈之間備受推崇。
+父親喪命冥界後，兄弟倆由祖母 Xmucane 撫養。異母弟弟出生，他們心生嫉恨：把嬰兒丟到蟻丘和荊棘上，長大後又讓弟弟出外打鳥獵食，自己奏樂享用。雙子決定反制。他們聲稱射下的鳥卡在樹上，請兄長上樹取回。樹忽然不斷長高，兄長下不來；弟弟教他們解開腰布繫在腰下，布端垂成尾巴，兩人就變成了猴子。
 
-### 轉化為猴
-當英雄雙子 Hunahpú 與 Xbalanqué 降生後，Hun Batz 與 Hun Chouen 因嫉妒弟弟們的特殊能力，時常欺凌二人。英雄雙子決定報復——他們設局引誘兄長進入叢林，施展法術將其轉化為吼猴。自此，Hun Batz 與 Hun Chouen 以猴形在樹林間生活，永遠無法返回人類社會，成為藝術與自然的連結象徵。
+雙子奏起樂曲喚他們回家，猴兄弟隨樂起舞，滑稽的模樣讓祖母忍不住大笑。幾次之後，他們一去不返。原書並沒有把他們的結局寫成單純的懲罰：後世的吹笛者、歌者、書寫者與雕刻匠仍要向他們祈求。
 
-### 猴神崇拜
-在古典瑪雅藝術中，Hun Batz 常被描繪為手持書卷或畫筆的猴形神祇。瑪雅抄本中頻繁出現猴形書記官的形象，印證了吼猴神與書寫藝術的密切關聯。後古典時期，Hun Batz 的信仰與瑪雅文士階層緊密相連，成為知識傳承的神聖守護者。
+## 與古典期藝術
 
-## 跨文化對應
+古典期彩陶上常見持筆、捧抄本的猴形書吏。Michael Coe 1977 年的研究把這類圖像與《波波爾·烏》中的兩兄弟聯繫起來。兩者相隔數百年，這種對應是有力的詮釋，但圖中的猴神不一定就叫這兩個名字。
 
-| 瑪雅 Hun Batz | 對應神祇 | 文化 |
-|---|---|---|
-| 書寫與藝術之神 | 托特（Thoth，智慧與文字） | 埃及 |
-| 猴子神／藝術守護 | 倉頡（文字創造） | 中國 |
-| 藝術知識之神 | 薩拉斯瓦蒂（Saraswati，智慧文藝） | 印度 |
-| 孿生藝術神 | 卡斯托爾與波魯克斯（Castor & Pollux） | 希臘 |
-| 書吏守護神 | 納比（Nabu，書寫） | 美索不達米亞 |
+## 故事的兩面
 
-## 相關神祇
+這段插曲一方面是兄弟倫理的教訓：兄長輕賤幼弟、不分勞動成果，因此失去人的身分。另一方面，敘述者刻意保留他們的尊榮，稱他們才藝卓絕，也交代祖母的傷心與忍不住的笑聲。表演引人發笑的猴舞，和中美洲節慶中的舞蹈傳統可能有關。
 
-- **Hun Chouen：** 孿生兄弟，同為藝術守護神
-- **Hunahpú 與 Xbalanqué：** 同父異母的弟弟，英雄雙子
-- **Itzamna：** 瑪雅智慧之神，文字與曆法的賜予者
+在曆法上，batz' 也是 260 日曆中的日名之一，許多高地社群至今仍把這一天和手藝、紡線聯繫起來。這屬於後世民族誌的觀察，不能直接當作原書內容。
+
+## 比較觀察
+
+埃及的 Thoth 有時以狒狒形象庇護書吏，同樣把靈長類與文字連在一起。這屬於平行現象，沒有歷史傳播的依據。
+
+讀者可以把它看作對藝術起源的解釋：技藝的祖師雖已離開人間社會，仍在工匠的祈請中受到紀念。
+
+## 相關條目
+
+- [嫉妒的兄長變成猴子](../stories/jealous-brothers-become-monkeys.md)
 
 ## 參考文獻
 
-- Tedlock, Dennis. *Popol Vuh: The Definitive Edition of the Mayan Book of the Dawn of Life*. Touchstone, 1996.
-- Coe, Michael D. *The Maya*. Thames & Hudson, 2015.
-- Miller, Mary, and Karl Taube. *An Illustrated Dictionary of the Gods and Symbols of Ancient Mexico and the Maya*. Thames & Hudson, 1997.
-- Thompson, J. Eric S. *Maya History and Religion*. University of Oklahoma Press, 1970.
+- Christenson, Allen J., trans. *Popol Vuh: The Sacred Book of the Maya*. University of Oklahoma Press, 2007.
+- Tedlock, Dennis, trans. *Popol Vuh: The Mayan Book of the Dawn of Life*. Touchstone, 1996.
+- Coe, Michael D. "Supernatural Patrons of Maya Scribes and Artists." 1977, pp. 327–347.

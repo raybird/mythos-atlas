@@ -76,7 +76,7 @@
 ## 延伸閱讀
 
 - [世界山與宇宙軸](../analyses/world-mountain-axis-mundi-comparative.md)
-- [聖山](../analyses/sacred-mountains.md)
+- [聖山](../analyses/world-mountain-axis-mundi-comparative.md)
 - [山神比較](../analyses/mountain-deities-comparative.md)
 - [天梯神話](../analyses/sky-ladder-heaven-ladder-comparative.md)
 - [天孫降臨](../cultures/japanese/stories/天孫降臨.md)

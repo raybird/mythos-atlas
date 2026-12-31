@@ -1,36 +1,45 @@
-# Enki — 智慧、水與文明之神
+# Enki（恩基）— 淡水與智慧之神
 
-Enki（阿卡德語 Ea）是蘇美神話中最仁慈也最睿智的神祇。他司掌淡水、智慧、技藝與魔法，是人類的創造者與保護者。
+- **文化：** 蘇美與阿卡德神話
+- **阿卡德名：** Ea
+- **聖城：** Eridu；居所為地下淡水 Abzu
 
-## 神格與屬性
+## 造人
 
-- **類別：** 水神、智慧神、文明賜予者
-- **象徵：** 山羊魚、流水中手持花瓶
-- **聖城：** 埃里都（Eridu，Abzu 神廟）
-- **聖數：** 40
+《Enki 與 Ninmah》說，眾神苦於挖渠堆泥的勞役而抱怨，睡在深淵中的 Enki 被母親 Namma 喚醒。他讓母親揉取 Abzu 上的泥，由生育女神掐分塑形、Ninmah 協助，造出能替眾神挑籃勞作的人。其後 Enki 與 Ninmah 飲酒鬥技：Ninmah 造出有缺陷的人，Enki 一一為他們安排生計；輪到 Enki 造出一個無法站立、進食的生命時，Ninmah 卻無法安置。
 
-## 神話敘事
+阿卡德語《Atra-hasis》是另一版本：以一位被殺之神的血肉和泥，由母神造人。
 
-### 創造人類
-諸神需要勞動者供應飲食，但苦於自身勞作。Enki 以其智慧設計：利用被殺的叛神（Kingu 或 We）之血肉混合黏土塑造人類。此舉使諸神免於勞役，但也將人類本質打上「神血與塵土」的雙重印記。
+## 分定世界
 
-### 洪水預警
-當 Enlil 決定以洪水毀滅人類時，Enki 違背眾神決議，以隱晦的暗示預警 Ziusudra/阿特拉哈希斯：「蘆葦牆啊……拆除房屋建造船隻。」此舉保存了人類的種子，展現 Enki 對人類的慈愛。
+《Enki 與世界秩序》中，他乘船巡行，為蘇美與各地定命運，使牲畜繁殖、田地豐產，並分派諸神職掌；Inana 抱怨自己未得職分，他則列舉她已有的權能。《Inana 與 Enki》又說，Enki 在宴飲中把一批又一批 me（文明與制度的神力，包括各種工藝）贈給 Inana；酒醒後派使者追回未果，寶物運抵烏魯克。
 
-### Me 的賜予
-Enki 保管所有 Me（文明法則，包括音樂、文字、冶煉、性愛、審判等一百多項）。他將其賜予人類，使人類從野蠻走向文明。但在一個故事中，Inanna 以醉酒之計從 Enki 處騙取 Me 帶往烏魯克，Enki 醒後後悔追趕但未能奪回。
+## 洪水
 
-## 跨文化對應
+在蘇美洪水故事中，諸神決定毀滅人類後，Ziusudra 王在牆邊聽到警告——對牆說話是迴避誓言的辦法。大水持續七天七夜，之後日神 Utu 現身，Ziusudra 向他獻祭。泥板殘缺，警告者一般認定為 Enki。《Atra-hasis》中同樣是 Enki 借蘆葦牆向主角示警。
 
-| 蘇美 Enki | 對應神祇 | 文化 |
+## 形象特點
+
+這幾則故事中的 Enki 有共同的行事方式：受人請求才起身，想出的辦法常是迂迴的。造人時他讓生育女神動手；下冥界救人時他用指甲縫的泥造出兩個不起眼的使者；洪水前他對牆說話。同時他也並非全能無失：宴席上贈出 me 之後懊悔，鬥技中造出的生命讓雙方都難以收拾。智慧、技藝與酒後失度並存，使他的性格在蘇美諸神中格外鮮明。
+
+藝術圖像中常見他肩頭湧出水流、水中有魚，對應他作為深淵淡水之主的身分。
+
+神廟方面，他的聖所在南方的 Eridu，傳統上被視為最古老的城市之一，《Inana 與 Enki》正以該城為贈寶場景。
+
+## 跨文化比較
+
+| 傳統 | 助人的智慧者 | 行為 |
 |---|---|---|
-| 智慧神、人類創造者 | 普羅米修斯 | 希臘 |
-| 以黏土造人 | 女媧摶土造人 | 中國 |
-| 違抗天命拯救人類 | 普羅米修斯盜火 | 希臘 |
-| 淡水與智慧之神 | 阿普蘇（Abzu）→智慧 | 埃及（Thoth） |
+| 美索不達米亞 | Enki／Ea | 造人、示警洪水 |
+| 希臘 | Prometheus | 盜火，並指示 Deukalion 造箱避洪 |
+| 印度 | 魚（《百道梵書》1.8.1） | 向 Manu 示警洪水 |
+
+Enki 多在神界體制內以巧計行事，少有受罰情節，這與 Prometheus 遭鎖縛不同。
 
 ## 參考文獻
 
-- 薩繆爾·諾亞·克萊默《歷史始於蘇美》
-- 阿特拉哈希斯史詩
-- Enki 與 Ninmah 造人神話泥板
+- "Enki and Ninmaḫ" (t.1.1.2). *The Electronic Text Corpus of Sumerian Literature*, University of Oxford（[原文與英譯](https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.1.2)）。
+- "Enki and the world order" (t.1.1.3). *The Electronic Text Corpus of Sumerian Literature*, University of Oxford（[原文與英譯](https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.1.3)）。
+- "Inana and Enki" (t.1.3.1). *The Electronic Text Corpus of Sumerian Literature*, University of Oxford（[原文與英譯](https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.3.1)）。
+- "The Flood story" (t.1.7.4). *The Electronic Text Corpus of Sumerian Literature*, University of Oxford（[原文與英譯](https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.7.4)）。
+- Lambert, W. G., and A. R. Millard. *Atra-ḫasīs: The Babylonian Story of the Flood*. Clarendon Press, 1969.

@@ -156,10 +156,10 @@
 
 ## 相關主題
 
-- [太陽神話](sun-myths.md)
+- [太陽神話](../themes/solar-deities.md)
 - [月亮神話](moon-myths.md)
 - [神聖數字與宇宙秩序](sacred-numbers-cosmic-order.md)
-- [聖山](sacred-mountains.md)
+- [聖山](world-mountain-axis-mundi-comparative.md)
 - [世界樹](cosmic-tree-world-tree.md)
 - [神聖舞蹈](sacred-dance-mythology.md)
 - [音樂起源神話](music-origin-myths.md)

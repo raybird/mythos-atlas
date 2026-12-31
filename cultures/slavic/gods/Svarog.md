@@ -1,34 +1,42 @@
-# Svarog — 斯拉夫天火之神
+# Svarog（斯瓦羅格）— 與火和鍛造相關的神
 
-Svarog 是斯拉夫神話中的天火與鍛造之神，被視為宇宙秩序與技藝的奠基者。他可能是斯拉夫最高神的原型之一。
+- **文化：** 斯拉夫神話 (Slavic Mythology)
+- **職掌：** 鍛造與火（依對譯推知）
+- **主要史料：** 《希帕提烏斯編年史》1114 年條
 
-## 神格與屬性
+## 史料
 
-- **類別：** 天火神、鍛造神、太陽神
-- **象徵：** 鐵砧、鎚子、太陽
-- **後代：** Dažbog（太陽神，Svarog 之子）
+Svarog 的主要材料只有一段。《希帕提烏斯編年史》在 1114 年條談到天降異物的傳聞時，引用 Malalas 編年史的斯拉夫譯文作類比。引文說，洪水與語言混亂之後，含（Ham）族的 Mestraim 先作王，其後是 Hermes，再後是 Hephaestus，埃及人稱他為 Svarog；他之後由兒子繼位，名叫「太陽」，人稱 Dazhbog。
 
-## 神話敘事
+依 Malalas 的故事，Hephaestus 在位時鉗子從天而降，人們從此能鍛造鐵器；他也立下婚姻的法令。斯拉夫譯者以 Svarog 對譯 Hephaestus，因此一般推論 Svarog 與火和鍛造有關。需要分清：鉗子與婚姻法的情節屬於拜占庭編年史中的 Hephaestus，不是獨立流傳的斯拉夫神話。
 
-### 天火降臨
-Svarog 身為天界鍛造者，從天降下金屬工具與冶煉技術，教導人類從石器時代進入金屬文明。此「文明盜火者」角色類似希臘普羅米修斯，但 Svarog 是自願賜予而非盜竊。
+## Svarozhich
 
-### Svarog 與 Dažbog
-《希帕提烏斯編年史》記載：「太陽王之名為 Dažbog……Svarog 之子。」Svarog 被比擬為希臘赫菲斯托斯（火神/鍛造神）。Dažbog 則被比擬為阿波羅（太陽神）。此父子關係暗示從初始天火到終日運行的太陽的宇宙過渡。
+另有 Svarozhich（「Svarog 之子」或「小 Svarog」）一名。東斯拉夫的講道文獻用它稱呼受崇拜的火；西斯拉夫方面，Merseburg 主教 Thietmar 在 11 世紀初記 Redarii 人聖城 Riedegost 的主神為 Zuarasici。參見 [斯瓦羅日奇](斯瓦羅日奇.md)。
 
-### 太陽戰士
-斯拉夫人視太陽為 Svarog 之孫，每日駕車穿越天空。冬季太陽力量衰弱，春季復甦。Svarog 在冬至儀式中被祈求使太陽重生。
+## 爭議
 
-## 跨文化對應
+有學者懷疑，單憑 1114 年的注解能否證明東斯拉夫確有名為 Svarog 的大神；注解的作者已把眾神當作古代人王。也有學者把他視為天神或最高神，依據主要是名稱的詞源推測，而詞源本身並無定論。他不在 980 年 Vladimir 的神像名單上。
 
-| 斯拉夫 Svarog | 對應神祇 | 文化 |
+## 為何材料如此少
+
+東斯拉夫沒有留下異教時期自己的文字紀錄，今日所見多出自受洗之後的教會文人。他們提到舊神時，目的在於譴責或把眾神解釋為古代凡人，很少描述祭儀與故事。Malalas 譯文的處理正是後一種：眾神成了依次在位的埃及君王。因此，通俗讀物中 Svarog 打造世界、賜人犁具、冬至時使太陽重生等敘述，都沒有中世紀文獻依據。
+
+西斯拉夫的 Zuarasici 有神廟與軍旗等具體記載，但那是另一地區、由德意志主教寫下的情形，不能直接當作東斯拉夫 Svarog 的祭儀。
+
+## 跨文化比較
+
+| 傳統 | 鍛造之神 | 代表事蹟 |
 |---|---|---|
-| 天火與鍛造神 | 赫菲斯托斯 | 希臘 |
-| 賦予人類冶金技術 | 普羅米修斯（盜火） | 希臘 |
-| 天火→太陽的神聖傳承 | Atum→Ra | 埃及 |
-| 鐵砧與鎚 | 伏爾坎（Vulcan） | 羅馬 |
+| 斯拉夫 | Svarog | 僅見於對譯 Hephaestus 的注解 |
+| 希臘 | Hephaestus | 鑄造眾神器物，《伊利亞德》卷十八造 Achilles 之盾 |
+| 波羅的 | Teliavelis（Kalvelis） | 鍛造太陽並拋上天空 |
+
+立陶宛的鍛匠造日故事，同樣見於 Malalas 斯拉夫譯文的另一段插注，常與 Svarog、Dazhbog 的父子關係對照。進一步比較見 [斯拉夫神聖鐵匠](../comparisons/slavic-divine-smith-fire-comparative.md)。
 
 ## 參考文獻
 
-- 希帕提烏斯編年史（後 1114 年插入）
-- 瓦茨拉夫·哈薩克《斯拉夫神詞典》
+- 《希帕提烏斯編年史》1114 年條所引 Malalas 編年史斯拉夫譯文（*Polnoe sobranie russkikh letopisei*, vol. 2）。
+- Álvarez-Pedrosa, Juan Antonio, ed. *Sources of Slavic Pre-Christian Religion*. Brill, 2021（[出版社頁面](https://www.degruyterbrill.com/document/isbn/9789004441385/html)）。
+- Thietmar of Merseburg. *Chronicon* 6.23。
+- Gieysztor, Aleksander. *Mitologia Słowian*. Wydawnictwa Artystyczne i Filmowe, 1982。

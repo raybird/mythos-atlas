@@ -78,7 +78,7 @@
 ## 延伸閱讀
 
 - [雙生神明：跨文化神話中的神聖雙子母題比較分析](../analyses/divine-twins-comparative.md)
-- [神話中的雙生子](../analyses/twin-myths.md)
+- [神話中的雙生子](../analyses/divine-twins-comparative.md)
 - [跨文化比較：英雄雙子與雙生神祇](../cultures/mayan/comparisons/divine-twins-world-comparison.md)
 - [印度神話 (Hindu Mythology)](../cultures/hindu/index.md)
 - [波羅的神話 (Baltic (Lithuanian/Latvian) Mythology)](../cultures/baltic/index.md)

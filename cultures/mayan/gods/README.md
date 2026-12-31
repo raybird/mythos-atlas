@@ -15,7 +15,6 @@
 | [God-L](God-L.md) | God-L |
 | [Hachakyum](Hachakyum.md) | Hachakyum |
 | [Hero-Twins](Hero-Twins.md) | Hero-Twins |
-| [Hun-Pic-Tok](Hun-Pic-Tok.md) | Hun-Pic-Tok |
 | [Hunab-Ku](Hunab-Ku.md) | Hunab-Ku |
 | [Hunahpu](Hunahpu.md) | Hunahpu |
 | [Huracan](Huracan.md) | Huracan |

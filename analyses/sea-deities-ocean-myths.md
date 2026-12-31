@@ -107,7 +107,7 @@
 3. Doniger, W. (2009). *The Hindus: An Alternative History*. Oxford University Press.
 4. Frazer, J. G. (1922). *The Golden Bough: A Study in Magic and Religion*. Macmillan.
 5. Herskovits, M. J. (1938). *Dahomey: An Ancient West African Kingdom*. J. J. Augustin.
-6. Laugrand, F. & Oosten, J. (2008). *The Sea Woman: Sedna in Inuit Shamanism and Art*. University of Manitoba Press.
+6. Laugrand, F. & Oosten, J. (2009). *The Sea Woman: Sedna in Inuit Shamanism and Art in the Eastern Arctic*. University of Alaska Press.
 7. Long, C. H. (1963). *Alpha: The Myths of Creation*. George Braziller.
 8. Mac Cana, P. (1970). *Celtic Mythology*. Hamlyn.
 9. Tregear, E. (1891). *The Maori-Polynesian Comparative Dictionary*. Lyon and Blair.

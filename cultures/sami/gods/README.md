@@ -11,9 +11,7 @@
 | [Jahbme-akka](Jahbme-akka.md) | Jahbme-akka |
 | [Juoksáhkká](Juoksáhkká.md) | Juoksáhkká |
 | [Leaibolmmai](Leaibolmmai.md) | Leaibolmmai |
-| [Maattarahkka](Maattarahkka.md) | Maattarahkka |
 | [Mannu](Mannu.md) | Mannu |
-| [Radien-ahkku](Radien-ahkku.md) | Radien-ahkku |
 | [Radien](Radien.md) | Radien |
 | [Rana-Nieida](Rana-Nieida.md) | Rana-Nieida |
 | [Ruohtta](Ruohtta.md) | Ruohtta |

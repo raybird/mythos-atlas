@@ -4,7 +4,7 @@
 
 許多狩獵民族相信，野獸和魚不是無主的資源，而是歸某位神靈管轄。獵人能不能滿載而歸，取決於這位「動物之主」（master of animals）是否願意放出動物，而祂的態度又取決於人類怎麼對待獵物。阿伊努（Ainu）的神謠把這層關係講得格外具體：鹿和魚被粗魯對待，會哭著回去告狀，天上的神就不再把牠們送下來。
 
-本頁先看阿伊努文本，再與因紐特、克里、喬治亞和亞馬遜的例子對照。熊的送靈儀式另有專頁，見[熊崇拜的全球比較](bear-cult-global.md)與[送熊祭](../stories/iyomante-bear-festival.md)。
+本頁先看阿伊努文本，再與因紐特、克里、喬治亞和亞馬遜的例子對照。熊的送靈儀式另有專頁，見[熊崇拜的全球比較](../../../analyses/bear-myths-comparative.md)與[送熊祭](../stories/iyomante-bear-festival.md)。
 
 ## 阿伊努的文本
 
@@ -52,9 +52,9 @@
 
 ## 相關條目
 
-- [熊崇拜的全球比較](bear-cult-global.md)
+- [熊崇拜的全球比較](../../../analyses/bear-myths-comparative.md)
 - [神聖鮭魚比較](sacred-salmon-comparative.md)
-- [狩獵女神比較](hunt-goddess-global.md)
+- 狩獵女神比較
 - [動物之主的比較分析](../../../analyses/master-of-animals-comparative.md)
 
 ## 參考文獻

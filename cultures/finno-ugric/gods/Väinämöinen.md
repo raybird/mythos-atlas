@@ -1,38 +1,38 @@
-# Väinämöinen（韋伊內邁寧）
+# Väinämöinen（維內莫伊寧）
 
-- **文化：** 芬蘭-烏戈爾神話 (Finno-Ugric Mythology)
-- **職掌：** 吟唱、智慧、魔法、文化英雄
+- **文化：** 芬蘭與卡累利阿傳統
+- **身分：** 年老的智者、歌手與咒術師，《卡勒瓦拉》的核心人物
 
 ## 概述
 
-Väinämöinen 是芬蘭民族史詩《卡勒瓦拉》的核心人物，被描述為永恆的智者、第一位吟遊詩人與文化的創始者。他在水之母 Ilmatar 的膝上漂浮多年後誕生，一出生便擁有超凡的智慧與吟唱能力。Väinämöinen 被描繪為白鬚長者，聲音如洪鐘，他的吟唱（laulu）具有改變現實的魔法力量——他能以歌聲創造船隻、馴服野獸、甚至擊退敵人。他的象徵物包括五弦康特勒琴（kantele），這是他以巨梭魚的頷骨與少女頭髮製成的魔法樂器。在芬蘭神話中，Väinämöinen 是連接神界與人界的中介人物——他既非純粹的神也非凡人，而是介於二者之間的文化英雄原型。
+Väinämöinen 生下來就是老人：母親懷他極久，他在腹中又待了三十個寒暑才自行掙出（第 1 詩篇）。他的力量來自語言，只要知道事物的起源並唱出來，就能支配它。Agricola 1551 年把 Äinemöinen 列為 Häme 一地的神，說他編作歌詩；史詩則把他寫成有血有肉、屢屢求婚失敗的英雄。他究竟原本是神、薩滿式的歌者，還是傳說化的人物，學界意見不一。
 
-## 神話事蹟
+## 主要事蹟
 
-Väinämöinen 的神話事蹟貫穿《卡勒瓦拉》全書。他出生後即離開母親，踏上充滿冒險的旅途。他前往波赫尤拉（Pohjola，北國）向 Louhi 女主人求婚，Louhi 提出鍛造 Sampo（魔法磨）作為條件——Väinämöinen 無法親自完成，故尋找鐵匠 Seppo Ilmarinen 協助。Väinämöinen 以吟唱魔法擊敗敵手 Joukahainen，將後者吞入沼澤直至其獻出妹妹 Aino——但 Aino 不願嫁給老人，投水自盡化為鮭魚。Väinämöinen 三度進入 Tuonela（冥界）取得魔法咒語。他與 Ilmarinen、Lemminkäinen 聯手前往波赫尤拉奪回 Sampo——海戰中 Sampo 破碎，碎片沉入大海，部分沖上海岸成為芬蘭的財富。最後 Väinämöinen 在基督教象徵的「瑪麗亞之子」誕生後，乘銅船離去，留下康特勒琴作為人民的遺產。
+- **歌唱較量（第 3 詩篇）：** 年輕的 Joukahainen 前來挑戰，被他用歌聲一步步陷入沼澤，只得許諾把妹妹 Aino 嫁給他。Aino 不願嫁老人，最後投水（第 4 詩篇）。
+- **取咒詞（第 16、17 詩篇）：** 造船缺詞，他先下冥界無功而返，再走進沉睡巨人 Antero Vipunen 的肚腹，在裡面開爐敲打，逼巨人把歌謠全部唱出來。
+- **造琴（第 40、41 詩篇）：** 用巨梭魚的顎骨製成康特勒琴 (kantele)，彈奏時鳥獸魚蟲乃至水中女主人都來傾聽。
+- **奪取 Sampo（第 42、43 詩篇）：** 他與 Ilmarinen、Lemminkäinen 航向北地取走 Sampo，歸途中 Louhi 化身巨鳥追擊，寶物破碎落海。
+- **離去（第 50 詩篇）：** Marjatta 因吞食越橘而生子，孩子被立為卡累利亞之王，Väinämöinen 乘銅船遠去，把琴與歌留給人民，並預言有一天還會被需要。
 
-## 跨文化對應
+最後一段常被讀作異教時代向基督教讓位的寓言。
 
-| 文化 | 對應角色 | 共通點 |
-|------|----------|--------|
-| 希臘神話 | Orpheus（奧菲斯） | 吟唱魔法、下冥界 |
-| 凱爾特神話 | Taliesin（塔利埃辛） | 吟遊詩人、智慧變形 |
-| 印度神話 | Nārada（那羅陀） | 漫遊智者、吟唱 |
-| 北歐神話 | Odin（奧丁） | 智慧追尋者、犧牲求知識 |
-| 中國神話 | 伏羲 | 文明始祖、教導人民 |
+## 失敗的一面
 
-## 相關神祇
+這位智者並非無往不利。他向 Aino 求婚釀成悲劇；向北地姑娘求親時被出難題，造船途中斧頭砍傷膝蓋，血流不止，最後靠老人唱出鐵的起源才止住（第 8、9 詩篇）；姑娘後來選了 Ilmarinen。史詩藉這些挫折區分兩種能力：咒詞可以馴服自然，卻換不到別人的心意。
 
-- **Ilmatar**（空氣之母）——Väinämöinen 的母親
-- **Seppo Ilmarinen**（鐵匠）——結拜兄弟／戰友
-- **Lemminkäinen**（戰士）——冒險同伴
-- **Louhi**（波赫尤拉女主人）——對手／求婚對象
-- **Joukahainen**——詛咒 Väinämöinen 的年輕吟唱者
-- **Aino**——Joukahainen 的妹妹，投水自盡
+## 比較觀察
 
-## 參考來源
+以歌聲改變自然，令人想起希臘的 Orpheus；老者以知識而非武力取勝，又近似北歐 Odin 求取秘法。不過 Väinämöinen 的咒術有一套明確邏輯：先唱出對象的起源，再加以制服，這和波羅的海芬蘭語族的治病咒歌實踐相通，是 Siikala 等學者以薩滿傳統解讀卡勒瓦拉歌謠的重要依據。
 
-- 《卡勒瓦拉》(Kalevala) 第一至第五十章
-- 《卡勒瓦拉》口傳版本的芬蘭民俗記錄 (Suomen kansan vanhat runot)
-- Elias Lönnrot 編纂的《卡勒瓦拉》序言
-- Martti Haavio《Väinämöinen: 芬蘭眾神中的永恆智者》
+## 相關條目
+
+- [Tuoni](Tuoni.md)
+- [SeppoIlmarinen](SeppoIlmarinen.md)
+
+## 參考文獻
+
+- *Kalevala: The Epic Poem of Finland*. Translated by John Martin Crawford, 1888.（Project Gutenberg eBook #5186，本頁詩篇內容據此核對）
+- Lönnrot, Elias. *The Kalevala: An Epic Poem after Oral Tradition*. Translated by Keith Bosley. Oxford University Press, 1989.
+- Siikala, Anna-Leena. *Mythic Images and Shamanism: A Perspective on Kalevala Poetry*. FF Communications 280. Academia Scientiarum Fennica, 2002.
+- Saarikivi, Janne. "Huomioita Agricolan psalttarin esipuheen jumalista."（評注 1551 年神名表）

@@ -1,46 +1,44 @@
-# Papaios — 斯基泰天父
+# Papaios（帕派歐斯）— 斯基泰的天父
 
 - **文化：** 斯基泰神話 (Scythian Mythology)
-- **職掌：** 天空、天父、眾神之父
-- **希臘對應：** Zeus
-- **梵文對應：** Dyaus Pitr
+- **職掌：** 天界之主（現代研究的概括）
+- **希臘對應：** Zeus（宙斯）
 
-## 概述
+## 史料
 
-Papaios（古斯基泰語意為「守護者／父親」）是斯基泰神話中的天父神，地位僅次於 Tabiti。希羅多德將其與希臘的 Zeus 等同。Papaios 與地母 Api 結合，生育了眾神與人類始祖。在創世序列中，Tabiti 居首，Papaios 與 Api 居次，構成斯基泰神話的三層宇宙結構：火（聖性）→ 天父／地母（宇宙父母）→ 眾功能神。
+希羅多德《歷史》卷四第 59 節記載，斯基泰人最敬 Hestia，其次是 Zeus 與大地，並認為大地是 Zeus 的妻子。Zeus 在斯基泰語中叫 Papaios；希羅多德還特別評論說，依他之見這個名字取得十分恰當。一般認為他是覺得這個詞聽來像「父親」。
 
-## 神話事蹟
+斯基泰人不為他立神像、祭壇或神廟，祭祀方式則與多數神祇相同：用繩索絞殺祭牲，再煮肉獻祭（第 59–61 節）。
 
-Papaios 最核心的神話在於他與 Api 的聖婚（hieros gamos）。天地結合生出 Targitaus——斯基泰人的始祖英雄。希羅多德記載的第一個起源神話版本中，Targitaus 為「Zeus（即 Papaios）與 Borysthenes 河神之女」所生。Idanthyrsos 王稱 Papaios 為「斯基泰人的先祖」。Papaios 亦與鳥類和格里芬（griffin）有關聯，這些象徵常見於斯基泰金器與刺青藝術中。
+## 始祖與祖先
 
-Papaios 也掌管誓言的神聖性——在 Tabiti 的爐火之後，對 Papaios 所發的誓言同樣具有束縛力。斯基泰人相信 Papaios 以雷電懲罰背誓者，其形象可能與草原上的雷暴相關。
+第 5 節的起源傳說中，第一個人 Targitaos 是 Zeus 與 Borysthenes 河之女所生。第 127 節又記斯基泰王 Idanthyrsos 回覆波斯王大流士（Darius）：他只承認兩位主人，即「我的祖先 Zeus」與「斯基泰人的女王 Hestia」。兩段合看，Papaios 在王族的自我敘述中是血統的源頭。
 
-## 跨文化對應
+需要留意的是，第 5 節與第 127 節都使用希臘名 Zeus；把它們讀成 Papaios，是依據第 59 節的對應。
 
-| 文化 | 對應神祇 | 共通點 |
-|------|----------|--------|
-| 希臘 | Zeus | 天父、雷電、眾神之王 |
-| 印度 | Dyaus Pitr | 天父、與地母配對 |
-| 羅馬 | Jupiter | 天父、最高神 |
-| 北歐 | Odin | 眾神之父（功能對應） |
-| 中國 | 昊天上帝 | 上天之主宰 |
-| 波斯 | Ahura Mazda | 天界至高神 |
+## 名稱與性格
 
-Papaios 的名稱詞根與印歐語系的「父親」稱謂同源，對應梵文 *pitr*、希臘文 *pater*、拉丁文 *pater*，呈現了印歐神話天父神的一致命名傳統。
+Ivantchik 在《伊朗百科全書》中概括，Papaios 通常被視為天界的主宰。希羅多德沒有敘述他降雷、審判或爭戰的故事，因此不宜把希臘 Zeus 的事蹟套用到他身上。
 
-## 相關神祇
+## 在諸神中的次序
 
-- Tabiti（至高火女神）
-- Api（地母，配偶）
-- Targitaus（子，始祖英雄）
+第 59 節的排序很清楚：Hestia 居首，Papaios 與 Api 這對夫妻次之，其後才是 Oitosyros、Argimpasa 等神。現代研究常據此把斯基泰萬神殿分成三個層級：最高的爐火女神、作為宇宙父母的天與地，以及其餘神祇。這種分層是對名單次序的詮釋，原文只說哪幾位受敬最深，沒有描述神與神之間的統屬，也沒有說其他神是 Papaios 與 Api 的子女。
 
-## 出現在
+另一點值得注意：王族起源傳說把血統追到 Zeus，而不是追到排名第一的 Hestia。兩位神在王權上分工如何，文獻沒有交代。
 
-- 希羅多德《歷史》卷四（第59節）
-- 斯基泰創世神話
+## 跨文化比較
 
-## 參考來源
+| 傳統 | 天父 | 配偶 | 出處 |
+|---|---|---|---|
+| 斯基泰 | Papaios | Api（大地） | 《歷史》4.59 |
+| 吠陀印度 | Dyaus Pitar | Prithivi（大地） | 《梨俱吠陀》 |
+| 羅馬 | Iuppiter | Iuno | 羅馬國家宗教 |
 
-- Herodotus, *Histories* 4.5, 4.59, 4.127
-- Lincoln, B. *Myth, Cosmos, and Society* 印歐神話比較研究
-- West, M. L. *Indo-European Poetry and Myth*
+吠陀的 Dyaus Pitar 與希臘的 Zeus Pater、拉丁的 Iuppiter 在語源上相通，是比較語言學的著名例子。Papaios 與它們的關係則不同：他是在功能上被希臘人譯作 Zeus，名字本身並不是「Dyaus」一系的同源詞。
+
+相關頁面：[天地父母 Papaios 與 Api](../comparisons/天地父母Papaios與Api跨文化比較.md)、[Api](Api.md)、[Targitaus](Targitaus.md)。
+
+## 參考文獻
+
+- Herodotus. *Histories* 4.5, 4.59–61, 4.127. Trans. G. C. Macaulay, 1890（[Project Gutenberg](https://www.gutenberg.org/ebooks/2707)）。
+- Ivantchik, Askold. "Scythians iii. Spiritual Culture, Religion, and Art." *Encyclopaedia Iranica*, 2018（[線上版](https://www.iranicaonline.org/articles/scythians/scythians-iii-spiritual-culture-religion-and-art/)）。

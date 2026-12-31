@@ -78,7 +78,7 @@
 
 ## 延伸閱讀
 
-- [太陽神話](../analyses/sun-myths.md)
+- 太陽神話
 - [神聖戰車與太陽交通工具](../analyses/divine-chariots-solar-vehicles-comparative.md)
 - [捕捉太陽的神話](../analyses/sun-snaring-myths-comparative.md)
 - [日月食神話](../analyses/eclipse-myths.md)

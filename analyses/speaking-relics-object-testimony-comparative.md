@@ -36,7 +36,7 @@
 
 牧人把號角帶到國王面前，歌再次唱起；國王命人掘開橋下，整具骨骼出土，兇手無法否認，被裝入麻袋溺死，被害者的骨殖則改葬於教堂墓地一座漂亮的墳墓。
 
-三個結構性細節值得逐一拆解。其一，**兇手與凶器的不對稱**：殺人的是兄長，但毀滅真相的動作（擊殺、埋藏）也是他做的，而他完全不知道那把黑矛是毀滅他的關鍵——學者葛拉漢·安德森（Graham Anderson）正是以此為據，把「墨勒阿革與卡呂冬野豬」的古希臘故事視為 KHM 28 的可能早型，理由是兩者共有「一根隱藏的、其效力犯罪者本人無從得知的棒狀物」。↔ 這正是「物件作證」母題的核心不對稱：**兇手能摧毀屍體，卻無法預先摧毀自己不知道的那件物證**。其二，**歌重複兩次**：第一次對牧人，第二次對國王——物證必須在兩種場合下重現同一句話，才能從「怪事」升級為「證據」。其三，**結尾的儀式性**：真相曝光之後，並非止於懲罰，而是必須補做被兇手取消的那件事——把骨殖從橋下的黑暗遷回教會墓地。物證的職責不是復仇，而是**恢復正確的葬處**；這使 KHM 28 與 [First Funeral and Burial Rites](first-funeral-burial-rites-myths-comparative.md) 中的整套喪葬規範接軌。
+三個結構性細節值得逐一拆解。其一，**兇手與凶器的不對稱**：殺人的是兄長，但毀滅真相的動作（擊殺、埋藏）也是他做的，而他完全不知道那把黑矛是毀滅他的關鍵——學者葛拉漢·安德森（Graham Anderson）正是以此為據，把「墨勒阿革與卡呂冬野豬」的古希臘故事視為 KHM 28 的可能早型，理由是兩者共有「一根隱藏的、其效力犯罪者本人無從得知的棒狀物」。↔ 這正是「物件作證」母題的核心不對稱：**兇手能摧毀屍體，卻無法預先摧毀自己不知道的那件物證**。其二，**歌重複兩次**：第一次對牧人，第二次對國王——物證必須在兩種場合下重現同一句話，才能從「怪事」升級為「證據」。其三，**結尾的儀式性**：真相曝光之後，並非止於懲罰，而是必須補做被兇手取消的那件事——把骨殖從橋下的黑暗遷回教會墓地。物證的職責不是復仇，而是**恢復正確的葬處**；這使 KHM 28 與 [First Funeral and Burial Rites](cremation-burial-comparative.md) 中的整套喪葬規範接軌。
 
 它的歌謠母體是蘇格蘭與北歐的《The Twa Sisters》（另名 "Binnorie"，Child  ballad no. 2／Roud 3）。姊妹二人同愛一位騎士，騎士選了姐姐；妹妹被推入水中溺死（或依版本為姐姐溺死妹妹），屍體被製成一件樂器——骨骼構架、指骨作琴栓、秀髮作弦、鼻樑作琴橋。琴被放在橋上，**自行演奏**，並以死者的聲音把遇害經過唱出來。這個版本比格林版多出一層殘酷：製造樂器的是**復仇者的父親**，也就是說，那件凶器是在父親手裡一節一節長成的，他完全不知自己做了什麼；毀滅者同時也是造物者。跨語系地看，這個母題在英格蘭、蘇格蘭、丹麥、法羅、冰島、挪威與瑞典都有版本，並在 1812 年被格林兄弟收編為 KHM 28。值得留意的是版本分歧：北歐一支以讓琴身碎裂、屍體毀滅收束（即**重演兇手的動作**），另一支則讓死者復活——這說明在這個母題裡，「真相被公開」不是必然的敘事終局，而是一個必須被談判的結果。樂器作為凶器與作為遺體，是同一件東西；關於它該被演奏還是被砸碎的選擇，就是關於這個母題最終相信司法與否的選擇（另見 [Sacred Strings, Harps and Lyres](sacred-strings-harps-lyres-comparative.md)）。
 
@@ -62,7 +62,7 @@
 
 另一個同樣關鍵的場景是《申命記》19:26 處理「田間有屍首、是誰殺的卻無人知」的情形：全城的人要量算與該地最近的城市，將一頭犢牛的頸子砍斷，並宣告「這是流在野地、無人認領之人的血」——**以一頭無辜牲畜的血，物理性地封存在可能行兇的那塊土地上**。贖罪不能靠儀式、靠赦免，只能靠讓一具新的屍體的血落在同一塊土上。↔ 這與 KHM 28 的結尾構成一組跨文化的對稱：KHM 28 中被取消的葬禮被補做（被害者的骨殖改葬於教堂墓地），申命記中未被認領的命案則被轉化為另一場獻牲——兩者都在回答「沒有活人可指認時，正義如何仍能落地」。
 
-《雅各書》5:4 將這套邏輯延伸到經濟層面：「你們中間有富足的人……欺壓窮人……這些人的口向你們呼叫的哀聲已經達於萬軍之主的耳中。」而在《新約》中，亞伯的獻祭被耶穌基督的挽回祭取代（希伯來書 12:24），使整套贖血機制被內化為神學。這條脈絡與 [Oaths and Curses](oaths-curses-myths.md)、[First Murder and Fratricide](first-murder-fratricide.md)、[Justice and Law](justice-law-comparative.md) 三篇既有分析互相銜接：土地之所以能作證，正因它同時是**犯罪現場、道德見證人與祭祀對象**三者。
+《雅各書》5:4 將這套邏輯延伸到經濟層面：「你們中間有富足的人……欺壓窮人……這些人的口向你們呼叫的哀聲已經達於萬軍之主的耳中。」而在《新約》中，亞伯的獻祭被耶穌基督的挽回祭取代（希伯來書 12:24），使整套贖血機制被內化為神學。這條脈絡與 [Oaths and Curses](oaths-curses-myths.md)、[First Murder and Fratricide](sibling-rivalry-fraternal-conflict-comparative.md)、[Justice and Law](justice-law-comparative.md) 三篇既有分析互相銜接：土地之所以能作證，正因它同時是**犯罪現場、道德見證人與祭祀對象**三者。
 
 ### 六、北極圈原住民：肩胛卜——最「誠實」的骨，以及免責機制
 
@@ -118,12 +118,12 @@
 
 - [Bones Mythology Comparative](bones-mythology-comparative.md)
 - [Tears and Weeping Myths Comparative](tears-weeping-myths-comparative.md)
-- [First Murder and Fratricide](first-murder-fratricide.md)
+- [First Murder and Fratricide](sibling-rivalry-fraternal-conflict-comparative.md)
 - [Oaths and Curses Myths](oaths-curses-myths.md)
 - [Vengeance and Retribution Myths](vengeance-retribution-myths-comparative.md)
 - [Justice and Law Comparative](justice-law-comparative.md)
 - [Oracle Prophecy and Divination Myths](oracle-prophecy-divination-myths.md)
 - [Sacred Strings Harps and Lyres Comparative](sacred-strings-harps-lyres-comparative.md)
-- [First Funeral and Burial Rites Myths](first-funeral-burial-rites-myths-comparative.md)
+- [First Funeral and Burial Rites Myths](cremation-burial-comparative.md)
 - [Cursed Treasure Hoard Mythology Comparative](cursed-treasure-hoard-mythology-comparative.md)
 - [Cursed Bloodlines Generational Curse Comparative](cursed-bloodlines-generational-curse-comparative.md)

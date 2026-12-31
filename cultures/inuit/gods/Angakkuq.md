@@ -1,29 +1,39 @@
 # Angakkuq — 因紐特的薩滿
 
-Angakkuq（安加庫克）是因紐特社會中的薩滿，負責在精神世界與物質世界之間充當橋樑。與其他文化的祭司不同，Angakkuq 的力量來自於個人的靈魂旅程而非世襲地位。
+- **文化：** 因紐特社會 (Inuit)
+- **性質：** 宗教與療癒專家（並非神祇）
 
-## 角色與職責
+## 角色
 
-- **靈魂之旅：** Angakkuq 可靈魂出竅前往海洋之母 Sedna 的深海居所或月界
-- **療癒：** 治療疾病被認為是恢復被偷或被破壞的靈魂
-- **召喚天氣：** 利用力量操控風與天氣
-- **預言：** 預測狩獵成果與未來事件
-- **禁忌解除：** 在族群違反禁忌後進行儀式以恢復平衡
+Angakkuq（複數 angakkuit）藉助靈與人以外的世界往來。常見職務包括尋找病因與治病、在長期風暴或缺獵時施術、查出誰觸犯禁忌，以及造訪海底女主人或月亮。男女都可能擔任。
 
-## 訓練與啟蒙
+## 成為薩滿
 
-未來的 Angakkuq 通常在夢中被召喚。訓練包括禁食、隔離、暴露於極寒以獲得願景。啟蒙過程中，候選人的「靈魂之眼」被打開——他們將被內部怪獸吞噬再生，象徵死亡與重生。
+按 Rasmussen 在伊格盧利克所記，有志者向年長薩滿求教並獻禮。授業期可能很短，期間學徒少食、不得隨意離開座位。老師把學徒眼、腦與臟腑的「靈魂」取出，讓日後的助靈熟悉他。最關鍵的是獲得 qaumaneq（光明）：體內與腦中忽然亮起的神祕光，使他在黑暗中得見遠方、未來和被偷走的靈魂。他還須能在意念中看見自己只剩骨骼，用神聖語言逐一叫出每塊骨頭的名稱。之後仍要獨自到荒野繼續修習。
 
-## 跨文化對應
+## 助靈與降神
 
-| 因紐特 Angakkuq | 對應類別 | 文化 |
-|---|---|---|
-| 靈魂出竅 | 薩滿旅程 | 西伯利亞 |
-| 下冥界見 Sedna | 冥界之旅 | 希臘（Orpheus） |
-| 被吞噬後重生 | 啟蒙儀式 | 多地 |
-| 靈魂之眼 | 第三隻眼 | 印度 |
+Boas 記錄巴芬島薩滿的守護靈有人形、石與熊三類，其中熊靈最強。降神常在熄燈的屋內、簾幕之後進行，在場者聽見聲音由遠而近、屋子搖晃，相信薩滿的靈飛往他處。Boas 也指出表演中運用了模擬遠處人聲的技巧；研究者如今多半避免僅以「騙術」或「真實出神」二分，而注意儀式在社群中的作用。
+
+## 歷史變遷
+
+二十世紀多數因紐特社區改信基督教，公開的薩滿儀式中止。Laugrand 與 Oosten 訪談耆老後指出，這個過程並非單純的取代，部分觀念以新的形式延續。
+
+## 社群中的位置
+
+求助通常要付酬，薩滿也和常人一樣打獵持家。他的權威依靠成效與聲望，旁人可能敬重、也可能懼怕：傳說中就有利用助靈害人的惡薩滿。降神結束後的公開認錯，使疾病與缺糧成為全體需要共同處理的事，薩滿在其中扮演詢問者和裁斷者。
+
+## 比較觀察
+
+西伯利亞薩滿常以鼓與神衣著稱，入巫夢境中也有肢解、重組身體的母題；「看見自己的骨骼」與之相近。比較時宜避免把「薩滿」當成內容一致的單一宗教。
+
+## 相關條目
+
+- [Sedna](Sedna.md)
 
 ## 參考文獻
 
-- Knud Rasmussen《極地之旅》
-- Merete Demant Jakobsen《因紐特薩滿》
+- Rasmussen, Knud. *Intellectual Culture of the Iglulik Eskimos*. Report of the Fifth Thule Expedition 1921–24, vol. VII, no. 1. Gyldendal, 1929.
+- Boas, Franz. *The Central Eskimo*. Sixth Annual Report of the Bureau of Ethnology, 1888.
+- Jakobsen, Merete Demant. *Shamanism: Traditional and Contemporary Approaches to the Mastery of Spirits and Healing*. Berghahn Books, 1999.
+- Laugrand, Frédéric B., and Jarich G. Oosten. *Inuit Shamanism and Christianity: Transitions and Transformations in the Twentieth Century*. McGill-Queen's University Press, 2010.

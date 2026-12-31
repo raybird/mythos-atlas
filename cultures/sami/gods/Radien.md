@@ -1,33 +1,43 @@
-# Radien — 薩米至高天神與造物主
+# Radien（拉迪恩）— 薩米傳教文獻中的最高神
 
-Radien（也稱 Radien-áddjá 或 Ipmil，即「天神」／「祖父神」）是薩米神話中最高的存在。他居住在最高層天，負責創造宇宙、維持秩序並監督萬物運行。Radien 的形象罕見於薩米薩滿鼓的圖案中——通常以圓弧或頂層宇宙象徵呈現，反映了薩米人對至高神的抽象理解。基督教化過程中 Radien 與基督教上帝（Ipmil）逐步融合，使原始多神信仰轉向以 Radien 為獨一神的新薩米宇宙觀。
+- **文化：** 薩米神話 (Sámi Mythology)
+- **其他稱呼：** Radien-attje（父 Radien）、Veralden rade（世界之主）
+- **主要史料：** 17 至 18 世紀斯堪地那維亞傳教紀錄
 
-## 神格與屬性
+## 史料的性質
 
-- **領域：** 天空、宇宙秩序、創造、生命起源
-- **居所：** 最高重天（薩米宇宙分為三至九層天）
-- **象徵：** 薩滿鼓頂層象徵、極晝之光
-- **配偶：** Radien-áhkku（天母）
+薩米人過去沒有以自己的文字記錄宗教。今日所知的 Radien，主要來自傳教時代由挪威與瑞典教會人士寫下的報告，以及薩滿鼓圖像的當代解釋。這些紀錄的目的在於查明並根除「異教」，作者習慣用基督教或古典神話的框架理解所聞；各地薩米社群的信仰也不相同。
 
-## 創世中的角色
+## Jessen 1767 年的敘述
 
-Radien 在世界尚未形成前已存在。他從虛空中召喚來一隻雌性潛水鳥，派遣牠潛入汪洋深處取回少許泥土——這正是大地潛水者（Earth-Diver）創世類型的北極版本。Radien 以泥土塑造大地，將其鋪展在水面上形成可居住的世界。隨後他創造了太陽（Beaivi）與月亮（Máno）為世界帶來光明，並命令大地長出植物、生出動物。人類由 Radien 以泥土與馴鹿骨髓混合製成——薩米傳說中人類的靈魂直接來自 Radien 的呼吸。
+Erik Johan Jessen 在附於 Knud Leem《芬馬克拉普人記述》的論文中，抄錄了一份作者不詳的神祇清單。清單把眾神依所在分層：星空最高處、空中較低處、地面、地下淺處與地下深處。星空中最大的是 Radien。報告者表示，不清楚他是否無所不在，還是只在某一處。
 
-## 與 Radien-áhkku 的關係
+清單所說 Radien 最主要的作為，是在人受胎時差下靈魂。名為 Maderakka（Máttaráhkká）的女神從他那裡接過靈魂，立即交給女兒 Sarakka，由她讓身體在靈魂上生長，直到成為完整的胎兒。人死後在亡者之國停留一段時間，Radien 也會接他們到自己那裡；觸怒諸神者則落入更深的 Rota 之地，不得前往。
 
-Radien 並非孤獨的創世神。他的配偶 Radien-áhkku（天母）協助他維繫宇宙的運轉。二者共同生下了 Rana-Nieida（春之少女／綠色女神），負責每年春季使大地復甦。薩米人將北極極晝視為 Radien 顯現的時刻——當太陽永不落下的夏季到來時，薩米人在聖山（Sieidi）舉行 Thanking 儀式感謝 Radien 的創造恩典。
+清單另提到一位地位稍低的 Radien（原文拼作 Zhioaarve-Radjen），掌管馴鹿的好運；不少薩米人並不區分兩者，以為獻祭的對象就是同一位 Radien。此外有些地區以星期六尊奉 Radien。
 
-## 跨文化對應
+## 世界支柱祭儀
 
-| 薩米 Radien | 對應神祇 | 文化 |
+Uno Holmberg 引傳教士紀錄說，薩米人向最高神 Veralden rade 獻祭，祈求他不要讓天塌下來：祭壇旁豎起分叉的樹或高柱，稱為「世界之柱」，塗上祭牲的血，請神用它支撐世界。北極星在部分地區也有同樣的名稱。Holmberg 認為這套觀念很可能受斯堪地那維亞影響。
+
+## 與基督教的關係
+
+Jessen 抄錄的文字抱怨，有人把「真神」的圖像畫在鼓上 Radien 的旁邊。許多研究者認為，Radien 一家的觀念（父、配偶、子）在形成過程中吸收了基督教的神觀，屬於較晚的層次；吸收到何種程度，仍有爭議。Håkan Rydving 對呂勒薩米地區宗教變遷的研究提醒我們，應把各地區、各年代的材料分開看，不宜合成一部全薩米通用的神譜。
+
+## 跨文化比較
+
+| 傳統 | 高位天神 | 與生命來源的關係 |
 |---|---|---|
-| 至高天神／創世主 | 北歐 Odin | 北歐神話 |
-| 以呼吸賜予人類靈魂 | Jahve／上帝 | 猶太—基督教 |
-| 天空神配偶 Radien-áhkku | 希臘 Hera／北歐 Frigg | 印歐神話 |
-| Earth-Diver 創世模式 | 多種造物主 | 北亞／北美神話 |
+| 薩米 | Radien | 差靈魂下來，由女神賦形 |
+| 猶太與基督教 | 上帝 | 《創世記》2:7 吹生氣入人鼻中 |
+| 芬蘭民間信仰 | Ukko | 主要掌雷與天氣，關乎收成 |
+
+薩米例子的特色是分工：最高神提供靈魂，女神群負責身體與分娩。
+
+相關頁面：[Madderakka](Madderakka.md)、[Väralden Olmai](Väralden%20Olmai.md)、[Ipmil](Ipmil.md)。
 
 ## 參考文獻
 
-- Lars Levi Læstadius《拉普蘭神話殘篇》
-- Juha Pentikäinen《薩米神話與宇宙觀》
-- 米爾恰·伊利亞德《薩滿信仰：古老的入迷技術》
+- Jessen, Erik Johan. "Afhandling om de norske Finners og Lappers hedenske Religion", 頁 409–412，收於 Knud Leem, *Beskrivelse over Finmarkens Lapper*, Copenhagen, 1767（[Project Runeberg](https://runeberg.org/lkfinmarkn/0447.html)）。
+- Holmberg, Uno. *Finno-Ugric, Siberian*. The Mythology of All Races, vol. IV. Marshall Jones, 1927（[掃描本](https://wordandsilence.com/wp-content/uploads/2017/11/mythology-of-all-races-4-finno-ugric-siberian.pdf)）。
+- Rydving, Håkan. *The End of Drum-Time: Religious Change among the Lule Saami, 1670s–1740s*. Almqvist & Wiksell, 1993.

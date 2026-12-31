@@ -86,7 +86,7 @@
 
 ## 延伸閱讀
 
-- [犧牲創世：巨人化生萬物](../analyses/sacrificial-creation.md)
+- 犧牲創世：巨人化生萬物
 - [撕裂祭神：神聖肢解神話跨文化比較](../analyses/sparagmos-dismemberment-comparative.md)
 - [人祭比較](../analyses/human-sacrifice-comparative.md)
 - [拉神毀滅人類（以血色啤酒止殺的對照）](../cultures/egyptian/stories/拉神毀滅人類.md)

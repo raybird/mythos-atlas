@@ -1,36 +1,38 @@
 # Hiisi（希息）
 
-- **文化：** 芬蘭-烏戈爾神話 (Finno-Ugric Mythology)
-- **職掌：** 森林邪靈、惡魔、毀滅力量、考驗英雄的對手
+- **文化：** 芬蘭與卡累利阿民間信仰 (Finnish–Karelian tradition)
+- **性質：** 由聖地名稱演變成的山林超自然存在，後期多帶惡意
 
-## 概述
+## 名稱的演變
 
-Hiisi（複數 Hiidet）是芬蘭-烏戈爾神話中一類惡意的森林精靈或邪惡存在，與基督教傳入後引入的「Piru」（惡魔）概念逐漸融合。Hiisi 居住在森林深處、巨石堆、峽谷與沼澤中——這些地點被稱為「Hiisi 之地」（hiidenmaa）或「Hiisi 的田野」（hiidenpelto）。不同於 Tapio（森林仁慈之神），Hiisi 是獵人與旅者的敵人——他製造迷霧、扭曲路徑、引誘人類進入沼澤死亡。在《卡勒瓦拉》中，Hiisi 的名字常被用來指稱邪惡力量或災難的源頭——Väinämöinen 和 Lemminkäinen 在旅途中多次遭遇 Hiisi 的陷阱與詛咒。
+hiisi 這個詞原先很可能指地點。芬蘭語言學家 Mauno Koski 在 1967 年的博士論文中，依據地名主張它指祭祀場所，或祭祀死者與祖靈的地方；這類地點常是陡峭的石丘或鄰水的小冰磧，部分靠近鐵器時代墓地。考古文獻常簡稱它為基督教之前的聖林或獻祭地。Anna Wessman 重新檢視十四處相關墓地後指出，墓地與 hiisi 的連結仍有爭議，因為那些墓葬和同時期的其他墓地並無明顯差別。詞義的負面色彩多半是基督教時代才形成的：原本標示地點的詞，逐漸變成指稱住在那裡的存在。
 
-## 神話事蹟
+## 文獻中的形象
 
-Hiisi 在《卡勒瓦拉》中最著名的登場是參與「希息的駝鹿」（Hiiden hirvi）的傳說——Hiisi 創造了一隻巨大的金色駝鹿，Lemminkäinen 受命追捕牠。這隻駝鹿擁有超自然的速度與力量，奔跑時森林為之顫動——Lemminkäinen 在追獵過程中學會了 Hiisi 的咒語，最終以滑雪板（suksi）追上並馴服駝鹿。另一個著名故事中，Hiisi 以魔法之箭射傷 Väinämöinen 的馬——這迫使 Väinämöinen 前往 Tuonela（冥界）尋找治癒的咒語。Hiisi 也與「Hiisi 的狼」（Hiiden susi）相關——傳說中這頭狼是 Hiisi 的寵物，在卡累利阿地區橫行。Hiisi 有時被描述為巨大的獨眼或三頭怪物，棲息在特定聖山或巨石遺址——這些地點在基督教時期被視為魔鬼的居所，實則保存了前基督教的 Hiisi 崇拜痕跡。
+1551 年，Mikael Agricola 在芬蘭文《詩篇》序言中列出民間崇拜的神名，把 Hiisi 歸在卡累利阿一組，說他使人能制伏林中的野物。可見在宗教改革時期的記述裡，他仍和狩獵收穫有關，並非單純的魔鬼。
 
-## 跨文化對應
+到了 Lönnrot 編纂的《卡勒瓦拉》，Hisi 多半是危險與災禍的來源：
 
-| 文化 | 對應存在 | 共通點 |
-|------|----------|--------|
-| 北歐神話 | Jötunn（巨人） | 自然力量、敵對英雄 |
-| 希臘神話 | Satyr／Pan（森林神） | 森林居住、引人迷路 |
-| 斯拉夫神話 | Leshy（森林精靈） | 森林主人、迷路誘拐 |
-| 日本神話 | 山姥（Yama-uba） | 山中邪靈 |
-| 凱爾特神話 | 紅帽精靈（Redcap） | 惡意靈體 |
+- **第 8 詩篇：** Väinämöinen 造船時，Hisi 與 Lempo 讓斧頭偏轉，砍傷他的膝蓋。
+- **第 9 詩篇：** 淬鐵時，Hisi 的黃蜂把蛇蟲的毒液帶來，鋼鐵因此變得兇狠傷人。
+- **第 13 至 14 詩篇：** Louhi 要求 Lemminkäinen 捕捉 Hisi 的麋鹿，才肯把女兒嫁給他。Hisi 用朽木做頭、柳枝做角、蘆葦做腿、枯草做筋脈、雛菊做眼睛，拼成這頭獸。英雄踩著滑雪板追捕，失手後向森林之神 Tapio 與女主人 Mielikki 祈求，才終於套住牠。接著他又得為 Hisi 的噴火駿馬上轡。
 
-## 相關神祇
+## 讀法上的提醒
 
-- **Tapio**（森林之神）——Hiisi 的對立面，仁慈的森林力量
-- **Lemminkäinen**（戰士英雄）——多次與 Hiisi 的造物交鋒
-- **Väinämöinen**（智者）——以咒語對抗 Hiisi 的陷阱
-- **Piru**（基督教引入的惡魔）——後期與 Hiisi 疊合
+同一個詞在不同資料裡指涉不同：地名中的 hiisi 是一塊石丘或樹林，Agricola 筆下是受人祭拜的神名，史詩裡的 Hisi 則是麋鹿、駿馬、黃蜂所屬的兇險勢力，有時幾乎和 Lempo、Juutas 互換使用。Juutas 一名來自猶大，正好透露晚期歌謠已混入基督教詞彙。研究時應分開看待，不宜把三個層次拼成一位性格固定的「惡神」。
 
-## 參考來源
+## 比較觀察
 
-- 《卡勒瓦拉》(Kalevala) 第十三至十四詩篇（Hiiden hirvi）
-- Uno Harva《芬蘭-烏戈爾宗教》
-- 芬蘭民間咒語集 Suomen kansan vanhat runot
-- Juha Pentikäinen《芬蘭神話中的 Hiisi》
+希臘語的 nemos、拉丁語的 lucus 也指聖林，但這些詞並沒有像 hiisi 那樣轉為怪物之名。hiisi 的例子顯示，改宗之後舊祭祀地可能連名稱一起被重新評價。這個解釋依賴地名與晚近民俗資料，無法直接還原鐵器時代居民的觀念。
+
+## 相關條目
+
+- [Väinämöinen](Väinämöinen.md)
+- [Ukko](Ukko.md)
+
+## 參考文獻
+
+- *Kalevala: The Epic Poem of Finland*. Translated by John Martin Crawford, 1888.（Project Gutenberg eBook #5186，本頁詩篇內容據此核對）
+- Wessman, Anna. "Iron Age Cemeteries and Hiisi Sites: Is There a Connection?" *Folklore: Electronic Journal of Folklore* 42 (2009).
+- Saarikivi, Janne. "Huomioita Agricolan psalttarin esipuheen jumalista."（評注 1551 年神名表）
+- Harva, Uno. *Suomalaisten muinaisusko*. WSOY, 1948.

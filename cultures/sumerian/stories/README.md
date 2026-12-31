@@ -22,7 +22,6 @@
 | [enlil-pickaxe](enlil-pickaxe.md) | enlil-pickaxe |
 | [enmerkar-aratta](enmerkar-aratta.md) | enmerkar-aratta |
 | [enmerkar-ensuhkeshdanna](enmerkar-ensuhkeshdanna.md) | enmerkar-ensuhkeshdanna |
-| [enmerkar-language](enmerkar-language.md) | enmerkar-language |
 | [eridu-lament](eridu-lament.md) | eridu-lament |
 | [erra-ishum-epic](erra-ishum-epic.md) | erra-ishum-epic |
 | [exaltation-of-inanna](exaltation-of-inanna.md) | exaltation-of-inanna |

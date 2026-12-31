@@ -4,7 +4,6 @@
 |------|------|
 | [anahit-ishtar-lakshmi-venus](anahit-ishtar-lakshmi-venus.md) | anahit-ishtar-lakshmi-venus |
 | [aralez-resurrection-dogs](aralez-resurrection-dogs.md) | aralez-resurrection-dogs |
-| [aramazd-ahura-mazda-zeus](aramazd-ahura-mazda-zeus.md) | aramazd-ahura-mazda-zeus |
 | [aramazd-zeus-jupiter-indra-thor](aramazd-zeus-jupiter-indra-thor.md) | aramazd-zeus-jupiter-indra-thor |
 | [ararat-flood-mountains](ararat-flood-mountains.md) | ararat-flood-mountains |
 | [armenian-pantheon-syncretism](armenian-pantheon-syncretism.md) | armenian-pantheon-syncretism |

@@ -1,45 +1,44 @@
-# Targitaus — 斯基泰始祖英雄
+# Targitaus（塔吉陶斯）— 斯基泰傳說中的第一人
 
 - **文化：** 斯基泰神話 (Scythian Mythology)
-- **職掌：** 始祖英雄、雷神、王室先祖
-- **希臘對應：** Heracles
+- **身分：** 第一個人、諸王的始祖
+- **出處：** 希羅多德《歷史》卷四第 5–7 節
 
-## 概述
+## 傳說內容
 
-Targitaus（古斯基泰語 *Targī̆tavah，意為「擁有女神 Tarkā 之力者」）是斯基泰神話中的始祖英雄與文化英雄。希羅多德記載他是「Zeus（Papaios）與 Borysthenes 河神之女」的兒子，也就是天父與地母（河流之神象徵地母的化身）結合所生的第一人。Targitaus 在斯基泰萬神殿中屬於第三層級的功能神，地位雖次於 Tabiti 與 Papaios-Api，卻是與人類最直接相關的神聖先祖。
+希羅多德轉述斯基泰人的說法：他們是最年輕的民族。當地原本荒無人煙，第一個出現的人是 Targitaos（拉丁化作 Targitaus），父母是 Zeus 與 Borysthenes 河（今聶伯河）的女兒。希羅多德附註自己不相信這個說法。
 
-## 神話事蹟
+Targitaos 有三子：Lipoxais、Arpoxais，以及最年幼的 Colaxais。三兄弟在位時，天上落下金製的犁、軛、戰斧與杯。長子走近想拿，金子便燃起火焰；次子也一樣；只有幼子走近時火焰熄滅，他把金器帶回家，兄長於是把整個王權交給他。
 
-Targitaus 是斯基泰人的始祖。他與一位無名的妻子（可能是蛇足女神）生了三個兒子：Lipoxais、Arpoxais 與 Colaxais。一日，四件金器（犁、軛、斧、杯）自天而降，三兄弟依次接近——僅幼子 Colaxais 成功取得金器而成為王。這個金器天降傳說直接奠定了斯基泰王權的神聖基礎。Targitaus 不僅是基因意義上的先祖，更代表王權的合法性來源。
+第 6 節說，三兄弟各為不同部族的祖先，幼子一支是稱作 Paralatai 的王族；全體依一位王的名字自稱 Scolotoi，希臘人則稱他們 Scythians。第 7 節記聖金由諸王嚴加看守，每年舉行大祭；斯基泰人估計自 Targitaos 到大流士來犯約有一千年。
 
-在希臘化的第二個版本中，Targitaus 被等同於 Heracles。Heracles 在斯基泰的土地上與蛇足女神結合，生了三個兒子：Agathyrsos、Gelonos、Skythes。幼子 Skythes 成功執行父親設下的考驗（拉開 Heracles 的弓、繫上腰帶），成為斯基泰人的始祖與國王。這個版本反映了黑海北岸希臘殖民城邦與斯基泰人之間的文化融合。
+## 與希臘版本的關係
 
-## 跨文化對應
+第 8 至 10 節的黑海希臘人版本不提 Targitaos，改由 Heracles 與蛇足女子生下 Agathyrsos、Gelonos、Skythes 三子，同樣由幼子勝出。Ivantchik 認為這兩個版本中的 Targitaos 與 Heracles 都扮演第一人、斯基泰祖先的角色。另有 [Diodorus 2.43](https://topostext.org/work/133#section-2.43.3) 的版本：大地所生的蛇身少女與 Zeus 生下 Scythes。
 
-| 文化 | 對應神祇/英雄 | 共通點 |
-|------|--------------|--------|
-| 希臘 | Heracles | 始祖英雄、十二項功業 |
-| 印度 | Manu | 人類始祖 |
-| 伊朗 | Yima | 始祖王、黃金時代 |
-| 中國 | 黃帝 | 始祖、文明奠基者 |
-| 北歐 | 尤彌爾 Ymir | 原始存在、化身萬物 |
+## 名稱與史料性質
 
-Targitaus 的傳說鮮明體現了印歐神話的「三功能」結構——金器三兄弟對應祭司（杯）、戰士（斧）、生產者（犁），與 Dumézil 的印歐三功能理論完全吻合。
+第 5 至 7 節是希羅多德明確標為「斯基泰人自己所說」的版本，因此常被認為保留較多本土成分。Ivantchik 也認為它是現存起源傳說中最完整、希臘化程度最低的一個。不過它仍經過希臘語轉述：父親被稱為 Zeus，母親被稱為河神之女，原本的斯基泰神名已無從得知。
 
-## 相關神祇
+## 三兄弟與社會分層
 
-- Papaios（天父）
-- Api（地母）
-- 蛇足女神（配偶／對應）
-- Lipoxais、Arpoxais、Colaxais（子）
+研究者 Raevskiy、Grantovskii、Ivantchik 等人把金器與三兄弟解讀為社會三分：戰斧代表戰士，杯代表祭司，犁與軛代表生產者。這是受 Dumézil 印歐三功能理論影響的詮釋；希羅多德本文只說金器決定了王位歸屬，沒有把各器物分派給三個階層。
 
-## 出現在
+## 跨文化比較
 
-- 希羅多德《歷史》卷四第5-7節
-- 斯基泰金器藝術（金器天降場景）
+| 傳統 | 始祖與三分 | 出處 |
+|---|---|---|
+| 斯基泰 | Targitaos 三子，幼子得王權 | 《歷史》4.5–6 |
+| 日耳曼 | Mannus 三子，各為部族名祖 | Tacitus《日耳曼尼亞志》2 |
+| 伊朗 | Fereydun 分天下予三子，幼子 Iraj 得伊朗 | Ferdowsi《列王紀》 |
 
-## 參考來源
+三個故事都用兄弟分家解釋族群或王權的劃分，但勝出方式與後果各異。
 
-- Herodotus, *Histories* 4.5-4.7
-- Dumézil, G. *The Destiny of a King*
-- 世界史百科《斯基泰宗教》條目
+相關頁面：[金器天降與三兄弟](../stories/金器天降與三兄弟.md)、[Colaxais](Colaxais.md)。
+
+## 參考文獻
+
+- Herodotus. *Histories* 4.5–10. Trans. G. C. Macaulay, 1890（[Project Gutenberg](https://www.gutenberg.org/ebooks/2707)）。
+- Ivantchik, Askold. "Scythians iii. Spiritual Culture, Religion, and Art." *Encyclopaedia Iranica*, 2018（[線上版](https://www.iranicaonline.org/articles/scythians/scythians-iii-spiritual-culture-religion-and-art/)）。
+- Diodorus Siculus. *Bibliotheca Historica* 2.43（[ToposText](https://topostext.org/work/133#section-2.43.3)）。
+- Tacitus. *Germania* 2。

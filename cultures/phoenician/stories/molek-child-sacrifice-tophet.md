@@ -62,7 +62,7 @@
 - [狄多與迦太基建城](dido-carthage-foundation.md)
 - [聖經與迦南神話淵源](../comparisons/聖經與迦南神話淵源.md)
 - [人祭比較研究](../../../analyses/human-sacrifice-comparative.md)
-- [長子獻祭與長子繼承的矛盾](../../../analyses/firstborn-sacrifice-and-primogeniture-paradox.md)
+- [長子獻祭與長子繼承的矛盾](../../../analyses/human-sacrifice-comparative.md)
 
 ## 參考文獻
 

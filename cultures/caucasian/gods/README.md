@@ -19,7 +19,6 @@
 | [Tutyr](Tutyr.md) | Tutyr |
 | [Uacilla](Uacilla.md) | Uacilla |
 | [Uastyrdzhi](Uastyrdzhi.md) | Uastyrdzhi |
-| [Underworld-Deities](Underworld-Deities.md) | Underworld-Deities |
 | [Uryzmag](Uryzmag.md) | Uryzmag |
 | [Xwycau](Xwycau.md) | Xwycau |
 | [donbettyr](donbettyr.md) | donbettyr |

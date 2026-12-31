@@ -64,7 +64,7 @@
 
 - [拉米亞克與黃金梳子](lamiak-golden-comb.md)
 - [拉米亞與牧羊人的戒指](lamia-shepherd-ring.md)
-- [Mari 的洞穴](mari-cave.md)
+- [Mari 的洞穴](../gods/mari.md)
 - [水精靈跨文化比較](../comparisons/lamiak-water-spirits-comparison.md)
 - [僕役精靈與勞動跨文化比較](../comparisons/helper-spirits-labour-comparative.md)
 

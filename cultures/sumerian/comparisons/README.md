@@ -12,7 +12,6 @@
 | [cedar-forest-motif](cedar-forest-motif.md) | cedar-forest-motif |
 | [city-laments-comparative](city-laments-comparative.md) | city-laments-comparative |
 | [civilization-bringer-deities](civilization-bringer-deities.md) | civilization-bringer-deities |
-| [creation-primordial-waters](creation-primordial-waters.md) | creation-primordial-waters |
 | [dilmun-paradise-comparison](dilmun-paradise-comparison.md) | dilmun-paradise-comparison |
 | [divine-assemblies-cross-culture](divine-assemblies-cross-culture.md) | divine-assemblies-cross-culture |
 | [divine-justice-comparative](divine-justice-comparative.md) | divine-justice-comparative |
@@ -23,7 +22,6 @@
 | [dying-and-rising-deities](dying-and-rising-deities.md) | dying-and-rising-deities |
 | [dying-rising-deities-sacred-marriage](dying-rising-deities-sacred-marriage.md) | dying-rising-deities-sacred-marriage |
 | [enki-prometheus](enki-prometheus.md) | enki-prometheus |
-| [flood-myth-anunnaki](flood-myth-anunnaki.md) | flood-myth-anunnaki |
 | [healing-incantation-deities](healing-incantation-deities.md) | healing-incantation-deities |
 | [heroic-epic-journey-comparison](heroic-epic-journey-comparison.md) | heroic-epic-journey-comparison |
 | [ishum-messenger-fire-divine](ishum-messenger-fire-divine.md) | ishum-messenger-fire-divine |
@@ -40,7 +38,6 @@
 | [sacred-language-diglossia-ancient-near-east](sacred-language-diglossia-ancient-near-east.md) | sacred-language-diglossia-ancient-near-east |
 | [sacred-marriage-near-east](sacred-marriage-near-east.md) | sacred-marriage-near-east |
 | [sacred-tree-cross-culture](sacred-tree-cross-culture.md) | sacred-tree-cross-culture |
-| [serpent-dragon-comparison](serpent-dragon-comparison.md) | serpent-dragon-comparison |
 | [storm-gods-comparison](storm-gods-comparison.md) | storm-gods-comparison |
 | [sumerian-afterlife](sumerian-afterlife.md) | sumerian-afterlife |
 | [sumerian-agriculture-war-deities-global](sumerian-agriculture-war-deities-global.md) | sumerian-agriculture-war-deities-global |

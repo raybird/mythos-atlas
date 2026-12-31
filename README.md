@@ -96,15 +96,15 @@ mythos-atlas/
 
 ## 📊 當前狀態
 
-> 自動更新於 2026-12-31 14:04 UTC
+> 自動更新於 2026-12-31 15:06 UTC
 
 | 類別 | 進度 |
 |------|------|
 | 文化體系 | 44/44 |
 | 跨文化主題 | 29/29 |
-| 分析文章 | 686 |
+| 分析文章 | 656 |
 | 已充實文化 | 44/44 |
-| 總頁面數 | 3676 |
+| 總頁面數 | 3619 |
 | 總執行次數 | 350 |
 
 <!-- STATS_END -->
@@ -305,7 +305,7 @@ mythos-atlas/
 - [World Mountain Axis Mundi Comparative](analyses/world-mountain-axis-mundi-comparative.md)
 - [World Ages Cosmic Cycles Comparative](analyses/world-ages-cosmic-cycles-comparative.md)
 - [Woodpecker Myths Comparative](analyses/woodpecker-myths-comparative.md)
-- [Wisdom Gods Comparative](analyses/wisdom-gods-comparative.md)
+- [智慧之神的跨文化比較分析](analyses/wisdom-gods-comparative.md)
 - [Wind Deities Comparative](analyses/wind-deities-comparative.md)
 - [Willow Mythology Comparative](analyses/willow-mythology-comparative.md)
 - [Wild Man Myths Comparative](analyses/wild-man-myths-comparative.md)

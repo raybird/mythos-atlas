@@ -45,7 +45,6 @@
 | [oke](oke.md) | oke |
 | [olodumare](olodumare.md) | olodumare |
 | [olokun](olokun.md) | olokun |
-| [olorun](olorun.md) | olorun |
 | [olosa](olosa.md) | olosa |
 | [Oramfe](Oramfe.md) | Oramfe |
 | [oranmiyan](oranmiyan.md) | oranmiyan |

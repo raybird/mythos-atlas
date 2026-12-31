@@ -59,8 +59,8 @@
 - [世界樹](../../../themes/world-tree.md)（world tree）——從 Yggdrasil 到 Nurtunja：宇宙軸柱的全球譜系
 - [創世神話](../../../themes/creation-myths.md)（creation myths）——夢創時代與天地初分的各種版本
 - [眾神之山](../../../themes/mountain-of-gods.md)（mountain of gods）——當宇宙軸固定為聖山：與移動天柱的對照
-- [祖先旅程](../gods/Ancestral-Journeys.md)——阿奇爾帕遷徙所屬的祖靈軌跡敘事群
-- [夢創時期](../gods/Dreamtime-Creation.md)——Alcheringa 的時間結構與萬物定形
+- [祖先旅程](../comparisons/songlines-world.md)——阿奇爾帕遷徙所屬的祖靈軌跡敘事群
+- [夢創時期](../comparisons/dreamtime-cosmology-comparative.md)——Alcheringa 的時間結構與萬物定形
 - [烏魯魯：瑪拉與昆尼亞](uluru-mala-kuniya.md)——同屬中澳的聖地起源與儀式禁制
 
 ## 參考文獻

@@ -40,7 +40,6 @@
 | [mesoamerican-cyclical-destruction-comparison](mesoamerican-cyclical-destruction-comparison.md) | mesoamerican-cyclical-destruction-comparison |
 | [monkey-deities-comparison](monkey-deities-comparison.md) | monkey-deities-comparison |
 | [popol-vuh-creation-comparison](popol-vuh-creation-comparison.md) | popol-vuh-creation-comparison |
-| [popol-vuh-creation-parallels](popol-vuh-creation-parallels.md) | popol-vuh-creation-parallels |
 | [rainbow-deities-comparative](rainbow-deities-comparative.md) | rainbow-deities-comparative |
 | [riddle-kingship-test-comparative](riddle-kingship-test-comparative.md) | riddle-kingship-test-comparative |
 | [sacred-grain-deities-comparison](sacred-grain-deities-comparison.md) | sacred-grain-deities-comparison |
@@ -54,12 +53,9 @@
 | [world-ages-comparative](world-ages-comparative.md) | world-ages-comparative |
 | [xibalba-underworld-comparison](xibalba-underworld-comparison.md) | xibalba-underworld-comparison |
 | [中美洲創世神話比較](中美洲創世神話比較.md) | 中美洲創世神話比較 |
-| [冥界考驗比較](冥界考驗比較.md) | 冥界考驗比較 |
 | [火種起源比較](火種起源比較.md) | 火種起源比較 |
 | [瑪雅世界週期與印度宇宙循環比較](瑪雅世界週期與印度宇宙循環比較.md) | 瑪雅世界週期與印度宇宙循環比較 |
 | [瑪雅與阿茲特克宇宙觀比較](瑪雅與阿茲特克宇宙觀比較.md) | 瑪雅與阿茲特克宇宙觀比較 |
-| [英雄雙子比較](英雄雙子比較.md) | 英雄雙子比較 |
-| [雨神比較](雨神比較.md) | 雨神比較 |
 | [馬雅與美索不達米亞洪水神話跨文化比較](馬雅與美索不達米亞洪水神話跨文化比較.md) | 馬雅與美索不達米亞洪水神話跨文化比較 |
 | [moon-goddesses-cross-cultural](moon-goddesses-cross-cultural.md) | moon-goddesses-cross-cultural |
 

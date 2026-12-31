@@ -90,7 +90,7 @@
 
 - [神聖王權：跨文化比較](../analyses/sacred-kingship-comparative.md)
 - [受傷的君主：王者之軀與大地命運的跨文化比較](../analyses/wounded-sovereign-fisher-king-comparative.md)
-- [太陽年與王權週期](../analyses/solar-years-and-kingly-reigns.md)
+- [太陽年與王權週期](../analyses/calendar-repair-intercalation-new-fire-comparative.md)
 - [王權神化跨文化比較 (Divine Kingship: A Cross-Cultural Comparison)](../cultures/mayan/comparisons/divine-kingship-comparison.md)
 - [努比亞/庫什神話 (Nubian/Kushite Mythology)](../cultures/nubian/index.md)
 - [印加神話 (Incan Mythology)](../cultures/incan/index.md)

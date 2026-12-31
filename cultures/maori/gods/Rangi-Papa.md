@@ -1,38 +1,39 @@
-# Rangi 與 Papa — 毛利天地父母
+# Rangi 與 Papa — 天父與地母
 
-Rangi-nui（天父）與 Papatūānuku（地母）是毛利創世神話的原始父母。他們的緊密擁抱將世界封閉於永恆黑暗之中，其分離創造了人類生存的光明世界。
+- **文化：** 毛利神話 (Māori Mythology)
 
-## 神格與屬性
+## 概述
 
-- **Rangi：** 天父，男性，被動
-- **Papa：** 地母，女性，孕育萬物
-- **子嗣：** Tāne（森林）、Tangaroa（海洋）、Tūmatauenga（戰爭）、Rongo（和平/農業）、Haumia（野生食物）、Tāwhirimātea（風暴）、Whiro（黑暗）
+Ranginui（天）與 Papatūānuku（地）是眾多毛利傳統中萬物的父母。以下主要依 Grey 十九世紀所記的版本；各部族的子嗣名單與敘述順序並不一致。
 
-## 神話敘事
+## 分離
 
-### 永恆擁抱
-太古之初，Rangi 與 Papa 緊緊相擁，其間黑暗無光，諸子蜷縮於狹窄空間中。諸子無法忍受此壓抑狀態，商議如何處置父母。
+起初天地緊緊相擁，兒子們擠在其間的黑暗裡。他們商議出路：戰爭之神 Tū-matauenga 主張殺死父母，森林之神 Tāne-mahuta 認為分開即可，讓天遠在上方、地仍作哺育的母親。只有風暴之神 Tāwhiri-mātea 反對。
 
-### 分離之議
-Tāwhirimātea（風暴之神）反對分離父母，其餘諸子討論各種方案：Tūmatauenga 主張殺死父母，Rongo 與 Haumia 膽怯，Tangaroa 憤怒離去。最終 Tāne（森林之神）建議將父母推開。
+Rongo（栽培作物）先試，沒能分開；Tangaroa（海洋）與 Haumia（野生食物）相繼失敗，Tū 的砍劈也無效。最後 Tāne 以頭頂著母親、雙腳抵住父親，緩緩撐開。父母哀叫著質問為何要拆散他們，光明隨之進入世界。
 
-### Tāne 撐天
-Tāne 以雙腳抵住 Papa、雙手推送 Rangi，以巨大樹木（世界樹）支撐 Rangi 於高空。Rangi 升至蒼穹，Papa 躺臥大地。自此光明進入世界，人類獲得生存空間。
+## 戰爭與哀傷
 
-### Rangi 的眼淚
-分離後 Rangi 哭泣，淚水化為晨露與雨水滋潤 Papa。Papa 嘆息，迷霧升騰。諸子各司其職，但 Tāwhirimātea 因反對分離而追擊其兄弟，掀起風暴與海嘯。Tūmatauenga 頑強抵抗，成為唯一未被擊敗者。
+Tāwhiri 隨父親上天，放出風雨雷雲攻擊兄弟：森林被折斷，海洋被攪翻，Rongo 與 Haumia 被大地藏起。只有 Tū 頂住攻勢。他隨後責怪兄弟不相助，設陷阱、結網、掘取作物，把他們的子孫化作食物；這解釋了人為何能取用鳥、魚與植物，也為取用訂出儀式。天地的思念並未停止，Papa 的嘆息升為霧氣，Rangi 的淚水落為露珠。
 
-## 跨文化對應
+## 父母之後
 
-| 毛利 | 對應神祇 | 文化 |
-|---|---|---|
-| Rangi（天父） | Ouranos（天） | 希臘 |
-| Papa（地母） | Gaia（地） | 希臘 |
-| Tāne 撐天 | Atlas 撐天 | 希臘 |
-| 天地分離創世 | Shu 撐 Nut 離 Geb | 埃及 |
-| Tāwhirimātea 風暴 | Typhon 風暴 | 希臘 |
+故事並未在光明出現時結束。Tāne 還要裝扮自己的父母：讓大地長出樹木，替天空掛上裝飾。Tāwhiri-mātea 的怒氣則持續表現在風暴與降雨中。自然現象因此都能追溯到同一家庭的舊事：霧是母親的思念，露是父親的淚，海浪侵蝕陸地是兄弟的仇隙。
+
+這種以系譜 (whakapapa) 理解世界的方式，使人與森林、海洋、作物之間具有親屬關係。取用它們不是理所當然，需要以禱詞和禁忌處理。
+
+## 各部族的差異
+
+有些傳統在天地之上另設至高者 Io，相關材料在學界有不少爭論，不宜直接併入上述情節。子嗣的人數、誰先嘗試分開父母，也因講述者而異。Grey 的版本流傳最廣，原因之一是它很早就以英文出版，後來被教科書與繪本反覆轉述，但這不表示它比其他家族的傳承更「原始」。
+
+讀者看到圖表式的「毛利神譜」時，應回頭確認它依據的是哪一個部族、哪一份記錄。
+
+## 比較觀察
+
+希臘 Kronos 以鐮刀分開 Ouranos 與 Gaia，埃及由 Shu 撐起 Nut 離開 Geb，與此同屬天地分離母題。毛利版本的重點在兄弟間的爭執，分離的後果構成自然界各領域彼此敵對的系譜。詳見[天地分離比較](../../../analyses/separation-of-heaven-and-earth-comparative.md)。
 
 ## 參考文獻
 
-- George Grey《波利尼西亞神話》
-- Elsdon Best《毛利人的宗教與神話》
+- Grey, George. *Polynesian Mythology and Ancient Traditional History of the New Zealand Race*. John Murray, 1855.
+- Best, Elsdon. *Maori Religion and Mythology*, Part 1. Dominion Museum Bulletin 10. Government Printer, 1924.
+- Te Ara — The Encyclopedia of New Zealand, "Reptiles (ngārara)": From sea to land.

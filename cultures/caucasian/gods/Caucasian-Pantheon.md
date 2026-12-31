@@ -1,33 +1,55 @@
-# Nart 史詩 — 高加索神話英雄群像
+# 奧塞提亞與切爾克斯的主要神靈
 
-Nart 史詩是高加索地區（奧塞提亞、切爾克斯、阿布哈茲、車臣等民族）共同的英雄神話體系。Narts 是一群半神英雄——擁有超凡力量卻也有致命缺陷，其故事構成高加索神話的核心。
+高加索各民族語言不同、信仰歷史各異，沒有一個統一的「高加索萬神殿」。本頁只整理與納爾特（Nart）史詩關係最深的奧塞提亞神靈，並附上切爾克斯的幾個對應名稱。
 
-## Uastyrdzhi — 戰神與誓約守護者
+## 至高者 Xwycau
 
-Uastyrdzhi（瓦斯蒂爾吉）是奧塞提亞神話中最受崇敬的神靈——掌管戰爭、旅行者與誓約。他被描繪為白鬍白袍的長者，騎乘白馬。Uastyrdzhi 不但是戰士的守護神，還是誓約的嚴厲監督者——說謊者將被他以火焰懲罰。他的形象融合了基督教聖喬治的特徵——這是基督教傳入後與本土信仰融合的結果。每年十一月最後一個星期日是 Uastyrdzhi 的節日（Dzuar）。
+奧塞提亞語稱唯一的神為 Xwycau（Хуыцау），祈詞中有「神中之神」的尊稱。他位於諸靈之上，日常事務則多由各司其職的守護靈承擔。切爾克斯傳統中的最高神稱為 Theshxwe（拼寫不一）。詳見[Xwycau](Xwycau.md)。
 
-## 高加索諸神
+## Uastyrdzhi
 
-### 創世主神
-各高加索民族對至高神稱呼不同：奧塞提亞稱 Xucau（赫察烏）、切爾克斯稱 Theshxwe（特什赫維）。至高神居住於天界，創造宇宙後保持距離——典型的 Deus Otiosus（退隱之神）模式。奧塞提亞創世神話中，世界由一隻巨大的鷹支撐——類比北歐世界蛇與印度撐天龜。
+[Uastyrdzhi](Uastyrdzhi.md) 是最受歡迎的守護者之一，男人、旅人與戰士的保護神，名稱與聖喬治有關。紀念他的節期 Dzhiorgwyba 落在十一月，在北、南奧塞提亞廣泛舉行，該月份也以此節得名。
 
-### 雷電之神
-Eliya（伊利亞）是奧塞提亞的雷電之神，手持閃電與流星。他的職能與斯拉夫的佩倫、北歐的索爾、希臘的宙斯共享同一印歐雷神原型。Eliya 同時被基督教化為先知以利亞。
+## Uacilla
 
-### 土地與豐收之神
-切爾克斯神話中的豐收與農耕之神受到女性的特別崇敬。高加索地區的豐收儀式中包含特殊的麵包祭祀與舞蹈——祭品埋入土中以祈求肥沃。
+[Uacilla](Uacilla.md) 掌管雷雨與莊稼，名字後半部分來自先知以利亞（Elias）。雷神與穀物保護者合一，反映農業對雨水的依賴。
+
+## Donbettyr
+
+[Donbettyr](donbettyr.md) 是水界之主，名字由 don（水）與 Bettyr（彼得）組成，他的女兒 Dzerassa 是納爾特重要世系的母親。
+
+## 鐵匠與冥界
+
+[Kurdalagon](Kurdalagon.md) 是天界鐵匠，在鍛爐中淬鍊英雄 Batraz 的鋼身；切爾克斯的對應角色是 [Tlepsh](Tlepsh.md)。冥界由 [Barastyr](Barastyr.md) 掌管，門前的 Aminon 向亡者查問生前善惡。
+
+## 基督教與前基督教成分
+
+聖喬治、以利亞、彼得這些名字顯示，中世紀傳入的基督教和本土信仰長期交融。同一位神靈因此常兼有聖徒名號與古老職能。部分研究者循杜梅吉爾（Georges Dumézil）的路徑，把納爾特傳統中的結構和印歐比較神話相連，這是一種有影響的理論，並非定論。
+
+## 史詩裡的諸神
+
+在納爾特故事中，神靈與英雄往來頻繁：他們參加宴飲、贈送禮物、締結親屬關係，也會和納爾特人衝突。Satana 這位智慧的女主人常擔任兩界之間的中介。宴席上著名的神杯 Uatsamonga 據說能辨別英雄誇述的功績是否屬實，可見宴飲在這個傳統裡也是評定榮譽的場合。
+
+## 使用本頁時
+
+不同民族、不同講述者給出的神靈關係並不一致。以上只列出有百科全書條目或譯本可查的職能；原本常被引用的「巨鷹撐起世界」之類說法查無依據，已刪除。
 
 ## 跨文化對照
 
-| 高加索 | 對應 | 文化 |
+| 奧塞提亞 | 職能相近者 | 說明 |
 |---|---|---|
-| Uastyrdzhi（戰神/誓約） | 聖喬治、密特拉 | 基督教/波斯 |
-| Xucau（至高神/退隱） | Deus Otiosus | 多地 |
-| Eliya（雷電） | 佩倫、索爾、宙斯 | 斯拉夫/北歐/希臘 |
-| Nart 英雄 | 希臘英雄（赫拉克勒斯） | 希臘 |
+| Uacilla | 斯拉夫雷神與聖以利亞 | 雷神聖徒化的類似過程 |
+| Uastyrdzhi | 聖喬治 | 名號直接相關 |
+| Kurdalagon | 希臘 Hephaistos | 神界鐵匠 |
+
+## 相關頁面
+
+- [神匠比較](../comparisons/divine-smith-comparative.md)
+- [高加索風雨神比較](../comparisons/caucasian-storm-rain-gods-cross-cultural.md)
 
 ## 參考文獻
 
-- Georges Dumézil《Nart 史詩》
-- John Colarusso《Nart 傳說》
-- 高加索口傳傳統
+- Colarusso, John, and Tamirlan Salbiev, eds. *Tales of the Narts: Ancient Myths and Legends of the Ossetians*. Princeton University Press, 2016.
+- Salbiev, Tamerlan, and Richard Foltz. "Uastyrdži." *Encyclopaedia Iranica*. https://www.iranicaonline.org/articles/uastyrdzi/
+- Salbiev, Tamerlan. "Uacilla." *Encyclopaedia Iranica*. https://www.iranicaonline.org/articles/uacilla/
+- Dumézil, Georges. *Le livre des héros: Légendes sur les Nartes*. Gallimard, 1965.

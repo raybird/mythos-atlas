@@ -1,29 +1,39 @@
-# 復活神犬：Aralez 的跨文化對應
+# 舔傷復生的靈犬：Aralez
 
-## 概述
+Aralez（亞美尼亞語 Արալեզ，古文獻又作 arlez）是亞美尼亞傳說中的超自然存在，形象近犬，會舔舐戰死者的傷口使人復活。它的證據主要來自基督教時代的作者，而且多半是為了否定它。
 
-Aralez（亞美尼亞語：Արալեզ）為亞美尼亞神話中的神犬——它們擁有舔舐死者傷口使其復活的能力。在 Ara the Beautiful 神話中，Semiramis 召喚 Aralez 試圖復活被殺的 Ara。Aralez 同時被描述為看守囚禁 Artavazd 的守衛者。Aralez 的獨特之處在於：犬類在此不是冥界的恐怖守護者或污穢的食屍者，而是具有治癒與復活力量的靈犬。Aralez 的形象與跨文化中的犬類／復活神話產生了有趣的呼應。
+## 三處古典文獻
 
-## 比較表
+**霍列納齊**《亞美尼亞史》卷一第十五章：亞述女王 Semiramis（Shamiram）愛慕亞美尼亞王美男子阿拉（Ara），求婚不成而興兵，阿拉戰死。女王把屍體放在宮殿屋頂，宣稱「我已命我的神明舔他的傷口，他將復活」。屍體腐臭後，她暗中讓一名情人假扮阿拉，宣布諸神已把他舔活，戰事因此平息。這一章只說「神明」舔傷，沒有用 aralez 這個名稱；把兩者相連是依其他文獻所作的理解。
 
-| 文化 | 神犬名稱 | 功能 | 文獻來源 |
-|------|---------|------|---------|
-| 亞美尼亞 | Aralez | 舔舐傷口復活死者 | 霍列納齊《亞美尼亞史》 |
-| 印度 | Shvan（死神 Yama 的犬） | 守護冥界入口、引導靈魂 | 《梨俱吠陀》 |
-| 希臘 | Cerberus | 三頭犬守護冥界入口 | Hesiod《神譜》 |
-| 北歐 | Garmr | 血守冥界之犬 | 《詩體埃達》 |
-| 埃及 | Anubis（犬首人身） | 木乃伊化、冥界審判 | 《死者之書》 |
-| 波斯 | 犬在葬禮中的角色 | 以犬目光驅趕惡靈 | 《萬迪達德》 |
-| 中國 | 天狗 | 食月、食日（非復活） | 民間神話 |
-| 墨西哥 | Xolotl（犬神） | 引導靈魂通過冥界 | 阿茲特克神話 |
+**《亞美尼亞史》舊題浮士德斯（Buzandaran）**卷五第三十六章：大將穆舍格（Mushegh Mamikonian）遭斬首，家人不肯相信他死了，因為他身經百戰從未受傷。他們把頭縫回軀幹，安置在塔頂，期待 arlez 降臨使他復起，直到屍身腐爛才下葬。作者把這當成「愚昧的見解」記下。
 
-## 關鍵差異
+**科爾布的葉茲尼克**（Eznik of Kolb，五世紀）在《論神》（又稱《駁異端》）中反駁這種信仰：如果古時候舔傷者能治好傷兵，為什麼如今戰爭照舊、傷者照樣倒下，卻再也沒有誰被舔好？他的結論是除天使、魔鬼與人之外沒有其他理性受造物。
 
-Aralez 與其他文化神犬的根本差別在於：Aralez 不具有引導靈魂或守護入口的功能——它的核心能力是直接的肉體復活。這使得 Aralez 更接近「醫療神獸」而非「冥界守衛」。此獨特性可能源於亞美尼亞對犬的正面文化態度（早期亞美尼亞社會中犬為家庭成員，非污穢動物）。此外，Aralez 不被描述為一隻犬而是一群犬——它們擁有集體協作的能力，增加了神話的豐富性。
+## 這些記載說明什麼
 
-## 參考來源
+護教者的批駁反而顯示，直到四、五世紀仍有人認真期待靈犬復活戰士。Buzandaran 的故事尤其具體：停屍高處、縫合首級、守候，是一套實際行為。
 
-- 莫夫謝斯·霍列納齊《亞美尼亞史》卷一
-- Russell, J. R. (1987). *Zoroastrianism in Armenia*.
-- Black, J. & Green, A. (1992). *Gods, Demons and Symbols of Ancient Mesopotamia*.
--《埃及死者之書》（Book of the Dead）
+## 跨文化參照
+
+| 傳統 | 與犬或復生有關的角色 | 差別 |
+|---|---|---|
+| 亞美尼亞 | arlez 舔傷復生 | 直接使肉身回生 |
+| 希臘 | 冥府看門犬 Cerberus | 守門，不使人復活 |
+| 印度 | 閻摩的雙犬（《梨俱吠陀》10.14） | 引領與看守亡者 |
+| 伊朗 | 葬禮中的犬視（sagdīd） | 驅除屍穢，不求復生 |
+| 阿茲特克 | Xolotl 與引路犬 | 陪伴亡者渡河 |
+
+表中其他例子多和死後旅程有關，aralez 則作用在屍體本身。阿拉死而「復生」的敘事常被拿來和柏拉圖《理想國》末卷的厄爾（Er）故事對照，但兩者情節不同，關係僅屬推測。
+
+## 相關頁面
+
+- [Aralez 神祇頁](../gods/Aralez.md)
+- [阿拉與沙米拉姆](../stories/ara-semiramis.md)
+
+## 參考文獻
+
+- Movses Khorenatsi. *History of the Armenians* I.15. https://12historians.armeniancathedral.org/book/t06Khor1_15.htm
+- *Buzandaran Patmut'iwnk'*（舊題 Faustus of Byzantium）V.36. https://12historians.armeniancathedral.org/book/t03Buz5_36.htm
+- Eznik of Kolb. *On God (Refutation of the Sects)* 1.25（據 J. M. Schmid 1900 年德譯本章節）. https://sophiascriptura.com/fathers/eznik-contra-sectas/1-23/
+- Russell, James R. *Zoroastrianism in Armenia*. Harvard Iranian Series 5. Harvard University, 1987.

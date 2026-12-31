@@ -1,36 +1,40 @@
-# Seppo Ilmarinen（塞波·伊爾馬里寧）
+# Seppo Ilmarinen（鐵匠伊爾馬里寧）
 
-- **文化：** 芬蘭-烏戈爾神話 (Finno-Ugric Mythology)
-- **職掌：** 鍛造、工藝、發明、天空穹頂的建造者
+- **文化：** 芬蘭與卡累利阿傳統
+- **身分：** 鍛造天穹與 Sampo 的鐵匠英雄
 
-## 概述
+## 名稱與來歷
 
-Seppo Ilmarinen 是《卡勒瓦拉》中最偉大的鐵匠與工藝之神，他的名字「Seppo」在芬蘭語中本身就是「鐵匠」的代名詞。Ilmarinen 被描述為技藝超凡的工匠，能以錘與砧創造任何物品——從日常工具到魔法神器，包括鍛造天空穹頂本身。他住在波赫尤拉南方的農莊中，以鐵與銅為主要材料，透過魔法與鍛造技術創造出超越凡間工藝極限的作品。Ilmarinen 的鍛造能力不僅是體力勞動，更包含深刻的薩滿知識——他在燃燒的爐火中放入咒語與魔法符號。他的外表為強壯的中年男子，總是圍著皮圍裙，手持鐵錘。
+seppo 指巧匠、鐵匠；Ilmarinen 則與 ilma（空氣、天氣）同根。Agricola 在 1551 年的神名詩中，把 Ilmarinen 列入 Häme 一組，說他掌管平靜與天氣、護送旅人。學者由此推測，這個人物原本可能是天空之神，後來在敘事歌謠中變成人間鐵匠；芬蘭學者 Frog 也討論過它與烏德穆爾特語天神名 Inmar、科米語 Jen 的同源關係。這屬於比較重建，並非定論。
 
-## 神話事蹟
+## 《卡勒瓦拉》中的事蹟
 
-Ilmarinen 最著名的成就是鍛造 Sampo——一座能自動碾磨穀物、鹽與金錢的魔法磨。在 Väinämöinen 前往波赫尤拉求婚失敗後，Louhi 提出只有打造 Sampo 才能娶其女兒。Ilmarinen 不願前往，但被 Väinämöinen 以魔法送上一棵巨大的松樹（另說以船）送往波赫尤拉。Ilmarinen 燃起熔爐，以天鵝羽毛、牛奶泡沫、大麥粒與綿羊毛為材料，三次嘗試後打造出 Sampo。Louhi 將其鎖入山腹，為波赫尤拉帶來無盡財富。Ilmarinen 還鍛造了天空穹頂——不需鐵釘或任何金屬接合物。他為自己的妻子（Louhi 的女兒）打造金銀棺與金銀雕像。妻子死後，Ilmarinen 試圖以金銀熔鑄一個新妻子——但金銀少女冰冷無情，他將之獻給 Väinämöinen。Ilmarinen 參與奪回 Sampo 的海上遠征，在戰鬥中以鐵錘擊退敵人。
+**鍛造 Sampo（第 10 詩篇）。** 北地女主人 Louhi 以女兒的婚事為條件，要人打造 Sampo。Väinämöinen 做不到，回鄉後勸 Ilmarinen 前往，對方拒絕，他便唱起暴風把鐵匠送到北地。爐火中先後冒出弩弓、小船、母牛和犁，每件都藏著惡性，Ilmarinen 一一打碎丟回爐裡。最後才鍛成能源源磨出麵粉、鹽與錢財的 Sampo。Louhi 把它鎖進銅山，以九道鎖和深扎的樹根固定。
 
-## 跨文化對應
+**黃金新娘（第 37、38 詩篇）。** 妻子遭 Kullervo 報復而死後，他用金銀鑄了一個女子，卻發現她冰冷無生命，想轉送給 Väinämöinen，對方不肯接受。
 
-| 文化 | 對應角色 | 共通點 |
-|------|----------|--------|
-| 希臘神話 | Hephaestus（赫菲斯托斯） | 鐵匠、鍛造神器 |
-| 北歐神話 | Brokkr / Sindri（布洛克／辛德里） | 矮人鐵匠、鍛造雷神之錘 |
-| 印度神話 | Tvastr（陀溼特） | 工藝之神、鍛造金剛杵 |
-| 羅馬神話 | Vulcan（武爾坎） | 火與鍛造之神 |
-| 中國神話 | 魯班 | 工匠祖師、發明工具 |
+**重造日月（第 49 詩篇）。** Louhi 藏起太陽與月亮，Ilmarinen 鍛出金銀的替代品掛上天，它們卻不發光。人工再精巧也有界限，最後仍須迫使 Louhi 放回真正的天體。
 
-## 相關神祇
+他也曾為 Lemminkäinen 的母親打造長柄鐵耙，讓她到冥河打撈兒子的屍身（第 15 詩篇）。詩歌反覆稱他是鍛造過天穹的人，錘痕與鉗跡都看不出來。
 
-- **Väinämöinen**（吟唱智者）——結拜兄弟
-- **Louhi**（波赫尤拉女主人）——Sampo 的委託者
-- **Lemminkäinen**（戰士）——冒險同伴
-- **Ukko**（雷神）——Ilmarinen 鍛造天空穹頂的命令者
+## Sampo 究竟是什麼
 
-## 參考來源
+史詩說 Sampo 有彩色的蓋子，能不斷生產糧食與財富，卻沒有給出清楚外形。歷來有石磨、世界柱、寶箱、貨幣模具等多種解釋，沒有一說成為定論。可以確定的是它在敘事中的作用：北地因它富庶，卡勒瓦拉的英雄因此出海爭奪，寶物碎裂後漂上岸的殘片又讓南方土地得以豐收。
 
-- 《卡勒瓦拉》(Kalevala) 第六至第十章（Sampo 的鍛造）
-- 《卡勒瓦拉》第三十七章（金銀新娘）
-- 芬蘭民俗中的鐵匠傳說
-- Juha Pentikäinen《卡勒瓦拉神話學》
+爭奪戰之後，寶物沒能完整歸來，鐵匠的傑作於是從一件器具變成散佈各地的福分。
+
+## 比較觀察
+
+希臘的 Hephaistos、北歐矮人 Brokkr 與 Sindri、印度的 Tvaṣṭṛ 都是神器製作者。Ilmarinen 的不同之處在於他同時是求婚的英雄，作品會失敗，婚姻也不幸；史詩讓鐵匠承擔了凡人的挫折。
+
+## 相關條目
+
+- [Väinämöinen](Väinämöinen.md)
+- [Ukko](Ukko.md)
+
+## 參考文獻
+
+- *Kalevala: The Epic Poem of Finland*. Translated by John Martin Crawford, 1888.（Project Gutenberg eBook #5186，本頁詩篇內容據此核對）
+- Saarikivi, Janne. "Huomioita Agricolan psalttarin esipuheen jumalista."（評注 1551 年神名表）
+- Frog. "Evolution, Revolution and Ethnocultural Substrata: From Finno-Ugric Sky-God to Iron-Working Hero and Demiurge."
+- Siikala, Anna-Leena. *Mythic Images and Shamanism: A Perspective on Kalevala Poetry*. FF Communications 280. Academia Scientiarum Fennica, 2002.

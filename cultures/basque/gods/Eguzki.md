@@ -1,45 +1,50 @@
-# 埃古茲基 (Eguzki / Eki / Ekhi)
+# Eguzki（太陽女神）
 
-- **文化：** 巴斯克神話 (Basque Mythology)
-- **職掌：** 太陽神、光明、生命之力、守護人類免受邪惡侵害
+Eguzki（也作 Eki、Ekhi、Iguzki 等）是巴斯克語的「太陽」，在民間傳統中被人格化為女性。巴斯克語學者巴蘭迪亞蘭（José Miguel de Barandiarán）二十世紀初起採錄的資料，是認識這個形象的主要依據。
 
-## 概述
+## 祖母與大地之女
 
-Eguzki（也作 Eki 或 Ekhi，巴斯克語意為「太陽」）是巴斯克神話中的太陽神靈，在基督教化前的巴斯克信仰中扮演核心角色。Eguzki 被視為 Mari（大地女神）之子或助手，在每日的運行中護送太陽穿越天空。與許多印歐神話（如希臘的 Helios、北歐的 Sól）不同——Eguzki 不僅是天空之神，更直接參與人類的道德世界：祂會懲罰那些在日落後仍然進行不潔活動（如紡織、洗衣、磨穀）的人類。
+部分地區把太陽叫作 amandre（祖母）。日落時有人對她道別，話語的大意是「太陽祖母要回到母親身邊了」，可見她被看作大地的女兒：每天傍晚回到母親那裡，隔天再出來。有的說法說她沒入「紅色的海」（Itxasgorrieta），進入地下母親的懷中。
 
-## 神話事蹟
+這個性別安排和希臘的 Helios、羅馬的 Sol 不同，與日耳曼的 Sól、日本的天照大神、立陶宛的 Saulė 同屬女性太陽的行列。各自性別相同不代表彼此有歷史關聯。
 
-Eguzki 最突出的特徵是祂是「觀看人類行為的眼睛」。巴斯克諺語道：「Etxean oihu eta kaldera, etxe barruan Eguzki behatzen du.」（在家中吵鬧與混亂，Eguzki 在觀看。）
+## 守護家屋
 
-Eguzki 與 Ilargi（月亮）的關係在各地傳說中不一：在一些地區他們是兄妹，在另一些地區則是夫妻。他們交替統治天空，但 Eguzki 的光芒遠強於 Ilargi。
+太陽被看作人類的保護者、邪靈的對頭。與此相連的民俗是 eguzkilore（直譯「太陽之花」），即一種無莖的刺苞菊（*Carlina acaulis*）。人們把曬乾的花頭釘在家門上保護住屋，具體的避邪說法因地區而異。圓形、放射狀的花形像一個小太陽，是它得名與受用的直觀理由。
 
-在巴斯克傳統中，女性不能在日落後紡織——因為 Eguzki 不喜夜間的人類活動，違者會被 Eguzki 焚毀房屋或使亞麻布變黑。婚姻必須在白天舉行以獲得 Eguzki 的祝福。節日中人們跳起太陽之舞（Eguzki-dantza）以祈求豐收。
+## 名稱與形象
 
-Eguzki 的聖所位於高山頂及石環（harrespil）——這些史前遺蹟被認為是用於向太陽祈禱的場所。
+Eguzki 這個詞同時指天上的太陽本身。民間話語直接對天體說話，像對一位年長的親人道別，並沒有獨立的神像或完整的神話傳記。把她描寫成駕車、乘船或持武器的神，都是套用其他神話的想像。
 
-## 跨文化對應
+## 與月亮
 
-| 文化 | 對應神祇 | 共享特徵 |
-|------|---------|---------|
-| 希臘 | Helios（太陽神，每日駕車穿越天空） | 全觀之眼、護送陽光 |
-| 北歐 | Sól（太陽女神） | 日夜交替，被狼追趕（與 Eguzki 的追獵者傳說相似） |
-| 埃及 | Ra（太陽神，以太陽船穿越天空與地下） | 每日重生、正義之眼 |
-| 日本 | 天照大神（Amaterasu，太陽女神） | 人類道德行為的監督者 |
-| 印度 | Sūrya（太陽神） | 消除疾病、賜予長壽與豐收 |
+巴斯克語的月亮 Ilargi 同樣被視為大地的女兒，各地對日月關係的說法不盡相同。[日月誕生的故事](../stories/eguzki-ilargi-birth.md)整理了相關傳說。
+
+## 民俗與信仰的分別
+
+道別太陽、門上掛花都是日常生活中的小動作，做的人未必持有完整的神學。這些習俗能說明太陽被當作可以親近、能護家的存在，至於各村怎樣理解她的性情與權能，需要逐地查看採錄資料。
+
+## 閱讀時的注意
+
+現存資料多是基督教化數百年之後的口述，裡面的祝禱話語混合了日常習慣與古老觀念。把它們重建為一套完整的「前基督教太陽教」超出了材料所能支持的範圍；諸如太陽崇拜的遺跡石圈、太陽舞蹈之類的聯繫，缺少直接證據，本頁不列入。
+
+## 跨文化對照
+
+| 文化 | 太陽 | 性別 |
+|---|---|---|
+| 巴斯克 | Eguzki | 女 |
+| 日本 | 天照大神 | 女 |
+| 立陶宛 | Saulė | 女 |
+| 希臘 | Helios | 男 |
+| 埃及 | Ra | 男 |
 
 ## 相關神祇
 
-- 母親／創造者：Mari（大地女神，Eguzki 自她體內升起）
-- 對手：Ilargi（月亮之神或女神，Eguzki 的兄弟姐妹或配偶）
-- 關聯：與 Urtzi（天空神）共享宇宙秩序
-- 敵對者：覆盆子（Basajaun 的盟友，夜間出沒，被日光驅散）
-- 巴斯克語星期一：astelehena（字面「白日之後」，與太陽無直接關聯，但 aste 意為「周」）
-- 節日：San Juan 篝火節（Jainkoaren sua，上帝的火焰，基督教化後的太陽崇拜）
+- [Mari](mari.md)
+- [Ilargi](Ilargi.md)
 
 ## 參考文獻
 
-- Barandiarán, J.M. de. *Mitología Vasca*, 1960
-- Ortiz-Osés, A. *Antropología simbólica vasca*, 1985
-- Hualde, J.I. *Basque Mythology: An Introduction*, 1993
-- Webster, W. *Basque Legends*, 1877
-- Mariátegui, J.A. *Siete ensayos de interpretación de la realidad vasca*, 1928
+- Barandiarán, José Miguel de. *Mitología vasca*. 1960. https://www.ehu.eus/documents/d/jose-migel-barandiaran-katedra/270_1960_barandiaran_mitologia-vasca-pdf
+- Barandiarán, José Miguel de. "Folklore vasco." 1922. https://www.ehu.eus/documents/d/jose-migel-barandiaran-katedra/024_1922_barandiaran_folklore-vasco-pdf
+- *Atlas Etnográfico de Vasconia*, "Eguzki-lorea, flor de cardo". Labayru Fundazioa. https://atlasetnografico.labayru.eus/index.php?title=Eguzki-lorea_flor_de_cardo

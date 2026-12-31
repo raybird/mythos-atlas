@@ -69,7 +69,7 @@
 ## 相關主題
 
 - [死而復生神話](../../../themes/resurrection-myths.md)
-- [死而復生之神比較](../../../analyses/dying-and-rising-gods.md)
+- [死而復生之神比較](../../../themes/resurrection-myths.md)
 - [神判與試煉比較](../../../analyses/trial-by-ordeal-divine-judgement-comparative.md)
 - [火之試煉的跨文化比較](../comparisons/fire-trial-cross-cultural.md)
 - [英雄旅程](../../../themes/hero-journey.md)

@@ -150,7 +150,7 @@ G 是口的張開，A 是被交換的氣息、聲音與內部狀態，C 是呵�
 - [舌上之界：舌頭、味覺與言語的跨文化神話學](tongue-taste-speech-comparative.md)
 - [耳之門：傾聽、見證與歸屬的跨文化神話學](ear-hearing-witness-comparative.md)
 - [膚之界：皮膚、觸感與可滲透的自我](skin-touch-boundary-comparative.md)
-- [睡眠與夢：跨文化神話中的夜間意識](sleep-dreams-mythology.md)
+- [睡眠與夢：跨文化神話中的夜間意識](dream-mythology-comparative.md)
 - [夜魔與魅魔：夢中交合與睡眠癱瘓的跨文化神話比較分析](nightmare-incubus-succubus-cross-cultural.md)
 - [跛行之聖：跛足、拐杖與殘缺步伐的跨文化神話學](limping-lameness-sacred-gait-comparative.md)
 - [神聖面具](sacred-masks-mythology.md)

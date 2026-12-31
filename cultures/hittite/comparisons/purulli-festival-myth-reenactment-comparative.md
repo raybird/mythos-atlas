@@ -50,7 +50,7 @@
 ## 相關主題
 
 - [塔爾洪納與伊盧揚卡](../stories/tarhunna-vs-illuyanka.md)
-- [混沌鬥爭與宇宙秩序跨文化比較](chaoskampf-comparative.md)
+- [混沌鬥爭與宇宙秩序跨文化比較](../../../analyses/chaoskampf-order-vs-chaos.md)
 - [新年與宇宙更新神話全域分析](../../../analyses/new-year-cosmic-renewal-myths-comparative.md)
 - [亡者節慶跨文化全域分析](../../../analyses/festivals-of-the-dead-comparative.md)
 - [神聖王權主題](../../../themes/sacred-kingship.md)

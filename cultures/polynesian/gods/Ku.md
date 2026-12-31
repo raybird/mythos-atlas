@@ -1,46 +1,38 @@
-# Kū — 波利尼西亞戰神與酋長之神
+# Kū：夏威夷的戰爭與王權之神
 
-- **文化：** 波利尼西亞神話（Polynesian Mythology），夏威夷傳統
-- **職掌：** 戰爭、政治權力、男性力量、獻祭
+- **文化：** 波利尼西亞神話（夏威夷傳統）
+- **職掌：** 戰爭、王權、漁獵與勞作等男性領域
 
 ## 概述
 
-Kū（庫）是夏威夷傳統中四位主神（Kāne、Kanaloa、Kū、Lono）之一，掌管戰爭、酋長政治與男性力量。他的名字在波利尼西亞語系中對應毛利人的 Tūmatauenga（戰爭之神）與大溪地的 Tu——顯示此戰神在整個波利尼西亞世界中的普遍存在。Kū 也是「人祭」（Pulu）傳統的核心對象，因為他需要人類的血來維持力量。
+Kū 是夏威夷傳統中常並舉的四位大神之一，另三位是 Kāne、Kanaloa 與 Lono。kū 的字義是「直立」。他有許多帶不同稱號的形象，各自照管不同行業：伐木造舟、捕魚、耕作、巫術與戰爭。貝克威思 (Martha Beckwith)《夏威夷神話》專章整理了這些「Kū 諸神」。
 
-## 神格與屬性
+其中最具政治分量的是 Kū-kāʻili-moku（「奪取島嶼的 Kū」），它是卡美哈梅哈一世 (Kamehameha I) 一系奉持的戰神，傳統上以紅色羽毛覆面的神像表現。
 
-- **別名：** Kū-ka-moku（「島嶼之 Kū」）、Kū-ke-olo（「戰爭之 Kū」）、Tū-mata-uenga（毛利）、Tu（大溪地）
-- **配偶：** Hina（部分傳統中的月亮女神）
-- **象徵：** 戰棍、羽飾頭盔、狗
-- **聖地：** Kū 的神廟（Heiau）遍布夏威夷群島
+## 神廟與獻祭
 
-## 神話角色
+最高等級的神廟稱為 luakini heiau，只有最高首領能建立並主持。建廟與奉獻的儀式歷時多日，包括選材、刻像、祭司誦禱，以及以豬、香蕉、椰子等獻祭；重大場合也獻上人牲，多為戰俘或違犯禁忌者。大衛·馬洛 (David Malo) 的《夏威夷古事》記錄了這套程序的許多細節。瓦萊里 (Valerio Valeri)《王權與獻祭》分析獻祭如何使首領取得並展示統治資格。
 
-### 神權與王權
+## Makahiki 期間的退位
 
-Kū 的戰爭神性與酋長的政治權力密不可分。夏威夷 aliʻi（酋長）在戰前向 Kū 獻祭以獲取勝利，並在 Kū 神廟中進行重要的政治儀式。Kū 的祭司（Kahuna pule）擁有極高權威，有時甚至影響酋長的決策。
+每年約有四個月是 Makahiki 節期，與 Lono 相連。這段時間禁止戰爭，各地收取貢物並舉行競技。Kū 的神廟儀式暫停，節期結束後首領透過一連串儀式重新回到以 Kū 為中心的祭祀秩序。學者常把這種交替看作夏威夷政治宗教的基本節奏。
 
-### 每年的 Kū 慶典
+1819 年王室廢除禁忌 (kapu) 制度，下令毀棄神廟與神像，公開的 Kū 祭祀隨之終止；今日仍可在普科霍拉 (Puʻukoholā) 等遺址看到當年為戰神建造的大型神廟。
 
-夏威夷的 Makahiki 節慶為期四個月，在此期間 Kū 的力量被 Lono（和平之神）取代——戰事停止，人類轉向農業與慶祝。Makahiki 結束時，酋長以盛大的儀式「喚醒」Kū，戰爭季節再度開始。此節慶循環揭示了波利尼西亞社會對戰爭與和平的季節性調控。
+## 毛利的對應者
 
-### Tūmatauenga（毛利）
+紐西蘭毛利人的 Tūmatauenga 名字含有 Tū，一般認為是同源的神格。格雷 (George Grey)《波利尼西亞神話》記載的故事中，天父 Rangi 與地母 Papa 的兒子們商議如何脫離黑暗，Tū 主張殺死父母，最後由 Tāne 把兩者撐開。其後風神攻擊兄弟，只有 Tū 挺立不退；他接著設陷阱捕鳥、結網捕魚、掘食根莖，把兄弟的子孫當作食物，以此解釋人類為何能取用森林、海洋與田地。大溪地傳統中的戰神也稱 Tū。
 
-在毛利版本中，Tūmatauenga（「戰爭之面」）是天父 Rangi 與地母 Papa 的眾子之一。在兄弟們決定分離父母時 Tū 反對，最終 Tū 吃掉其他兄弟的後裔作為對他們的懲罰——因此人類供奉森林之神 Tāne 的鳥類、海洋之神 Tangaroa 的魚類等，唯獨 Tū 的獻祭只有食物而非活人。
+同名不代表同一套祭儀：毛利敘事著重 Tū 作為人的原型，夏威夷的 Kū 則與首領的神廟體系緊密相連。
 
-## 跨文化對應
+## 相關條目
 
-| 波利尼西亞 Kū | 對應神祇 | 文化 | 共享特徵 |
-|---|---|---|---|
-| 戰神，人祭 | 阿瑞斯（Ares） | 希臘 | 戰爭本能 |
-| 戰前獻祭 | 馬爾斯（Mars） | 羅馬 | 戰神與王權 |
-| 季節性休眠與甦醒 | 馬爾杜克 vs Tiamat | 巴比倫 | 秩序—混沌年循環 |
-| 季節性戰爭 | 維齊洛波奇特利（Huitzilopochtli） | 阿茲特克 | 戰神，季節性獻血 |
-| 吃其他兄弟後裔 | 奧丁（Óðinn） | 北歐 | 戰神，獻祭連繫 |
+- [Lono](Lono.md)
+- [Tūmatauenga](Tumatauenga.md)
 
 ## 參考文獻
 
-- Martha Beckwith, *Hawaiian Mythology*, Yale University Press, 1940.
-- David Malo, *Hawaiian Antiquities*, Bishop Museum Press, 1951.
-- Teuira Henry, *Ancient Tahiti*, Bishop Museum Bulletin 48, 1928.
-- George Grey, *Polynesian Mythology*, 1855.
+- Beckwith, Martha. *Hawaiian Mythology*. Yale University Press, 1940（第 2 章 “Ku Gods”）。
+- Malo, David. *Hawaiian Antiquities*. Trans. N. B. Emerson. Hawaiian Gazette Co., 1903.
+- Valeri, Valerio. *Kingship and Sacrifice: Ritual and Society in Ancient Hawaii*. University of Chicago Press, 1985.
+- Grey, George. *Polynesian Mythology*. 1855（“The Children of Heaven and Earth”）。

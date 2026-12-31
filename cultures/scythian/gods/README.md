@@ -7,7 +7,6 @@
 | [Ares](Ares.md) | Ares |
 | [Argimpasa](Argimpasa.md) | Argimpasa |
 | [Arpoxais](Arpoxais.md) | Arpoxais |
-| [Artimpasa](Artimpasa.md) | Artimpasa |
 | [Aspandios](Aspandios.md) | Aspandios |
 | [Borysthenes](Borysthenes.md) | Borysthenes |
 | [Colaxais](Colaxais.md) | Colaxais |

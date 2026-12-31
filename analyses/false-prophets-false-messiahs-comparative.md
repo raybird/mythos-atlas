@@ -265,11 +265,11 @@ Tacitus《歷史》2.8–9 記載的第一名：他在島上遇到一隊休假�
 - [神諭、預言與占卜](oracle-prophecy-divination-myths.md)：假先知是神諭的「毒化面」；R. Isaac 的措辭獨特性與耶利米書的內在道德測試都在此展開。
 - [神聖王權](sacred-kingship-comparative.md)：偽造的血譜直接挑戰王權合法性。
 - [無頭者／斬首再生](headless-ones-decapitation-second-life-comparative.md)：斬首展示作爲「認證暴力」的應用。
-- [復活](resurrection-comparative.md)／[死而復生](dying-and-rising-gods.md)：假彌賽宣稱彌賽「未死」或「將回來」（Shabbetai Zvi 預言三年後再現）。
+- [復活](resurrection-comparative.md)／[死而復生](../themes/resurrection-myths.md)：假彌賽宣稱彌賽「未死」或「將回來」（Shabbetai Zvi 預言三年後再現）。
 - [神聖文本與啓示](sacred-scripture-revelation-comparative.md)：摩西式先知的問題——經典封卷後是否還能再出先知？
 - [面具](sacred-masks-mythology.md)：冒名者戴着神聖面具——「摘下假彌勒的面具」。
 - [冒名者原型](trickster-archetype-comparative.md)：Loki、Ahriman、Anansi 的模仿能力與冒名者同源。
-- [犧牲創世](sacrificial-creation.md)：假彌賽作爲「被鎮壓的秩序替代者」。
+- [犧牲創世](../themes/cosmic-sacrifice.md)：假彌賽作爲「被鎮壓的秩序替代者」。
 
 ---
 

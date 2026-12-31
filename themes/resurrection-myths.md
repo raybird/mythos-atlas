@@ -91,10 +91,10 @@
 ## 延伸閱讀
 
 - [死而復生：跨文化神話中的復活類型學](../analyses/resurrection-comparative.md)
-- [死而復生之神：神話中的死亡與重生原型](../analyses/dying-and-rising-gods.md)
+- 死而復生之神：神話中的死亡與重生原型
 - [瑪雅玉米神復活與跨文化「死後復生神」比較](../cultures/mayan/comparisons/maya-dying-rising-deity-comparison.md)
 - [珀瑟芬被擄——冥界新娘與四季的誕生](../cultures/greek/stories/persephone-hades-abduction.md)
-- [死亡的起源：神話中的解釋](../analyses/origin-of-death.md)
+- [死亡的起源：神話中的解釋](../analyses/deaths-mistake-premature-mortality-comparative.md)
 - [冥界之旅與死後世界](afterlife-journey.md)
 
 ## 參考文獻

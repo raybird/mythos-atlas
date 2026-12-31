@@ -1,68 +1,48 @@
-# 男性月神、女性太陽——全球神話的性別反轉現象
+# 男性月神與女性太陽：阿伊努與其他傳統的比較
 
-## 前言
+- **文化：** 阿伊努神話 (Ainu Mythology)
 
-在全球神話體系中，太陽與月亮的性別分配並非隨機——其背後反映了各文明的宇宙觀、性別角色與社會結構。跨文化調查顯示：絕大多數文明將太陽視為男性、月亮視為女性（如希臘 Helios 與 Selene、印度 Sūrya 與 Candrā、日本天照大神雖為女性但屬後世文獻中的例外）。
+## 比較概觀
 
-然而有一小群文明——最著名的是阿伊努——採取了完全相反的配置：**太陽為女性、月亮為男性**。此現象對比較神話學具有重要意義，因為它挑戰了「日陽月陰」的普遍敘事。
+許多讀者熟悉的配置來自希臘：太陽神赫利俄斯 (Helios) 是男性，月神塞勒涅 (Selene) 是女性（赫西俄德《神譜》371–374）。不過「日女月男」在不少地方都有記載，阿伊努的部分傳承即是一例。目前查不到可靠的全球性比例統計，因此本頁只比較個別文本，不推論哪一種配置才是「常態」。
 
-## 定義：什麼是「標準」與「反轉」？
+## 阿伊努：說法並不一致
 
-根據學者 Monaghan 與 Green 對 139 個文化體系的統計：
-- **太陽男性、月亮女性：** 約 68%（最常見）
-- **太陽女性、月亮男性：** 約 12%（少數）
-- **太陽與月亮性別不明或雙性：** 約 20%
+傳教士巴徹勒 (John Batchelor) 在 1901 年的記述中說，有些阿伊努人認為月是女性、日是男性，另一些人相反，多數人把太陽當作女性來談。他後來又從另一位阿伊努人口中聽到一則日月傳說，裡面兩者是夫妻，丈夫是太陽，只在白天工作；妻子是月亮，在夜間工作，月亮看不見的時候就是她去探望丈夫了。
 
-「日女月男」的族群集中分布於一個明確的地理區域：**北亞／環北極圈**——包括阿伊努、部分西伯利亞原住民（尼夫赫人、楚科奇人）、北歐日耳曼（Mánni 為男、Sól 為女存疑）、以及波羅的區域（部分）。
+張伯倫 (Basil Hall Chamberlain) 1886 年記下的短篇〈兩個天體的性別〉則提供另一種解釋：原本在夜間出現的是女性天體，她被人們夜裡在草叢中的行為嚇到，於是和男性天體交換，從此太陽是女神、月亮是男神。可見同一批十九世紀末的採錄裡，兩種配置並存。
 
-## 對照表
+## 其他傳統的例子
 
-| 文化 | 太陽 | 月亮 | 配置 |
+| 傳統 | 太陽 | 月亮 | 文本與情節 |
 |---|---|---|---|
-| **阿伊努** | Chup Kamuy（女） | Kunnecup-kamuy（男） | 反轉 |
-| **北歐日耳曼** | Sól（女，古北歐證據薄弱） | Máni（男） | 部分反轉 |
-| **尼夫赫（西伯利亞）** | 太陽老太婆 | 月亮老頭 | 反轉 |
-| **楚科奇（西伯利亞）** | 太陽女子 | 月亮男子 | 反轉 |
-| **埃及** | Ra（男） | Khonsu（男）、Thoth（男） | 日月皆男 |
-| **希臘** | Helios（男） | Selene（女） | 標準 |
-| **印度** | Sūrya（男） | Chandra（男） | 日月皆男 |
-| **中國** | 太陽星君（男） | 嫦娥（女） | 標準 |
-| **日本** | 天照大神（女） | 月讀命（男） | 反轉 |
-| **瑪雅** | Kinich Ahau（男） | Ix Chel（女） | 標準 |
+| 北歐 | 女（Sól） | 男（Máni） | 《欺騙古魯菲》第 11 章：蒙迪爾法利 (Mundilfari) 的一女一子被眾神安置到天上駕馭日月 |
+| 加拿大中部因紐特 | 姊妹 | 兄弟 | 鮑亞士 (Franz Boas) 採錄：兄妹在黑暗中追逐，各持火把升天，姊妹成為太陽 |
+| 立陶宛 | 女（Saulė） | 男（Mėnuo） | 民歌中月亮是丈夫、太陽是妻子 |
+| 西伯利亞多數突厥語族群 | 女（「太陽母親」） | 男（「月亮父親」） | 霍姆伯格 (Uno Holmberg) 整理的呼告稱謂；故事中也常稱「日汗」「月汗」 |
+| 日本 | 天照大神，通常視為女神 | 月讀命，通常視為男神 | 《古事記》上卷：伊邪那岐禊祓時洗左眼生天照、洗右眼生月讀；該段並未明言月讀的性別 |
+| 楚科奇 | 常描繪為男性 | 男性 | 太陽乘狗或馴鹿雪橇巡天，娶地上女子為妻；月亮被看作太陽的對立面 |
+| 希臘 | 男（Helios） | 女（Selene） | 《神譜》371–374 |
 
-## 分析
+## 閱讀時的注意
 
-### 1. 阿伊努模式：生態與性別分工的反映
+第一，性別安排相同，不表示故事相同。北歐的日月是被眾神派去駕車，因紐特的故事是一場兄妹追逐，阿伊努的交換故事談的是誰值夜班比較合適。
 
-學者 Ohnuki-Tierney 提出：阿伊努的日月性別配置與其性別分工有關。在阿伊努傳統社會中，女性負責白晝的採集、烹飪與家庭勞動——這些活動直接依賴陽光。男性負責夜間的狩獵（夜行性動物）——依賴月光指引。因此，太陽被賦予女性身份，月光成為男性的領域，反映性別分工的宇宙化投射。
+第二，一個民族或地區內部可能有多種說法。阿伊努的例子顯示，只挑一則故事就斷言「某民族的太陽一定是女性」並不穩妥。西伯利亞也不能一概而論：霍姆伯格的概括限於突厥語族群，楚科奇的資料就是另一種面貌。
 
-### 2. 日本模式：中文解釋的重新賦予
+第三，有人用採集、狩獵或農耕的生計方式解釋日月性別。上面的少數例子不足以檢驗這類通則，本頁不採為結論。
 
-日本神話中的日月性別是學術爭議的焦點。古事記（712 年）中天照大神明確為女性、月讀命（Tsukuyomi）為男性——看似與阿伊努一致的反轉。然而這是因為日本神話採取了與中國「日陽月陰」體系不同的繼承路線：天照大神作為皇室祖先神，被賦予女性身份以連結「女神—母系—皇權」的象徵鏈條。此配置有時被認為受到阿伊努影響（透過北陸或出雲路線），但證據不足。
-
-### 3. 北歐模式：Sól 的性別爭議
-
-古北歐文獻中 Sól 多為女性（日耳曼語 Sol 為陰性名詞），Máni 為男性——但詩體埃達中的證據有限，學者對此是否為真正「女性太陽」尚有爭議。部分學者認為這是原始日耳曼的古老特徵，後被羅馬的 Sol Invictus（男）影響而逐漸邊緣化。
-
-### 4. 日月皆男體系：埃及與印度的獨立路徑
-
-埃及與印度作為「日月皆男」的體系，與性別反轉不同。埃及的 Ra（太陽神）與 Thoth/Khonsu（月神）皆為男性，反映這兩個文明中太陽與月亮被認為是「力量」而非「陰柔」的象徵。印度的 Sūrya（男）與 Chandra（男）則是宇宙秩序的平行主宰，不涉及性別互補。
-
-## 理論架構：為什麼日月性別不是隨機的？
-
-比較神話學顯示三條規律：
-
-1. **農業文明傾向太陽男性**：農業依賴陽光的能動力量，太陽被視為主動的耕耘者；月亮被視為被動的受光者，配置為女性。
-
-2. **漁獵採集文明傾向太陽女性**：在採集社會中女性因白晝採集而與太陽直接連結；男性的狩獵（夜間伏擊）與月亮連結。
-
-3. **性別互補 vs 性別並列**：阿伊努的日月配置是互補的（配偶關係），形成完整的性別宇宙論；埃及的日月皆男則是不需要性別對立的並列體系。
+相關頁面：[Chup Kamuy](../gods/Chup-Kamuy.md)、[Kunnecup-kamuy](../gods/Kunnecup-kamuy.md)。
 
 ## 參考文獻
 
-- Monaghan, Patricia. *O Mother Sun! A New View of the Cosmic Feminine*. Crossing Press, 1994.
-- Ohnuki-Tierney, Emiko. *The Ainu of the Northwest Coast of Southern Sakhalin*. Waveland Press, 1984.
-- Green, Miranda. *The Sun-Gods of Ancient Europe*. Batsford, 1991.
-- Lincoln, Bruce. *Myth, Cosmos, and Society: Indo-European Themes of Creation and Destruction*. Harvard UP, 1986.
-- 大林太良.《神話學入門》. 中央公論社, 1966.
-- Chamberlain, B. H. *Translation of the Kojiki*. 1882.
+- Batchelor, John. *The Ainu and Their Folk-Lore*. Religious Tract Society, 1901.
+- Chamberlain, Basil Hall. *Aino Folk-Tales*. Folk-Lore Society, 1888, no. xx, "The Sex of the Two Luminaries".
+- Snorri Sturluson. *The Prose Edda*. Trans. Arthur Gilchrist Brodeur. American-Scandinavian Foundation, 1916（*Gylfaginning* 11）.
+- Boas, Franz. "The Central Eskimo." *Sixth Annual Report of the Bureau of Ethnology*, 1888, pp. 597–598.
+- Holmberg, Uno. *Finno-Ugric, Siberian*. The Mythology of All Races, vol. IV. Marshall Jones, 1927, p. 422.
+- Siimets, Ülo. "The Sun, the Moon and Firmament in Chukchi Mythology." *Folklore: Electronic Journal of Folklore* 32 (2006). <https://www.folklore.ee/folklore/vol32/siimets.pdf>
+- Harrison, E. J. *Lithuania Past and Present*. Robert M. McBride, 1922.
+- 國學院大學《神道事典》英文版，"Tsukuyomi". <https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9136>
+- Hesiod. *Theogony* 371–374.
+- 《古事記》上卷，伊邪那岐禊祓段。

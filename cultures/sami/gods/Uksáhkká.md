@@ -1,42 +1,40 @@
-# 烏克薩赫卡 (Uksáhkká / Uksakka / 門之女神)
+# Uksáhkká（烏克薩赫卡）— 薩米的門戶女神
 
 - **文化：** 薩米神話 (Sámi Mythology)
-- **職掌：** 門之守護神、女孩保護者、家宅平安、懷孕與新生兒守護
+- **名稱含義：** 「門的老婦」（uksa 意為「門」）
+- **親屬：** Máttaráhkká 的女兒，Sáráhkká 與 Juksáhkká 的姊妹
 
-## 概述
+## 居所與職責
 
-Uksáhkká（意為「門之祖母」）是薩米萬神殿中 Máttaráhkká（大地祖母）的三位女兒之一，專司門戶、女孩的命運與家宅安全。她是薩米傳統帳篷（Kota / Lavvu）入口處的無形守護者——每位薩米人在出入家門時都會在心中默念她的名字以祈求護佑。
+傳教時代的資料把 Máttaráhkká 與三個女兒視為一組與生育有關的女神，她們住在帳篷下方的土地裡，因此供品要放入地中。Uksáhkká 住在帳篷門口的地下。據 Uno Holmberg 整理，她像守門人一樣在人們進出時給予保護；分娩時迎接新生兒來到世上；之後看顧孩子初學走路，免得跌倒受傷。人們在門口地上向她奠獻飲品。
 
-Uksáhkká 的形象常被描述為一位坐在門檻上的老婦，手持樺木杖與一把馴鹿骨製成的鑰匙。她決定哪些靈魂可以進入家庭、哪些人可以在家宅中平安生活。她同時主管新生女嬰的命運——在女嬰出生的那一刻，Uksáhkká 在門前為她編織未來的道路。
+《挪威大百科》的條目也說，她照看出入口，並在分娩之後接手照顧母親與孩子。
 
-## 神話事蹟
+## 分娩過程中的分工
 
-Uksáhkká 最重要的職能是保護薩米家宅的外門。在傳統薩米信仰中，門不僅是物理出入口，更是靈界與人間的通道——夜間惡靈可能從門縫潛入，而 Uksáhkká 以她的骨鑰匙鎖住門扉，阻止惡意侵入。
+依傳教文獻，胎兒的靈魂來自高位神；Máttaráhkká 為它造身體，交給 Sáráhkká 送入母腹並主持生產。Juksáhkká（「弓的老婦」）能把腹中的女胎轉為男胎，使男孩成為好獵人。Uksáhkká 的工作主要在出生之後與門檻之間。不同報告對三姊妹的分工並不完全一致，例如 Jessen 抄錄的清單說身體是由 Sarakka 使之生長。
 
-婦女生產時，Uksáhkká 被認為在帳篷門外守護。若新生兒為女嬰，家人會在門檻旁放置一件小型女性服飾與馴鹿脂肪作為供品，感謝 Uksáhkká 將嬰兒安全帶到人間。如果女嬰夭折，薩米人相信 Uksáhkká 已將她接入 Saivu（靈魂樂園）撫養。
+產後的儀式中，婦女分食「Sarakka 粥」。Jessen 記粥中插三根小棒：一根劈開並繫三個環，一根塗黑，一根白色，之後在帳篷門口放三天；若黑棒不見，預示母或子有人將死，白棒不見則兩人平安。這是 Sarakka 的儀式，但門口作為判定生死的位置，顯示門檻在生產儀禮中的重要。
 
-在北歐基督教化過程中，Uksáhkká 被傳教士貶為「異教門精」，但她的信仰以潛伏的形式存活——直至 19 世紀，薩米家庭仍會在門框上刻畫 Uksáhkká 的符號（簡化的「門之眼」圖案）以避邪。
+為求分娩順利，婦女也向生育女神獻祭。Holmberg 所引紀錄中，犧牲除公雞外一律用雌性牲畜。
 
-## 相關神祇
+## 後世的痕跡與比較
 
-- 母親：Máttaráhkká（大地祖母）
-- 姊妹：Sáráhkká（火與生育）、Juoksáhkká（弓箭/男孩命運）
-- 北歐對應：Frigg（婚姻/家庭）、Syn（門之守護女神）
+Holmberg 指出，三姊妹的名目只見於斯堪地那維亞的薩米人；瑞典西博滕（Västerbotten）民間有住在門邊、怕光的 Dörr-Kāring（「門婆」），提著蠟燭出門時得小心她把火吹熄，他認為兩者相應。他也認為生育儀式中有若干借自鄰近農耕民族的成分，例如祭司穿亞麻衣、大量使用麵粉。
 
-## 跨文化對應
+| 傳統 | 與門或分娩相關的神 | 可比之處 |
+|---|---|---|
+| 薩米 | Uksáhkká | 守門、迎接並照看新生兒 |
+| 羅馬 | Forculus 等門戶小神 | 分守門扇、門軸、門檻（Augustine《上帝之城》4.8） |
+| 中國民間信仰 | 門神 | 守門辟邪，但不主生育 |
+| 北歐 | Norns | 出生時定命；鼓面三女神常被拿來對照 |
 
-| 文化 | 對應 | 共享特徵 |
-|------|------|---------|
-| 北歐 | Syn（門神/拒絕之女神） | 守護門戶、拒絕不善者的進入 |
-| 羅馬 | Janus（門神） | 雙臉門神、掌管開端與入口 |
-| 希臘 | Hestia（灶神/家宅） | 家宅中心、不可侵犯的界限 |
-| 日本 | 道祖神（Dōsojin） | 村落邊界守護、旅行安全 |
-| 中國 | 門神（神荼/鬱壘） | 門扇守護、驅邪避鬼 |
+薩米女神的特別處，在於把空間上的門與生命的入口合在一起：她守的既是帳篷的出入口，也是孩子剛進入人世的最初階段。
+
+相關頁面：[Sarakhkka](Sarakhkka.md)、[Juoksáhkká](Juoksáhkká.md)、[Madderakka](Madderakka.md)。
 
 ## 參考文獻
 
-- Pentikäinen, J. *Sami Mythology*, 1989
-- Holmberg, U. *Finno-Ugric Mythology*, 1927
-- Mebius, H. *Bissie: Studier i samisk religionshistoria*, 2003
-- Karsten, R. *The Religion of the Sami*, 1955
-- Bäckman, L. *Sámi Pre-Christian Religion*, 1975
+- Holmberg, Uno. *Finno-Ugric, Siberian*. The Mythology of All Races, vol. IV. Marshall Jones, 1927（[掃描本](https://wordandsilence.com/wp-content/uploads/2017/11/mythology-of-all-races-4-finno-ugric-siberian.pdf)）。
+- Løøv, Margrethe, et al. "samisk religion". *Store norske leksikon*, 2024 年 8 月 22 日更新（[線上版](https://snl.no/samisk_religion)）。
+- Jessen, Erik Johan. "Afhandling om de norske Finners og Lappers hedenske Religion", 頁 409–412，收於 Knud Leem, *Beskrivelse over Finmarkens Lapper*, Copenhagen, 1767（[Project Runeberg](https://runeberg.org/lkfinmarkn/0447.html)）。

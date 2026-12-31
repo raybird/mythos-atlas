@@ -4,7 +4,6 @@
 |------|------|
 | [anatolian-double-sun](anatolian-double-sun.md) | anatolian-double-sun |
 | [bilingual-literary-transmission](bilingual-literary-transmission.md) | bilingual-literary-transmission |
-| [chaoskampf-comparative](chaoskampf-comparative.md) | chaoskampf-comparative |
 | [divine-kingship-cycle](divine-kingship-cycle.md) | divine-kingship-cycle |
 | [divine-messenger-vizier-comparative](divine-messenger-vizier-comparative.md) | divine-messenger-vizier-comparative |
 | [divine-succession-near-east](divine-succession-near-east.md) | divine-succession-near-east |

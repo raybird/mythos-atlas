@@ -78,7 +78,7 @@
 
 ## 延伸閱讀
 
-- [冥界之旅：死亡與重生](../analyses/underworld-journey.md)
+- [冥界之旅：死亡與重生](../analyses/underworld-descent-katabasis-comparative.md)
 - [降入冥界：跨文化神話中的死亡之旅與重生原型](../analyses/underworld-descent-katabasis-comparative.md)
 - [靈魂審判：死後世界的天平與裁決](../analyses/psychostasia-judgment-of-the-dead.md)
 - [禁止回望：回頭禁忌與跨文化神話比較](../analyses/looking-back-taboo-comparative.md)

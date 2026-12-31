@@ -60,7 +60,7 @@
 
 **程序三：火坑（《塞爾吉吉・康・庫萊恩》）。** 愛爾蘭傳統給出最物理化的一種考驗——**跳火（léim an tine）**。在《庫萊恩與康喬爾之爭》（*Serglige Con Culainn*）中，丘林（Cú Chulainn）必須迎娶艾默（Emer），其父波德・德格（Bodb Derg）設下條件：丘林三次駕戰車躍過一個以木柴與火構成的「火窖（fire-vault）」，由三百名精銳武士拉著車。愛爾蘭文獻中的 *teanglaim*（火躍）自早期 till 十九世紀都作為求婚程序被記載，並在「初戀（first loves）」、王國口頭史與婚禮歌謠中持續存在。**火躍把「願意承受痛苦」與「有資格娶她」變成同一件事**——貞潔的證明與求婚的儀式在此不可分割。這是公式 C 中第四項（見證）最徹底的實現：觀眾不只觀看，而且必須出力拉車。
 
-**程序四：斷肢的神（《伊利亞特》十八、二十一卷）。** 赫淮斯托斯為阿佛洛狄忒造了三件 lingerie——精緻的胸衣、能約束全體女神的**腰帶（kēstos）**、以及能誘惑所有男人的寶貝。赫拉得到腰帶，宙斯得到胸衣，阿瑞斯得到寶貝，唯獨阿佛洛狄忒得到她自己織的那一件，因為「她連神明也不能騙過」。阿佛洛狄忒因此嘲笑瘦弱的赫淮斯托斯，赫淮斯托斯當著奧林帕斯眾神脫光追她；她逃走落入酒神 Dionysos 懷中。**這段神話的深層主題是「慾望作為合法的仲裁」**——赫淮斯托斯無法以力量取得他在物質上確實擁有的東西（那件他自己織的束帶），因此以羞辱而非暴力奪回。**這是「貞潔者的失敗」在神話中唯一一次被寫成滑稽而非災難**；其代價不是焚毀而是長久的社會羞辱，值得注意。織具作為慾望與貞潔的共同載體，另參 [Sacred Weaving Fate Textiles](sacred-weaving-fate-textiles-comparative.md)。
+**程序四：斷肢的神（《伊利亞特》十八、二十一卷）。** 赫淮斯托斯為阿佛洛狄忒造了三件 lingerie——精緻的胸衣、能約束全體女神的**腰帶（kēstos）**、以及能誘惑所有男人的寶貝。赫拉得到腰帶，宙斯得到胸衣，阿瑞斯得到寶貝，唯獨阿佛洛狄忒得到她自己織的那一件，因為「她連神明也不能騙過」。阿佛洛狄忒因此嘲笑瘦弱的赫淮斯托斯，赫淮斯托斯當著奧林帕斯眾神脫光追她；她逃走落入酒神 Dionysos 懷中。**這段神話的深層主題是「慾望作為合法的仲裁」**——赫淮斯托斯無法以力量取得他在物質上確實擁有的東西（那件他自己織的束帶），因此以羞辱而非暴力奪回。**這是「貞潔者的失敗」在神話中唯一一次被寫成滑稽而非災難**；其代價不是焚毀而是長久的社會羞辱，值得注意。織具作為慾望與貞潔的共同載體，另參 [Sacred Weaving Fate Textiles](spider-weaving-myths.md)。
 
 **程序五：誓言致死（《希培里亞德》與希臘悲劇傳統）。** 希普羅波托斯（Hippolytus）被費德拉（Phaedra）逼立下「不近女色」的神聖誓言（*horkos*），隨後費德拉受phaidros 之靈（Artemis 的因子）驅使而自盡，並在遺書中反咬一口。全劇的力量建立在公式 C 第五項：**守貞的代價被設定為命運本身**。而《提瑞西亞斯》提供了第三種變體：他因回答「女人在愛中享有的快樂是男人的十倍」而被赫拉弄瞎，宙斯不能還他眼睛，只能**以預言與七代人的壽命作為補償**——即：**貞潔的價值在這裡被折算成一種可交易的預言能力**。這與恩基失去的「墨胡圖」是同一套貨幣。
 
@@ -207,7 +207,7 @@
 - [Sacred Sexuality Divine Eroticism](sacred-sexuality-divine-eroticism-comparative.md)——神聖性愛；本文處理的對立面。
 - [Divine Castration Self Mutilation](divine-castration-self-mutilation-comparative.md)——生殖受創的神；恩基的「墨胡圖」與淨身人。
 - [Sacred Girdle Belt](sacred-girdle-belt-myths-comparative.md)——赫淮斯托斯的腰帶；貞潔的可穿戴載體。
-- [Sacred Weaving Fate Textiles](sacred-weaving-fate-textiles-comparative.md)——圖姆圖與佩涅洛普的織機對照。
+- [Sacred Weaving Fate Textiles](spider-weaving-myths.md)——圖姆圖與佩涅洛普的織機對照。
 - [Forbidden Container Curiosity Taboo](forbidden-container-curiosity-taboo-comparative.md)——禁令的結構；恩基的「禁食」與 geasa。
 - [Taboo Transgression](taboo-transgression-comparative.md)——違禁的代價；神罰的執行方式。
 - [Sacred Prostitution Cross Cultural](sacred-prostitution-cross-cultural.md)——貞潔商品化的另一面。

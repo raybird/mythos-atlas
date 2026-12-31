@@ -1,42 +1,43 @@
-# 維拉爾登·奧爾邁 (Väralden Olmai / 世界人)
+# Väralden Olmai（韋拉爾登奧爾邁）— 薩米的豐饒之神
 
 - **文化：** 薩米神話 (Sámi Mythology)
-- **職掌：** 造物主、世界創造者、宇宙秩序奠定者
+- **名稱含義：** 「世界之人」
+- **職掌：** 作物、馴鹿繁殖與海中漁獲
 
-## 概述
+## 史料
 
-Väralden Olmai（北薩米語意為「世界人」）是薩米創世神話中最高的存在之一，其地位可與 Radien（天神）並列。與 Radien 作為天界統治者的形象不同，Väralden Olmai 更直接地參與了物質世界的創造——他是那位從北極荒原的寂靜中喚醒生命的存在。
+Väralden Olmai 出現在傳教時代的報告與薩滿鼓的解說中。Uno Holmberg 在 1927 年的綜述裡引用傳教士 Randulf 的記載：Randulf 把他比作羅馬農神 Saturn，說薩米人在鼓上把他畫成頭頂上方有一道帶許多小刺的弧線，象徵海、陸與牲畜的豐產。
 
-根據薩米口傳 Joik（吟唱）與 Lars Levi Læstadius 等傳教士的記錄，Väralden Olmai 的形象是一位高大的老人，身披白色馴鹿皮，手持一根象徵世界軸的權杖。他居住在超越北極星的天界第九層，俯瞰大地的運轉。
+## 祈求的內容
 
-## 神話事蹟
+依 Randulf 所記，人們向他祈求讓土地長出穀物，好以合理的價格釀啤酒、製作各種穀物食品，鼓上圖像手中的鋤頭即表示此意；沿海薩米人特別求他使海中多魚；牧民則求他使馴鹿多產小鹿，使高地苔蘚豐茂，好得到更多乳酪與油脂。簡言之，一切生長與出生之物都向他祈求。
 
-Väralden Olmai 的創世行動始於一片沒有太陽、月亮與星辰的永恆黑暗。他派遣一隻潛水鳥（多數版本為潛水雀或北極燕鷗）潛入原水中取泥。潛水鳥第一次下潛未尋得泥土，第二次帶回少量淤泥，第三次才從深淵底部銜起足夠的泥土——Väralden Olmai 以此創造大地。此後他以麋鹿的角雕刻山川，以馴鹿的足跡定義河流。
+## 祭儀
 
-Väralden Olmai 創造第一對人類時，以白樺木與柳枝為身軀，以馴鹿血賦予血液與溫暖，並向他們吹入靈魂之息。他告誡人類不可過度獵殺馴鹿、不可破壞北極圈的平衡——違背者將面臨永冬的懲罰。
+Holmberg 另引 Noraeus 的記述：瑞典薩米人在聖馬太日獻祭。他們收集宰殺馴鹿的角，取一頭鹿的全副骨頭灑上牠的血埋入土中，再立一尊樺木像，同樣塗血，並附上雄性生殖器。受訪者解釋，這是沿襲祖先的做法向大地獻祭：使馴鹿得以存活，夏季不受蹄病，並有旺盛的交配力。聖馬太日正值馴鹿發情季。部分地區還獻上鋤、鏟等農具，以及耳上繫紅線的馴鹿。
 
-## 跨文化對應
+## 與北歐 Freyr 的關係
 
-| 文化 | 對應神祇 | 共享特徵 |
-|------|---------|---------|
-| 芬蘭 | Ukko（天父/造物） | 至高神、創造世界秩序 |
-| 北歐 | Odin（眾父/世界創造） | 以世界原初材料創造大地 |
-| 西伯利亞 | Buga（鄂溫克造物主） | 潛水鳥取泥創世、使用樺樹造人 |
-| 北美原住民 | Great Spirit（大神） | 潛水者神話、以自然材料造人 |
-| 中國 | 盤古 | 化身世界（以動物/自然元素構成大地） |
-| 印度 | Purusha（原人） | 世界人的概念、宇宙原初存在 |
+Holmberg 認為這位神就是北歐的 Freyr，理由包括名稱與 Snorri Sturluson 稱 Freyr 為「世界之神」（veraldar goð）相應，以及祭儀中突出生殖象徵。後來的研究者對「直接借自北歐」的說法提出過保留意見：借名與借祭儀的範圍有多大，不能僅憑名稱相似斷定。
 
-## 相關神祇
+「世界之主」Veralden rade 是傳教紀錄中另一個相近名稱，指受祭以支撐天空的最高神；兩者是否同一位神，各家理解不一，參見 [Radien](Radien.md)。
 
-- Radien（天神/宇宙秩序的共同維護者）
-- Máttaráhkká（大地祖母/始祖）
-- Beaivi（太陽女神/遵循 Väralden Olmai 制定的四季秩序）
-- Bieggagallis（風神/吹散創世後的混沌之氣）
+## 跨文化比較
+
+| 傳統 | 豐饒神 | 可比之處 |
+|---|---|---|
+| 薩米 | Väralden Olmai | 穀物、馴鹿、漁獲；生殖象徵 |
+| 北歐 | Freyr | 掌雨晴與收成；烏普薩拉神像以生殖特徵聞名（Adam of Bremen 4.26） |
+| 羅馬 | Saturnus | Randulf 所用的類比，重在播種與豐收 |
+
+值得注意的是，這位神的祈願清單隨生計而變：農作、漁撈與馴鹿牧養各有所求。這比單稱他為「造物主」更能反映史料內容；現存記載並沒有他派水鳥潛海取泥、或用樹木造人的故事。
+
+## 使用史料時的限制
+
+上述內容出自教會人士的問答紀錄，且地區不同。啤酒與農具顯示某些描述來自與農耕社會鄰近的南方薩米地區，不應推及所有薩米人。鼓面符號的辨認同樣依賴當時的解說者。
 
 ## 參考文獻
 
-- Læstadius, L.L. *Fragmenter i Lappska Mythologien*, 1839
-- Holmberg, U. *Finno-Ugric Mythology*, 1927
-- Pentikäinen, J. *Sami Mythology*, 1989
-- Karsten, R. *The Religion of the Sami*, 1955
-- Mebius, H. *Bissie: Studier i samisk religionshistoria*, 2003
+- Holmberg, Uno. *Finno-Ugric, Siberian*. The Mythology of All Races, vol. IV. Marshall Jones, 1927（[掃描本](https://wordandsilence.com/wp-content/uploads/2017/11/mythology-of-all-races-4-finno-ugric-siberian.pdf)）。
+- Adam of Bremen. *Gesta Hammaburgensis ecclesiae pontificum* 4.26。
+- Rydving, Håkan. *The End of Drum-Time: Religious Change among the Lule Saami, 1670s–1740s*. Almqvist & Wiksell, 1993.

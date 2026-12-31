@@ -138,7 +138,7 @@ I 是被文化認領的「風」的宇宙論身分；S 是不由意志精確控�
 - [舌上之界：舌頭、味覺與言語的跨文化神話學](tongue-taste-speech-comparative.md)
 - [震顫之軀：顫抖、敬畏與神聖臨在的跨文化神話學](trembling-tremor-numinous-body-comparative.md)
 - [神聖的笑聲：跨文化神話中的笑與幽默](divine-laughter-comparative.md)
-- [騙子原型：神話中的界線跨越者](trickster-across-cultures.md)
+- [騙子原型：神話中的界線跨越者](trickster-archetype-comparative.md)
 - [風神神話：跨文化大氣神靈的比較研究](wind-deities-comparative.md)
 - [神聖之笛：跨文化神話中的管樂禁忌、誘惑與吹禪](sacred-flutes-wind-instruments-comparative.md)
 

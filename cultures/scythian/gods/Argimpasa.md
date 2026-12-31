@@ -1,46 +1,41 @@
-# Argimpasa — 斯基泰愛神與生育女神
+# Argimpasa（阿爾吉帕薩）— 斯基泰的天上女神
 
 - **文化：** 斯基泰神話 (Scythian Mythology)
-- **職掌：** 愛、生育、王權、薩滿
-- **希臘對應：** Aphrodite Urania（天上阿芙蘿黛蒂）
-- **伊朗對應：** Arti（豐裕女神）
+- **其他拼法：** Artimpasa、Arippasa
+- **希臘對應：** Aphrodite Ourania（天上的阿芙蘿黛蒂）
 
-## 概述
+## 史料
 
-Argimpasa（亦作 Artimpasa）是斯基泰神話中極為複雜的女神，身兼愛神、生育女神、王權守護者與薩滿信仰的主宰者。希羅多德將其等同於希臘的 Aphrodite Urania（天上阿芙蘿黛蒂），但她的功能遠超單純的愛與美——她掌管王室的正統性與薩滿祭司（Enarees）的靈性力量。她的名字可能與伊朗的豐裕女神 Arti 同源。
+希羅多德《歷史》卷四第 59 節把「天上的 Aphrodite」的斯基泰名記作 Argimpasa。抄本與研究文獻中另有 Artimpasa、Arippasa 等寫法，指的是同一位女神；本站另有 Artimpasa 一頁。
 
-## 神話事蹟
+## Enarees 占卜者
 
-Argimpasa 是蛇足女神的主要候選人之一。在斯基泰金器與刺青藝術中，經常出現一位上半身為女性、下半身為蛇尾的存在，學者普遍認為這即是 Argimpasa（或她與蛇足女神的融合）。她與 Targitaus／Heracles 結合，生了三位斯基泰分支的祖先。她的蛇尾形象象徵地下世界與豐饒的雙重力量。
+與這位女神最相關的記載，是被稱為 Enarees 的一群人。卷四第 67 節說，斯基泰一般占卜者用柳條占卜；Enarees（意為「半男半女」或「非男子」）則自稱從 Aphrodite 得到占卜能力，他們用椴樹皮占卜：把樹皮分成三條，在手指間纏繞又解開，同時說出神諭。
 
-Argimpasa 同時是 Enarees（意為「非男性者」）的主神。這些特殊的薩滿祭司穿著女性服裝、從事女性工作、以柳樹皮占卜——被認為是受到 Argimpasa 的感召而性別轉換。這在印歐宗教中極不尋常，反映了斯基泰社會對性別流動性的獨特態度。
+卷一第 105 節另有起源故事：斯基泰人自敘利亞撤回時，少數落後者劫掠了 Ascalon 的天上 Aphrodite 神廟，女神使他們及其後代染上「女性化的病」，這些人便是 Enarees。這是希羅多德轉述的解釋性傳說。《希波克拉底文集》的〈空氣、水、地〉第 22 章也描述了類似人群（稱 anarieis），但歸因於騎馬造成的身體問題。Ivantchik 認為，雖然常有人拿他們與薩滿相比，卻沒有足夠理由直接認定他們就是薩滿。
 
-## 跨文化對應
+## 神格的爭議
 
-| 文化 | 對應神祇 | 共通點 |
-|------|----------|--------|
-| 希臘 | Aphrodite Urania | 天上之愛、生育 |
-| 伊朗 | Arti | 豐裕、王權 |
-| 蘇美 | Inanna/Ishtar | 愛與戰爭、性別轉換 |
-| 印度 | Lakshmi | 豐饒、王權 |
-| 腓尼基 | Astarte | 愛與生育女神 |
+希羅多德沒有敘述任何以 Argimpasa 為主角的神話。Ivantchik 說她通常被視為豐饒女神，並與伊朗女神 Anahita 相比，但這類解讀帶有假設性。部分學者把斯基泰藝術中下身呈蛇形或植物捲鬚形的女性形象認作她；Yulia Ustinova 研究博斯普魯斯王國的天上 Aphrodite 時也討論了這類圖像。然而第 9 節的蛇足女子在原文中沒有名字，兩者是否同一，學界並無定論。
 
-Argimpasa 的蛇足形象在斯基泰藝術中極為常見——從金梳、馬具裝飾到刺青，蛇足女神是斯基泰視覺文化中最具代表性的神話形象。
+## 在諸神中的位置
 
-## 相關神祇
+在第 59 節的名單裡，她排在 Hestia、Zeus、大地與 Apollo 之後，屬於全體斯基泰人共同祭祀的神。依同節的通則，她沒有神像、祭壇或神廟；第 60 至 61 節所述的絞殺祭牲、煮肉獻祭則適用於包括她在內的多數神祇。考古圖像若要和她對應，只能依靠研究者的推斷。
 
-- Targitaus（配偶）
-- 蛇足女神（可能的同一存在）
-- Tabiti（至高女神）
+## 跨文化比較
 
-## 出現在
+| 傳統 | 女神 | 可比之處 |
+|---|---|---|
+| 斯基泰 | Argimpasa | 授予 Enarees 占卜能力 |
+| 希臘與黑海北岸 | Aphrodite Ourania | 希羅多德使用的對譯；博斯普魯斯王國有其崇拜 |
+| 伊朗 | Anahita | 學者常作比較的水與豐饒女神 |
 
-- 希羅多德《歷史》卷四
-- 斯基泰金器藝術（蛇足女神形象）
-- 帕茲里克墓葬刺青
+這些對照各自依據不同：第一項是古人的翻譯，第三項是現代比較研究，不能視為同一層次的證據。
 
-## 參考來源
+相關頁面：[跨越性別的占卜者](../comparisons/enarees-gender-crossing-diviners-cross-cultural.md)、[蛇足女神](蛇足女神.md)。
 
-- Herodotus, *Histories* 4.59
-- Rostovtzeff, M. *Iranians and Greeks in South Russia*
-- 烏克蘭考古研究：蛇足女神圖像學
+## 參考文獻
+
+- Herodotus. *Histories* 1.105, 4.59, 4.67. Trans. G. C. Macaulay, 1890（[Project Gutenberg](https://www.gutenberg.org/ebooks/2707)）。
+- Ivantchik, Askold. "Scythians iii. Spiritual Culture, Religion, and Art." *Encyclopaedia Iranica*, 2018（[線上版](https://www.iranicaonline.org/articles/scythians/scythians-iii-spiritual-culture-religion-and-art/)）。
+- Ustinova, Yulia. *The Supreme Gods of the Bosporan Kingdom: Celestial Aphrodite and the Most High God*. Brill, 1999.

@@ -1,44 +1,43 @@
-# Nanaya — 愛與欲望之星神
+# Nanaya（娜娜雅）— 愛欲女神
 
-- **文化：** 蘇美神話 (Sumerian Mythology)
-- **職掌：** 愛情、欲望、星辰、感官愉悅、戰爭
-- **聖城：** 烏魯克 (Uruk) 與基什 (Kish)
-- **象徵：** 金星、星辰冠冕
+- **文化：** 蘇美與阿卡德宗教
+- **職掌：** 性愛與魅力
+- **主要崇拜地：** 烏魯克
 
 ## 概述
 
-Nanaya 是蘇美神話中掌管愛情、性慾與感官愉悅的女神，與伊南娜（Inanna）同樣與金星相關聯，但在晚期文獻中逐漸被視為獨立神祇。她的名字在阿卡德語中常以「Nanāya」或「Nanâ」形式出現，與伊南娜共享烏魯克的埃安納（Eanna）神廟崇拜。Nanaya 的地位在新巴比倫時期達到高峰——尼布甲尼撒二世與納波尼德都曾為她修建宏大神廟。她的本質融合了神聖性愛、星辰占卜與戰爭能量，類似希臘的阿芙蘿黛蒂（Aphrodite）與羅馬的維納斯（Venus），但更具戰神色彩。
+Nanaya 是美索不達米亞的愛欲女神，在烏魯克與 [Inanna](Inanna.md) 關係極近。兩者時而分立，時而名號互換；Nanaya 的崇拜一直延續到公元前第一千年以後，傳播範圍超出兩河流域。Joan Goodnick Westenholz 以「神祕的女士」為題討論過她身分的多變。
 
-## 神話事蹟
+## 蘇美情歌
 
-Nanaya 常出現在愛情咒語與求愛儀式文本中。一篇蘇美語情歌將她描繪為「使年輕人腎上腺素沸騰的女神」——她握有「引誘之繩」（lā'ibatu），能隨意使男女墮入愛河。部分文獻指出 Nanaya 曾從伊南娜處獲得「ME」（文明法則）中的性愛與誘惑法則。在新年慶典（Akītu）的聖婚儀式中，Nanaya 有時取代伊南娜與國王進行神聖結合，象徵大地的豐饒與再生。此外，她也以戰神姿態出現，金星的光芒被視為戰場上的兇兆。
+ETCSL 收錄的一首 balbale 題為「獻給作為 Nanaya 的 Inana」。抄本本身就顯示兩名互通：末尾署名多數寫本作 Nanaya，一本作 Inana。
 
-## 跨文化對應
+全詩是情人之間的對話。一方稱讚對方的手足、談話與目光都充滿女性魅力，倚牆與俯身的姿態令人喜悅；另一方以耕作為喻發出邀請：不要挖渠，讓我做你的渠；不要犁田，讓我做你的田。詩中反覆呼喚「來吧，我親愛的姊妹」，並提到帶著麵包與酒前來。泥板多處殘缺，不能據此復原完整情節。
 
-| 蘇美 Nanaya | 對應神祇 | 文化 |
+這類詩的語言與 Inana、Dumuzi 的情歌相近，把性愛、農田豐產與甜美食物連在一起。
+
+## 如何看待她與 Inanna
+
+現代介紹常把 Nanaya 說成 Inanna 的女兒、分身或金星本身。不同時代與地方的文本說法不一：有的當作獨立的同伴女神，有的像上述情歌那樣把名字重疊。引用時應指明文本與年代，不宜推出單一譜系。
+
+## 史料的限度
+
+上述情歌是研究她性格的直接材料之一，但情歌的說話者身分並不固定：寫本之間有異文，部分行落只剩零星詞語。詩中的農耕比喻應讀作性愛意象，不能據此稱她為農業女神。同樣地，讚美女性魅力的語句屬於愛情詩的慣用表達，未必是教義式的神格定義。
+
+近代通俗資料常為她添上持有特定法寶、主持新年聖婚、掌管占星或戰爭等敘述。這些若沒有指明出自哪一篇銘文或儀式文本，便無法查核；本頁只保留能在情歌與研究文獻中找到依據的部分。她與王權、與後期各地女神的融合，是專門研究的課題。
+
+## 跨文化比較
+
+| 傳統 | 女神 | 與主女神的關係 |
 |---|---|---|
-| 愛與欲望女神 | 阿芙蘿黛蒂 (Aphrodite) | 希臘 |
-| 金星之神 | 維納斯 (Venus) | 羅馬 |
-| 愛慾與星辰 | 伊什塔爾 (Ishtar) | 巴比倫 |
-| 愛與戰之神 | 奧秀恩 (Oshun) | 約魯巴 |
-| 星辰愛情女神 | 織女星/天琴座神話 | 中國 |
+| 美索不達米亞 | Nanaya | 與 Inanna 分合不定 |
+| 希臘 | Peitho（說服） | 常隨侍 Aphrodite，有時作為其別號 |
+| 希臘 | Charites | Aphrodite 的隨從女神 |
 
-## 相關神祇
+這些例子顯示，愛神的某一面向可以獨立成神，又隨場合併回主神。Nanaya 在美索不達米亞的地位遠高於單純的隨從，比較僅限於這一結構。
 
-- **伊南娜 (Inanna)**：共享烏魯克崇拜中心，功能高度重疊
-- **伊什塔爾 (Ishtar)**：阿卡德語對應，在巴比倫時期融合 Nanaya
-- **杜姆茲 (Dumuzi)**：在部分聖婚儀式中作為 Nanaya 的神聖伴侶
-- **阿努 (Anu)**：烏魯克的最高天神，Nanaya 的崇拜在其神廟體系中進行
+## 參考文獻
 
-## 出現在
-
-- 納波尼德的西帕爾（Sippar）銘文
-- 尼布甲尼撒二世的巴比倫建築銘文
-- 蘇美語愛情詩歌與咒語文獻（烏爾第三王朝時期）
-- 新年慶典 Akītu 的儀式文本
-
-## 參考來源
-
-- Westenholz, J. G. (1997). "Nanaya: A Sumerian Goddess of Love." *Acta Sumerologica* 19.
-- Black, J. & Green, A. (1992). *Gods, Demons and Symbols of Ancient Mesopotamia.* University of Texas Press.
-- 楔形文字數位圖書館 (CDLI) 與賓州大學蘇美語辭典項目 (ePSD) 相關條目。
+- "A balbale to Inana as Nanaya (Inana H)" (t.4.07.8). *The Electronic Text Corpus of Sumerian Literature*, University of Oxford（[原文與英譯](https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.4.07.8)）。
+- Westenholz, Joan Goodnick. "Nanaya: Lady of Mystery." In *Sumerian Gods and Their Representations*, edited by I. L. Finkel and M. J. Geller, 57–84. Styx, 1997.
+- Black, Jeremy, and Anthony Green. *Gods, Demons and Symbols of Ancient Mesopotamia: An Illustrated Dictionary*. British Museum Press, 1992.

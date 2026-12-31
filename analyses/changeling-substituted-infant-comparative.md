@@ -134,7 +134,7 @@ Agazue（2021）的研究把這條線與歐洲直接接上：在非洲，兒童�
 - [棄嬰英雄與被棄的初生子](founding-child-exposed-hero-comparative.md)
 - [孤兒與被棄英雄](founding-child-exposed-hero-comparative.md)
 - [出生即棄的建國英雄](founding-child-exposed-hero-comparative.md)
-- [長子獻祭與嫡長悖論](firstborn-sacrifice-and-primogeniture-paradox.md)
+- [長子獻祭與嫡長悖論](human-sacrifice-comparative.md)
 - [神判與神裁審判](trial-by-ordeal-divine-judgement-comparative.md)
 - [神聖降世與化身（avatāra）](divine-incarnation-avatara-comparative.md)
 - [搜尋的母親女神](searching-mother-goddess-comparative.md)

@@ -53,7 +53,7 @@ LINZ 所錄地方志指出，庫佩傳說最強的三個區域是 Heretaunga（�
 - [Māui 減慢太陽](./maui-slows-sun.md)
 - [Tangaroa：海洋之神](../gods/Tangaroa.md)
 - [霍圖・馬圖阿的遷徙與建國](../../polynesian/stories/霍圖・馬圖阿的遷徙與建國.md)
-- [創世神話跨文化比較](../comparisons/creation-myths-global.md)
+- [創世神話跨文化比較](../../../analyses/separation-of-heaven-and-earth-comparative.md)
 - [英雄與詭計跨文化比較](../comparisons/hero-trickster-maui-global.md)
 - [Māui 在玻里尼西亞的流傳](../comparisons/maui-across-polynesia.md)
 - [混沌之戰主題](../../../themes/chaoskampf.md)

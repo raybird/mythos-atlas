@@ -1,41 +1,43 @@
-# Ngātoroirangi 與來自 Hawaiki 之火 — 紐西蘭火山帶的誕生
+# Ngātoroirangi 與來自 Hawaiki 之火
 
-- **文化：** 毛利神話 (Māori Mythology)，Ngāti Tūwharetoa 部族傳統
+- **文化：** 毛利神話 (Māori Mythology)，Te Arawa 與 Ngāti Tūwharetoa 傳統
 
 ## 故事背景
 
-Ngātoroirangi（恩加托羅伊朗伊）是毛利遷徙傳說中地位崇高的祭司（tohunga）兼航海者，隨 Te Arawa 獨木舟自傳說中的故鄉 Hawaiki 抵達紐西蘭。他是 Ngāti Tūwharetoa 部族的先祖，其足跡環繞陶波湖（Taupō-nui-ā-Tia）並深入火山高原，是該部族對此地主權的系譜依據。離開海岸後，他一路向內陸行進，決意登上最高的山峰，從山巔宣示對土地的佔有。
+Ngātoroirangi 是率領 Te Arawa 獨木舟由 Hawaiki 抵達紐西蘭的大祭司 (tohunga)。靠岸後他深入內陸，到達陶波湖一帶。Ngāti Tūwharetoa 奉他為重要祖先，他的足跡連結著該部族與土地的關係。
 
 ## 情節
 
-### 雪風中的求救
+### 登山
 
-Ngātoroirangi 帶著名為 Ngāuruhoe 的僕從開始攀登後來命名為 Tongariro（意為「向南凝望」）的高山。接近峰頂時，來自南方的凜冽雪風（tonga）幾乎奪去他的性命。彌留之際，他向留在 Hawaiki 的姊妹們——Kuiwai 與 Haungaroa——高聲呼救：「我已被南風攫走，請把火送來！」另一說法則稱他呼喚的是自 Hawaiki 攜火而來的姊妹 Te Hoata 與 Te Pupu（火靈 taniwha）。其名 Tonga-riro 正紀念了「被南風（tonga）攫取（riro）」的這一刻。
+他望見 Tongariro 山頂覆雪，決意攀登，吩咐留在山下的同伴在他回來、大家一同進食之前不可吃東西。同伴沒有守住約定。他因而在接近山頂時舉步維艱，幾乎凍斃。
 
-### 地火之路
+### 求火
 
-姊妹們應聲自 Hawaiki 出發，以地下通道將神聖之火送來。火焰在地底穿行，沿途湧出地表，於是有了今天北島著名的地熱與火山帶：從 Whakaari（白島）開始，經 Tarawera、Rotorua（羅托魯阿）、Whakarewarewa、Waimangu、Ōrākei Kōrako、Tokaanu，一路抵達 Tongariro 峰頂，及時溫暖了瀕死的 Ngātoroirangi。一說姊妹們送來三籃火，僅一籃抵達，其餘兩籃分別被白島與 Waiotapu 地區攔截；Ngātoroirangi 暖身後將剩餘的火籃擲向山腰，命名該地為 Ketetahi（「一籃」）。不幸的是，僕從 Ngāuruhoe 已凍死在山頂，其形體化為今日 Tongariro 旁的火山錐 Ngāuruhoe。此神話完整解釋了北島火山與地熱區的分布——地火之路即紐西蘭的火山帶。
+危急中他高聲向 Hawaiki 的神靈祈求送火。Tūwharetoa 的傳述說他呼喚的是姊妹 Kuiwai 與 Haungaroa，由她們設法送來火種；火神的名字在一些版本裡是 Te Pupu 與 Te Hoata。
+
+### 地下之路
+
+按 Grey 所記，火經由 Whakaari（白島）、Moutohorā、Ōkakaru、Rotoehu、Rotoiti、Rotorua、Tarawera、Paeroa、Ōrākeikōrako 與 Taupō，在地下穿行，沿途湧出地表，最後直上 Tongariro，救活了山上的祭司。火山於是形成，沿線的地熱便是它走過的痕跡。部分傳述還說一名隨從在寒冷中喪命或被獻祭，Ngāuruhoe 峰因他得名。
+
+## 意義
+
+這則故事同時交代三件事：地熱帶為何排成一線，禁食之約為何重要，以及誰與這片山地有祖先的聯繫。地名的串列本身就像一份口述地圖。現代地質學以板塊隱沒解釋 Taupō 火山帶的走向，傳說則把同一條線理解為祖靈回應的路徑。
+
+## 傳述的差異
+
+十九世紀的文字版本只簡略提到向神靈求火，各部族口述則增添了姊妹的遠航、火神的名字與隨從的遭遇。這些差異不必視為錯誤，各家傳承強調自身祖先與特定地點的關聯。引用時說明依據哪一部族或哪一部書，比拼成單一劇情更妥當。
+
+故事裡的禁食之約也值得留意：祭司的力量並非無條件有效，它依賴同行者守住儀式狀態。一人登山，關乎全隊的自律。
+
+今日 Tongariro 一帶仍被部族視為祖先之山，這段敘事常與系譜一併傳誦。
 
 ## 跨文化平行
 
-| Ngātoroirangi 的傳說 | 對應神話 | 文化 | 共享母題 |
-|----------------------|---------|------|---------|
-| 地火穿越山體 | Pele（佩蕾）之火 | 夏威夷 | 火山女神與火山形成 |
-| 神火自地底湧出 | Ho-musubi（火產靈神） | 日本 | 火神與火山 |
-| 火山即神之體 | Popocatépetl／Iztaccíhuatl 傳說 | 墨西哥 | 山岳與神話地形 |
-| 火使凍僵者復甦 | 普羅米修斯盜火 | 希臘 | 火的賜予與文明 |
-| 地熱帶的聖化 | Agni（阿耆尼）之火 | 印度 | 神火與大地 |
-
-## 相關主題
-
-- 火山與地熱的起源
-- 祭司（tohunga）與咒語的力量
-- 部族系譜與領土宣示
-- 火之神話母題
+夏威夷女神 Pele 沿島鏈遷徙、掘出火坑的故事，也以行程解釋火山分布。兩者都屬波里尼西亞世界，但主角身分與情節不同，不能視為同一故事的兩個版本。
 
 ## 參考文獻
 
-- Grey, George. *Polynesian Mythology*. London: John Murray, 1855.
-- Te Ara Encyclopedia of New Zealand, “Te Hoata and Te Pupu bring fire” 與 “The journeys of Ngātoroirangi and Tia”.
-- Ngāti Tūwharetoa 口傳傳統（waiata《Ka eke ki Wairaka》）
-- Buck, Peter (Te Rangi Hīroa). *The Coming of the Maori*. Wellington: Whitcombe & Tombs, 1949.
+- Grey, George. *Polynesian Mythology and Ancient Traditional History of the New Zealand Race*. John Murray, 1855.
+- Te Ara — The Encyclopedia of New Zealand, "Ngāti Tūwharetoa": Ngātoroirangi 的旅程.
+- Best, Elsdon. *Maori Religion and Mythology*, Part 1. Dominion Museum Bulletin 10. Government Printer, 1924.

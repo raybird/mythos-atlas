@@ -1,36 +1,43 @@
-# 念青唐古拉 — 西藏最神聖的山神
+# 念青唐古拉（gNyan chen Thang lha）
 
-念青唐古拉（Nyenchen Thanglha）是西藏最重要的山神之一。他的名字意為「北方的唐古拉大神」，管轄西藏北部與中部廣大區域。
+- **文化：** 藏族神話 (Tibetan Mythology)
+- **類別：** 山神、地域守護神、佛教護法
+- **所在：** 西藏中北部念青唐古拉山脈，臨納木錯（gNam mtsho）
 
-## 神格與屬性
+## 名稱與身分
 
-- **別名：** 唐古拉山神
-- **領域：** 山脈、天氣、戰爭、牧民保護
-- **坐騎：** 白馬
-- **武器：** 水晶劍
-- **伴侶：** 納木錯湖神（女）
+念青唐古拉既是山脈，也是居於其上的神。敦煌藏文文獻已出現 Thang lha ya bzhur 之名，其中尚無「念青」（gNyan chen，「大 gnyan 神」）的尊稱。在佛教與苯教文獻中，他有多種名號。他自述為衛藏四茹的地方神（yul lha），也是藏王的護身神與命神。
 
-## 神話敘事
+## 形象
 
-### 山神的起源
-念青唐古拉最初是本教的山神——他自西藏大地的神聖能量中誕生，守護著西藏北部的山脈與草原。他是所有區域山神中的最高統治者，每年率領眾山神巡視領地。
+藏北靈媒傳承中的描述是「白人白馬」（Thang lha mi dkar rta dkar）：來自山脈最高峰，性情寂靜，白色身相、穿黃色甲冑，右手持繫白旗的矛，左手持鈴，身邊有同樣騎白馬的白色眷屬。靈媒解釋他穿白衣，是因為不分人畜一律醫治。René de Nebesky-Wojkowitz 的《西藏的神諭與鬼神》是西方研究西藏護法神的經典，也有他的專章。
 
-### 與納木錯的傳說
-念青唐古拉與納木錯湖（西藏最大湖泊）的湖神是一對戀人。傳說他們守護著西藏的北部邊界——山與湖的結合象徵天地交合、陽性與陰性力量的平衡。牧民在經過念青唐古拉山時會懸掛經幡，乞求山神保佑旅途平安、牲畜繁衍。
+在不同故事裡，他的化身包括大夜叉、白蛇、梳五髻的青年與白氂牛。
 
-### 佛教的降伏
-佛教傳入西藏後，蓮花生大士（Padmasambhava）以神通力降伏了念青唐古拉——山神宣誓保護佛法，成為佛教的護法神。從此念青唐古拉在本教山神與佛教護法的雙重身份中繼續接受祭祀。此降伏敘事在西藏各山神傳說中反覆出現，象徵佛教對本土信仰的涵化。
+## 與納木錯
 
-## 跨文化對應
+藏北牧民視納木錯女神為念青唐古拉的配偶，兩者是牧業社群原型上的父與母。靈媒降神儀式中，納木錯也有其位置。山與湖成對，是當地聖地認識的基本結構。
 
-| 念青唐古拉 | 對應 | 文化 |
+## 降伏與護法
+
+佛教傳統講述蓮花生降伏念青唐古拉，使他立誓護法。寧瑪派北藏（Byang gter）傳承進一步說兩者三次相遇、三次立誓：先成為護法並獻出命力、得密名；再於桑耶 Has po ri 山前成為藏王赤松德贊的身神與命神；最後在扎桑山受命守護伏藏。詳見 [蓮花生降伏念青唐古拉](../stories/padmasambhava-subdues-mountain-god.md)。
+
+## 史料層次
+
+有關他的材料分屬不同來源：早期寫本只見名號；後世的蓮花生傳記講述降伏；北藏傳承的十餘篇專門儀軌詳列身分、密名、形象與供法；當代靈媒則有口頭的描述。王越（Yuewei Wang）的研究指出，北藏各文之間連密名都有異文：有的作 rDo rje 'bar ba rtsal，《蓮花遺教》則作 rDo rje mchog rab rtsal。把這些層次壓成單一「生平」會失真。
+
+## 跨文化比較
+
+| 傳統 | 山神 | 與高階宗教的關係 |
 |---|---|---|
-| 山神/守護者 | 地母神/山神 | 多地 |
-| 被佛教降伏為護法 | 本土神被高階宗教接納 | 多地（如羅馬吸收日耳曼神） |
-| 山與湖的結合 | 宙斯與赫拉 | 希臘 |
-| 經幡祭祀 | 風馬旗祭祀傳統 | 西藏特有 |
+| 藏族 | 念青唐古拉 | 立誓為佛教護法，地方祭祀延續 |
+| 日本 | 神佛習合下的山神 | 被解釋為佛菩薩的垂跡 |
+| 中國 | 五嶽神 | 列入國家祀典並被道教吸收 |
+
+藏族例子的特點是透過「誓言」界定關係：神保有原有的地域與職能，但以受約束者的身分存在於佛教之中。
 
 ## 參考文獻
 
-- 圖齊《西藏宗教》
-- René de Nebesky-Wojkowitz《西藏護法神》
+- Wang, Yuewei. "gNyan chen Thang lha and His Three Vows in Byang gter." *Revue d'Études Tibétaines* 68 (2024): 454–490（[PDF](https://d1i1jdw69xsqx0.cloudfront.net/digitalhimalaya/collections/journals/ret/pdf/ret_68_15.pdf)）。
+- Nebesky-Wojkowitz, René de. *Oracles and Demons of Tibet: The Cult and Iconography of the Tibetan Protective Deities*. Mouton, 1956。
+- Bellezza, John Vincent. "Invocation, Possession and Rejuvenation in Upper Tibet: The Beliefs, Activities and Lives of Spirit-Mediums Residing in the Highest Land." PhD diss., University of Kent, 2018（[PDF](https://kar.kent.ac.uk/67422/1/252Bellezza_PhD_Dissertation_Final.pdf)）。

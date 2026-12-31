@@ -3,7 +3,6 @@
 | 檔案 | 名稱 |
 |------|------|
 | [Ae-oyna-kamuy](Ae-oyna-kamuy.md) | Ae-oyna-kamuy |
-| [Ainu-Cosmos](Ainu-Cosmos.md) | Ainu-Cosmos |
 | [Ainu-Kamuy-System](Ainu-Kamuy-System.md) | Ainu-Kamuy-System |
 | [Chup-Kamuy](Chup-Kamuy.md) | Chup-Kamuy |
 | [Cikap-kamuy](Cikap-kamuy.md) | Cikap-kamuy |
@@ -27,6 +26,5 @@
 | [Yushkep-kamuy](Yushkep-kamuy.md) | Yushkep-kamuy |
 | [Shiramba-Kamuy](Shiramba-Kamuy.md) | Shiramba-Kamuy || [Kenas-unarpe](Kenas-unarpe.md) | Kenas-unarpe（沼澤姨母） |
 
-| [Kosam（庫薩姆）](Kosam（庫薩姆）.md) | Kosam（庫薩姆） |
 ---
 *Auto-generated on 2026-09-09 UTC*

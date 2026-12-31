@@ -25,31 +25,35 @@
 
 ### 一、個人守護模式（Personal Guardian）
 
-以北歐的 **fylgjur** 為代表。fylgja（複數 fylgjur）源自古北歐語，意为「跟隨者」。每個人都自出生起便有一個 fylgja 伴隨，通常在危急時刻或夢中以動物形態出現——戰士的 fylgja 常為狼或熊，溫和之人則為馬或山羊。根據學者 Else Mundal 的研究，fylgjur 可見者數量有限，但隱形者可達數十。更關鍵的是，fylgja 與家族血脈相連，可被繼承或轉借，展現了「動物靈伴即命運」的信念。
+以北歐的 **fylgjur** 為代表。fylgja（複數 fylgjur）源自古北歐語，意为「跟隨者」。薩迦中的 fylgja 多在夢裡或由具有預見力的人看見。一類是動物形象，常反映人物的性格或敵意，例如敵人的 fylgja 以狼群出現，預告即將來臨的襲擊；另一類是女性形象，與家族的運勢相連，可轉而追隨親族後人。學者 Else Mundal 即區分這兩種母題。兩類的含義不同，不宜併成單一的「守護獸」信仰。
 
-北美原住民的 **power animal** 與此相似但有重要差異。power animal 可透過 Vision Quest（靈視 quest）主動尋求，而非被動繼承。在薩滿旅行中，practitioner 進入變異意識狀態，遇見特定動物作為導師——熊代表力量與療癒，鷹代表遠見，狼代表忠誠。Animishinaabe 語系中稱之為 doodem（圖騰），每個氏族與特定動物的靈性連結更深。
+北美原住民的 **power animal** 與此相似但有重要差異。北美許多民族有透過齋戒、獨處或夢境取得護佑靈的做法，內容各族不同；「power animal」是二十世紀後期新薩滿運動通行的概括詞，不是任何一族的原有術語。阿尼什納比人（Anishinaabe）的 doodem 則是依父系承襲的氏族標記，用以界定親屬與通婚，和個人經靈視得到的護佑靈是兩回事。
 
 ### 二、神聖載體模式（Divine Vehicle）
 
-印度的 **vāhana** 系統是最精緻的動物靈伴體系。梵文 vāhana 源自 vah（攜帶），字面意義為「承載者」。每位主要神祇都有一至多個 vāhana：Vishnu 的 Garuda（鷲鳥人形）象徵超越黑暗的知識；Shiva 的 Nandi（公牛）象徵原始力量與忠誠；Saraswati 的 Hamsa（天鵝）象徵辨別真理與幻象的智慧；Ganesha 的 Mushika（老鼠）象徵被馴服的欲望。vāhana 不是被壓制的野性，而是被整合與引導的本能——正如《薄伽梵歌》所示，感官的掙扎不是外在敵人，而是需要紀律的內在力量。
+印度的 **vāhana** 系統是最精緻的動物靈伴體系。梵文 vāhana 源自 vah（攜帶），字面意義為「承載者」。每位主要神祇都有一至多個 vāhana：Vishnu 的 Garuda（鷲鳥人形）象徵超越黑暗的知識；Shiva 的 Nandi（公牛）象徵原始力量與忠誠；Saraswati 的 Hamsa（天鵝）象徵辨別真理與幻象的智慧；Ganesha 的 Mushika（老鼠）象徵被馴服的欲望。後世註釋常把坐騎讀成被駕馭的欲望，例如把象頭神的老鼠解作心念；這是宗教詮釋，不是每一則早期神話的原意。
 
 這一模式的核心洞見是：**神祇不消滅動物本性，而是騎乘並引導它**。這與「英雄屠龍」的模式形成鮮明對比——動物靈伴不是被征服的敵人，而是被整合的盟友。
 
 ### 三、神聖化身模式（Divine Incarnation）
 
-埃及的動物崇拜代表了最徹底的靈伴形態：動物即神。**Bastet**（貓女神）是下埃及的守護神，其神廟遍布尼羅河三角洲，祭司飼養貓群並將其死后制成木乃伊。一隻貓的死亡被視為嚴重罪行，因為牠們在 Bastet 的直接保護之下。Thoth（朱鷺頭神）統治知識與書寫；Sobek（鱷魚神）守護法老與尼羅河。古埃及人相信動物擁有神祇理解的語言，能直接與神溝通。
+埃及的動物崇拜代表了最徹底的靈伴形態：動物即神。**Bastet**（貓女神）的主要聖地在三角洲的布巴斯提斯（Bubastis），後期貓木乃伊大量作為還願供物。希羅多德《歷史》2.66–67 說埃及人家貓死去時剃眉服喪，並把死貓送往布巴斯提斯安葬。Thoth（朱鷺頭神）統治知識與書寫；Sobek（鱷魚神）守護法老與尼羅河。Ikram 主編的動物木乃伊研究把它們分為寵物、食物供品、聖獸與還願供物，提醒我們並非每一隻動物都被當作神。
 
-這一模式的特殊之處在於：它不是「動物陪伴人」或「動物服務神」，而是**動物本身就是神在世间的顯現**。動物的死亡需要莊嚴的儀式處理，因為牠們承載著神聖性。
+這一模式最清楚的例子是孟斐斯的阿庇斯聖牛：一次只認定一頭，牠被看作普塔神的活的顯現。動物的死亡需要莊嚴的儀式處理，因為牠們承載著神聖性。
+
+### 近代的使魔與日本的狐
+
+英格蘭近代巫術審判紀錄裡的使魔，常是貓、狗、蟾蜍等小動物形貌的靈，有名字、會立約、要求餵養。Emma Wilby 認為其中保留了民間術士的靈視經驗；也有學者主張應多考慮審訊壓力與神學模板對供詞的塑造。日本稻荷信仰裡的狐是神的使者而非稻荷本身，Karen Smyers 的田野研究指出，信眾對「狐與神」的區分人言言殊，也有把個人感應的狐靈當作守護者的做法。
 
 ## 四功能模型
 
 分析十個文化傳統後，動物靈伴的跨文化功能可歸納為四類：
 
-1. **跨界導引（Liminal Guide）**：動物靈伴協助穿越世界邊界——薩滿旅行中的界域穿越、亡者靈魂的引導、英雄的異界之旅。北歐的 fylgja 在夢中預示命運，北美原住民的 power animal 在 Vision Quest 中引路，都是此功能的體現。
+1. **跨界導引（Liminal Guide）**：動物靈伴協助穿越世界邊界——薩滿旅行中的界域穿越、亡者靈魂的引導、英雄的異界之旅。北歐的 fylgja 在夢中預示命運，薩滿的動物助手引路，都是此功能的體現。
 
 2. **力量載體（Power Vehicle）**：動物承載並放大神聖力量。印度的 vāhana 系統最為典型——每種動物代表一種特定的宇宙力量，神祇透過騎乘這些動物來表達並引導對應的宇宙功能。
 
-3. **秩序守護（Cosmic Guardian）**：動物靈伴維護宇宙秩序的穩定。埃及的 Bastet 保護家庭與下埃及，中國的四靈守護四方，北歐的 fylgja 守護個人命運。這暗示動物不是宇宙秩序的旁觀者，而是主動的參與者。
+3. **秩序守護（Cosmic Guardian）**：動物靈伴維護宇宙秩序的穩定。埃及的 Bastet 保護家庭，中國的四靈守護四方，北歐的 fylgja 守護個人命運。這暗示動物不是宇宙秩序的旁觀者，而是主動的參與者。
 
 4. **轉化媒介（Transformation Medium）**：動物靈伴促成意識或存在的轉化。薩滿透過動物靈伴進入變異意識狀態；佛教本生經中佛陀的動物前生展示了靈性轉化的可能性；歐洲中世紀的 familiars 則被視為巫術實踐中意識轉化的媒介。
 
@@ -65,15 +69,13 @@
 
 ## 結論
 
-動物靈伴母題的跨文化普遍性揭示了人類認知的一個深層結構：**人與動物之間的關係不是單向的利用或崇拜，而是雙向的靈性交流**。無論是北歐戰士的 fylgja、印度神祇的 vāhana，還是北美薩滿的 power animal，這些傳統都表達了同一個信念——動物不是沉默的旁觀者，而是宇宙秩序的積極參與者。在現代世界的去魅化過程中，這一信念正在透過新時代的「靈性動物」概念復興，儘管去脈絡化的挪用也引發了文化挪用的爭議。理解動物靈伴的原始文化脈絡，對於尊重並保存這些古老的靈性傳統至關重要。
+動物靈伴母題的跨文化普遍性揭示了人類認知的一個深層結構：**人與動物之間的關係不是單向的利用或崇拜，而是雙向的靈性交流**。無論是北歐戰士的 fylgja、印度神祇的 vāhana，還是北美各族的護佑靈，這些傳統都表達了同一個信念——動物不是沉默的旁觀者，而是宇宙秩序的積極參與者。在現代世界的去魅化過程中，這一信念正在透過新時代的「靈性動物」概念復興，儘管去脈絡化的挪用也引發了文化挪用的爭議。理解動物靈伴的原始文化脈絡，對於尊重並保存這些古老的靈性傳統至關重要。
 
 ## 參考文獻
 
-1. Mundal, Else. "Fylgjemotiva i norrøn litteratur." *Collegium Medievale* 3 (1990): 79–103.
+1. Mundal, Else. *Fylgjemotiva i norrøn litteratur*. Universitetsforlaget, 1974.
 2. Lindow, John. *Norse Mythology: A Guide to the Gods, Heroes, Rituals, and Beliefs*. Oxford University Press, 2001.
-3. Panda, Taranisen, and Rajballav B. Mohanty. "Carrier Concept in Hindu Religious Scriptures and Sculpture: A Conspectus." *International Journal of Culture and Art Studies* 5, no. 2 (2021): 82–86.
-4. DuBois, Thomas A. *Norse Religions in the Viking Age*. University of Pennsylvania Press, 1999.
-5. Ikram, Salima. *Divine Creatures: Animal Mummies in Ancient Egypt*. American University in Cairo Press, 2005.
-6. Hultkrantz, Åke. *The American Indian Shaman: An Introduction to Shamanic Imagination*. Waveland Press, 1992.
-7. Naifeh, Steven, and Gregory White Smith. *The Mystery of the Alchemist: The Secret Life of Hermes Trismegistus*. (Reference to medieval familiar tradition). Park Street Press, 2002.
-8. Slawson, David A. *Hindu Deities, War Elephants, and the Vāhana Tradition*. (Vāhana theology). Journal of Asian Studies, 1988.
+3. Ikram, Salima, ed. *Divine Creatures: Animal Mummies in Ancient Egypt*. American University in Cairo Press, 2005.
+4. Herodotus. *Histories* 2.66–67.
+5. Wilby, Emma. *Cunning Folk and Familiar Spirits*. Sussex Academic Press, 2005.
+6. Smyers, Karen A. *The Fox and the Jewel: Shared and Private Meanings in Contemporary Japanese Inari Worship*. University of Hawai'i Press, 1998.

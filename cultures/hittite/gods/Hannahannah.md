@@ -1,48 +1,42 @@
 # Ḫannaḫanna — 西臺母親女神
 
-- **文化：** 西臺神話（Hittite Mythology）
-- **職掌：** 母親、生育、命運、智慧、危機救助
+- **文化：** 西臺（赫梯）神話 (Hittite Mythology)
+- **職掌：** 母性、生育、解危的智慧
 
 ## 概述
 
-Ḫannaḫanna（漢娜漢娜）是西臺神話的原始母親女神。她的名字源自西臺語 *ḫanna-* 意為「祖母、母親」，屬於最古老層次的安納托利亞神靈（可能追溯至古西臺時期，前 18–16 世紀）。不同於 Tarḫunna 或 Arinna 等後期國家化的神祇，Ḫannaḫanna 保留了更多平民家庭信仰的色彩。
+Ḫannaḫanna 是安納托利亞的母神，名字與西臺語 ḫanna-（祖母）有關。楔形文書常以蘇美語表意符號 ᴰMAḪ 或 ᴰNIN.TU 書寫女神之名。她不以戰鬥或統治著稱，而是在其他神束手無策時出主意的長者。
 
-## 神格與屬性
+## 神話中的角色
 
-- **類別：** 母親女神、老婦、智者
-- **象徵：** 紡織工具、蜜蜂（使者）
-- **關聯：** 命運、自然更替、太陽
-- **聖地：** Katapa（可能位於安納托利亞中部）
+**尋找 Telipinu。** 豐饒之神 Telipinu 發怒出走，爐火熄滅、牲畜不育、穀物不生。太陽神派老鷹搜尋無功，風暴神親自尋找也失敗。Ḫannaḫanna 派出一隻小蜜蜂，風暴神嘲笑牠太小，蜜蜂仍找到沉睡中的 Telipinu，螫他的手腳使他醒來，又以蠟為他擦拭。醒來的 Telipinu 更加憤怒，還需女神 Kamrušepa 舉行儀式除去怒氣，萬物才復甦。蜜蜂解決的是「找到」，和解要靠祭儀。
 
-## 神話角色
+**Inara 的土地。** 在關於女神 Inara 的殘篇（CTH 336）中，Ḫannaḫanna 答應賜給她土地與一個男人。這讓人聯想到 Illuyanka 故事裡協助 Inara 的凡人，但兩件文本的關係仍不明朗。
 
-### 消失之神的解鈴人
+**母神的消失。** 文獻中另有 Ḫannaḫanna 本身發怒離去的神話，屬於同一套「消失之神」模式。
 
-在西臺神話最著名的「Telipinu 消失」故事中，眾神尋找離家出走的 Telipinu 無果。國王呼喚 Ḫannaḫanna：「啊，偉大的 Ḫannaḫanna 女神，但願你採取行動！」Ḫannaḫanna 隨即派出蜜蜂：「去，蜜蜂！尋找 Telipinu！找到他，叮他的手腳，用蠟擦亮他的眼睛和手腳——然後將他帶回歸位！」
+## 長者的位置
 
-此段落不僅是動物使者神話（Animal Messenger）的經典例子，也顯示 Ḫannaḫanna 作為危機時刻的最終解局者——她不出手則已，一出手即解決問題。
+在這些敘事裡，年輕有力的神往往先行動卻失敗，老母神則知道該派誰、該做什麼。風暴神對蜜蜂的輕視凸顯了這點：體型與力量不是關鍵。她也和命運女神 Gulšeš 一類的生育神一同出現在關於人出生與定命的文本中，顯示母神的照管範圍從家中的分娩延伸到眾神的危機。
 
-### 時間與命運
+## 相關文獻的限制
 
-Ḫannaḫanna 與命運紡織的聯結源自她「祖母」的稱號——在安納托利亞與印歐傳統中，紡織是老年女性的象徵行為，而紡線比喻生命之線。Ḫannaḫanna 的紡織屬性使她與希臘的命運三女神（Moirai）、北歐的諾恩（Norns）共享了相同的母題。
+泥板多有斷裂，不同文本中以同一符號書寫的母神未必都指 Ḫannaḫanna。把各段拼成一部完整的「女神傳記」並不可靠；較穩妥的說法是，她在數個消失之神故事中扮演出主意、派使者的角色。
 
-### 節慶與儀式
+## 比較觀察
 
-Ḫannaḫanna 在 Purulli 新年節中扮演重要角色，西臺文獻記載她主持某些淨化與祝福儀式。她的祭典多由女性祭司主導，反映了其女神崇拜的古老女性中心特徵。
+母性力量撤離、世界荒蕪的結構，也見於《荷馬頌歌》中 Demeter 尋女。差別在於西臺的敘事嵌在儀式裡：抄寫泥板是為了在具體危機中安撫神祇，使祂回到家中。
 
-## 跨文化對應
+蜜蜂的情節也反映古代療癒儀式的邏輯：螫刺用來喚醒，蠟用來擦拭潔淨，蜂蜜與蠟本身常在祭儀中使用。
 
-| 西臺 Ḫannaḫanna | 對應神祇 | 文化 | 共享特徵 |
-|---|---|---|---|
-| 母親女神、生命之線 | Cybele（庫柏勒） | 弗里吉亞 | 眾神之母、山嶽 |
-| 以蜜蜂為使者 | Melisseus 養蜂 | 希臘 | 蜜蜂作為神靈中介 |
-| 命運之紡織者 | Moirai（摩伊賴） | 希臘 | 命運三紡織女 |
-| 老婦智者 | Frigg（芙麗葛） | 北歐 | 天后、預知命運 |
-| 派遣動物使者 | Athena 派貓頭鷹 | 希臘 | 動物為神之使者 |
+## 相關條目
+
+- [Telipinu 消失神話](../stories/telipinu-disappearance.md)
+- [Inara](Inara.md)
 
 ## 參考文獻
 
-- Gary Beckman, *Hittite Myths*, 2nd ed., 1991.
-- O. R. Gurney, *Some Aspects of Hittite Religion*, Oxford, 1977.
-- Volkert Haas, *Geschichte der hethitischen Religion*, Brill, 1994.
-- CTH 324（Telipinu 神話）
+- Hoffner, Harry A., Jr. *Hittite Myths*. 2nd ed. Scholars Press, 1998.
+- Taracha, Piotr. *Religions of Second Millennium Anatolia*. Harrassowitz, 2009.
+- Haas, Volkert. *Geschichte der hethitischen Religion*. E. J. Brill, 1994.
+- Gurney, O. R. *Some Aspects of Hittite Religion*. Oxford University Press, 1977.

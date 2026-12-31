@@ -2,9 +2,7 @@
 
 | 檔案 | 名稱 |
 |------|------|
-| [Aboriginal-Spirit-Beings](Aboriginal-Spirit-Beings.md) | Aboriginal-Spirit-Beings |
 | [Altjira](Altjira.md) | Altjira |
-| [Ancestral-Journeys](Ancestral-Journeys.md) | Ancestral-Journeys |
 | [Baiame-All-Father](Baiame-All-Father.md) | Baiame-All-Father |
 | [Bagadjimbiri](Bagadjimbiri.md) | Bagadjimbiri（巴加吉姆比里）— 野狗雙生創世兄弟 |
 | [Bamapana-Trickster](Bamapana-Trickster.md) | Bamapana-Trickster |
@@ -12,7 +10,6 @@
 | [Bunjil](Bunjil.md) | Bunjil |
 | [Daramulum-Keeper-of-Secrets](Daramulum-Keeper-of-Secrets.md) | Daramulum-Keeper-of-Secrets |
 | [Djanggawul](Djanggawul.md) | Djanggawul |
-| [Dreamtime-Creation](Dreamtime-Creation.md) | Dreamtime-Creation |
 | [Eingana](Eingana.md) | Eingana |
 | [Gidja](Gidja-moon-god.md) | Gidja（吉賈）— 月之男神：死而復生的夜燈 |
 | [Gnowee](Gnowee.md) | Gnowee |

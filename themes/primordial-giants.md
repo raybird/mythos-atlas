@@ -70,8 +70,8 @@
 
 ## 延伸閱讀
 
-- [犧牲創世：巨人化生萬物](../analyses/sacrificial-creation.md)
-- [巨人神話比較](../analyses/giant-myths-comparative.md)
+- [犧牲創世：巨人化生萬物](cosmic-sacrifice.md)
+- 巨人神話比較
 - [盤古開天闢地](../cultures/chinese/stories/盤古開天闢地.md)
 - [伽約馬特與原牛](../cultures/persian/gods/gavaevodata-primordial-bull.md)
 - [馬爾杜克戰提亞瑪特](../cultures/mesopotamian/stories/馬爾杜克戰提亞瑪特.md)

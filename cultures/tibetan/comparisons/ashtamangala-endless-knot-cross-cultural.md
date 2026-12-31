@@ -42,7 +42,7 @@
 
 - [壇城作為宇宙地圖跨文化比較](mandala-as-cosmic-map-comparative.md) — 八寶與方位宇宙觀的構圖脈絡
 - [本土神佛教化比較](本土神佛教化比較.md) — 印度供物轉譯為藏地法義的機制
-- [佛教降伏護法全球比較](buddhist-subjugation-global.md) — 寶幢「降伏」意涵的儀式延伸
+- [佛教降伏護法全球比較](本土神佛教化比較.md) — 寶幢「降伏」意涵的儀式延伸
 - [創世神話跨文化比較](creation-myths-comparison.md) — 秩序化的宇宙敘事背景
 - [苯教祖師敦巴辛饒](../gods/shenrab-miwo-detailed.md) — 雍仲符號的本土脈絡
 - [觀世音](../gods/觀世音.md) — 六字真言與持咒的相續觀

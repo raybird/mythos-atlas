@@ -77,7 +77,7 @@
 - [巴斯克市集木盒](../../basque/stories/galtzagorriak-bayonne-box.md)
 - [市集與商旅之神（分析）](../../../analyses/merchants-markets-trade-gods-comparative.md)
 - [路口聖地比較（分析）](../../../analyses/crossroads-sacred-space-comparative.md)
-- [門檻與十字路口之神（分析）](../../../analyses/threshold-crossroads-gods.md)
+- [門檻與十字路口之神（分析）](../../../analyses/crossroads-sacred-space-comparative.md)
 
 ## 參考文獻
 

@@ -65,4 +65,4 @@ El-Sulaiman 收錄的另一支傳統說，卡巴拉（Kaaba）原是精靈的聚
 - Juliette L. Harunaga, “Jinn: From the Qurʾān to the Pre-Islamic Period,” in *Animal Spirits* (Brill, 2002)
 - Joseph Nave & Jean Larivaille, *Essai sur le parler magien des Hobâra de Yemen* (1994)
 - Ibn Taymiyya《論精靈》（al-Radd ʿalā man qāla bi-jinn wa-shayṭān wa-lay ṣaddaqahum）— 改革派對精靈占卜的系統批判
-- 本庫相關頁面：[精靈Jinn與跨文化不可見存在比較](../comparisons/精靈Jinn與跨文化不可見存在比較.md)、[詩人與詩靈Jinn](../stories/詩人與詩靈Jinn.md)
+- 本庫相關頁面：[精靈Jinn與跨文化不可見存在比較](../comparisons/前伊斯蘭阿拉伯精靈信仰與跨文化不可見存在比較.md)、[詩人與詩靈Jinn](../stories/詩人與詩靈Jinn.md)

@@ -91,7 +91,7 @@ Bottéon（1947）曾專門考察「諾亞三子與世界分配」在拉丁中�
 
 此「身＝世界」的隱喻在婆羅門氏族（*gotra*）的「萬子」傳說中極致化：《百韋達拉史》（Śatapatha Brāhmana）與後來婆羅門諸 Pūrāṇa（如《薄伽梵往世書》1.32–35 中婆利吉室族的分化）記載各氏族如何自某共同祖先分枝，數目達數百上千。這些氏族以「子嗣」自居、互稱兄弟、並各自持有特定地域與職能。**從原人四肢到婆羅門氏族的千支，分割母題在印度完成了一次長時間的制度遷移**：從宇宙論轉為社群分類法。
 
-值得注意的是，此種「子嗣式分類」與《摩奴法典》同時規定社會階層，因而本母題在印度並非中性神學，而帶有明顯的**秩序正當化功能**——將社會不平等呈現為身體器官的自然分工。種姓與出生繼承的另一面另參 [Firstborn Sacrifice](firstborn-sacrifice-and-primogeniture-paradox.md)。
+值得注意的是，此種「子嗣式分類」與《摩奴法典》同時規定社會階層，因而本母題在印度並非中性神學，而帶有明顯的**秩序正當化功能**——將社會不平等呈現為身體器官的自然分工。種姓與出生繼承的另一面另參 [Firstborn Sacrifice](human-sacrifice-comparative.md)。
 
 #### （九）中國：九州、五方與周代封建
 
@@ -127,7 +127,7 @@ Bottéon（1947）曾專門考察「諾亞三子與世界分配」在拉丁中�
 
 **這是「分配負荷」而非「分配土地」，但其結構完全相同**：分割者（眾神／宇宙秩序）指定承擔者，承擔者因遲疑而錯過，後由最卑微者自願承擔，而此承擔即等同於世界之再生。「分」在此不是劃界，而是**分派責任**。它也回答了公式 F 第五項：遲疑（Tecuciztecatl 的猶疑）即為越界，其裁決方式是拋擲占卜——即用另一種隨機機制覆蓋了原本的分配決定。
 
-（另參 [Sun Myths](sun-myths.md) 與 [Human Sacrifice](human-sacrifice-comparative.md)。）
+（另參 [Sun Myths](../themes/solar-deities.md) 與 [Human Sacrifice](human-sacrifice-comparative.md)。）
 
 #### （十三）印加：四方、四路與帝國的宇宙身體
 
@@ -248,9 +248,9 @@ Bottéon（1947）曾專門考察「諾亞三子與世界分配」在拉丁中�
 - [Bones Mythology](bones-mythology-comparative.md)——身體部位的神話；埃及四子與原人四肢的比較基礎。
 - [Sparagmos Dismemberment](sparagmos-dismemberment-comparative.md)——支解；奧西里斯的器官分割是「複元」而非「瓜分」。
 - [City Foundation Myths](city-foundation-myths-comparative.md)——城市創建；卡德摩斯播種者與奧杜杜瓦諸子開土。
-- [Firstborn Sacrifice and Primogeniture](firstborn-sacrifice-and-primogeniture-paradox.md)——出生順序繼承的悖論；公式 F 的第三項。
+- [Firstborn Sacrifice and Primogeniture](human-sacrifice-comparative.md)——出生順序繼承的悖論；公式 F 的第三項。
 - [Cosmic Boundary Myths](cosmic-boundary-myths-comparative.md)——宇宙邊界；T-O 地圖與《山海經》四至的儀式化。
-- [Sun Myths](sun-myths.md)——太陽與月亮；第五個太陽的負荷神話。
+- [Sun Myths](../themes/solar-deities.md)——太陽與月亮；第五個太陽的負荷神話。
 - [Flood Myths](flood-myths-geological-origins.md)——洪水；諾亞三子的分割前提是洪水之後的再拓殖。
 - [Earth Diver Global Myth Complex](earth-diver-global-myth-complex.md)——大地潛水者；與「派遣開土」的宇宙開拓母題。
 - 語言混亂母題見主題頁 [Language Confusion](../themes/language-confusion.md)

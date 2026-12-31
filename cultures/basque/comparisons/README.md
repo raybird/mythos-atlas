@@ -5,9 +5,7 @@
 | [basque-dualism-comparative.md](basque-dualism-comparative.md) | basque-dualism-comparative |
 | [basque-matriarchy-goddess-worship.md](basque-matriarchy-goddess-worship.md) | basque-matriarchy-goddess-worship |
 | [basque-sacred-mountains-cross-cultural.md](basque-sacred-mountains-cross-cultural.md) | basque-sacred-mountains-cross-cultural |
-| [culture-hero.md](culture-hero.md) | culture-hero |
 | [dragons-and-serpents.md](dragons-and-serpents.md) | dragons-and-serpents |
-| [earth-mother.md](earth-mother.md) | earth-mother |
 | [european-mother-goddess.md](european-mother-goddess.md) | european-mother-goddess |
 | [flood-myths-basque-global.md](flood-myths-basque-global.md) | flood-myths-basque-global |
 | [forest-lady-border-guardian-comparative.md](forest-lady-border-guardian-comparative.md) | forest-lady-border-guardian-comparative |

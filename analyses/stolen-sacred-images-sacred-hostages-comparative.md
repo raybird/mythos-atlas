@@ -141,7 +141,7 @@
 - [火之竊取與普羅米修斯母題](fire-theft-promethean-motif.md)
 - [日月食神話](eclipse-myths.md)
 - [神聖流放與返歸](sacred-exile-return-myths.md)
-- [被縛與墮落的神](fallen-bound-gods.md)
+- [被縛與墮落的神](bound-gods-divine-imprisonment-comparative.md)
 - [瓶中精靈](spirit-in-bottle-myths-comparative.md)
 - [偽先知、假彌賽與冒名神靈](false-prophets-false-messiahs-comparative.md)
 - [神聖王權](sacred-kingship-comparative.md)

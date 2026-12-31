@@ -1,38 +1,39 @@
-# Bieggagallis — 風神與四季之主
+# Bieggagallis：薩米的風之男子
 
-Bieggagallis（也稱 Biegga，意即「風」或「風之掌控者」）是薩米神話中掌管風、天氣與季節變化的神靈。在北極這個環境極為嚴酷的地區——冬季長達八個月、暴風雪隨時可能奪走生命——Bieggagallis 的力量直接影響薩米人的生存。薩米薩滿（Noaidi）在進行重大旅程或儀式前必先向 Bieggagallis 獻祭，祈求天氣平順與馴鹿遷徙路線的安全。Bieggagallis 的形象在薩滿鼓上表現為螺旋風紋。
+薩米人分布在挪威、瑞典、芬蘭與俄羅斯科拉半島，各地語言與信仰詞彙不同，風神的名稱也有多種寫法：Bieggaolmmái（風人）、Biegga-galles（風老人）、南薩米語的 Biegkegaellies 等。這些名稱多見於十七、十八世紀傳教士記錄和後來的詞典，彼此能否完全視為同一位神，要看地區與資料。南薩米詞典就把冬季的 Biegkegaellies 與夏季的 Biegkålmaj 分列。
 
-## 神格與屬性
+## 職掌與形象
 
-- **領域：** 風、暴風雪、季節循環、馴鹿遷徙路線
-- **居所：** 天空四極之方位
-- **象徵：** 螺旋、薩滿鼓上的風紋、旋風
-- **相關神靈：** Leaibolmmái（血液與治療神，風的創造醫療面向）
+風神管理風與天氣。對放牧馴鹿、海上捕魚和山地移動的人來說，風向與風力直接決定鹿群去向、能否出海、幼鹿能否熬過春寒。文獻與鼓面圖像中，風神常手持鏟子，有時另持棍棒：一般解釋是用鏟把風鏟出或收回。各資料對兩件工具的用途說法不一。
 
-## 四季中的 Bieggagallis
+## 祭祀
 
-薩米人按馴鹿的年度遷徙週期劃分季節，Bieggagallis 分別以四種風向展現：
+傳教記錄提到，人們在風暴傷害鹿群或阻礙出行時向風神許願獻祭，請他收風。薩米鼓 (goavddis) 上繪有多位神靈，風神是常見的一位；鼓主 (noaidi) 藉擊鼓與指針的移動占問該向哪位神獻祭。呂德文 (Håkan Rydving) 研究魯勒薩米地區 1670 至 1740 年代的宗教變遷，指出傳教與法律壓力使鼓被沒收、公開祭祀中止，今日所能讀到的資料因此多出自外部記錄者之手。
 
-- **春季東風 (Biegga nuortan)：** 解凍的信號——馴鹿向北遷徙，河流破冰。薩米人以樺樹枝獻祭感謝 Bieggagallis 帶來新生命
-- **夏季南風 (Biegga lullin)：** 溫暖與綠意——蚊蟲繁生的時期，薩米人將煙火視為抵擋蚊蟲與淨化營地的工具
-- **秋季西風 (Biegga oarjin)：** 馴鹿向南返回──暴風雨來臨前的徵兆。薩米人加緊準備冬季物資，婦女鞣製獸皮
-- **冬季北風 (Biegga davvin)：** 極地暴風雪——最危險的季節。Noaidi 在此時舉行儀式保護村落免受雪崩與凍死
+## 資料的限制
 
-## 神話敘事
+現存材料沒有關於風神出生、戰鬥或婚姻的長篇故事。網路上「以旋風擊敗巨人 Stállu」之類的情節，查不到可靠出處。四季各有一種風、各配固定獻品的整齊系統，也缺少文獻支持。薩米的 Stállu 故事自成傳統，見 [stallu](stallu.md)。
 
-薩米傳說中 Bieggagallis 是一位好戰但公正的神靈。他曾與北極巨魔（Stállu）戰鬥——巨魔以暴風雪威脅人類，Bieggagallis 以旋風將巨魔吹入深海。但他的憤怒亦可針對人類——若薩米人違反自然禁忌（如過度殺戮馴鹿或在聖地爭吵），Bieggagallis 將以持續數週的暴風雪隔離村落作為懲罰。
+## 跨文化比較
 
-## 跨文化對應
+以工具操控風的神相當常見：希臘的埃俄羅斯 (Aeolus) 把風關在洞中或皮袋裡，日本風神背著風袋。薩米與芬蘭沿海也流傳「風結」故事，術士把風打進繩結賣給水手，這是另一套以容器或束縛掌控風的想像，參見[風袋與風結](../stories/風袋與風結.md)。
 
-| 薩米 Bieggagallis | 對應神祇 | 文化 |
-|---|---|---|
-| 風神／四季掌控者 | 北歐 Njörðr | 北歐神話 |
-| 暴風雪之主 | 北歐 Skadi | 北歐神話 |
-| 四方風 | 風伯四兄弟 | 中國神話 |
-| 風的憤怒與公正 | 希臘 Aeolus | 希臘神話 |
+## 名稱閱讀法
+
+薩米語名多為描述詞加稱謂：biegga 是風，olmmái 是男子，galles 指老人。十九世紀以前的記錄者各用本國拼音轉寫，同一名稱因此出現多種外形，現代薩米語的正字法又與之不同。
+
+## 名稱閱讀法
+
+薩米語名多為描述詞加稱謂：biegga 是風，olmmái 是男子，galles 指老人。十九世紀以前的記錄者各用本國拼音轉寫，同一名稱因此出現多種外形，現代薩米語的正字法又與之不同。
+
+## 相關條目
+
+- [bieggamajmma](bieggamajmma.md)
+- [Horagalles](Horagalles.md)
 
 ## 參考文獻
 
-- Lars Levi Læstadius《拉普蘭神話殘篇》
-- Juha Pentikäinen《薩米神話與宇宙觀》
-- 薩米 Joik 吟唱中的風頌
+- Holmberg, Uno. *Finno-Ugric and Siberian Mythology* (The Mythology of All Races, vol. 4). 1927.
+- Rydving, Håkan. *The End of Drum-Time: Religious Change among the Lule Saami, 1670s–1740s*. 2nd ed. Almqvist & Wiksell, 1995.
+- Bäckman, Louise, and Åke Hultkrantz. *Studies in Lapp Shamanism*. Almqvist & Wiksell, 1978.
+- Scheffer, John. *The History of Lapland*. 1674. <https://runeberg.org/hilapland/>

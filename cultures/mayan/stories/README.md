@@ -13,7 +13,6 @@
 | [five-world-ages](five-world-ages.md) | five-world-ages |
 | [four-hundred-boys-pleiades](four-hundred-boys-pleiades.md) | four-hundred-boys-pleiades |
 | [hero-twins-ballgame-xibalba](hero-twins-ballgame-xibalba.md) | hero-twins-ballgame-xibalba |
-| [hero-twins-xibalba-trial](hero-twins-xibalba-trial.md) | hero-twins-xibalba-trial |
 | [hero-twins-xibalba](hero-twins-xibalba.md) | hero-twins-xibalba |
 | [hummingbird-creation](hummingbird-creation.md) | hummingbird-creation |
 | [hun-hunahpu-xibalba](hun-hunahpu-xibalba.md) | hun-hunahpu-xibalba |

@@ -3,7 +3,6 @@
 | 檔案 | 名稱 |
 | [火母神跨文化比較](火母神跨文化比較.md) | 火母神跨文化比較 |
 |------|------|
-| [Tengri與天神比較](Tengri與天神比較.md) | Tengri與天神比較 |
 | [earth-goddess-comparative](earth-goddess-comparative.md) | earth-goddess-comparative |
 | [mongolian-sami-shamanic-initiation](mongolian-sami-shamanic-initiation.md) | mongolian-sami-shamanic-initiation |
 | [shamanic-kingship](shamanic-kingship.md) | shamanic-kingship |

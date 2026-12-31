@@ -1,43 +1,47 @@
-# Ningishzida — 冥界之蛇神
+# Ningishzida（寧吉什齊達）— 冥界與蛇之神
 
-Ningishzida（𒀭𒊩𒌆𒄑𒍣𒁕，又拼作 Ningišzida）是蘇美神話中兼具植物、冥界與星座屬性的男神，其名意為「正直之樹的主人」。他以蛇纏繞樹木的形象聞名，是美索不達米亞藝術中最經典的蛇神。
+- **文化：** 蘇美神話
+- **名稱含義：** 常解作「忠實（良好）之樹的主人」
+- **親屬：** Ninazu 與 Ningirida 之子
 
-## 神格與屬性
+## 讚歌中的形象
 
-- **類別：** 冥界神、植物神、星座神（Hydra）
-- **象徵：** 纏樹雙蛇、有角蛇龍（Muš-ḫuššu）、生命之樹
-- **聖城：** 拉伽什（Lagash）、古爾蘇（Girsu）
-- **家族：** 父親為冥界牧神寧阿蘇（Ninazu），母親為寧古拉（Ningula）
-- **侍從：** 蛇龍 Muš-ḫuššu（後為馬爾杜克收為座騎）
+獻給 Ningishzida 的 balbale 稱他為田野之主、召集巨蛇與龍的英雄，由母親 Ningirida 所生、在 Abzu 中長大。歌中他手持聖器、查驗泥版、伸張正義，善於持牧杖管理百姓；Enki 自他出生便賜予祝詞，又說他在大冥界執行冥界的事務。
 
-## 神話敘事
+## 乘船下冥界
 
-### 蛇與地下世界
-Ningishzida 與其父寧阿蘇共享冥界統治權，但 Ningishzida 的冥界職能更偏向守護而非裁決。他是冥界入口的守門者，象徵死亡過渡到新生的轉換點——蛇每年蛻皮的特性使 Ningishzida 成為循環重生之神。他的蛇形象雙蛇交纏於杖桿（類似後世希臘的 Caduceus 雙蛇杖），是美索不達米亞最早的可辨認蛇神圖騰。
+《Ningishzida 的冥界之旅》以哀歌開場：年輕的神被船載往冥界，他的姊妹哭喊著要與他同行。部分寫本以 Damu 等其他年輕神祇替換名字，顯示這首詩屬於悼念消逝之神的傳統。
 
-### 植物豐饒
-Ningishzida 同時被稱為「大地之樹的根基」，掌管樹木與地下水源的聯繫。在拉伽什的傳統中，他的蛇身鑽入地底深處，連結的地下水（Abzu 的延伸）灌溉田野，使作物生長。因此他是農業豐收的隱性守護者——看不見的地下水供應之神。
+## 與 Gudea
 
-### 天文身份
-在巴比倫天文系統中，Ningishzida 對應水蛇座（Hydra）。《天象指南》（MUL.APIN）記載，Ningishzida 之星位於天球南方，與巨蛇神話相關聯。他在天空中的形象是一條蜿蜒的巨蛇，守護著通往冥界的通道。
+Lagash 統治者 Gudea（約公元前 22 世紀）以他為個人守護神。Gudea 圓筒銘文中，夢的解釋說：地平線上升起的日光就是「你的個人神 Ningishzida」；營建神廟時，他牽著 Gudea 的手。Gudea 印章上，Ningishzida 雙肩探出 mushhushshu 蛇龍。羅浮宮藏有一件 Gudea 獻給他的祭酒杯（AO 190）。
 
-### 與古地亞的關係
-拉伽什的統治者古地亞（Gudea，約公元前2144—2124年）在其奉獻神像銘文中多次提及 Ningishzida，稱其為「個人神」（個人的守護神）。古地亞的雕像上刻有 Ningishzida 的蛇徽，說明這位神祇在新蘇美時期的貴族個人崇拜中佔有重要地位。
+## 天門守衛
 
-## 跨文化對應
+阿卡德語《Adapa》故事中，Dumuzi 與 Gizzida（即 Ningishzida）守在 Anu 的天門。Adapa 依 Ea 的指示為這兩位消逝的神服喪，取得他們的好感，兩神便在 Anu 面前替他說話。
 
-| 蘇美 Ningishzida | 對應神祇 | 文化 |
+## 多重面向
+
+綜合上述材料，Ningishzida 同時出現在幾種很不同的場合：讚歌裡是伸張正義、統領蛇龍的戰士與牧者；哀歌裡是被船載走的年輕人；Gudea 銘文裡是親近的個人守護神；Adapa 故事裡是天界門口的守衛。其父 Ninazu 本身也是與冥界、蛇相關的神，親子兩代在這兩項特徵上相承。
+
+「個人神」的觀念值得一提：美索不達米亞人相信每個人有一位專屬的神，為自己在諸大神面前引介與說情。Gudea 藉由 Ningishzida 被引見給更高位的神，正是圓筒印章上常見引見場面的寫照。
+
+蛇在這裡兼具危險與守護兩面，讚歌以「召集巨蛇與龍」形容他的力量，未把蛇描寫為必須消滅的敵人。
+
+## 跨文化比較
+
+| 傳統 | 蛇與神 | 說明 |
 |---|---|---|
-| 蛇纏樹神、豐饒冥界 | 瓦魯那（Varuna）那伽化身 | 印度 |
-| 冥界守門蛇神 | 刻耳柏洛斯（Cerberus） | 希臘 |
-| 蛻皮重生之神 | 歐西里斯復活之神 | 埃及 |
-| 雙蛇杖原型 | 荷米斯雙蛇杖（Caduceus） | 希臘 |
-| 連結地下水源的蛇 | 羽蛇神（Quetzalcoatl）地下河關聯 | 中美洲 |
+| 蘇美 | Ningishzida | 蛇、植物、冥界 |
+| 希臘 | Hermes 的雙蛇杖 | 圖形相似，Hermes 亦引渡亡靈 |
+| 希臘 | Asklepios 的單蛇杖 | 醫療象徵 |
+
+祭酒杯上的雙蛇圖案常被稱為雙蛇杖的前身，但兩者之間沒有可確認的傳承鏈，相似的造形不足以證明借用。
 
 ## 參考文獻
 
-- Wiggermann, F.A.M. *Mesopotamian Protective Spirits: The Ritual Texts*, 1992
-- Black, J. & Green, A. *Gods, Demons and Symbols of Ancient Mesopotamia*, 1992（蛇神條目）
-- Gudea Cylinder A—古地亞神像奉獻銘文
-- MUL.APIN（巴比倫天文指南）
-- 《吉爾伽美什·恩奇都之夢》泥板 VII（提及 Ningishzida 為冥界神之一）
+- "A balbale to Ninĝišzida (Ninĝišzida A)" (t.4.19.1). *The Electronic Text Corpus of Sumerian Literature*, University of Oxford（[原文與英譯](https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.4.19.1)）。
+- "Ninĝišzida's journey to the nether world" (t.1.7.3). *The Electronic Text Corpus of Sumerian Literature*, University of Oxford（[原文與英譯](https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.7.3)）。
+- "The building of Ninĝirsu's temple (Gudea cylinders)" (t.2.1.7). *The Electronic Text Corpus of Sumerian Literature*, University of Oxford（[原文與英譯](https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.2.1.7)）。
+- Stone, Adam. "Ningišzida (god)." *Ancient Mesopotamian Gods and Goddesses*, ORACC（[條目](https://oracc.museum.upenn.edu/amgg/Listofdeities/Ningishzida/index.html)）。
+- Musée du Louvre. Gudea libation goblet, AO 190（[館藏頁](https://collections.louvre.fr/en/ark%3A/53355/cl010143800)）。
