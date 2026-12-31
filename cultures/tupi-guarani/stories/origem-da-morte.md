@@ -46,7 +46,7 @@ Tupã 得知了結果，勃然大怒。他召來 Mondé，以雷電燒焦了他�
 ## 相關主題
 
 - [Nhanderuvuçú 以言創世](../gods/Nhanderuvucu.md)
-- [太陽與月亮兄弟的故事](sun-moon-brothers.md)
+- [太陽與月亮兄弟的故事](../gods/Nhanderuvucu.md)
 - [死亡的起源——全球神話比較](../comparisons/origin-of-death-myths.md)
 
 ## 參考來源

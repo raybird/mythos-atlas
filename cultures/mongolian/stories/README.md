@@ -8,7 +8,6 @@
 | [Jangar史詩](Jangar史詩.md) | Jangar史詩 |
 | [angara-baikal](angara-baikal.md) | angara-baikal |
 | [camel-lost-antlers-mongolian](camel-lost-antlers-mongolian.md) | camel-lost-antlers-mongolian |
-| [geser-twelve-demons](geser-twelve-demons.md) | geser-twelve-demons |
 | [origin-of-fire](origin-of-fire.md) | origin-of-fire |
 | [卡倫拜與土撥鼠](卡倫拜與土撥鼠.md) | 卡倫拜與土撥鼠 |
 | [征服四十四天](征服四十四天.md) | 征服四十四天 |

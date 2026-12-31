@@ -48,5 +48,5 @@
 
 - Rosales, Diego de. *Historia general de el Reyno de Chile, Flandes Indiano*（17世紀手稿）, t. I, lib. I, cap. I. Valparaíso, 1877.
 - Foerster, Rolf. *Introducción a la religiosidad mapuche*. Editorial Universitaria, 1993, pp. 80–84、123–128、162–163（Tren-Tren／Kai-Kai 神話；1960年布迪湖事件；附錄）.
-- Díaz, José Fernando. "El mito de 'Tren-Treng Kai-Kai' del Pueblo Mapuche." *CUHSO* 14(1), 2007: 43–53.
+- Díaz, José Fernando. "El mito de 'Treng-Treng Kai-Kai' del Pueblo Mapuche." *CUHSO* 14(1), 2007: 43–53.
 - Villagrán, Carolina, y Videla, Marcela. "El mito del origen en la cosmovisión mapuche de la naturaleza: una reflexión en torno a las imágenes de filu - filoko - piru." *Magallania* 46(1), 2018: 249–266.

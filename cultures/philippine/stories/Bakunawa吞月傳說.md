@@ -45,5 +45,5 @@
 
 - Buyser, Fernando A. "Ang Bakunawa." *Mga Sugilanong Karaan*, 1913.
 - Eugenio, Damiana L. (ed.). *Philippine Folk Literature: The Myths*. University of the Philippines Press, 1993.
-- Alcina, Francisco Ignacio. *Historia sobrenatural de las Islas Bisayas*（1668年手稿）. Consejo Superior de Investigaciones Científicas, 1998.
+- Alcina, Francisco Ignacio. *History of the Bisayan People in the Philippine Islands*（原著 1668 年）, Part One, Book 3. Edited and translated by Cantius J. Kobak and Lucio Gutiérrez. UST Publishing House, 2005.
 - Méntrida, Alonso de. *Diccionario de la lengua bisaya, hiligueina y haraya de la isla de Panay*（17世紀初編成）. 1841年版，bacunaua 條.

@@ -125,7 +125,6 @@
 - [Divine Nectar Elixir Immortality](divine-nectar-elixir-immortality.md)
 - [Divine Poetry Inspiration Comparative](divine-poetry-inspiration-comparative.md)
 - [Divine Retribution Comparative](divine-retribution-comparative.md)
-- [Divine Smith Comparative](divine-smith-comparative.md)
 - [Divine Staff Scepter Myths Comparative](divine-staff-scepter-myths-comparative.md)
 - [Divine Tests Trials Of Mortals](divine-tests-trials-of-mortals.md)
 - [Divine Thrones Comparative](divine-thrones-comparative.md)

@@ -70,4 +70,4 @@
 - Colarusso, John, and Tamirlan Salbiev, eds. *Tales of the Narts: Ancient Myths and Legends of the Ossetians*. Translated by Walter May. Princeton University Press, 2016.
 - Dumézil, Georges. *Le livre des héros: légendes sur les Nartes*. Gallimard, 1965.
 - Tuite, Kevin. "Representations of George and His Female Counterpart in Caucasus Vernacular Religion and Folklore." *Contemporary Issues of Literary Studies* 14 (2020). https://www.openjournals.ge/index.php/cils/article/view/3920
-- Дарчиева, М. В. "Орнитоморфная символика в осетинских «кадагах о нартах»." *Эпосоведение* (2020). https://doi.org/10.25587/r7631-4202-6161-e
+- Дарчиева, М. В. "Орнитоморфная символика в осетинских «кадагах о нартах»." *Эпосоведение*, no. 4 (20) (2020): 50–61.

@@ -69,7 +69,7 @@
 ## 參考文獻
 
 - Stuart, David. *The Order of Days: The Maya World and the Truth about 2012*. Harmony Books, 2011. 長曆、2012 年與帕倫克的未來日期。
-- Thompson, J. Eric S. *Maya Hieroglyphic Writing: An Introduction*. Carnegie Institution of Washington, 1950. 長曆的單位與計算。
+- Thompson, J. Eric S. *Maya Hieroglyphic Writing: Introduction*. Carnegie Institution of Washington, 1950. 長曆的單位與計算。
 - Aveni, Anthony F. *Empires of Time: Calendars, Clocks, and Cultures*. Rev. ed. University Press of Colorado, 2002. 各文明曆法的比較。
 - Christenson, Allen J., trans. *Popol Vuh: The Sacred Book of the Maya*. University of Oklahoma Press, 2007. 核對書中沒有巴克圖恩的年數。
 - Agostini, Domenico, and Samuel Thrope, trans. *The Bundahišn: The Zoroastrian Book of Creation*. Oxford University Press, 2020. 一萬二千年的分期。

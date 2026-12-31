@@ -1,55 +1,62 @@
-# Caipora (Kypiora) — 森林之王與野豬騎士
+# Caipora（卡伊波拉）— 林中獵物的主人
 
-- **文化：** 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology)
-- **職掌：** 森林守護、狩獵秩序、動物靈魂、荒野禁忌
+- **文化：** 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology)；今為巴西民間傳說
+- **職掌：** 野獸的看管者、狩獵的成敗
 
 ## 概述
 
-Caipora（卡伊波拉），在瓜拉尼語中稱為 Kypiora，是南美大西洋沿岸森林（Mata Atlântica）深處的守護精靈。祂的外貌極具辨識度：全身覆蓋濃密黑毛，體型與成人男性相仿，散發強烈的焦臭與腐葉氣味。祂騎乘一頭巨大的白唇西猯（catitu），手持一根帶刺的粗木棍，在夜間穿梭於密林之中。Caipora 與 Curupira（庫魯皮拉）常被外來者混淆，但兩者在神話功能上有明確分野：Curupira 以反向的雙腳迷惑違規獵人使其迷失方向，而 Caipora 則直接以肉身力量懲罰過度狩獵者——他會讓獵人的槍管炸裂、獵犬發瘋，或在夜間發出令人毛骨悚然的嚎叫聲驅散整支獵隊。人類學家 Curt Nimuendajú 在 20 世紀初的田野調查中記錄到，圖皮族獵人進入森林前必須遵守一項鐵律：若打到足夠的獵物，必須留下一半在原地供 Caipora 食用。違反此禁忌者將遭遇連串厄運，直至死於非命。
+Caipora（又作 Caapora、Kaapora）是巴西傳說中與森林和獵物相連的存在。名字來自圖皮語，意為「住在林中者」。今天葡萄牙語的 caipora 也指諸事不順、運氣很壞的人，十九世紀的詞典已把這兩層意思寫在一起。
 
-## 神話事蹟
+他或她沒有固定的樣貌：性別、大小、坐騎與脾氣因時代和地區而異。
 
-### 森林的律法執行者
+## 十九世紀的幾種描述
 
-在圖皮-瓜拉尼人的宇宙觀中，森林不是無主的荒野，而是一個有意志、有律法的有機體。Caipora 是這套律法的最高執行者。他不會無故傷害人類——他懲罰的是那些「取用過多」的獵人。一口傳版本中描述，一位年輕獵人發現了一群肥碩的西猯，貪婪地全部射殺，並將獵物堆在肩上扛回村落。途中他聽到身後傳來低沉的笑聲，回頭發現一個毛茸茸的黑色身影騎在西猯上緊隨其後。每走一步，他肩上的獵物就腐爛一塊。到達村口時，所有肉都變成了蠕動的蛆蟲。Caipora 的訊息明確：森林給予的，森林也能收回。
+### 小小的騎手
 
-### 與 Curupira 的協作
+貢薩爾維斯·迪亞斯（Gonçalves Dias）1858年的《圖皮語詞典》說，Caapora 是個「微型的人」，跟一群西猯同行，騎在最大的那一頭上；遇見他的人，事情會開始不順。
 
-在更廣泛的神話體系中，Caipora 與 Curupira 形成雙重守護機制。Curupira 守護的是「方向」——他不讓違規獵人離開森林，使其在樹林中永遠兜圈直至力竭而亡。Caipora 守護的是「數量」——他控制人類從森林中取走的動物總量。兩者的功能互補，共同構成一套精密的生態調節系統。這套系統在現代生態人類學（ecological anthropology）中被視為前現代社會可持續利用自然資源的文化機制之一。美國生態學家 Charles Peters 在 2001 年的論文中指出，圖皮-瓜拉尼人的狩獵禁忌在結構上等同於現代野生動物管理中的「最大持續產量」（Maximum Sustainable Yield）原則。
+### 黑毛巨人
 
-### 現代民間信仰
+庫托·德·馬加良斯（Couto de Magalhães）1876年的《野蠻人》（*O selvagem*）則描述一個高大的男子，全身和臉上長滿黑毛，騎著一頭特別大的野豬，沉默而憂鬱，偶爾大喊一聲催趕獸群。作者說林中獵物的命運歸他掌管。
 
-即使在殖民後的數百年間，Caipora 的信仰仍然活躍於巴西東北部的鄉村地區。伐木工人在砍伐大樹前會在樹根處放置菸草與朗姆酒作為祭品，祈求 Caipora 的原諒。1980 年代的環境運動中，巴西環保主義者曾創造性地重新詮釋 Caipora 為「生態守護神」，使其成為反對亞馬遜雨林砍伐的文化符號。此舉在瓜拉尼原住民中引發複雜反應——部分人歡迎 Caipora 獲得外部關注，部分人則認為將其政治化背叛了傳統信仰的神聖性。
+兩者相隔不到二十年，一大一小，可見當時就沒有統一形象。
 
-## 跨文化對應
+### 要菸草的精靈
 
-| Caipora | 對應存在 | 文化 |
-|---|---|---|
-| 毛茸茸的森林之王 | Bigfoot / Sasquatch | 北美原住民 |
-| 森林守護者懲罰過度獵人 | Green Man / 希爾瓦努斯 (Silvanus) | 凱爾特／羅馬 |
-| 騎乘野豬的荒野之神 | Cernunnos（角神） | 凱爾特 |
-| 森林精靈取回過多獵物 | 劉姥姥／山魈 | 中國民間 |
-| 動物守護與狩獵禁忌 | 熊靈崇拜 | 西伯利亞薩滿 |
-| 野豬與森林守護 | 豬八戒（原始版本中的野豬精） | 中國《西遊記》 |
+巴博薩·羅德里格斯（João Barbosa Rodrigues）1890年的《亞馬遜故事集》（*Poranduba amazonense*）記下北大河州與帕拉伊巴的說法：Kaapora 會變成動物引走獵犬，獵人跟著狗就迷了路；他向人討菸草，給了的人之後打獵可能走運。塞阿拉的版本中，他頭髮蓬亂、牙齒尖利、眼如炭火，騎西猯，手持帶刺藤鞭。
 
-## 相關神祇
+## 獵人與看管者的關係
 
-- **Curupira（庫魯皮拉）**：反向之足的森林守護者，功能與 Caipora 互補
-- **Anhangá（安漢加）**：森林之王，有時被視為 Caipora 的上級或另一名字
-- **Tupã（圖帕）**：至高雷神，Caipora 執行的是 Tupã 制定的宇宙律法
-- **Boitatá（博伊塔塔）**：火焰蛇，守護夜間的草地，與 Caipora 共享「夜間巡邏者」的角色
+菸草讓這個故事超出單純的「懲罰獵人」：獵物有主人，獵人需要向他請求、回禮並節制。二十一世紀的田野研究仍可看到這種關係。羅佩斯（Gabriel Rodrigues Lopes）2015年起在巴伊亞州的 Jaguarari 一帶調查，當地人把 Caipora 視為叢林的女主人、獵物的「牧人」，要求獵人供菸草、不可過度捕獵。阿爾梅達（Mauro W. B. de Almeida）討論的上茹魯阿（Alto Juruá）材料中，Caipora 治療受傷的動物、照看牠們繁殖，並把牠們聚在特定地點，那些地方應當受到尊重。
 
-## 出現在
+貢薩爾維斯（Antonio Augusto Oliveira Gonçalves）2018至2020年在米納斯吉拉斯州的 Pataxó 社區記下的 Hamãy／Caipora，可以現身為女人、男人或其他形體，獵人以菸草和紅布條與之往來。
 
-- Curt Nimuendajú《瓜拉尼神話與民間傳說》(1914-1915)
-- Theodor Koch-Grünberg《巴西中部與西部的兩年》(1909-1912)
-- 巴西東北部口傳民間傳說（至今活躍）
-- Sérgio Ferretti《大西洋森林的神話與現實》(1993)
+這些是特定社區的敘述，不能當成全巴西或所有原住民的共同信仰。
+
+## 與 Curupira 的分別
+
+常見的說法是 Curupira 雙腳朝後、Caipora 雙腳朝前。這只適用於部分記述；許多地方兩個名字互相混用。耶穌會士安琪塔（José de Anchieta）1560年的書信提到的是 corupira，不能拿來當作 Caipora 的最早記載。兩者與薩西的比較見[庫魯皮拉與薩西](Curupira-Saci.md)。
+
+## 跨文化比較
+
+| 存在 | 文化 | 相似處 | 差異 |
+|------|------|--------|------|
+| 列西（Leshy） | 斯拉夫 | 林中之主、使人迷路、可接受供物 | 可隨意變換身高，與牧人訂約 |
+| 阿耳忒彌斯（Artemis） | 希臘 | 野獸的女主人，過度冒犯獵物會受罰 | 是大神，有完整神譜與城邦祭祀 |
+| Sedna | 因紐特 | 獵物的掌管者，人違禁則收回獵物 | 主宰海獸，由薩滿前往安撫 |
+
+以上是功能上的對照。
+
+## 相關條目
+
+- [庫魯皮拉與薩西](Curupira-Saci.md)
+- [安漢加](Anhanga.md)
 
 ## 參考文獻
 
-- Nimuendajú, C. *Die Sagen von der Erschaffung und Vernichtung der Welt als Grundlagen der Religion der Tupi*. 1916
-- Peters, C. "Hunting and Wild Meat Management in the Amazon." *Conservation Biology*, 2001
-- Ferretti, S. *Mundurucu: oralidade e escrita na Amazônia*. São Paulo: Editora UNESP, 2001
-- Araújo, E. *O gentio de Deus: mitologia dos povos indígenas do Brasil*. Rio de Janeiro: Biblioteca Nacional, 2007
-- Lévi-Strauss, C. *La Pensée sauvage*. Paris: Plon, 1962（關於美洲原住民自然禁忌的結構分析）
+- Dias, A. Gonçalves. *Diccionario da lingua Tupy*. F. A. Brockhaus, 1858, p. 35.
+- Couto de Magalhães, José Vieira. *O selvagem*. Typographia da Reforma, 1876, parte 2, p. 137.
+- Barbosa Rodrigues, João. *Poranduba amazonense*. G. Leuzinger & Filhos, 1890, pp. 7–9.
+- Lopes, Gabriel Rodrigues. "Comendo com(o) Caipora: encontros que 'encantam' o sertão na Bahia." *Mana* 28, no. 1, 2022.
+- Gonçalves, Antonio Augusto Oliveira 的 Pataxó 田野研究（*Maloca*, 2022，轉引自下列 Sacip 彙整）.
+- Rodrigues, Felipe. "Caipora: a dona da mata que decide a sorte dos caçadores." Sacip, 2026（以上諸書引文的彙整）. <https://sacipontal.org/artigos/caipora-dona-da-mata-lenda-cacadores>

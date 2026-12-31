@@ -1,55 +1,42 @@
-# Silap Inua（氣息之主）/ Sila（風）
+# Sila／Silap Inua（大氣與天氣之靈）
 
 - **文化：** 因紐特神話 (Inuit Mythology)
-- **職掌：** 天空、風、天氣、宇宙生命力、智慧
+- **職掌：** 大氣、天氣、風雪；「智慧」一詞亦同源
 
 ## 概述
 
-Silap Inua（ ᓯᓚᑉ ᐃᓄᐊ，「精神的擁有者」）或 Sila（ ᓯᓪᓚ，「氣息、精神」）是因紐特宗教中最古老且最深奧的概念之一。在伊努皮亞特語（Iñupiaq）中稱為 siḷam iñua，尤皮克語中稱為 ellam yua 或 ella。Sila 並非一個具體擬人化的神祇，而是一種遍在宇宙間的力量——類似印度教的 mana 或以太（ākāśa），是萬物存在的首要組成要素，也是一切運動與變化的推動力。
+Sila 在因紐特語言裡同時指戶外、天氣、大氣，也指理智與智慧。Silap inua 一般解作「sila 的主人」或「寓居其中的靈」。它在不同地區的面貌差異很大：有時幾乎是無形的自然秩序，有時又是有名字、有身世的天氣之靈。把它統一描述成一位「至高神」並不符合材料。
 
-人類學家認為 Sila 是因紐特最古老的信仰層次之一——在因紐特人尚未成為依賴海洋的沿海民族之前，當他們仍是內陸馴鹿獵人時期，Sila 即為主要的世界力量，所有宗教觀念皆由此衍生。在內蒂里林米尤特人（Netsilingmiut）的傳統中，Sila 被擬人化為一個男性形象，但從未被具體描繪，被認為是無形的。
+## Sila 作為經驗中的世界
 
-在伊格魯利克米尤特人（Iglulikmiut）與艾維林米尤特人（Aivilingmiut）的觀念中，Sila 主要被視為天氣的人格化，因此他們使用 pɛrsɔq（暴風雪）或 anɔre（風）等詞彙來替代 Sila 一詞。
+因紐特裔作者 Rachel Attituq Qitsualik 回憶，父親常叫孩子「出去看看 sila」：掃視地平線，判斷天色是灰、是紅還是藍，雲是白疊灰還是灰疊白，是否有風暴將至。Sila 與大地 nuna 決定人的生存；大地相對穩定可靠，sila 則時而慷慨、時而翻臉。
 
-## 核心特質
+她同時指出，sila 一詞也有「智慧」之意，sila「大」的人是明智的人（silatujuq）。傳統觀念中人的身體也有自己的 sila，呼吸的空氣就是它的一部分。她也提醒，sila 雖然有些像「天母」，但因紐特人的想法並沒有這麼具象，sila 與 nuna 沒有固定的性別與家族關係。
 
-### 遍在性與雙面性
+## 巨嬰 Nârssuk
 
-Sila 存在於天空與大地之間，懸浮於宇宙之中。因紐特人認為 Sila 同時是「友」與「敵」——大地（nuna）始終穩定可靠，可以被一定程度地馴服；但 Sila 永遠是混沌的、不可預測的。秩序與混沌因此圍繞彼此不停旋轉，交替扮演主導角色。所有阻擋 Sila 前路者都將遭到毀滅。
+拉斯穆森（Knud Rasmussen）在納齊利克（Netsilik）地區記下一則故事：一對巨人夫婦先後被人殺死，留下躺在地上啼哭的嬰兒。這嬰兒大得驚人，力氣也大得驚人。後來他升上天空，成為 Sila；人類的惡行使他變成統管風、天氣、雨雪的靈（tôrnrak）。
 
-傳統因紐特智慧認為，人體也擁有自身的 Sila——「Sila 是空氣，而我們這些拥有自己空氣的人，也擁有 Sila 的一部分——它生命力的一部分。」一個「silatujuq」（「被賦予大天空者」）即為智者，而智慧永遠不嫌多。
+他身上裹著當年當尿布的馴鹿皮。一解開綁皮的繩子，風雨就起來。婦女若隱瞞月經或流產等應當公開的禁忌狀態，他就用風暴懲罰整個聚落。壞天氣持續不停時，人們舉行大型降神會，由最有膽量、最高明的薩滿飛上天與他搏鬥，把皮衣重新綁緊，天氣才會平靜。
 
-### 與其他神力的關係
+這則故事中的名字寫作 Nârssuk；伊格魯利克（Iglulik）一帶的材料中有相近的 Narshuk 或 Nartsuk。不同地區的名字與情節不完全相同，不能合併成一個全體因紐特通行的版本。
 
-在伊格魯利克米尤特人的宇宙觀中，三位主要力量為：Sila（天空/風）、Takánakapsâluk/Sedna（海洋之母）與 Tarqeq（月神）。三者之間存在層級關係——Sedna 擁有最高權力（掌管一切食物），Tarqeq 監督禁忌的遵守，而 Sila 則是 Sedna 執行懲罰的代理人。當人類違反禁忌時，Sedna 透過 Sila 的風暴力量來懲罰人類。
+## 天氣、禁忌與薩滿
 
-在內蒂里林米尤特人的版本中，Sila 的起源故事更為具體：Sila 原是一個巨嬰（Nârtsuk），其父母雙雙被巨人謀殺。棄嬰飛升天界，成為天氣之主——他身穿寬大的馴鹿皮衣，當他搖晃衣袍時，空氣從所有鬆散的衣褶間湧出，風便開始吹刮。
+上述故事顯示一套因果：天氣不是隨機的，它回應人是否守禁忌；出了問題，需要公開坦白，並由薩滿前往處理。這讓 sila 既是自然現象，也牽涉社群的道德秩序。與海中女神 [Sedna](Sedna.md) 收回獵物的故事相比，兩者都把生存危機歸因於人的違犯，也都要靠薩滿旅行去修復。
 
-### 善惡模糊性
+## 跨文化比較
 
-不同於基督教一神論的善惡分明，Sila 展現了因紐特世界觀中力量的道德中立性。Sila 本身並非邪惡，但因對人類違規的嚴厲懲罰而顯得危險。它不帶惡意地對待人類，但在人類未遵守祖先所制定的智慧法則時，其殘酷的嚴厲性使其成為可怕的對象。在基督教傳教士將北極熊之主 Nanook 誤認為因紐特至高神之後，Sila 的真正地位長期被低估——但 Sila 才更接近因紐特宗教中的至高存在概念。
+| 傳統 | 概念 | 可比之處 | 主要差異 |
+|------|------|---------|---------|
+| 吠陀印度 | 伐由（Vāyu）與氣息 prāṇa | 風與呼吸相連 | 伐由是受祭的神，有讚歌傳統 |
+| 希臘 | 風王埃俄羅斯（Aeolus）的風袋 | 風被束縛，鬆開即起 | 埃俄羅斯是掌管者，與人間禁忌無關 |
+| 漢地 | 「氣」 | 同一語詞跨越自然與身心 | 「氣」發展為哲學與醫學範疇 |
 
-## 跨文化對應
-
-| 文化 | 對應概念 | 相似之處 | 差異 |
-|------|---------|---------|------|
-| 印度教 | Prāṇa / Ākāśa | 生命氣息遍在宇宙 | 印度教有完整哲學體系 |
-| 前蘇格拉底哲學 | Logos | 宇宙理性原則 | Sila 更偏向自然力量 |
-| 道教 | 道 / 氣 | 無形遍在的推動力 | 道具有陰陽辯證 |
-| 波斯瑣羅亞斯德教 | Ahura Mazda 的靈 | 遍在的神聖智慧 | Ahura Mazda 有明確人格 |
-| 日本神道 | 風之神 / 天之御中主 | 無形天界力量 | 神道更擬人化 |
-
-因紐特學者 Rachel Attituq Qitsualik 指出，Sila 的「顏色」（灰色、紅色或藍色）及其地平線的邊緣，是因紐特人判斷天氣與命運的關鍵——「Sila 與 nuna 決定了你的存在。難怪 sila 這個詞也意味著『智慧』。」
-
-## 出現在
-
-- Knud Rasmussen《伊格魯利克愛斯基摩人的知識文化》(Intellectual Culture of the Iglulik Eskimos, 1929)
-- 各因紐特群體的口傳傳統
-- Wikipedia: Silap Inua, Inuit religion
+這些是類型上的對照，不表示歷史關聯。閱讀舊民族誌時也要注意，早期記錄者常以「神」「天主」等框架翻譯 sila，今天的引用應區分原敘述與翻譯者的概念。更多比較見[風與意識：Sila 與全球風神](../comparisons/sila-wind-consciousness-cross-culture.md)。
 
 ## 參考文獻
 
-1. Rasmussen, Knud. *Intellectual Culture of the Iglulik Eskimos*. Fifth Thule Expedition, 1929.
-2. Qitsualik, Rachel Attituq. "Learning to observe, read sila all-important to Inuit." *Indian Country Today*, 2001.
-3. Balikci, Asen. *The Netsilik Eskimo*. Garden City, NY: Natural History Press, 1970.
-4. Wikipedia contributors. "Silap Inua." *Wikipedia, The Free Encyclopedia*.
+- Rasmussen, Knud. *The Netsilik Eskimos: Social Life and Spiritual Culture*. Report of the Fifth Thule Expedition, vol. 8, 1931, p. 230.
+- Qitsualik, Rachel Attituq. "Learning to observe, read sila all-important to Inuit." *Indian Country Today*, 2 November 2001. <https://ictnews.org/archive/learning-to-observe-read-sila-all-important-to-inuit/>
+- Laugrand, Frédéric B., and Jarich G. Oosten. *Inuit Shamanism and Christianity: Transitions and Transformations in the Twentieth Century*. McGill-Queen's University Press, 2010.

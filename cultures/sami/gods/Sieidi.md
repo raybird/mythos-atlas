@@ -63,7 +63,7 @@
 ## 參考文獻
 
 - Äikäs, Tiina. *From Boulders to Fells: Sacred Places in the Sámi Ritual Landscape*. Monographs of the Archaeological Society of Finland 5, 2015.
-- Äikäs, Tiina. "What Makes a Stone a Sieidi, or How to Recognize a Holy Place?" *Culture Crossroads* 5 (2022): 14–24. https://doi.org/10.55877/cc.vol5.213
+- Äikäs, Tiina. "What Makes a Stone a Sieidi, or How to Recognize a Holy Place?" *Culture Crossroads* 5 (2011): 14–24. https://doi.org/10.55877/cc.vol5.213
 - Salmi, Anna-Kaisa, Tiina Äikäs, Marte Spangen, Markus Fjellström, and Inga-Maria Mulk. "Tradition and Transformation in Sámi Animal-Offering Practices." *Antiquity* (2018).
 - Spangen, Marte, and Tiina Äikäs. "Sacred Nature: Diverging Use and Understanding of Old Sámi Offering Sites in Alta, Northern Norway." *Religions* 11, no. 7 (2020): 317. https://www.mdpi.com/2077-1444/11/7/317
 - Äikäs, Tiina, et al. "Sacred and Profane Livelihood: Animal Bones from Sieidi Sites in Northern Finland." *Norwegian Archaeological Review* 42, no. 2 (2009): 109–122.

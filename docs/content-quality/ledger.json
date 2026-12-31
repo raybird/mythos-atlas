@@ -964,6 +964,22 @@
   "batch": "A4"
  },
  {
+  "file": "analyses/divine-smith-comparative.md",
+  "verdict": "withdraw",
+  "reason": "同主題已由合併後的鍛造神文章涵蓋，本文書目可疑",
+  "replacement": "analyses/cosmic-forge-sacred-metalworking-comparative.md",
+  "errors_found": [
+   "列有 Giaconda 個人部落格、Popol Vuh、Kramer《蘇美神話》等與內容無關或不可靠的書目",
+   "把巴爾蒙克、阿施塔特神殿等錯配到鍛造神",
+   "「跛足的達巴」當作斯瓦羅格特徵，無依據（未另行查證，因整頁撤下）"
+  ],
+  "refs": [],
+  "unsure": [
+   "撤下頁的書目未逐筆查證"
+  ],
+  "batch": "ZZ-suspect"
+ },
+ {
   "file": "analyses/divine-starvation-sacrificial-famine-comparative.md",
   "verdict": "withdraw",
   "reason": "與 sacrificial-famine-divine-hunger 重複，只留一篇；可用的赫梯與阿里斯托芬材料併入留下的那篇。",
@@ -9082,6 +9098,56 @@
   "batch": "D4"
  },
  {
+  "file": "cultures/chinese/gods/炎帝.md",
+  "verdict": "fixed",
+  "reason": "改寫為只處理「炎帝」名下的原典記載，耕種嘗藥併入神農頁",
+  "replacement": "",
+  "errors_found": [
+   "《搜神記》赭鞭與嘗斷腸草而死寫成古典記載",
+   "《淮南子》引文歸屬與神農頁重複且混同",
+   "蚩尤逕稱炎帝後裔"
+  ],
+  "refs": [
+   {
+    "ref": "《國語·晉語四》韋昭注",
+    "status": "verified",
+    "url": "https://zh.wikisource.org/wiki/國語/卷10"
+   },
+   {
+    "ref": "《左傳》昭公十七年",
+    "status": "verified",
+    "url": "https://zh.wikisource.org/wiki/春秋左氏傳/昭公"
+   },
+   {
+    "ref": "《史記》卷一、卷二十八",
+    "status": "verified",
+    "url": "https://zh.wikisource.org/wiki/史記/卷028"
+   },
+   {
+    "ref": "《山海經》北山經、海內經",
+    "status": "verified",
+    "url": "https://zh.wikisource.org/wiki/山海經/海內經"
+   },
+   {
+    "ref": "《淮南子·天文訓》",
+    "status": "verified",
+    "url": "https://zh.wikisource.org/wiki/淮南子/天文訓"
+   },
+   {
+    "ref": "袁珂《中國神話傳說》",
+    "status": "removed",
+    "url": ""
+   },
+   {
+    "ref": "徐旭生《中國古史的傳說時代》",
+    "status": "removed",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "ZZ-suspect"
+ },
+ {
   "file": "cultures/chinese/gods/盤古.md",
   "verdict": "fixed",
   "reason": "依類書與《繹史》原文改寫",
@@ -12837,6 +12903,53 @@
   "batch": "Z-mongolian"
  },
  {
+  "file": "cultures/inuit/gods/Sila-Silap-Inua.md",
+  "verdict": "fixed",
+  "reason": "依可讀原文改寫，移除維基百科與簡體字",
+  "replacement": "",
+  "errors_found": [
+   "混入簡體字",
+   "把 sila 與 mana、以太混為一談",
+   "三大神階層與「誤認北極熊為至高神」等無依據說法"
+  ],
+  "refs": [
+   {
+    "ref": "Rasmussen 1931 The Netsilik Eskimos p.230",
+    "status": "verified",
+    "url": "https://en.wikisource.org/wiki/Page:The_Netsilik_Eskimos_(1931).djvu/284"
+   },
+   {
+    "ref": "Qitsualik 2001",
+    "status": "verified",
+    "url": "https://ictnews.org/archive/learning-to-observe-read-sila-all-important-to-inuit/"
+   },
+   {
+    "ref": "Laugrand & Oosten 2010 (via luna)",
+    "status": "verified",
+    "url": "https://books.google.com/books/about/Inuit_Shamanism_and_Christianity.html?id=MGZhPgAACAAJ"
+   },
+   {
+    "ref": "Wikipedia: Silap Inua",
+    "status": "removed",
+    "url": ""
+   },
+   {
+    "ref": "Balikci 1970（未查）",
+    "status": "removed",
+    "url": ""
+   },
+   {
+    "ref": "Rasmussen 1929（本次未讀原書，不再直接列）",
+    "status": "removed",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Qitsualik 文中把 sila 稱作 she，本頁僅轉述"
+  ],
+  "batch": "ZZ-suspect"
+ },
+ {
   "file": "cultures/inuit/gods/Sila.md",
   "verdict": "withdraw",
   "reason": "與 Sila-Silap-Inua.md 主題重複",
@@ -14191,6 +14304,91 @@
    "玉藻前比較為通識敘述，未另引書目"
   ],
   "batch": "Z-korean-hindu"
+ },
+ {
+  "file": "cultures/korean/stories/巴里公主.md",
+  "verdict": "fixed",
+  "reason": "依韓國民族文化大百科條目改寫",
+  "replacement": "",
+  "errors_found": [
+   "虛構國王台詞、石函、神鷹或觀音救助",
+   "「以命換命」與閻羅王情節",
+   "三途川、王妃稱號等混入"
+  ],
+  "refs": [
+   {
+    "ref": "홍태한「바리공주」",
+    "status": "verified",
+    "url": "https://encykorea.aks.ac.kr/Article/E0020479"
+   },
+   {
+    "ref": "홍태한 1998（書目見百科條目）",
+    "status": "verified",
+    "url": "https://encykorea.aks.ac.kr/Article/E0020479"
+   },
+   {
+    "ref": "서대석 1980《한국무가의 연구》（書目見百科條目）",
+    "status": "added",
+    "url": "https://encykorea.aks.ac.kr/Article/E0020479"
+   },
+   {
+    "ref": "金泰坤 1981《韓國巫俗神話集》",
+    "status": "removed",
+    "url": ""
+   },
+   {
+    "ref": "徐大錫 1990《바리공주 연구》",
+    "status": "removed",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "ZZ-suspect"
+ },
+ {
+  "file": "cultures/korean/stories/帝釋本풀이.md",
+  "verdict": "fixed",
+  "reason": "整篇情節為虛構，依百科條目改寫為當金姑娘故事",
+  "replacement": "",
+  "errors_found": [
+   "「金進士夫婦」「帝釋童子踏水升天」整套情節虛構",
+   "帝釋本풀이主角實為當金姑娘",
+   "郡守捕妖童等情節無據"
+  ],
+  "refs": [
+   {
+    "ref": "홍태한「제석본풀이」",
+    "status": "verified",
+    "url": "https://encykorea.aks.ac.kr/Article/E0051304"
+   },
+   {
+    "ref": "홍태한 2001《서사무가 당금애기 연구》（見百科條目）",
+    "status": "added",
+    "url": "https://encykorea.aks.ac.kr/Article/E0051304"
+   },
+   {
+    "ref": "서대석 1980（見百科條目）",
+    "status": "added",
+    "url": "https://encykorea.aks.ac.kr/Article/E0051304"
+   },
+   {
+    "ref": "黃泌國 2000",
+    "status": "removed",
+    "url": ""
+   },
+   {
+    "ref": "徐永大 1991",
+    "status": "removed",
+    "url": ""
+   },
+   {
+    "ref": "徐大錫《한국 무속신화 연구》1980",
+    "status": "removed",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "ZZ-suspect"
  },
  {
   "file": "cultures/korean/stories/沈清傳.md",
@@ -16571,6 +16769,55 @@
   "batch": "Z-mongolian"
  },
  {
+  "file": "cultures/mongolian/gods/Od-Ana.md",
+  "verdict": "fixed",
+  "reason": "依博士論文與突厥爐火研究改寫",
+  "replacement": "",
+  "errors_found": [
+   "把日本「塗土昆賣／Sahibiko」說成火神之妻",
+   "「EA-001-1963 UNESCO」偽書目",
+   "Bai-Ulgan 授火等無據傳說",
+   "斷言火靈必為女性"
+  ],
+  "refs": [
+   {
+    "ref": "Balogh 2011 博士論文",
+    "status": "added",
+    "url": "https://doktori.btk.elte.hu/lingv/baloghmatyas/diss.pdf"
+   },
+   {
+    "ref": "Kumartaşlıoğlu 2014",
+    "status": "added",
+    "url": "https://acikerisim.balikesir.edu.tr/server/api/core/bitstreams/8f5baf8e-6c16-42c9-92f1-80a061536c4d/content"
+   },
+   {
+    "ref": "Heissig 1980 (via luna)",
+    "status": "verified",
+    "url": "https://books.google.com/books/about/The_Religions_of_Mongolia.html?id=Mxw10AEACAAJ"
+   },
+   {
+    "ref": "Atwood 2004（未查）",
+    "status": "removed",
+    "url": ""
+   },
+   {
+    "ref": "盧明輝 1998",
+    "status": "removed",
+    "url": ""
+   },
+   {
+    "ref": "EA-001-1963",
+    "status": "removed",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Od Ana 拼法未見可靠出處，頁內已註明",
+   "Heissig 只確認書目與火祭章節存在，未讀內文"
+  ],
+  "batch": "ZZ-suspect"
+ },
+ {
   "file": "cultures/mongolian/gods/Ot.md",
   "verdict": "withdraw",
   "reason": "與火母頁 Od Ana 主題完全重複，且婚姻起源、肩胛骨卜婚等無出處",
@@ -16828,6 +17075,27 @@
    "孤兒情節取自百科所述的一種版本"
   ],
   "batch": "Z-mongolian"
+ },
+ {
+  "file": "cultures/mongolian/stories/geser-twelve-demons.md",
+  "verdict": "withdraw",
+  "reason": "十二種妖魔與「自我之魔」情節查無依據（來源只有十二頭的蟒古思），格斯爾降魔已有可靠頁面",
+  "replacement": "cultures/mongolian/stories/格斯爾下凡降魔.md",
+  "errors_found": [
+   "虛構十二妖清單與自我之魔",
+   "虛構神器與結局"
+  ],
+  "refs": [
+   {
+    "ref": "Köln Mongol Oral Tales（十二頭 mangas，via luna）",
+    "status": "verified",
+    "url": "https://mongoltales.cceh.uni-koeln.de/narrative.html"
+   }
+  ],
+  "unsure": [
+   "撤下頁其餘書目未查"
+  ],
+  "batch": "ZZ-suspect"
  },
  {
   "file": "cultures/mongolian/stories/天狼神話.md",
@@ -18984,6 +19252,58 @@
   "batch": "D2"
  },
  {
+  "file": "cultures/philippine/gods/Mariang-Makiling.md",
+  "verdict": "fixed",
+  "reason": "以實存的 Barile 文章改寫七種版本",
+  "replacement": "",
+  "errors_found": [
+   "Barile 文章標題捏造",
+   "「Dayang Masalanta 即其原名」「Bathala 派遣」無據",
+   "Rizal 版本情節有誤（農夫為避兵役成婚，非戰爭爆發後逃避徵召的敘述混亂）"
+  ],
+  "refs": [
+   {
+    "ref": "Barile 1995 Cuadernos Hispanoamericanos 544",
+    "status": "verified",
+    "url": "https://www.cervantesvirtual.com/research/cuadernos-hispanoamericanos--134/210112.pdf"
+   },
+   {
+    "ref": "Craig ed. 1918",
+    "status": "added",
+    "url": "https://www.gutenberg.org/files/48438/48438-h/48438-h.htm"
+   },
+   {
+    "ref": "Plasencia 1589（沿用站內已查頁面）",
+    "status": "added",
+    "url": ""
+   },
+   {
+    "ref": "Lanuza 2005 Philippine Studies",
+    "status": "removed",
+    "url": ""
+   },
+   {
+    "ref": "Clark 2016",
+    "status": "removed",
+    "url": ""
+   },
+   {
+    "ref": "APCEIU 2010",
+    "status": "removed",
+    "url": ""
+   },
+   {
+    "ref": "Eugenio 2008（未能確認相關段落）",
+    "status": "removed",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Craig 版網址沿用同資料夾故事頁，本次未另開"
+  ],
+  "batch": "ZZ-suspect"
+ },
+ {
   "file": "cultures/philippine/gods/haliya.md",
   "verdict": "fixed",
   "reason": "改為儀式記錄與現代女神形象分述",
@@ -20202,6 +20522,63 @@
    "南阿拉伯與水有關的神祇可看 cultures/pre-islamic-arabian/gods/Dhat-Badan.md"
   ],
   "batch": "B3"
+ },
+ {
+  "file": "cultures/pre-islamic-arabian/gods/Al-Lat.md",
+  "verdict": "fixed",
+  "reason": "依《偶像之書》阿拉伯原文與希羅多德改寫",
+  "replacement": "",
+  "errors_found": [
+   "聖殿毀壞者等細節混亂、白色花崗岩女神像身披珠寶（原文為方形岩石）",
+   "月神與彎月、銀雕像求產等無據",
+   "希羅多德卷次錯誤"
+  ],
+  "refs": [
+   {
+    "ref": "《偶像之書》阿拉伯文",
+    "status": "verified",
+    "url": "https://ar.wikisource.org/wiki/الأصنام"
+   },
+   {
+    "ref": "Herodotus 1.131, 3.8 (via luna)",
+    "status": "verified",
+    "url": "https://deepbible.org/texts/herodotus/3/8"
+   },
+   {
+    "ref": "《古蘭經》53:19-20 (via luna)",
+    "status": "verified",
+    "url": "https://quran.com/an-najm/19-20"
+   },
+   {
+    "ref": "Healey 2001 (via luna)",
+    "status": "verified",
+    "url": "https://ci.nii.ac.jp/ncid/BA52747680?l=en"
+   },
+   {
+    "ref": "Ahmed, Before Orthodoxy (via luna)",
+    "status": "added",
+    "url": "https://www.jstor.org/stable/j.ctv253f7h1"
+   },
+   {
+    "ref": "Wellhausen 1897（未查）",
+    "status": "removed",
+    "url": ""
+   },
+   {
+    "ref": "Peters 1994（未查）",
+    "status": "removed",
+    "url": ""
+   },
+   {
+    "ref": "Hoyland 2001（本頁未用）",
+    "status": "removed",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "薩爾哈德銘文據 Brill 章節引述（via luna），未讀原銘文；帕米拉細節同樣 via luna"
+  ],
+  "batch": "ZZ-suspect"
  },
  {
   "file": "cultures/pre-islamic-arabian/gods/Al-Uzza.md",
@@ -22745,6 +23122,53 @@
   "batch": "B3"
  },
  {
+  "file": "cultures/tupi-guarani/gods/Caipora.md",
+  "verdict": "fixed",
+  "reason": "依十九世紀詞典與民俗記錄改寫",
+  "replacement": "",
+  "errors_found": [
+   "Nimuendajú「留一半獵物給 Caipora」鐵律捏造",
+   "Ferretti 寫大西洋森林/Mundurucu 專書、Charles Peters 2001 論文捏造",
+   "把 Bigfoot、豬八戒列為對應"
+  ],
+  "refs": [
+   {
+    "ref": "Gonçalves Dias 1858；Couto de Magalhães 1876；Barbosa Rodrigues 1890；Lopes 2022（引文經 Sacip 彙整頁）",
+    "status": "added",
+    "url": "https://sacipontal.org/artigos/caipora-dona-da-mata-lenda-cacadores"
+   },
+   {
+    "ref": "Nimuendajú 1916",
+    "status": "removed",
+    "url": ""
+   },
+   {
+    "ref": "Peters 2001",
+    "status": "removed",
+    "url": ""
+   },
+   {
+    "ref": "Ferretti 2001",
+    "status": "removed",
+    "url": ""
+   },
+   {
+    "ref": "Araújo 2007",
+    "status": "removed",
+    "url": ""
+   },
+   {
+    "ref": "Lévi-Strauss 1962",
+    "status": "removed",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "十九世紀原書未直接打開，經 Sacip 二手頁轉引；Sacip 是民俗網站而非學術出版品"
+  ],
+  "batch": "ZZ-suspect"
+ },
+ {
   "file": "cultures/tupi-guarani/gods/Curupira-Saci.md",
   "verdict": "fixed",
   "reason": "依安琪塔書信、Couto 1876 原文改寫",
@@ -22986,6 +23410,21 @@
   "batch": "Z-arabian"
  },
  {
+  "file": "cultures/tupi-guarani/stories/curupira-judgment.md",
+  "verdict": "withdraw",
+  "reason": "對話與情節為現代創作，非任何口傳記錄",
+  "replacement": "cultures/tupi-guarani/gods/Curupira-Saci.md",
+  "errors_found": [
+   "虛構獵人一年學習故事",
+   "把希臘 Pan 寫成紅髮少年"
+  ],
+  "refs": [],
+  "unsure": [
+   "撤下頁書目未逐筆查證"
+  ],
+  "batch": "ZZ-suspect"
+ },
+ {
   "file": "cultures/tupi-guarani/stories/nhanderuvucu-creates-world.md",
   "verdict": "withdraw",
   "reason": "以言創世、泥土造人等與阿帕波庫瓦文本不合，正確內容已在神祇頁",
@@ -22997,6 +23436,90 @@
   "refs": [],
   "unsure": [],
   "batch": "Z-arabian"
+ },
+ {
+  "file": "cultures/tupi-guarani/stories/saci-perere-mischief.md",
+  "verdict": "withdraw",
+  "reason": "身世、牧場、Matinta、撒鹽網等情節虛構或無據，站內已有薩西可靠介紹",
+  "replacement": "cultures/tupi-guarani/gods/Curupira-Saci.md",
+  "errors_found": [
+   "Tupã 洪水造 Saci 的身世虛構",
+   "Métraux／Wilbert 頁碼被用來支持薩西原住民版本，無據",
+   "一本踏鞴與一目小僧混同"
+  ],
+  "refs": [],
+  "unsure": [
+   "撤下頁書目未逐筆查證"
+  ],
+  "batch": "ZZ-suspect"
+ },
+ {
+  "file": "cultures/tupi-guarani/stories/sun-moon-brothers.md",
+  "verdict": "withdraw",
+  "reason": "太陽下令洪水、月亮受罰的故事虛構；真正的雙生子神話已見他頁",
+  "replacement": "cultures/tupi-guarani/gods/Nhanderuvucu.md",
+  "errors_found": [
+   "虛構 Guaraci 與 Jaci 的洪水爭論",
+   "「Maira-Monã 薩滿」挪用",
+   "Nimuendajú 書名捏造"
+  ],
+  "refs": [],
+  "unsure": [
+   "撤下頁書目未逐筆查證"
+  ],
+  "batch": "ZZ-suspect"
+ },
+ {
+  "file": "cultures/vietnamese/comparisons/mountain-worship-cross-cultural.md",
+  "verdict": "fixed",
+  "reason": "刪除虛構分工，以四個有原典的山神案例改寫",
+  "replacement": "",
+  "errors_found": [
+   "傘圓與高山的「天候／山區治理分工」虛構",
+   "稱高山大王掌寶藏、統治所有高山",
+   "把 Cây Nêu 說成玉皇劈斷的天梯"
+  ],
+  "refs": [
+   {
+    "ref": "《嶺南摭怪》《大越史記全書》（沿用站內傘圓山聖頁）",
+    "status": "added",
+    "url": ""
+   },
+   {
+    "ref": "《尚書·舜典》、《史記·封禪書》",
+    "status": "added",
+    "url": "https://zh.wikisource.org/wiki/尚書/舜典"
+   },
+   {
+    "ref": "《常陸國風土記》筑波郡",
+    "status": "added",
+    "url": "https://zh.wikisource.org/wiki/常陸國風土記"
+   },
+   {
+    "ref": "Herodotus 6.105 Macaulay",
+    "status": "added",
+    "url": "https://www.gutenberg.org/ebooks/2456"
+   },
+   {
+    "ref": "Ngô Đức Thọ 2008",
+    "status": "removed",
+    "url": ""
+   },
+   {
+    "ref": "Eliade《神聖與凡俗》",
+    "status": "removed",
+    "url": ""
+   },
+   {
+    "ref": "Campbell《千面英雄》",
+    "status": "removed",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "嶺南摭怪與全書本次未另開原文"
+  ],
+  "batch": "ZZ-suspect"
  },
  {
   "file": "cultures/vietnamese/gods/cao-son-dai-vuong.md",
@@ -23273,6 +23796,116 @@
   "refs": [],
   "unsure": [],
   "batch": "Z-old"
+ },
+ {
+  "file": "cultures/yoruba/stories/oba-sacrifice.md",
+  "verdict": "fixed",
+  "reason": "並列古巴版與庫蘭德版，移除虛構書目",
+  "replacement": "",
+  "errors_found": [
+   "五筆中文書名書目全部無法對應",
+   "奧巴河流入奧順河、化蛇等無據",
+   "把 Oba 版當唯一版本"
+  ],
+  "refs": [
+   {
+    "ref": "Courlander 1973 ch.16",
+    "status": "added",
+    "url": "https://nigeriareposit.nln.gov.ng/server/api/core/bitstreams/5b300773-6b99-446c-ae92-dde501b94a1a/content"
+   },
+   {
+    "ref": "Matibag 1996 (via luna)",
+    "status": "added",
+    "url": "https://floridapress.org/9780813024844/afro-cuban-religious-experience/"
+   },
+   {
+    "ref": "Bascom 1976 (via luna)",
+    "status": "added",
+    "url": "https://journals.openedition.org/etudesafricaines/43?file=1#page=24"
+   },
+   {
+    "ref": "Ellis 1894",
+    "status": "added",
+    "url": "https://en.wikisource.org/wiki/Page:THE_YORUBA_SPEAKING_PEOPLE_OF_THE_SLAVE_COAST_OF_WEST_AFRICA_by_A._B_Ellis.pdf/58"
+   },
+   {
+    "ref": "Beier 1980",
+    "status": "removed",
+    "url": ""
+   },
+   {
+    "ref": "Tishken 2007",
+    "status": "removed",
+    "url": ""
+   },
+   {
+    "ref": "Drewal 1992",
+    "status": "removed",
+    "url": ""
+   },
+   {
+    "ref": "Murphy 1988",
+    "status": "removed",
+    "url": ""
+   },
+   {
+    "ref": "Finnegan 1970",
+    "status": "removed",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Matibag 與 Bascom 未親讀，只經 luna；Bascom 僅引書目，未述其內容細節",
+   "匯流處湍急的說法無可靠來源，頁內已註明"
+  ],
+  "batch": "ZZ-suspect"
+ },
+ {
+  "file": "cultures/yoruba/stories/obatala-creates-humans.md",
+  "verdict": "fixed",
+  "reason": "依庫蘭德原文改寫",
+  "replacement": "",
+  "errors_found": [
+   "白雞爪痕成為人類五官、吹息不潔等虛構",
+   "「最古老的 Odù 經文」無據",
+   "Thompson 1971 中譯書名可疑"
+  ],
+  "refs": [
+   {
+    "ref": "Courlander 1973 ch.1",
+    "status": "added",
+    "url": "https://nigeriareposit.nln.gov.ng/server/api/core/bitstreams/5b300773-6b99-446c-ae92-dde501b94a1a/content"
+   },
+   {
+    "ref": "Idowu 1962 (via luna)",
+    "status": "verified",
+    "url": "https://library.daystar.ac.ke/bib/7989"
+   },
+   {
+    "ref": "Ellis 1894",
+    "status": "added",
+    "url": "https://en.wikisource.org/wiki/Page:THE_YORUBA_SPEAKING_PEOPLE_OF_THE_SLAVE_COAST_OF_WEST_AFRICA_by_A._B_Ellis.pdf/62"
+   },
+   {
+    "ref": "Awolalu 1979（中譯書名不符）",
+    "status": "removed",
+    "url": ""
+   },
+   {
+    "ref": "Willett 1967（未查）",
+    "status": "removed",
+    "url": ""
+   },
+   {
+    "ref": "Thompson 1971",
+    "status": "removed",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Idowu 原書未讀，僅確認書目；奧杜杜瓦版本的詮釋依二手來源"
+  ],
+  "batch": "ZZ-suspect"
  },
  {
   "file": "cultures/yoruba/stories/olokun-anger-flood.md",

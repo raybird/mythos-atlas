@@ -47,6 +47,6 @@
 
 ## 參考文獻
 
-- Chatelain, Heli. *Folk-Tales of Angola*. Memoirs of the American Folk-Lore Society 1. G. E. Stechert, 1894. no. XL，"King Kitamba kia Xiba"，pp. 223–227。
+- Chatelain, Heli. *Folk-Tales of Angola*. Memoirs of the American Folk-Lore Society 1. Houghton, Mifflin, 1894. no. XL，"King Kitamba kia Xiba"，pp. 223–227。
 - Werner, Alice. *Myths and Legends of the Bantu*. George G. Harrap, 1933. "Ghosts and the Ghost Country"，pp. 93–95（瑪爾薇）。
 - Asante, Molefi Kete, and Ama Mazama, eds. *Encyclopedia of African Religion*. SAGE, 2009.

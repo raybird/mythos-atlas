@@ -71,9 +71,9 @@
 
 ## 參考文獻
 
-- Wyndham, John. *Myths of Ífè*. Erskine Macdonald, 1921. https://archive.org/details/mythsofife00wyndrich
-- Johnson, Samuel. *The History of the Yorubas*. Routledge, 1921, pp. 3–9, 143. https://archive.org/details/historyofyorubas00john
-- Ellis, A. B. *The Yoruba-Speaking Peoples of the Slave Coast of West Africa*. 1894, pp. 41–43. https://archive.org/details/yorubaspeakingp00elligoog
+- Wyndham, John. *Myths of Ífè*. Erskine Macdonald, 1921. https://library.si.edu/digital-library/book/mythsofife00wynd
+- Johnson, Samuel. *The History of the Yorubas*. Routledge, 1921, pp. 3–9, 143.
+- Ellis, A. B. *The Yoruba-Speaking Peoples of the Slave Coast of West Africa*. 1894, pp. 41–43.
 - Idowu, E. Bolaji. *Olódùmarè: God in Yoruba Belief*. Longmans, 1962.
 - Law, R. C. C. "The Heritage of Oduduwa: Traditional History and Political Propaganda among the Yoruba." *The Journal of African History* 14, no. 2 (1973): 207–222. https://doi.org/10.1017/S0021853700012524
 - Ojuade, J. S. "The Issue of 'Oduduwa' in Yoruba Genesis: The Myths and Realities." *Transafrican Journal of History* 21 (1992): 139–158.

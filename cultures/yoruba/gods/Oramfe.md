@@ -66,7 +66,7 @@
 
 ## 參考文獻
 
-- Wyndham, John. *Myths of Ífè*. Erskine Macdonald, 1921. https://archive.org/details/mythsofife00wyndrich
+- Wyndham, John. *Myths of Ífè*. Erskine Macdonald, 1921. https://library.si.edu/digital-library/book/mythsofife00wynd
 - Fabunmi, M. A. *Ifẹ̀ Shrines*. University of Ife Press, 1969. https://nigeriareposit.nln.gov.ng/handle/20.500.14186/1667
 - Blier, Suzanne Preston. "Cosmic References in Ancient Ife." In *African Cosmos: Stellar Arts*, edited by Christine Mullen Kreamer. National Museum of African Art / Monacelli Press, 2012.
 - Olupona, Jacob K. *City of 201 Gods: Ilé-Ifẹ̀ in Time, Space, and the Imagination*. University of California Press, 2011.

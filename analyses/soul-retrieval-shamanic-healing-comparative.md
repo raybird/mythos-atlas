@@ -126,6 +126,6 @@
 - Kuhn, Philip A. *Soulstealers: The Chinese Sorcery Scare of 1768*. Harvard University Press, 1990.
 - Heinze, Ruth-Inge. *Tham Khwan: How to Contain the Essence of Life*. Singapore University Press, 1982.
 - Terwiel, Barend Jan. *The 'Soul' of the Tai Re-examined: The Khwan Concept and Tham Khwan Ceremony of the Tai-Speaking Peoples*. Galda Verlag, 2023. https://doi.org/10.56907/gz5utj9w
-- Symonds, Patricia V. *Calling in the Soul*. University of Washington Press, 2003.
+- Symonds, Patricia V. *Calling in the Soul*. University of Washington Press, 2004.
 - 《日本書紀》卷第二十九，天武天皇十四年十一月。https://zh.wikisource.org/wiki/日本書紀/卷第廿九
 - Rubel, Arthur J., Carl W. O'Nell, and Rolando Collado-Ardón. *Susto, a Folk Illness*. University of California Press, 1984. https://doi.org/10.1525/9780520342132

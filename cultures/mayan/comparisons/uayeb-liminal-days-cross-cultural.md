@@ -49,4 +49,4 @@ Uayeb 並非孤例。幾乎所有人類文明在曆法中都為「年與年之�
 4. Frazer, J. G. (1890). *The Golden Bough*. Macmillan.
 5. Eliade, M. (1954). *The Myth of the Eternal Return*. Princeton University Press. (關於邊境時間的「混沌回歸」理論)
 6. van Gennep, A. (1909). *Les Rites de Passage*. (過渡儀式理論框架)
-7. Thompson, J. E. S. (1950). *Maya Hieroglyphic Writing: An Introduction*. Carnegie Institution of Washington.
+7. Thompson, J. E. S. (1950). *Maya Hieroglyphic Writing: Introduction*. Carnegie Institution of Washington.
