@@ -21,7 +21,6 @@
 | [talking-horse-cross-cultural](talking-horse-cross-cultural.md) | talking-horse-cross-cultural |
 | [trickster-cross-cultural](trickster-cross-cultural.md) | trickster-cross-cultural |
 | [twin-fratricide-comparative](twin-fratricide-comparative.md) | twin-fratricide-comparative |
-| [wolf-gods-cross-culture](wolf-gods-cross-culture.md) | wolf-gods-cross-culture |
 | [animal-bride-at402](animal-bride-at402.md) | animal-bride-at402 |
 | [barastyr-underworld-comparison](barastyr-underworld-comparison.md) | barastyr-underworld-comparison |
 | [caucasian-cosmic-mountain](caucasian-cosmic-mountain.md) | caucasian-cosmic-mountain |
@@ -40,7 +39,6 @@
 | [talking-horse-cross-cultural](talking-horse-cross-cultural.md) | talking-horse-cross-cultural |
 | [trickster-cross-cultural](trickster-cross-cultural.md) | trickster-cross-cultural |
 | [twin-fratricide-comparative](twin-fratricide-comparative.md) | twin-fratricide-comparative |
-| [wolf-gods-cross-culture](wolf-gods-cross-culture.md) | wolf-gods-cross-culture |
 
 | [聖火爐神跨文化比較](hearth-fire-deity-cross-cultural.md) | 聖火爐神跨文化比較 |
 | [高加索風暴之神與雨神跨文化比較](caucasian-storm-rain-gods-cross-cultural.md) | 高加索風暴之神與雨神跨文化比較 |

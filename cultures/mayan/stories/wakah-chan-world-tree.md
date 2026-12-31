@@ -1,67 +1,56 @@
 # Wakah Chan — 世界樹的升起 (The Raising of the World Tree)
 
+- **文化：** 馬雅神話 (Maya Mythology)
+- **主要材料：** 帕倫克（Palenque）十字神殿群的銘文與浮雕、帕卡爾石棺蓋
+
 ## 故事背景
 
-Wakah Chan（瓦卡爾·昌）在馬雅語中意為「升起的天空」或「立起的天柱」，是古典期馬雅宇宙觀中最核心的創世事件之一。在帕倫克 (Palenque) 的銘文中，Wakah Chan 被反覆描繪為宇宙秩序建立的關鍵時刻——世界樹 (Wakah Chan) 從大地中央升起，支撐起遙遠的天空，從此天與地分離，人間得以存在。此事件與《波波爾·烏》(Popol Vuh) 中的創世敘事互相呼應，但在帕倫克的銘文中以更為具象的視覺語言呈現。
+「Wakah Chan」（舊拼 Wacah Chan，常譯「豎起的天」）是 1990 年代流行起來的說法，指創世時一棵世界樹被豎立起來，把天撐高。推廣它的是謝勒（Linda Schele）與弗雷德爾（David Freidel）等人。本頁先說明他們重建的故事，再說明哪些部分後來受到質疑。
+
+帕倫克銘文本身並沒有一段完整敘述「世界樹升起」的文字。
 
 ## 神話敘事
 
-### 初始混沌
+### 能從銘文確定的部分
 
-在世界尚未形成的初始狀態，天空與大地緊密交合——如同一對擁抱的父母，天父與地母無法分離。此意象在多個中美洲文明中反覆出現：阿茲特克神話中的 Ometecuhtli 與 Omecihuatl、瑪雅波波爾·烏中的「原始之水」(Hunalypo)。在這一黑暗的混沌狀態中，沒有光線、沒有方向、沒有時間——宇宙處於一種潛在的、未展開的狀態。
+帕倫克的十字神殿碑板記述創世前後的神話事件，主角之一是帕倫克三神中代稱 GI 的神。碑文提到 GI 在北方啟用一座天界的「屋」，屋名裡包含「六」與「天」等符號；十字神殿內室的名稱與它相同。
 
-### 世界樹的升起
+### 能從圖像看到的部分
 
-根據帕倫克銘文 XIX 的記載，世界樹的升起是一項宇宙工程——由四位神靈（對應四方）以自身的身體作為支柱，將世界樹從大地中央推升至天際。世界樹的樹幹由玉米莖構成（玉米在馬雅宇宙觀中是生命的基本物質），樹根深入地下世界 Xibalba，樹冠伸入最遙遠的天界。三根主要枝條分別指向三個宇宙層級：
+十字神殿碑板中央是一個十字形的樹狀物，上有大鳥，橫臂繞著雙頭蛇，底部是帶太陽符號的缽與怪物面孔。帕倫克統治者帕卡爾（Pakal）的石棺蓋上也有同樣的十字樹，帕卡爾位在樹下。
 
-| 宇宙層級 | 世界樹枝條 | 守護神 | 象徵 |
-|---|---|---|---|
-| 天界 (Kan) | 上枝 | Itzamna / 鳥神 | 星辰、金星、日月 |
-| 人間 (Kab) | 中枝 | 四方 Chaac | 玉米、河流、人類 |
-| 冥界 (Xibalba) | 下根 | Ah Puch / 奇克坎 | 死亡、重生、地下之水 |
+### 謝勒一派的重建
 
-世界樹升起後，天空從地表被推至遙遠的高處——帕倫克銘文描述此過程為「天空發出痛苦的呻吟」(U yuuk'laj u kan)，暗示天地分離並非和平事件，而是充滿張力的宇宙衝突。這一意象與北歐神話中 Yggdrasil（世界樹）支撐九界的結構、以及中國神話中建木連結天地的敘事形成深刻的跨文化對應。
+他們把屋名讀作 Wacah Chan，再推論屋名就是中央十字樹的名字，於是得到一棵叫「豎起之天」的世界樹：它立在宇宙中心，同時象徵玉米、通往下界的路與君王本身；《馬雅宇宙》（*Maya Cosmos*, 1993）更把它對應到夜空的銀河。
 
-### 世界樹上的神聖生物
+## 爭議
 
-在帕倫克的浮雕中，世界樹的頂端棲息著一隻巨大的鳥——通常被辨識為格查爾鳥 (Quetzal) 或巨鷹——它象徵天界的力量。樹幹上纏繞著一條雙頭蛇，蛇口中吐出玉米穗——蛇象徵大地與冥界的力量，玉米象徵生命的本質。這一「鳥-蛇-樹」的三位一體結構在帕倫克、雅克斯奇蘭 (Yaxchilán)、波南帕克 (Bonampak) 等多個城邦的紀念碑上反覆出現，證明其為古典期馬雅宇宙觀的核心視覺語言。
+卡拉威（Carl D. Callaway）在 2006 年的德州大學碩士論文中指出：
 
-世界樹的升起也與時間的開始密切相關。在帕倫克的銘文 XIX 中，世界樹升起的日期被精確記錄為長紀曆 (Long Count) 的某個特定日期——這一將宇宙創生事件與精密曆法結合的做法，展現了馬雅文明對「神聖時間」的極致追求。
+- 現存馬雅銘文沒有任何一處直接把十字形樹稱為 Wakah Chan；這個詞是神殿內室、創世神話裡一座屋以及 GI 稱號的一部分。
+- 「wakah」的讀法依賴對一個尚未破譯的重疊符號的誤讀，語言上難以成立。斯圖爾特（David Stuart）也認為這個釋讀很可疑。
+- 原先用作佐證的一件陶器（Kerr 1226）上的動詞，現在多讀為「從天降下」，講的是大鳥停到樹上，而不是樹被豎起。
 
-### 與波波爾·烏的平行
-
-《波波爾·烏》的創世敘事提供了世界樹升起的另一個版本。在波波爾·烏中，天地分離由 Tāne（森林神）以雙腳頂開天地——這是波利尼西亞/毛利神話的平行版本，但在馬雅版本中，天地分離由四位創世神共同完成，世界樹的升起是分離的結果而非原因。波波爾·烏中描述：「天空被升高到遠處……大地被稳固地安置在下方，四個角被固定，底座被穩固。」(Popol Vuh, Part One) 這一敘事與帕倫克銘文的 Wakah Chan 事件共同構成了馬雅創世神話的完整畫面。
-
-## 文化意義
-
-Wakah Chan 的神話不僅是創世敘事，更是馬雅文明核心價值觀的完整表達：
-
-1. **玉米的宇宙地位**：世界樹由玉米莖構成，將玉米從農業作物提升為宇宙的基本物質——「你吃什麼，你就是什麼」的馬雅核心信念在此得到宇宙學的支撐。
-2. **秩序的建立**：世界樹的升起是從混沌到秩序的過渡，四方神靈的參與暗示宇宙秩序需要多方面力量的協調。
-3. **死亡與重生的循環**：世界樹的根深入 Xibalba（冥界），枝伸入天界，將死亡與生命連結為同一棵樹上的不同枝條——死亡不是終點，而是宇宙循環的一部分。
+卡拉威主張帕倫克的十字樹是一棵「玉樹」。他的結論並非定論，但足以說明「Wakah Chan＝世界樹的正式名稱」不能當作既定事實。
 
 ## 跨文化平行
 
-| 元素 | 馬雅 Wakah Chan | 對應文化 |
+下表比較的是「宇宙中央的樹」這一母題，不代表彼此有傳承關係。
+
+| 傳統 | 樹 | 異同 |
 |---|---|---|
-| 世界樹支撐宇宙 | Yggdrasil（北歐） | 世界樹連結九界，樹根通冥界 |
-| 世界樹連結天地 | 建木（中國） | 崑崙山頂的建木連結天地人三界 |
-| 蛇纏世界樹 | Jörmungandr 纏繞世界樹（北歐） | 巨蛇環繞宇宙結構 |
-| 天地分離的痛苦 | Ouranos 被閹割分離（希臘） | 天地分離伴隨暴力與痛苦 |
-| 玉米/穀物構成世界樹 | Yggdrasil 的果實（北歐） | 世界樹的果实滋養諸神 |
-| 四方神靈支撐宇宙 | 四天王/四大方位神（印度/中國） | 四方守護宇宙秩序 |
+| 北歐 | 世界樹 Yggdrasil | 文獻明確描述它連結諸界；馬雅的情形主要靠圖像推斷 |
+| 中國 | 建木 | 《淮南子》說眾帝由此上下 |
+| 西伯利亞薩滿傳統 | 宇宙樹 | 薩滿沿樹往來天地 |
 
 ## 相關主題
 
-- 世界樹 / 宇宙軸（Themes: world-tree）
-- 創世神話中的天地分離（Themes: creation-separation）
-- 玉米作為宇宙物質（Themes: maize-cosmology）
-- 死亡與重生的循環（Themes: death-rebirth-cycle）
+- [世界樹的比較](../../../analyses/world-tree-comparative.md)
+- 天地分離、玉米神話
 
-## 參考來源
+## 參考文獻
 
-- Linda Schele & David Freidel. *A Forest of Kings: The Untold Story of the Ancient Maya*. William Morrow, 1990.
-- Linda Schele & Mary Ellen Miller. *The Blood of Kings: Dynasty and Ritual in Maya Art*. George Braziller, 1986.
-- Dennis Tedlock, trans. *Popol Vuh: The Definitive Edition of the Mayan Book of the Dawn of Life and the Glories of Gods and Kings*. Simon & Schuster, 1985.
-- Michael D. Coe. *The Maya*. 9th ed. Thames & Hudson, 2011.
-- Karl Taube. *Aztec and Maya Myths*. University of Texas Press, 1993.
+- Schele, Linda, and David Freidel. *A Forest of Kings: The Untold Story of the Ancient Maya*. William Morrow, 1990.
+- Freidel, David, Linda Schele, and Joy Parker. *Maya Cosmos: Three Thousand Years on the Shaman's Path*. William Morrow, 1993.
+- Callaway, Carl Douglas. *The Maya Cross at Palenque: A Reappraisal*. M.A. thesis, University of Texas at Austin, 2006.
+- Stuart, David. *The Inscriptions from Temple XIX at Palenque: A Commentary*. Pre-Columbian Art Research Institute, 2005.

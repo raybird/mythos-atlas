@@ -13,7 +13,6 @@
 | [金屬之主 Kandire 的誤會](金屬之主 Kandire 的誤會.md) | 金屬之主 Kandire 的誤會（The Kandire Misunderstanding） |
 | [mair-steals-fire](mair-steals-fire.md) | mair-steals-fire |
 | [manioc-origin](manioc-origin.md) | manioc-origin |
-| [nhanderuvucu-creates-world](nhanderuvucu-creates-world.md) | nhanderuvucu-creates-world |
 | [origem-da-morte](origem-da-morte.md) | origem-da-morte |
 | [origem-da-noite](origem-da-noite.md) | origem-da-noite |
 | [paje-shaman-ascent-medicine](paje-shaman-ascent-medicine.md) | paje-shaman-ascent-medicine |

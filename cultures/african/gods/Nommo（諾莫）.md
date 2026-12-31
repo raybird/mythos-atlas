@@ -54,7 +54,7 @@ Yurugu 注意到大地有語言，遂**偷走大地的衣服**（即那承載語
 
 - [Amma](Amma.md)（父，創造者）
 - [Anansi](Anansi.md)（蜘蛛智者，與諾莫共享「授予語言」的功能）
-- [多貢創世神話](../stories/dogon-creation-myth.md)
+- [多貢創世神話](Amma.md)
 - [非洲至高神比較](../comparisons/非洲至高神比較.md)
 - [非洲創世神話三大傳統比較](../comparisons/非洲創世神話三大傳統比較.md)
 - [非洲騙子神比較](../comparisons/非洲騙子神比較.md)

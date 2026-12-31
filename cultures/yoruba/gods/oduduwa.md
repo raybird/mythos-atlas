@@ -66,7 +66,7 @@
 - [奧巴塔拉](obatala.md)
 - [奧蘭菲](Oramfe.md)
 - [奧蘭米揚](oranmiyan.md)
-- [創世故事：奧巴塔拉與奧杜杜瓦](../stories/creation-obatala-oduduwa.md)
+- [創世故事：奧巴塔拉與奧杜杜瓦](../stories/obatala-creates-humans.md)
 - [建國英雄比較](../comparisons/founding-heroes-comparison.md)
 
 ## 參考文獻

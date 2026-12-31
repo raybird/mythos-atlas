@@ -5,7 +5,7 @@
 
 ## 概述
 
-Jaun Zuria（巴斯克語意即「白色領主」the White Lord，亦拼作 Jaun Çuria，西班牙語作 Señor Blanco）是比斯開領地（Lordship of Biscay）神話中的第一任領主與奠基者。關於他的記載有三個主要版本：葡萄牙巴塞洛斯伯爵佩德羅·阿方索（Pedro Afonso, Count of Barcelos）約 1323–1344 年間完成的《世系之書》（Livro de Linhagens），以及巴斯克編年史家洛佩·加西亞·德·薩拉薩爾（Lope García de Salazar, 1399–1476）約 1454 年起陸續寫就、1471 年著手的《幸運與厄運》（Bienandanzas e Fortunas）。在薩拉薩爾版本中，蘇里亞是海蛇神蘇加爾（[Sugaar](mari-sugaar.md)，瑪麗的配偶）與一位蘇格蘭公主的兒子——換言之，比斯開領主以「海蛇神之裔」自居，藉此將世俗王權神聖化。他因膚色蒼白、髮色淡金而被巴斯克人以「白」稱之；在帕杜拉／阿里戈里亞加之戰中擊敗入侵的雷昂（一說阿斯圖里亞斯）王子軍隊後，被人民推舉為比斯開第一任領主，於格爾尼卡橡樹（Tree of Gernika）下立誓就任。
+Jaun Zuria（巴斯克語意即「白色領主」the White Lord，亦拼作 Jaun Çuria，西班牙語作 Señor Blanco）是比斯開領地（Lordship of Biscay）神話中的第一任領主與奠基者。關於他的記載有三個主要版本：葡萄牙巴塞洛斯伯爵佩德羅·阿方索（Pedro Afonso, Count of Barcelos）約 1323–1344 年間完成的《世系之書》（Livro de Linhagens），以及巴斯克編年史家洛佩·加西亞·德·薩拉薩爾（Lope García de Salazar, 1399–1476）約 1454 年起陸續寫就、1471 年著手的《幸運與厄運》（Bienandanzas e Fortunas）。在薩拉薩爾版本中，蘇里亞是海蛇神蘇加爾（[Sugaar](mari.md)，瑪麗的配偶）與一位蘇格蘭公主的兒子——換言之，比斯開領主以「海蛇神之裔」自居，藉此將世俗王權神聖化。他因膚色蒼白、髮色淡金而被巴斯克人以「白」稱之；在帕杜拉／阿里戈里亞加之戰中擊敗入侵的雷昂（一說阿斯圖里亞斯）王子軍隊後，被人民推舉為比斯開第一任領主，於格爾尼卡橡樹（Tree of Gernika）下立誓就任。
 
 ## 神話事蹟
 

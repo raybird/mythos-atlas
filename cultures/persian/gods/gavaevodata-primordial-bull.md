@@ -68,7 +68,7 @@
 - [牛之靈魂格烏什·烏爾萬](Geush-Urvan.md)
 - [伽約馬特](Gayomart.md)
 - [月神瑪赫](Mah.md)
-- [伽約馬特與原牛](../stories/gayomart-primal-bull.md)
+- 伽約馬特與原牛
 - [原初存在的犧牲比較](../comparisons/primal-being-sacrifice.md)
 
 ## 參考文獻

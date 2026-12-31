@@ -73,7 +73,7 @@
 - [犧牲創世：巨人化生萬物](../analyses/sacrificial-creation.md)
 - [巨人神話比較](../analyses/giant-myths-comparative.md)
 - [盤古開天闢地](../cultures/chinese/stories/盤古開天闢地.md)
-- [伽約馬特與原牛](../cultures/persian/stories/gayomart-primal-bull.md)
+- [伽約馬特與原牛](../cultures/persian/gods/gavaevodata-primordial-bull.md)
 - [馬爾杜克戰提亞瑪特](../cultures/mesopotamian/stories/馬爾杜克戰提亞瑪特.md)
 - [宇宙獻祭：原始巨人死亡創造世界](cosmic-sacrifice.md)
 

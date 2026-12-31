@@ -9,7 +9,6 @@
 | [Olokun的海洋王國](Olokun的海洋王國.md) | Olokun的海洋王國 |
 | [Orpheus式冥界之旅(非洲版本)](Orpheus式冥界之旅(非洲版本).md) | Orpheus式冥界之旅(非洲版本) |
 | [anansi-wisdom-box](anansi-wisdom-box.md) | anansi-wisdom-box |
-| [dogon-creation-myth](dogon-creation-myth.md) | dogon-creation-myth |
 | [kintu-nambi](kintu-nambi.md) | kintu-nambi |
 | [mawu-lisa-creation](mawu-lisa-creation.md) | mawu-lisa-creation |
 | [sundiata-epic](sundiata-epic.md) | sundiata-epic |

@@ -4,7 +4,7 @@
 
 ## 故事背景
 
-這則故事記載比斯開領地（Lordship of Biscay）的起源。它最早由葡萄牙巴塞洛斯伯爵佩德羅·阿方索（c. 1323–1344《Livro de Linhagens》）與巴斯克編年史家洛佩·加西亞·德·薩拉薩爾（Lope García de Salazar，約 1454 年著手《Bienandanzas e Fortunas》）以不同面貌寫下，長期以口傳形式流傳於蒙達卡（Mundaka）、布斯圖里亞（Busturia）與杜蘭戈（Durango）。故事的核心人物是海蛇神蘇加爾（[Sugaar](../gods/mari-sugaar.md)）——瑪麗（Mari）的配偶、巴斯克律法的賦予者——以及一位自海上而來的蘇格蘭公主。
+這則故事記載比斯開領地（Lordship of Biscay）的起源。它最早由葡萄牙巴塞洛斯伯爵佩德羅·阿方索（c. 1323–1344《Livro de Linhagens》）與巴斯克編年史家洛佩·加西亞·德·薩拉薩爾（Lope García de Salazar，約 1454 年著手《Bienandanzas e Fortunas》）以不同面貌寫下，長期以口傳形式流傳於蒙達卡（Mundaka）、布斯圖里亞（Busturia）與杜蘭戈（Durango）。故事的核心人物是海蛇神蘇加爾（[Sugaar](../gods/mari.md)）——瑪麗（Mari）的配偶、巴斯克律法的賦予者——以及一位自海上而來的蘇格蘭公主。
 
 ## 情節
 

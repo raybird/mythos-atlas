@@ -60,7 +60,7 @@
 
 - [法爾瓦拉](Fælværa.md)
 - [瓦斯提爾吉](Uastyrdzhi.md)
-- [狼神的跨文化比較](../comparisons/wolf-gods-cross-culture.md)
+- [狼神的跨文化比較](../../../analyses/dogs-wolves-mythology.md)
 
 ## 參考文獻
 

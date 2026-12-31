@@ -56,7 +56,7 @@
 
 - [大洪水](../../../themes/great-flood.md)
 - [神聖之水](../../../themes/sacred-waters.md)
-- [奧巴塔拉與奧杜杜瓦創世](creation-obatala-oduduwa.md)
+- [奧巴塔拉與奧杜杜瓦創世](obatala-creates-humans.md)
 - [奧洛坤](../gods/olokun.md)
 
 ## 參考文獻

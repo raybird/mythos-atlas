@@ -1,62 +1,50 @@
 # Dzerassa（德澤拉莎）
 
-- **文化：** 高加索神話（Nart 史詩傳統，Ossetian／Circassian／Abkhaz）
-- **職掌：** 納特人的起源之母、眼淚化河的水之女神、預言者、宴會釀酒者
+- **文化：** 高加索神話（奧塞提亞納爾特史詩）
+- **身分：** 水域之主的女兒、阿赫薩塔格家族的女始祖
 
 ## 概述
 
-Dzerassa（奧塞梯語：Дзерасса／Dzerassæ；切爾克斯語：Дзэрэщ；阿布哈茲語：Дзырасса）是 Nart 史詩中最具宇宙性意義的女性角色——她是所有納特勇士的「起源之母」。不同於 Setenaya 的「文明之母」角色（以智慧與社會秩序定義），Dzerassa 的母親身份是字面意義上的：納特英雄們是從她的眼淚中誕生的。她是動物之神 Æfsati 的女兒，被囚禁在山頂的水晶塔中。她的美貌被描述為「足以使月亮在夜空中黯然失色」，但她的悲傷同樣深不可測——因為她渴望自由卻永遠無法逃離水晶塔的束縛。她的眼淚從塔頂流下，沿山坡匯聚成七條河流，在每條河的源頭，第一批納特勇士從水花與泡沫中崛起。這一創世敘事賦予了納特人獨特的民族性格：他們是「從悲傷中誕生的戰士」，血液中流淌著眼淚的記憶。Dzerassa 不僅是生物學意義上的母親——她還掌握著納特人最重要的社交儀式：釀造薩諾（sanon，一種發酵蜂蜜酒），並在宴會中擔任主祭。在納特人的等級制度中，Dzerassa 的地位僅次於 Satana（賽坦納亞），但她代表了一種更原始、更接近大地的力量——水、淚、酒的三重象徵。
+德澤拉莎（奧塞提亞語 Дзерассæ）是水域之主[頓貝特爾](donbettyr.md)的女兒，嫁入納爾特人的戰士家族。她是雙生英雄[烏雷茲馬格](Uryzmag.md)與[哈梅茨](Khamyts.md)的母親，也是[薩塔娜](Satana-Nart-Wisdom.md)的母親。說故事的人形容她金髮黑眉、光彩如日。她能化為鴿子、狐狸或魚。
+
+她屬於奧塞提亞傳統。常被並提的切爾克斯與阿布哈茲納爾特傳說另有自己的女主角，不能直接把她套過去。
 
 ## 神話事蹟
 
-### 水晶塔中的囚徒
+### 蘋果園裡的鴿子
 
-Dzerassa 的父親 Æfsati 將她囚禁在山頂的水晶塔中，因為她的美貌引來了太多追求者——從凡人戰士到半神英雄，無一不為之瘋狂。水晶塔的牆壁透明如空氣，Dzerassa 可以看到外面的世界卻無法觸及。她日夜不休地哭泣，眼淚沿塔壁流下，滲入岩石縫隙，匯聚成七條河流。每當月圓之夜，河水會散發銀色的光芒——這是 Dzerassa 的眼淚在月光下的折射。
+納爾特人的奇樹結出能治病的果實，夜夜遭竊。雙生子阿赫薩爾與阿赫薩塔格守夜，箭傷了飛來的鴿子（有的版本是狐狸）。阿赫薩塔格循血跡下到海中，用帶去的蘋果治好受傷的德澤拉莎，娶她為妻。
 
-### 納特人的誕生
+### 喪夫與逃離
 
-七條河流的源頭成為了納特人的搖籃。第一批納特英雄從水花中站起：Sosruko（從河底的石頭中崛起）、Batradz（從沸騰的瀑布中浮現）、Uryzmag（從最深的漩渦中浮出）。他們的手中有劍——從河床的礦石中自然形成；他們的胯下有戰馬——從水霧中凝結而成。納特人從此知道自己是「水之子」，他們的血管中流動的不是普通的血，而是 Dzerassa 的眼淚。這也解釋了為什麼納特人在戰鬥後會不由自主地流淚——那不是懦弱，而是他們的起源記憶在呼喚。
+兩人回到岸上。雙生兄弟相貌相同，引出一場認錯人與猜疑，兄弟二人因而喪命。[瓦斯提爾吉](Uastyrdzhi.md)降臨，答應安葬死者，條件是娶她。她假意應允，事後逃回父親的水下宮殿，再回到納爾特村落生下雙生子。
 
-### 與 Sosruko 的禁忌之戀
+### 死後生女
 
-最著名的 Dzerassa 故事是 Sosruko 對她的追求。Sosruko 愛上了 Dzerassa——雖然從血緣上來說，她是他的「母親」（從她的眼淚中誕生了他）。Sosruko 擊敗了看守水晶塔的七頭巨人，爬上塔頂見到 Dzerassa。但 Æfsati 以神聖的狩獵法則阻止了他們的結合——「孩子不能追求母親，即使她是眼淚中的母親。」在另一版本中，Dzerassa 最終被釋放，嫁給了納特的智者 Uryzmag，成為納特社會中最受尊敬的女性。她為 Uryzmag 生下了後代，延續了納特人的血脈。
+她臨終要兒子在墓旁守三夜。第三夜哈梅茨擅離崗位，瓦斯提爾吉進入墓中。其後墓裡傳出哭聲，人們抱出女嬰薩塔娜。
 
-### 薩諾的釀造
+完整情節與各本差異見[德澤拉莎與納爾特名門的誕生](../stories/dzerassa-nart-birth.md)。
 
-Dzerassa 掌握著納特人最重要的釀酒秘方——薩諾（sanon），一種以蜂蜜、水與神聖草藥發酵而成的飲料。薩諾不僅是宴會的飲品，更是納特人用來測試勇氣與真誠的聖物：真正的英雄飲下薩諾後會獲得力量與預言能力，而懦夫或說謊者飲下後會立即嘔吐或陷入昏迷。Dzerassa 在每次大鍋 Nartyamonga 的宴會前都會親手釀造薩諾，她的釀酒儀式被視為與神靈溝通的神聖行為。
+## 學者的看法
+
+達爾奇耶夫（A. V. Darchiev）比對多種記錄後指出，有些版本裡她與雙生兄弟兩人都有關係，雙生子幾乎是同一個角色；他認為這是較古老的層次，德澤拉莎身上保留著母神與始祖母的特徵。阿巴耶夫則注意到這個家族的祖父名為烏爾哈格（意為「狼」），把它和羅馬的雙生建城傳說相比。
 
 ## 跨文化對應
 
-| 高加索 | 跨文化對應 | 共通點 |
+| 高加索 | 對應 | 共通點與差異 |
 |--------|-----------|--------|
-| Dzerassa 眼淚化河 | ↔ 希臘 Daphne 化為月桂 | 美女因悲傷或恐懼而轉化為自然元素 |
-| Dzerassa 水晶塔囚禁 | ↔ 希臘 Danaë 金雨囚禁 | 美女被父親囚禁，因神聖力量而懷孕 |
-| Dzerassa 七河創世 | ↔ 埃及 Hapi 尼羅河泛濫 | 水流帶來豐饒與生命 |
-| Dzerassa 眼淚生英雄 | ↔ 印度 Purusha 祭祀化身 | 牺牲或苦難產生人類/英雄 |
-| Dzerassa 釀造聖酒 | ↔ 凱爾特 Brigid 聖泉 | 女性神聖釀造者/水之守護者 |
-| Dzerassa 水之母 | ↔ 日本 Amaterasu 太陽女神 | 至高女性力量與自然力量的結合 |
-
-Dzerassa 與 Danaë 的平行最為深刻——二者都是被囚禁的美女，都因超自然力量而成為母親。但 Dzerassa 的「囚禁」是宇宙性的（她是納特人起源的必要條件），而 Danaë 的囚禁是政治性的。Dzerassa 與 Hapi 的水之聯繫也很重要——兩者都代表了水帶來生命的宇宙原則。
+| 水神之女嫁給陸上英雄 | 希臘的忒提斯 (Thetis) | 生下英雄；忒提斯被迫成婚，德澤拉莎則因受治癒而嫁 |
+| 生下雙生子的女始祖 | 羅馬的雷亞・西爾維亞 (Rhea Silvia) | 開啟家族世系 |
+| 能變形的水中女子 | 日本的豐玉姬 | 同為海宮之女嫁給登門的英雄 |
 
 ## 相關神祇
 
-- **Æfsati**（艾弗薩提）——Dzerassa 的父親，動物之神與狩獵之主
-- **Uryzmag**（烏里茲馬格）——Dzerassa 的丈夫，納特人的智者與領袖
-- **Sosruko**（索斯魯科）——從 Dzerassa 眼淚中誕生的最偉大英雄
-- **Batradz**（巴特拉茲）——從 Dzerassa 眼淚中誕生的鋼鐵戰士
-- **Satana**（賽坦納亞）——Dzerassa 的繼任者，納特社會的最高女性權威
+- [頓貝特爾](donbettyr.md)：父親
+- [瓦斯提爾吉](Uastyrdzhi.md)：追求者
+- [薩塔娜](Satana-Nart-Wisdom.md)、[烏雷茲馬格](Uryzmag.md)、[哈梅茨](Khamyts.md)：子女
 
-## 出現在
+## 參考文獻
 
-- 《納特史詩》（Nartamonga）——所有版本的起源神話
-- John Colarusso《Nart Sagas from the Caucasus》(2002)——Dzerassa 敘事的核心文本
-- Georges Dumézil《Mythes et dieux des Indo-Européens》——結構主義分析
-- Kosta Khetagurov《Iron adæmy fændyr》——奧塞梯版本
-
-## 參考來源
-
-- Colarusso, John. *Nart Sagas from the Caucasus: Myths and Legends from the Circassians, Abazas, Abkhaz, and Ubykhs* (2002)
-- Dumézil, Georges. *Mythes et dieux des Indo-Européens* (1930)
-- Stepanyants, Albert. *Nartology: The Nart Epos and Caucasian Mythology*
-- Tuite, Kevin. *The Meaning of Dæl: Symbolic and Spatial Associations of the South Caucasian Gods and Spirits*
-- Khetagurov, Kosta. *Iron adæmy fændyr*（奧塞梯 Nart 史詩集）
+- Дарчиев, А. В. "О некоторых аспектах образа Дзерассы в осетинской Нартиаде." *Вестник Томского государственного университета* 447 (2019): 132–138. https://doi.org/10.17223/15617793/447/16
+- Colarusso, John, and Tamirlan Salbiev, eds. *Tales of the Narts: Ancient Myths and Legends of the Ossetians*. Translated by Walter May. Princeton University Press, 2016.
+- Dumézil, Georges. *Le livre des héros: légendes sur les Nartes*. Gallimard, 1965.

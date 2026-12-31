@@ -1,59 +1,43 @@
 # 哈莉亞 (Haliya)
 
 - **文化：** 菲律賓神話——比科爾 (Bicolano Mythology)
-- **職掌：** 月亮女神、戰鬥、保護、夜晚的正義
+- **身分：** 早期記錄中為滿月儀式之名；現代傳述中為月亮女神
 
 ## 概述
 
-Haliya 是比科爾地區（Bicol，呂宋島東南部）的月亮女神，與他加祿（Tagalog）神話中的 Mayari 和米沙鄢（Visayan）神話中的 Bulan 同源異體，但擁有獨立且豐富的傳說體系。Haliya 最獨特的特徵是她佩戴的黃金面具——她從不以真面目示人，月光是她面具的銀色反光。
+Haliya（早期拼作 halia、hália、halya）今天常被描述為比科爾地區戴黃金面具的月亮女戰神。查考文獻會發現，較早的記錄指的是一種儀式，而不是一位有故事的女神。
 
-Haliya 是至高神 Gugurang（善神、光明的守護者）的女兒。與 Mayari 的傳說不同，Haliya 並不與太陽神競爭；她的主要對手是海蛇 Bakunawa——那條試圖吞噬月亮的巨型海洋怪物。
+## 早期記錄：滿月儀式
 
-## 神話事蹟
+方濟會士 Marcos de Lisboa 的《比科爾語詞彙》(*Vocabulario de la lengua Bicol*，1754 年出版) 中，hália 是婦女的一種活動：一群人向月亮歌唱，另一群人以 "Halea" 應和，邊唱邊移動。
 
-### 黃金面具之戰
+西班牙修士 José Castaño 在 1895 年刊行的比科爾宗教紀述中，記下獻給滿月的盛大節慶 Halia：人們敲打鼓和稱為 balalong 的空心木，製造巨響，阻止巨獸 Bakunawa (Baconaua) 吞掉月亮；各聚落的婦女排成兩列歌頌月亮，席間有食物、椰酒和音樂。他沒有提到任何月神的名字。
 
-Haliya 最著名的神話以每個月的月蝕循環為核心。當 Bakunawa 從海深處升起、張開巨口準備吞噬月亮時，Haliya 會戴上她的黃金面具潛入海中與 Bakunawa 搏鬥。她以驚人的戰鬥技巧擊敗海蛇，迫使其吐出月亮。
+1971 年 Mintz 與 Britanico 編的《比科爾語辭典》同樣把 hálya 解為滿月之夜獻給善神 Gugurang 的儀式，用以嚇退要吞月的 Bakunawa。
 
-在比科爾的傳說中，月蝕的發生是因為 Bakunawa 趁 Haliya 不備時偷襲月亮。人類在此時敲擊鍋碗瓢盆、大聲呼喊，是為了召喚 Haliya 前來支援——噪音既是對 Bakunawa 的威嚇，也是向女神求救的信號。
+Castaño 以帶貶意的詞語形容這場節慶粗野、迷信，但他的描述仍保存了活動的面貌：滿月把夜晚照得如同白晝，各聚落的人聚在一起，以聲音守護月亮。讀殖民時代的材料時，需要把觀察到的行為和記錄者的評價分開。
 
-### 月相的秘密
+## 作為月神
 
-比科爾人相信，Haliya 的黃金面具反射了 Gugurang 的聖火光芒，因此月光在本質上是光明力量的反射而非自發。眉月是 Haliya 的黃金面具剛剛露出海面；滿月是她從與 Bakunawa 的戰鬥中勝利歸來，面具完全顯露；新月是她潛入深海與 Bakunawa 交戰的時刻。
+比科爾學者 Maria Lilia F. Realubit 在 1983 年的著作中提到早期詩歌歌詠「Gugurang 與月亮女神 Halia」，但所引段落沒有附上詩文或講述者。此後的文化百科與影視作品沿用了月神之說。
 
-### 與其他地區變異的差異
+黃金面具的來歷更晚。比科爾雕塑家 Duddley Diaz 受訪時表示，他的 Haliya 故事得自 Realubit 的口述，其中沒有面具，也沒有戰士身分；面具是他自己的藝術詮釋，1989 年展出的雕塑開始使用。研究者 Jordan Clark 查考後，在上述早期材料中也找不到面具、女神與 Bakunawa 對戰或戀愛的情節。在 Castaño 的記述裡，趕走 Bakunawa 的是敲擊發聲的眾人。
 
-不同於他加祿地區 Mayari 與 Apolaki 的兄妹戰鬥神話（解釋月相為 Mayari 破碎的臉），比科爾的 Haliya 傳說中沒有太陽神作為對手——太陽的運行完全獨立於月亮的循環。Haliya 的神話是純粹的「月亮—海洋—怪物」三角關係，反映了比科爾半島面向太平洋的海洋文化背景。
+因此較穩妥的理解是：halia 是比科爾人護月的集體儀式；「月神 Haliya」是二十世紀以後形成的說法；金面具屬於當代藝術創作。
 
-## 跨文化對應
+## 跨文化比較
 
-| 文化 | 對應神祇 | 共享特徵 |
-|------|---------|---------|
-| 菲律賓（他加祿） | Mayari（月神） | 同源女神，但 Mayari 的傳說聚焦於與太陽神的衝突 |
-| 菲律賓（米沙鄢） | Bulan（月神，男性） | 同源但性別翻轉，Bulan 為男性月神 |
-| 希臘 | Artemis（月亮與狩獵女神） | 戰鬥型月亮女神、保護者、與怪物對抗 |
-| 埃及 | Bastet（貓頭女神，月亮的守護者） | 以戰鬥保護神聖秩序的女性神祇 |
-| 日本 | 月讀命（Tsukuyomi，月神） | 月亮性別為男性，但月與日的分離是共同母題 |
-| 美洲原住民（部分部落） | 月亮女性（Moon Woman） | 月亮與水／海洋的連結、陰性力量 |
+月食或日食時敲擊器物嚇退吞食者，在許多地區都有記載。中國民間的「天狗食月」就以鑼鼓驅趕；印度傳統以羅睺 (Rahu) 吞食日月解釋蝕象。比科爾儀式的特點是滿月時的婦女對唱與歌頌。
 
 ## 相關神祇
 
-- 父親：Gugurang（比科爾至高神，善與光明的化身，居住在馬榮火山）
-- 對手：Bakunawa（巨型海蛇，月亮的吞噬者，海洋的黑暗力量）
-- 對應的他加祿神祇：Mayari（功能對應，但傳說起源不同）
-- 對應的米沙鄢神祇：Bulan（同源，但 Bulan 為男性且無 Bakunawa 對手）
-- 動物關聯：金龜（她的金色面具的陸上象徵）；海豚（她在海中的盟友）
-
-## 出現在
-
-- 比科爾地區的口傳傳統，尤其在阿爾拜（Albay）、南甘馬仁（Camarines Sur）與索索貢（Sorsogon）省
-- 西班牙殖民時期比科爾語系民族誌記錄
-- 現代比科爾文化復振運動中的重要象徵
+- [Gugurang](Gugurang.md)：儀式所獻的善神
+- [Bakunawa](Bakunawa.md)：吞月的巨獸
+- [Mayari](Mayari.md)：他加祿傳述中的月神，兩者來源不同
 
 ## 參考文獻
 
-- Jocano, F.L. *Philippine Mythology*, 1969（Haliya 條目）
-- Realubit, M.L. *Bikol Folklore*, 1980
-- Fernandez, D. "Bicolano Myths and Legends," *Philippine Studies*, 1974
-- Potet, J.P. *Filipino Polytheism*, 2017（Haliya vs Mayari 差異分析）
-- Arcilla, J. "Bikol Beliefs and Folkways," *University of Manila Journal of East Asiatic Studies*, 1955
+- Lisboa, Marcos de. *Vocabulario de la lengua Bicol*. 1754; Manila: Colegio de Santo Tomás, 1865.（本頁轉引自 Clark 2020）
+- Castaño, José. "Breve noticia acerca del origen, religión, creencias y supersticiones de los antiguos indios del Bicol." In W. E. Retana, ed., *Archivo del bibliófilo filipino*, vol. 1. Madrid, 1895.（本頁轉引自 Clark 2020）
+- Mintz, Malcolm W., and José Del Rosario Britanico. *Bikol Dictionary*. University of Hawai‘i Press, 1971.
+- Clark, Jordan. "Haliya: The Moon Ritual, the Goddess, and the Golden Mask." *The Aswang Project*, 2020. https://www.aswangproject.com/haliya/

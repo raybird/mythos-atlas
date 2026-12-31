@@ -1,44 +1,50 @@
-# Tāne-mahuta — 毛利森林之神與造人者
+# Tāne-mahuta — 毛利森林之神
 
 - **文化：** 毛利神話 (Māori Mythology)
-- **職掌：** 森林、鳥類、造人、知識、光明
+- **職掌：** 森林、鳥類與昆蟲；分開天地者
 
 ## 概述
 
-Tāne-mahuta（塔內-瑪胡塔）是毛利神話中最重要且最具創造力的神祇之一。他是天父 Rangi-nui 與地母 Papatūānuku 的眾子之一，在創世過程中扮演了中心角色。Tāne 不僅以強力推開父母帶來光明，還創造了第一個人類女性、從天界取回三籃知識，並為森林與鳥類的守護者。
+Tāne（又稱 Tāne-mahuta）是天父 Rangi 與地母 Papa 的兒子之一，森林以及林中生物之父。凡是用樹木做成的東西，也歸在他的名下。在許多部族的傳統裡，是他讓光明進入世界，並造出第一位女子。
 
 ## 神話事蹟
 
-### 天地分離
+### 分開天地
 
-在永恆黑暗中，Rangi 與 Papa 的眾子們因空間過於狹窄而痛苦不已。Tāwhirimātea（風暴神）反對分離父母，其他兄弟各有顧忌。Tāne 最終以頭頂大地、雙腳推送天空的方式堅定地將父母分開——他的力量來自森林的支撐，以巨大的樹木將天空推向高空。此舉標誌著光明進入世界，毛利宇宙觀中空間與生命的真正開始。
+起初 Rangi 與 Papa 緊緊相擁，兒子們困在黑暗中。依格雷（George Grey）1855 年書中的版本，兄弟們商議對策，戰爭之父 Tū-matauenga 主張殺掉父母，Tāne 則說不如把兩人分開，讓天遠在上方、地留在腳下作養育我們的母親。除了風暴之父 [Tāwhirimātea](Tāwhirimātea.md) 之外，兄弟們都同意。
 
-### 創造女人與人類
+其他兄弟先後嘗試都失敗了。最後 Tāne 把頭頂在母親身上、雙腳抵住父親，使盡背脊與四肢的力量，才把兩人撐開。父母痛呼責問，他沒有停手。反對的 Tāwhirimātea 隨後掀起風暴，折斷 Tāne 的森林、攪翻 Tangaroa 的海洋，作為報復。
 
-天地分離後，Tāne 渴望創造與神不同的存在。他以 Kurawaka（地母的生殖器區域）的紅泥塑造了第一位女性——Hine-ahu-one（土中少女）。Tāne 對自己的創造驚嘆不已，與 Hine 結合，生下了 Hine-tītama（曙光少女）。Hine-tītama 發現 Tāne 原是她的父親後，羞愧地逃往冥界，成為 Hine-nui-te-pō（死亡女神）。此神話解釋了人類生命從誕生到死亡的必然循環。
+### 第一位女子
 
-### 取回三籃知識
+Tāne 用泥土塑出 [Hine-ahu-one](Hine-ahu-one.md)（「土所成的女子」），兩人生下 Hine-tītama。Hine-tītama 後來得知丈夫就是父親，離開人間，成為死亡女神 [Hine-nui-te-pō](Hine-nui-te-po.md)。
 
-Tāne 為使人類文明得以延續，決定前往最高天層（Rangiatea）向天神 Io-matua-kore（至高神）求取知識。他歷經重重考驗，以神聖的祈禱與儀式打開天門，從 Io 處取得了三籃知識——Te Kete Aronui（人類感官與藝術的知識）、Te Kete Tuauri（儀式與神聖的知識）和 Te Kete Tuatea（宇宙萬物本質的知識）。Tāne 將三籃知識帶回人間，奠定了毛利文明的智慧基礎。
+### 三籃知識
+
+Te Ara 紐西蘭百科全書所記的一種傳統說，Tāne 上到天界取回三籃知識，帶給世人。三籃的名稱與內容各家講法不盡相同。
+
+### 兄弟之間的長久爭戰
+
+格雷的版本裡，分開天地並非故事的結束。風暴來襲時，Tangaroa 的後代分成兩路：魚類逃向海中，爬蟲類躲進陸上的森林。Tangaroa 因森林之神收容了叛逃的子孫，從此與 Tāne 為敵。Tāne 提供木材與纖維，讓人類造出獨木舟、魚鉤和漁網去捕捉海中生物；大海則以浪濤吞沒船隻、沖蝕海岸和林木。
+
+人類的祖先 Tū-matauenga 因兄弟沒有與他並肩抵抗風暴，也轉而對付他們。他設套索捕捉 Tāne 的鳥類，把森林的子女變成食物。這段敘事解釋了人類取用山林海洋的由來，也說明取用之前為何需要向相應的神念誦禱詞。
 
 ## 跨文化對應
 
-| 毛利 Tāne-mahuta | 對應 | 文化 |
+| 毛利 | 對應 | 異同 |
 |---|---|---|
-| 撐天推地分離天地 | 舒（Shu）撐 Nut 離 Geb | 埃及 |
-| 以泥土造人 | 普羅米修斯、女媧 | 希臘/中國 |
-| 從天界取回知識 | 普羅米修斯盜火 | 希臘 |
-| 森林與自然守護 | 潘（Pan）/ Silvanus | 希臘/羅馬 |
-| 三籃知識象徵 | 三藏 / 三種智慧 | 佛教 / 希臘哲學 |
+| 撐開天地 | 埃及的舒 (Shu) 隔開 Nut 與 Geb | 同是子輩神隔開擁抱的天地；埃及的天是女性 |
+| 撐開天地 | 中國的盤古 | 同樣以身體撐開天地 |
+| 以土造人 | 女媧、普羅米修斯 | 同樣以泥土為材料 |
 
 ## 相關神祇
 
-- **父母：** Rangi-nui（天父）、Papatūānuku（地母）
-- **兄弟：** Tangaroa（海洋）、Tū-matauenga（戰神）、Tāwhirimātea（風暴）、Rongo-mā-Tāne（農耕）、Haumia-tiketike（野蕨）
-- **配偶/後代：** Hine-ahu-one（第一女人）、Hine-tītama / Hine-nui-te-pō（死亡女神）
+- **父母：** Rangi（天父）、Papa（地母）
+- **兄弟：** Tangaroa（海洋）、[Tū-matauenga](Tū-matauenga.md)（戰爭）、Tāwhirimātea（風暴）、[Rongo-mā-Tāne](Rongo-mā-Tāne.md)（栽培作物）、[Haumia-tiketike](Haumia-tiketike.md)（野生食物）
+- **配偶與子女：** Hine-ahu-one、Hine-tītama
 
-## 出現在
+## 參考文獻
 
-- 毛利口傳傳統（Whakapapa 系譜）
-- George Grey《波利尼西亞神話》
-- Elsdon Best《毛利人的宗教與神話》
+- Grey, George. *Polynesian Mythology and Ancient Traditional History of the New Zealand Race*. John Murray, 1855.
+- Te Ara – the Encyclopedia of New Zealand. "First peoples in Māori tradition." https://teara.govt.nz/en/first-peoples-in-maori-tradition/page-2
+- Te Ara – the Encyclopedia of New Zealand. "Ranginui as knowledge and life." https://teara.govt.nz/en/ranginui-the-sky/page-2

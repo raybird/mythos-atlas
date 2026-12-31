@@ -1,49 +1,40 @@
 # 阿曼．西納亞 (Aman Sinaya)
 
-- **文化：** 菲律賓神話 (Philippine Mythology)
-- **職掌：** 海洋、魚群、風暴、漁民與航海
+- **文化：** 菲律賓神話——他加祿 (Tagalog Mythology)
+- **職掌：** 漁民的守護靈
 
 ## 概述
 
-Aman Sinaya 是他加祿族（Tagalog）神話中的海洋原始神祇，名字字面意為「海洋之父」（Aman 意為父親，Sinaya 意為海洋／魚群）。祂是海洋的化身與所有魚類的創造者，也是菲律賓早期航海者與漁民的守護神。在西班牙殖民前的菲律賓社會——航海與漁業為島嶼生存的核心生計——Aman Sinaya 的地位極高，漁民在出海前必定舉行祭儀，祈求祂賜予豐收並平息風暴。
+Aman Sinaya（又拼作 Amansinaya）是殖民時代記錄中他加祿漁民敬奉的 anito（靈）。最重要的早期材料是方濟會士 Pedro de San Buenaventura 的《他加祿語詞彙》(*Vocabulario de la lengua tagala*, 1613)：詞條把 Amansinaya 解作漁民的庇護者，也解作「Sinaya 之父」，並記下漁民撒網或下釣線前向他念的禱詞 "Kasumpâ akó; nawáỳ diriyán"，大意是「我是你立誓的朋友，願（漁獲）就在那裡」。
 
-Aman Sinaya 的原始性體現在祂的神話位置：祂是與 Bathala（至高神）同階的遠古力量，而非從屬之神。部分傳說話語中，世界最初除了天空與海洋之外別無他物——海洋本身就是 Aman Sinaya 的身軀。祂的呼吸形成潮汐，祂的移動引發海嘯，祂的怒氣化為颱風。
+## 名字與性別
 
-## 神話事蹟
+他加祿語的 sinaya 指漁網、魚籠乃至獵犬的第一次收獲。學者 Jean-Paul G. Potet 據此認為 Amansinaya 只能是男性神靈的名稱（ama 為「父」），後人把 Sinaya 理解為女性，可能是受西班牙語陰性詞尾 -a 影響。
 
-在一個著名的他加祿神話中，Aman Sinaya 與天空之神 Bathala 的關係並非和諧。Bathala 創造陸地時，Aman Sinaya 認為海洋的地盤受到侵犯。祂以巨浪衝擊 Bathala 創造的大地，試圖將陸地重新淹沒。Bathala 則以山脈與珊瑚礁作為屏障——二者的永恆抗爭體現了海陸之間的天然張力，也表現為海岸線上持續變化的地貌。這場神話戰爭從未真正結束——颱風季節時，Aman Sinaya 的力量重新活躍，侵蝕陸地，提醒人類海洋從未完全接受陸地的存在。
+另一方面，菲律賓民俗學者 Isabelo de los Reyes 記下的說法是：Sinaya 或 Amansinaya 原是一名少女，在清澈的水中撈針時溺死，成為水中精靈。耶穌會士 Francisco Demetrio 在《靈魂之書》(*The Soul Book*) 中也說她可能是溺水少女的靈魂，漁民向他獻上首次漁獲。兩種理解並存，性別問題沒有定論。
 
-另一個故事描述 Aman Sinaya 與風暴之神（部分版本即為 Bathala 的化身）合作懲罰悖逆的人類。人類忘記感謝海洋賜予的魚類與安全航行，Aman Sinaya 翻覆獨木舟、掀起風暴。人類在 Bathala 的指示下重新向 Aman Sinaya 供奉祭品，才恢復海洋的平靜。
+## 首獲的禁忌
 
-## 跨文化對應
+耶穌會士 Francisco Colín 在十七世紀記載，漁民不使用新網或新魚籠第一次捕得的魚，認為否則以後就捕不到魚；在捕到東西之前，也不可在漁人家中談論他的新網。這段記載沒有提到 Aman Sinaya 的名字，但與 sinaya 一詞所指的「首獲」觀念相合。
 
-| 文化 | 對應神祇 | 共享特徵 |
-|------|---------|---------|
-| 非洲約魯巴 | Yemaya（海洋之母，眾水之神） | 海洋為生命之源，掌管魚群與航海，母性與原始力量兼備 |
-| 美索不達米亞 | 提亞瑪特（Tiamat，鹹水原始神） | 原始海洋人格化，與淡水或陸地之神對抗 |
-| 希臘 | 波賽頓（Poseidon，海洋之神） | 航海者的保護神，以三叉戟引發風暴與地震 |
-| 中國 | 媽祖（Mazu，天后/海神） | 漁民與航海者的守護神，平息風暴，但媽祖為後世人性化神祇 |
-| 波利尼西亞 | 唐加羅亞（Tangaroa，海洋之神） | 所有魚類之父，南島語系海洋神的共同根源 |
-| 因紐特 | 塞德娜（Sedna，海洋之母） | 海獸的創造者，漁人必須取悅以致豐收 |
+由禱詞可以看出這種信仰的實際樣貌：它發生在下網、下線的當下，漁民先吹口哨，再以「立誓的朋友」自稱，向靈表明彼此的約定，請求漁獲就在眼前。這是人與靈之間帶有互惠意味的關係，而不是神殿裡的大型祭典。
+
+## 現代流傳的版本
+
+網路上流行的創世故事說，至高神 Bathala、海洋女神 Aman Sinaya 與風神 Amihan 一起造出最早的人類，或說海與天相爭、由 Amihan 調停。漫威公司 2009 年的出版物也把 Aman Sinaya 寫成海洋女神。研究者 Jordan Clark 查考後表示，找不到早期他加祿記錄支持這類情節。本頁因此不把它列為傳統神話。
+
+## 跨文化比較
+
+首次收獲歸於神靈，是漁獵社會常見的做法；希臘的初穗祭獻 (aparchē) 即是一例。與海洋大神如波賽頓相比，殖民記錄中的 Aman Sinaya 角色具體而有限：他是漁民在撒網時呼請的靈，而非統治整片海洋的主宰。
 
 ## 相關神祇
 
-- 競爭者：Bathala（至高神，象徵陸地與天空，與 Aman Sinaya 的海陸衝突為創世核心）
-- 他加祿對應：Maguayan（米沙鄢神話中的海神，與 Aman Sinaya 功能相似）
-- 助手：魚群（Aman Sinaya 的子民，所有海洋生物的靈性實體）
-- 對應人類：漁民與航海者（Aman Sinaya 的祭祀主要執行者）
-
-## 出現在
-
-- 他加祿族口傳傳統（Luzon 地區）
-- 西班牙傳教士 Juan de Plasencia 記錄的他加祿神系（1589）
-- Demetrio 編纂的菲律賓神話百科
-- 現代菲律賓神話復興中的海洋神話
+- [Bathala](Bathala.md)：他加祿至高神
+- [Magwayen](Magwayen.md)：米沙鄢傳統中與海相關的神靈，不宜與 Aman Sinaya 直接等同
 
 ## 參考文獻
 
-- Jocano, F.L. *Philippine Mythology*, 1969
-- Demetrio, F.R. *Encyclopedia of Philippine Folk Beliefs and Customs*, 1990
-- Potet, J.P. *Ancient Beliefs and Customs of the Tagalogs*, 2017
-- Plasencia, J. de. "Customs of the Tagalogs", 1589
-- Scott, W.H. *Barangay: Sixteenth-Century Philippine Culture and Society*, 1994
+- San Buenaventura, Pedro de. *Vocabulario de lengua tagala*. Pila, 1613.（詞條與禱詞轉引自 Clark 2021）
+- Clark, Jordan. "AMAN SINAYA, the Fisherman's Deity." *The Aswang Project*, 2021. https://www.aswangproject.com/amansinaya/
+- Potet, Jean-Paul G. *Ancient Beliefs and Customs of the Tagalogs*. Lulu.com, 2018.
+- Demetrio, Francisco R. *The Soul Book*. GCF Books, 1990.

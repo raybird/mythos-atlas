@@ -4,7 +4,7 @@
 
 ## 故事背景
 
-約魯巴創世敘事並不止於[造地](creation-obatala-oduduwa.md)與[造人](obatala-creates-humans.md)：天體如何被製造、被送上天、又是如何獲得各自的形狀，另有獨立的一組口傳。本篇依克納佩爾（Jan Knappert）《非洲神話：神話與傳說百科全書》第一八九頁所記版本展開；同一母題在貝爾（Ulli Beier）、庫爾蘭德（Harold Courlander）採集的故事集中亦有異文，故下文不把單一情節當作唯一正典，而把它視約魯巴口述傳統的一次具體結晶。
+約魯巴創世敘事並不止於[造地](obatala-creates-humans.md)與[造人](obatala-creates-humans.md)：天體如何被製造、被送上天、又是如何獲得各自的形狀，另有獨立的一組口傳。本篇依克納佩爾（Jan Knappert）《非洲神話：神話與傳說百科全書》第一八九頁所記版本展開；同一母題在貝爾（Ulli Beier）、庫爾蘭德（Harold Courlander）採集的故事集中亦有異文，故下文不把單一情節當作唯一正典，而把它視約魯巴口述傳統的一次具體結晶。
 
 故事的起點不是天的空缺，而是地上的一次失禮。森林之王擁有一棵巨大的伊羅科樹（Iroko，*Milicia excelsa*）；站內另有[聖伊羅科樹](the-sacred-iroko-tree.md)專頁述其做為祖先道路與村落守護者的性格。此處卻反向操作：國王忘了向諸奧里沙（Orisha）獻祭，樹便倒了。神話於是把「疏於供養」的失誤，轉成新天體的原料——在約魯巴宗教裡，祭祀不是可省略的禮貌，而是維持宇宙運轉的技術（參[獻祭與創造分析](../../../analyses/sacrificial-creation.md)）。
 
@@ -70,7 +70,7 @@
 
 - 約魯巴口傳創世敘事的天體起源組，見 Knappert《非洲神話》第一八九頁摘要
 - 伊羅科樹禁忌、奧岡鍛造與 Olodumare 造月等母題，散見 Beier 與 Courlander 採集版本
-- 站內可對讀：[聖伊羅科樹](the-sacred-iroko-tree.md)、[造地](creation-obatala-oduduwa.md)、[鐵的取得](ogun-iron-journey.md)
+- 站內可對讀：[聖伊羅科樹](the-sacred-iroko-tree.md)、[造地](obatala-creates-humans.md)、[鐵的取得](ogun-iron-journey.md)
 
 ## 參考文獻
 

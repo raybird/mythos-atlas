@@ -6,7 +6,6 @@
 | [Al-Uzza](Al-Uzza.md) | Al-Uzza |
 | [Amur](Amur.md) | Amur |
 | [Athtar](Athtar.md) | Athtar |
-| [Dhat-Badan](Dhat-Badan.md) | Dhat-Badan |
 | [Dhu-Samawi](Dhu-Samawi.md) | Dhu-Samawi |
 | [Dhu-al-Shara](Dhu-al-Shara.md) | Dhu-al-Shara |
 | [Hubal](Hubal.md) | Hubal |

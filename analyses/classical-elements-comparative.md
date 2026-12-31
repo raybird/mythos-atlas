@@ -4,7 +4,7 @@
 
 ## 摘要
 
-元素論（theory of classical elements）是古人類理解宇宙構成與物質本質的根本框架。本文比較希臘四根說（四元素說）、印度五大（pañca mahābhūta）、中國五行（wǔxíng）與日本五大（godai）四套體系，從其神話起源、哲學內涵、宇宙論定位與文化實踐進行系統性比較，揭示人類文明在解釋物質世界時共同的結構性思維，以及各自獨特的本體論預設。
+元素論（theory of classical elements）是古代人類理解宇宙構成與物質本質的根本框架。本文比較希臘四根說（四元素說）、印度五大（pañca mahābhūta）、中國五行（wǔxíng）與日本五大（godai）四套體系，從其神話起源、哲學內涵、宇宙論定位與文化實踐進行系統性比較，揭示人類文明在解釋物質世界時共同的結構性思維，以及各自獨特的本體論預設。
 
 ## 一、引言
 
@@ -19,7 +19,7 @@
 | **元素清單** | 火、氣、水、土（＋以太） | 地、水、火、風、空 | 木、火、土、金、水 | 地、水、火、風、空 |
 | **本體論性質** | 不變的物質基質（substantial essence） | 感知性質的抽象（sensory typology） | 動態過程與相位（dynamic phases） | 靜態的構成要素 |
 | **元素間關係** | 愛（φιλότης）與恨（νεῖκος）混合分離 | 和合而成（saṁghāta） | 相生相剋循環 | 假和合（仮和合）歸於空 |
-| **創始者／文獻** | 恩培多克勒（Empedocles, c. 450 BCE） | 《奧義書》（Chāndogya Upaniṣad） | 《尚書·洪範》（c. 4th c. BCE） | 日本密宗佛教（11世紀） |
+| **創始者／文獻** | 恩培多克勒（Empedocles, c. 450 BCE） | 《奧義書》（Chāndogya Upaniṣad） | 《尚書·洪範》（c. 4th c. BCE） | 日本密教（9世紀起） |
 | **第五元素** | 以太（αἰθήρ, aether）——不滅的天體物質 | 空（ākāśa）——空間／虛空 | 土（中央，居中調和四方） | 空（kū）——形而上本體 |
 | **對應感官** | 未系統化 | 耳（空）、觸（風）、視（火）、味（水）、嗅（地） | 各元素對應五味、五色、五音 | 各元素對應情緒與身體狀態 |
 | **醫學應用** | 四體液說（四 humour 理論） | 阿育吠陀（Āyurveda）三體質（tri-doṣa） | 中醫五臟六腑理論 | 五臟曼荼羅（gozō mandara） |
@@ -33,7 +33,7 @@
 
 恩培多克勒（Empedocles, c. 490–430 BCE）首次將這四者統合為「四根」（ῥιζώματα），認為萬物由火、氣、水、土四種永恆不變的元素以不同比例混合而成，混合與分離由「愛」（φιλότης）與「恨」（νεῖκος）兩種宇宙力量驅動。此說兼顧了巴門尼德（Parmenides）「存在不變」的立場與感官經驗中變化的事實。
 
-柏拉圖（Plato）在《蒂邁歐篇》（Timaeus）中將四元素與正多面體對應：火=正四面體、氣=正八面體、水=正二十面體、土=正立方體，而正十二面體被用來排列黃道十二宮。亞里斯多德（Aristotle）在此基礎上增加第五元素「以太」（αἰθήρ），認為天上星辰由不滅的以太構成，從而形成**五元素體系**——巧合的是，這與印度與日本的五元素體系在數量上完全一致。
+柏拉圖（Plato）在《蒂邁歐篇》（Timaeus）中將四元素與正多面體對應：火=正四面體、氣=正八面體、水=正二十面體、土=正立方體，而正十二面體被用來排列黃道十二宮。亞里斯多德（Aristotle）則認為天體由另一種作圓周運動、不生不滅的元素構成（後世稱為以太），與月下的四元素分屬兩域。它與印度的「空」在數目上湊成五，但功能並不相同。
 
 ### 3.2 醫學與占星
 
@@ -49,9 +49,9 @@
 
 ### 4.2 佛教的繼承與轉化
 
-佛教繼承了五大的概念，但將其重新詮釋為**四禪定元素**（cattāro mahābhūtāni）：地（固體性）、水（流體性）、火（溫度）、風（移動性），在此基礎上觀察身體的無常性。如上座部佛教學者Karunadasa所述：「在Nikāyas中，四大的定義簡單而普遍，主要以人體構成來說明：地大是頭髮、指甲、骨骼等硬質部分；水大是膽汁、痰、膿、血；火大是消化熱；風大是上行氣、下行氣、腹中氣、呼吸。」
+佛教經典常以**四大種**（cattāro mahābhūtā）分析身體：地（固體性）、水（流體性）、火（溫度）、風（移動性），在此基礎上觀察身體的無常性。Y. Karunadasa 的研究指出，早期經典多就人體舉例說明四大：地大如髮、爪、骨等堅硬部分，水大如膽汁、痰、膿、血，火大如消化之熱，風大如上行、下行、腹中之氣與呼吸。
 
-佛教將空（ākāśa）視為一種非受造的、無障礙的空間，不同於受造的五蘊（pañca skandha）。在瑜伽行派（Yogācāra）中，四大更被視為純粹的感知分類，而非外在實體。
+佛教將空（ākāśa）視為一種非受造的、無障礙的空間，不同於受造的五蘊（pañca skandha）。後來的阿毘達磨與大乘學派對四大是否為獨立實有，各有不同判定。
 
 ### 4.3 阿育吠陀的應用
 
@@ -83,7 +83,7 @@
 
 ### 6.1 從印度到中國到日本
 
-日本五大（godai，字面義為「五種偉大之物」）源自印度佛教的五大概念，經過中國佛教的過濾，於11世紀在日本的真言宗與天台宗密教中獲得成熟發展。與中國五行（gogyo）不同，日本五大保留了印度原初的地、水、火、風、空序列。
+日本五大（godai，字面義為「五種偉大之物」）源自印度佛教的五大概念，經漢譯密教經典傳入，自 9 世紀起在日本真言宗與天台密教中發展。與中國五行（gogyo）不同，日本五大保留了印度原初的地、水、火、風、空序列。
 
 值得一提的是，日本同時存在兩套「五」的體系：
 - **五大（godai）**：地、水、火、風、空——源自印度佛教，用於宇宙論與修行
@@ -98,15 +98,11 @@
 4. **風輪**（半月形）——象徵呼吸與成長
 5. **空輪**（寶珠形／蓮花形）——象徵虛空與本源
 
-五輪塔廣泛分布於日本佛寺與墓園，代表宇宙的全部構成。同樣的象徵亦見於五重塔（gojū-no-tō）的建築結構，五層屋頂依序對應五大元素。
+五輪塔廣泛分布於日本佛寺與墓園，代表宇宙的全部構成。通俗解說常把五重塔的五層也配上五大，但佛塔的層數與形制另有源流，引用時宜保留。
 
-### 6.3 五臟曼荼羅與即身成佛
+### 6.3 六大與身體
 
-真言宗空海（Kūkai, 774–835）的「即身成佛」（sokushin jōbutsu）教義中，五大與五佛、五智、五輪、五色等五重範疇構成全面的對應體系。12–13世紀的《五藏曼荼羅》（Gozō mandara）文獻詳細描述了行者如何在自身五臟中觀想五大與五佛，將肉體轉化為佛的壇城。如《五藏曼荼羅和會釋》所言，這是「法身如來總體」——行者透過觀想五大互克（sōkoku）的過程，即身證得五智。
-
-### 6.4 忍術中的應用
-
-五大也被日本忍術（ninjutsu）吸收作為戰鬥哲學的基礎。根據忍術理論，五大分別對應不同的戰鬥姿態與心態：地（穩定與重力）、水（適應與流動）、火（能量與攻勢）、風（閃避與變化）、空（自發與創造）。
+空海（774–835）在《即身成佛義》中以「六大」立說：地、水、火、風、空之外加上「識」，以六者互融無礙為法身的體性。物質性的五大與心識不相分離，行者的身心與佛的身心由同一組要素構成，即身成佛的可能性即建立於此。因此日本密教的元素論並非單純的物質分類，而是一套修行論。中世密教又把五大配於五臟、五字與五輪塔形，使身體成為可以觀想的壇城。
 
 ## 七、跨文化比較分析
 
@@ -149,20 +145,13 @@
 
 這些元素體系不僅是物理學的前身，更是分類學、醫學、占星術、宗教修行與藝術表現的共同基礎，體現了人類對於宇宙秩序永恆的追問。
 
-## 九、參考文獻
+## 參考文獻
 
-1. Empedocles, *On Nature* (fragments), in Kirk, G.S., Raven, J.E., & Schofield, M. (1983). *The Presocratic Philosophers* (2nd ed.). Cambridge University Press.
-2. Plato. *Timaeus*. Trans. Donald J. Zeyl (2000). Hackett Publishing.
-3. Aristotle. *On Generation and Corruption*. Trans. H. H. Joachim (1922). Clarendon Press.
-4. *Chāndogya Upaniṣad* 6.2–4, in Olivelle, P. (1998). *The Early Upaniṣads*. Oxford University Press.
-5. *Praśna Upaniṣad* 4.7, in Olivelle, P. (1998). *The Early Upaniṣads*. Oxford University Press.
-6. Karunadasa, Y. (2020). *A Buddhist Analysis of Matter*. Wisdom Publications.
-7. *Shangshu·Hongfan* (《尚書·洪範》), in Legge, J. (1865). *The Chinese Classics*, Vol. 3.
-8. *Huángdì Nèijīng* (《黃帝內經》·素問), comp. c. 1st century BCE.
-9. Graham, A.C. (1989). *Disputers of the Tao: Philosophical Argument in Ancient China*. Open Court.
-10. *Gozō mandara waeshaku* (《五藏曼荼羅和會釋》), Kōzanji temple, 13th century, in *Kōzanji shiryō sōsho*, Vol. 6.
-11. Kakuban (覚鑁). *Gorin kuji myō Himitsushaku* (《五輪九字明秘密釈》), 12th century.
-12. Lloyd, G.E.R. (1966). *Polarity and Analogy: Two Types of Argumentation in Early Greek Thought*. Cambridge University Press.
-13. Schwartz, B.I. (1985). *The World of Thought in Ancient China*. Harvard University Press.
-14. Burns, K. (2019). *Eastern and Western Elemental Systems: An Ontological Comparison*. Journal of Comparative Philosophy, 14(2), 101–125.
-15. Škof, L. (2021). The Food, Water, Air and Fire Doctrines in Ancient Indian and Greek Philosophies from a Comparative Perspective. *Asian Studies*, 9(3), 303–320.
+1. Kirk, G. S., J. E. Raven, and M. Schofield. *The Presocratic Philosophers*. 2nd ed. Cambridge University Press, 1983.
+2. Kingsley, Peter. *Ancient Philosophy, Mystery, and Magic: Empedocles and Pythagorean Tradition*. Oxford University Press, 1995.
+3. Olivelle, Patrick. *The Early Upaniṣads: Annotated Text and Translation*. Oxford University Press, 1998.
+4. Karunadasa, Y. *The Buddhist Analysis of Matter*. Wisdom Publications, 2020.
+5. Graham, A. C. *Disputers of the Tao: Philosophical Argument in Ancient China*. Open Court, 1989.
+6. Needham, Joseph. *Science and Civilisation in China*, Vol. 2. Cambridge University Press, 1956.
+7. 《尚書‧洪範》；《黃帝內經‧素問》。
+8. 空海《即身成佛義》。

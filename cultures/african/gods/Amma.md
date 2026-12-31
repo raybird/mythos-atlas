@@ -51,7 +51,7 @@
 - **[諾莫](Nommo（諾莫）.md)**：阿瑪的第一對完美造物。
 - **奧戈／蒼狐（Ogo / Yurugu）**：破壞秩序者。在《Dieu d'eau》中對應的角色是胡狼。
 
-另見[多貢創世神話](../stories/dogon-creation-myth.md)。
+另見多貢創世神話。
 
 ## 出現在
 

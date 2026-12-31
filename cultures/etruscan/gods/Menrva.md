@@ -1,40 +1,58 @@
-# Menrva（智慧／戰爭女神）
+# Menrva（智慧與戰爭女神）
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)
-- **職掌：** 智慧、戰爭、工藝、預言、醫療
+- **職掌：** 武裝女神，兼及神諭與生育、療癒方面的崇拜
 
 ## 概述
 
-Menrva 為伊特魯里亞三主神的第三位，與 Tinia、Uni 組成宇宙秩序的核心三角。她的功能範圍極為廣泛——涵蓋智慧、戰爭策略、手工技藝、醫療與預言——對應希臘的雅典娜 (Athena) 與羅馬的密涅瓦 (Minerva)。Menrva 的名稱在伊特魯里亞語中的詞源可能與「思考」或「心智」相關，指向其作為理性與知識化身的本質。
+Menrva 是伊特魯里亞的重要女神，常與希臘的雅典娜（Athena）、羅馬的密涅瓦（Minerva）相對應。圖像裡的她多半戴盔持矛、胸披護甲。她也是伊特魯里亞藝術裡英雄的常見保護者。
 
-Menrva 的形象通常為全副武裝的年輕女性，戴頭盔、持矛與盾，但與希臘雅典娜不同的是，Menrva 的圖像中較少出現蛇或貓頭鷹等動物伴隨；她的武器裝飾更強調伊特魯里亞本土的風格。Menrva 同時也是醫療女神——在伊特魯里亞的 votive offerings（還願祭品）中，大量呈獻的身體部位模型（手、腳、內臟）指向 Menrva 作為治癒者的角色。
+和其他伊特魯里亞神祇一樣，她沒有本族的敘事文學留下來，認識她主要依靠銅鏡、陶像與神殿遺址。
 
 ## 神話事蹟
 
-在伊特魯里亞神話中，Menrva 最引人注目的角色之一是她從 Tinia 的頭部誕生的傳說——此敘事直接對應希臘雅典娜從宙斯頭中出生的神話。伊特魯里亞版本的獨特之處在於，Menrva 出生時 Tinia 經歷了劇烈的頭痛，其他神祇（可能包括 Uni 或 Turms）協助接生，此場景在伊特魯里亞鏡子上被反覆描繪。
+### 從 Tinia 頭部出生
 
-Menrva 在 Tinia 的三雷電體系中扮演關鍵角色——她作為 Tinia 的顧問，在發出第二道雷電（懲戒雷電）前提供建議。這反映了伊特魯里亞神學中的「智慧約束權力」理念：即使是眾神之王也需要智慧的引導才能正確行使力量。Menrva 也是 Hercle 冒險故事中的保護者——她多次為 Hercle 提供武器與策略，如同雅典娜之於希臘英雄。
+多面銅鏡描繪 Menrva 自 [Tinia](Tinia.md) 頭中躍出的瞬間。題材和雅典娜的誕生相同，但在場幫忙的神祇用的是伊特魯里亞名字，例如 Thalna、Thanr 或 Ethausva，組合隨鏡子而異。
 
-Menrva 的另一個獨特功能涉及占卜——她掌管「鳥卜」（auspicia），即透過觀察鳥類飛行來解讀神意的技術。伊特魯里亞祭司在進行鳥卜前必須向 Menrva 獻祭，因為她被認為是鳥類語言與人類語言之間的翻譯者。
+### 神諭與崇拜地
+
+義大利國家伊特魯里亞博物館指出，維伊（Veii）的 Portonaccio 聖所和聖馬里內拉（Santa Marinella）附近的 Punta della Vipera 都有神諭活動，Portonaccio 並設有 Menerva 的祭壇與小神殿。地方文化單位的介紹認為 Punta della Vipera 的奉獻物顯示她有療癒與護產的能力。
+
+### 英雄的守護者
+
+銅鏡上常見她陪伴 [Hercle](../stories/Hercle伊特魯里亞冒險.md)。這和希臘瓶畫中雅典娜護持赫拉克勒斯的構圖相通。
+
+### 和希臘誕生故事的對照
+
+雅典娜從父神頭中出生的故事，見於赫西俄德《神譜》886–900、924 行：宙斯先娶墨提斯（Metis），得知她將生下勢均力敵的子女，便把懷孕的她吞入腹中，後來雅典娜從他的頭部誕生。伊特魯里亞銅鏡借用了「自頭部躍出」的畫面，但鏡面上出現的協助者另有本地名字。僅憑圖像，無法斷定伊特魯里亞人是否也講述吞下母親的前段情節。
+
+### 一位多面的女神
+
+武裝的外形容易讓人只把她看成戰神。然而聖所的神諭活動和奉獻物顯示，人們也向她詢問吉凶、祈求生育和健康。圖像學上的借用與地方崇拜的實際內容，需要分開看待。
 
 ## 跨文化對應
 
-- **希臘：** 雅典娜 (Athena) — 最直接的對應，二者共享從父神頭部誕生、智慧與戰爭雙重功能。
-- **羅馬：** 密涅瓦 (Minerva) — 伊特魯里亞 Menrva 經由羅馬吸收，成為工藝與智慧女神。
-- **埃及：** 奈特 (Neith) — 古埃及的戰爭與智慧女神，同樣與紡織和命運相關。
-- **北歐：** 芙蕾雅 (Freya) 與奧丁 (Odin) 的混合——既有戰爭的一面，又有魔法與智慧的面向。
-- **印度：** 薩拉斯瓦蒂 (Saraswati) — 智慧、音樂與藝術女神，但缺少戰爭面向。
-- **中國：** 女媧與九天玄女 — 女媧的創造智慧與九天玄女的兵法戰略可視為 Menrva 功能的分散對應。
+| 傳統 | 對應 | 異同 |
+|---|---|---|
+| 希臘 | 雅典娜 (Athena) | 自父神頭部出生、全副武裝、護持英雄；伊特魯里亞的崇拜另帶有神諭色彩 |
+| 羅馬 | 密涅瓦 (Minerva) | 名稱相近；密涅瓦特別受工匠行業奉祀 |
+| 埃及 | 奈特 (Neith) | 同為持武器的女神；兩者沒有傳承關係 |
 
 ## 相關神祇
 
-- **Tinia：** 父神，從其頭部誕生
-- **Uni：** 三主神的女性至尊
-- **Hercle：** Menrva 保護的英雄
-- **Aplu：** 預言神，與 Menrva 的預知功能重疊
+- [Tinia](Tinia.md)：父神
+- [Uni](Uni.md)：天后
+- [Hercle](../stories/Hercle伊特魯里亞冒險.md)：她常護持的英雄
 
 ## 出現在
 
-- 伊特魯里亞青銅鏡（出生場景與 Hercle 冒險）
-- 還願獻祭中的身體部位模型（醫療功能）
-- 鳥卜儀式記錄（羅馬文獻轉述）
+- 伊特魯里亞青銅鏡（出生場面與英雄故事）
+- Veii-Portonaccio 聖所與 Punta della Vipera
+
+## 參考文獻
+
+- Museo Nazionale Etrusco di Villa Giulia（ETRU）. "Luglio e la dea Menerva." https://www.museoetru.it/etru-at-home-aiser/luglio-e-la-dea-menerva
+- de Grummond, Nancy Thomson. *Etruscan Myth, Sacred History, and Legend*. University of Pennsylvania Museum of Archaeology and Anthropology, 2006.
+- de Grummond, Nancy Thomson, and Erika Simon, eds. *The Religion of the Etruscans*. University of Texas Press, 2006.
+- Hesiod, *Theogony* 886–900, 924.

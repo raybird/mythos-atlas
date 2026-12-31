@@ -21,7 +21,6 @@
 | [frashokereti-final-renovation](frashokereti-final-renovation.md) | frashokereti-final-renovation |
 | [gaokerena-saga](gaokerena-saga.md) | gaokerena-saga |
 | [garshasp-dragon-slayer](garshasp-dragon-slayer.md) | garshasp-dragon-slayer |
-| [gayomart-primal-bull](gayomart-primal-bull.md) | gayomart-primal-bull |
 | [gushtasp-conversion](gushtasp-conversion.md) | gushtasp-conversion |
 | [haoma-discovery](haoma-discovery.md) | haoma-discovery |
 | [hushang-fire-discovery](hushang-fire-discovery.md) | hushang-fire-discovery |

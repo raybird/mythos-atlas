@@ -2,7 +2,6 @@
 
 | 檔案 | 名稱 |
 |------|------|
-| [akhsar-akhsartag-twins](akhsar-akhsartag-twins.md) | akhsar-akhsartag-twins |
 | [atsamaz-magic-flute](atsamaz-magic-flute.md) | atsamaz-magic-flute |
 | [batradz-eternal-battle](batradz-eternal-battle.md) | batradz-eternal-battle |
 | [batradz-steel-body](batradz-steel-body.md) | batradz-steel-body |

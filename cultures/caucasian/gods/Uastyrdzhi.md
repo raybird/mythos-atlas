@@ -63,7 +63,7 @@
 - [圖提爾](Tutyr.md)
 - [巴拉斯提爾](Barastyr.md)
 - [誓火與背誓之罰](../comparisons/oath-perjury-cross-cultural.md)
-- [狼神比較](../comparisons/wolf-gods-cross-culture.md)
+- [狼神比較](../../../analyses/dogs-wolves-mythology.md)
 
 ## 參考文獻
 

@@ -1,41 +1,47 @@
-# Küyen — 馬普切月之女神
+# Küyen — 馬普切的月亮
 
-Küyen（奎延，亦作 Kueyen）是馬普切神話中的月亮女神，太陽神 Antü 的姊妹與配偶。她掌管潮汐、女性週期、生育與夜間的王國——在馬普切的宇宙觀中，她是夜晚的守護者，也是所有女性的原型與保護者。
+- **文化：** 馬普切神話 (Mapuche Mythology)
+- **職掌：** 月亮；與太陽 [Antü](Antü.md) 成對
 
-## 神格與屬性
+## 概述
 
-- **領域：** 月亮、潮汐、女性循環、生育、夜晚
-- **形象：** 銀白色光輝的女性面容，以月光編織夜晚
-- **配偶：** Antü（太陽神）——兩人處於永恆的追逐與分離之中
-- **聖時：** 月全食被視為 Antü 試圖吞沒 Küyen，但月亮總會從太陽口中逃脫
+馬普切語（Mapudungun）的 küyen（亦作 kuyen）指月亮，也指月份。在宗教觀念裡，月亮常和太陽成對，多被看成夫妻。民族誌學者法倫（Louis Faron）記錄的神名是 Küyen-fücha（月亮老翁）與 Küyen-kushe（月亮老嫗），太陽也有對應的一對；可見馬普切的神聖存在往往以男女、長幼成組出現，未必能簡化成一位「月亮女神」。各地說法並不相同。
 
-## 神話與崇拜
+## 神話事蹟
 
-### 永恆的追逐
+### 日月爭吵
 
-馬普切神話中，Antü 與 Küyen 共享一個複雜的關係——他們既是夫妻，也是永恆的追逐者。Antü 每日跨越天空追趕他的月亮妻子，但 Küyen 總是與他保持距離——他們的距離就是晝夜的界線。月食時，Antü 成功追上 Küyen 並試圖吞沒她——但她的光芒很快會從他的口中重新出現。馬普切人在月食時會敲擊金屬器皿、向天空射箭，以幫助 Küyen 從 Antü 口中逃脫。
+智利一個馬普切文化協會編寫的族語教材，記下這樣的講法：月亮與太陽原是夫妻，一起住在天界 wenu mapu。有一天月亮發現太陽親吻晨星（wüñelfe），上前質問，兩人動起手來，所以日月臉上都留著痕跡。月亮傷心地遠走，和星星同住，她的淚水像銀子般落下。星星為她舉行舞會，她重展笑顏，把眼淚送給馬普切婦女，成為她們的銀飾。太陽後來道歉，她原諒了，卻不再同住，於是一個在白天、一個在夜裡。
 
-### 月亮的週期與女性的生理
+這是當代整理給學習者的版本，不能代表古老或唯一的傳統。
 
-Küyen 的四個階段（新月→上弦→滿月→下弦）與馬普切女性的人生階段對應：新月為少女、上弦為年輕女性、滿月為母親、下弦為老年女性。馬普切 Maching（薩滿）在儀式中會呼喚 Küyen 的力量來協助婦女生育與治療。滿月之夜的儀式被認為擁有最強的靈力。
+### 為兒子求情
 
-### 潮汐的織女
+民俗採集者克斯勒-伊爾格（Bertha Koessler-Ilg）1954 年發表的故事裡，日月的大兒子們反叛父親，月亮替他們求情，太陽一度原諒。兒子故態復萌後，太陽把他們摔到地上，砸出深坑；月亮痛哭，淚水注滿坑洞，成為湖泊。
 
-居住在智利海岸的馬普切人（Lafkenche）將潮汐視為 Küyen 的呼吸——她的吸氣使海水退去，呼氣使潮水上漲。安地斯山脈雪水的融化也被認為與 Küyen 的節奏相關——融雪量在滿月前後達到高峰。這種「月亮—水—生命」的連結與全球神話中的月亮女神（希臘的塞勒涅、埃及的伊西斯、日本的月讀命）一致。
+### 月食
+
+馬普切語稱月食為 lan küyen，字面是「月亮死了」，指月亮暫時的死亡。
+
+同一教材接著說，晨星嫉妒日月仍彼此相愛，想闖入夜晚加害月亮，卻被星星擋住，從此懸在黑夜與白晝之間。這個故事也藉此說明銀飾的護身意義，以及男性應尊重女性。
 
 ## 跨文化對應
 
-| 馬普切 Küyen | 對應 | 文化 |
+| 馬普切 Küyen | 對應 | 異同 |
 |---|---|---|
-| 月亮女神、生育守護 | 塞勒涅 Selene / 阿耳忒彌斯 Artemis | 希臘 |
-| 太陽追趕月亮 | 阿波羅追趕達芙妮（追逐母題） | 希臘 |
-| 月食為太陽吞月 | 天狗食月傳說 | 中國 |
-| 月相與女性周期對應 | 現代語言中月經（menstruation）與月亮（moon）同源 | 印歐語系 |
-| 潮汐的織女 | 羅摩的月亮投射（印度潮汐信仰） | 印度 |
+| 與太陽為夫妻的月亮 | 印加的瑪瑪・基利亞 (Mama Killa) | 同為太陽之妻 |
+| 日月爭吵後分居 | 北極地區的日月追逐故事 | 都解釋日月不同時出現，起因不同 |
+| 月食是月亮之死 | 多種文化以天體受害解釋食象 | 馬普切的說法強調死亡是暫時的 |
+
+## 相關神祇
+
+- [Antü](Antü.md)：太陽
+- [Wangulen](Wangulen.md)：星靈
 
 ## 參考文獻
 
-- Grebe Vicuña, María Ester. "Cosmovisión mapuche." *Revista Chungara*, 1975.
-- Guevara, Tomás. *Folklore Araucano*. Santiago, 1911.
-- Koessler-Ilg, Bertha. *Cuentan los araucanos*. Buenos Aires, 1954.
-- Montecino Aguirre, Sonia. *Mitos de Chile*. 2015.
+- Grebe, María Ester, Sergio Pacheco, y José Segura. "Cosmovisión mapuche." *Cuadernos de la Realidad Nacional* 14 (1972): 46–.
+- Faron, Louis C. *Hawks of the Sun: Mapuche Morality and Its Ritual Attributes*. University of Pittsburgh Press, 1964.
+- Foerster, Rolf. *Introducción a la religiosidad mapuche*. Editorial Universitaria, 1993.
+- Zúñiga, Fernando. *Mapudungun: El habla mapuche*. Centro de Estudios Públicos.
+- Asociación Cultural Waiki Lafken. *Cuaderno pedagógico de retran*（Küyen ka Antü）. 2020. https://www.pueblosoriginarios.gob.cl/sites/www.pueblosoriginarios.gob.cl/files/2022-08/Cuaderno%20pedag%C3%B3gico%20de%20Retran.pdf

@@ -2,7 +2,6 @@
 
 | 檔案 | 名稱 |
 |------|------|
-| [Aide.md](Aide.md) | Aide |
 | [Amalur.md](Amalur.md) | Amalur |
 | [Atarrabi.md](Atarrabi.md) | Atarrabi |
 | [Eguzki.md](Eguzki.md) | Eguzki |
@@ -17,14 +16,11 @@
 | [Mairuak.md](Mairuak.md) | Mairuak |
 | [Mikelats.md](Mikelats.md) | Mikelats |
 | [Odei.md](Odei.md) | Odei |
-| [Orko.md](Orko.md) | Orko |
 | [Sorgin.md](Sorgin.md) | Sorgin |
 | [Sugaar.md](Sugaar.md) | Sugaar |
 | [Urtzi.md](Urtzi.md) | Urtzi |
 | [akerbeltz.md](akerbeltz.md) | akerbeltz |
 | [basajaun-lamiak.md](basajaun-lamiak.md) | basajaun-lamiak |
-| [jentilak-tartalo.md](jentilak-tartalo.md) | jentilak-tartalo |
-| [mari-sugaar.md](mari-sugaar.md) | mari-sugaar |
 | [mari.md](mari.md) | mari |
 
 ---

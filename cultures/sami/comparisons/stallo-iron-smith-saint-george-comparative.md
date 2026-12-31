@@ -65,7 +65,7 @@
 
 - [諾艾迪薩滿鼓的全球比較](noaidi-drum-global.md)
 - [薩米與北歐薩滿傳統比較](sami-norse-shamanism.md)
-- [西伊蒂（Sieidi）聖石的全球比較](sieidi-stones-global.md)
+- [西伊蒂（Sieidi）聖石的全球比較](../gods/Sieidi.md)
 - [北極薩滿主義的全球比較](arctic-shamanism-global.md)
 - [霍拉加勒斯與雷的起源](../stories/horagalles-thunder-origin.md)
 

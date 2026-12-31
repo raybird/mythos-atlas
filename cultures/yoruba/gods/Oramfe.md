@@ -60,7 +60,7 @@
 
 ## 相關頁面
 
-- [奧洛倫的創世命令](../stories/creation-obatala-oduduwa.md)
+- [奧洛倫的創世命令](../stories/obatala-creates-humans.md)
 - [奧貢](ogun.md)
 - [約魯巴文化總覽](../index.md)
 

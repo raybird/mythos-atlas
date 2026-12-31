@@ -55,7 +55,7 @@
 ## 相關頁面
 
 - [西埃迪神石供奉儀式](../stories/Sieidi神石供奉儀式.md)
-- [世界各地的聖石比較](../comparisons/sieidi-stones-global.md)
+- 世界各地的聖石比較
 - [水域之主與漁撈契約](../comparisons/aquatic-lords-fishing-contracts.md)
 - [薩米熊祭](../stories/bear-ritual.md)
 - [馬德拉卡](Madderakka.md)

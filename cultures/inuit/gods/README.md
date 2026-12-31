@@ -2,7 +2,6 @@
 
 | 檔案 | 名稱 |
 |------|------|
-| [Aipaloovik](Aipaloovik.md) | Aipaloovik |
 | [Akna](Akna.md) | Akna |
 | [Angakkuq](Angakkuq.md) | Angakkuq |
 | [Anguta](Anguta.md) | Anguta |
@@ -23,12 +22,10 @@
 | [Qiqirn](Qiqirn.md) | Qiqirn |
 | [Sedna](Sedna.md) | Sedna |
 | [Sila-Silap-Inua](Sila-Silap-Inua.md) | Sila-Silap-Inua |
-| [Sila](Sila.md) | Sila |
 | [Tekkeitsertok](Tekkeitsertok.md) | Tekkeitsertok |
 | [Tornarsuk](Tornarsuk.md) | Tornarsuk |
 | [Tulugak](Tulugak.md) | Tulugak |
 | [agloolik](agloolik.md) | agloolik |
-| [torngasoak](torngasoak.md) | torngasoak |
 
 ---
 *Auto-generated on 2026-09-26 10:51 UTC*

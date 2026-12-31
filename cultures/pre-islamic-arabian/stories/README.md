@@ -4,8 +4,6 @@
 |------|------|
 | [Ad族與Thamud族的毀滅](Ad族與Thamud族的毀滅.md) | Ad族與Thamud族的毀滅 |
 | [Al-Lat的月神廟與塔伊夫聖地](Al-Lat的月神廟與塔伊夫聖地.md) | Al-Lat的月神廟與塔伊夫聖地 |
-| [AlUzza在納赫拉的祭祀](AlUzza在納赫拉的祭祀.md) | AlUzza在納赫拉的祭祀 |
-| [Hubal與麥加黑石](Hubal與麥加黑石.md) | Hubal與麥加黑石 |
 | [Manat決定人類命運](Manat決定人類命運.md) | Manat決定人類命運 |
 | [Marib大壩的崩潰傳說](Marib大壩的崩潰傳說.md) | Marib大壩的崩潰傳說 |
 | [ZarqaaAlYamama女先知](ZarqaaAlYamama女先知.md) | ZarqaaAlYamama女先知 |

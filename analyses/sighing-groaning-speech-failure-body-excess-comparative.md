@@ -79,7 +79,7 @@ O 是情緒超過言語容量的溢出狀態（毛詩序的「言之不足」、
 
 - [嗓音之器：人聲、神聖發聲與謠言的跨文化神話學](voice-human-divine-utterance-comparative.md)
 - [哭泣與眼淚：淚水的跨文化神話比較](tears-weeping-myths-comparative.md)
-- [神聖呼吸：生命之氣的跨文化神話學](divine-breath-vital-force-comparative.md)
+- [神聖呼吸：生命之氣的跨文化神話學](lung-breath-gifted-life-comparative.md)
 - [噴嚏神話：呼吸、靈魂與吉凶預兆的跨文化比較](sneezing-breath-soul-omens-comparative.md)
 - [呵欠：空隙、傳染與靈魂通道的跨文化神話學](yawn-gap-contagion-comparative.md)
 

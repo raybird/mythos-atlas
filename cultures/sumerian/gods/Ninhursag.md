@@ -1,37 +1,45 @@
 # Ninhursag — 大地之母
 
-Ninhursag（寧胡爾薩格，意為「山岳之夫人」）是蘇美神話中的大地母神，司掌生育、土地與生命。她是安努納奇眾神中最古老的神祇之一，有時被稱為「眾神之母」。
+- **文化：** 蘇美神話 (Sumerian Mythology)
+- **職掌：** 生育、接生與母性
 
-## 神格與屬性
+## 概述
 
-Ninhursag 的名號多樣——除 Ninhursag 外，她也被稱為 **Ninmah**（尊貴夫人）、**Nintu**（生育之母）、**Aruru**（創造者）。在蘇美泥板中，她和恩基（Enki）共同參與人類的創造，掌管胎兒的成形與誕生。
+寧胡爾薩格（Ninhursag，「山嶺之夫人」）是蘇美的大母神。寧圖（Nintur）、寧瑪赫（Ninmah）等生育女神的名號常與她互通。她在造人與分娩的故事裡扮演產婆與母親，王者也常自稱受她哺育。
 
 ## 神話事蹟
 
-Ninhursag 最著名的神話見於《恩基與寧胡爾薩格》（Enki and Ninhursag）——恩基與她在 Dilmun（迪爾蒙，神聖樂園）結合，Ninhursag 以受孕的方式創造八種植物，但恩基食用這些植物後遭詛咒而重病。Ninhursag 最終心生憐憫，以自身法力治癒恩基的身體八個部位，創造出八位對應的治癒神祇。
+### 《恩基與寧胡爾薩格》
 
-她也以 Aruru 之名，協助恩基用黏土塑造人類，將眾神之血混入其中，使人類具有靈魂。
+故事發生在潔淨的迪爾蒙（Dilmun），那裡起初沒有甜水。[恩基](../../mesopotamian/gods/恩基.md)使淡水從地下湧出，田地生出穀物。其後他與寧胡爾薩格生下寧尼西格（Ninnisig），又接連與女兒、孫女交合，直到烏圖（Uttu）。寧胡爾薩格出手干預，用恩基的種子長出八種植物。恩基叫使者伊西穆德把它們一一摘來吃掉。寧胡爾薩格大怒，詛咒他：直到他死，她都不再以賜生的眼睛看他。
+
+恩基病倒，眾神束手無策。一隻狐狸向恩利爾討賞，設法把寧胡爾薩格請回來。她讓恩基坐在自己身邊，問他哪裡痛，每說一處就生下一位神：頭頂生阿布（Abu），頭髮生寧西基拉（Ninsikila），鼻生寧吉里烏圖德（Ningiriutud），口生寧卡西（Ninkasi，啤酒女神），喉生納齊（Nazi），臂生阿齊穆阿（Azimua），肋生寧提（Ninti），脅生恩沙格（Ensag）。
+
+蘇美語的「肋」是 ti，寧提的名字因此帶有諧音；有學者拿它和《創世記》裡肋骨造夏娃相比，但兩個故事的情節相去很遠。
+
+### 造人與接生
+
+《恩基與寧瑪赫》裡，寧瑪赫協助納瑪接生第一批人，之後又和恩基比試造人。阿卡德語《阿特拉哈西斯》裡，母神寧圖（又稱瑪米）以黏土混合被殺之神的血肉造出人類。
+
+兩篇蘇美作品都顯示她掌握生命的條件：她能使種子成為植物，能收回賜生的目光，也能讓病痛轉為新生的神祇。即使強如恩基，也得靠她才能復原。
 
 ## 跨文化對應
 
-| 蘇美 | 對應文化 | 神祇 | 說明 |
-|------|----------|------|------|
-| Ninhursag | 希臘神話 | Gaia（蓋亞） | 大地母神，眾神之母 |
-| Ninhursag | 埃及神話 | Nut（努特）或 Isis（伊西斯） | 生育與魔法女神 |
-| Ninhursag | 中國神話 | 女媧 | 造人、補天的地母神 |
-| Ninhursag | 印度神話 | Prithvi（普利緹維） | 大地女神 |
-| Ninhursag | 北歐神話 | Jörð（約德） | 大地女神，索爾之母 |
+| 傳統 | 女神 | 異同 |
+|---|---|---|
+| 希臘 | 蓋亞 (Gaia) | 大地母親；蓋亞是宇宙起源的力量，寧胡爾薩格更偏重接生與哺育 |
+| 中國 | 女媧 | 以土造人 |
+| 埃及 | 赫克特 (Heqet) | 助產女神 |
 
 ## 相關神祇
 
-- **配偶/伴侶：** Enki（恩基）
-- **子女：** 多種治癒神祇（如 Abu、Nintulla、Ninsutu 等八神）
-- **盟友：** Enlil（恩利爾）、Anu（安）
-- **聖地：** Dilmun（迪爾蒙）、Adab（阿達布）
+- [恩基](../../mesopotamian/gods/恩基.md)：伴侶與對手
+- 恩利爾：神王
+- 阿布、寧卡西、寧提等八神：治病詩中所生
 
-## 出現在
+## 參考文獻
 
-- 《恩基與寧胡爾薩格》（蘇美神話史詩）
-- 《恩基與寧瑪赫》（人類創造神話）
-- 《吉爾伽美什史詩》（以 Aruru 之名創造恩奇杜）
-- 多份蘇美神名表與獻祭文獻
+- "Enki and Ninḫursaĝa." *The Electronic Text Corpus of Sumerian Literature*, t.1.1.1. https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.1.1
+- "Enki and Ninmaḫ." *The Electronic Text Corpus of Sumerian Literature*, t.1.1.2. https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.1.2
+- Dalley, Stephanie. *Myths from Mesopotamia*. Oxford University Press.
+- Black, Jeremy, and Anthony Green. *Gods, Demons and Symbols of Ancient Mesopotamia: An Illustrated Dictionary*. British Museum Press, 1992.

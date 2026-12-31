@@ -7,7 +7,6 @@
 | [agemo-and-the-queen-mother](agemo-and-the-queen-mother.md) | agemo-and-the-queen-mother |
 | [aje-wealth-test](aje-wealth-test.md) | aje-wealth-test |
 | [babalu-aye-curse-redemption](babalu-aye-curse-redemption.md) | babalu-aye-curse-redemption |
-| [creation-obatala-oduduwa](creation-obatala-oduduwa.md) | creation-obatala-oduduwa |
 | [division-of-world](division-of-world.md) | division-of-world |
 | [ela-descent-of-gentle-character](ela-descent-of-gentle-character.md) | ela-descent-of-gentle-character |
 | [eshu-dual-color-hat](eshu-dual-color-hat.md) | eshu-dual-color-hat |
@@ -18,10 +17,8 @@
 | [ijapa-and-hare](ijapa-and-hare.md) | ijapa-and-hare |
 | [ikilo-sacred-covenant](ikilo-sacred-covenant.md) | ikilo-sacred-covenant |
 | [iku-orunmila-wager](iku-orunmila-wager.md) | iku-orunmila-wager |
-| [inle-tragic-love](inle-tragic-love.md) | inle-tragic-love |
 | [moremi-legend](moremi-legend.md) | moremi-legend |
 | [nana-buluku-world-order](nana-buluku-world-order.md) | nana-buluku-world-order |
-| [oba-river-sacrifice](oba-river-sacrifice.md) | oba-river-sacrifice |
 | [oba-sacrifice](oba-sacrifice.md) | oba-sacrifice |
 | [obatala-creates-humans](obatala-creates-humans.md) | obatala-creates-humans |
 | [obatala-liberation](obatala-liberation.md) | obatala-liberation |
@@ -44,7 +41,6 @@
 | [oshossi-hunting](oshossi-hunting.md) | oshossi-hunting |
 | [oshun-brings-orishas-to-earth](oshun-brings-orishas-to-earth.md) | oshun-brings-orishas-to-earth |
 | [oshun-deep-sea-journey](oshun-deep-sea-journey.md) | oshun-deep-sea-journey |
-| [oshun-mirror](oshun-mirror.md) | oshun-mirror |
 | [oshun-shango-marriage](oshun-shango-marriage.md) | oshun-shango-marriage |
 | [oshun-water-journey](oshun-water-journey.md) | oshun-water-journey |
 | [oshun-yemaya-contest](oshun-yemaya-contest.md) | oshun-yemaya-contest |

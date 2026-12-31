@@ -86,7 +86,7 @@
 ## 延伸閱讀
 
 - [全球的龍與蛇](../analyses/dragons-and-serpents-global.md)
-- [虹蛇神話](../analyses/rainbow-serpent-myths-comparative.md)
+- [虹蛇神話](../analyses/rainbow-myths-comparative.md)
 - [環繞世界的巨蛇](../analyses/world-serpent-cosmic-encircler-comparative.md)
 - [獻給龍的新娘](../analyses/dragon-bride-virgin-sacrifice-comparative.md)
 - [播種龍牙的戰士](../analyses/sowing-dragon-teeth-warriors-comparative.md)
