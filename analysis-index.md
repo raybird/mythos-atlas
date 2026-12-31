@@ -734,3 +734,4 @@
 | 734 | analyses/writing-brush-comparative.md | 毛筆與書寫之筆：跨文化書寫工具神話比較 |
 | 735 | analyses/divine-image-captivity-theological-migration-comparative.md | 神像擄掠與神意遷移：神聖臨在的移動、流亡與歸還跨文化比較研究 |
 | 736 | analyses/library-comparative.md | 書籍與圖書館母題：跨文化知識之藏神話比較 |
+| 737 | analyses/tripod-ding-comparative.md | 鼎與三足鼎母題：跨文化神聖器皿神話比較 |
