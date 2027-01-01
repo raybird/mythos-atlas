@@ -12,6 +12,7 @@ Usage（在主目錄執行）:
 """
 
 import datetime
+import fcntl
 import html
 import http.client
 import json
@@ -36,6 +37,7 @@ RECORDS = PROGRESS / 'mythos-enrich'
 MAX_PENDING = 3       # 等待審閱的分支達此數就不再產出
 MAX_ATTEMPTS = 2      # 同一頁沒有結論時最多試幾次
 MAX_MINUTES = 50      # Wukong 在 60 分鐘強制中止回合，留時間收尾
+ROUND_MINUTES = 60    # 一個回合最長多久；同一回合內重複 start 不換頁
 MIN_SOURCES = 2
 MIN_CHECKS = 5
 MAX_SENTENCES = 3     # 一項查證最多涵蓋幾句，避免整段貼上充數
@@ -107,11 +109,24 @@ def start(kind):
     TREES.mkdir(parents=True, exist_ok=True)
     RECORDS.mkdir(parents=True, exist_ok=True)
     if state_path(kind).exists():
+        try:
+            state = load_state(kind)
+        except Stop as e:
+            print(e)
+            state = None
+        if state and minutes_since(state['started']) < ROUND_MINUTES and Path(state['worktree']).is_dir():
+            print('OK 這一輪已經開始過，沿用同一份工作，不必再執行 start')
+            return show(kind, state)
+    ended = TREES / f'{kind}.ended'
+    if state_path(kind).exists():
         print('上一輪沒有收尾，先收尾：')
         try:
             finish(kind)
         except Stop as e:
             print(e)
+        ended.unlink(missing_ok=True)       # 收的是上一輪，不算這一輪結束
+    if ended.exists() and minutes_since(ended.stat().st_mtime) < ROUND_MINUTES:
+        raise Stop(f'STOP 這一輪已經收尾，不再開始（人要提早重跑就刪掉 {ended}）')
     git('fetch', '--prune', 'origin')
     waiting = pending_branches()
     if len(waiting) >= MAX_PENDING:
@@ -131,13 +146,25 @@ def start(kind):
         with open(RECORDS / 'attempted.txt', 'a', encoding='utf-8') as f:
             f.write(page + '\n')
     save_state(kind, state)
-    print(f'OK\n分支：{branch}\n工作目錄：{tree}')
+    print('OK')
+    show(kind, state, busy)
+
+
+def minutes_since(moment):
+    return (time.time() - moment) / 60
+
+
+def show(kind, state, busy=None):
+    tree, page = Path(state['worktree']), state.get('page')
+    print(f'分支：{state["branch"]}\n工作目錄：{tree}')
     if page:
         print(f'頁面：{tree / page}\n頁面代號（紀錄的 file 欄）：{page}\n紀錄檔：{state["record"]}')
         triage = json.loads((tree / 'docs/content-quality/triage.json').read_text(encoding='utf-8'))
         points = [p for e in triage if e['file'] == page for p in e['points']]
         print('初篩線索：' + ('；'.join(points) or '無，整頁照查'))
     else:
+        if busy is None:
+            busy = pending_files(pending_branches())
         taken = sorted(f for f in busy if f.startswith('analyses/') and not f.endswith('README.md'))
         print('待審中、要避開的文章：' + ('、'.join(taken) or '無'))
 
@@ -168,6 +195,8 @@ def check_record(state):
             bad.append(f'checks 第 {i} 項不符，或缺 claim')
         elif c in sourced and (not str(c.get('quote', '')).strip() or not re.match(r'https?://', str(c.get('url', '')))):
             bad.append(f'checks 第 {i} 項缺 url 或 quote')
+        elif c in sourced and re.search(r'[A-Za-z0-9]{40}', c['quote']):
+            bad.append(f'checks 第 {i} 項的原句沒有空格，要照網頁原樣複製，人才讀得懂')
         elif c in sourced and NOT_SOURCE.search(c['url']):
             bad.append(f'checks 第 {i} 項的網址是搜尋結果頁或本庫自己，要換成來源頁')
     if len(notes) > MAX_NOTES:
@@ -308,7 +337,7 @@ def run(tree, *args):
 def submit(kind):
     state = load_state(kind)
     tree = Path(state['worktree'])
-    minutes = (time.time() - state['started']) / 60
+    minutes = minutes_since(state['started'])
     if minutes > MAX_MINUTES:
         raise Stop(f'擋下：已過 {minutes:.0f} 分鐘，不提交，執行 finish')
     done = state.get('commit')
@@ -386,6 +415,7 @@ def finish(kind):
                 f.write(state['page'] + '\n')
         print(f'已收尾的頁面：{state["page"]}\n判定：{verdict if verdict in VERDICTS else "沒有紀錄"}')
     state_path(kind).unlink()
+    (TREES / f'{kind}.ended').touch()
     print('OK 已收尾：' + (f'{branch} 已推送，等待審閱' if pushed else
                        f'{branch} 已提交但推不上去，保留在本機：{error}' if commit else '沒有提交，分支已刪除'))
 
@@ -398,8 +428,15 @@ def main(argv):
     if len(argv) != 2 or argv[0] not in ('start', 'check', 'submit', 'finish') or argv[1] not in ('enrich', 'analysis'):
         print(__doc__)
         return 2
+    TREES.mkdir(parents=True, exist_ok=True)
+    with open(TREES / f'{argv[1]}.lock', 'w') as lock:      # 兩個 subagent 同時執行時排隊
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        return run_command(*argv)
+
+
+def run_command(command, kind):
     try:
-        {'start': start, 'check': check, 'submit': submit, 'finish': finish}[argv[0]](argv[1])
+        {'start': start, 'check': check, 'submit': submit, 'finish': finish}[command](kind)
     except Stop as e:
         print(e)
         return 1

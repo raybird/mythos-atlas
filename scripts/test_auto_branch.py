@@ -79,6 +79,16 @@ class AutoBranch(unittest.TestCase):
         self.assertEqual(p.returncode, code, p.stdout)
         return p.stdout
 
+    def next_round(self, kind='enrich'):
+        """把時間往前推到下一個回合。"""
+        trees = self.space / 'worktrees'
+        (trees / f'{kind}.ended').unlink(missing_ok=True)
+        try:
+            state = self.state(kind)
+        except (FileNotFoundError, ValueError):
+            return
+        (trees / f'{kind}.json').write_text(json.dumps({**state, 'started': state['started'] - 7200}), encoding='utf-8')
+
     def state(self, kind='enrich'):
         return json.loads((self.space / 'worktrees' / f'{kind}.json').read_text(encoding='utf-8'))
 
@@ -110,6 +120,7 @@ class AutoBranch(unittest.TestCase):
         self.assertIn('verification: partial\nverified_on: 2', self.git('show', f'origin/{s["branch"]}:{A}'))
         self.assertFalse(Path(s['worktree']).exists())
         self.remote_master_unchanged()
+        self.next_round('enrich')
         self.call('start', 'enrich')
         self.assertEqual(self.state()['page'], B)       # 待審的頁不再選
 
@@ -196,9 +207,32 @@ class AutoBranch(unittest.TestCase):
         text = PAGE + '## 參考文獻\n\n### 原始文獻\n\n- 這一行是書目所以不必逐句查證\n\n## 補充\n\n這一句在書目之後仍要查證。\n'
         self.assertEqual(sentences(text), ['這一句在書目之後仍要查證。'])
 
+    def test_repeated_start_keeps_the_same_page(self):
+        self.call('start', 'enrich')
+        first = self.state()
+        self.edit(A)
+        for _ in range(3):
+            out = self.call('start', 'enrich')
+            self.assertIn('已經開始過', out)
+            self.assertIn(first['record'], out)
+        self.assertEqual(self.state(), first)
+        self.assertIn('改', (Path(first['worktree']) / A).read_text(encoding='utf-8'))
+        self.call('finish', 'enrich')
+        self.assertIn('STOP 這一輪已經收尾', self.call('start', 'enrich', code=1))
+        tried = (self.space / '.wukong/progress/mythos-enrich/attempted.txt').read_text(encoding='utf-8')
+        self.assertEqual(tried.splitlines(), [A])
+
+    def test_squashed_quote_is_rejected(self):
+        self.call('start', 'enrich')
+        s = self.record()
+        good = json.loads(Path(s['record']).read_text(encoding='utf-8'))['checks']
+        self.record(checks=good + [{**good[0], 'quote': 'thesnakemotherscordcalledtoonfillerfillerfillerfiller'}])
+        self.assertIn('沒有空格', self.call('check', 'enrich', code=1))
+
     def test_page_without_conclusion_is_tried_twice(self):
         picked = []
         for _ in range(3):
+            self.next_round('enrich')
             self.call('start', 'enrich')
             picked.append(self.state()['page'])
             self.call('finish', 'enrich')
@@ -208,6 +242,7 @@ class AutoBranch(unittest.TestCase):
     def test_withdraw_is_done_and_interrupted_run_is_cleaned(self):
         self.call('start', 'enrich')
         self.record(verdict='withdraw')
+        self.next_round('enrich')
         self.assertIn('先收尾', self.call('start', 'enrich'))
         self.assertEqual(self.state()['page'], B)
         self.assertEqual(len(self.git('worktree', 'list').splitlines()), 2)
@@ -231,6 +266,7 @@ class AutoBranch(unittest.TestCase):
         old.write_text('好' * 400 + '\n', encoding='utf-8')
         self.call('submit', 'analysis')
         self.call('finish', 'analysis')
+        self.next_round('analysis')
         self.call('start', 'analysis')
         self.edit('analyses/new.md', '新\n', 'analysis')
         self.edit(A, '改\n', 'analysis')
@@ -247,6 +283,7 @@ class AutoBranch(unittest.TestCase):
         self.call('submit', 'enrich', code=1)
         self.assertIn('保留在本機', self.call('finish', 'enrich'))
         self.assertIn(s['branch'], self.git('branch', '--list', 'auto/*'))
+        self.next_round('enrich')
         self.call('start', 'enrich')
         self.record()
         self.edit(B)
@@ -273,6 +310,7 @@ class AutoBranch(unittest.TestCase):
             Path(s['record']).write_text(bad)
             self.assertIn('擋下', self.call('submit', 'enrich', code=1))
         (self.space / 'worktrees' / 'enrich.json').write_text('')
+        self.next_round('enrich')
         self.call('start', 'enrich')
 
     def test_indexes_built_by_executor_and_deletion(self):
@@ -282,6 +320,7 @@ class AutoBranch(unittest.TestCase):
         self.edit('analyses/README.md', '9\n', 'analysis')
         self.call('submit', 'analysis')
         self.call('finish', 'analysis')
+        self.next_round('analysis')
         self.call('start', 'analysis')
         (Path(self.state('analysis')['worktree']) / 'analyses/README.md').unlink()
         (Path(self.state('analysis')['worktree']) / 'analyses/old.md').unlink()
