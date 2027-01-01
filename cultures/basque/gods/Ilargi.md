@@ -1,48 +1,43 @@
-# 伊拉爾吉 (Ilargi / Ilazki / Iralei / Lare)
+# 伊拉爾吉 (Ilargi / Illargi / Illazki / Iratargi)
 
 - **文化：** 巴斯克神話 (Basque Mythology)
-- **職掌：** 月亮之神、夜晚與潮汐、女性生育、魔法與秘密
+- **職掌：** 月亮、亡魂、生長週期
 
 ## 概述
 
-Ilargi（也作 Ilazki、Iralei、Lare，巴斯克語原意為「亡者的光芒」）是巴斯克神話中的月亮之神。與 Eguzki（太陽神）相對，Ilargi 掌管夜晚、生育、魔法、潮汐，以及人類的潛意識世界。Ilargi 在某些地區被視為女神，在某些地區被視為男神——此性別二元性反映了月亮本身轉換的自然特徵。
-
-Ilargi 有一個顯著特徵：她的臉上有永久性的傷痕或黑斑——在巴斯克傳說中，這是她與 Eguzki 爭吵時留下的印記。月亮上的陰影被解釋為 Ilargi 的臉龐的傷疤。
+Ilargi 是巴斯克語的「月亮」，在民間信仰中被人格化為女性。各地名稱不一，巴蘭迪亞蘭（J. M. de Barandiaran）列舉了 illargi、iratargi、idetargi、illazki、argizagi 等形式。詞的後半 argi 意為「光」；前半有人聯繫到「月份」（illa），也有人聯繫到「死亡」（hil），因而把月名解釋為「亡者之光」。巴蘭迪亞蘭記錄了月亮照亮亡魂的信仰，但詞源本身仍屬推測。
 
 ## 神話事蹟
 
-Ilargi 與 Eguzki 的關係構成了巴斯克神話的核心二元結構：
+### 祖母月亮
 
-**第一種敘事（兄妹型）：** Ilargi 與 Eguzki 為 Mari 所生的雙胞胎，負責交替照亮世界。但 Ilargi 總是嫉妒 Eguzki 的強光——當她試圖模仿 Eguzki 過度發光時，Eguzki 以泥土扔向她的臉，產生了月亮上的暗影。
+民歌與兒歌把月亮和太陽都稱作 amandre（祖母、老夫人）。在阿塔溫（Ataun）一帶，人們看到月亮從東邊山上升起時，會對她說：「月亮祖母，天上有什麼消息？」巴蘭迪亞蘭在馬尼亞里亞（Mañaria）也聽到一種說法：大地是她的母親。許多地方把月亮指給孩子看，說那是天主的面容，並在月出時誦唸《又聖母經》一類的禱詞。
 
-**第二種敘事（夫妻型）：** Ilargi 原為 Eguzki 的妻子，但因與 Basajaun（森林野人）的曖昧關係被 Eguzki 發現，Eguzki 將她永遠驅逐到夜晚的領域。巴斯克人認為新月（ilberri）是 Ilargi 與 Eguzki 短暫和解的日子。
+### 亡魂與生長
 
-Ilargi 對女性的影響尤為強大——巴斯克婦女會在滿月時進行生育儀式，將白布鋪在月光下以獲得懷孕的力量。月亮也被視為死者靈魂的接收者——因此 Ilargi 的名字本身意為「亡者的光芒」，在葬禮上人們望向月亮為逝者祈禱。
+巴蘭迪亞蘭記錄，人們相信燭火能為逝者的靈魂照明，而 argizagi 正是月亮的名稱之一；照亮亡魂的觀念因此同時繫於燭光與月光。月亮與死者的命運有關：相傳在上弦（月漸盈）時去世的人運氣較好。月亮盈虧也被認為影響植物與牲畜，例如月盈時出生的幼畜是雄性，月虧時出生的是雌性。星期五（ostirala）則被巴蘭迪亞蘭視為可能奉獻給月亮的日子，這一天不宜開始重要工作。
 
-月蝕（Ilargi-oste）被解釋為 Ilargi 被惡靈或蛇攻擊——巴斯克人同樣以敲擊金屬器皿的方式試圖拯救月亮，與菲律賓 Bakunawa 神話的驅趕儀式驚人地一致。
+### 日月夫妻
+
+戈爾貝亞山（Gorbeia）一帶流傳另一種故事：太陽與月亮是夫妻。月亮暗示並非只有太陽的光能造福大地，太陽發怒，把燒紅的炭火擲在她臉上，留下月夜裡仍看得見的疤痕。月亮驚逃，太陽一直追趕，所以兩者至今仍前後相隨：白天太陽溫暖大地，夜裡月亮以露水覆蓋大地。
 
 ## 跨文化對應
 
-| 文化 | 對應神祇 | 共享特徵 |
+以下為母題類比，並非傳承關係。
+
+| 文化 | 對應神祇 | 可比之處 |
 |------|---------|---------|
-| 希臘 | Selene（月神，駕著雙馬車穿越夜空） | 月光對女性的生殖力量、月相的規律 |
-| 埃及 | 托特（Thoth，月神，智慧與書寫之神） | 月相與時間計算、夜間知識的來源 |
-| 中國 | 嫦娥（月神，居住在月亮上的孤獨女性） | 月亮的女性關聯、孤獨與思念的象徵 |
-| 菲律賓 | Mayari（月神，臉上有一隻受傷的眼睛） | 臉上受創後月相產生的平行結構 |
-| 日本 | 月讀命（Tsukuyomi，月神，男性） | 性別的流動性；夜與日不可調和的對立 |
-| 北歐 | Máni（月神，男性，被狼追趕） | 月亮被攻擊/傷害的神話動機 |
+| 希臘 | 塞勒涅（Selene） | 月亮人格化為女性 |
+| 北歐 | Máni 與 Sól | 日月成對、追逐不休（北歐的月為男性） |
+| 菲律賓 | Mayari | 月亮因衝突受傷、留下痕跡 |
 
 ## 相關神祇
 
-- 兄弟／配偶：Eguzki（太陽神，Ilargi 的對手與伴侶）
-- 母親：Mari（大地女神，生育了 Ilargi 與 Eguzki）
-- 潛在情人：Basajaun（森林之主，與 Ilargi 的禁忌關係）
-- 象徵：柳樹（巴斯克傳統中柳樹吸收月光，用於魔法儀式）
-- 節日：月圓之夜（Ilgora）為巴斯克女巫（sorginak）聚會之日
+- **Eguzki**：太陽，在上述故事中是月亮的配偶
+- **Lur（大地）**：部分說法中日月的母親，參見 [Amalur](Amalur.md)
 
 ## 參考文獻
 
-- Barandiarán, J.M. de. *Mitología Vasca*, 1960
-- Ortiz-Osés, A. *El matriarcalismo vasco*, 1980
-- Webster, W. *Basque Legends*, 1877
-- Hualde, J.I. *Basque Mythology: An Introduction*, 1993
+- Barandiaran, José Miguel de. "Euskal-Mitologia"（1955），巴斯克大學 Barandiaran 講座數位典藏。
+- Etxebarria, Juan Manuel. "The Sun, the Moon and the Earth." Labayru Fundazioa, 2018（取材自其 *Gorbeia inguruko etno-ipuin eta esaundak*, 1995）。
+- Ramos, M. G. "On Basque Astronymy"（Blas Pedro Uberuaga 英譯），*Buber's Basque Page*。

@@ -11,7 +11,6 @@
 | [Pania-of-the-Reef](Pania-of-the-Reef.md) | Pania-of-the-Reef |
 | [Tāwhirimātea的復仇之戰](Tāwhirimātea的復仇之戰.md) | Tāwhirimātea的復仇之戰 |
 | [matariki-new-year-stars](matariki-new-year-stars.md) | matariki-new-year-stars |
-| [matawhero-tinirau-whale](matawhero-tinirau-whale.md) | matawhero-tinirau-whale |
 | [maui-fishes-north-island](maui-fishes-north-island.md) | maui-fishes-north-island |
 | [maui-seeks-immortality](maui-seeks-immortality.md) | maui-seeks-immortality |
 | [maui-slows-sun](maui-slows-sun.md) | maui-slows-sun |

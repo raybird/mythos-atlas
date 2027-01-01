@@ -6,7 +6,6 @@
 | [amalur-creation.md](amalur-creation.md) | amalur-creation |
 | [basajaun-civilization.md](basajaun-civilization.md) | basajaun-civilization |
 | [basque-first-forge.md](basque-first-forge.md) | basque-first-forge |
-| [basque-flood-myth.md](basque-flood-myth.md) | basque-flood-myth |
 | [eguzki-ilargi-birth.md](eguzki-ilargi-birth.md) | eguzki-ilargi-birth |
 | [eguzkilore-legend.md](eguzkilore-legend.md) | eguzkilore-legend |
 | [galtzagorriak-bayonne-box.md](galtzagorriak-bayonne-box.md) | galtzagorriak-bayonne-box |

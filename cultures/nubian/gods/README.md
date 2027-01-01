@@ -15,7 +15,6 @@
 | [Khnum](Khnum.md) | Khnum |
 | [Isis-of-Philae](Isis-of-Philae.md) | Isis-of-Philae |
 | [Khonsu](Khonsu.md) | Khonsu |
-| [Makedeke](Makedeke.md) | Makedeke |
 | [Mandulis](Mandulis.md) | Mandulis |
 | [Menhit](Menhit.md) | Menhit |
 | [Mut](Mut.md) | Mut |
@@ -24,7 +23,6 @@
 | [Royal-Cult](Royal-Cult.md) | Royal-Cult |
 | [Satis](Satis.md) | Satis |
 | [Sebiumeker-Dedun](Sebiumeker-Dedun.md) | Sebiumeker-Dedun |
-| [Upuat](Upuat.md) | 烏普阿特（Upuat）—「白者」：第一急流地帶的沙漠與邊界守護神 |
 | [arensnuphis](arensnuphis.md) | arensnuphis |
 
 ---

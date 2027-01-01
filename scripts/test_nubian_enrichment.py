@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CULTURE = "nubian"
 
 NEW_PAGES = {
-    "gods": ["Upuat.md"],
+    "gods": [],
     "stories": ["nastasen-dream-investiture.md"],
     "comparisons": ["foreign-conqueror-divine-investiture-comparative.md"],
 }

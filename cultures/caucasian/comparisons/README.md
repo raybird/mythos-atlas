@@ -8,7 +8,6 @@
 | [caucasian-storm-rain-gods-cross-cultural](caucasian-storm-rain-gods-cross-cultural.md) | caucasian-storm-rain-gods-cross-cultural |
 | [divine-smith-comparative](divine-smith-comparative.md) | divine-smith-comparative |
 | [fire-theft-prometheus-caucasian-comparative](fire-theft-prometheus-caucasian-comparative.md) | fire-theft-prometheus-caucasian-comparative |
-| [invulnerable-hero-weakness](invulnerable-hero-weakness.md) | invulnerable-hero-weakness |
 | [musical-heroes-comparative](musical-heroes-comparative.md) | musical-heroes-comparative |
 | [nart-cauldron-comparative](nart-cauldron-comparative.md) | nart-cauldron-comparative |
 | [nart-greek-epic](nart-greek-epic.md) | nart-greek-epic |
@@ -26,7 +25,6 @@
 | [caucasian-storm-rain-gods-cross-cultural](caucasian-storm-rain-gods-cross-cultural.md) | caucasian-storm-rain-gods-cross-cultural |
 | [divine-smith-comparative](divine-smith-comparative.md) | divine-smith-comparative |
 | [fire-theft-prometheus-caucasian-comparative](fire-theft-prometheus-caucasian-comparative.md) | fire-theft-prometheus-caucasian-comparative |
-| [invulnerable-hero-weakness](invulnerable-hero-weakness.md) | invulnerable-hero-weakness |
 | [musical-heroes-comparative](musical-heroes-comparative.md) | musical-heroes-comparative |
 | [nart-cauldron-comparative](nart-cauldron-comparative.md) | nart-cauldron-comparative |
 | [nart-greek-epic](nart-greek-epic.md) | nart-greek-epic |

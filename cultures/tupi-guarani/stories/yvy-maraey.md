@@ -1,61 +1,41 @@
-# 無邪之地：南美版的失落天堂 (Yvy Marãe'ỹ: The Land Without Evil)
+# 無惡之地 (Yvy Marãe'ỹ: The Land Without Evil)
 
 - **文化：** 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology)
 
 ## 故事背景
 
-Yvy Marãe'ỹ（瓜拉尼語：yvy = 土地 + marã = 邪惡／破壞 + e'ỹ = 沒有——「無邪之地」）是圖皮-瓜拉尼神話中的核心理想——一片從未被人類觸及的純淨土地。這不是一個死後世界，而是一個在地理上真實存在（或在神話地理中可達）的樂園，位於東方海洋的彼岸。圖皮-瓜拉尼人對 Yvy Marãe'ỹ 的信仰強烈到在歷史上引發了多次大規模的集體遷徙——整個部落在先知（karai）的帶領下向東遷移以尋找無邪之地。
+Yvy marã e'ỹ 常譯作「無惡之地」，這個譯法來自民族學者尼穆恩達茹（Curt Nimuendajú）。蒙托亞（Montoya）的舊瓜拉尼語辭典中，相關說法有「未受破壞的土地」之意，後來的研究者因此指出它的含義不只一種。另一個相關詞是 yvy ju，「黃金之地」。
+
+一般敘述把它說成沒有飢餓、戰爭與疾病的樂土。這個觀念在不同群體、不同時代的內容並不一致，尼穆恩達茹記錄的材料主要屬於阿帕波庫瓦瓜拉尼人等群體，不宜直接套用到所有圖皮-瓜拉尼人身上。
 
 ## 情節
 
-### 第一章：Nhanderuvucu 的承諾
+### 大地將壞的預告
 
-在創世的開端，Nhanderuvucu（至高神）創造了世界與人類。他將人類安置在 Yvy Pyau（新世界）中——這是一片美好的土地，但 Nhanderuvucu 知道人類最終會學會破壞與欺騙。
+尼穆恩達茹記錄，大約 1820 年代到 1910 年代，有幾批瓜拉尼人（包括阿帕波庫瓦人）向東往聖保羅海岸遷移。他把原因歸於宗教：薩滿預見世界將毀滅，帶領追隨者前往無惡之地。
 
-所以他在東方保留了一塊從未受過的區域——Yvy Marãe'ỹ。他對第一批人類說：「如果你們尋找我，不要往上看——我不在那裡。往東方走，越過山脈與海洋，那是我真正的家。」
+阿帕波庫瓦的神話裡也有對應的情節：造地者警告巫者吉拉伊波提（Guyraypotý）大地要壞了，眾人起舞多年；大地從西邊崩落，他帶家人向東走到海邊，大水來時在木屋中歌舞，屋子浮起升到天門。詳見[尼安德魯武蘇](../gods/Nhanderuvucu.md)。
 
-### 第二章：人類的墮落
+### 活著抵達的可能
 
-隨著人類數量增加，他們學會了戰爭、偷竊與土地爭奪。Nhanderuvucu 的預言實現了。首領們開始互相殺戮，祭司們開始以神的名義要求祭品。
+法國人類學者埃萊娜・克拉斯特（Hélène Clastres）主張，對圖皮人而言，這片土地是活人可以連同身體一起抵達的地方，不必先經過死亡。一些描述把它設想為東方大西洋中的島嶼，要到達那裡需要修持圓滿（aguyje）。
 
-一位名為 Karai（先知）的老人記得 Nhanderuvucu 的承諾。他站在部落中央宣布：「這裡的世界已經壞了。鳥不再歌唱、河水變苦、土地不再豐饒。這是 Yvy Pora（腐爛的世界）。我們必須離開這裡。」
+### 一個仍在討論的題目
 
-### 第三章：向東方的遷徙
-
-Karai 帶領他的族人向日落的反方向（東方）前進。他們穿越叢林、越過大河。一路上許多人放棄了——他們留下來，被森林吞噬。但 Karai 的步伐從未停止。
-
-他告訴追隨者：「你們會問：土地在哪裡？我看不到。但我告訴你們——當你們到達時，你們不需要看到，你們會知道。」
-
-在旅程中，Nhanderuvucu 賜予追隨者永生——他們不再衰老、不需要睡眠與進食。這是通往無邪之地的道路上最後的準備——放下肉體需求。
-
-### 第四章：到達（永遠無法講述的結局）
-
-故事的結局是開放式的：沒有一個從 Yvy Marãe'ỹ 返回的敘述者。那些到達的人不會回來——因為無邪之地是一條單行道。瓜拉尼口傳傳統說，無數的部落在不同的時間點穿越了看不見的邊界，進入了沒有破壞、沒有謊言、沒有飢餓的世界。
-
-至今在某些瓜拉尼村莊中，老人們仍然在特定的月相凝視東方海平面，等待 Yvy Marãe'ỹ 再次向人類敞開大門。
+梅特羅（Alfred Métraux）曾以阿帕波庫瓦的遷徙為線索，解釋更早的圖皮-瓜拉尼遷徙，不過他也認為殖民時期多數遷移是為了躲避葡萄牙人。後來的研究對「一以貫之的追尋」提出質疑：龐帕（Cristina Pompa）批評把各地各時的運動併成一個「無惡之地神話」；門德斯（Rafael Fernandes Mendes Júnior）檢視十六、十七世紀史料後，認為證據不足以支持從那時延續至今的單一追尋。歷史學者諾伊曼（Eduardo Neumann）則強調瓜拉尼人的遷移與土地問題有關。
 
 ## 跨文化平行
 
-| 文化 | 對應樂園 | 比較 |
-|------|---------|------|
-| 希伯來 | 伊甸園（Gan Eden） | 人類被驅逐後不能回去；圖皮為可達的樂園 |
-| 希臘 | 埃律西昂（Elysium，英雄死後之所） | 死後世界 vs 圖皮的生前可達 |
-| 凱爾特 | 阿瓦隆（Avalon，蘋果島） | 西方海洋中的樂園島（與圖皮的東方完全相反） |
-| 中國 | 蓬萊仙島 | 東海中的神仙居所、不死藥；方向一致但功能不同 |
-| 印度 | Uttarakuru（北部福地） | 完美的土地、沒有疾病與痛苦 |
-| 阿茲特克 | Tlalocan（雨神樂園） | 自然豐饒之地、為特殊死亡者保留 |
-
-## 相關主題
-
-- 黃金時代（Golden Age）
-- 天堂追尋（Quest for Paradise）
-- 千禧年運動（Millenarian Movement）
-- 殖民時代的瓜拉尼耶穌會聚居地對 Yvy Marãe'ỹ 信仰的挪用與壓制
+| 傳統 | 對應樂土 | 比較 |
+|---|---|---|
+| 希伯來 | 伊甸園 | 人被逐出後不得返回；無惡之地則被想像為可以前往 |
+| 希臘 | 埃律西昂 (Elysium) | 多為亡者或受眷顧者的歸宿 |
+| 中國 | 蓬萊仙島 | 同樣位於東方海上，以長生為號召 |
 
 ## 參考文獻
 
-- Métraux, A. *The Tupi-Guarani*, 1948
-- Nimuendaju, C. *The Apinayé*, 1939（遷徙現象記錄）
-- Clastres, H. *The Land-Without-Evil: Tupi-Guarani Prophetism*, 1975
-- Cadogan, L. *Ayvu Rapyta: Textos míticos de los Mbyá-Guaraní del Guairá*, 1959
-- Schaden, E. *Aspectos fundamentais da cultura guarani*, 1954
+- Mendes Júnior, Rafael Fernandes. "Cartografias dos deslocamentos Guarani: séculos XVI e XVII." *Mana* 28, no. 2 (2022). https://scielo.br/j/mana/a/V6jQBdTrFbQh54qgTWN4xxb/?lang=en
+- Nimuendajú, Curt. *Die Sagen von der Erschaffung und Vernichtung der Welt als Grundlagen der Religion der Apapocúva-Guaraní*. 1914.
+- Clastres, Hélène. *La Terre sans Mal: le prophétisme tupi-guarani*. Seuil, 1975.
+- "Yvy marã e'ỹ." *Wikipedia*. https://en.wikipedia.org/wiki/Yvy_mar%C3%A3_e%27%E1%BB%B9
+- Pompa, Cristina. "O profetismo tupi-guarani: a construção de um objeto antropológico." *Revista de Indias* 64 (2004).

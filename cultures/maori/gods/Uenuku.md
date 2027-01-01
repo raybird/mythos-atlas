@@ -1,58 +1,40 @@
-# Uenuku — 毛利彩虹與戰爭之神
+# Uenuku — 毛利彩虹之神
 
 - **文化：** 毛利神話 (Māori Mythology)
-- **職掌：** 彩虹、戰爭、預兆、暴風雨之子、天氣變化的信使
+- **職掌：** 彩虹、預兆、戰爭
 
 ## 概述
 
-Uenuku（烏埃努庫）是毛利神話中最重要的彩虹神祇，兼具戰爭之神與天氣信使的雙重身分。他是風暴神 Tāwhirimātea 的直系後裔——在許多部落版本中直接為其子女之一，或屬於風暴大軍中的重要成員。彩虹在毛利宇宙觀中被視為風暴神與大地之間的和約象徵，Uenuku 跨越天地之間，將天界的訊息帶給人間。與其他文化中單純美麗或祥和的彩虹神不同，Uenuku 具有極強的戰鬥氣息——他的名字在戰爭儀式中反覆被呼喚，戰士們相信 Uenuku 會為他們帶來勝利。
+Uenuku 是毛利傳統中化身為彩虹的神靈（atua），許多部族視之為戰神。同一個名字也屬於一位重要的祖先：在 Ngāti Porou 與 Ngāi Tahu 的傳說裡，Uenuku 是故鄉 Hawaiki 的大酋長，其子 Ruatapu 與 Paikea 的故事十分著名。讀到這個名字時要分清所指的是彩虹神靈還是這位祖先。彩虹相關的神靈也不只一位，Kahukura 與 Haere 同樣以虹的形象出現。
 
 ## 神話事蹟
 
-### 彩虹作為戰爭預兆
+### 戰爭的徵兆
 
-在傳統毛利社會中，Uenuku 的出現往往被解讀為戰爭預兆。當戰士們在戰前看到彩虹，特別是在特定方位出現的彩虹，他們相信 Uenuku 正站在他們一方。Ngāi Tahu 部族保存的傳說中，彩虹出現在敵方營地上方時即預示敵人的潰敗。Uenuku 的色彩——紅色尤其——象徵戰士的鮮血與力量。部落武士在出征前會吟唱 Uenuku 的頌歌（karakia），請求彩虹之神賜予他們勇氣與勝利。
+彩虹的出現被當作戰事的預兆，出征前人們向 Uenuku 祝禱，在北部尤其常見。按照一種說法，戰隊若從虹拱正下方通過便會覆滅，從兩側通過則能獲勝。鷹羽和一顆同名的星對他是神聖的。除了戰事，人們也把當季最早種下的番薯嫩葉獻給他。
 
-### 與 Tāwhirimātea 的關係
+### 霧之少女
 
-Uenuku 在天界的位置緊鄰其父 Tāwhirimātea。在天地分離後的風暴大戰中，Uenuku 作為 Tāwhirimātea 的先鋒——他的彩虹身影首先出現在天際，預告即將到來的風暴。暴風雨過後，Uenuku 再次出現，象徵風暴之神與大地之間重新達成的和平。Ngāti Porou 部族的傳說描述 Uenuku 如何從天空垂降，一端連接地面的河水——彩虹的顏色源自 Tāwhirimātea 收集的各種雲彩與水氣。
+Tūhoe 部族流傳一則故事：Uenuku 娶了霧之少女 Hine-pūkohu-rangi，妻子要求他不可向人透露她的存在。Uenuku 違背約定後，妻子離他而去。他終身四處尋找，死後天父 Ranginui 把他化為彩虹，讓他回到天上與家人相聚。各版本在孩子、背約經過等細節上有出入。
 
-### 彩虹的雙重象徵
+### 同名的大酋長
 
-Uenuku 在毛利文化中體現了彩虹的雙重性：既是破壞性風暴的預兆，又是暴風雨後和平的保證。毛利諺語「Te Uenuku i te rangi, te whenua i te ora」（「天上有彩虹，大地得生機」）反映了彩虹作為雨水豐沛與農作物生長的正面象徵。在東海岸（Te Tai Rāwhiti）的毛利傳說中，Uenuku 的七色對應著人類的七種情感——從憤怒（紅色）到平靜（紫色）的情緒光譜。
+祖先 Uenuku 的故事和彩虹神靈是兩條線索：傳說他在 Hawaiki 有眾多兒子，其中 Ruatapu 因母親身分低微被排除在尊榮之外，憤而弄沉載著兄弟們的獨木舟，只有 Paikea 得鯨相救。
+
+## Te Uenuku 木雕
+
+Tainui 各部族相傳，祖先把 Uenuku 的靈寄於一塊石頭，從 Hawaiki 帶來，再安置到一件木雕中。這件名為 Te Uenuku 的木雕高約二點七公尺，一般推定年代約在西元一四〇〇年前後，造型與其他毛利雕刻很不相同，反而近似夏威夷的傳統作品。它在十八世紀末的部族戰爭中遺失，一九〇六年在蒂阿瓦穆圖（Te Awamutu）附近的 Ngāroto 湖岸出土，現由當地博物館收藏。
+
+## 地名
+
+南島 Kaikōura 內陸山脈的高峰 Tapuae-o-Uenuku，字面意思是「Uenuku 的足跡」，傳說與他尋妻的旅程相連，雨後山上出現的彩虹讓人想起這段故事。
 
 ## 跨文化對應
 
-| 毛利 Uenuku | 對應 | 文化 |
-|---|---|---|
-| 彩虹神、戰神、天氣信使 | Iris（彩虹女神/神使） | 希臘 |
-| 暴風雨之子、戰爭與預兆 | Indra（因陀羅/彩虹=天弓） | 印度 |
-| 天地之間的信使 | 虹引菩薩（Rigen Bosatsu） | 日本 |
-| 彩虹＝戰神之弓 | 女媧五色石補天 | 中國 |
-| 彩虹作為蛇/神橋 | Oshunmare（彩虹蛇） | 約魯巴 |
-| 彩虹橋連結天地 | Bifröst（彩虹橋） | 北歐 |
-
-## 相關神祇
-
-- **父母：** Tāwhirimātea（風暴神，部分版本）
-- **兄弟姊妹：** 各種風與雲之精靈
-- **對應神靈：** Rongo（和平之神，與 Uenuku 的戰爭屬性形成對比）
-- **盟友：** Tū-matauenga（戰神，共享戰鬥領域）
-
-## 文化意義與祭祀
-
-Uenuku 在現代毛利文化中仍然是一個重要的象徵符號。彩虹旗（包含 Uenuku 的七色）被用於代表毛利身分與團結。傳統上，祭司（tohunga）在重要的戰爭與農業儀式中會呼喚 Uenuku 的名字。某些地區保留「Uenuku 之石」的傳統——一種被認為具有神力的綠色石頭，戰士隨身攜帶以獲得保護。
-
-## 出現在
-
-- 毛利口傳傳統（多部族版本，尤以 Ngāti Porou 與 Ngāi Tahu 為重）
-- Elsdon Best《毛利宗教與神話》
-- 戰爭儀式 karakia（頌歌）
-- George Grey《波利尼西亞神話》
+彩虹作為天地之間的通道或徵兆，在各地常見：希臘的 Iris 是諸神信使，北歐的 Bifröst 是通往神域的橋，《創世記》九章以虹作為洪水後的立約記號。Uenuku 的不同處在於，虹的位置直接被用來判斷戰事吉凶。
 
 ## 參考文獻
 
-- Best, Elsdon. *Māori Religion and Mythology Part 2*. 1924.
-- Grey, George. *Polynesian Mythology*. 1855.
-- Orbell, Margaret. *The Illustrated Encyclopedia of Māori Myth and Legend*. 1995.
-- Tregear, Edward. *The Maori-Polynesian Comparative Dictionary*. 1891.
+- "Uenuku". *Te Ara – the Encyclopedia of New Zealand*. https://teara.govt.nz/en/object/27074/uenuku
+- Keane, Basil. "Ngā atua – the gods". *Te Ara – the Encyclopedia of New Zealand*, 2011.
+- Tregear, Edward. *The Maori-Polynesian Comparative Dictionary*. Lyon and Blair, 1891.

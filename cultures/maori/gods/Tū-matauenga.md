@@ -1,59 +1,44 @@
-# Tū-matauenga — 毛利戰神與人類守護者
+# Tū-matauenga — 毛利戰神與人的代表
 
 - **文化：** 毛利神話 (Māori Mythology)
-- **職掌：** 戰爭、狩獵、人類、戰鬥儀式、食物
+- **職掌：** 戰爭，以及狩獵、漁撈、耕作、烹煮等人類活動
 
 ## 概述
 
-Tū-matauenga（圖-瑪塔溫加，意為「憤怒之面」或「戰爭之面」）是毛利萬神殿中最令人敬畏的神祇之一。他是天父 Rangi-nui 與地母 Papatūānuku 之子，在所有兄弟中以最兇猛、最堅韌著稱。當其他神祇在天地分離後退居各自領域時，Tū-matauenga 選擇留在人間成為人類的守護者與戰神。他是唯一成功抵擋 Tāwhirimātea 風暴復仇的兄弟，象徵人類在自然力量面前的頑強意志。
+Tū-matauenga（又寫作 Tūmatauenga，常簡稱 Tū）是天父 Ranginui 與地母 Papatūānuku 之子，既是戰爭的神靈（atua），在格雷記錄的版本中也是凶猛的人類之父。他的事蹟說明了人何以能捕食鳥獸魚類、掘取作物，也解釋了戰爭的起源。
 
 ## 神話事蹟
 
-### 分離之議中的立場
+### 主張殺死父母
 
-在眾神商討如何處置緊密相擁的父母時，Tū-matauenga 提出了最激進的方案——殺死父母。當其他兄弟（Rongo、Haumia、Tangaroa）退縮或猶豫時，只有 Tū 敢於說出最直接的想法。雖然最終採納了 Tāne 的撐天方案，但 Tū 的果敢與決斷力已展現無遺。
+天地緊抱時，諸子生活在黑暗裡。Tū 提出最激烈的辦法：殺死父母。Tāne 主張只把兩者分開，讓天高高在上、大地留在身邊。眾兄弟除 Tāwhirimātea 外都同意分離，最後由 Tāne 撐開天地。
 
-### 抵擋風暴復仇
+### 獨自抵擋風暴
 
-天地分離後，Tāwhirimātea（風暴神）因反對分離而掀起風暴追擊眾兄弟。他首先攻擊 Tāne-mahuta——以暴風摧折森林、拔起巨樹。接著襲擊 Tangaroa——以巨浪翻攪海洋。Rongo 與 Haumia 被風暴擊垮，躲入地母懷中。唯獨 Tū-matauenga 屹立不搖——他雙腳深植大地，以戰爭的吶喊與頑強意志對抗風暴。Tāwhirimātea 的所有攻擊——狂風、暴雨、冰雹、閃電——都無法撼動 Tū。最終 Tāwhirimātea 只能撤退，Tū 成為唯一未被擊敗的神祇。
+Tāwhirimātea 為父母被拆散而震怒，以風暴攻擊兄弟：Tāne 的森林被摧折，Tangaroa 一族四散，Rongo 與 Haumia 被地母藏起。只有 Tū 挺身對抗而未被擊敗。風暴之神始終是人的敵手，至今仍以狂風暴雨侵擾人類。
 
-### 懲戒兄弟
+### 向兄弟算帳
 
-在擊退風暴後，Tū-matauenga 轉而報復那些未能抵抗的兄弟。他製作了陷阱捕捉 Tāne 的後裔（鳥類與森林果實），以網捕捉 Tangaroa 的子孫（魚類），挖掘 Rongo 與 Haumia 在地中的身體（農作物與蕨根），將他們全部變為人類的食物。此神話解釋了人類為何可以獵鳥、捕魚、耕作與採集——因為 Tū 征服了其他自然力量，將它們獻給人類作為食物來源。Tū 因此成為人類的守護者與供應者。
+Tū 認為其他兄弟沒有與他並肩作戰，於是轉而對付他們。他用葉子做成圈套掛在林間，捕捉 Tāne 的子孫（鳥類）；用麻編成網，把 Tangaroa 的子孫（魚類）拖上岸；又做木鋤和籃子，挖出 Rongo 與 Haumia（栽培作物與蕨根）。四位兄弟從此成為人的食物，唯獨 Tāwhirimātea 無法被他征服和吃掉。Tū 還依各項勝利取了多個名號。
 
-### 戰爭儀式與禁忌
+## 祭儀
 
-Tū-matauenga 也掌管戰爭儀式與相關禁忌。戰士在出征前須向 Tū 獻祭祈禱，戰後的首級與戰利品也奉獻給他。Tū 的 mana（神聖力量）體現在每一場戰鬥中——勝負取決於戰士對 Tū 儀式的忠誠度。
+在戰爭儀式中，戰士出征前的祝禱會呼喚 Tū；戰場上第一個倒下的敵人常被獻給他，準備培養為戰士的嬰兒也奉獻在他名下。戰時受呼喚的神靈不只他一位，Maru、Uenuku、Kahukura 等部族神靈同樣重要。今日紐西蘭陸軍的毛利語名稱 Ngāti Tūmatauenga 即取自他的名字。
+
+## 故事要解釋什麼
+
+這段兄弟之爭同時回答了幾個問題：人為何可以殺生取食、戰爭從何而來，以及風暴為何始終無法馴服。Tū 的勝利讓原本同屬一家的兄弟及其子孫成為人可以利用的資源，但它們仍是親族，取用時需要相應的祝禱與規矩。
 
 ## 跨文化對應
 
-| 毛利 Tū-matauenga | 對應 | 文化 |
-|---|---|---|
-| 戰神、人類守護者 | Ares / Mars | 希臘 / 羅馬 |
-| 抵抗風暴的堅韌神 | Indra 戰 Vritra | 印度 |
-| 征服自然為人類所用 | Prometheus 為人類盜火 | 希臘 |
-| 戰爭儀式與 Sacrifice | Odin 的犧牲與戰士英靈 | 北歐 |
-| 大地的戰士之神 | Shango（雷/戰） | 約魯巴 |
-| 人類的守護與供應者 | 軒轅黃帝 | 中國 |
+以戰神而言，可與希臘的 Ares、北歐的 Týr 並列比較。但 Tū 的特殊之處在於他同時代表「人」本身：他對兄弟的征服，界定了人與自然萬物之間可以取用、也必須透過儀式面對的關係。
 
 ## 相關神祇
 
-- **父母：** Rangi-nui（天父）、Papatūānuku（地母）
-- **兄弟：** Tāne-mahuta（森林）、Tangaroa（海洋）、Tāwhirimātea（風暴）、Rongo-mā-Tāne（農耕）、Haumia-tiketike（野蕨）
-- **對立：** Tāwhirimātea（在風暴戰爭中交戰）
-
-## 象徵與崇拜
-
-Tū-matauenga 的象徵包括戰棍（taiaha）、綠玉吊墜（hei tiki）與戰紋（tā moko）。毛利戰士在戰鬥前會表演 haka（戰舞）以召喚 Tū 的力量——其中瞪眼、吐舌、拍打胸口的動作皆象徵 Tū 的威嚴。傳統中第一條被捕獲的魚、第一隻被獵的鳥都奉獻給 Tū。他的存在提醒毛利人：人類的生存在本質上是對自然力量的征服與利用，而戰爭並非僅僅是暴力，而是保護部落（iwi）土地與尊嚴的神聖責任。
-
-## 出現在
-
-- 毛利口傳傳統（Whakapapa 系譜）
-- Grey《波利尼西亞神話》
-- Elsdon Best《毛利人的宗教與神話》
+- **父母：** Ranginui、Papatūānuku
+- **兄弟：** Tāne、Tangaroa、Tāwhirimātea、Rongo-mā-Tāne、Haumia-tiketike
 
 ## 參考文獻
 
-- Grey, George. *Polynesian Mythology*. 1855.
-- Best, Elsdon. *The Religious Beliefs of the Māori*. 1924.
-- Buck, Peter (Te Rangi Hīroa). *The Coming of the Māori*. 1949.
+- Grey, George. *Polynesian Mythology and Ancient Traditional History of the New Zealand Race*. John Murray, 1855，第一章 "The Children of Heaven and Earth"。
+- Orbell, Margaret. *The Concise Encyclopedia of Māori Myth and Legend*. Canterbury University Press, 1998.

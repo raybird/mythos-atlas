@@ -72,7 +72,7 @@ Bathala 剖椰造人的版本尤其值得注意：它把「埋屍長樹」的傳
 
 - [椰子的起源（薩摩亞與太平洋傳統）](../../polynesian/stories/origin-of-the-coconut.md)
 - [菲律賓創世神話跨文化比較](../comparisons/philippine-creation-myths-comparative.md)
-- [菲律賓洪水傳說與巴塔拉](philippine-flood-bathala.md)
+- [菲律賓洪水神話的跨文化比較 (Philippine Flood Myths in Global Context)](../comparisons/philippine-flood-comparison.md)
 - [神聖穀物與主食起源跨文化比較](../comparisons/sacred-grain-cross-cultural.md)
 - [歐西里斯神話](../../egyptian/stories/歐西里斯神話.md)
 - [阿多尼斯與戰神的年度戰爭](../../greek/stories/阿多尼斯與戰神的年度戰爭.md)

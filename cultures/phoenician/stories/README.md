@@ -11,7 +11,6 @@
 | [melqart-geryon-cattle-pillars](melqart-geryon-cattle-pillars.md) | melqart-geryon-cattle-pillars — 金牛與石柱：梅爾卡特的西方遠征 |
 | [melqart-tyre-foundation](melqart-tyre-foundation.md) | melqart-tyre-foundation |
 | [pygmalion-and-galatea](pygmalion-and-galatea.md) | pygmalion-and-galatea |
-| [伊什穆恩死而復活](伊什穆恩死而復活.md) | 伊什穆恩死而復活 |
 | [但尼爾獻祭求子](但尼爾獻祭求子.md) | 但尼爾獻祭求子 |
 | [克雷特史詩](克雷特史詩.md) | 克雷特史詩 |
 | [創世風卵](創世風卵.md) | 創世風卵 |

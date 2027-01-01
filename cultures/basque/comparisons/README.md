@@ -7,7 +7,6 @@
 | [basque-sacred-mountains-cross-cultural.md](basque-sacred-mountains-cross-cultural.md) | basque-sacred-mountains-cross-cultural |
 | [dragons-and-serpents.md](dragons-and-serpents.md) | dragons-and-serpents |
 | [european-mother-goddess.md](european-mother-goddess.md) | european-mother-goddess |
-| [flood-myths-basque-global.md](flood-myths-basque-global.md) | flood-myths-basque-global |
 | [forest-lady-border-guardian-comparative.md](forest-lady-border-guardian-comparative.md) | forest-lady-border-guardian-comparative |
 | [helper-spirits-labour-comparative.md](helper-spirits-labour-comparative.md) | helper-spirits-labour-comparative |
 | [household-protective-spirits.md](household-protective-spirits.md) | household-protective-spirits |

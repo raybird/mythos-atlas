@@ -2,7 +2,6 @@
 
 | 檔案 | 名稱 |
 |------|------|
-| [Chi-Je-Chu-Pa](Chi-Je-Chu-Pa.md) | Chi-Je-Chu-Pa |
 | [Gesar](Gesar.md) | Gesar |
 | [Nyenchen-Thanglha](Nyenchen-Thanglha.md) | Nyenchen-Thanglha |
 | [Padmasambhava](Padmasambhava.md) | Padmasambhava |

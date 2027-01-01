@@ -5,7 +5,6 @@
 | [Altjira](Altjira.md) | Altjira |
 | [Baiame-All-Father](Baiame-All-Father.md) | Baiame-All-Father |
 | [Bagadjimbiri](Bagadjimbiri.md) | Bagadjimbiri（巴加吉姆比里）— 野狗雙生創世兄弟 |
-| [Bamapana-Trickster](Bamapana-Trickster.md) | Bamapana-Trickster |
 | [Barama-Yirritja-Lawgiver](Barama-Yirritja-Lawgiver.md) | Barama-Yirritja-Lawgiver |
 | [Bunjil](Bunjil.md) | Bunjil |
 | [Daramulum-Keeper-of-Secrets](Daramulum-Keeper-of-Secrets.md) | Daramulum-Keeper-of-Secrets |

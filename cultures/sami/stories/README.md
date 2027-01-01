@@ -6,11 +6,9 @@
 | [Sieidi神石供奉儀式](Sieidi神石供奉儀式.md) | Sieidi神石供奉儀式 |
 | [beaivi-return](beaivi-return.md) | beaivi-return |
 | [bear-ritual](bear-ritual.md) | bear-ritual |
-| [earth-diver-creation](earth-diver-creation.md) | earth-diver-creation |
 | [favdna-cosmic-hunt-sami](favdna-cosmic-hunt-sami.md) | 天上的獵人：福達那與麋鹿薩爾瓦的星空追逐 |
 | [horagalles-thunder-origin](horagalles-thunder-origin.md) | horagalles-thunder-origin |
 | [joik-origin](joik-origin.md) | joik-origin |
-| [maattarahkka-three-daughters](maattarahkka-three-daughters.md) | maattarahkka-three-daughters |
 | [noaidi-underworld-journey](noaidi-underworld-journey.md) | noaidi-underworld-journey |
 | [northern-lights-origin](northern-lights-origin.md) | northern-lights-origin |
 | [origin-of-sami-people](origin-of-sami-people.md) | origin-of-sami-people |

@@ -1,38 +1,32 @@
-# Leaibolmmái — 薩米醫神與血液之主
+# Leaibolmmái — 薩米的榿木之人與熊的守護者
 
 - **文化：** 薩米神話 (Sámi Mythology)
-- **職掌：** 血液、治療、創傷、手術、草藥知識
+- **職掌：** 狩獵運氣、熊的守護
 
 ## 概述
 
-Leaibolmmái（北薩米語，leibi 意指「血液」，olmmái 意指「人／男人」——即「血液之人」）是薩米神話中掌管醫療、創傷與血液循環的男性神祇。他並非高高在上的天神，而是直接介入人類痛苦的神——當狩獵意外、部落衝突或馴鹿撞擊造成流血創傷時，Saamit 呼叫的名字不是 Radien，而是 Leaibolmmái。他的形象通常被描述為一位手持馴鹿角製成的藥匙、身披染血馴鹿皮的中年男子。
+Leaibolmmái（舊文獻拼作 Leib-olmai、Leibolmai）是薩米舊信仰中與狩獵有關的神靈，名稱意為「榿木之人」。芬蘭學者 Holmberg 依傳教士的記載，把他歸入森林精靈；宗教學者 Bäckman 與 Pentikäinen 的條目則稱他是狩獵之神、獵物之主，尤其看顧熊。
 
 ## 神話事蹟
 
-### 血液的知識
+### 熊的主人
 
-據薩米口傳，Leaibolmmái 是世界上第一個理解「血液循環」的存在。傳說他觀察一隻被狼咬傷的馴鹿——傷口流出的血液先多後少，最後凝結成塊——從而理解了血液的自我修復機制。他將這份知識傳授給薩米族中的治療者：如何按壓動脈止血、如何以沼澤苔蘚敷於傷口預防感染、何種鹿角粉末可加速凝血。現代人類學研究發現薩米傳統創傷處理技術（尤其是以乾燥馴鹿苔蘚作為止血材料）在抗菌效果上不亞於現代醫療紗布。
+傳教士 Randulf 的描述說，Leaibolmmái 是熊人或熊神，他保護神聖的熊，也在薩米人祈求時把熊交給他們。如果獵人沒有先請求他幫忙，不但會失去獵物，他還可能反過來幫熊撲向獵人。因此薩米人在獵熊之前先用薩滿鼓詢問，並祈求他不要站在熊那一邊。
 
-### 治癒儀式
+### 獵後的歌與祭品
 
-當薩米人受重傷時，治療者必須在傷者身旁舉行 Leaibolmmái 儀式——以 Joik 吟唱 Leaibolmmái 的專屬歌謠，內容講述 Leaibolmmái 如何從一隻受傷的熊身上學會超越血液的治療法（骨頭復位術）。儀式中治療者以馴鹿骨髓油混合樺樹皮灰，塗抹在傷口周圍，同時以鹿角匙象徵性地「舀出」傷口中的惡靈。傳說若 Leaibolmmái 願意協助，傷口上的灰燼會出現七個小圓圈——代表女神 Máttaráhkkā 的祝福。
+殺熊之後，獵人唱歌向熊和 Leaibolmmái 致謝。至於獵前或獵後的祭品，Holmberg 指出較早的資料沒有明確記載向他獻祭的方法，只有 Randulf 提到弓和箭等狩獵用具曾獻給他。另一位記錄者 Kildal 則說他輕看女性，婦女不可繞行放有槍的帳篷，據信與這位森林神靈有關。
 
-### 醫者的守護神
+### 榿木樹皮汁
 
-Leaibolmmái 同時也是所有薩米治療者（包括「較小的 Noaidi」——尚未具備完整薩滿能力的年輕治療者）的守護神。年輕治療者在第一次獨立處理傷口前，必須前往 Sieidi 聖石處供奉 Leaibolmmái——祭品為一塊鹿心與一滴自己的血，以此證明自己願意承擔醫者的責任。
+熊宴上有一項引人注意的做法：把榿木樹皮汁灑在獵人臉上。德州大學薩米文化網站的介紹說，婦女在獵人進屋時把樹皮汁潑向熊和獵人，可能是為了驅除惡力；同樣的紅色汁液也用來在薩滿鼓面上畫圖。Holmberg 引 Forbus 的說法，認為這個習俗是為了向 Leaibolmmái 致敬，並推測「榿木之人」的名字就從這項儀式而來，他原本可能是熊這個族類的靈魂或精靈。這是 Holmberg 的解釋，不是定論。
 
 ## 跨文化對應
 
-| 薩米 Leaibolmmái | 對應神祇 | 文化 |
-|---|---|---|
-| 醫神／血液 | 希臘 Asclepius（阿斯克勒庇俄斯） | 希臘 |
-| 創傷治療 | 埃及 Imhotep | 埃及 |
-| 草藥知識 | 中國神農氏 | 中國 |
-| 鹿角醫療象徵 | 西伯利亞薩滿醫療傳統 | 西伯利亞 |
+歐亞大陸北部許多民族都相信獵物另有主人，獵人須先取得同意，事後也要善待遺骨。同樣在薩米人之中，Holmberg 記載俄羅斯的薩米人奉祀照看馴鹿的女性森林精靈 Luot-hozjik，春天放牧時向她祈求，秋天收回鹿群後向她道謝；她之於馴鹿，和 Leaibolmmái 之於熊相似。這是功能上的比較，不代表兩者同源。Holmberg 另指出，俄羅斯薩米人還用「馴鹿男主人」「馴鹿女主人」稱呼職責相同的神靈。
 
 ## 參考來源
 
-- Lars Levi Læstadius《拉普蘭神話殘篇》
-- Juha Pentikäinen《薩米神話與宇宙觀》
-- 薩米治療傳統口傳文獻（Uppsala University 檔案）
-- Myrdene Anderson《薩米民族醫學》
+- Holmberg, Uno. *Finno-Ugric, Siberian Mythology*（The Mythology of All Races, vol. 4）. Marshall Jones, 1927，第十一章〈Forest Spirits〉。
+- Bäckman, Louise 原撰，Juha Pentikäinen 修訂．"Sami Religion"．*Encyclopedia of Religion*：https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/sami-religion
+- Weinstock, John. 熊祭介紹，University of Texas 薩米文化網站：https://www.laits.utexas.edu/sami/diehtu/siida/religion/bearjw.htm

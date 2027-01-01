@@ -4,7 +4,6 @@
 |------|------|
 | [Baba-Dochia](Baba-Dochia.md) | Baba-Dochia |
 | [Bendis](Bendis.md) | Bendis |
-| [Dacian_Mars](Dacian_Mars.md) | Dacian_Mars |
 | [Deceneus](Deceneus.md) | Deceneus |
 | [Derzelas](Derzelas.md) | Derzelas |
 | [Diana_Bendis](Diana_Bendis.md) | Diana_Bendis |
@@ -16,7 +15,6 @@
 | [Liber_Pater](Liber_Pater.md) | Liber_Pater |
 | [Manole](Manole.md) | Manole |
 | [Muma_Pădurii](Muma_Pădurii.md) | Muma_Pădurii |
-| [Pleistoros](Pleistoros.md) | Pleistoros |
 | [Sabazios](Sabazios.md) | Sabazios |
 | [Sânziana](Sânziana.md) | Sânziana |
 | [Ursitoare](Ursitoare.md) | Ursitoare |

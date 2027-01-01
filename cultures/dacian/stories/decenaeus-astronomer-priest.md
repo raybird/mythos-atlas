@@ -29,7 +29,7 @@
 
 - [Zalmoxis不死神](../index.md) — 狄刻奈烏斯傳承的不死教義
 - [Kogaionon聖山](Kogaionon聖山的奧秘.md) — 祭司觀星與啟蒙的聖地
-- [Gebeleizis懲罰不義](Gebeleizis懲罰不義.md) — 達基亞人以神誡立國的世界觀
+- [Gebeleizis（格貝雷齊斯）](../gods/Gebeleizis.md)
 
 ## 參考來源
 

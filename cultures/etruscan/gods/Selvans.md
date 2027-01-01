@@ -1,36 +1,35 @@
-# Selvans（塞爾凡斯）— 邊界與森林之神
+# Selvans（塞爾凡斯）— 林野與邊界之神
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)
-- **職掌：** 邊界、疆界、森林、荒野、領土保護
+- **職掌：** 林野、邊界（包括神聖界線）
 
 ## 概述
 
-Selvans 是伊特魯里亞萬神殿中的邊界與森林之神，其名與羅馬的希爾瓦努斯（Silvanus，森林之神）同源，但兩者職掌側重不同。伊特魯里亞的 Selvans 不僅掌管森林與荒野，更重要的角色是「邊界」（boundary）的守護者——他保護城市、田產與個人土地的界線，懲罰越界者。此一功能與羅馬的終界神特爾米努斯（Terminus）更為接近，顯示伊特魯里亞神學將「界線」視為一種神聖秩序：世界的秩序靠分區與界線維持，正如宇宙被分為十六個天文區域。
+Selvans 是伊特魯里亞的林野與邊界之神。他的名字可能和羅馬的希爾瓦努斯（Silvanus）有關，但兩者在藝術上的形象不同：希爾瓦努斯通常留鬚，唯一可以確定的 Selvans 像則是一名無鬚青年。
 
-Selvans 的形象在伊特魯里亞藝術中多為持鐮刀或樹枝的成年男子，有時伴隨犬類——刀與犬皆與「守護邊境」的意象相關。他出現在皮亞琴察青銅肝的十六天區中，佔據象徵鄉野與界線的區域，顯示他在宇宙秩序中的固定位置。
+他在伊特魯里亞似乎相當受歡迎，還願銘文中屢次出現他的名字。皮亞琴察青銅肝是供臟卜參照的模型，外緣列出十六個神名，Selvans 排在第十位。這說明他不只是民間的田野精靈，也被納入祭司解讀臟卜時使用的神聖分區。
 
 ## 神話事蹟
 
-伊特魯里亞人對界線的重視反映於其城市規畫與農業社會結構中。出土的伊特魯里亞地契與界石（cippus）常刻有神聖詛咒，警告任何人不得移動界石——這類詛咒往往以 Selvans 之名發出。此傳統與羅馬的終界祭（Terminalia）及《十二銅表法》中「移動界石者受罰」的條文一脈相承，顯示伊特魯里亞—羅馬文明的界線神學具有共同根源。
+沒有現存的伊特魯里亞故事敘述 Selvans 的出生或冒險。認識他主要靠銘文和圖像。
 
-在伊特魯里亞鏡子上，Selvans 偶爾出現在與獵人、牧人相關的場景中，保護荒野中的人們不受野獸與惡靈侵害。他也被視為家宅與城牆的隱形守衛——每一座伊特魯里亞城市在奠基時都會舉行神聖邊界儀式，畫出城界（pomerium），並祈求 Selvans 守護此一界線不被侵犯。
+邊界神的身分主要來自稱號。一則雕像獻詞稱他為 Selvans Tularias，這個稱號與伊特魯里亞語表示界線的詞相聯繫。另有一件出自波士尼亞、很可能是界石的文物，稱他為 Selvans Sanchuneta；有研究者據此把他和義大利的誓約神 Sancus 聯繫起來。若這個聯繫成立，界線就不只是土地的劃分，也帶有誓約的約束力。不過這仍是解讀，銘文本身沒有敘述任何懲罰或儀式。
+
+圖像方面，科爾托納出土的青銅小像表現一位青年，頭戴以熊皮或貓科動物皮製成的帽子，腳穿高筒靴。這尊像出自科爾托納的博阿里奧廣場（Foro Boario）一帶，現藏當地的伊特魯里亞學院博物館。它和同地的 Culsans 雙面神像常被放在一起討論：一位與門戶相關，一位與邊界相關，可能都和「分隔內外」的觀念有關。
 
 ## 跨文化對應
 
-- **羅馬：** 希爾瓦努斯（Silvanus）與特爾米努斯（Terminus）— Selvans 兼具兩者功能：森林與邊界。羅馬的終界祭（Terminalia）可溯源至伊特魯里亞傳統。
-- **希臘：** 潘（Pan）— 鄉野與荒野之神，但潘缺乏明確的「界線」職能，希臘對界線的守護多由赫爾墨斯（Hermes）的石柱（herm）承擔。
-- **印度：** 伐樓拿（Varuna）— 秩序與律法之神，維護宇宙界線與誓約。
-- **中國：** 城隍／土地神 — 守護城市與田地的界線，與 Selvans 的功能高度平行。
-- **羅馬建置的延伸：** 現代義大利語 *selva*（森林）之詞源，顯示其影響之深遠。
+- **羅馬：希爾瓦努斯。** 同為林野之神，名字相近；希爾瓦努斯也和田產邊界有關。兩者的承襲方向與程度仍不宜斷言。
+- **羅馬：特爾米努斯（Terminus）。** 職能上可比較的界石之神，沒有直接的名稱關係。
+- **義大利：Sancus。** 依據 Sanchuneta 稱號提出的聯繫，屬於學者推論。
 
 ## 相關神祇
 
-- **Culsans：** 門神，守護門檻與入口，與 Selvans 的「界線」概念互補
-- **Tinia：** 至高神，宇宙分區的制定者
-- **Fufluns：** 酒與生長之神，與 Selvans 共同護佑田野豐收
+- **Culsans**：雙面門神，科爾托納的兩尊像常並列討論
+- **Tinia**：伊特魯里亞的至高神，同列於青銅肝所代表的神聖分區體系
 
 ## 參考文獻
 
-- De Grummond, N. T. *Etruscan Myth, Sacred History, and Legend*. University of Pennsylvania Museum, 2006
-- Bonfante, G. & Bonfante, L. *The Etruscan Language: An Introduction*. Manchester University Press, 2002
-- 李維 (Livy)．《羅馬史》— 對伊特魯里亞界線儀式的記載
+- de Grummond, Nancy Thomson. *Etruscan Myth, Sacred History, and Legend*. University of Pennsylvania Museum of Archaeology and Anthropology, 2006.
+- de Grummond, Nancy Thomson, and Erika Simon, eds. *The Religion of the Etruscans*. University of Texas Press, 2006.
+- "Selvans." *Wikipedia*. <https://en.wikipedia.org/wiki/Selvans>

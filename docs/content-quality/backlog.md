@@ -65,3 +65,26 @@
 - tibetan：stories/{manasarovar-flood-rebirth,heaven-earth-separation-bon,赤傑曲巴創世}、gods/Chi-Je-Chu-Pa、comparisons/creation-myths-comparison
 - tupi-guarani：stories/{mair-steals-fire,yvy-maraey,paje-shaman-ascent-medicine,yara-fisherman,origem-da-morte,abaangui-moon}、gods/{Monan,Pajé,Tupajara,Ruda}
 - vietnamese：comparisons/ascending-animal-toponyms、stories/{thang-long-1010,trum-troi-creation}
+
+## 2027-01-01 可疑子頁查證結果
+
+上一節清單與原有 5 頁共 129 頁已處理：改寫 89、撤下 40，理由與書目狀態記在 `ledger.json`（batch `AA-suspect-2027-01-01`）。上面兩節的清單因此作廢。有些書目只確認存在或經摘要、維基轉述，逐頁限度見 `ledger.json` 的 `refs`、`unsure`。
+
+查證時又看到、尚未查證的頁面（路徑省略 `cultures/`）：
+
+- aboriginal：comparisons/trickster-figures、gods/Yhi-Sun-Goddess
+- ainu：gods/Kunnecup-kamuy
+- armenian：comparisons/tir-nabu-thoth-writing-gods
+- basque：stories/amalur-creation
+- caucasian：gods/Setenaya（與 Satana-Nart-Wisdom 重複）、stories/{batradz-eternal-battle,batradz-steel-body}、comparisons/sole-weakness-global
+- dacian：gods/Kandaon；analyses/inca-creation-flood-comparative（路徑在 analyses/）
+- hittite：stories/kumarbi-cycle
+- inuit：comparisons/Akna與全球生育女神跨文化比較（依據的 Akna 頁已撤下）；index.md 仍把衣物造獸歸給 A'akuluujjusi，查無學術依據
+- maori：gods/Pakea（沿用已撤下的 Matawhero 故事）
+- mapuche：stories/lituche-first-man
+- nubian：comparisons/nile-flood-comparison、stories/sacred-mountain-jebel-barkal
+- phoenician：stories/艾什穆恩與阿斯托諾厄
+- polynesian：stories/tinirau-whale
+- sami：stories/{saivu-paradise,Juoksáhkká神話與男孩命定}
+- tupi-guarani：comparisons/origin-of-death-myths、gods/Abaangui
+- vietnamese：gods/{than-tru-troi,Long-Do-Bach-Ma}

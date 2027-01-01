@@ -12,7 +12,7 @@
 
 ## 創世神話
 
-各地傳述不一。加拿大北極的傳述中，大母神 A'akuluujjusi 以自己的衣物造出動物（褲子變馴鹿、外套變海象）。阿拉斯加部分傳述以烏鴉為造物者，由牠造出大地上的生物與地貌。伊格盧利克與奈特西利克的傳述說，最初的人 Uumarnituq 與 Aakulujjuusi 由土丘中出現，兩者原本都是男子，Uumarnituq 懷孕後經咒歌變為女子。Sedna 傳說則是海獸的起源：少女 Sedna 被父親拋入海中，被砍下的手指化為海豹等海獸，她成為海洋之母。
+各地傳述不一。加拿大北極的傳述中，有以衣物造出動物的傳述（褲子變馴鹿、外套變海象）；常見說法歸給大母神 A'akuluujjusi，但未查到學術或原始文獻支持這個歸屬。阿拉斯加部分傳述以烏鴉為造物者，由牠造出大地上的生物與地貌。伊格盧利克與奈特西利克的傳述說，最初的人 Uumarnituq 與 Aakulujjuusi 由土丘中出現，兩者原本都是男子，Uumarnituq 懷孕後經咒歌變為女子。Sedna 傳說則是海獸的起源：少女 Sedna 被父親拋入海中，被砍下的手指化為海豹等海獸，她成為海洋之母。
 
 ## 洪水傳說
 
@@ -20,7 +20,7 @@
 
 ## 神系
 
-Sedna(海洋之母/海獸提供者；格陵蘭北部稱 Nerrivik)、Aningan(月神)、Malina(太陽女神)、Silap Inua(生命之息/宇宙靈)、Nanook(北極熊主)、Torngasoak(格陵蘭傳述中的大靈)、Tekkeitsertok(馴鹿之主)、Pinga(馴鹿與亡靈的守護女神)、Anguta(Sedna之父/亡者引渡)、Akna(生育女神)
+Sedna(海洋之母/海獸提供者；格陵蘭北部稱 Nerrivik)、Aningan(月神)、Malina(太陽女神)、Silap Inua(生命之息/宇宙靈)、Nanook(北極熊主)、Torngasoak(格陵蘭傳述中的大靈)、Pinga(馴鹿與亡靈的守護女神)、Anguta(Sedna之父/亡者引渡)
 
 ## 核心母題
 

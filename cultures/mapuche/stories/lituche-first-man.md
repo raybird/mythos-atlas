@@ -28,7 +28,7 @@
 ## 相關主題
 
 - [Trentren與Kai-Kai大戰](Trentren與Kai-Kai大戰.md) — 山靈與水靈之戰
-- [創世神話](創世神話.md) — 馬普切世界起源
+- [Ngenechén (Ngünechen)](../gods/Ngenechén.md)
 - [Lituche](../gods/Lituche.md) — 第一人的神祇頁
 - [Wünelfe的贈火](Wünelfe的贈火.md) — 火的來臨與文明根基
 

@@ -7,7 +7,6 @@
 | [cuckoo-fire](cuckoo-fire.md) | cuckoo-fire |
 | [fire-drill-origin](fire-drill-origin.md) | fire-drill-origin |
 | [fire-theft-rera](fire-theft-rera.md) | fire-theft-rera |
-| [fox-wedding](fox-wedding.md) | fox-wedding |
 | [iyomante-bear-festival](iyomante-bear-festival.md) | iyomante-bear-festival |
 | [kamuy-fuchi-covenant](kamuy-fuchi-covenant.md) | kamuy-fuchi-covenant |
 | [kotan-kar-kamuy-creates-villages](kotan-kar-kamuy-creates-villages.md) | kotan-kar-kamuy-creates-villages |

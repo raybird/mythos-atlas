@@ -4,9 +4,7 @@
 |------|------|
 | [gesar-epic](gesar-epic.md) | gesar-epic |
 | [gesar-miraculous-birth-horse-race](gesar-miraculous-birth-horse-race.md) | gesar-miraculous-birth-horse-race |
-| [heaven-earth-separation-bon](heaven-earth-separation-bon.md) | heaven-earth-separation-bon |
 | [machik-labdron-chod-origin](machik-labdron-chod-origin.md) | machik-labdron-chod-origin |
-| [manasarovar-flood-rebirth](manasarovar-flood-rebirth.md) | manasarovar-flood-rebirth |
 | [milarepa-last-teachings](milarepa-last-teachings.md) | milarepa-last-teachings |
 | [milarepa-song-contest](milarepa-song-contest.md) | milarepa-song-contest |
 | [monkey-and-rakshasi](monkey-and-rakshasi.md) | monkey-and-rakshasi |

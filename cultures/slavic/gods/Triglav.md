@@ -1,53 +1,47 @@
 # Triglav — 斯拉夫三頭神
 
 - **文化：** 斯拉夫神話 (Slavic Mythology)
-- **職掌：** 天空、大地、冥界三界統治；時間、命運、宇宙秩序
+- **職掌：** 波美拉尼亞的主神；祭司解釋其三頭掌管天、地與冥界
 
 ## 概述
 
-Triglav（三頭神，字面意義為「三顆頭的神」）是斯拉夫神話中極為特殊的三位一體神祇。他的名字與形象出現在多處波美拉尼亞（Pomerania）斯拉夫人——即文德人（Wends）——的宗教記錄中，尤其是 12 世紀德國編年史家赫爾姆斯泰特的亞當對波羅的海沿岸斯拉夫異教神廟的描述。在斯捷格（Stettin，今什切青）的大神廟中，Triglav 的神像被描述為有三顆金頭，雙眼覆蓋著，象徵他同時觀看天界、地界與冥界。三頭的結構也隱喻著時間的三個維度：過去、現在與未來。
+Triglav（「三顆頭」）是中世紀波美拉尼亞斯拉夫人的主要神祇，可能也受部分波拉比斯拉夫人崇拜。他的祭祀中心在什切青（Szczecin），沃林（Wolin）也有信仰，布蘭登堡（斯拉夫語 Brenna）可能亦然。現存知識幾乎全部來自班貝格主教鄂圖（Otto of Bamberg）的三部十二世紀傳記，作者分別是 Prüfening 修道院的一位修士、Ebo 和 Herbord。這些傳記記述鄂圖約在一一二四至一一二七年間向波美拉尼亞傳教的經過，立場是傳教者一方。
 
 ## 神話敘事
 
-### 宇宙三界的統治者
+沒有流傳下來的神話故事；以下是傳記中的祭儀紀錄。
 
-Triglav 被認為是 Perun（天空）、Veles（冥界）與 Jarilo 或 Svarog（大地）三重神性的統合體。在斯拉夫三層宇宙觀（天界—地界—冥界）中，Triglav 是唯一能穿越三界而不受限的神祇。他的三顆頭分別注視三個世界，使他成為宇宙秩序的終極守護者。部分學者認為 Triglav 並非獨立的神祇，而是 Perun 在三界中的三重顯現——類似印度教的 Trimurti（梵天、毗濕奴、濕婆）結構。
+### 神像與三頭
 
-### 神廟與祭祀
+什切青有數座神廟，其中供奉三頭木像，雙眼和嘴唇被金色飾帶遮住。據記述，祭司解釋三顆頭分別統治天、地與冥界，遮眼是為了表示神不去看人的罪過。
 
-赫爾姆斯泰特的亞當記載斯捷格的 Triglav 神廟為三層結構，頂層為天空象徵，中層為大地，底層為冥界。神像被黃金覆蓋，三顆頭均戴金色王冠。祭司們在神廟中進行占卜與獻祭，Triglav 的祭司階級（Volkhvs）被描述為擁有穿越三界的靈視能力。神廟被摧毀後，其遺址成為基督教教堂的地基——今日什切青的聖約翰教堂即建於其上。
+### 黑馬占卜
 
-### 眼睛的象徵
+神廟中保存鍍金包銀的馬鞍，並豢養一匹黑馬。占卜時在地上插矛，牽馬從矛間走過；若馬一根也沒碰到，便視為吉兆，可以出行或出征。
 
-Triglav 的眼睛被覆蓋或遮蔽，這一細節在宗教象徵學中極為重要。覆眼意味著他「看而不被看」，是超越凡人感知的神聖存在。這一特徵在跨文化比較中頻繁出現：希臘的命运三女神（Moirai）同樣以紡織遮蔽命運之線、埃及的荷魯斯之眼則以相反方式強調「視覺」作為神力的象徵。覆眼也暗示著先知者的狀態——只有閉上肉眼才能看見三界全貌。
+### 毀廟與回歸
+
+鄂圖拆毀神廟與神像，把三顆包銀的頭送交教宗，作為當地人已受洗的證明。沃林的祭司則把一尊金像藏在一名寡婦處。後來部分居民在瘟疫之後恢復舊祭祀，鄂圖又再度前往。
+
+## 學界詮釋
+
+波蘭學者 Gieysztor 認為他是部族性的地下神，性質接近 Veles 而有別於 Perun；Dynda 主張他是連結天、地、冥界的三重神，並與印歐各地的三頭形象比較；也有人認為受到基督教三位一體圖像影響，但該類圖像出現較晚，此說受到質疑。Rosik 指出基督教環境可能影響了這一崇拜的晚期面貌及其後的妖魔化。所謂 Triglav 由 Perun、Veles 與另一神合成的說法，並無史料記載。斯洛維尼亞的特里格拉夫峰名稱相同，但與此神的關係一般認為不大。
 
 ## 跨文化對應
 
 | 斯拉夫 Triglav | 對應神祇/概念 | 文化 |
 |---|---|---|
-| 三頭/三位一體 | Trimurti（梵天/毗濕奴/濕婆） | 印度 |
-| 三界統治 | 三重神結構 | 凱爾特（Brigid 三相） |
-| 覆眼先知 | 盲先知 Tiresias | 希臘 |
-| 三頭 | Hecate Triformis（三相女神） | 希臘 |
-| 三界通道 | Yggdrasil 三根 | 北歐 |
+| 三頭 | 三相赫卡忒（Hekate） | 希臘 |
+| 掌三界 | 天、地、冥分域的觀念 | 印歐諸傳統（比較推論） |
 
-## 相關神祇
-
-- **Perun**（雷神）—— Triglav 的天界面向
-- **Veles**（冥界神）—— Triglav 的冥界面向
-- **Jarilo**（春神）或 **Svarog**（天火神）—— Triglav 的大地面向
-- **Rod**（創世神）—— 在某些詮釋中，Triglav 是 Rod 的三重顯化
+這些只是形象或結構上的對照，不表示有傳承關係。
 
 ## 出現在
 
-- 赫爾姆斯泰特的亞當《汉堡大主教行傳》（12世紀）
-- Herbordus *Dialogus de vita Ottonis episcopi Bambergensis*（12世紀）
-- 波美拉尼亞考古發現（什切青神廟遺址）
+- 鄂圖主教的三部傳記（Prüfening 修士、Ebo、Herbord）
 
 ## 參考文獻
 
-- Adam of Bremen, *Gesta Hammaburgensis ecclesiae pontificum*, III.51, c. 1075 CE
-- Herbordus, *Dialogus de vita Ottonis episcopi Bambergensis*, c. 1159 CE
-- Leciejewicz, L. *The Pomeranian Cult Centre at Wolin*, 1989
-- Urbanczyk, P. *Early Slavic Religion in Archaeological Sources*, 2015
-- Vlček, E. *Slovanské pohanství ve starší době dějinné*, 1990
+- Herbord. *Dialogus de vita Ottonis episcopi Babenbergensis*（約 1158–1159）.
+- Dynda, Jiří. "The Three-Headed One at the Crossroad: A Comparative Study of the Slavic God Triglav". *Studia mythologica Slavica* 17, 2014, pp. 57–82.
+- Rosik, Stanisław. *The Slavic Religion in the Light of 11th- and 12th-Century German Chronicles*. Brill, 2020.

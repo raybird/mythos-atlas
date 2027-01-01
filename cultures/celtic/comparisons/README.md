@@ -17,7 +17,6 @@
 | [war-goddess-triads-comparative](war-goddess-triads-comparative.md) | war-goddess-triads-comparative |
 | [winter-crone-goddesses-comparative](winter-crone-goddesses-comparative.md) | winter-crone-goddesses-comparative |
 | [凱爾特英雄原型跨文化比較](凱爾特英雄原型跨文化比較.md) | 凱爾特英雄原型跨文化比較 |
-| [大洪水(神族戰爭淹沒)](大洪水(神族戰爭淹沒).md) | 大洪水(神族戰爭淹沒) |
 | [德魯伊跨文化比較](德魯伊跨文化比較.md) | 德魯伊跨文化比較 |
 | [魔法大鍋跨文化比較](魔法大鍋跨文化比較.md) | 魔法大鍋跨文化比較 |
 | [Cernunnos 角身神跨文化比較](cernunnos-horned-god-cross-cultural.md) | Cernunnos 角身神跨文化比較 |

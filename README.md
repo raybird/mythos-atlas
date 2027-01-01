@@ -96,7 +96,7 @@ mythos-atlas/
 
 ## 📊 當前狀態
 
-> 自動更新於 2027-01-01 00:22 UTC
+> 自動更新於 2027-01-01 03:03 UTC
 
 | 類別 | 進度 |
 |------|------|
@@ -104,7 +104,7 @@ mythos-atlas/
 | 跨文化主題 | 29/29 |
 | 分析文章 | 656 |
 | 已充實文化 | 44/44 |
-| 總頁面數 | 3619 |
+| 總頁面數 | 3579 |
 | 總執行次數 | 350 |
 
 <!-- STATS_END -->
@@ -124,41 +124,41 @@ mythos-atlas/
 | [馬雅神話](cultures/mayan/) | 中美洲 | 62 | 63 | 59 |
 | [日本神話](cultures/japanese/) | 東亞—日本列島 | 26 | 24 | 23 |
 | [波利尼西亞神話](cultures/polynesian/) | 太平洋島嶼 | 27 | 24 | 24 |
-| [澳洲原住民神話](cultures/aboriginal/) | 大洋洲—澳洲 | 24 | 26 | 25 |
-| [非洲諸神話](cultures/african/) | 撒哈拉以南非洲 | 26 | 23 | 18 |
+| [澳洲原住民神話](cultures/aboriginal/) | 大洋洲—澳洲 | 23 | 25 | 25 |
+| [非洲諸神話](cultures/african/) | 撒哈拉以南非洲 | 26 | 23 | 17 |
 | [美洲原住民神話](cultures/indigenous-americas/) | 北美洲 | 26 | 24 | 21 |
 | [印加神話](cultures/incan/) | 南美洲—安地斯山脈 | 27 | 25 | 25 |
-| [凱爾特神話](cultures/celtic/) | 西歐—愛爾蘭/不列顛/高盧 | 26 | 22 | 23 |
+| [凱爾特神話](cultures/celtic/) | 西歐—愛爾蘭/不列顛/高盧 | 26 | 22 | 22 |
 | [斯拉夫神話](cultures/slavic/) | 東歐—巴爾幹 | 28 | 23 | 22 |
 | [波斯神話](cultures/persian/) | 伊朗高原 | 66 | 63 | 66 |
 | [韓國神話](cultures/korean/) | 東亞—朝鮮半島 | 26 | 25 | 25 |
 | [芬蘭-烏戈爾神話](cultures/finno-ugric/) | 北歐—烏拉爾地區 | 25 | 24 | 23 |
-| [西藏神話](cultures/tibetan/) | 青藏高原 | 22 | 24 | 22 |
+| [西藏神話](cultures/tibetan/) | 青藏高原 | 21 | 22 | 22 |
 | [蘇美神話](cultures/sumerian/) | 美索不達米亞南部 | 81 | 73 | 74 |
-| [腓尼基神話](cultures/phoenician/) | 黎凡特—迦南 | 24 | 23 | 21 |
+| [腓尼基神話](cultures/phoenician/) | 黎凡特—迦南 | 24 | 22 | 21 |
 | [赫梯神話](cultures/hittite/) | 安納托利亞 | 30 | 28 | 26 |
 | [約魯巴神話](cultures/yoruba/) | 西非—奈及利亞/貝南 | 63 | 56 | 65 |
 | [蒙古神話](cultures/mongolian/) | 中亞—蒙古高原 | 25 | 18 | 21 |
-| [愛努神話](cultures/ainu/) | 北海道—庫頁島—千島群島 | 24 | 22 | 16 |
+| [愛努神話](cultures/ainu/) | 北海道—庫頁島—千島群島 | 24 | 21 | 16 |
 | [伊特魯里亞神話](cultures/etruscan/) | 義大利—托斯卡尼 | 26 | 23 | 24 |
-| [巴斯克神話](cultures/basque/) | 西歐—庇里牛斯山脈 | 20 | 22 | 22 |
+| [巴斯克神話](cultures/basque/) | 西歐—庇里牛斯山脈 | 20 | 21 | 21 |
 | [波羅的神話](cultures/baltic/) | 東歐—波羅的海沿岸 | 26 | 24 | 24 |
-| [越南神話](cultures/vietnamese/) | 東南亞—紅河流域 | 24 | 24 | 23 |
-| [因紐特神話](cultures/inuit/) | 北極—阿拉斯加/加拿大/格陵蘭 | 24 | 23 | 23 |
+| [越南神話](cultures/vietnamese/) | 東南亞—紅河流域 | 24 | 24 | 22 |
+| [因紐特神話](cultures/inuit/) | 北極—阿拉斯加/加拿大/格陵蘭 | 21 | 23 | 23 |
 | [亞美尼亞神話](cultures/armenian/) | 南高加索—亞美尼亞高原 | 23 | 18 | 22 |
-| [菲律賓神話](cultures/philippine/) | 東南亞—菲律賓群島 | 25 | 23 | 23 |
-| [高加索神話](cultures/caucasian/) | 高加索山脈(奧塞提亞/切爾克斯/阿布哈茲) | 24 | 21 | 21 |
-| [達基亞/羅馬尼亞神話](cultures/dacian/) | 東南歐—喀爾巴阡山脈 | 24 | 25 | 22 |
+| [菲律賓神話](cultures/philippine/) | 東南亞—菲律賓群島 | 25 | 22 | 23 |
+| [高加索神話](cultures/caucasian/) | 高加索山脈(奧塞提亞/切爾克斯/阿布哈茲) | 23 | 18 | 20 |
+| [達基亞/羅馬尼亞神話](cultures/dacian/) | 東南歐—喀爾巴阡山脈 | 22 | 22 | 22 |
 | [羅馬神話](cultures/roman/) | 地中海—義大利半島 | 27 | 22 | 22 |
-| [前伊斯蘭阿拉伯神話](cultures/pre-islamic-arabian/) | 阿拉伯半島 | 24 | 19 | 18 |
-| [毛利神話](cultures/maori/) | 紐西蘭—玻里尼西亞三角 | 25 | 23 | 23 |
+| [前伊斯蘭阿拉伯神話](cultures/pre-islamic-arabian/) | 阿拉伯半島 | 23 | 19 | 18 |
+| [毛利神話](cultures/maori/) | 紐西蘭—玻里尼西亞三角 | 25 | 22 | 23 |
 | [斯基泰神話](cultures/scythian/) | 歐亞草原—黑海北岸至阿爾泰 | 26 | 22 | 23 |
 | [米諾斯神話](cultures/minoan/) | 愛琴海—克里特島 | 25 | 23 | 21 |
-| [努比亞/庫什神話](cultures/nubian/) | 東北非—尼羅河上游/蘇丹 | 24 | 23 | 23 |
-| [馬普切神話](cultures/mapuche/) | 南美洲—智利/阿根廷 | 24 | 23 | 22 |
-| [薩米神話](cultures/sami/) | 北歐—芬諾斯堪的亞 | 24 | 25 | 24 |
+| [努比亞/庫什神話](cultures/nubian/) | 東北非—尼羅河上游/蘇丹 | 22 | 23 | 22 |
+| [馬普切神話](cultures/mapuche/) | 南美洲—智利/阿根廷 | 23 | 22 | 22 |
+| [薩米神話](cultures/sami/) | 北歐—芬諾斯堪的亞 | 24 | 23 | 24 |
 | [西伯利亞神話](cultures/siberian/) | 西伯利亞—通古斯/雅庫特/楚科奇 | 23 | 21 | 21 |
-| [圖皮-瓜拉尼神話](cultures/tupi-guarani/) | 南美洲—巴西/巴拉圭/玻利維亞 | 25 | 20 | 23 |
+| [圖皮-瓜拉尼神話](cultures/tupi-guarani/) | 南美洲—巴西/巴拉圭/玻利維亞 | 24 | 16 | 23 |
 
 <!-- CULTURES_END -->
 

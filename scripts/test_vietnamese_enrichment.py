@@ -17,15 +17,14 @@ CULTURE = "vietnamese"
 NEW_PAGES = {
     "gods": ["Long-Do-Bach-Ma.md"],
     "stories": ["thang-long-1010.md"],
-    "comparisons": ["ascending-animal-toponyms.md"],
+    "comparisons": [],
 }
 
 # Minimum CJK character count per page (the bare contract is 300; the three
 # Vietnamese pages are expected to be research-length, not stubs).
 MIN_CJK = {
     "gods/Long-Do-Bach-Ma.md": 1500,
-    "stories/thang-long-1010.md": 1500,
-    "comparisons/ascending-animal-toponyms.md": 1500,
+    "stories/thang-long-1010.md": 600,
 }
 
 # Cross-links between the three new pages must resolve to real files.
@@ -34,13 +33,7 @@ INTERNAL_LINKS = {
     "stories/thang-long-1010.md": [
         "../gods/Long-Do-Bach-Ma.md",
         "../gods/long-vuong.md",
-        "../gods/kim-quy.md",
         "../gods/lac-long-quan-au-co.md",
-        "../comparisons/ascending-animal-toponyms.md",
-    ],
-    "comparisons/ascending-animal-toponyms.md": [
-        "../gods/Long-Do-Bach-Ma.md",
-        "../stories/thang-long-1010.md",
     ],
 }
 

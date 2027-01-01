@@ -16,7 +16,6 @@
 | [nubian-archery-mythology](nubian-archery-mythology.md) | nubian-archery-mythology |
 | [nubian-creation-myths-comparative](nubian-creation-myths-comparative.md) | nubian-creation-myths-comparative |
 | [nubian-egyptian-synthesis](nubian-egyptian-synthesis.md) | nubian-egyptian-synthesis |
-| [nubian-flood-global-comparison](nubian-flood-global-comparison.md) | nubian-flood-global-comparison |
 | [nubian-ironworking-mythology](nubian-ironworking-mythology.md) | nubian-ironworking-mythology |
 | [nubian-pyramids-burial-comparative](nubian-pyramids-burial-comparative.md) | nubian-pyramids-burial-comparative |
 | [nubian-water-goddesses-global](nubian-water-goddesses-global.md) | nubian-water-goddesses-global |

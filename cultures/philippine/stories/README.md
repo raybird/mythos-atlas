@@ -18,7 +18,6 @@
 | [origin-of-coconut-grave-and-eel](origin-of-coconut-grave-and-eel.md) | origin-of-coconut-grave-and-eel |
 | [origin-of-rice-ibaloi](origin-of-rice-ibaloi.md) | origin-of-rice-ibaloi |
 | [philippine-creation](philippine-creation.md) | philippine-creation |
-| [philippine-flood-bathala](philippine-flood-bathala.md) | philippine-flood-bathala |
 | [pineapple-origin](pineapple-origin.md) | pineapple-origin |
 | [sun-moon-brightness](sun-moon-brightness.md) | sun-moon-brightness |
 | [貝納多卡皮歐](貝納多卡皮歐.md) | 貝納多卡皮歐

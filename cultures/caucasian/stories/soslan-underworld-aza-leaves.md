@@ -62,7 +62,7 @@
 - [智慧之母 Setenaya](../gods/Setenaya.md)
 - [水神 Donbettyr](../gods/donbettyr.md)
 - [Barastyr 冥界跨文化比較](../comparisons/barastyr-underworld-comparison.md)
-- [索斯蘭與銀杯之死](soslan-chalice-death.md)
+- [巴爾薩格之輪——索斯魯科之死](sosruko-wheel-balsag.md)
 - [高加索神話總覽](../index.md)
 
 ## 出現在

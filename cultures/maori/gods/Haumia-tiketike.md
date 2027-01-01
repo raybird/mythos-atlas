@@ -1,55 +1,39 @@
 # Haumia-tiketike — 毛利野生食物之神
 
 - **文化：** 毛利神話 (Māori Mythology)
-- **職掌：** 野生食物、蕨根（aruhe）、狩獵採集、未馴化的自然資源
+- **職掌：** 野生的植物性食物，尤其是蕨根（aruhe）
 
 ## 概述
 
-Haumia-tiketike（豪米亞-提凱提凱，有時簡稱為 Haumia）是毛利神話中的野生食物之神，掌管一切未經人工栽培的自然食物資源——最重要的是 aruhe（蕨根，毛利人的傳統主食之一）。他是天父 Rangi-nui 與地母 Papatūānuku 之子，與農耕之神 Rongo-mā-Tāne 形成了野生與栽培的二元對應。在毛利宇宙觀中，Haumia 代表著人類馴化自然之前更古老的生存方式——採集與狩獵。
+Haumia-tiketike（簡稱 Haumia，格雷書中作 Haumia-tikitiki）是毛利傳統中掌管「非人工栽培食物」的神靈（atua），與掌管番薯（kūmara）等栽培作物的 Rongo-mā-Tāne 相對。他最常和歐洲蕨的澱粉質地下莖 aruhe 連在一起，蕨根是傳統毛利飲食中的重要食糧。他的親屬關係各部族說法不一：Te Arawa 傳統視他為天父 Ranginui 與地母 Papatūānuku 之子；Kāi Tahu 傳統說他是 Tamanuiaraki 之子；豐盛灣部分地區則說他是 Tāne 之子。
 
 ## 神話事蹟
 
-### 與 Rongo 的緊密連結
+### 天地分離與風暴
 
-Haumia 在神話中幾乎總與 Rongo 一同出現——二者是親密無間的兄弟，同樣掌管食物，但 Haumia 的領域是野生、未經人類干預的生態。在 Tāwhirimātea 的風暴復仇中，Haumia 與 Rongo 以完全相同的方式避難——二者躲入地母 Papa 的懷中，被大地深處保護。風暴結束後，二者也被 Tū-matauenga 同時從地底挖掘出來，成為人類的食物來源。
+依格雷一八五五年記錄的版本，天地緊緊相擁，諸子困在黑暗中商議對策。最後由 Tāne 把天地撐開，只有風暴之神 Tāwhirimātea 反對，事後向兄弟們發動攻擊。地母 Papa 把 Rongo 與 Haumia 藏在安全之處，讓 Tāwhirimātea 找不到他們。
 
-### 蕨根的起源
+### 被 Tū 取為食物
 
-毛利傳說中 aruhe（蕨根）是 Haumia 身體的延伸。蕨類植物在紐西蘭原生森林中廣泛生長，毛利人通過採集蕨根——經烘烤、敲打去除纖維後食用——獲取主要的碳水化合物來源。與 Rongo 的 kumara（需要種植、除草、收穫）不同，Haumia 的蕨根無需耕種——只需知道何處尋找、何時採收。這使 Haumia 成為更古老、更原始的生存方式的守護神。
+風暴過後，戰神兼人類之祖 Tūmatauenga 責怪兄弟們沒有和他一起抵擋 Tāwhirimātea。他憑著露在地面上的葉子認出藏身的 Rongo 與 Haumia，做了木鋤和籃子，把他們挖出來、曝曬，成為人的食物。這段情節說明了人何以能夠掘取蕨根和作物：食物本身就是神的子孫，而 Tū 的勝利讓人取得食用它們的地位。
 
-### 自然資源的道德約束
+### 在分離之爭中的位置
 
-Haumia 不僅是植物的守護者，也是自然資源使用倫理的神格化。毛利人在採集蕨根、狩獵鳥類、捕撈海產時須遵守 rahui（暫時禁取）制度——這是一種以 Haumia 之名實施的資源管理機制，確保自然資源不被過度消耗。傳說 Haumia 對貪婪之人降下懲罰：使採集者找不到蕨根，使獵人空手而歸。這套制度體現了毛利文化中 kaitiakitanga（守護管理）的環保智慧。
+格雷的版本裡，眾兄弟曾輪流嘗試把父母分開，Haumia 也在其中，但都沒有成功，直到 Tāne 頭抵大地、腳蹬蒼天才撐開。Haumia 在整個故事中並非主角，他的意義在於和 Rongo 成對：一個代表人所栽種的食物，一個代表大地自行長出的食物。兩者一同藏身、一同被掘出，表示不論耕種或採集，人取食時面對的都是有系譜、有神聖來歷的對象。
+
+## 相關生活知識
+
+蕨根通常在初夏挖掘，曬乾後儲存過冬，食用前用木槌（patu aruhe）捶打，取出其中的澱粉。現代研究指出歐洲蕨含有致癌物原蕨苷（ptaquiloside），不宜仿食。系譜傳統中，Haumia 的子女 Te Mōnehu（蕨的孢子）是蚋、蚊、竹節蟲與蕨根的祖先，可見毛利的系譜（whakapapa）把植物與昆蟲編排在同一張親屬網絡裡。
 
 ## 跨文化對應
 
-| 毛利 Haumia-tiketike | 對應 | 文化 |
-|---|---|---|
-| 野生食物／未馴化自然 | 狩獵女神 Artemis / Diana | 希臘 / 羅馬 |
-| 野生穀物與蕨根 | 谷神 Ceres（耕種 vs 野生對比） | 羅馬 |
-| 與農耕之神的對應關係 | 該隱（耕種）與亞伯（牧羊） | 聖經 |
-| 自然資源管理神格化 | 山神、河神、龍王 | 中國 |
-| 野生與栽培的二元系統 | Enkidu（野生）與 Gilgamesh（文明）| 美索不達米亞 |
-| 獵人採集的生存智慧 | 夢世紀中野生知識 | 澳洲原住民 |
+以「神的身體或子孫成為食糧」這一點來看，可以和印尼西蘭島的 Hainuwele（其遺體長出芋薯類作物）以及日本《古事記》中大氣津比賣遺體生出穀物的故事比較。差別在於 Haumia 並非死後化生，而是被兄弟掘出食用。
 
 ## 相關神祇
 
-- **父母：** Rangi-nui（天父）、Papatūānuku（地母）
-- **對應兄弟：** Rongo-mā-Tāne（農耕之神），二者組成野生 vs 栽培的二元體
-- **征服者：** Tū-matauenga（戰神，將其變為食物）
-
-## 象徵與崇拜
-
-Haumia 的象徵是蕨類植物的捲曲嫩芽（koru）——這個螺旋形圖案是毛利藝術中最常見的母題，代表新生、成長與自然的循環。Koru 在毛利雕刻（whakairo）與 tā moko（刺青）中廣泛使用，象徵生命力與與自然的連結。在傳統毛利飲食中，蕨根的採集有嚴格的節律——只能在特定季節、特定區域進行，以確保蕨類族群能夠再生。
-
-## 出現在
-
-- 毛利口傳傳統（Ngāti Porou 與 Tūhoe 部族）
-- Grey《波利尼西亞神話》
-- Elsdon Best《毛利人植物學》
+- **兄弟：** Rongo-mā-Tāne（栽培作物）、Tūmatauenga（戰爭與人）、Tāne（森林）、Tangaroa（海洋）、Tāwhirimātea（風暴）
 
 ## 參考文獻
 
-- Best, Elsdon. *Māori Agriculture* (sections on wild foods). 1925.
-- Best, Elsdon. *Forest Lore of the Māori*. 1942.
-- Grey, George. *Polynesian Mythology*. 1855.
+- Grey, George. *Polynesian Mythology and Ancient Traditional History of the New Zealand Race*. John Murray, 1855，第一章 "The Children of Heaven and Earth"。
+- Orbell, Margaret. *The Concise Encyclopedia of Māori Myth and Legend*. Canterbury University Press, 1998.

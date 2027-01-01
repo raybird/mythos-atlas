@@ -68,7 +68,7 @@ Noaidi（薩滿）的橢圓形神鼓是這套宇宙的縮圖：鼓面分為上�
 - [Noaidi 的冥界之旅](noaidi-underworld-journey.md)
 - [薩米彩虹橋](sami-rainbow-bridge.md)
 - [北極光的起源](northern-lights-origin.md)
-- [潛水者創世](earth-diver-creation.md)
+- [大地潛水者：創世神話的跨文化類型](../../../themes/earth-diver.md)
 - [Radien（天神）](../gods/Radien.md)
 - [Väralden Olmai（世界人）](../gods/Väralden%20Olmai.md)
 - [Jahbme-ákka（亡者老嫗）](../gods/Jahbme-akka.md)

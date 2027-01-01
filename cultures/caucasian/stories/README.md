@@ -10,8 +10,6 @@
 | [kurdalagon-forge-batradz-blade](kurdalagon-forge-batradz-blade.md) | kurdalagon-forge-batradz-blade |
 | [nart-apple-tree](nart-apple-tree.md) | nart-apple-tree |
 | [nart-great-feast-uatsamonga](nart-great-feast-uatsamonga.md) | nart-great-feast-uatsamonga |
-| [nart-great-flood](nart-great-flood.md) | nart-great-flood |
-| [nart-origin-creation](nart-origin-creation.md) | nart-origin-creation |
 | [nart-serpent-war](nart-serpent-war.md) | nart-serpent-war |
 | [safa-hearth-oath](safa-hearth-oath.md) | safa-hearth-oath |
 | [sosruko-death](sosruko-death.md) | sosruko-death |
@@ -20,7 +18,6 @@
 | [sosruko-wheel-balsag](sosruko-wheel-balsag.md) | sosruko-wheel-balsag |
 | [syrdon-steals-sun](syrdon-steals-sun.md) | syrdon-steals-sun |
 
-| [索斯蘭與銀杯之死（Soslan's Chalice Death）](soslan-chalice-death.md) | 索斯蘭與銀杯之死（Soslan's Chalice Death） |
 | [巴特拉德之死：鋼鐵英雄的最後一戰](batradz-death.md) | 巴特拉德之死：鋼鐵英雄的最後一戰 |
 
 | [阿米拉尼被縛：卡特維利的縛鏈巨神](amirani-bound.md) | 阿米拉尼被縛：卡特維利的縛鏈巨神 |

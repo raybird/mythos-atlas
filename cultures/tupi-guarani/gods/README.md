@@ -25,7 +25,6 @@
 | [Tau-Kerana](Tau-Kerana.md) | Tau-Kerana |
 | [Teju-Jagua](Teju-Jagua.md) | Teju-Jagua |
 | [Tupa](Tupa.md) | Tupa |
-| [Tupajara](Tupajara.md) | Tupajara |
 | [Yara](Yara.md) | Yara |
 
 ---

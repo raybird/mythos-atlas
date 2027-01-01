@@ -2,7 +2,6 @@
 
 | 檔案 | 名稱 |
 |------|------|
-| [abaangui-moon](abaangui-moon.md) | abaangui-moon |
 | [ceiuci-star-wife](ceiuci-star-wife.md) | ceiuci-star-wife |
 | [first-dance-origin](first-dance-origin.md) | first-dance-origin |
 | [ipupiara-encounter](ipupiara-encounter.md) | ipupiara-encounter |
@@ -12,15 +11,12 @@
 | [金屬之主 Kandire 的誤會](金屬之主 Kandire 的誤會.md) | 金屬之主 Kandire 的誤會（The Kandire Misunderstanding） |
 | [mair-steals-fire](mair-steals-fire.md) | mair-steals-fire |
 | [manioc-origin](manioc-origin.md) | manioc-origin |
-| [origem-da-morte](origem-da-morte.md) | origem-da-morte |
 | [origem-da-noite](origem-da-noite.md) | origem-da-noite |
-| [paje-shaman-ascent-medicine](paje-shaman-ascent-medicine.md) | paje-shaman-ascent-medicine |
 | [sume-footprints](sume-footprints.md) | sume-footprints |
 | [tau-and-kerana-seven-monsters](tau-and-kerana-seven-monsters.md) | tau-and-kerana-seven-monsters |
 | [tamandare-flood](tamandare-flood.md) | tamandare-flood |
 | [tobacco-origin](tobacco-origin.md) | tobacco-origin |
 | [vitoria-regia-water-lily](vitoria-regia-water-lily.md) | vitoria-regia-water-lily |
-| [yara-fisherman](yara-fisherman.md) | yara-fisherman |
 | [yvy-maraey](yvy-maraey.md) | yvy-maraey |
 
 ---

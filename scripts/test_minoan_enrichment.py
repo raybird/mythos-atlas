@@ -23,8 +23,8 @@ NEW_PAGES = {
 REQUIRED_FACTS = {
     "gods/Aphaia.md": ["Pausanias", "2.30.3", "Britomartis", "Diktynna"],
     "stories/the-priestess-of-the-winds.md": [
-        "KN Fp 1",
-        "a-ne-mo-i-je-re-ja",
+        "KN Fp(1) 1",
+        "a-ne-mo i-je-re-ja",
         "pa-si-te-o-i",
         "po-ti-ni-ja",
     ],

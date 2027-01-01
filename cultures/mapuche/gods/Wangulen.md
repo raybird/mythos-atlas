@@ -1,72 +1,49 @@
 # 旺古倫（Wangulén）— 馬普切的星辰精靈
 
 - **文化：** 馬普切神話（Mapuche Mythology）
-- **職掌：** 星辰靈體、天空中的女性守護者、人類女性的靈魂歸宿
-- **聖地：** 天空（Wenumapu），尤其是銀河與南十字座一帶
-- **象徵：** 星星、淚水（化為湖泊與積雪）、微弱的光芒
+- **職掌：** 星光、健康、薩滿（machi）的守護
 
 ## 概述
 
-旺古倫（Wangulén，馬普切語 wangülen，意為「星星」）是馬普切神話中的女性星辰精靈，屬於天空層（Wenumapu）中最古老的神聖存在之一。根據馬普切宇宙觀，Wenumapu 是位於雲層與宇宙之間的靈性天空，由至高神 Ngenechén 掌管。在創世之初，Pu-am（宇宙意識）甦醒，從中誕生了第一批遠古靈體——男性靈體為 Pillán（火山與祖先靈魂），女性靈體即為 Wangulén。
+wangülen（舊文獻也寫作 wanlén）在馬普切語中指星星。作為神靈，它不宜理解成一位有固定生平的女神。葛雷貝（María Ester Grebe）等人 1972 年發表的田野研究中，受訪者（以薩滿及其身邊的人為主）把星辰之神稱為 Meli wanlén，意思是「四位星辰之神」。「四」指一個神聖的家庭：老翁、老嫗、青年男子、年輕女子。這種四位一組的結構也見於月神與至高神。
 
-Wangulén 不僅是星辰的神格化，更是一條連接地界與天界的轉化通道：馬普切女性若一生遵循 Admapu（傳統律法）、生育眾多後代、死後被子孫紀念與敬拜，其靈魂可以升天轉化為 Wangulén——成為一顆守護家族的星辰。男性相對應的轉化為 Pillán。因此，Wangulén 模糊了神靈與人類之間的本質界線：天上的星辰，曾經是地上的母親與祖母。
+這份分類主要來自一位薩滿的陳述，再以其他六份證詞比對，各地的說法可能不同。
 
 ## 神話與事蹟
 
-### 星辰的選夫與宇宙的失衡
+目前可靠的紀錄裡，旺古倫沒有成篇的神話，人們認識她們的方式是祈禱與治療。
 
-當最強大的 Pillán——太陽之神 Antü——決定選取一位 Wangulén 為妻時，所有的 Wangulén 都渴望被選中。Antü 最終選擇了最美麗的 Kuyén（月之神），這引發了其他 Wangulén 的嫉妒與不滿。紅火之靈 Peripillán——Antü 的對手——利用此分裂，煽動 Wangulén 們加入他的陣營。
+### 給予光與生命
 
-隨之爆發了遠古 Pillán 之間的戰爭。戰火漫延整個 Wenumapu，撕裂了天空的和諧。最終 Antü 獲勝，Peripillán 被推入深淵。
+受訪者說，四位星神「給人光」，這光來自至高的老父；她們賜給牲畜與牧草，也賜給薩滿靈力。她們又賜予健康，因此有的薩滿以 wanlén 作為自己旗幟上的主神，繫在祭柱 rewe 的旗上。
 
-### 淚水化為大地之湖
+### 宇宙的醫療團隊
 
-戰敗後，Wangulén 們畏懼 Antü 的懲罰，跪在地上哭泣求饒。她們的眼淚極為豐沛——從 Wenumapu 滴落至人間（Mapu），沿著剛形成的山脈流下，匯聚成巨大的高山湖泊，而在寒冷山頂則凍結為不化的冰雪。
+月神（Küyen）、晨星（Wüñelfe）與星神三組，被描述為一同「給予健康」「照亮、賜予生命」。她們決定孩子出生時的性別，影響其成長與壽命。薩滿是這股力量在人間的代表。
 
-Antü 見狀動了惻隱之心，沒有徹底消滅她們的光芒，僅將其實力減弱——因此 Wangulén 的光芒微弱而蒼白，無一能與 Kuyén（月亮）匹敵。
+### 在神界中的位置
 
-### 兒子們的死亡與重生
+同一研究把 Meli wanlén 列在「大神」一級，位於首領神與月神、晨星之後；在它之下還有戰神、祈禱之神等。升天的祖先（antiku che）則屬於另一類善靈，受訪者說他們在天上看顧自己的家族與親屬。因此不能把「星星」一概解釋成死去女性的靈魂。
 
-戰爭中，Wangulén 們的兒子——年輕的 Pillán——戰死沙場，屍體散落各處。Wangulén 們帶著母親最深的哀痛來到 Antü 面前哭求。Antü 不為所動，但 Pu-am（原初意識）聽到了她的哭泣。Pu-am 決心恢復宇宙的平衡，使破碎的靈魂重新獲得生命——但不在原來的形態中。這些年輕的 Pillán 被重塑為巨蛇形態：
+### 關於流傳的星辰戰爭故事
 
-- Antü 之子 → 化身為 Trentren-Vilu（地蛇，守護大地）
-- Peripillán 之子 → 化身為 Kai-Kai-Vilu（水蛇，守護海洋）
-
-此事件解釋了馬普切神話中最關鍵的二元衝突之起源：地蛇與水蛇之間的永恆對抗——即馬普切版本的大洪水神話。
-
-### Wangulén 與第一個馬普切女人
-
-在 Elche（造人者）創造了第一個馬普切男人之後，Kuyén（月之神）從空中選擇了一位 Wangulén，將其轉化為人類女性，作為男人的伴侶。這位 Wangulén 降臨人間，在行走的過程中創造了植物與動物——她的每一步都是生命。
-
-此神話將馬普切人的起源直接連結至星辰：每一個馬普切人都繼承了 Wangulén 的靈性血脈。
+網路上常見一則故事：太陽 Antü 娶了一位旺古倫，引起其他星靈的爭戰。它屬於晚近的綜合敘述，本頁不把它當作傳統信仰，說明見 [Antü](Antü.md)。
 
 ## 跨文化對應
 
-| 馬普切 Wangulén | 對應神袐 | 文化 |
-|----------------|---------|------|
-| 女性星辰精靈，善良且與人類相關聯 | 普勒阿得斯（Pleiades）七姊妹——仙女化為星團 | 希臘 |
-| 死後女性變為星辰 | 中國織女星——死後的女性化為星辰守護人間 | 中國 |
-| 眼淚化為湖泊 | 得墨忒爾（Demeter）的眼淚化為季節——神的淚水創造自然現象 | 希臘 |
-| 光芒被削弱後的微弱星體 | 艾歐（Io）被迫化為小母牛在天空遊蕩——光芒被削弱的神 | 希臘 |
-| 集體女性的靈體存在 | 瓦爾基麗（Valkyries）——北歐的戰鬥女性靈體 | 北歐 |
-| 星辰＝女性祖先的靈魂 | 北極星下的祖先——愛斯基摩傳統中的星辰祖先 | 因紐特 |
-| 星辰是女性精靈，男性是火山精靈 | 陰陽二元宇宙——天陽地陰的性別化宇宙 | 中國 |
+| 馬普切星神 | 可比較的例子 | 說明 |
+|---|---|---|
+| 四位一組的星神 | 馬普切自身的月神四位 | 同一文化內的結構 |
+| 主司健康的星辰 | 中國的南斗、北斗信仰（主生死壽夭） | 僅功能相近，沒有歷史關聯 |
 
 ## 相關神祇
 
-- **Antü**（安圖，太陽之神、最強大的 Pillán）
-- **Kuyén**（庫延，月之神，被 Antü 選中的 Wangulén）
-- **Peripillán**（佩里皮連，紅火之靈，Antü 的對手）
-- **Ngenechén**（基因切恩，至高神）
-- **Elche**（埃爾切，造人者）
-- **Pillán**（皮連，男性祖先靈體／火山精靈）
-- **Trentren-Vilu / Kai-Kai-Vilu**（地蛇與水蛇，Wangulén 之子孫）
+- [Küyen](küyen.md)：月亮
+- [Wünelfe](Wünelfe.md)：晨星
+- [Ngenechén](Ngenechén.md)：至高的「人之主」
+- [Machi](Machi.md)：薩滿
 
 ## 參考來源
 
-- Augusta, F. (1916). *Diccionario Araucano*. Imprenta Universidad de Chile.
-- Grebe, M. E. (1972). "Cosmovisión Mapuche." *Cuadernos de la Realidad Nacional*, 14, 46-73.
-- Foerster, R. (1993). *Introducción a la Religiosidad Mapuche*. Editorial Universitaria.
-- Moulian, R. (2012). "Wangulén: Estrellas y Mujeres en la Cosmovisión Mapuche." *Revista Chilena de Antropología*, 25, 115-134.
-- Kuramochi, Y. (1991). "Mitología Mapuche: una visión panorámica." *Actas del Simposio de Mitología*, 89-102.
-- Martínez, G. (1997). "El Origen del Hombre en la Mitología Mapuche." *Estudios Atacameños*, 14, 75-92.
+- Grebe, María Ester, Sergio Pacheco, y José Segura. "Cosmovisión mapuche." *Cuadernos de la Realidad Nacional* 14, 1972: 46–73.
+- Foerster, Rolf. *Introducción a la religiosidad mapuche*. Editorial Universitaria, 1993.

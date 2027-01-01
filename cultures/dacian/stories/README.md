@@ -5,7 +5,6 @@
 | [Călușari魔法戰舞](Călușari魔法戰舞.md) | Călușari魔法戰舞 |
 | [Decebalus最後之戰](Decebalus最後之戰.md) | Decebalus最後之戰 |
 | [Făt-Frumos與不滅之火](Făt-Frumos與不滅之火.md) | Făt-Frumos與不滅之火 |
-| [Gebeleizis懲罰不義](Gebeleizis懲罰不義.md) | Gebeleizis懲罰不義 |
 | [Iele的午夜之舞](Iele的午夜之舞.md) | Iele的午夜之舞 |
 | [Kogaionon聖山的奧秘](Kogaionon聖山的奧秘.md) | Kogaionon聖山的奧秘 |
 | [Meșterul Manole工匠獻祭](Meșterul Manole工匠獻祭.md) | Meșterul Manole工匠獻祭 |
@@ -22,8 +21,6 @@
 | [德凱巴魯斯的犧牲](德凱巴魯斯的犧牲.md) | 德凱巴魯斯的犧牲 |
 | [瑞索斯王的悲劇](瑞索斯王的悲劇.md) | 瑞索斯王的悲劇 |
 | [白狼之子狼皮試煉](白狼之子狼皮試煉.md) | 白狼之子狼皮試煉 |
-| [白鶴引路](白鶴引路.md) | 白鶴引路 |
-| [達基亞人的泥土起源](達基亞人的泥土起源.md) | 達基亞人的泥土起源 |
 | [酒神降臨達契亞](酒神降臨達契亞.md) | 酒神降臨達契亞 |
 | [勇士Prâslea與金蘋果](勇士Prâslea與金蘋果.md) | 勇士Prâslea與金蘋果 |
 | [熊舞的死亡與復生](熊舞的死亡與復生.md) | 熊舞的死亡與復生 (The Bear Dance: Death and Resurrection of the Bear) |
