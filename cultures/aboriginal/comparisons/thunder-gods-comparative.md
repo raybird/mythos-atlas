@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: aboriginal
+layer: synthesis
+---
 # 跨文化比較：雷電神祇的全球譜系
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 雷電——人類最早的神聖力量
 
@@ -59,7 +66,7 @@
 
 但兩者的差異同樣重要：因陀羅是吠陀萬神殿的主神（全印度祭祀的對象），Mamaragan 則是區域部落的特定精靈（僅 Kunwinjku 及周邊部落崇拜）——這反映了採集狩獵社會的神系規模與農耕文明神系的結構差異。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Frazer, J. G. *The Golden Bough: A Study in Magic and Religion*. 1922.（雷電崇拜章節）
 - Eliade, M. *Patterns in Comparative Religion*. 1958.（天空與雷電神聖性章節）

@@ -1,3 +1,10 @@
+---
+type: culture
+culture: basque
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 巴斯克神話 (Basque Mythology)
 
 - **區域：** 西歐—庇里牛斯山脈

@@ -1,3 +1,9 @@
+---
+type: god
+culture: slavic
+layer: sourced
+verification: unverified
+---
 # 雷德加斯特 (Radegast)
 
 - **文化：** 斯拉夫神話 (Slavic Mythology)

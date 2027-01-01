@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # Ninsar — 草木與綠色女神
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

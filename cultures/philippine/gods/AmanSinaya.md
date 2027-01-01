@@ -1,3 +1,10 @@
+---
+type: god
+culture: philippine
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 阿曼．西納亞 (Aman Sinaya)
 
 - **文化：** 菲律賓神話——他加祿 (Tagalog Mythology)

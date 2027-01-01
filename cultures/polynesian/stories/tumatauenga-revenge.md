@@ -1,3 +1,9 @@
+---
+type: story
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # 圖馬圖恩加的復仇 — 人類為何吃肉、魚與甘藷
 
 - **文化：** 波利尼西亞神話 (Polynesian Mythology) — 毛利傳統

@@ -1,3 +1,9 @@
+---
+type: god
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # 瑞亞·庫洛特羅福斯 (Rhea-Kourotrophos) — 米諾斯母神
 
 - **文化：** 米諾斯神話 (Minoan Mythology)／希臘神話 (Greek Mythology)

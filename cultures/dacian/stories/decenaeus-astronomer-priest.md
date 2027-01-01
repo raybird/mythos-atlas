@@ -1,3 +1,9 @@
+---
+type: story
+culture: dacian
+layer: sourced
+verification: unverified
+---
 # 狄刻奈烏斯：星辰祭司與王者的教化 (Deceneus: The Stargazing Priest)
 
 - **文化：** 達基亞/羅馬尼亞神話 (Dacian/Romanian Mythology)

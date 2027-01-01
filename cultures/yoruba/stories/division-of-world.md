@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 奧里沙的領域分配 (The Division of the World)
 
 - **文化：** 約魯巴神話

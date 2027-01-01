@@ -1,3 +1,9 @@
+---
+type: god
+culture: norse
+layer: sourced
+verification: unverified
+---
 # Lóðurr（洛杜爾）— 賦血者、暖身之神與只出場一次的造人者
 
 - **文化：** 北歐神話（Norse Mythology）

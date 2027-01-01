@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 約魯巴神聖樹林與跨文化聖林比較 (Yoruba Sacred Groves and Cross-Cultural Sacred Forests)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -38,7 +45,7 @@
 
 約魯巴神聖樹林的概念在非裔美洲宗教中發生了有趣的變異。在古巴薩泰里阿 (Santería) 中，信徒在家中設置的「奥里沙桌」(Mesa de Orisha) 實質上是一個微縮的神聖樹林——每種奧里沙的標誌物（特定顏色的布、植物、容器）代表了原始樹林中對應的生態位。在巴西康東布雷 (Candomblé) 中，Terreiro（宗教場所）的庭院種植了與約魯巴神聖樹林相同的植物。這種「將聖林移植到庭院」的做法是跨大西洋宗教遷徙中文化適應的典範。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《奧順奧索博神聖樹林》(Peter J. Vecchi & Olasiji Obayemi, 1989)
 - 《約魯巴神聖樹林的生態學》(David C. Oates, 1992)

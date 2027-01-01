@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 把魂叫回來：失魂與招魂的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、追上去，還是喊回來
 
@@ -105,7 +111,7 @@
 
 在本文的例子裡，魂能否回來，總與有沒有人叫它有關。杜甫的朋友剪了紙，長輩為孩子收衣，村人替遠行者繫線。喊聲未必能證明靈魂存在，卻清楚告訴病人，他還有一個可以回去的地方，也有人正在等他。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Nowak, Margaret, and Stephen Durrant. *The Tale of the Nišan Shamaness: A Manchu Folk Epic*. University of Washington Press, 1977.
 - Durrant, Stephen W. "The Nišan Shaman Caught in Cultural Contradiction." *Signs* 5, no. 2 (1979): 338–347. https://doi.org/10.1086/493712

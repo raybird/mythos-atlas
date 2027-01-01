@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: slavic
+layer: synthesis
+---
 # 斯拉夫水靈與林靈跨文化比較：Samodiva、Rusalka 與全球自然精靈
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較分析
 
@@ -48,7 +55,7 @@ Samodiva 與 Dryad 的活躍期與森林生長週期吻合，反映了前工業�
 
 斯拉夫的水靈與林靈體系（Rusalka / Samodiva / Vodyanoy / Leshy）是歐洲自然精靈傳統中最完整的二元結構之一：水與林、女與男、春天與夏天、保護與懲罰。透過與希臘、北歐、凱爾特、日本與中國的水靈/林靈比較，可以確認「自然精靈」是全球性的文化母題，但各文明對「水」與「林」的性別化、季節化與道德化方式，深刻反映了各自的生態環境與社會結構。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Meletinskij, E.M. (1998). *The Poetics of Myth*. London: Routledge.（神話結構主義分析）
 - Ivanits, L. (1989). *Russian Folk Belief*. Armonk, NY: M.E. Sharpe.（斯拉夫精靈信仰田野記錄）

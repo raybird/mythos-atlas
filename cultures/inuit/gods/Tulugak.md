@@ -1,3 +1,9 @@
+---
+type: god
+culture: inuit
+layer: sourced
+verification: unverified
+---
 # 圖魯加克 (Tulugak) — 因紐特烏鴉精靈
 
 - **文化：** 因紐特神話 (Inuit Mythology)

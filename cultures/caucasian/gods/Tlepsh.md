@@ -1,3 +1,9 @@
+---
+type: god
+culture: caucasian
+layer: sourced
+verification: unverified
+---
 # Tlepsh（特萊普什）— 高加索納爾特史詩的鐵匠神
 
 - **文化：** 高加索神話 — 納爾特史詩（Caucasian (Circassian/Adyghe) Mythology）

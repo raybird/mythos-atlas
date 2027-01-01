@@ -1,3 +1,9 @@
+---
+type: god
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # Nikkal（尼卡爾）— 胡里安月神之后與世界最古老的歌
 
 - **文化：** 赫梯／胡里安神話（Hittite/Hurrian Mythology）

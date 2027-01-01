@@ -1,3 +1,9 @@
+---
+type: story
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # 代達洛斯與伊卡洛斯——迷宮的建造與逃脫
 
 - **文化：** 米諾斯文明／希臘神話（Minoan / Greek Mythology）

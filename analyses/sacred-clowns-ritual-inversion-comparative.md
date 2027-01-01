@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 倒反即神聖：跨文化神話中的神聖小丑與儀式逆反
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Sacred Clowns: Cross-Cultural Myths of Ritual Inversion and the Divine Fool
 
@@ -121,7 +127,7 @@ Atsara 戴紅色木面具，鷹鉤鼻、咧嘴笑，額前懸掛巨型木陽具�
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. 《荷馬頌詩·致得墨忒耳》（*Homeric Hymn to Demeter*）192–211（伊安涅以穢語使女神發笑）。英譯 M. L. West, *The Orphic Poems*；N. J. Richardson, *The Homeric Hymn to Demeter*（Oxford, 1974）。
 2. 克萊門特（Clement of Alexandria），《勸勉錄》（*Protrepticus*）2.15, 2.20–21；尤西比烏斯（Eusebius），《福音之備》（*Praeparatio evangelica*）2.3；阿諾比烏斯（Arnobius），《斥異教》（*Adversus nationes*）5.25–26（包伯撩裙版本）。

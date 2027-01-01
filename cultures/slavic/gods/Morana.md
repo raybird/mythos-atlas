@@ -1,3 +1,9 @@
+---
+type: god
+culture: slavic
+layer: sourced
+verification: unverified
+---
 # 莫拉娜 (Morana)
 
 - **文化：** 斯拉夫神話 (Slavic Mythology)

@@ -1,3 +1,9 @@
+---
+type: god
+culture: egyptian
+layer: sourced
+verification: unverified
+---
 # Ptah — 孟斐斯的創造主神
 
 - **文化：** 埃及神話 (Egyptian Mythology)

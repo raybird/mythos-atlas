@@ -1,3 +1,9 @@
+---
+type: story
+culture: incan
+layer: sourced
+verification: unverified
+---
 # Pachamama 與 Coropuna 聖山——大地之母的憤怒與和解
 
 - **文化：** 印加神話 (Incan Mythology)

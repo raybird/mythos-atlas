@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: tupi-guarani
+layer: synthesis
+---
 # 南美洲森林精靈跨文化比較：Anhangá、Curupira、Saci-Pererê 與全球森林守護者
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology) 與跨文化比較
 
@@ -80,7 +87,7 @@ Saci-Pererê 的旋風移動方式在全球有廣泛的對應：
 
 圖皮-瓜拉尼文化的獨特貢獻在於將這三重功能分配給三位不同的精靈——而非將所有功能集中於一個角色（如北歐的洛基或美洲原住民的郊狼 Coyote）。這種「功能分化」可能反映了亞馬遜雨林生態的多樣性——在一個擁有多種生物群系（雨林、稀樹草原、河流）的環境中，不同類型的自然力量需要不同類型的人格化守衛者。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Métraux, A. *La religion des Tupi-Guarani*, Paris: Albin Michel, 1948, pp. 100-115（南美森林精靈的功能分析）
 - Wilbert, J. *Folk Literature of the Tupi-Guaraní*, Los Angeles: UCLA Latin American Center, 1970, pp. 195-220（Anhangá、Curupira、Saci 的口傳異文）

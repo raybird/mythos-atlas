@@ -1,3 +1,9 @@
+---
+type: god
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 奧倫米拉 (Orunmila / Ọ̀rúnmìlà)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

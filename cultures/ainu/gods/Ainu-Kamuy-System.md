@@ -1,3 +1,9 @@
+---
+type: god
+culture: ainu
+layer: sourced
+verification: unverified
+---
 # Kamuy 宇宙 — 阿伊努神靈體系
 
 阿伊努（Ainu）是日本北部的原住民族，其神靈體系以 Kamuy（カムイ）為核心——此詞同時指神靈、自然力量與宇宙中的超自然存在。阿伊努沒有至高創世神，萬物皆具靈性。

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 忘川與記憶之水：跨文化神話中的遺忘與回憶
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Waters of Forgetfulness, Waters of Memory: A Comparative Analysis
 
@@ -67,7 +73,7 @@
 
 值得注意的是，學者布魯斯·林肯（Bruce Lincoln, 1982）曾重建原始印歐神話中的遺忘/記憶敘事框架：靈魂必須渡過一條河流，河水沖去記憶，但這些記憶並未消失——它們匯聚到某處泉水，被特定幸運者飲用後獲得超凡智慧。這一原型在希臘、印度、北歐、凱爾特中各有變體，共同指向了**水系作為記憶載體**的深層聯想——水既能洗滌（遺忘），也能儲存和傳遞（記憶）——一個在當代科學「水記憶」假說中得到奇妙回響的古老直覺。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Bernabé, A., & Jiménez San Cristóbal, A. I. (2008). *Instructions for the Netherworld: The Orphic Gold Tablets*. Brill.
 - Lincoln, B. (1982). Waters of Memory, Waters of Forgetfulness. *Fabula*, 23(1), 19–34. [Reprinted in *Death, War, and Sacrifice* (1991), University of Chicago Press.]

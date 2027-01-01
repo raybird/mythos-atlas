@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: polynesian
+layer: synthesis
+---
 # 跨文化比較：月神與奔月神話——從 Hina、Rona 到嫦娥
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -35,7 +42,7 @@
 
 月神比較顯示：月亮的神話化，本質上是人類將「時間的循環」與「女性的節律」投射於天空的結果。陰曆文明以男性月神掌曆法，海洋文明以女性月神繫潮汐與編織，東亞則以「奔月」敘事將月宮塑造為愛與孤寂的彼岸。波利尼西亞的 Hina 與 Rona，以「月—潮—女性」與「凡人入月」兩條線索，為世界月神譜系提供了兼具宇宙論與人性溫度的獨特版本。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Beckwith, M. (1940). *Hawaiian Mythology*. New Haven: Yale University Press.
 - Luomala, K. (1955). *Polynesian Myths about Hina and the Moon*. Honolulu: Bishop Museum Press.

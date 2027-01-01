@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 搔癢之觸：搔癢、被逗笑與脆弱身體的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Itching Touch: Tickling, Provoked Laughter, and the Vulnerable Body in Cross-Cultural Myth
 
@@ -119,7 +125,7 @@ P 是來自他者的挑釁（觸摸、表演、奇觀）；I 是不可命令、�
 - [口吃之舌：斷續、阻塞與神聖口吃的跨文化神話學](stutter-stammer-divided-speech-comparative.md)
 - [嘔吐與反芻：逐出、回流與反覆咀嚼的跨文化神話學](vomiting-rumination-emesis-regurgitation-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 ### 原始文本與歷史記載
 

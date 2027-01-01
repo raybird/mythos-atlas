@@ -1,3 +1,10 @@
+---
+type: god
+culture: siberian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 烏邁 (Umay)
 
 - **文化：** 古突厥及南西伯利亞突厥諸族神話；部分通古斯群體亦有此名

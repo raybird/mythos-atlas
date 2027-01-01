@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖娼妓：跨文化比較中的寺廟性行為、豐饒儀式與神聖經濟學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 導論
 
@@ -83,7 +89,7 @@
 
 「神聖娼妓」作為一個跨文化現象，其真實性與範圍仍在學術辯論中。然而，有幾點是明確的：（1）古代宗教確實存在某種形式的「性奉獻」實踐，儘管其具體內容和社會意義因文化而異；（2）後世學者——無論是維多利亞時代的 Frazer 還是現代的 Budin——在描述這一現象時，都不可避免地帶入了自己的文化偏見；（3）將「神聖娼妓」簡單地理解為「宗教掩護下的賣淫」，是對古代宗教複雜性的嚴重簡化。在比較神話學的框架中，這一現象應被理解為「性能量的宇宙化」——一種將人類性行為與宇宙創造力相連結的文化機制。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Budin, Stephanie, *The Myth of Sacred Prostitution in Antiquity*, Cambridge University Press, 2008.
 - Frazer, James George, *The Golden Bough: A Study in Magic and Religion*, Macmillan, 1890 (3rd ed. 1915).

@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 伊南娜頌讚 (The Exaltation of Inanna)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

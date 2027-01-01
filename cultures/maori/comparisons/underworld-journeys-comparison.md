@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: maori
+layer: synthesis
+---
 # 冥界之旅的跨文化比較——毛利 Te Pō 與全球死亡之國
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 毛利神話／比較神話學
 - **比較對象：** 希臘（Hades）、北歐（Hel）、美索不達米亞（Kur/Irkalla）、埃及（杜阿特）、日本（黃泉國）、印度（閻魔之地）
@@ -63,7 +70,7 @@
 
 毛利版本的死亡觀最為「溫柔」——Te Pō 不是懲罰之地，而是「偉大母親」Papatūānuku 的深層懷抱。死亡不是終結，而是回到母親的懷中。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Grey, George. *Polynesian Mythology*. London: John Murray, 1855.
 - Best, Elsdon. *Māori Religion and Mythology Part 1*. Wellington: Government Printer, 1924.

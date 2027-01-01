@@ -1,3 +1,9 @@
+---
+type: story
+culture: etruscan
+layer: sourced
+verification: unverified
+---
 # 維戈伊亞的預言——神諭與土地邊界的確立
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)

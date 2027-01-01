@@ -1,3 +1,9 @@
+---
+type: god
+culture: incan
+layer: sourced
+verification: unverified
+---
 # 烏爾卡瓜里 (Urcaguary / Urcaguay)
 
 - **文化：** 印加神話 (Incan Mythology)

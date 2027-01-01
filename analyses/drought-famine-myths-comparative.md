@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 旱魃與饑饉：跨文化乾旱與饑荒神話比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Drought and Famine Across Cultures: A Comparative Analysis of Scarcity Mythology
 
@@ -104,7 +110,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. 袁珂（1982）。《山海經校注》。上海古籍出版社。
 2. 劉天一（2022）。〈中國古代旱魃神話的改造與民間暴力禳旱觀〉。中國民俗學網。

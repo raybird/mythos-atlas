@@ -1,3 +1,9 @@
+---
+type: god
+culture: baltic
+layer: sourced
+verification: unverified
+---
 # Teperūbas (特佩魯巴斯)
 
 - **文化：** 波羅的神話 (Baltic (Lithuanian/Latvian) Mythology)

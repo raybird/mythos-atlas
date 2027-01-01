@@ -1,3 +1,9 @@
+---
+type: story
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # 奈里克風暴神的失蹤（The Disappearance of the Storm God of Nerik）
 
 - **文化：** 赫梯神話（Hittite Mythology）

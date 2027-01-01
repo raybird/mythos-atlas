@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 奧里沙與天主教聖人的融合 (Orisha-Catholic Syncretism)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -69,7 +76,7 @@ Orisha與天主教聖人的融合（Sincretismo）是約魯巴宗教在美洲存
 
 Orisha-天主教融合不是宗教的妥協，而是一種文化生存的策略——它展示了約魯巴信徒如何在極端壓迫下，以精密的「雙層編碼」保存了自己的核心信仰。這種融合的深度與廣度在全球宗教史中是罕見的——它證明了宗教傳統的生命力不取決於表面形式的保持，而取決於核心邏輯與實踐的延續。今天，全球有超過一億人生活在Orisha-天主教融合的宗教傳統中——這個數字本身就是這種文化韌性的最好證明。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Pierre Verger, *Dieux d'Afrique: Culte des Orishas et Voduns* (1954)
 - Robert Farris Thompson, *Flash of the Spirit: African & Afro-American Art & Philosophy* (1983)

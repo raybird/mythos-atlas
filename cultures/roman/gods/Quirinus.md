@@ -1,3 +1,9 @@
+---
+type: god
+culture: roman
+layer: sourced
+verification: unverified
+---
 # Quirinus — 奎里努斯，神化後的羅慕路斯與羅馬公民保護神
 
 Quirinus 是羅馬最古老的神祇之一，與 Jupiter、Mars 並列為早期羅馬三主神（Archaic Triad）。Quirinus 後來被等同於神化後的建國者 Romulus，成為羅馬公民（Quirites）的集體守護神。他的神格濃縮了羅馬從王政到共和的政治演變——從部落守護到公民集體身分。

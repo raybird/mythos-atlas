@@ -1,3 +1,9 @@
+---
+type: god
+culture: armenian
+layer: sourced
+verification: unverified
+---
 # 希維尼（Šiuini／Shivini）——烏拉爾圖三日組中的太陽神（The Urartian Sun God in the Great Triad）
 
 - **文化：** 亞美尼亞神話／烏拉爾圖（Urartu）

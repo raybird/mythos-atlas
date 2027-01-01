@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 天父原型：跨文化天空之神的比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Sky Father Archetype: A Cross-Cultural Comparative Analysis
 
@@ -65,7 +71,7 @@
 
 同樣，翻譯中國「上帝」和「天」時，傳教士、經學者與宗教信徒各自賦予新解釋；後世用法不應回投到甲骨。跨文化比較最有用之處，是指出差異怎樣改變問題：神是否可見、是否回應祭祀、是否能授權君主，而非把所有天上的尊者合併為一人。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. *Rigveda* 1.89.4, 1.90.7；Hesiod, *Theogony* 126–210。
 2. West, M. L. *Indo-European Poetry and Myth*. Oxford University Press, 2007.

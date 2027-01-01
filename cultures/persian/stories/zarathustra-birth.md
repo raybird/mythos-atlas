@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 查拉圖斯特拉的誕生——光明之子的降臨
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

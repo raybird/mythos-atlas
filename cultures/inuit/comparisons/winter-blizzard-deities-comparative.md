@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: inuit
+layer: synthesis
+---
 # 風雪之神——嚴寒與暴風雪的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -53,7 +60,7 @@ Cailleach Bheur（「藍色的老婦人」）則是蘇格蘭與愛爾蘭神話�
 
 從因紐特的務實主義到日本的死亡美學，從北歐的復仇女神到斯拉夫的道德考驗——冬季神話反映了每種文化對「嚴酷」這一概念的態度。因紐特的 Qailertetang 在所有冬季神中最與衆不同：她不懲罰、不誘惑、不考驗——她只是存在。在北極，嚴冬不是需要解釋的異常，而是永恆的常態。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Rasmussen, Knud. *The People of the Polar North*. 1908.
 - Davidson, H. R. Ellis. *Gods and Myths of Northern Europe*. 1964.

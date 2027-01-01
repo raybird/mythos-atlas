@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 瘟疫之王與醫者：約魯巴 Ọ̀balúayé／Ṣànpònná 的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較緣起
 
@@ -35,7 +42,7 @@
 - [死亡神祇](death-deities-cross-cultural.md)
 - [奧里沙的中間航道生存](orisha-middle-passage-survival.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Ellis, A. B. *The Yoruba-speaking Peoples of the Slave Coast of West Africa*. Chapman and Hall, 1894（Ṣànpònná／Shopona 疫神崇拜與病家棕櫚枝標記）。
 2. Idowu, E. Bolaji. *Olodumare: God in Yoruba Belief*. Longmans, 1962.

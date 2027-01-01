@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 南天極的指針：南十字座（Crux）跨文化神話比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Southern Pointer: The Southern Cross Across World Mythologies
 
@@ -95,7 +101,7 @@
 
 南十字座是南半球文明的「第一星圖」。澳洲原住民在煤袋中看見鴯鶓的頭，毛利人把十字讀成天舟的錨，湯加人看見一隻翅膀中箭的鴨，馬來—印尼人看見魟魚與穀倉，安地斯人在其中看見連結三界的橋，圖皮人在其中看見會飲盡海水的巨鳥之頭，南非洲人則看見長頸鹿群；而對大航海時代的歐洲人而言，它是等待被命名的基督十字與南天極的指針，到了現代，它更成為南半球諸國共同的政治紋章。這些看似南轅北轍的詮釋，共享著同一組天文前提：緊湊的十字幾何、近旁的煤袋暗星雲、南方「無星之極」的導航需求，以及歲差對可見性的改寫。正如北斗之於北半球，南十字之於南半球，是同一天空被各文明以生產方式、海洋經驗與終極關懷重新書寫的最佳範例——我們在南十字中看見的，永遠是我們自己文明的方位。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - d'Abbeville, Claude. *Histoire de la Mission des Pères Capucins en l'Isle de Maragnan et terres circonvoisines*. Paris, 1614.（記錄圖皮南巴星座名 Curuça）
 - Afonso, Germano Bruno. *As Constelações Indígenas Brasileiras*. Observatórios Virtuais, 2005.（巴西原住民星座民族天文學）

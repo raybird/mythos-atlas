@@ -1,3 +1,9 @@
+---
+type: story
+culture: mapuche
+layer: sourced
+verification: unverified
+---
 # Wünelfe 的贈火 (Wünelfe ta kütral)
 
 - **文化：** 馬普切神話 (Mapuche Mythology)

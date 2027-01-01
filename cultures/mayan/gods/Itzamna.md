@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # Itzamna (伊薩姆納) — 瑪雅至高創世神
 
 - **文化：** 馬雅神話 (Mayan Mythology)

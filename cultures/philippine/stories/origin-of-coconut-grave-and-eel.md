@@ -1,3 +1,9 @@
+---
+type: story
+culture: philippine
+layer: sourced
+verification: unverified
+---
 # 椰子樹的由來——被埋葬的戀人、鰻魚與果實的臉 (The Origin of the Coconut in Philippine Legend)
 
 - **文化：** 菲律賓神話（他加祿 Tagalog、八打雁 Batangas、拉古納 Laguna 等地方傳說）

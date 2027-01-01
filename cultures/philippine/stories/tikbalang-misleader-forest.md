@@ -1,3 +1,9 @@
+---
+type: story
+culture: philippine
+layer: sourced
+verification: unverified
+---
 # 提克巴朗：林間迷途之妖（Tikbalang, the Misleader of the Forest）
 
 - **文化：** 菲律賓神話（他加祿 Tagalog 與其鄰近地區）

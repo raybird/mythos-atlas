@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 替罪羊：跨文化贖罪與轉移儀式的比較神話學分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Scapegoat / Pharmakos: A Comparative Analysis of Elimination Rites
 
@@ -96,7 +102,7 @@
 
 不同文化在儀式細節上的差異——載體的物種（人/動物/紙偶）、轉移方式（按手/吹氣/鞭打）、去向（荒野/河流/大海）——反映了各自的生態環境（沙漠 vs. 海洋 vs. 森林）、神學體系（唯一神 vs. 多神 vs. 汎靈論）與社會結構（城邦 vs. 部落 vs. 帝國）。但底層的儀式邏輯表現出驚人的跨文化一致性，暗示了替罪羊不僅是一種宗教現象，更是一種人類認知的基本範疇。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Bremmer, Jan N. "The Scapegoat between Northern Syria, Hittites, Israelites, Greeks and Early Christians." In *Greek Religion and Culture, the Bible and the Ancient Near East*, 169-214. Leiden: Brill, 2008.
 2. Milgrom, Jacob. *Leviticus 1-16: A New Translation with Introduction and Commentary*. Anchor Yale Bible, 1991.

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: incan
+layer: synthesis
+---
 # 聖線與神聖地景：印加 Ceque 系統與 Huaca 網絡跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 印加神話 (Inca Mythology)
 - **主題：** Ceque 聖線系統、huaca 聖地網絡、神聖地景、曆法嵌入空間、朝聖與供奉
@@ -106,7 +113,7 @@ Ceque 系統提醒我們：一個文明的宇宙觀，最終會變成它的地�
 - [建城神話分析](../../../analyses/city-foundation-myths-comparative.md) —— 首都作為軸心的普遍敘事
 - [神聖王權分析](../../../analyses/sacred-kingship-comparative.md) —— 王權與地景測繪的結合
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Cobo, Bernabé. *Inca Religion and Customs* (1653). Trans. Roland Hamilton. University of Texas Press, 1990.
 - Zuidema, R. Tom. *The Ceque System of Cuzco: The Social Organization of the Capital of the Inca*. Brill, 1964.

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: persian
+layer: synthesis
+---
 # 原初之軀化為世界：蓋約馬爾特、尤彌爾與原人祭祀的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)
 
@@ -80,7 +87,7 @@
 
 普魯沙神話在其中獨樹一幟——它將社會分工神聖化，提供了一種將人類不平等自然化的意識型態工具。這是其他三個版本中所缺少的社會功能。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《班達希申》（Bundahishn）第 4–15 章，Gayomart 與原始牛創造神話
 - 《梨俱吠陀》（Ṛgveda）10.90〈原人歌〉（Purusha Sukta）

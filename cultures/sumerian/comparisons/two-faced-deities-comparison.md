@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 跨文化比較：多面神祇——從兩面到多面的神聖之眼
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 蘇美神話 (Sumerian) × 羅馬神話 (Roman) × 希臘神話 (Greek) × 印度神話 (Hindu) × 中國神話 (Chinese) × 北歐神話 (Norse)
 
@@ -77,7 +84,7 @@
 
 多面神祇是人類對「全知」想像的最早嘗試——在沒有全知全能之神的古代多神教體系中，多面是一種「功能性的全知補丁」：一張臉無法同時看前與看後，兩張臉可以；兩張臉無法覆蓋十字路口的三個方向，三張臉可以。從Isimud的兩面到哈努曼的五面，面數的增加反映了對邊界保護需求的升級。此體系在多神教轉向一神教後逐漸式微——基督教的上帝不需要多面，因為祂以「無所不在」（omnipresence）直接解決了空間覆蓋的問題。多面神因此成為多神教時代的神聖遺跡：見證人類曾如何以具體的面孔，去對抗空間的無限。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Lambert, W. G. "The God Isimud." *Journal of the Royal Asiatic Society*, 1983, pp. 233–241
 - Hesiod. *Theogony*, lines 411-452 (on Hekate). Trans. M. L. West, Oxford, 1988

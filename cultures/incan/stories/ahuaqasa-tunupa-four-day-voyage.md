@@ -1,3 +1,9 @@
+---
+type: story
+culture: incan
+layer: sourced
+verification: unverified
+---
 # 阿瓦卡薩召風與圖納帕的四夜航程：Desaguadero 河的開鑿與南安地斯水系軸線的生成
 
 - **文化：** 印加神話 (Incan Mythology)，前印加的科拉亞蘇尤（Qollasuyu）層積

@@ -1,3 +1,10 @@
+---
+type: culture
+culture: armenian
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 亞美尼亞神話 (Armenian Mythology)
 
 - **區域：** 南高加索—亞美尼亞高原

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: hittite
+layer: synthesis
+---
 # 跨文化比較：天后與太陽女神——赫帕特在全球萬神殿中的對應
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -42,7 +49,7 @@
 
 赫帕特在西臺萬神殿中的定位提供了一個重要的比較神學研究案例：她處於「天后」與「太陽神」兩大類別的交匯點。她的存在挑戰了「太陽＝男性、月亮＝女性」的普遍假設，也證明了古代安納托利亞宗教中女性神祇所能達到的最高權力層級。赫帕特之後，弗里吉亞的庫柏勒（Cybele）繼承了安納托利亞偉大女神的傳統，但已轉向更為「母親」而非「太陽」的角色——赫帕特的太陽天后地位因此在整個古代近東婦女神史中獨樹一格。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Piotr Taracha, *Religions of Second Millennium Anatolia*, Harrassowitz, 2009.
 - Volkert Haas, *Geschichte der hethitischen Religion*, Brill, 1994.

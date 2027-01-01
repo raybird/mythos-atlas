@@ -1,3 +1,9 @@
+---
+type: story
+culture: scythian
+layer: sourced
+verification: unverified
+---
 # Ares 聖劍的祭祀儀式
 
 - **文化：** 斯基泰神話 (Scythian Mythology)

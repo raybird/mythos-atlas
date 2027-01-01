@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: persian
+layer: synthesis
+---
 # 波斯末世論與跨文化救世主傳統比較 (Persian Eschatology and Comparative Messiah Traditions)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)
 
@@ -37,7 +44,7 @@ Frashokereti（波斯語「使世界完美」）描述宇宙的最終更新：�
 
 波斯末世論對亞伯拉罕宗教的影響學術界已有深入研究。二聖殿時期（公元前516–70年）的猶太教——正是波斯阿契美尼德帝國統治下發展的——吸收了大量的波斯神學概念：彌賽亞、天使學、復活、最後審判、天堂與地獄的明確分隔。其中以但以理書（公元前2世紀）中的末世論與波斯概念的對應最為顯著（Boyce 1982; Shaked 1984）。此後基督教與伊斯蘭教以不同方式繼承並轉化了這份神學遺產。可以說，波斯末世論是人類歷史上首次系統性地提出「歷史通往一個正義的終局」的理論——這個概念本身奠定了三大亞伯拉罕宗教的歷史哲學基礎。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Boyce, M. (1975). *A History of Zoroastrianism*, Vol. 1. Leiden: Brill.
 - Boyce, M. (1982). *A History of Zoroastrianism*, Vol. 2. Leiden: Brill.

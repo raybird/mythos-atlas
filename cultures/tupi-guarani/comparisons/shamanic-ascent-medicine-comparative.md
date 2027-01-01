@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: tupi-guarani
+layer: synthesis
+---
 # 薩滿升天取藥的跨文化比較：從圖皮-瓜拉尼到西伯利亞與東亞
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology)
 
@@ -37,7 +44,7 @@
 
 薩滿升天取藥的全球分布證實了伊利亞德（Mircea Eliade）的主張：薩滿教的核心是「入迷技術」（ecstasy），而人類對醫藥與永生的渴望則為這種技術提供了最原始的動力。圖皮-瓜拉尼的 Pajé 在各大傳統中獨特之處在於——他的旅程本質上是**集體儀式**，整村以祈禱與歌聲護送他出發與歸來，把個人的靈魂之旅轉化為整個部落與超自然世界和解的過程。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Eliade, Mircea. *Shamanism: Archaic Techniques of Ecstasy*. Princeton University Press, 1964.
 - Métraux, Alfred. *The Tupi-Guarani*. 1948.

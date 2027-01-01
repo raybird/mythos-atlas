@@ -1,3 +1,10 @@
+---
+type: god
+culture: minoan
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 狄克廷娜 (Diktynna)：克里特的狩獵女神
 
 狄克廷娜是古典時代克里特西部受崇拜的女神，常與布里托瑪耳提斯 (Britomartis) 視為同一位，也常併入阿耳忒彌斯 (Artemis) 的信仰。她的名字在古代被解釋為與希臘語 diktyon（網）有關，另有人聯想到狄克忒山 (Dikte)；兩種詞源都不是定論。她是否能上溯到米諾斯時代，缺乏直接的文字證據。

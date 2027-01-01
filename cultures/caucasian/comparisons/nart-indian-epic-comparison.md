@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: caucasian
+layer: synthesis
+---
 # 納爾特史詩與印度史詩的跨文化比較 (Nart Sagas and Indian Epics Comparative Study)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 高加索神話 (Caucasian Mythology) 與 印度神話 (Hindu Mythology)
 
@@ -60,7 +67,7 @@ Satana 在納爾特史詩中的角色極為獨特——她不是傳統意義上�
 | 石中誕生 | Sosruko | Drona（陶罐） | 雅典娜（宙斯頭） | — | — |
 | 盜火/帶來文明之火 | Sosruko 盜火 | — | 普羅米修斯 | — | — |
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Dumézil, Georges. *Mythes et dieux des Indo-Européens*. Paris: Flammarion, 1986.
 - Colarusso, John. *Nart Sagas from the Caucasus*. Princeton University Press, 2002.

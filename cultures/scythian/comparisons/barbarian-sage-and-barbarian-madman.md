@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: scythian
+layer: synthesis
+---
 # 野蠻智者與野蠻醉漢——希臘人如何用兩個斯基泰人說明自己
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **類型：** 跨文化比較 + 文本結構分析
 - **核心文本：** 希羅多德《歷史》卷四第46節、76–77節（智者）、78–80節（醉漢）
@@ -105,7 +112,7 @@ Anacharsis 與 Scyles 在希羅多德卷四中相隔不到四節，且被放在�
 - Tacitus, *Agricola* 43
 - Barthélemy, J.-J. (1788). *Les Voyages d'Anacharsis en Grèce*
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Herodotus. (1999). *The Histories* (A. D. Godley, Trans.; Vol. 2, Book IV). Cambridge, MA: Harvard University Press.〔4.46、4.59、4.76–80、4.105 逐節核對〕
 - Dover, K. J. (1992). *An Ancient Imaginary: Greek and Roman Perceptions of Indians*. Oxford: Oxford University Press.

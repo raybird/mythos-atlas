@@ -1,3 +1,9 @@
+---
+type: god
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # 米諾斯聖柱神——無形象的神聖象徵
 
 - **文化：** 米諾斯文明（Minoan Civilization）

@@ -1,3 +1,9 @@
+---
+type: god
+culture: philippine
+layer: sourced
+verification: unverified
+---
 # 魯馬維格（Lumawig）
 
 - **文化：** 菲律賓神話——邦都玻托／伊戈羅特（Bontoc / Igorot，呂宋北部）

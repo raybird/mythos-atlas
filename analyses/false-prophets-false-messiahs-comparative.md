@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 偽先知、假彌賽與冒名神靈
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## False Prophets, False Messiahs and Impersonated Deities: The Comparative Mythology of the Usurper
 
@@ -273,7 +279,7 @@ Tacitus《歷史》2.8–9 記載的第一名：他在島上遇到一隊休假�
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 ### 原始文本
 

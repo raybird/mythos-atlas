@@ -1,3 +1,10 @@
+---
+type: god
+culture: pre-islamic-arabian
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # 魯達 (Ruḍaw / Ruda)
 
 - **文化：** 前伊斯蘭阿拉伯（Pre-Islamic Arabian）— 北阿拉伯

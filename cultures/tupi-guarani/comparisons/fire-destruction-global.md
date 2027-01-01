@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: tupi-guarani
+layer: synthesis
+---
 # 天火降臨：亞馬遜火毀滅神話與跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 圖皮-瓜拉尼神話 vs 北歐神話 vs 希臘神話 vs 印度神話 vs 希伯來神話 vs 馬雅神話
 
@@ -77,7 +84,7 @@ Irin-Magé 的棕櫚枝造人行動進一步強化了他的薩滿本質——他
 
 南美洲與北歐是火毀滅神話最發達的兩個區域——巧合的是，兩地也是洪水神話相對較弱的區域。這可能反映了地理環境對神話結構的影響：北歐的冰與火山地景、亞馬遜的雷擊與森林大火週期——自然環境中火元素的突出可能影響了神話對毀滅形式的想像。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Thevet, André. *The Singularities of France Antarctica*. 1557.
 - Métraux, Alfred. *La Religion des Tupinamba*. 1928.

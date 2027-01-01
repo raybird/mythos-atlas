@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖蘆葦：跨文化神話中的蘆葦、書寫與音樂比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 摘要
 
@@ -89,7 +95,7 @@
 
 蘆葦是人類神話中最不起眼卻最深植於文明根基的象徵。從蘇美恩基的蘆葦屋到埃及人死後的蘆葦之野，從希臘緒任克斯的悲劇轉化到日本葦原中國的廣袤國土，從霍皮人的逃難通道到安地斯浮島文明的生存根基——蘆葦不說一句話，卻始終在風中低語著文明最古老的記憶：「沒有蘆葦的地方，是最貧窮的地方。」
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Black, J., & Green, A. (1992). *Gods, Demons and Symbols of Ancient Mesopotamia*. University of Texas Press.
 2. Coppens, P. (2009). *The Canopus Revelation*. Adventures Unlimited Press.

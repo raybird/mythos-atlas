@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 禿鷲母題：聖潔與不潔之間的食腐之鳥
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Vulture Motif: The Carrion Bird Between the Sacred and the Unclean
 
@@ -77,7 +83,7 @@
 
 禿鷲是少數迫使每個主要文明公開表態的動物——因為祂觸及的正是人類最深的禁忌：死亡。埃及的眾母之鳥、希臘的啄肝之鷹、印度的鷲王忠臣、西藏的空行母化身、祆教的淨化使者、馬雅的世界樹之鳥，與近東律法中的可憎之鳥，七張面孔實為同一個結構：禿鷲永遠站在文明最需要界定也最不敢直視的那條界線上——生與死、潔與不潔、天與地、母與葬。祂的聖化與汙名化互為表裡，正如祂以啄食死亡的方式維繫生命。只要人類仍在與死亡周旋，這隻食腐之鳥就將持續棲息在我們神話的最高處。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Hesiod. *Theogony* 507-528, trans. H.G. Evelyn-White. Loeb Classical Library.（普羅米修斯之罰與長翼之鷲）
 - Aeschylus. *Prometheus Bound* 1021-1025, trans. Herbert Weir Smyth, Perseus Digital Library.（「宙斯的帶翼獵犬」）

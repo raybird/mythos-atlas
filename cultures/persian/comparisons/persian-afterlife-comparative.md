@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: persian
+layer: synthesis
+---
 # 跨文化比較：波斯來世審判系統
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -77,7 +84,7 @@
 
 波斯的來世模型是神話學中最具影響力的審判式死後世界系統之一。其核心命題——**真理（Aša）戰勝虛謊（Druj）的鬥爭延伸到了死亡之後**——對後來的西方宗教傳統留下了深遠的烙印。欽瓦特橋（→伊斯蘭的Ṣirāṭ）、三神共審（→三位一體的審判面向）、哈梅斯塔根（→煉獄）、弗拉肖凱雷提的普世淨化（→基督再來）——這些概念使得波斯來世系統不僅是全球神話比較中不可或缺的一環，也是理解亞伯拉罕宗教死後世界思想形成過程的鑰匙。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Widengren, Geo. *Iranian Religions*. In *Historia Religionum*, Brill, 1969.
 - Boyce, Mary. *Zoroastrians: Their Religious Beliefs and Practices*. Routledge, 2001.

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 鬚髯之尊：鬍鬚、王權與神性的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Beards and Sacred Power: Facial Hair as Detachable Sovereignty in Cross-Cultural Mythology
 
@@ -124,7 +130,7 @@
 - [神聖面具](sacred-masks-mythology.md)
 - [神聖剃度與苦行](sacred-asceticism-fasting-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 ### 原始文本與歷史記載
 

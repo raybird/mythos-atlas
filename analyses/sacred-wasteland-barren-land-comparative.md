@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 荒蕪之地：跨文化神話中的土地荒蕪與復甦母題比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 摘要
 
@@ -79,7 +85,7 @@
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Weston, Jessie L. *From Ritual to Romance*. Cambridge: Cambridge University Press, 1920.
 - Frazer, James George. *The Golden Bough: A Study in Magic and Religion*. London: Macmillan, 1890; 3rd ed. 1911–1915.

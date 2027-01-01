@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # Chaac (查克) — 馬雅雨神、四方水之主
 
 - **文化：** 馬雅神話 (Mayan Mythology)

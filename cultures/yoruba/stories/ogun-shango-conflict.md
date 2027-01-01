@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 奧貢與尚戈之爭 (Ogun and Shango: The War of Iron and Thunder)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

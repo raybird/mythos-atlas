@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 阿梅雷塔特 (Ameretat) — 不朽之神
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

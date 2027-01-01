@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 鋤頭與犁的辯論 (The Hoe and the Plow)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

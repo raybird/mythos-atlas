@@ -1,3 +1,9 @@
+---
+type: story
+culture: basque
+layer: sourced
+verification: suspect
+---
 # 大地之母的創造：巴斯克創世神話 (Amalur: The Basque Creation)
 
 - **文化：** 巴斯克神話 (Basque Mythology)

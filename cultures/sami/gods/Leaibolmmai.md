@@ -1,3 +1,10 @@
+---
+type: god
+culture: sami
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # Leaibolmmái — 薩米的榿木之人與熊的守護者
 
 - **文化：** 薩米神話 (Sámi Mythology)

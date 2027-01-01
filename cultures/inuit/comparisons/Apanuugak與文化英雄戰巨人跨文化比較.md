@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: inuit
+layer: synthesis
+---
 # 文化英雄戰巨人跨文化比較：因紐特 Apanuugak 與巨人殺手
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -49,7 +56,7 @@ Apanuugak 的核心特徵是「身量與力量的錯位」——他矮小，卻�
 - **巨人時代（Age of Giants）**：前人類紀元的集體記憶
 - **以智勝力（Cunning Over Brute Force）**：弱者擊敗強者的普世母題
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Jenness, Diamond. *The Copper Eskimos: An Area Economic and Social Study*. Ottawa: King's Printer, 1923.
 - Rasmussen, Knud. *The Intellectual Culture of the Iglulik Eskimos*. Copenhagen: Gyldendalske Boghandel, 1929.

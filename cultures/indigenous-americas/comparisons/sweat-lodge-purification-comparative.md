@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: indigenous-americas
+layer: synthesis
+---
 # 汗屋與蒸氣淨化：北美原住民與全球蒸氣浴傳統比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 美洲原住民 — 通用（Lakota、Ojibwe、Navajo、Iroquois 等）
 - **比較對象：** 芬蘭薩烏那（Sauna）、俄羅斯巴尼亞（Banya）、日本水浴（Misogi）、土耳其浴（Hammam）、中美洲泰馬斯卡爾（Temazcal）
@@ -89,7 +96,7 @@
 
 4. **靈的存在**：北美汗屋中的蒸氣被視為祈禱的載體；芬蘭löyly本身就是靈；俄羅斯bannik是佔據空間的實體。水蒸氣——無形、炙熱、看不見卻可被感知——在本質上接近「靈」的物質定義。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Brown, J. E. (1953). *The Sacred Pipe: Black Elk's Account of the Seven Rites of the Oglala Sioux*. University of Oklahoma Press.（拉科塔汗屋的權威記錄）
 - Buck, P. (1949). *The Coming of the Māori*.（但含芬蘭比較）

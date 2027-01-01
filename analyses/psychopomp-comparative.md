@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 靈魂引導者（Psychopomp）的跨文化比較：死亡旅途中的嚮導
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Psychopomps Across Cultures: A Comparative Study of Soul Guides
 
@@ -93,7 +99,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Boyce, Mary. *A History of Zoroastrianism, Vol. 1: The Early Period*. Brill, 1975.
 - Burkert, Walter. *Greek Religion*. Harvard University Press, 1985.

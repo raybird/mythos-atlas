@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: celtic
+layer: synthesis
+---
 # 土地即王冠——凱爾特神聖王權與跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、導論
 
@@ -62,7 +69,7 @@ fír flathemon、瑪亞特（Maat）與 dharma 三者共享一個核心前提：
 
 凱爾特神聖王權之神話體系在世界範圍內獨具特色：它的主權女神不是國王的附庸或象徵性的配偶，而是王權的積極授予者與收回者。fír flathemon 將王者的倫理責任與土地的自然狀態捆綁，形成了凱爾特獨特的正義宇宙觀。此傳統在三種層面上挑戰了其他文明的主流王權敘事：性別（授權者是女性），物質性（王權體現在土地豐收而非戰爭征服），以及個人性（女神的選擇優於血統世襲）。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Mac Cana, P. (1970). *Celtic Mythology*. London: Hamlyn.（主權女神專章）
 2. Ó hÓgáin, D. (1991). *Myth, Legend and Romance*. London: Ryan Publishing.

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 逐蠅之神與蒼蠅之王：蒼蠅作為驅疫、神罰與榮耀的跨文化神話比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Averter of Flies and Lord of Flies: The Fly as Plague, Punishment, and Honor in Cross-Cultural Mythology
 
@@ -65,7 +71,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - 保薩尼阿斯（Pausanias），《希臘誌》（Description of Greece）5.14.2：厄利斯「逐蠅的宙斯」之祭與赫拉克勒斯驅蠅之因由。
 - Frazer, J. G.（注），*Pausanias's Description of Greece*, vol. 3, Macmillan, 1898：奧林匹亞逐蠅祭之注及跨文化「蠅神」之比較。

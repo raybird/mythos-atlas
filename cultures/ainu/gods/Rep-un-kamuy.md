@@ -1,3 +1,10 @@
+---
+type: god
+culture: ainu
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Rep-un-kamuy（海中之神：虎鯨）
 
 Rep-un-kamuy 意為「在外海的神」，指虎鯨（學名 *Orcinus orca*）。虎鯨把大型鯨類逼向近岸，擱淺的鯨對沿海村落是極大的食物來源，傳承因此把虎鯨看作贈送海幸的神。

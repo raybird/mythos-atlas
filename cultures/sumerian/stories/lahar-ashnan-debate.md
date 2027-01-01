@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 拉哈爾與阿什南的辯論 (The Debate of Lahar and Ashnan)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

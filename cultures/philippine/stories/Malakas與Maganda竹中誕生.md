@@ -1,3 +1,10 @@
+---
+type: story
+culture: philippine
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Malakas 與 Maganda：從竹中誕生的人類始祖
 
 - **文化：** 菲律賓神話 (Philippine Mythology)

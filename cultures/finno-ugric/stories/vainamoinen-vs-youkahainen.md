@@ -1,3 +1,9 @@
+---
+type: story
+culture: finno-ugric
+layer: sourced
+verification: unverified
+---
 # 維納莫伊寧與尤卡海寧的魔法之戰
 
 - **文化：** 芬蘭—烏戈爾神話（Finno-Ugric / Finnish Mythology）

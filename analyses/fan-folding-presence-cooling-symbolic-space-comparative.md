@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 風之形：扇、可折的空間與被製造的在場——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、論題與三條否定性起點
 
@@ -106,7 +112,7 @@ S 是製造局部氣候；O 是讓在場可被撤銷；G 是把風變成命令�
 
 其三，現代風扇與空調不是去神話化，而是把「人造微氣候」改寫為可計量的舒適度。色彩、性別與東方主義的包裝可以更換，但「誰有權製造風、誰被允許待在蔭下」的問題從未退場。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Teeter, Emily. “Feathers.” *UCLA Encyclopedia of Egyptology*, 2010.
 2. Zaki, Nadra. “Fans in Ancient Egypt: Iconographic and Contextual Study of Fans in the Predynastic, Old and Middle Kingdoms.” American University in Cairo.

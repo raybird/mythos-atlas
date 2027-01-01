@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 雙生神與雙胞胎神話的跨文化比較 (Comparative Study: Twin Deities and Twin Birth Myths)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -49,7 +56,7 @@
 
 部分學者（如 E.E. Evans-Pritchard 和 Marcel Griaule）認為雙胞胎崇拜是非洲宗教中「二元論哲學」的核心體現，反映了對立統一的世界觀。然而，另一些學者（如 Robin Horton）則認為雙胞胎崇拜更多地反映了對高嬰兒死亡率的社會心理適應，而非深層的哲學觀念。這一爭議至今未有定論，但它突顯了約魯巴 Ibeji 崇拜在宗教人類學研究中的重要性。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Diop, Cheikh Anta. *Precolonial Black Africa*. Chicago: Lawrence Hill Books, 1987.（非洲社會結構與雙胞胎文化的比較研究）
 - Evans-Pritchard, E.E. *Witchcraft, Oracles and Magic among the Azande*. Oxford: Clarendon Press, 1937.（非洲宗教實踐中的雙胞胎觀念）

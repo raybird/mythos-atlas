@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 歐雅化身為風暴與死亡之母 (Oya: Goddess of Winds and Transformation)
 
 - **文化：** 約魯巴神話

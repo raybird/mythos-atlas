@@ -1,3 +1,9 @@
+---
+type: story
+culture: indigenous-americas
+layer: sourced
+verification: unverified
+---
 # Diné Bahaneʼ — 納瓦荷人穿越四世界的起源旅程
 
 - **文化：** 美洲原住民神話 (Indigenous American Mythology)，納瓦荷（Navajo／Diné）傳統

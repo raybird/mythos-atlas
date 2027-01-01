@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 戈帕特沙赫 (Gōpatšāh)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

@@ -1,3 +1,9 @@
+---
+type: god
+culture: norse
+layer: sourced
+verification: unverified
+---
 # 赫爾 Hel（冥界女王）
 
 ## 基本資料

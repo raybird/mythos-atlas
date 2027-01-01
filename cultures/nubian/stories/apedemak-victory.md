@@ -1,3 +1,9 @@
+---
+type: story
+culture: nubian
+layer: sourced
+verification: unverified
+---
 # 阿佩德馬克為庫什王國奪勝——獅神的軍事加冕
 
 - **文化：** 努比亞／庫什神話（Nubian/Kushite Mythology）

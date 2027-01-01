@@ -1,3 +1,9 @@
+---
+type: god
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # Iyarri（伊亞里）— 赫梯瘟疫之神
 
 - **文化：** 赫梯／胡里安神話（Hittite/Hurrian Mythology）

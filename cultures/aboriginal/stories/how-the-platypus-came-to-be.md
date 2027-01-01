@@ -1,3 +1,9 @@
+---
+type: story
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # 鴨嘴獸的起源 — 黑鴨女孩與水鼠的禁忌之戀
 
 - **文化：** 澳洲原住民神話 (Aboriginal Australian Mythology)

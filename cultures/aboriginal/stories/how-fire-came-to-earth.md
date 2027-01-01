@@ -1,3 +1,9 @@
+---
+type: story
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # 火種的盜取 — 人類如何獲得火焰
 
 - **文化：** 澳洲原住民神話 (Aboriginal Australian Mythology)

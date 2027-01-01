@@ -1,3 +1,9 @@
+---
+type: god
+culture: incan
+layer: sourced
+verification: unverified
+---
 # 卡特基爾 (Catequil) — 華馬丘科的雷電與神諭之神
 
 - **文化：** 印加神話（Incan Mythology）— 前印加華馬丘科（Huamachuco）傳統，安地斯山北部高原

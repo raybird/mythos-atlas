@@ -1,3 +1,10 @@
+---
+type: story
+culture: nubian
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # 傑貝勒巴爾卡爾的阿蒙聖山——努比亞的聖山起源
 
 - **文化：** 努比亞／庫什神話（Nubian/Kushite Mythology），含埃及新王國的詮釋

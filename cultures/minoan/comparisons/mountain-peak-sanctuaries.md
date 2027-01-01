@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: minoan
+layer: synthesis
+---
 # 山頂聖所 — 眾神之山的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **核心母題：** 山頂作為天地之間的通道、最高的祈禱點、神祇的居所
 - **比較文化：** 米諾斯／希伯來／安地斯／中國／希臘／日本／美索不達米亞／羅馬／印加
@@ -45,7 +52,7 @@
 
 綜合七個傳統，可歸納三種「山頂神聖」的模式：其一，**山作為天然祭壇**（米諾斯、希臘、日本）——神聖感源自地形本身，重點是「在最高的地方行禮」；其二，**山作為啟示與位階**（希伯來、中國）——山峰成為神話事件或政治權力的舞台；其三，**山作為人格神**（安地斯）——山不只是場所，而是有意志、需要供奉的存在。而美索不達米亞的「廟塔」則提醒我們：當沒有真山時，人會**自己造一座山**來接近天庭——這正是垂直性神聖最徹底的證據。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Peatfield, A. (1992). "Rural Ritual in Bronze Age Crete: The Peak Sanctuary at Atsipadhes." *Cambridge Archaeological Journal* 2(1): 59–87.
 - Karetsou, A. (1981). "The Peak Sanctuary of Mt. Juktas." 收錄於 *Sanctuaries and Cults in the Aegean Bronze Age*（Skrifter utgivna av Svenska institutet i Athen）。

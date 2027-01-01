@@ -1,3 +1,9 @@
+---
+type: god
+culture: african
+layer: sourced
+verification: unverified
+---
 # Unkulunkulu（烏庫倫庫魯）
 
 - **文化：** 非洲諸神話 (African Mythologies) — 祖魯 (Zulu)

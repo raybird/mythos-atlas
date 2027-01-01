@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 影之針：日晷、倒退的影子與被刻在地面上的太陽——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Needle of Shadow: Sundials, Retrograde Shadows, and the Sun Carved into the Ground in Cross-Cultural Myth
 
@@ -129,7 +135,7 @@ Wikipedia《Sundial》條目列出多種以影子為核心的類型：水平式�
 2. **亞哈斯之器身分未定**：可能是階梯、可能是日晷；死海古卷異讀未裁決，考古重建只是模型。
 3. **現代鐘錶未消滅日晷**：它把影子改寫為均時差、時區與坐標軸；日晷的物理被拆散，神話命題仍在。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Wikipedia, "Sundial"（最後存取 2026-11-20）：定義、類型、南北半球、均時差、時區與夏令校正、日晷格言、作指南之用。
 2. Wikipedia, "Gnomon"（最後存取 2026-11-20）：γνώμων 詞源、希羅定義、維特魯威、陶寺彩桿、針孔 gnomon、Apollo 15 與 CAD 用法。

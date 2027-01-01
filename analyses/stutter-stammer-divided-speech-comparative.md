@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 口吃之舌：斷續、阻塞與神聖口吃的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Stuttering Tongues: Blockage, Repetition, and Sacred Stammering in Cross-Cultural Myth
 
@@ -113,7 +119,7 @@
 
 當我們把口吃放回神話與儀式的脈絡，會發現它既不是純粹的疾病，也不是浪漫的記號。它是一個測試：測試一個共同體是否願意為那零點幾秒的空白，留一個位置。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 ### 原典與譯本
 

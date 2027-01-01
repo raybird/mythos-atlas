@@ -1,3 +1,9 @@
+---
+type: story
+culture: mapuche
+layer: sourced
+verification: unverified
+---
 # 科皮烏埃花——馬普切的永恆之戀
 
 ## 故事背景

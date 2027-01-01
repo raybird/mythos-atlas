@@ -1,3 +1,9 @@
+---
+type: god
+culture: maori
+layer: sourced
+verification: unverified
+---
 # Irawaru（伊拉瓦魯）
 
 - **文化：** 毛利神話 (Māori Mythology)

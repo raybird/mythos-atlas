@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 馬雅洪水神話的全球比較 (The Maya Flood in Global Context)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較概述
 
@@ -56,7 +63,7 @@
 - [大洪水](../../../themes/great-flood.md)
 - [馬雅的洪水與前一個世界](../stories/mayan-flood-fourth-world.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Christenson, Allen J., trans. *Popol Vuh: The Sacred Book of the Maya*. University of Oklahoma Press, 2007.
 - Dalley, Stephanie, trans. *Myths from Mesopotamia: Creation, the Flood, Gilgamesh, and Others*. Oxford University Press, 1989. 《阿特拉哈西斯》與《吉爾伽美什史詩》第十一塊泥板。

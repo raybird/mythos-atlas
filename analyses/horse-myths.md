@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 跨文化馬神話比較分析：從天馬到冥界引渡者
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -79,7 +85,7 @@
 
 馬神話的跨文化比較揭示了一個深層結構：幾乎所有接觸過馬的文明都將其視為「中介者」——太陽與大地、人間與冥界、文明與荒野、王權與天命之間的橋樑。這種象徵的普遍性不僅來自於馬的生物特性（速度、力量、優美），更來自於人類與馬之間獨特的合作關係——不同於牛的被動服役、狗的情感依附，馬需要人類以尊重與技巧「對話」。這使得馬成為少數能同時承載「馴服」與「自由」兩極概念的動物，從而成為神話想像中最富張力的象徵符號。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Hesiod. *Theogony*. Translated by Glenn W. Most, Loeb Classical Library, 2006.
 2. Snorri Sturluson. *The Prose Edda*. Translated by Jesse L. Byock, Penguin Classics, 2005.

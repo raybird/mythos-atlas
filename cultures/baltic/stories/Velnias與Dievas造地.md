@@ -1,3 +1,9 @@
+---
+type: story
+culture: baltic
+layer: sourced
+verification: unverified
+---
 # Velnias與Dievas造地 (Dieva un Velna zemes radīšana)
 
 - **文化：** 波羅的神話 (Baltic (Lithuanian/Latvian) Mythology)

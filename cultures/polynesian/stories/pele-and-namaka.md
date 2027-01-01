@@ -1,3 +1,9 @@
+---
+type: story
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # Pele 與 Nāmaka — 火山與海洋的永恆之戰
 
 - **文化：** 波利尼西亞神話——夏威夷傳統 (Polynesian Mythology — Hawaiian Tradition)

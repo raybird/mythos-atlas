@@ -1,3 +1,10 @@
+---
+type: story
+culture: mapuche
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Lautaro 智取西班牙人
 
 - **文化：** 馬普切神話 (Mapuche Mythology)

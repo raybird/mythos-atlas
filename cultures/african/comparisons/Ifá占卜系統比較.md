@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: african
+layer: synthesis
+---
 # Ifá 占卜系統的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Comparative Analysis of Ifá Divination and World Divination Systems
 
@@ -27,7 +34,7 @@ Ifá 是約魯巴神話中最重要的精神技術系統，由 Orunmila（智慧
 
 4. **祭祀的本質差異**：Ifá 離不開祭祀——幾乎所有問題都需要特定的祭品（動物、食物、物品）。易經則完全不需要祭祀。這反映兩種宗教體系的根本差異：約魯巴的神人關係是互惠式（你奉獻我賜福），中國的「道」則是自然法則的中立運作。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Bascom, W. *Ifá Divination: Communication Between Gods and Men in West Africa*
 - Abimbola, W. *An Exposition of Ifá Literary Corpus*

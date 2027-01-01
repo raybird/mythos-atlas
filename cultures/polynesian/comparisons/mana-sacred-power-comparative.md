@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: polynesian
+layer: synthesis
+---
 # 跨文化比較：瑪那——波利尼西亞神聖力量與全球對應概念
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Mana Across Cultures: Sacred Power in Polynesian and Global Context
 
@@ -35,7 +42,7 @@
 
 有趣的是——「瑪那」（Mana）是少數被現代英語吸收為日常詞彙的波利尼西亞概念——它在遊戲（魔法值／MP）、奇幻文學與現代靈性運動中被廣泛使用——但其意義在轉移中被世俗化與個人化了。而它的對應物——「禁忌」（Taboo／Tapu）——同樣進入了全球詞彙——但承載的語意從神聖轉向了社會禁止。這對詞組合——瑪那與塔普——是現代文化詞彙中少數來自太平洋島嶼的原生概念。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Codrington, R. H. (1891). *The Melanesians: Studies in Their Anthropology and Folk-Lore*. Oxford University Press, pp. 118–120.
 - Durkheim, É. (1912). *Les Formes élémentaires de la vie religieuse*. Alcan, pp. 365–390.

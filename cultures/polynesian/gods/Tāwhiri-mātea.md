@@ -1,3 +1,9 @@
+---
+type: god
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # 塔維里—馬提亞 (Tāwhiri-mātea)
 
 - **文化：** 波利尼西亞神話 (Polynesian Mythology)

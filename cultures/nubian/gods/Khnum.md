@@ -1,3 +1,9 @@
+---
+type: god
+culture: nubian
+layer: sourced
+verification: unverified
+---
 # Khnum（庫努姆）— 努比亞尼羅河源頭的公羊頭創造之神
 
 Khnum（庫努姆，埃及語 *ẖnmw*）是掌管尼羅河第一瀑布與象島（Elephantine）的創造之神，以公羊頭、雙角蜿蜒的形像著稱。在努比亞的神話地理中，Khnum 的聖域正位於埃及與努比亞交界的第一瀑布——這裡被古人視為尼羅河的「源頭」與世界洪水之力（Hapy）的發源地，因此 Khnum 同時是埃及尼羅河神學與努比亞本土宗教的交匯節點，地位如同邊境的守門人。

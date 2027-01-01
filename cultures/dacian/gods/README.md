@@ -1,29 +1,26 @@
 # 達基亞/羅馬尼亞神話 — 神祇
 
-| 檔案 | 名稱 |
-|------|------|
-| [Baba-Dochia](Baba-Dochia.md) | Baba-Dochia |
-| [Bendis](Bendis.md) | Bendis |
-| [Deceneus](Deceneus.md) | Deceneus |
-| [Derzelas](Derzelas.md) | Derzelas |
-| [Diana_Bendis](Diana_Bendis.md) | Diana_Bendis |
-| [Gebeleizis](Gebeleizis.md) | Gebeleizis |
-| [Heros](Heros.md) | Heros |
-| [Iele](Iele.md) | Iele |
-| [Kandaon](Kandaon.md) | Kandaon |
-| [Kotys](Kotys.md) | Kotys |
-| [Liber_Pater](Liber_Pater.md) | Liber_Pater |
-| [Manole](Manole.md) | Manole |
-| [Muma_Pădurii](Muma_Pădurii.md) | Muma_Pădurii |
-| [Sabazios](Sabazios.md) | Sabazios |
-| [Sânziana](Sânziana.md) | Sânziana |
-| [Ursitoare](Ursitoare.md) | Ursitoare |
-| [Zalmoxis](Zalmoxis.md) | Zalmoxis |
-| [Zbaldia](Zbaldia.md) | Zbaldia |
-| [Zibelthiurdos](Zibelthiurdos.md) | Zibelthiurdos |
-| [達基亞狼神與Draco狼旗](達基亞狼神與Draco狼旗.md) | 達基亞狼神與Draco狼旗 |
-| [Zburătorul](Zburătorul.md) | Zburătorul（夜飛者） |
-| [Ursul](Ursul.md) | 熊祖 (Ursul) |
-
----
-*Auto-generated on 2026-08-15 16:10 UTC*
+| 檔案 | 名稱 | 查證 |
+|------|------|------|
+| [Baba-Dochia](Baba-Dochia.md) | Baba Dochia（芭芭·多希亞） | 未查證 |
+| [Bendis](Bendis.md) | Bendis（本狄斯） | 未查證 |
+| [Deceneus](Deceneus.md) | Deceneus（德凱涅烏斯） | 未查證 |
+| [Derzelas](Derzelas.md) | Derzelas（德澤拉斯） | 未查證 |
+| [Diana_Bendis](Diana_Bendis.md) | Diana（戴安娜-本狄斯） | 未查證 |
+| [Gebeleizis](Gebeleizis.md) | Gebeleizis（格貝雷齊斯） | 已查證 |
+| [Heros](Heros.md) | Heros（赫羅斯） | 未查證 |
+| [Iele](Iele.md) | Iele（耶爾蕾） | 未查證 |
+| [Kandaon](Kandaon.md) | 坎達翁 (Kandaon / Κανδαύων) | 可疑 |
+| [Kotys](Kotys.md) | Kotys（科提斯） | 已查證 |
+| [Liber_Pater](Liber_Pater.md) | Liber Pater（利貝爾·帕特） | 未查證 |
+| [Manole](Manole.md) | Manole（馬諾列） | 未查證 |
+| [Muma_Pădurii](Muma_Pădurii.md) | 慕瑪・珀杜里伊 (Muma Pădurii) | 未查證 |
+| [Sabazios](Sabazios.md) | Sabazios（薩巴茲奧斯） | 未查證 |
+| [Sânziana](Sânziana.md) | Sânziana（聖茲亞娜） | 未查證 |
+| [Ursitoare](Ursitoare.md) | Ursitoare（烏爾西托亞蕾） | 未查證 |
+| [Ursul](Ursul.md) | 熊祖 (Ursul) | 未查證 |
+| [Zalmoxis](Zalmoxis.md) | Zalmoxis（札爾莫克西斯） | 已查證 |
+| [Zbaldia](Zbaldia.md) | Zbaldia（茲巴爾迪亞） | 未查證 |
+| [Zburătorul](Zburătorul.md) | Zburătorul（斯布拉托魯：夜飛者） | 未查證 |
+| [Zibelthiurdos](Zibelthiurdos.md) | Zibelthiurdos（齊貝爾蒂烏爾多斯） | 未查證 |
+| [達基亞狼神與Draco狼旗](達基亞狼神與Draco狼旗.md) | 達基亞狼神與 Draco 狼旗 (The Dacian Wolf God and the Draco Standard) | 未查證 |

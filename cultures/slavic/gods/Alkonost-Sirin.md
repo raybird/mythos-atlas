@@ -1,3 +1,9 @@
+---
+type: god
+culture: slavic
+layer: sourced
+verification: unverified
+---
 # Alkonost 與 Sirin — 斯拉夫神鳥
 
 Alkonost（Алконост）與 Sirin（Сирин）是斯拉夫神話中最具詩意的一對神鳥，她們棲息於伊甸園般的「幸福之島」（Buyan Island），以歌聲迷惑凡人。Alkonost 代表光明與喜悅，Sirin 代表黑暗與悲傷，兩者為鏡像對稱的存在。

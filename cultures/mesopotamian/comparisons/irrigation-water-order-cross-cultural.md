@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mesopotamian
+layer: synthesis
+---
 # 跨文化比較：馴水為秩序——美索不達米亞灌溉、恩基的運河與水利責任
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 美索不達米亞（兼及埃及、中國、印度、希臘、中美洲、安地斯與當代水權）
 - **核心概念：** Enki、Enkimdu、灌溉、堤防責任、《漢謨拉比法典》第 53–56 條
@@ -65,7 +72,7 @@
 
 - [美索不達米亞神話](../index.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Averbeck, Richard E. "Myth, Ritual, and Order in 'Enki and the World Order'." *Journal of the American Oriental Society* 123 (2003).
 - Vanstiphout, Herman L. J. *Enki and the World Order: A Sumerian Myth*. Electronic Text Corpus of Sumerian Literature, 1997.

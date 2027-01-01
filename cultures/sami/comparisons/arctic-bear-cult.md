@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sami
+layer: synthesis
+---
 # 北極圈熊崇拜比較 (Arctic Bear Cult: Sami, Nivkh, Ainu, Finnish)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 薩米神話 (Sami Mythology)
 
@@ -40,7 +47,7 @@
 
 北極圈熊崇拜是人類最古老的連續性宗教現象之一，從尼安德塔人（約 13 萬年前的熊骨堆放）到當代愛努與尼夫赫熊節——熊被視為森林的人類同類、而非可供隨意宰殺的動物。薩米的熊崇拜與愛努、尼夫赫、芬蘭共享「語言禁忌—送行歸還—靈魂循環」的核心結構，證明了北緯 45° 以北這條廣闊的文化帶中一個古老的共通宗教層。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Hallowell, A.I. *Bear Ceremonialism in the Northern Hemisphere*, 1926（北半球熊儀式的經典比較研究）
 - Pentikäinen, J. *Sami Mythology*, 1989

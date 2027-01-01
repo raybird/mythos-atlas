@@ -1,3 +1,9 @@
+---
+type: story
+culture: sami
+layer: sourced
+verification: unverified
+---
 # 薩米民族的起源 (Sámide árbedálki / The Origin of the Sami People)
 
 ## 故事背景

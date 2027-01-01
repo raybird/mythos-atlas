@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: celtic
+layer: synthesis
+---
 # 三重戰爭—命運女神跨文化比較：Morrígna 與三合神祇結構
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 凱爾特神話 (Celtic Mythology)
 
@@ -57,7 +64,7 @@ Morrígna 的獨特性在於其成員 Macha 直接掌握「主權—土地」契
 
 三重戰爭—命運女神的跨文化比較顯示，三合結構是印歐神話宗教共享的象徵語法，但各文化據其社會結構注入不同內涵。希臘與羅馬將其抽象化為「命運」的概念化身，北歐將其戰爭化為戰士倫理，斯拉夫將其生育化為家族命定；凱爾特則同時保留並整合三者——Morrígna 既是命運的宣告者、戰爭的參與者，也是王權的裁決者與分娩之苦的施加者。這個「全功能複合」使 Morrígna 成為三重女神研究中最完整的案例，也為理解大陸凱爾特 Matres/Matronae 的豐饒三合提供了愛爾蘭側的對照系。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Hennessey, W.M. "The Ancient Irish Goddess of War." *Revue Celtique*, Vol 1, pp 27–57, 1870
 - *Noínden Ulad*． ed. Vernam Hull． *Celtica* 8, 1968

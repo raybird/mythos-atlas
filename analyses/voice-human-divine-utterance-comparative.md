@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 嗓音之器：人聲、神聖發聲與謠言的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Vessel of Voice: Human Voice, Divine Utterance, and Rumor in Cross-Cultural Myth
 
@@ -106,7 +112,7 @@ E 是「誰讓這個聲音出現」的授權結構（宙斯差遣 Ossa、神借�
 - [噴嚏神話：呼吸、靈魂與吉凶預兆的跨文化比較](sneezing-breath-soul-omens-comparative.md)
 - [伏地之身：跪拜、俯伏與臣服的跨文化神話學](prostration-kneeling-bowing-posture-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 ### 原始文本與歷史記載
 

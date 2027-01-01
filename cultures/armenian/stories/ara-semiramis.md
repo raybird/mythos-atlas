@@ -1,3 +1,10 @@
+---
+type: story
+culture: armenian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 俊美的阿拉與塞米拉米斯（Արա Գեղեցիկ և Շամիրամ）
 
 - **文化：** 亞美尼亞神話（Armenian Mythology）

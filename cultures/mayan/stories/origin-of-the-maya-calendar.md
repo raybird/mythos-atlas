@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 曆法的誕生 — 馬雅神聖曆法起源神話
 
 - **文化：** 馬雅神話 (Mayan Mythology)

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: indigenous-americas
+layer: synthesis
+---
 # 海洋之母跨文化比較——塞德娜、Yemaya、Amphitrite 與綿津見的海母原型
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 美洲原住民神話 (Indigenous American Mythologies) 之跨文化比較
 
@@ -40,7 +47,7 @@
 
 從北極的塞德娜到約魯巴的 Yemaya，海洋之母是全球神話中最穩定的女性原型之一。她以母親的姿態孕育海洋生命，以女王的身份統治海域，也以受難者的傷痛解釋人類的海上苦難。透過比較，我們看到「海母」既是一則生育神話、一則禁忌神話，也是一則穿越生死界線的冥界神話——而在每一則神話中，海洋都不是無生命的自然，而是有臉孔、有記憶、會寬恕也會報復的神聖存在。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Boas, Franz. *The Central Eskimo*. Bureau of American Ethnology, 1888.
 - Erdoes, Richard & Alfonso Ortiz. *American Indian Myths and Legends*. Pantheon, 1984.

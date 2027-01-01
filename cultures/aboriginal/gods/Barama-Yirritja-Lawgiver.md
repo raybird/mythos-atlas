@@ -1,3 +1,9 @@
+---
+type: god
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # Barama — 立法祖靈與 Yirritja 半族的律法
 
 - **文化：** 澳洲原住民神話 (Aboriginal Australian Mythology)

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: scythian
+layer: synthesis
+---
 # Papaios 與 Api — 天地父母跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較：斯基泰 Papaios/Api vs 其他文明的天地配對
 
@@ -39,7 +46,7 @@ Papaios 與 Api 的結合產生 Targitaus（始祖英雄），而 Papaios 也直
 
 斯基泰的天地配對在比較神話學中的獨特意義在於：(1) 它不是最高的宇宙層級；(2) 地母 Api 同時管水；(3) 天父 Papaios 兼具族群先祖身份。這些特徵使斯基泰天地父母觀念成為印歐神話演化研究中的重要比較對象——它可能保存了一些在希臘與印度系統中已經喪失的原始特徵。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Eliade, M. *Patterns in Comparative Religion*
 - Herodotus, *Histories* 4.59

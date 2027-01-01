@@ -1,3 +1,9 @@
+---
+type: story
+culture: phoenician
+layer: sourced
+verification: unverified
+---
 # 巴力戰巨蛇洛坦 (Baal's Combat with the Serpent Lotan)
 
 - **文化：** 腓尼基／迦南神話 (Phoenician/Canaanite Mythology)

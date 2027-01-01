@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 塔赫穆拉斯——縛魔者的七項考驗
 
 - **文化：** 波斯神話（Persian Mythology），《王書》（Shahnameh）傳統

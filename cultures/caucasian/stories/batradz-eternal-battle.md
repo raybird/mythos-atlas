@@ -1,3 +1,9 @@
+---
+type: story
+culture: caucasian
+layer: sourced
+verification: suspect
+---
 # 巴特拉茲的永恆戰鬥 — 納爾特最強英雄的隕落
 
 ## 故事背景

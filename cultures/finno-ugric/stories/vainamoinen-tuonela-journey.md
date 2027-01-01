@@ -1,3 +1,9 @@
+---
+type: story
+culture: finno-ugric
+layer: sourced
+verification: unverified
+---
 # 維納莫寧的圖奧內拉之行：三句咒語、冥河羅網與蛇形逃脫（Väinämöinen in Tuonela）
 
 - **文化：** 芬蘭—烏戈爾神話（Finno-Ugric，芬蘭）

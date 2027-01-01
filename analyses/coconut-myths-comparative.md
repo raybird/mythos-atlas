@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 椰子神話學：跨文化視野中的生命之樹與人頭替代
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 摘要
 
@@ -55,7 +61,7 @@ Trishanku 王的神話完美體現了椰子的「中介者」地位：國王試�
 
 3. **死亡作為豐饒的條件**：無論是 Hainuwele 的身體碎片、鰻魚的頭顱、還是 Trishanku 的君主頭顱——椰子的生長來自死亡。這使椰子脫離了一般「生命之樹」的類型，成為「以生命交換生命」的宇宙循環象徵。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Jensen, Adolf E. *Das religiöse Weltbild einer frühen Kultur* (1939)——Hainuwele 神話的首次系統記錄
 - Jensen, Adolf E. *Myth and Cult among Primitive Peoples* (1963)——Dema 神話類型理論

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: etruscan
+layer: synthesis
+---
 # Culsans 與 Selvans：門檻與邊界之神跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)
 
@@ -31,7 +38,7 @@ Culsans 與 Selvans 的差異可歸結為「點與線」的對比：Culsans 守�
 
 Culsans 與 Selvans 的存在證明：伊特魯里亞人將「界線」視為宇宙秩序的本質，而非人為的社會建制。守護界線不是次要職能，而是宇宙運行的一部分——此觀念深刻地影響了羅馬的行政神學與後來的歐洲法律思想中「界線神聖」的傳統。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - De Grummond, N. T. *Etruscan Myth, Sacred History, and Legend*. University of Pennsylvania Museum, 2006
 - 奧維德 (Ovid)．《歲時記》(Fasti) — 對雅努斯與終界祭起源的記載

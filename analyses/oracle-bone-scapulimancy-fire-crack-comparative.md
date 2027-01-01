@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 裂之書：甲骨、肩甲骨卜與火裂——從卜辭到亂數的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、論題與三條否定性起點
 
@@ -94,7 +100,7 @@
 
 由此得到三項否定性結論。其一，不存在普世骨神或通用裂紋字典；無火與帶火、羊骨與馴鹿骨、刻字與不刻字并存，讀法甚至在同一批商代卜辭中仍須爭辯（Keightley 2015；Chang 1986）。其二，進化論式的「迷信→科學」階梯不成立：商王以卜辭檔案宣告從未失誤，納斯卡皮以不可控火裂消散責任，西藏俗人不經專家自燒羊骨；三者是同時可見的政治選擇，不是文明的不同年齡（Eno；Moore 1957；Huber 2026）。其三，「甲骨即漢字起源」是檔案可見性造成的假象：卜辭是我們目前可讀的最早漢字材料之一，卻不能據此證明文字起源於占卜；更不能用它把商王室的區域制度冒充為整個歐亞骨卜的唯一源頭（Flad；Chtchetkina & Roche 2009）。裂痕不會說話，會說話的是那些決定如何生火、如何落筆、如何署名的人。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Eno, Robert. "Deities and Ancestors in Early Oracle Inscriptions," in *Religions of China in Practice*, Princeton University Press, 1996, pp. 41–57.
 2. Keightley, David N. "Reports from the Shang: A Corroboration and Some Speculation," *Early China*, Cambridge University Press, 2015.

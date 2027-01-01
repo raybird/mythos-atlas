@@ -1,3 +1,10 @@
+---
+type: story
+culture: african
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 瑪巫—麗莎創世：葫蘆宇宙與彩虹巨蛇
 
 - **文化：** 非洲諸神話 (African Mythologies) — 豐族 (Fon) / 達荷美 (Dahomey)

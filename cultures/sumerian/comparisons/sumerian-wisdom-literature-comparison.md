@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 跨文化比較：蘇美智慧文學與古代箴言傳統
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 核心文本對照
 
@@ -46,7 +53,7 @@
 
 蘇美智慧文學的獨特之處在於其世俗性——大部分格言不依賴宗教權威，而是基於經驗觀察與實用主義。例如《舒魯帕克箴言》中：「你不應該娶一個妓女，她的丈夫成千上萬」——這是社會經驗的總結而非神喻。《農夫曆書》更是純粹的務農指南。這種「俗世智慧」的傳統通過阿卡德與亞述媒介，最終影響了希臘的格言詩與伊索寓言，成為西方「實用倫理」的遠古源頭。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Alster, Bendt. *Wisdom of Ancient Sumer.* Bethesda: CDL Press, 2005.
 - Lambert, W. G. *Babylonian Wisdom Literature.* Oxford: Clarendon Press, 1960.

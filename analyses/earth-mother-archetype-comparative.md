@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 地母原型：跨文化神話中的大地母神比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Earth Mother Archetype: A Cross-Cultural Comparative Analysis
 
@@ -71,7 +77,7 @@
 
 從 *Dʰéǵʰōm 的詞根到帕查瑪瑪，從蓋婭到后土，地母原型以其驚人的跨文化穩定性證明：「大地是母親」不是某個文明的創造，而可能是人類對自身棲居地的**最深層直覺**。她同時是字面的（土壤、種植、墳塚）與象徵的（母腹、養育、回歸），是神話中少數貫穿舊石器母神雕像、農業創世、帝國祀典與現代生態論述的原型。她提醒我們，神話的宇宙論從不只是「天上」的——它也深深犁入「地下」的土裡。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. West, M. L. (2007). *Indo-European Poetry and Myth*. Oxford University Press.（第 10–11 章：「天空與大地」；*Dʰéǵʰōm、Pl̥th₂éwih₁ 與幽幽大地之重建）
 2. Mallory, J. P., & Adams, D. Q. (2006). *The Oxford Introduction to Proto-Indo-European and the Proto-Indo-European World*. Oxford University Press.

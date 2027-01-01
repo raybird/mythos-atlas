@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 跨文化比較：蘇美-阿卡德神系轉型 (Sumerian-Akkadian Divine Hierarchy Transition)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 核心議題
 
@@ -91,7 +98,7 @@ Anu（天之主）→ Ellil（風之主/王權）→ Ea（水之主/智慧）
 
 蘇美-阿卡德的神系轉型，為理解「宗教如何適應政治結構變化」提供了最早的、也是最詳盡的歷史案例之一。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - 傑瑞米·布萊克（Jeremy Black）與安東尼·格林（Anthony Green），《Gods, Demons and Symbols of Ancient Mesopotamia》(British Museum Press, 1992)。
 - 溫弗里德·格勒特（Winfried Orthmann），《Der Alte Orient》(Propyläen, 1975)。

@@ -1,3 +1,9 @@
+---
+type: story
+culture: basque
+layer: sourced
+verification: unverified
+---
 # 摩爾人的石室：一夜築成的巨石墳 (The Mairu's Dolmen: A Megalith Built in One Night)
 
 - **文化：** 巴斯克神話 (Basque Mythology)

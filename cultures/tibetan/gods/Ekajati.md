@@ -1,3 +1,9 @@
+---
+type: god
+culture: tibetan
+layer: sourced
+verification: unverified
+---
 # 一髻佛母（Ekajati）— 大圓滿的獨眼守護者
 
 - **文化：** 西藏神話 (Tibetan Mythology)

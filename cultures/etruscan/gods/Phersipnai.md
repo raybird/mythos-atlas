@@ -1,3 +1,9 @@
+---
+type: god
+culture: etruscan
+layer: sourced
+verification: unverified
+---
 # 佩爾西普奈 (Phersipnai / Persipnei)
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)

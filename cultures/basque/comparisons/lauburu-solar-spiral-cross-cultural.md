@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: basque
+layer: synthesis
+---
 # 生命的四重螺旋——巴斯克 Lauburu 與全球太陽螺旋符號跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 巴斯克（Basque／Euskal Herria）
 - **體裁：** 符號跨文化比較（comparative symbolism）
@@ -64,7 +71,7 @@ Lauburu 的右旋／左旋二元，與印度 Svastika 的 *dakṣiṇāvarta*（
 
 - [巴斯克神話](../index.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Barandiarán, José Miguel de. *El hombre primitivo en el País Vasco*. San Sebastián, 1961（Lauburu 史前說的關鍵文本）。
 - Lhande, Pierre. *Dictionnaire basque-français*. Paris, 1926（*lauburu* 詞條與民俗記錄）。

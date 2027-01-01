@@ -1,3 +1,9 @@
+---
+type: story
+culture: incan
+layer: sourced
+verification: unverified
+---
 # Manco Cápac 與 Mama Ocllo — 印加建國神話
 
 - **文化：** 印加神話 (Incan Mythology)

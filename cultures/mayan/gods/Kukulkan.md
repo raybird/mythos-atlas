@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # Kukulkan (庫庫爾坎) — 羽蛇神、風與金星之主
 
 - **文化：** 馬雅神話 (Mayan Mythology)

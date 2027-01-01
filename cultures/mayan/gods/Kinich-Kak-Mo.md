@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 基尼奇·卡克莫 (Kinich Kak Mo) — 伊察馬爾的火鸚鵡太陽神
 
 - **文化：** 馬雅神話 (Mayan Mythology)

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 神犬：療癒與冥界守護的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -35,7 +42,7 @@
 
 綜合以上比較可歸納犬類神話功能的三大結構性特徵：其一，犬生活於人類定居點與荒野的邊界，故成為「文明／自然」、「生／死」過渡的象徵；其二，犬對主人的忠誠被延伸為對神祇的侍奉——療癒女神的身旁、冥界的門口皆有犬的蹤影，象徵「守護」的絕對性；其三，犬自癒唾液與敏銳嗅覺的動物行為，被不同文明獨立解讀為「治療」與「感應幽冥」的能力，形成功能趨同的文化演化。蘇美妮妮西娜／古拉的聖犬是這三者交匯的最早文獻證據之一。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Black, J. & Green, A. *Gods, Demons and Symbols of Ancient Mesopotamia*. British Museum Press, 1992.
 - Scurlock, J. & Andersen, B. *Diagnoses in Assyrian and Babylonian Medicine*. University of Illinois Press, 2005.

@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 烏爾那姆之死 (The Death of Ur-Namma)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

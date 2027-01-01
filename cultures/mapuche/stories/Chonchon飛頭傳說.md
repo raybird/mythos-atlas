@@ -1,3 +1,9 @@
+---
+type: story
+culture: mapuche
+layer: sourced
+verification: unverified
+---
 # Chonchon 飛頭傳說
 
 - **文化：** 馬普切神話 (Mapuche Mythology)

@@ -1,3 +1,9 @@
+---
+type: god
+culture: basque
+layer: sourced
+verification: unverified
+---
 # Mikelats（米凱拉茨）
 
 - **文化：** 巴斯克神話（Basque Mythology）

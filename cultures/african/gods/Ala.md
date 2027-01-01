@@ -1,3 +1,9 @@
+---
+type: god
+culture: african
+layer: sourced
+verification: unverified
+---
 # 阿拉 (Ala / Ani) — 伊博大地上帝與道德守護神
 
 - **文化：** 非洲諸神話 (African Mythologies) — 伊博 (Igbo，奈及利亞東南部)

@@ -1,3 +1,9 @@
+---
+type: story
+culture: etruscan
+layer: sourced
+verification: unverified
+---
 # Turan 與 Atunis：伊特魯里亞的愛情悲劇
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)

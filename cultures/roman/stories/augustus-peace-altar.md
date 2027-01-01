@@ -1,3 +1,9 @@
+---
+type: story
+culture: roman
+layer: sourced
+verification: unverified
+---
 # 奧古斯都的和平祭壇 (Ara Pacis Augustae)
 
 - **文化：** 羅馬神話 (Roman Mythology)

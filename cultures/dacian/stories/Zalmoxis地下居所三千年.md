@@ -1,3 +1,10 @@
+---
+type: story
+culture: dacian
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # Zalmoxis 的地下居所 (The Underground Chamber of Zalmoxis)
 
 - **文化：** 蓋塔／達基亞宗教

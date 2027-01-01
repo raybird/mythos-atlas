@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: baltic
+layer: synthesis
+---
 # 死亡女神跨文化比較：吉爾蒂涅與世界的死亡擬人化 (Death Goddesses Across Cultures)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 波羅的神話 (Baltic (Lithuanian) Mythology)
 
@@ -59,7 +66,7 @@ Giltinė 之名源自動詞 `gelti`（蜇、刺），其核心特徵是「以長
 
 **三、可延宕與不可征服。** 幾乎所有傳統都允許「凡人智鬥死神」的敘事（立陶宛的旋轉病床、希臘的西西弗斯式計謀、德國的教子違約），但無一例外地以死神終將得勝作結。此一致的敘事策略顯示：死亡神話的核心功能，是在承認死亡必然性的同時，為人類的抗拒意志保留一個想像的空間。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Greimas, A. J. *Of Gods and Men: Studies in Lithuanian Mythology*．Indiana University Press, 1992
 - Racėnaitė, R. "Death and the Family in Lithuanian Folklore"．*Folklore: Electronic Journal of Folklore*, Vol. 36, pp 41-64, 2007

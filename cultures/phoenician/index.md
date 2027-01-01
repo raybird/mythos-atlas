@@ -1,3 +1,10 @@
+---
+type: culture
+culture: phoenician
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 腓尼基神話 (Phoenician/Canaanite Mythology)
 
 - **區域：** 黎凡特—迦南

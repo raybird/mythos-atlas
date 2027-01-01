@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 魯斯塔姆與蘇赫拉布——波斯史詩中最悲壯的父子對決
 
 - **文化：** 波斯神話（伊朗）

@@ -1,3 +1,9 @@
+---
+type: story
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # Poliahu 與 Pele 的大島之戰
 
 - **文化：** 波利尼西亞神話——夏威夷傳統（Hawaiian Tradition）

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神話中的犬與狼：冥界守衛、始祖圖騰與野性象徵
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 前言
 
@@ -99,7 +105,7 @@
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Lincoln, Bruce. *Death, War, and Sacrifice: Studies in Ideology and Practice*. University of Chicago Press, 1991.
 2. Mallory, J. P. & Adams, D. Q. *The Oxford Introduction to Proto-Indo-European and the Proto-Indo-European World*. Oxford University Press, 2006.

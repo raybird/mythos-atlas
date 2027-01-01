@@ -1,3 +1,9 @@
+---
+type: story
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # 阿里阿德涅與狄奧尼索斯 (Ariadne and Dionysus)
 
 - **文化：** 米諾斯神話 (Minoan Mythology)／希醐神話 (Greek Mythology)

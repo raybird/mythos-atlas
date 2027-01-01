@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: aboriginal
+layer: synthesis
+---
 # 夢世紀——澳洲原住民宇宙觀的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -48,7 +55,7 @@
 
 夢世紀是比較神話學中最具挑戰性的概念之一——因為它拒絕被納入「創世神話」的分類框架。它既不是創世（因爲世界已經存在），也不是末世（因為不會終結），更像是神話、地理、法律、血緣與記憶的全面融合。歌徑作爲記憶與導航的合一是人類文明中最獨特的知識管理系統之一。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Eliade, Mircea. *The Sacred and the Profane*. 1957.
 - Stanner, W. E. H. "The Dreaming." In *Australian Signposts*, 1956.

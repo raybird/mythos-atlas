@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 原初之卵：宇宙蛋創世神話跨文化比較 (The Cosmic Egg: Cross-Cultural Comparison of Egg-Based Creation Myths)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -68,7 +75,7 @@
 
 2. **蘇美文明的缺席**：蘇美文獻中未發現明確的宇宙蛋敘事，這本身就是一個有趣的現象。作為最早的文字文明，蘇美選擇了「原水分離」而非「蛋殼破裂」作為創世隱喻，可能反映了兩河流域的地理環境——洪水與河流的週期性氾濫提供了不同的創世想像框架。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Campbell, Joseph. *The Hero with a Thousand Faces*. Princeton University Press, 1949.
 2. Lévi-Strauss, Claude. *Mythologiques I: Le Cru et le Cuit*. Plon, 1964.

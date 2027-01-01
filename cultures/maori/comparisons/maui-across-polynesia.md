@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: maori
+layer: synthesis
+---
 # 毛伊縱橫波利尼西亞：文化英雄神話的島際變體比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Māui Across Polynesia: A Comparative Study of the Culture Hero's Regional Variations
 
@@ -76,7 +83,7 @@
 
 這使得毛伊縱橫波利尼西亞的比較成為研究「神話在遷徙社會中的變化機制」的絕佳案例：核心母題（魚鉤、繩索、取火）保留不變，但每一個分支都根據當地地理條件、社會結構與宗教觀念而調整了細節。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Tregear, Edward. *Maori-Polynesian Comparative Dictionary*. Wellington: Lyon and Blair, 1891.
 - Luomala, Katharine. *Maui-of-a-Thousand-Tricks: His Oceanic and European Biographers*. Honolulu: Bernice P. Bishop Museum, 1949.（毛伊比較研究的奠基著作）

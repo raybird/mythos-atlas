@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 神聖穀物與文明之根 — 跨文化穀物神祇比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 馬雅神話 (Mayan Mythology) 為核心，涵蓋印度、中國、希臘、埃及、美索不達米亞、北美原住民
 
@@ -80,7 +87,7 @@
 
 這一結構揭示了一個深層的人類認知模式：農業文明透過將穀物的生物學生命週期（種子→發芽→成長→結穗→收割→再播種）神話化，為「死亡不是終結，而是另一種生命形式的開始」這一信念提供了最直觀、最每日可見的證據。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - James George Frazer. *The Golden Bough: A Study in Magic and Religion*. Macmillan, 1890.
 - Karl Taube. *Aztec and Maya Myths*. University of Texas Press, 1993.

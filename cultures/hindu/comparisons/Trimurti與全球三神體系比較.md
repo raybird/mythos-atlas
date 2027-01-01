@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: hindu
+layer: synthesis
+---
 # Trimūrti 與全球三神體系比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Comparative Analysis: The Hindu Trimūrti and Global Triple Deity Systems
 
@@ -40,7 +47,7 @@
 
 雖然 Trimūrti 常被西方學者比附為基督教的三位一體（Trinity），但兩者有根本結構差異。Trimūrti 是三個不同的神祇各司其職（三神論/三元論），而基督教三位一體是一位神的三個位格（一神論）。Trimūrti 中梵天、毗濕奴、濕婆各自具有獨立的寺廟、配偶、子嗣與神話敘事——這在三一神學中是無法想像的。更接近的平行是羅馬的卡比托利三神（Capitoline Triad）或北歐的三大主神，而非基督教的奧秘性三一。
 
-### 參考來源
+### 延伸閱讀（AI 列出，未查證）
 
 - Dumézil, Georges. _Mitra-Varuna: An Essay on Two Indo-European Representations of Sovereignty_. Zone Books, 1988.
 - Dumézil, Georges. _The Destiny of the Warrior_. University of Chicago Press, 1970.

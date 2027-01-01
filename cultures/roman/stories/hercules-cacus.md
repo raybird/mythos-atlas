@@ -1,3 +1,9 @@
+---
+type: story
+culture: roman
+layer: sourced
+verification: unverified
+---
 # Hercules 與 Cacus — 羅馬屠龍英雄
 
 Hercules 與怪物 Cacus 的戰鬥是羅馬建城前最重要的英雄神話之一，被維吉爾、李維與奧維德反覆記述。此故事將希臘英雄 Hercules（赫拉克勒斯）植入義大利半島的地理與宗教脈絡，象徵文明力量對混沌的征服，同時為羅馬的 Aventine 山區賦予神聖起源。

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 隱退的最高神：跨文化神話中的 Deus Otiosus 現象比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、引言
 
@@ -92,7 +98,7 @@ Eliade（1957）指出，至高神的隱退正是宗教生活的真正起點：�
 
 Deus Otiosus 的神話母題揭示了人類宗教想像中一個深刻的悖論：那位最偉大、最有力量的創世者，卻是最不活躍、最不被祭祀的神。他的缺席不是衰微，而是一種更根本的存在方式——他透過不在場來定義神聖的界線。在所有比較神話學的母題中，隱退的最高神或許最貼近人類對終極實在的共同直覺：創造者與被造物之間，永遠存在一條無法逾越的鴻溝。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Idowu, E. Bọlaji (1962). *Olódùmarè: God in Yoruba Belief*. London: Longmans.
 2. Zahan, Dominique (1979). *The Religion, Spirituality, and Thought of Traditional Africa*. Chicago: University of Chicago Press.

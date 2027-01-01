@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 命運的搖籃：Ori 與跨文化命運神比較 (Ori and the Concept of Destiny Across Cultures)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -34,7 +41,7 @@ Ori 不僅是抽象概念，也是一個具有個人性的精神實體——約�
 
 Ori 在約魯巴傳統中沒有性別或階級的前提假設——每個人都平等地在 Olodumare 面前選擇自己的 Ori。這與印度的 Karma（業力綁定於種姓）與中國的天命（帝王受命於天 vs 庶民安於其位）形成鮮明對比。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Ifá 口傳傳統 Odù 經文
 - 柏拉圖《理想國》卷十〈厄爾神話〉

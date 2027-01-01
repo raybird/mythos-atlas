@@ -1,3 +1,9 @@
+---
+type: god
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # Rangi 與 Papa — 天父與地母
 
 - **文化：** 波利尼西亞神話——毛利傳統（Māori Tradition）

@@ -1,3 +1,10 @@
+---
+type: god
+culture: incan
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 科尼拉雅 (Coniraya / Cuniraya Viracocha)：衣衫襤褸的造物者
 
 - **文化：** 安地斯神話（瓦羅奇里地方傳統，印加時期至殖民初期）

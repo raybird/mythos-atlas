@@ -1,3 +1,9 @@
+---
+type: god
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # Kunapipi（庫娜皮皮）— 澳洲北部的偉大母親女神
 
 - **文化：** 澳洲原住民神話 (Aboriginal Australian Mythology) — 雍古族（Yolngu）／昆文固族（Gunwinggu）

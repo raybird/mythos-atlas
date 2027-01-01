@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 深淵之民：鯨魚與巨魚神話的跨文化比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Whale and Great Fish: A Cross-Cultural Comparative Analysis
 
@@ -92,7 +98,7 @@
 
 鯨魚在全球神話中承載的意義跨度極大：從威脅世界的混沌海怪到拯救先知的慈悲巨獸，從北極薩滿梳理的女神長髮到南海漁民供奉的翁魚廟——這些神話都指向人類面對汪洋深淵時同樣的敬畏。鯨魚的龐大體型、潛伏深海的神秘習性、擱淺時如葬禮般的場景，使得牠們在不同的時空中反覆被賦予神性。當現代科學已將鯨魚還原為海洋哺乳動物時，這些古老神話提醒我們：鯨魚從來不只是生物學意義上的存在，牠們是深海與人類之間最古老的對話者。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Leeming, David Adams. *The Oxford Companion to World Mythology*. Oxford University Press, 2005.
 2. Dalley, Stephanie. *Myths from Mesopotamia: Creation, the Flood, Gilgamesh, and Others*. Oxford University Press, 1989.

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 斬首之神跨文化比較：無頭而存續的犧牲英雄 (Decapitated Deities Across Cultures: The Headless Sacrificial Hero)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 馬雅神話 (Mayan Mythology)
 
@@ -45,7 +52,7 @@
 
 斬首之神跨文化比較揭示了「頭顱」作為神話符號的驚人一致性：頭顱是生命、智慧與力量的集中點，斬首則是人類能施加的最徹底的否定。但每個文化都在否定的瞬間，發現了存續的縫隙——馬雅在葫蘆果實中、希臘在河上歌聲中、中國在干戚之舞中、凱爾特在土地護符中。斬首神話因此不只是關於死亡的敘事，更是關於「什麼無法被斬首」的哲學：神聖的力量、不屈的精神與生命的循環，都超越了刀斧所能及的範圍。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - *Popol Vuh*, trans. Dennis Tedlock. Simon & Schuster, 1985.
 - *Popol Vuh: The Sacred Book of the Maya*, trans. Allen J. Christenson. O Books, 2003.

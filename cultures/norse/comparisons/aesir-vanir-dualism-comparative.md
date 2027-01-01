@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: norse
+layer: synthesis
+---
 # 北歐萬神殿二重結構：阿薩神族與華納神族的跨文化比較 (The Vanir vs Æsir: A Cross-Cultural Comparison of Divine Dualities)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較概觀
 
@@ -62,7 +69,7 @@
 
 北歐的阿薩—華納二元結構在世界神話中具有獨特的務實融合性格：它不是世代的取代（希臘）、不是永恆的敵對（印度）、不是空間的服從（日本）、不是宇宙的犧牲（美索不達米亞）、也不是先敗後勝的退隱（凱爾特）。北歐模式的本質是社會契約——以人質換和平、以功能分工取代消滅——這使得華納神族成為世界神話中唯一以平等身份融入另一神族的案例。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Snorri Sturluson. *Prose Edda*. (c. 1220)
 - Larrington, Carolyne (trans.). *The Poetic Edda*. Oxford University Press, 2014.

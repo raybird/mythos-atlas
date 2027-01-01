@@ -1,3 +1,9 @@
+---
+type: god
+culture: african
+layer: sourced
+verification: unverified
+---
 # 奧桑因 (Ọsanyìn / Osain) — 草木之主與草藥之神
 
 - **文化：** 非洲諸神話 (African Mythologies) — 約魯巴 (Yoruba，奈及利亞西南部)

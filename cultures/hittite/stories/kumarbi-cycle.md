@@ -1,3 +1,9 @@
+---
+type: story
+culture: hittite
+layer: sourced
+verification: suspect
+---
 # 庫馬爾比與諸王的天界
 
 - **文化：** 西臺神話／胡里安神話（Hittite-Hurrian Mythology）

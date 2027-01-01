@@ -1,3 +1,9 @@
+---
+type: story
+culture: incan
+layer: sourced
+verification: unverified
+---
 # 阿亞爾四兄弟——印加人的洞穴起源
 
 - **文化：** 印加神話 (Incan Mythology)

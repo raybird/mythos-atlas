@@ -1,3 +1,9 @@
+---
+type: story
+culture: ainu
+layer: sourced
+verification: unverified
+---
 # 薩馬尤恩庫爾——英雄尤卡爾的巡禮
 
 - **文化：** 愛努神話（Ainu Mythology）

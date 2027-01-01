@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: celtic
+layer: synthesis
+---
 # 另一世界與冥界跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較對象
 
@@ -98,7 +105,7 @@ Patala 不是單純的懲罰之地——它被描述為一個充滿珠寶、芬�
 
 凱爾特 Otherworld 的「返回者」傳統最為豐富——不僅有多位英雄成功往返，而且他們的冒險故事構成了凱爾特文學的核心主題。Oisín 在 Tír na nÓg 住了三百年後返回人間，發現一切已變——此「時間錯位」主題在後世文學中反覆出現（如「睡美人」）。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Proinsias Mac Cana《Celtic Mythology》, 1970
 - Jean Markale《The Celtic Shaman》, 1993

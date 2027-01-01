@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 開口之手：神像啟動、神性入住與被製造的在場——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 最容易被誤解的神像敘事，是「工匠雕了一尊像，神就住在裡面」。跨文化材料顯示，雕像與神之間存在一道被反覆操作的間隙：像必須先被淨化、被否認出於人手、被開口、被睜眼、被餵食、被穿衣、被命名，才成為可以對話、可以索供、可以遷居的在主體。本文命題是：神像神話的核心不是「像像神」，而是「人工物何時開始被當成神」的技術與授權史。生產一尊神像只是製造客體；啟動一尊神像則是在製造關係。
 
@@ -86,7 +92,7 @@ D 是切斷「工匠造物」的歸屬，P 是把像帶過河、果園、工坊�
 
 第三，**現代性沒有終結開口，只把開口交給新機構**。博物館的登錄號、修復報告、真跡鑑定、策展論述與投保估價，扮演了兩河工匠誓言的世俗版本：它們決定什麼是文物、什麼是聖物，誰能觸碰，誰能凝视，誰能把它搬出原屬社群。當一座古寺的神像被列為文化財而禁止供養時，開口的手並未消失，只是換上了白手套。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. UCL Digital Egypt. “The 'Opening of the Mouth' Ritual.” https://www.ucl.ac.uk/museums-static/digitalegypt/religion/wpr.html
 2. UCL Digital Egypt. “Opening of the Mouth: Contents of the Ritual, Rekhmira TT100.” https://www.ucl.ac.uk/museums-static/digitalegypt/religion/wpr2.html

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: baltic
+layer: synthesis
+---
 # 森林女神與狩獵守護者：波羅的海 Medeina 跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較前言
 
@@ -40,7 +47,7 @@ Skaði 略有不同——她曾嫁給 Njörðr 但最終分居，說明即便是
 
 Medeina 代表的波羅的海森林女神傳統保留了一套完整的「人類－森林－神靈」三邊契約：Medeina 制定了狩獵規則（經濟面向）、保護迷途弱勢（社會面向）、懲罰傲慢違規（倫理面向）。與希臘 Artemis 相比，Medeina 更具「地方性」而較少「奧林帕斯化」——她的神聖性不是在宏大神殿中被建構，而是在每一個狩獵者進入樹林前的沉默祈禱中。這使得 Medeina 成為研究前基督教歐洲森林信仰體系最珍貴的環節——一種未被希臘羅馬框架完全覆蓋的、原生的印歐人與森林對話的聲音。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Burkert, Walter. *Greek Religion* (1985)，Artemis 章節
 - Davidson, Hilda R. Ellis. *Gods and Myths of Northern Europe* (1964)，Skaði 相關

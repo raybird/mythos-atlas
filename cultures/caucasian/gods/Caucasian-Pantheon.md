@@ -1,3 +1,10 @@
+---
+type: god
+culture: caucasian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 奧塞提亞與切爾克斯的主要神靈
 
 高加索各民族語言不同、信仰歷史各異，沒有一個統一的「高加索萬神殿」。本頁只整理與納爾特（Nart）史詩關係最深的奧塞提亞神靈，並附上切爾克斯的幾個對應名稱。

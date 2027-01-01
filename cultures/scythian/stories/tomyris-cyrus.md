@@ -1,3 +1,9 @@
+---
+type: story
+culture: scythian
+layer: sourced
+verification: unverified
+---
 # 托米麗司與居魯士：血囊之誓 (Tomyris and Cyrus)
 
 - **文化：** 斯基泰神話／馬薩革泰傳說 (Scythian / Massagetae)

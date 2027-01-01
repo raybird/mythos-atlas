@@ -1,3 +1,9 @@
+---
+type: story
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # 尤達基的空洞：白蟻、祖先之聲與澳洲聖號角的起源
 
 - **文化：** 澳洲原住民神話——雍古族（Yolŋu，東北阿納姆地）／馬戈（Mago，西阿納姆地）

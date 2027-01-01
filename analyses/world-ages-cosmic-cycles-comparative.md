@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 金屬的記憶——世界時代神話的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Memory of Metals: A Cross-Cultural Comparison of World Ages and Cosmic Cycles
 
@@ -179,7 +185,7 @@ Mircea Eliade 在《永恆回歸的神話》（*The Myth of the Eternal Return*,
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. **Hesiod**. *Works and Days*. Translated by M.L. West. Oxford: Oxford University Press, 1978. (原始文本：WD 109-201)
 

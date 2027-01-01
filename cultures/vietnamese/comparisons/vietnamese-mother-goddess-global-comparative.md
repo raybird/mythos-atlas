@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: vietnamese
+layer: synthesis
+---
 # 越南母道教與世界聖母信仰比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -38,7 +45,7 @@
 
 越南母道教在跨文化聖母信仰圖譜中佔有獨特位置——它既是最「慈愛」的母神體系（幾乎無毀滅面向），也是最「結構化」的（四府分治宇宙）。其 Lên Đồng 降靈儀式將母神與信徒之間的互動化為高度藝術化的表演。在父權宗教主導的東亞文化圈中，越南母道教是一個罕見的女性神聖至上的系統——四府聖母不是次等神或配角，而是宇宙的真正統治者。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Đoan, Nguyên. *Đạo Mẫu Việt Nam*. Nhà xuất bản Văn hóa Dân tộc, 2002.
 - Nguyễn, Thị Hiền. "The Religion of the Four Palaces." *The Journal of Asian Studies* 67.3, 2008.

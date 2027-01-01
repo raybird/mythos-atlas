@@ -1,3 +1,10 @@
+---
+type: god
+culture: siberian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 阿巴瑟 (Abasy)
 
 - **文化：** 薩哈（雅庫特）神話

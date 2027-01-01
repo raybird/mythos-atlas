@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: finno-ugric
+layer: synthesis
+---
 # 大洪水神話跨文化比較：從芬蘭的血之洪水到諾亞的方舟
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
 
 ## 比較基準
 

@@ -1,3 +1,9 @@
+---
+type: story
+culture: sami
+layer: sourced
+verification: unverified
+---
 # 霍拉加勒斯的雷鳴——春季的解放 (Horagalles' Thunder: Liberation of Spring)
 
 - **文化：** 薩米神話 (Sami Mythology)

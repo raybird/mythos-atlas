@@ -1,3 +1,9 @@
+---
+type: god
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # 玉皇大帝 (Ngọc Hoàng Thượng Đế)：越南宇宙秩序的至高主宰
 
 - **文化：** 越南神話 (Vietnamese Mythology)

@@ -1,3 +1,9 @@
+---
+type: theme
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 大洪水傳說比較研究
 ## Comparative Study of Great Flood Myths
 

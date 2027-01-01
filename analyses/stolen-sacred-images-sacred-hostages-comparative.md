@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 被帶走的神：神像失竊、聖物人質與神聖器物的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Stolen Sacred Images and Sacred Hostages: The Comparative Mythology of Displaced Divine Objects
 
@@ -147,7 +153,7 @@
 - [神聖王權](sacred-kingship-comparative.md)
 - [冥府下降（katabasis）](underworld-descent-katabasis-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 ### 原始文本
 

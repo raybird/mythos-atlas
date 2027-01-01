@@ -1,3 +1,9 @@
+---
+type: god
+culture: dacian
+layer: sourced
+verification: unverified
+---
 # Diana（戴安娜-本狄斯）
 
 - **文化：** 達基亞/羅馬尼亞神話 (Dacian/Romanian Mythology)

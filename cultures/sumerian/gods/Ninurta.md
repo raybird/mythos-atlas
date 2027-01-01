@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 尼努爾塔 (Ninurta) — 戰士與農耕之神
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

@@ -1,3 +1,9 @@
+---
+type: story
+culture: phoenician
+layer: sourced
+verification: unverified
+---
 # 麥勒卡特創建泰爾（Melqart and the Foundation of Tyre）
 
 - **文化：** 腓尼基神話（Phoenician / Tyrian）

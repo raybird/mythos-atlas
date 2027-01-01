@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 朝聖之路：聖地旅程、宇宙中心與被改寫的歸返——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、論題與三條否定性起點
 
@@ -103,7 +109,7 @@ Van Gennep 的通過儀式分為分離、過渡、再整合三階段；朝聖把
 
 第三，**現代性未終結朝聖，而是重分配授權**。觀光化、基金會化、UNESCO 登錄與疫情管理看似稀釋信仰，實際上只是把「有效的旅程」改由新的制度裁定：大甲在疫情期間仍舉行，問卷研究以吸引力、幸福感與重遊意願衡量其續存；媽祖信俗被列名非物質文化遺產之後，祖廟同時成為聖地與景點（Chang et al. 2024；MDPI 2021；MDPI 2023）。朝聖之所以仍是強大的神話形式，正因為它敢於承認：中心從來不是被找到的，而是被走到、被扛走、被講出來的。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Arnold van Gennep, *The Rites of Passage*, 1908；英譯本 1960。
 2. Victor Turner, “The Center out There: Pilgrim’s Goal,” *History of Religions* 12(3) (1973): 191–207. https://revistas.unal.edu.co/index.php/maguare/article/download/14966/15766/45147

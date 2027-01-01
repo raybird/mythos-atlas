@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 伊貝吉雙生神傳說 (The Ibeji Twins)
 
 - **文化：** 約魯巴神話

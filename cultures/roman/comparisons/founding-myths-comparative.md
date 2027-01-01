@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: roman
+layer: synthesis
+---
 # 跨文化比較：建國神話中的雙生子、狼哺與天命
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 核心比較
 
@@ -44,7 +51,7 @@
 
 3. **回歸與推翻暴政**：英雄長大後必須推翻篡位的暴君（Amulius、法老、Astyages），恢復正義秩序——建國本身與正義的恢復畫上等號。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Livy. *Ab Urbe Condita*. 卷一，第 3-7 節。
 - Plutarch. *Parallel Lives: Romulus*. 包含多種版本的 Romulus 與 Remus 神話。

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 馬雅長曆與跨文化宇宙循環比較 (The Maya Long Count and Cosmic Cycles)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較概述
 
@@ -66,7 +73,7 @@
 - [馬雅曆法的起源](../stories/origin-of-the-maya-calendar.md)
 - [馬雅的洪水與前一個世界](../stories/mayan-flood-fourth-world.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Stuart, David. *The Order of Days: The Maya World and the Truth about 2012*. Harmony Books, 2011. 長曆、2012 年與帕倫克的未來日期。
 - Thompson, J. Eric S. *Maya Hieroglyphic Writing: Introduction*. Carnegie Institution of Washington, 1950. 長曆的單位與計算。

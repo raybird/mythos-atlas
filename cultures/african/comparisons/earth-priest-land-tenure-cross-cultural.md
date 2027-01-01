@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: african
+layer: synthesis
+---
 # 地的守護者：非洲地祭司、祖靈與土地權的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 非洲諸神話 (African Mythologies)
 - **主題：** tendaana（地之守護者）、mhondoro（獅祖靈）與土地祭儀、非洲土地權的神聖基礎
@@ -61,7 +68,7 @@
 - 紹納 *mhondoro* 靈媒傳統：蘭於 Dande 所錄「靈魂省」、*mutapi* 翻譯制度、求雨與繼位裁決，以及 Bullock 早期資料中「土地真正的主人在靈界」一語（轉引自 Lan）。
 - 跨文化文獻：《羅馬古事記》3.69、《Fasti》2.639–684、《利未記》25:23、《禮記·祭法》與《郊特牲》。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Fortes, Meyer. *The Dynamics of Clanship among the Tallensi*. Oxford University Press, 1945.
 - Fortes, Meyer. *The Web of Kinship among the Tallensi*. Oxford University Press, 1949.

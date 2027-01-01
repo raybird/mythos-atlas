@@ -1,3 +1,9 @@
+---
+type: story
+culture: maori
+layer: sourced
+verification: unverified
+---
 # Hine-ahu-one 的創造 — 毛利第一位人類女性傳說
 
 - **文化：** 毛利神話 (Māori Mythology)

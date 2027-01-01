@@ -1,3 +1,10 @@
+---
+type: story
+culture: armenian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 塞米拉米斯營建凡城（Վանի հիմնադրումը）
 
 - **文化：** 亞美尼亞神話（Armenian Mythology）

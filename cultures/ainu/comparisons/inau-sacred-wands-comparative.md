@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: ainu
+layer: synthesis
+---
 # 跨文化比較：聖棒與削木——愛努 Inau 及其全球平行傳統
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -63,7 +70,7 @@ Inau 在愛努宗教中也可以是犧牲的替代品。在熊靈送還儀式中
 
 愛努的 Inau 絕非孤立的文化特異現象，而是全球「聖棒」傳統體系中的一個區域變體。從西伯利亞到北美、從日本到西藏，人類共同發展出了以削木、纏帶、懸掛來象徵神聖連結的儀式技術。這些傳統的深層基礎來自一種共同的宗教感知：**神聖的溝通需要一個有形的媒介，將人間的語言轉化為諸神了解的信號。** 在這種感知下，Inau 不只是裝飾性的木棒——它是愛努人在宇宙中與看不見的力量對話的主要工具。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Batchelor, John. *The Ainu and Their Folk-Lore*. Religious Tract Society, 1901.
 - Ohnuki-Tierney, Emiko. "The Ainu of the Northwest Coast of Southern Sakhalin." *American Ethnology* 1974.

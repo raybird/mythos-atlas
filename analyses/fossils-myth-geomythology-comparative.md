@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 化石與神話：古代巨獸遺骸如何塑造跨文化神話想像 (Fossils and Myth: Geomythology Across Cultures)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 > 本文探討古代人類在發現化石（恐龍、猛獁象、巨型樹懶等史前動物遺骸）之後，如何將其融入神話體系，從而產生跨文化的神話母題——包括獨眼巨人、獅鷲、巨龍、雷鳥、地懶怪獸等。文章以 Adrienne Mayor 開創的「地理神話學」（Geomythology）為框架，系統比較希臘羅馬、中國、印度、北美原住民、南美亞馬遜等文明中的化石神話。
 
@@ -116,7 +122,7 @@ Adrienne Mayor 在《美洲原住民的化石傳說》（2005）中系統記錄�
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Mayor, Adrienne. *The First Fossil Hunters: Dinosaurs, Mammoths, and Myth in Greek and Roman Times*. Princeton University Press, 2000 / updated edition 2023.
 2. Mayor, Adrienne. *Fossil Legends of the First Americans*. Princeton University Press, 2005.

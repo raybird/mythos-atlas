@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 馬雅與波斯的世界時代比較 (Maya and Zoroastrian World Ages)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較概述
 
@@ -57,7 +64,7 @@
 
 - [世界時代與循環](../../../themes/world-ages-and-cycles.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Christenson, Allen J., trans. *Popol Vuh: The Sacred Book of the Maya*. University of Oklahoma Press, 2007.
 - Agostini, Domenico, and Samuel Thrope, trans. *The Bundahišn: The Zoroastrian Book of Creation*. Oxford University Press, 2020. 第 1–3 章與末世論各章。

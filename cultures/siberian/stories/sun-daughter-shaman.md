@@ -1,3 +1,9 @@
+---
+type: story
+culture: siberian
+layer: sourced
+verification: unverified
+---
 # 太陽的女兒——薩滿升天尋妻
 
 ## 故事背景

@@ -1,3 +1,9 @@
+---
+type: god
+culture: incan
+layer: sourced
+verification: unverified
+---
 # 康 (Kon) — 印加前萬神殿中的風雨創世神
 
 - **文化：** 印加神話 (Inca Mythology)，前印加海岸傳統

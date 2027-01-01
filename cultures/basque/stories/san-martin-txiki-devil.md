@@ -1,3 +1,9 @@
+---
+type: story
+culture: basque
+layer: sourced
+verification: unverified
+---
 # 聖馬丁奇基：欺騙魔鬼的巨人 (San Martin Txiki)
 
 - **文化：** 巴斯克神話 (Basque Mythology)

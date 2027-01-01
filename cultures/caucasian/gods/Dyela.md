@@ -1,3 +1,10 @@
+---
+type: god
+culture: caucasian
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # Dyela — 車臣-印古什的至高神
 
 - **文化：** 高加索神話 (Caucasian Mythology)

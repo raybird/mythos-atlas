@@ -1,3 +1,9 @@
+---
+type: story
+culture: baltic
+layer: sourced
+verification: unverified
+---
 # Saulės vestuvės (太陽的婚禮)
 
 - **文化：** 波羅的神話 (Baltic (Lithuanian/Latvian) Mythology)

@@ -1,3 +1,9 @@
+---
+type: story
+culture: maori
+layer: sourced
+verification: unverified
+---
 # Hinemoa 與 Tūtānekai — 羅托魯阿湖的永恆之愛
 
 - **文化：** 毛利神話 (Māori Mythology)

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: basque
+layer: synthesis
+---
 # 巨石建造者：Mairuak 與全球神話巨人建築師的跨文化比較 (Megalith Builders: The Mairuak and Mythic Giant Architects Worldwide)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 巴斯克神話 (Basque Mythology)
 
@@ -39,7 +46,7 @@ Mairuak 的特殊之處在於，這個巨人種族有一個明確的歷史指涉
 
 Mairuak 神話的價值在於，它同時承載了地質記憶（巨石遺蹟）、歷史記憶（摩爾人）與宗教記憶（基督教化）。與希臘、愛爾蘭、英格蘭、夏威夷與日本的同類傳說相比，巴斯克的版本保留了最完整的「建造—寶藏—消失」三段式結構：巨人建造巨石、埋藏寶藏、再因新秩序的到來而退場。這使得 Mairuak 不只是地方性的傳說，而是人類面對自身文明最古老遺物時，所共同發明的一種解釋語言。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Barandiarán, José Miguel de. *Mitología Vasca*. Txertoa, 1972.
 - Webster, Wentworth. *Basque Legends*. Griffith & Farran, 1877.

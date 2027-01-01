@@ -1,3 +1,9 @@
+---
+type: story
+culture: inuit
+layer: sourced
+verification: unverified
+---
 # Kiviuq 的史詩之旅 — 因紐特的奧德賽
 
 - **文化：** 因紐特神話 (Inuit Mythology)

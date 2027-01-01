@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 羊與麥的辯論 (The Debate between Sheep and Grain)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

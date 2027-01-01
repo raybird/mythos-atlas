@@ -1,3 +1,9 @@
+---
+type: god
+culture: ainu
+layer: sourced
+verification: unverified
+---
 # Kandakoro-kamuy — 阿伊努天空之神／天界之主
 
 Kandakoro-kamuy（坎達科羅·卡穆伊，又作 Kanda-koro-kamuy、Kanto-kor-kamuy）是阿伊努神話中的天空之神（kamuy of the sky），被視為阿伊努創世敘事的「最初源頭」（prime originator）——萬物的存在，無論直接或間接，皆可追溯至他的意志。他與大地的監督者 Cikap-kamuy（鴞神）相互對應，構成阿伊努宇宙觀中「天—地」的兩極。

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: norse
+layer: synthesis
+---
 # 北歐賽德魔法（Seiðr）跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較對象
 
@@ -87,7 +94,7 @@ Seiðr 的核心技術可分為以下層面：
 | 希臘 | Pharmakis | 主要女性 | 藥草＋化形＋咒語 | 廣泛使用植物製劑（如曼德拉草、罌粟） | 處於社會邊緣——被恐懼 |
 | 日本 | Kuchiyose | 主要女性（itako） | 節奏歌唱＋數珠出神 | 無 | 邊緣宗教功能者——殘疾女性 |
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Price, N. (2019). *The Viking Way: Magic and Mind in Late Iron Age Scandinavia*. 2nd ed. Oxford: Oxbow Books.
 - Tolley, C. (2009). *Shamanism in Norse Myth and Magic*. 2 vols. Helsinki: Academia Scientiarum Fennica.

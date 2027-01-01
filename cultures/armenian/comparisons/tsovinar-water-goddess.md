@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: armenian
+layer: synthesis
+---
 # 水女神 Tsovinar 與跨文化水界女神比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -29,7 +36,7 @@ Tsovinar 與全球水女神共享一個核心特徵——水的二元性。在�
 
 Tsovinar 作為湖泊女神（Lake Van），反映亞美尼亞作為內陸山地文明的地理特徵。相比之下，Yemaya 與 Amphitrite 是海洋女神，Sedna 是深海女神。內陸文明（亞美尼亞、蒙古、西藏）的水神往往與湖泊、河流、冰川融水相關，而沿海或島嶼文明（因紐特、約魯巴、波利尼西亞）的水神則與海洋、潮汐、海嘯相關。這種地理差異導致了神格特質的分化——湖泊女神更強調「穩定中的變動」（湖泊的季節性水位變化），而海洋女神更強調「不可預測的巨大力量」。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Russell, J. R. (1987). *Zoroastrianism in Armenia*. Harvard University Press.
 - Shirakatsi, Anania. 《地理學》(Ashkharhatsuyts)，7 世紀

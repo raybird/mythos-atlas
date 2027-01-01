@@ -1,3 +1,10 @@
+---
+type: god
+culture: roman
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Venus：愛神與羅馬的祖母神
 
 Venus 掌管愛慾、吸引力與繁衍。她的名字在拉丁語原是普通名詞，指魅力。與希臘的阿芙蘿黛蒂 (Aphrodite) 等同後，她作為特洛伊英雄 Aeneas 之母，取得特殊的政治地位。

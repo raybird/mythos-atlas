@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 宇宙建築師：跨文化神話中的神聖工匠與世界建造者
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 > 當世界尚未成形，當天空還未升起、大地還未凝固，是誰以工具、意念或言語，將混沌鑄造成秩序？這是一個橫亙人類文明的根本追問——而答案，竟在數十個互不相連的文化中反復指向同一形象：一位手持工具的宇宙工匠。
 
@@ -136,7 +142,7 @@
 
 這一母題的深遠影響延續至今。從古埃及的金字塔到中世紀的哥德大教堂，從印度的瓦斯圖沙斯特拉（Vāstuśāstra）建築聖典到日本的神社建築——人類始終在以自身的建造行為，微縮和重複著宇宙建築師的原初創造。正如毗首羯磨祭的頌歌所唱：「每一位工匠在鍛造時，都是毗首羯磨的手；每一座建築在矗立時，都是宇宙的重生。」
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Allen, James P. (2014). *Genesis in Egypt: The Philosophy of Ancient Egyptian Creation Accounts*. Yale Egyptological Seminar.
 2. Campbell, Joseph. (1949). *The Hero with a Thousand Faces*. Pantheon Books.

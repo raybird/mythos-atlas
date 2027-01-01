@@ -1,3 +1,9 @@
+---
+type: god
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # 扶董天王：少年英雄與國家的誕生
 
 - **文化：** 越南神話 (Vietnamese Mythology)

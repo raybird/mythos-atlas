@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 撐船者之神與冥河渡航 — 死者的最後旅程
 
 - **文化：** 馬雅神話 (Mayan Mythology)

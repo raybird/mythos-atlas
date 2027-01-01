@@ -1,3 +1,9 @@
+---
+type: god
+culture: caucasian
+layer: sourced
+verification: unverified
+---
 # Xwycau（赫維曹）— 至高造物主
 
 - **文化：** 高加索神話 — 納爾特史詩（Caucasian, Ossetian Mythology）

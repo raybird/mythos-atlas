@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 早期統治者之歌 (The Ballad of Early Rulers)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

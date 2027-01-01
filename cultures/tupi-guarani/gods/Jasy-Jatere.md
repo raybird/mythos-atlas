@@ -1,3 +1,9 @@
+---
+type: god
+culture: tupi-guarani
+layer: sourced
+verification: unverified
+---
 # 雅西·亞特雷 (Jasy Jateré)：月光矮人與馬黛茶守護者
 
 - **文化：** 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology)

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 通過儀禮：跨文化神話中的成年禮與轉化儀式
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Initiation & Rites of Passage in World Mythology
 
@@ -124,7 +130,7 @@ Upanayana 的神話基礎深植於《奧義書》的哲學框架：真正的自�
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. van Gennep, Arnold. *Les Rites de Passage*. Paris: Émile Nourry, 1909.（經典通過儀禮三階段理論的奠基之作）
 2. Turner, Victor. *The Ritual Process: Structure and Anti-Structure*. Chicago: Aldine Publishing, 1969.（閾限與 communitas 概念的深化）

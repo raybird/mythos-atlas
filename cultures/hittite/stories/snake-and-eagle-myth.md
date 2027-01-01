@@ -1,3 +1,9 @@
+---
+type: story
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # 蛇與鷹（The Snake and the Eagle）
 
 - **文化：** 赫梯神話（Hittite Mythology）

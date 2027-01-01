@@ -1,3 +1,10 @@
+---
+type: story
+culture: ainu
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Ae-oyna-kamuy 與人類生活的開端
 
 Ae-oyna-kamuy（アエオイナカムイ，也稱 Aioina、Aynu-rak-kur「帶人氣的神」）是阿伊努傳承中開創人間生活的半神。許多地區把他和 Okikurumi 當作同一人物，各地說法並不一致。

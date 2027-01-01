@@ -1,3 +1,9 @@
+---
+type: story
+culture: scythian
+layer: sourced
+verification: unverified
+---
 # Scyles 王的悲劇
 
 - **文化：** 斯基泰神話 (Scythian Mythology)

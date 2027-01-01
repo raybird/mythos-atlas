@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 猿猴神話比較研究：跨文化視野下的靈長類象徵
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Monkey and Ape Myths in Cross-Cultural Perspective
 
@@ -101,7 +107,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Christenson, A. J. (2007). *Popol Vuh: The Sacred Book of the Maya*. University of Oklahoma Press.
 - Dudbridge, G. (1970). *The Hsi-yu chi: A Study of Antecedents to the Sixteenth-Century Chinese Novel*. Cambridge University Press.

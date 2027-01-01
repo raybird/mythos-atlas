@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 古什塔斯帕的皈依 (Gushtasp's Conversion to Zoroastrianism)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

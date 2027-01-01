@@ -1,3 +1,9 @@
+---
+type: story
+culture: sami
+layer: sourced
+verification: unverified
+---
 # 熊祭儀式（Iyomante）— 薩米熊神崇拜與靈魂歸還
 
 - **文化：** 薩米神話 (Sámi Mythology)

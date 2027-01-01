@@ -1,3 +1,9 @@
+---
+type: god
+culture: baltic
+layer: sourced
+verification: unverified
+---
 # Giltinė（吉爾蒂涅）
 
 - **文化：** 波羅的神話 (Baltic (Lithuanian) Mythology)

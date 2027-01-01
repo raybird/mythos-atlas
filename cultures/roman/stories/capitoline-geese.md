@@ -1,3 +1,9 @@
+---
+type: story
+culture: roman
+layer: sourced
+verification: unverified
+---
 # 卡庇托利聖鵝——羅馬城的夜半警報
 
 公元前390年，高盧人在首領布倫努斯（Brennus）率領下擊敗羅馬軍，攻陷並焚毀羅馬城，唯獨卡庇托利山（Capitolium）上的要塞與朱諾神廟倖存。聖鵝鳴叫的故事，便是這座「最後據點」如何在深夜驚險獲救的傳說——它同時是歷史、神話與羅馬人自我認同的交匯點。

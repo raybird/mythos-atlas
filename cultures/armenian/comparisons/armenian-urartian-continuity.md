@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: armenian
+layer: synthesis
+---
 # 亞美尼亞與烏拉爾圖神話的延續性
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -37,7 +44,7 @@
 - **宗教改革**：公元前 4 世紀亞美尼亞基督教化後，異教神話被系統性壓制，僅存於口傳傳統與史學家著作中
 - **敘事重構**：烏拉爾圖的宗教敘事（如 Haldi 的戰爭詩篇）在亞美尼亞被重新編排為 Hayk、Aram 等英雄故事
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - B. B. Piotrovsky, *The Ancient Kingdom of Urartu*, London, 1969.
 - M. Chahin, *The Kingdom of Armenia: A History*, Routledge, 2001.

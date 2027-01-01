@@ -1,3 +1,10 @@
+---
+type: god
+culture: mongolian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 火母（Od Ana／蒙古與突厥的爐火之靈）
 
 - **文化：** 蒙古神話 (Mongolian Mythology)，兼及突厥語民族

@@ -1,3 +1,9 @@
+---
+type: story
+culture: caucasian
+layer: sourced
+verification: unverified
+---
 # 納爾特盛宴與烏阿茨蒙加聖杯
 
 - **文化：** 高加索神話—納爾特史詩（Caucasian Mythology — Nart Sagas）

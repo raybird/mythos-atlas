@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 伊南娜與恩基：Me 的盜取 (Inanna and Enki: The Theft of the Me)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

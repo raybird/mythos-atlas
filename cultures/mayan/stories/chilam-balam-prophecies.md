@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 契蘭·巴蘭預言書 (The Prophecies of the Chilam Balam)
 
 - **文化：** 馬雅神話 (Mayan Mythology) — 後古典期至殖民時期

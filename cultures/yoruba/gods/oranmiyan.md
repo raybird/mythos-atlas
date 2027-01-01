@@ -1,3 +1,9 @@
+---
+type: god
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 奧朗米揚 (Ọ̀rànmíyàn / Oranmiyan)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

@@ -1,3 +1,9 @@
+---
+type: god
+culture: nubian
+layer: sourced
+verification: unverified
+---
 # Anuket（阿努凱特）— 尼羅河急流的守護者
 
 Anuket（阿努凱特，努比亞語亦作 Anuket）是努比亞萬神殿中掌管尼羅河急流與第一瀑布下游水域的女神，為 Satis 之女、Khnum 之妻。她的名字源於努比亞語「Anuk」，意為「擁抱」或「環繞」——象徵河水環繞河岸、滋養萬物的力量。在庫什王國的宗教體系中，Anuket 是尼羅河灌溉系統的守護者，她的角色從單純的水神擴展為農業豐收與王國繁榮的保障。

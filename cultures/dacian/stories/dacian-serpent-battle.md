@@ -1,3 +1,9 @@
+---
+type: story
+culture: dacian
+layer: sourced
+verification: unverified
+---
 # 達基亞蛇怪之戰 (The Dacian Serpent Battle)
 
 - **文化：** 達基亞/羅馬尼亞神話 (Dacian/Romanian Mythology)

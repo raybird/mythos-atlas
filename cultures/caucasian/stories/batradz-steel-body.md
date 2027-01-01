@@ -1,3 +1,9 @@
+---
+type: story
+culture: caucasian
+layer: sourced
+verification: suspect
+---
 # 巴特拉茲的鋼鐵之軀 (Batradz's Metal Body)
 
 - **文化：** 高加索神話—納爾特史詩 (Caucasian Mythology — Nart Sagas)

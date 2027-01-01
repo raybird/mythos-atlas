@@ -1,3 +1,9 @@
+---
+type: story
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # 代達羅斯與迷宮的建造 (Daedalus and the Construction of the Labyrinth)
 
 - **文化：** 米諾斯神話 (Minoan Mythology)／希臘神話 (Greek Mythology)

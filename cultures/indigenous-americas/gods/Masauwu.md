@@ -1,3 +1,9 @@
+---
+type: god
+culture: indigenous-americas
+layer: sourced
+verification: unverified
+---
 # 莫索烏 (Masauwu / Maasaw) — 骨架人、死亡之神與第四世界之主
 
 - **文化：** 美洲原住民神話 (Indigenous American Mythologies)，霍皮族（Hopi / Hopiʼinom，「走在正道上的人」）傳統

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 苦難神義論跨文化比較（Theodicy of Suffering across Cultures）
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 蘇美神話 (Sumerian Mythology)
 
@@ -36,7 +43,7 @@
 
 蘇美〈人神對話〉為後世受苦者文學設定了基本參數——個人神、契約、懺悔與修復。從巴比倫到《約伯記》，近東傳統反覆打磨「神為何沉默」的問題；而在中國與希臘，苦難的質問則走向詩學與悲劇。比較顯示：神義論的差異不在於「苦難是否存在」，而在於「受苦者選擇向誰發問，以及願意接受何種回答」。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Kramer, S.N. "Man and His God: A Sumerian Variation of the 'Job' Motif." *Supplements to Vetus Testamentum* 3 (1955): 170–182.
 - Lambert, W.G. *Babylonian Wisdom Literature*. Oxford: Clarendon Press, 1960.

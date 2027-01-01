@@ -1,3 +1,10 @@
+---
+type: god
+culture: roman
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Saturnus：黃金時代之神
 
 Saturnus 是羅馬古老的神祇，後與希臘的克洛諾斯 (Kronos) 等同。古代作家常把名字同 satus（播種）相連，現代學者對詞源未有定論。

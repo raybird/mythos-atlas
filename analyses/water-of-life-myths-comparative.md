@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 生命之水：跨文化神聖水域不朽母題比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -94,7 +100,7 @@
 
 「生命之水」母題跨越了地理、語言與宗教的界線，從公元前第三千紀的美索不達米亞延續至當代文學與電影。它的持久力量不在於對永生的簡單承諾，而在於它所承載的**根本悖論**：水是生命的源頭，卻也是死亡的載體（洪水）；永生是人類最深的渴望，卻可能帶來最深的孤獨。正是這一悖論，使「生命之水」成為人類神話中最動人、最持久的原型之一。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. George, Andrew. *The Epic of Gilgamesh*. London: Penguin Books, 2000.
 2. Alizade, A. A. "The Water of Life: A Symbolic Journey from Epic to Mysticism and Lyricism." *Comparative Literature Studies* (2026). DOI: 10.24425/ro.2026.159020.

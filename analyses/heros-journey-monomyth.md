@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 英雄之旅：單一神話的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Hero's Journey: A Cross-Cultural Comparison of the Monomyth
 
@@ -91,7 +97,7 @@
 
 然而，唯有在承認單一神話的普遍性的同時，深入理解每個文化如何以其獨特的宇宙觀、倫理體系與歷史經驗重新詮釋英雄的旅程，比較神話學才能真正成為跨文化理解的橋樑，而非知識霸權的工具。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Campbell, Joseph. *The Hero with a Thousand Faces*. Pantheon Books, 1949. (中文版：朱侃如譯《千面英雄》，漫遊者文化，2020年)
 2. Vogler, Christopher. *The Writer's Journey: Mythic Structure for Writers*. Michael Wiese Productions, 1992.

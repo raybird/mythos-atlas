@@ -1,3 +1,9 @@
+---
+type: story
+culture: tibetan
+layer: sourced
+verification: unverified
+---
 # 格薩爾王降魔征戰史詩
 
 - **文化：** 西藏神話 (Tibetan Mythology)

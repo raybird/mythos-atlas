@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 聖島與仙界：跨文化視野下的神聖島嶼比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Sacred Islands and Blessed Isles: A Cross-Cultural Comparative Analysis of Otherworldly Islands
 
@@ -104,7 +110,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Eliade, Mircea. *The Sacred and the Profane: The Nature of Religion*. Harcourt, 1959.
 2. Smith, S. Percy. *Hawaiki: The Original Home of the Maori; with a Sketch of Polynesian History*. Whitcombe and Tombs, 1904.

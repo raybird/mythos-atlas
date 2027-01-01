@@ -1,3 +1,9 @@
+---
+type: god
+culture: etruscan
+layer: sourced
+verification: unverified
+---
 # 塞特蘭斯 (Sethlans) — 伊特魯里亞火神與鍛造之神
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)

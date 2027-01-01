@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖酩酊——酒與發酵飲料的神話學比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -61,7 +67,7 @@
 
 酒的來歷有時歸於神授，有時歸於偶然或巧思。中國晉代江統《酒誥》便認為酒起於剩飯久置發酵，未必出自單一聖人；這是一種少見的自然解釋，和儀狄、杜康傳說並存。由此可知，古人並非只能把發酵想成神秘力量，實作者對過程也有經驗認識。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Civil, Miguel. "A Hymn to the Beer Goddess and a Drinking Song." In *Studies Presented to A. Leo Oppenheim*, 1964.
 2. Lichtheim, Miriam. *Ancient Egyptian Literature*, Vol. II. University of California Press, 1976.

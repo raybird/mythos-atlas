@@ -1,3 +1,9 @@
+---
+type: god
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 伊法占卜體系 (Ifá Divination System)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

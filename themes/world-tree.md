@@ -1,3 +1,9 @@
+---
+type: theme
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 世界樹與宇宙樹
 ## World Tree / Cosmic Tree
 

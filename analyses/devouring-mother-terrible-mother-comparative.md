@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 吞噬之母：可怖母親原型的跨文化神話比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -66,7 +72,7 @@ Sri Ramakrishna 在一次異象中見到迦梨「溫柔地哺育嬰孩，然後�
 
 本資料庫已收錄多個與「吞噬之母」互補的母題分析。「蒼老女神與巫婆始祖」（crone-hag-goddess-comparative）聚焦於老嫗原型的「邊界守衛」功能，但未涉及母性的「吞噬」面向；「邪眼」（evil-eye-comparative）與「眼睛象徵主義」（eye-symbolism-comparative）則關注視覺的攻擊性，與迦梨的「第三隻眼」或莉莉絲的蛇眼有結構性關聯。「死去又復活的神」（dying-and-rising-gods）所描述的「死亡-重生」結構，恰是「鯨魚之腹」母題的男性版本——女性版本的「死亡-重生」則由吞噬之母來承載。「蛇龍與蛇的全球比較」（dragons-and-serpents-global）中的混沌大蛇（提亚马特、耶夢加得）則是「吞噬之母」的動物化身。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Neumann, Erich. *The Great Mother: An Analysis of the Archetype*. Trans. Ralph Manheim. Princeton: Princeton University Press, 1955; 2nd ed. 1963.
 2. Campbell, Joseph. *The Hero with a Thousand Faces*. New York: Pantheon Books, 1949.

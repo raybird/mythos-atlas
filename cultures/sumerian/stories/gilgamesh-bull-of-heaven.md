@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 吉爾伽美什與天牛 (Gilgamesh and the Bull of Heaven)
 
 - **文化：** 蘇美/阿卡德神話 (Sumerian/Akkadian Mythology)

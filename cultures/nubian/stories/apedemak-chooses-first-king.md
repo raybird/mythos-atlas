@@ -1,3 +1,9 @@
+---
+type: story
+culture: nubian
+layer: sourced
+verification: unverified
+---
 # 阿佩德馬克選擇首位國王：庫什王權的神聖起源
 
 - **文化：** 努比亞／庫什神話 (Nubian/Kushite Mythology)

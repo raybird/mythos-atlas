@@ -1,3 +1,9 @@
+---
+type: god
+culture: nubian
+layer: sourced
+verification: unverified
+---
 # 阿克（Aker）— 地平線的雙獅守門者
 
 - **文化：** 努比亞／埃及神話 (Nubian / Egyptian Mythology)

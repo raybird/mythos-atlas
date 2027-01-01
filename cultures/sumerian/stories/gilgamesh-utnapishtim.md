@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 吉爾伽美什與烏特納匹什提：永生的最後機會 (Gilgamesh and Utnapishtim)
 
 - **文化：** 蘇美神話 / 巴比倫神話 (Sumerian / Babylonian Mythology)

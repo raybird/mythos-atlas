@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 鳥與魚之辯 (The Debate between Bird and Fish / 鳥魚論爭)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

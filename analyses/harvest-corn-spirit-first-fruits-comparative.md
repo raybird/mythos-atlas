@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 穀靈與首果祭：跨文化收割神話比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Corn Spirit and the First Fruits: Harvest Myths in Cross-Cultural Perspective
 
@@ -66,7 +72,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - James G. Frazer, *The Golden Bough: A Study in Magic and Religion*, 3rd ed. (London: Macmillan, 1906–1915)，第45–50章：The Corn-Mother and the Corn-Maiden in Northern Europe；The Corn-Mother in Many Lands；Lityerses；The Corn-Spirit as an Animal；Ancient Deities of Vegetation as Animals；Eating the God（sacred-texts.com 電子版）。核心論旨：穀母／穀女雙重化身、「末把即穀靈之身」、珀耳塞福涅入冥＝播種之喻、萬物有靈先於多神
 - 希臘首果敕令：IG I³ 78（約西元前422–414年，雅典首果敕令，各盟邦以大麥小麥首穫奉獻厄琉息斯兩女神）；荷馬頌詩〈致狄蜜特〉（*Homeric Hymn to Demeter*）穀女遭劫與入冥母題

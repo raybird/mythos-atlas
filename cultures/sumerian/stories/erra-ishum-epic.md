@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 厄拉與伊舒姆史詩 (The Erra and Ishum Epic)
 
 - **文化：** 蘇美—巴比倫神話 (Sumerian-Babylonian Mythology)

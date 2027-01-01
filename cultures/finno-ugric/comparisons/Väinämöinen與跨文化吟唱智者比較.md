@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: finno-ugric
+layer: synthesis
+---
 # Väinämöinen與跨文化吟唱智者：詩歌魔法與薩滿智慧的比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 芬蘭-烏戈爾神話 (Finno-Ugric Mythology)
 - **比較對象：** 希臘、凱爾特、印度、北歐、中國神話
@@ -30,7 +37,7 @@ Väinämöinen 與希臘 Orpheus 的相似性最為顯著——二者都是以�
 
 Elias Lönnrot 在編纂《卡勒瓦拉》時刻意強化 Väinämöinen 與基督教彌賽亞的對照——史詩的最後一章，Väinämöinen 在「瑪利亞之子」誕生後離去，代表舊宗教價值讓位給新信仰。Martti Haavio 則主張 Väinämöinen 的原型來自芬蘭-烏戈爾薩滿傳統——他的吟唱是薩滿的鼓聲，他的冥界之旅是薩滿的靈魂旅程。不論如何，Väinämöinen 代表了芬蘭民族從薩滿信仰向基督教世界的歷史過渡。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《卡勒瓦拉》(Kalevala) 第一至五十章
 - Martti Haavio《Väinämöinen：芬蘭眾神中的永恆智者》

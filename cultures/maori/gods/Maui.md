@@ -1,3 +1,10 @@
+---
+type: god
+culture: maori
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Māui — 半神與巧智英雄
 
 - **文化：** 毛利神話 (Māori Mythology)

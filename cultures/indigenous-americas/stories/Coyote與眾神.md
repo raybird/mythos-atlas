@@ -1,3 +1,9 @@
+---
+type: story
+culture: indigenous-americas
+layer: sourced
+verification: unverified
+---
 # Coyote 與眾神 — 竊火者、竊日者與被送回地上的人
 
 - **文化：** 美洲原住民神話 (Indigenous American Mythologies)，分布於波莫諾、尤基、邁杜、溫圖恩、薩利希、彭德德奧利爾、克羅、肖肖尼、黑腳、阿拉帕霍等族

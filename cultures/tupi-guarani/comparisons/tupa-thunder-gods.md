@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: tupi-guarani
+layer: synthesis
+---
 # 圖帕與全球雷神的跨文化比較 (Tupã and Global Thunder Gods: A Comparative Study)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology)
 
@@ -48,7 +55,7 @@ Tupã 橫跨第一與第二類——他懲罰邪惡，但他的雨水也為圖�
 
 Tupã 作為雷神在全球脈絡中的獨特處在於他從未被人類賦予圖像——圖皮-瓜拉尼人拒絕描繪 Tupã 的形象，因為雷電不是武器或物體，而是神直接與人類對話的聲音。在這一點上，Tupã 比其他雷神更接近神聖聲音本身（divine utterance）而非人格化的戰士。此特徵使 Tupã 在比較神話學中佔有獨特地位——他是最非擬人化的雷神之一。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Métraux, A. *The Tupi-Guarani*, 1948
 - Lévi-Strauss, C. *The Raw and the Cooked*, 1964

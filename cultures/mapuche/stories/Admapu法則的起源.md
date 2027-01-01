@@ -1,3 +1,10 @@
+---
+type: story
+culture: mapuche
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # Admapu 法則的起源 (Origen de la Ley Admapu)
 
 - **文化：** 馬普切神話 (Mapuche Mythology)

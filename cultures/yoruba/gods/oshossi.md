@@ -1,3 +1,9 @@
+---
+type: god
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 奧索西 (Oshossi / Òṣóòsì)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

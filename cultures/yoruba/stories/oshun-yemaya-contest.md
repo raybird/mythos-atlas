@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 奧順與葉瑪雅的競賽 (Oshun and Yemaya's Contest)
 
 - **文化：** 約魯巴神話

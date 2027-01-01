@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 波斯聖犬傳說 (The Sacred Dog of Zoroastrianism)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

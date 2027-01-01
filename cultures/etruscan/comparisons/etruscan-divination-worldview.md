@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: etruscan
+layer: synthesis
+---
 # 伊特魯里亞占卜體系與跨文化預言傳統比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -35,7 +42,7 @@
 
 伊特魯里亞占卜體系的核心世界觀是一種「宏觀宇宙—微觀宇宙對應」（macrocosm-microcosm correspondence）。天空分為十六區如同宇宙地圖，而肝臟被視為人體內對應宇宙結構的「微型宇宙」。占卜師（haruspex）實際上是兩個宇宙之間的翻譯者——他的技術在於正確讀取肝臟這個微宇宙上的神聖印記。這種思維在結構上與中國商代的甲骨占卜極為相似：商代貞人在龜甲上鑽灼後解讀裂紋（卜兆），同樣是將人類的疑問轉換為神靈在媒介上的回應。兩者的根本差異在於媒介——肝臟對應動物解剖學、龜甲對應自然材料——但「神靈在特定物質上留下可解讀的記號」這一底層邏輯完全一致。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 - Van der Meer, L.B. *Interpretatio Etrusca: Greek Myths on Etruscan Mirrors* (Brill, 1995)
 - Turfa, J.M. *Divining the Etruscan World: The Brontoscopic Calendar and Religious Practice* (Cambridge, 2012)
 - De Grummond, N.T. *Etruscan Myth, Sacred History, and Legend* (University of Pennsylvania, 2006)

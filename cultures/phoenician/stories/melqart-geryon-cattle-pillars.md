@@ -1,3 +1,9 @@
+---
+type: story
+culture: phoenician
+layer: sourced
+verification: unverified
+---
 # 金牛與石柱——梅爾卡特的西方遠征、革律翁與海格力斯之柱
 
 - **文化：** 腓尼基神話（Phoenician／Tyrian–Gaditanian）

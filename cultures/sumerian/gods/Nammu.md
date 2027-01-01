@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 納穆 (Nammu / Namma)
 
 - **文化：** 蘇美爾神話 (Sumerian Mythology)

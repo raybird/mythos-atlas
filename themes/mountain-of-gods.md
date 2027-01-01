@@ -1,3 +1,9 @@
+---
+type: theme
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 眾神之山：宇宙軸
 ## Mountain of Gods: Axis Mundi
 

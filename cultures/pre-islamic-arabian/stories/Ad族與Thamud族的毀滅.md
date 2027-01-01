@@ -1,3 +1,9 @@
+---
+type: story
+culture: pre-islamic-arabian
+layer: sourced
+verification: unverified
+---
 # Ad族與Thamud族的毀滅：阿拉伯沙漠中的先知懲罰傳說
 
 - **文化：** 前伊斯蘭阿拉伯神話 (Pre-Islamic Arabian Mythology)

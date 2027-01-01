@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 伊克斯奎克 (Xquic / Ixquic) — 血月女神
 
 - **文化：** 馬雅神話 (Mayan Mythology)

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 跨文化比較：蘇美冥界 (Kur/Irkalla) 與埃及冥界 (Duat) 與希臘冥界 (Hades)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 蘇美神話 (Sumerian Mythology) × 埃及神話 (Egyptian Mythology) × 希臘神話 (Greek Mythology)
 
@@ -76,7 +83,7 @@
 
 蘇美、埃及與希臘的冥界系統代表了人類文明最早的三大死亡哲學。蘇美的「灰色荒原」反映了對宇宙的悲觀認知；埃及的「審判樂園」反映了對正義的堅定信念；希臘的「三區分界」反映了對英雄榮譽的永恆追求。這三種死亡觀至今仍深刻影響著西方文明——基督教的地獄（Tartarus）、天堂（Elysium）與煉獄（灰色平原）的結構，本質上是這三大古代冥界系統的融合。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Samuel Noah Kramer, *Sumerian Mythology*, 1944（Irkalla 章節）
 - Jan Assmann, *Death and Salvation in Ancient Egypt*, Cornell University Press, 2005

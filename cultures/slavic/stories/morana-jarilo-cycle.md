@@ -1,3 +1,9 @@
+---
+type: story
+culture: slavic
+layer: sourced
+verification: unverified
+---
 # Jarilo 與 Morana：生死婚姻的季節輪迴
 
 - **文化：** 斯拉夫神話 (Slavic Mythology)

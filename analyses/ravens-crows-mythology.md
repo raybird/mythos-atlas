@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 烏鴉與渡鴉神話：創世者、欺騙者與靈界使者
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Raven and Crow Myths: Creator, Trickster, and Psychopomp Across Cultures
 
@@ -72,7 +78,7 @@
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Lévi-Strauss, Claude. *The Raw and the Cooked* (Mythologiques Vol. 1). Harper & Row, 1969.
 2. Swanton, John R. *Haida Texts and Myths*. Smithsonian Institution, Bureau of American Ethnology, 1905.

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: norse
+layer: synthesis
+---
 # 堅守者：跨文化神話中的苦難伴侶比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Steadfast: Comparative Analysis of Suffering Divine Spouses
 
@@ -57,7 +64,7 @@
 
 從北歐的西格恩、埃及的伊西斯、印度的西塔、希臘的佩涅羅珀到中國的娥皇女英，「堅守的伴侶」是神話對苦難最溫柔的回應。無論是以行動尋夫、以智慧拖延，還是以身體承受、以生命殉情，這些女性（及其跨文化的男性對應者）都在告訴我們：在神與人共同面對的命運面前，不離棄的愛本身就是一種抵抗，而它總在故事的盡頭，以再生、團圓或永恆的形式獲得報償。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - *Poetic Edda*: Lokasenna; Sturluson, S. (c. 1220). *Prose Edda*: Gylfaginning 50.（西格恩）
 - Budge, E.A.W. (1904). *The Gods of the Egyptians*. London: Methuen.（伊西斯）

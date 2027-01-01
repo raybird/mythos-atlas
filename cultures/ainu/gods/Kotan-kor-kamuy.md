@@ -1,3 +1,9 @@
+---
+type: god
+culture: ainu
+layer: sourced
+verification: unverified
+---
 # Kotan-kor-kamuy — 阿伊努村落守護神
 
 Kotan-kor-kamuy（科坦科爾·卡穆伊，亦拼作 Kotan-koro-kamuy）是阿伊努神話中的**聚落守護神**。其名由「kotan（村落、土地）」「kor/koro（擁有、統治）」與「kamuy（神）」組成，字面義為「擁有村莊之神」。與開天闢地的創世神 Kotan-kar-kamuy（村落創造之神）不同，Kotan-kor-kamuy 的職責不在創造世界，而在**守護一個具體聚落的土地、水澤與住民**——他是部落的「地主神」與契約之主。

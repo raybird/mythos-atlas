@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: inuit
+layer: synthesis
+---
 # 生育女神跨文化比較：因紐特 Akna 與全球母神
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -49,7 +56,7 @@ Akna 的最大特點在於她的「無敘事」——因紐特神話很少為她
 - **生命之門**：誕生作為神聖門檻的跨文化象徵
 - **縫合與紡織**：針線作為生命秩序的隱喻
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Boas, Franz. *The Central Eskimo*. Washington: Bureau of Ethnology, 1888.
 - Rasmussen, Knud. *The Intellectual Culture of the Iglulik Eskimos*. Copenhagen: Gyldendalske Boghandel, 1929.

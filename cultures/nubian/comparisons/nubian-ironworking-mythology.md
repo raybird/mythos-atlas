@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: nubian
+layer: synthesis
+---
 # 努比亞冶金神話與跨文化鐵器崇拜比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -65,7 +72,7 @@
 
 努比亞冶金神話在全球鐵器崇拜的比較框架中佔據獨特位置——它是唯一將冶金術與創世神話直接融合的傳統。Sebiumeker「以身體為熔爐」的敘事，將技術創造提升到宇宙論的高度，這在其他文化中罕見。跨文化比較揭示了一個普遍模式：在所有掌握冶鐵技術的古代文明中，鐵器不僅是經濟工具，更是宗教信仰、政治權力與宇宙觀的核心載體。努比亞的案例提醒我們，技術與信仰在古代世界從未分離——每一次錘擊都是對宇宙秩序的重演。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Shinnie, P.L. *Ancient Nubia*. London: Kegan Paul International, 1996.
 - Welsby, Derek. *The Kingdom of Kush*. London: British Museum Press, 1996.

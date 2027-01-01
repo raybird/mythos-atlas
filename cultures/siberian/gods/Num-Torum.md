@@ -1,3 +1,9 @@
+---
+type: god
+culture: siberian
+layer: sourced
+verification: unverified
+---
 # Num-Torum — 至高天神與世界秩序的創造者
 
 - **文化：** 西伯利亞神話 (Siberian Mythology)

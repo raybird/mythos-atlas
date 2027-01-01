@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: phoenician
+layer: synthesis
+---
 # 殖民建城神話跨文化比較：迦太基、拜占庭、底比斯與羅馬
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較基準
 
@@ -65,7 +72,7 @@
 
 迦太基的建城神話在地中海殖民傳統中佔有獨特的位置：它是其中唯一由女性建立者主導的敘事，擁有最複雜的「契約欺騙」情節，並誕生了最能代表殖民地獨立精神的塔尼特崇拜。它在羅馬人的改編中被扭曲為愛情悲劇——但本土版本中的狄多始終是一位驕傲的、為城市自主而殉身的統治者，而非被拋棄的女人。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Bickerman, E. J. (1952). "Origines Gentium." *Classical Philology*, 47(2), 65-81.（地中海建城神話的比較研究）
 - Dougherty, C. (1993). *The Poetics of Colonization: From City to Text in Archaic Greece*. Oxford University Press.

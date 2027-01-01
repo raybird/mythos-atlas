@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖閹割與自我損毀：生殖受創的神、替代犧牲與器官再生
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Divine Castration and Self-Mutilation: Emasculated Gods, Substitute Victims, and Regenerating Body Parts
 
@@ -92,7 +98,7 @@ Xipe Totec 的祭儀中，神像被換上人皮，而祭司以自己的血塗抹
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 #### 原始文獻
 

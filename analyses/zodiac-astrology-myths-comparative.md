@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 天穹之獸：跨文化神話中的黃道與星宿體系
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Celestial Beasts: A Comparative Analysis of Zodiac and Lunar Mansion Systems
 
@@ -123,7 +129,7 @@ Nakshatra 的神話核心是**月神旃陀羅（Chandra/Soma）的婚姻**：
 
 值得注意的是，**動物在黃道體系中的普遍存在**是一個跨文化的顯著特徵。巴比倫 12 宮中有 10 個以動物或混種命名，希臘完全繼承（除處女座與天秤座外），中國 12 生肖 11 個為真實動物（加 1 神獸），馬雅 13 星座全為動物。學者 Ginsburg（2017）將此稱為「動物分類學的宇宙投影」——人類將生態系統中的物種多樣性映射到星空，用動物的行為特質（獅子的勇猛、蛇的詭譎、牛的勤懇）來表述宇宙時間的質感差異。在此意義上，黃道與生肖是**自然史的宇宙化**——一個將生物多樣性轉化為時間秩序的普遍人類衝動。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Kurtik, G. E. (2021). On the origin of the 12 zodiac constellation system in ancient Mesopotamia. *Journal for the History of Astronomy*, 52(1), 52–79.
 - Rochberg, F. (2004). *The Heavenly Writing: Divination, Horoscopy, and Astronomy in Mesopotamian Culture*. Cambridge University Press.

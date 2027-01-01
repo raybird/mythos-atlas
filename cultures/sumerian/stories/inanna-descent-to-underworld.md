@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 伊南娜下冥界 (Inanna's Descent to the Underworld)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: hittite
+layer: synthesis
+---
 # 跨文化比較：神性與性別越界——西臺沙烏什卡與世界的雙性神
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -39,7 +46,7 @@
 
 西臺文獻對沙烏什卡的記載因此具有重要的性別史價值：它們記錄了一個前現代社會如何在神話框架中理解與容納性別流動性，早於現代性別理論數千年之久。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Ilse Wegner, *Gestalt und Kult der Ištar-Šauška in Kleinasien*, AOAT 36, 1981.
 - Volkert Haas, *Geschichte der hethitischen Religion*, Brill, 1994.

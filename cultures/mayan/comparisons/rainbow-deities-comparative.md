@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 彩虹之神：跨文化天橋比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 瑪雅神話 (Mayan Mythology)
 
@@ -60,7 +67,7 @@ Oshumare 是約魯巴神話中的彩虹蛇神，代表運動、活動與宇宙�
 
 3. **彩虹之橋的普遍性**：幾乎所有傳統都將彩虹視為「連接兩個領域的結構」——天地之間、人神之間、此世與來世之間。這是彩虹作為光學現象（懸掛於天空，既不屬於天也不屬於地）在神話思維中的必然映射。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Taube, Karl. *The Major Gods of Ancient Yucatán*. Dumbarton Oaks, 1992.（Ix Chel 與 Chac Chel 的詳細分析）
 - Tedlock, Dennis, trans. *Popol Vuh*. Simon & Schuster, 1985.

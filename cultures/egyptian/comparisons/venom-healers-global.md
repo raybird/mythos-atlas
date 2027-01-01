@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: egyptian
+layer: synthesis
+---
 # 以毒療癒：蠍蛇醫療神靈跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -50,7 +57,7 @@
 
 埃及的瑟爾凱特信仰完整走過了這四個階段——從前王朝時期的蠍子恐懼，到古王國時期的蠍女神崇拜，到新王國時期的瑟爾凱特咒語體系，再到托勒密時期的蠍子木乃伊與護身符批量生產。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Wilkinson, R.H. (2003). *The Complete Gods and Goddesses of Ancient Egypt*. London: Thames & Hudson.
 - Hornung, E. (1992). *Idea into Image: Essays on Ancient Egyptian Thought*. New York: Timken.（蠍蛇象徵的認知分析）

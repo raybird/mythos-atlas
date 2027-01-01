@@ -1,3 +1,10 @@
+---
+type: culture
+culture: hittite
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 赫梯神話 (Hittite/Hurrian Mythology)
 
 - **區域：** 安納托利亞

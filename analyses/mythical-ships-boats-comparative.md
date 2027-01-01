@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神話之船：避難、遠航與渡界
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 導言
 
@@ -72,7 +78,7 @@
 
 避難船重視封閉與容量，沒有航向；遠航船重視船員與路線；太陽船重視週期；渡亡船重視單向。同是「船」，敘事要解決的問題不同。共同處在於它是暫時的小世界：裡面的秩序要在外面的混亂（水、夜、死亡）中維持。把所有神船追溯到單一源頭沒有根據；兩河與聖經的洪水船之間有清楚的文本親緣，其他多屬各自以航行經驗構想。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Finkel, Irving. *The Ark Before Noah*. Hodder & Stoughton, 2014.
 - Wachsmann, Shelley. *Seagoing Ships and Seamanship in the Bronze Age Levant*. Texas A&M University Press, 2008.

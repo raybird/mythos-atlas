@@ -1,3 +1,9 @@
+---
+type: god
+culture: aboriginal
+layer: sourced
+verification: suspect
+---
 # 太陽女神 Yhi — 光與生命的喚醒者
 
 - **文化：** 澳洲原住民神話 (Aboriginal Australian Mythology)

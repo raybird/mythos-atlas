@@ -1,3 +1,9 @@
+---
+type: god
+culture: celtic
+layer: sourced
+verification: unverified
+---
 # Sulis（蘇利斯）
 
 - **文化：** 凱爾特神話 (Celtic Mythology) — 羅馬—不列顛

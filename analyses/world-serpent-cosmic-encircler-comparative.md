@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 世界蛇：環繞世界的宇宙大蛇跨文化比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **主題：** 世界蛇（World Serpent）— 環繞、支撐或威脅世界秩序的宇宙巨蛇
 - **類型：** 跨文化比較神話學分析
@@ -119,7 +125,7 @@
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Sturluson, Snorri. *The Prose Edda*. Trans. Arthur Gilchrist Brodeur. New York: American-Scandinavian Foundation, 1916.
 2. *The Rigveda*. Trans. Wendy Doniger. New York: Penguin Classics, 2005.

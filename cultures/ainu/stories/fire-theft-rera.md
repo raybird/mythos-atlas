@@ -1,3 +1,9 @@
+---
+type: story
+culture: ainu
+layer: sourced
+verification: unverified
+---
 # 盜火與風的起源——Rera-kamuy 傳說
 
 ## 故事背景

@@ -1,3 +1,10 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Ashnan（阿什南）— 穀物女神
 
 - **文化：** 蘇美神話

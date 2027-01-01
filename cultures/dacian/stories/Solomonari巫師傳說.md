@@ -1,3 +1,9 @@
+---
+type: story
+culture: dacian
+layer: sourced
+verification: unverified
+---
 # Solomonari 巫師傳說 (The Solomonari Wizards)
 
 - **文化：** 達基亞/羅馬尼亞神話 (Dacian/Romanian Mythology)

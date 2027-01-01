@@ -1,3 +1,9 @@
+---
+type: story
+culture: mapuche
+layer: sourced
+verification: unverified
+---
 # 第一位馬奇——馬普切薩滿的起源
 
 - **文化：** 馬普切神話（Mapuche Mythology）

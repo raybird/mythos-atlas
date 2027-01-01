@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: philippine
+layer: synthesis
+---
 # 菲律賓 Babaylan 薩滿傳統跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -36,7 +43,7 @@ Babaylan 傳統中最顯著的特徵是薩滿角色與女性氣質的綁定。�
 
 這一差異挑戰了伊利亞德的薩滿定義。事實上，附身型靈媒在全球的分布遠比出竅型更廣泛——從西非的 vodun（巫毒）祭司、韓國的 mudang、日本的 itako 到東南亞的 balian——都在在說明「薩滿」一詞的傳統定義可能過於狹隘。菲律賓 babaylan 提供了一個修正這種西方中心偏見的重要案例。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Demetrio, F. (1973). "Philippine Shamanism and Southeast Asian Parallels." *Asian Studies Journal*, 11(2), 128-154.
 - Eliade, M. (1964). *Shamanism: Archaic Techniques of Ecstasy*. New York: Pantheon.

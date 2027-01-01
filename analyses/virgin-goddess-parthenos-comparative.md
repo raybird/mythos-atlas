@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 童貞女神：處女作為跨文化神聖類型的比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Parthenos: The Virgin Goddess as a Cross-Cultural Sacred Category
 
@@ -76,7 +82,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Burkert, Walter. *Greek Religion*. Harvard University Press, 1985.（阿爾忒彌斯、雅典娜與赫斯提亞三位處女神的崇拜結構）
 - Rigoglioso, Marguerite. *Virgin Mother Goddesses of Antiquity*. Palgrave Macmillan, 2010.（奈特、雅典娜、伊西斯的無性生殖創世女神研究）

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: armenian
+layer: synthesis
+---
 # 烏拉爾圖風暴戰神泰斯帕斯：與 Teshub、Hadad、Indra 的比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -38,7 +45,7 @@
 
 泰斯帕斯的比較研究揭示風暴神原型的三階段演化：**自然現象神（雨水與雷霆）→ 王權守護神（特舒布、哈達德）→ 國家戰神（泰斯帕斯）**。烏拉爾圖恰好處於第三階段的極致表現，其後此角色在亞美尼亞以瓦哈格恩的形式回歸「民族英雄神」，完成了從帝國宗教到民族神話的轉型。此過程是「神話如何隨政治共同體演變」的最佳案例之一。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Piotrovsky, B. B. *The Ancient Civilization of Urartu*. Cowles, 1969.
 - Salvini, M. *The Historical Geography of the Urartian Kingdom*. 2010.

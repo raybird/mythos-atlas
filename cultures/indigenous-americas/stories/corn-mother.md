@@ -1,3 +1,9 @@
+---
+type: story
+culture: indigenous-americas
+layer: sourced
+verification: unverified
+---
 # 玉米之母——大地獻祭與穀物的起源
 
 - **文化：** 美洲原住民神話 (Indigenous Americas Mythology)

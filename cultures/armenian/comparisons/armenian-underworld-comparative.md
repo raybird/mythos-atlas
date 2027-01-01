@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: armenian
+layer: synthesis
+---
 # 跨文化比較：亞美尼亞冥界與來世審判
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -65,7 +72,7 @@
 
 亞美尼亞的冥界概念是一塊文化的沉積岩：最底層是**印歐原鄉**的冥界犬靈（阿拉列茲／Aralez），中層是**波斯瑣羅亞斯德教**的審判橋（哈拉茲橋／Haraž kah），最上層是**美索不達米亞**的祭祀與供養系統（命名餐／Žaṙahangist）。三層在一神教基督教化後被部分吸收而非完全消滅——至今亞美尼亞東正教的葬禮祈禱中仍保留了一些命名餐的元素。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Ananikian, Mardiros H. *Armenian Mythology*. In *The Mythology of All Races*, Vol. 7, Marshall Jones Co., 1925.
 - Russell, James R. *Zoroastrianism in Armenia*. Harvard Iranian Series Vol. 5, 1987.

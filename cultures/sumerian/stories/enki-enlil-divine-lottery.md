@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 恩基與恩利爾的神聖抽籤
 
 ## 故事背景

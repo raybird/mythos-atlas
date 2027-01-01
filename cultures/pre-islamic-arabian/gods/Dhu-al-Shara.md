@@ -1,3 +1,9 @@
+---
+type: god
+culture: pre-islamic-arabian
+layer: sourced
+verification: unverified
+---
 # Dhu al-Shara（祖·沙拉／杜沙雷斯）
 
 - **文化：** 前伊斯蘭阿拉伯（Pre-Islamic Arabian）— 納巴泰王國（Nabataea）

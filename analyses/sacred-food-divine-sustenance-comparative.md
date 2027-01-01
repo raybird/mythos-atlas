@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖食物與神明食糧：跨文化比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、引言：神聖的飲食邊界
 
@@ -104,7 +110,7 @@
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Homer, *Iliad* & *Odyssey*; Hesiod, *Theogony* (c. 700 BCE).
 2. *Rigveda*, Mandala 8 & 9 (Soma Mandala), c. 1500–1200 BCE.

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖巨象：大象神話象徵的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -58,7 +64,7 @@
 
 3. **王權象徵型**（泰國白象、達荷美國徽、Gajalakshmi）：大象作為統治者合法性與力量的視覺證明，象徵權力從天而降。白象的稀有性使其成為天選之人的標誌——與其說大象本身是神聖的，不如說擁有它、駕馭它、展示它的行為才是權力的真正展現。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Zimmer, H. *Myths and Symbols in Indian Art and Civilization* (Princeton University Press, 1946) — 世界象與Ganesha神話
 - Coomaraswamy, A.K. *Elements of Buddhist Iconography* (Harvard University Press, 1935) — 六牙白象象徵系統

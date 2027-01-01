@@ -1,3 +1,9 @@
+---
+type: story
+culture: sami
+layer: sourced
+verification: unverified
+---
 # 天上的獵人：福達那與麋鹿薩爾瓦的星空追逐 (Favdna and the Sky-Moose)
 
 - **文化：** 薩米神話 (Sámi Mythology)

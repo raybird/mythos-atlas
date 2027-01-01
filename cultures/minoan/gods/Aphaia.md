@@ -1,3 +1,9 @@
+---
+type: god
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # Aphaia（阿法埃亞）— 埃伊納島的青銅時代女神
 
 - **文化：** 米諾斯／愛琴海青銅時代 (Minoan / Aegean Bronze Age)

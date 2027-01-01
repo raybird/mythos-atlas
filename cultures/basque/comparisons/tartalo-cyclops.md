@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: basque
+layer: synthesis
+---
 # 獨眼巨人：巴斯克的 Tartaro 與荷馬的波呂斐摩斯
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 巴斯克民間故事裡有一種額頭中央長一隻眼的巨人，稱為 Tartalo 或 Tartaro。韋伯斯特（Wentworth Webster）1877 年的《巴斯克傳說》收錄了數個版本，講述者明確把他描述為「額頭中間只有一隻眼的人」。
 
@@ -30,7 +37,7 @@
 - [Tartalo 與牧羊人](../stories/tartalo-shepherd.md)
 - [獨眼生靈比較](../../../analyses/one-eyed-beings-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Webster, Wentworth. *Basque Legends*. Griffith and Farran, 1877. https://www.gutenberg.org/ebooks/34902（第一部「Legends of the Tartaro」）
 - Homer. *Odyssey* 9.

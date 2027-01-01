@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: inuit
+layer: synthesis
+---
 # 渡鴉騙子神跨文化比較：因紐特 Raven、西北海岸 Raven、北歐 Odin、非洲 Anansi
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -46,7 +53,7 @@
 - **嬰兒變形滲透**：Raven 以嬰兒形態騙取信任（因紐特、西北海岸）
 - **混亂與秩序**：騙子神作為宇宙變化的必要力量
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Boas, Franz. *Tsimshian Mythology* (1916) — 西北海岸 Raven 神話
 - Rasmussen, Knud. *The Alaskan Eskimos* (1929) — 因紐特 Raven 偷火神話

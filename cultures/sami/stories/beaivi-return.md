@@ -1,3 +1,9 @@
+---
+type: story
+culture: sami
+layer: sourced
+verification: unverified
+---
 # 貝伊維的冬季離去與春季回歸 (Beaivi's Winter Departure and Spring Return)
 
 - **文化：** 薩米神話 (Sami Mythology)

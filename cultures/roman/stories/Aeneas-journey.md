@@ -1,3 +1,10 @@
+---
+type: story
+culture: roman
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Aeneas 的旅程：從特洛伊到拉丁姆
 
 Aeneas 是特洛伊貴族安基塞斯 (Anchises) 與女神 Venus 之子。《伊利亞特》20.307–308 中波塞頓預言他和子孫將繼續統治特洛伊人。後世義大利與希臘作家發展出他西行的傳說，維吉爾的《艾尼亞斯紀》十二卷是最著名的版本，寫於奧古斯都時代。

@@ -1,3 +1,9 @@
+---
+type: god
+culture: nubian
+layer: sourced
+verification: unverified
+---
 # 貝斯 (Bes) — 努比亞的護家矮神
 
 - **文化：** 努比亞神話 (Nubian Mythology)／埃及神話（源自努比亞，傳入埃及）

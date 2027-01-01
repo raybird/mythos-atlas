@@ -1,3 +1,9 @@
+---
+type: theme
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 創世神話比較
 ## Comparative Creation Myths
 

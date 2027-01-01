@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 射箭的手，也是給藥的手：魯德拉與降病又治病的神
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、問題：為什麼向傷人的神求藥
 
@@ -107,7 +113,7 @@
 
 魯德拉的讚歌保留了一種誠實的處境。祈禱者不知道箭為何而來，也無法保證讚美有用，只能把同一位神的兩隻手都說出來，希望落下的是拿藥的那一隻。後來的神話替熱病安排了起源，替毒藥找到了去處，使恐懼變得可以敘述。各地的作法不同，有人歌唱，有人釀酒，有人把詩句掛在門上，但都相信傷害並非沒有主人。只要有主人，就還有商量的餘地。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - *Ṛgveda* 1.43, 1.114, 2.33, 7.46. Trans. Ralph T. H. Griffith, *The Hymns of the Rigveda*. https://en.wikisource.org/wiki/The_Hymns_of_the_Rigveda/Book_2/Hymn_33
 - *The Mahabharata*, Book 1 (Adi Parva), section 18. Trans. Kisari Mohan Ganguli. https://www.gutenberg.org/ebooks/15474

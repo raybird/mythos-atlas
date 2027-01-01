@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 痛之訊：疼痛、苦難與身體訊使的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Message of Pain: Pain, Suffering, and the Body's Messenger in Cross-Cultural Myth
 
@@ -116,7 +122,7 @@
 - [不寐之夜：失眠、守夜與夜的觀看者的跨文化神話學](insomnia-sleepless-vigil-night-watch-comparative.md)
 - [咳之律：咳嗽、預兆缺席與禮法靜音的跨文化神話學](cough-reflex-omen-etiquette-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 ### 原始文本與歷史記載
 

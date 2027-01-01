@@ -1,3 +1,9 @@
+---
+type: story
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # 穆爾西里二世的瘟疫祈禱（CTH 378）
 
 - **文化：** 西臺／赫梯神話（Hittite Mythology）

@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # Obatala 的解放 (Ìtúra Obatala)
 
 - **文化：** 約魯巴神話

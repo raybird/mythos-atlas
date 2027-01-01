@@ -1,3 +1,10 @@
+---
+type: god
+culture: incan
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 曼科·卡帕克 (Manco Cápac)
 
 - **文化：** 印加神話（Incan Mythology）

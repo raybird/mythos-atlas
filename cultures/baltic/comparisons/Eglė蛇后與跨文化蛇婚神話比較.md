@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: baltic
+layer: synthesis
+---
 # Eglė蛇后與跨文化蛇婚神話比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 波羅的神話 (Baltic Mythology)
 - **比較對象：** 中國、日本、印度、俄羅斯、法蘭西、羅馬、因紐特、希臘
@@ -56,7 +63,7 @@ Eglė 化為樅樹（Lithuanian eglė 本義即「樅樹」），四名子女化
 - 北方文化圈共用層：[baltic-finno-ugric-parallels](baltic-finno-ugric-parallels.md)
 - 東亞平行案例：[蛇妻與人蛇戀跨文化比較](../../chinese/comparisons/蛇妻與人蛇戀跨文化比較.md)（白素貞）
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Rėza, Liudvikas. 〈Eglė žalčių karalienė〉，1825 年記錄，現存最早的文本形態。
 - Basanavičius, Jonas（編）. 《Lietuviškos pasakos》（立陶宛民間故事集），十九世紀末刊行。

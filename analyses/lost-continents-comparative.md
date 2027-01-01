@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 沉沒大陸神話的跨文化比較：從亞特蘭提斯到庫馬里坎達姆
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Lost Continents: A Cross-Cultural Comparative Analysis of Submerged Civilizations
 
@@ -114,7 +120,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Plato. *Timaeus* and *Critias*. (c. 360 BCE). 亞特蘭提斯原始文獻。
 - Blavatsky, H. P. (1888). *The Secret Doctrine*. London: Theosophical Publishing Co. 雷姆利亞神話化的關鍵文本。

@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 伊察姆·卡布·艾因——宇宙鱷魚 (Itzam Cab Ain: The Cosmic Crocodile)
 
 - **文化：** 馬雅神話 (Mayan Mythology) — 猶加敦與古典馬雅版本

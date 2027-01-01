@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 圖之界：地圖、世界圖與被畫出的宇宙——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、論題與三條否定性起點
 
@@ -106,7 +112,7 @@ S 是決定何者入圖、何者留白；C 是指定中心；R 是讓行走者�
 
 其三，現代地圖沒有去神話化。Mercator 投影、WGS84 座標、導航語音與推薦路線，仍舊分配中心、邊緣與可達性。差別只在於舊圖把答案寫成神名，新圖把答案寫成API；兩者都要求使用者相信一套自己看不到全貌的秩序。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Horowitz, Wayne. *Mesopotamian Cosmic Geography*. Winona Lake: Eisenbrauns, 1998.
 2. Horowitz, Wayne. “The Babylonian Map of the World.” *Iraq* 50 (1988): 147–165.

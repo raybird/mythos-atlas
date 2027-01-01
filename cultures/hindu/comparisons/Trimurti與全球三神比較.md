@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: hindu
+layer: synthesis
+---
 # Trimūrti（三神）與全球三位一體神話比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 印度神話 (Hindu Mythology) → 全球對照
 - **主題：** 三功能理論、三位一體、神格三分
@@ -28,7 +35,7 @@
 
 **毀滅的不同角色：** 濕婆的毀滅在 Trimūrti 中是不可或缺的第三階段——沒有毀滅就沒有重新創造。基督教三位一體中不存在對應的角色（神不毀滅，而是審判）。北歐索爾的戰鬥也不是毀滅，而是防禦。唯一真正對應濕婆毀滅性的是印度體系本身的 Kali——她吞噬時間本身。其他文明的毀滅神格（如希臘的毀滅天使、基督教的 Satan）通常被置於神性秩序之外而非之內，而印度體系的獨特之處在於將毀滅視為神聖的構成要素。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Dumézil, Georges. _Archaic Roman Religion_. Johns Hopkins University Press, 1996.
 - Coulter, Charles R., and Patricia Turner. _Encyclopedia of Ancient Deities_. McFarland, 2000.

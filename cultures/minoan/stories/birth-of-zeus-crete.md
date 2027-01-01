@@ -1,3 +1,9 @@
+---
+type: story
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # 宙斯在克里特的誕生 (The Birth of Zeus on Crete)
 
 - **文化：** 米諾斯神話 (Minoan Mythology)／希臘神話 (Greek Mythology)

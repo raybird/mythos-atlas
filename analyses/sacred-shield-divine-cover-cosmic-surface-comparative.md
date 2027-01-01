@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 盾之面：神盾、護罩與被圖寫的界線——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、論題與三條否定性起點
 
@@ -106,7 +112,7 @@ H 是讓身體有正面；I 是把宇宙、身分與靈力焊上表面；B 是�
 
 其三，現代未去盾化。火器讓手臂上的盾退場，卻讓盾成為法律、免疫、網路與地緣政治的基礎隱喻。英文 “under the aegis of” 仍保留神盾的語法：庇護者不必在場，只要其表面被承認，你就被視為在其之下。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Homer. *Iliad*, Books 2, 4, 5, 11, 15, 18, 21.
 2. Hardie, P. R. “Imago mundi: Cosmological and Ideological Aspects of the Shield of Achilles.” *Journal of Hellenic Studies* 105 (1985): 11–31. https://www.cambridge.org/core/journals/journal-of-hellenic-studies/article/abs/imago-mundi-cosmological-and-ideological-aspects-of-the-shield-of-achilles/D9283156B0E6A0EFB9EBB520A25D04C4

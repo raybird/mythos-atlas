@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # Utukku — 蘇美護靈與惡靈體系
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

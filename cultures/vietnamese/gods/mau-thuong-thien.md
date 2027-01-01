@@ -1,3 +1,9 @@
+---
+type: god
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # 天母 (Mẫu Thượng Thiên)：四府之頂的蒼穹之母
 
 - **文化：** 越南神話 (Vietnamese Mythology)

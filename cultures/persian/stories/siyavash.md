@@ -1,3 +1,10 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 西亞瓦什的悲劇——烈火試煉與無辜者之死 (Siyavash)
 
 - **文化：** 波斯神話（伊朗史詩傳統）

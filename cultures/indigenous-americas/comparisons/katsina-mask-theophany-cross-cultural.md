@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: indigenous-americas
+layer: synthesis
+---
 # 面具作為神的在場——霍皮 Katsina 與全球面具神顯現跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 美洲原住民（Indigenous American／霍皮 Hopi、祖尼 Zuni）
 - **體裁：** 面具神顯現跨文化比較（comparative mask theophany）
@@ -69,7 +76,7 @@
 
 - [美洲原住民神話](../index.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Fewkes, J. Walter. *Hopi Kachina Dolls, with a Key to Their Identification*. Smithsonian Institution, 1907（卡奇納面具類型的早期系統記錄）。
 - Voth, Henry R. *The Traditions of the Hopi*. Field Columbian Museum, 1905（卡奇納起源與季節神話的口傳材料）。

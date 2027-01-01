@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 伊察姆納賜予文字與曆法 (Itzamna Bestows Writing and Calendar)
 
 - **文化：** 馬雅神話 (Mayan Mythology)

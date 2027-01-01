@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 熱之度：發燒、體內戰爭與清涼他者的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Degree of Heat: Fever, the War Within, and the Cooling Other in Cross-Cultural Myth
 
@@ -126,7 +132,7 @@
 - [爐灶之火的居家神話學](hearth-fire-domestic-myths-comparative.md)
 - [普羅米修斯與盜火母題](fire-theft-promethean-motif.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 ### 原始文本與歷史記載
 

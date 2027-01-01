@@ -1,3 +1,9 @@
+---
+type: god
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # Lono — 波利尼西亞和平與豐收之神
 
 - **文化：** 波利尼西亞神話（Polynesian Mythology），夏威夷傳統

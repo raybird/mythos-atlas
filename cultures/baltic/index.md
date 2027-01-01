@@ -1,3 +1,10 @@
+---
+type: culture
+culture: baltic
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 波羅的神話 (Baltic (Lithuanian/Latvian) Mythology)
 
 - **區域：** 東歐—波羅的海沿岸

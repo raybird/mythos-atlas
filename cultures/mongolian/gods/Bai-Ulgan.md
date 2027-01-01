@@ -1,3 +1,10 @@
+---
+type: god
+culture: mongolian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 白烏勒干 (Bai-Ülgen)
 
 - **文化：** 阿爾泰突厥語民族神話；因與蒙古傳統相鄰而收於本區

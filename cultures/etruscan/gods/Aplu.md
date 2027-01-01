@@ -1,3 +1,9 @@
+---
+type: god
+culture: etruscan
+layer: sourced
+verification: unverified
+---
 # Aplu（阿普盧）— 預言與光明之神
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)

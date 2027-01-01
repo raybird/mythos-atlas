@@ -1,3 +1,10 @@
+---
+type: culture
+culture: indigenous-americas
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 美洲原住民神話 (Indigenous American Mythologies)
 
 - **區域：** 北美洲

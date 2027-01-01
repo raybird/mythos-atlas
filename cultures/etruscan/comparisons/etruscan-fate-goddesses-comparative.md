@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: etruscan
+layer: synthesis
+---
 # 伊特魯里亞命運女神與全球命運神祇比較 (Nortia and the Fate Goddesses of the World)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)
 
@@ -49,7 +56,7 @@
 
 伊特魯里亞的諾爾提亞在全球命運女神譜系中代表了一種極端的「命運固定論」——命運不是被紡織的有機過程，而是被釘子固定的機械操作。這種觀念與伊特魯里亞人的工程思維、占卜實踐與世界時期理論形成了完整的宇宙觀體系——一個以「測量、劃分、固定」為核心操作的文明，將時間本身也理解為需要被測量、劃分、固定的對象。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - de Grummond, Nancy Thomson. *Etruscan Myth, Sacred History, and Legend*. University of Pennsylvania Museum, 2006.
 - Turfa, Jean MacIntosh, ed. *The Etruscan World*. Routledge, 2013.

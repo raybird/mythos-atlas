@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # Gibil (吉比爾) — 火神、鍛冶與淨化之神
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

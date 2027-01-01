@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 恩利爾與鋤頭：工具的創造 (Enlil and the Pickaxe)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

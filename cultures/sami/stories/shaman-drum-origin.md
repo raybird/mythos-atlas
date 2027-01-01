@@ -1,3 +1,9 @@
+---
+type: story
+culture: sami
+layer: sourced
+verification: unverified
+---
 # 薩米薩滿鼓的起源：宇宙之聲
 
 - **文化：** 薩米神話 (Sámi Mythology)

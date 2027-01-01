@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 瓦亞布 (Uayeb / Wayeb)
 
 - **文化：** 馬雅神話 (Mayan Mythology)

@@ -1,3 +1,9 @@
+---
+type: story
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # 螺女 (Nàng Tiên Ốc)：從海螺中走出的妻子
 
 - **文化：** 越南神話 (Vietnamese Mythology)

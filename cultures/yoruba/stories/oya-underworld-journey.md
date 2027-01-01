@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 奧雅的冥界之旅 (Ọya's Journey to the Underworld)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

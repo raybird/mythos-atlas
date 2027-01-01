@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 阿茲 (Az / Āz) — 貪婪之魔
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

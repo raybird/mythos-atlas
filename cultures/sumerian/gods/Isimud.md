@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # Isimud（伊西穆德）— 兩面使者與恩基的參謀長
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

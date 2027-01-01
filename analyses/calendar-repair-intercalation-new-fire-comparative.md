@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 曆之補丁：閏月、外日與新火——時間修復術的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Patch of Time: Intercalation, Epagomenal Days, and New Fire in Cross-Cultural Myth
 
@@ -128,7 +134,7 @@
 - [亡者的年度歸訪：跨文化亡靈節慶比較分析](festivals-of-the-dead-comparative.md)
 - [災變年代學：神話背後的時間層](flood-myths-geological-origins.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 ### 原始文本與歷史記載
 

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: hindu
+layer: synthesis
+---
 # Shakti（神聖女性力量）的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 印度神話（Hindu Mythology）為核心，跨多文明比較
 
@@ -70,7 +77,7 @@ Shakti（梵語：शक्ति，意為「力量」或「能力」）是印�
 | 瑪雅 | Ixchel / 雙月神 | 月亮、生育、紡織 | 與太陽神互補 |
 | 約魯巴 | Yemoja / Oshun | 海洋之母 / 河流與愛 | 與 Orisha 體系互補 |
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Kinsley, D. (1986). *Hindu Goddesses: Visions of the Divine Feminine in the Hindu Religious Tradition*. University of California Press.（印度女神研究的經典之作）
 - Pintchman, T. (1994). *The Rise of the Goddess in the Hindu Tradition*. SUNY Press.（Shakti 哲學的歷史演變）

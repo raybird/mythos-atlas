@@ -1,3 +1,9 @@
+---
+type: god
+culture: slavic
+layer: sourced
+verification: unverified
+---
 # 斯維亞托維德 (Svetovid / Svantevit)
 
 - **文化：** 斯拉夫神話 (Slavic Mythology) — 西斯拉夫／波羅的海斯拉夫支系

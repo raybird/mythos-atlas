@@ -1,3 +1,9 @@
+---
+type: god
+culture: tibetan
+layer: sourced
+verification: unverified
+---
 # 雅拉夏波 — 吐蕃王室的聖山守護神
 
 - **文化：** 西藏神話 (Tibetan Mythology)

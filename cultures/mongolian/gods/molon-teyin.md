@@ -1,3 +1,9 @@
+---
+type: god
+culture: mongolian
+layer: sourced
+verification: unverified
+---
 # Molon Teyin (莫倫·托音) — 入地獄救母的蒙古菩薩
 
 - **文化：** 蒙古神話 (Mongolian Mythology)

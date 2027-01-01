@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: basque
+layer: synthesis
+---
 # 歐洲前印歐宗教遺留比較 (Pre-Indo-European Religious Substrates in Europe)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 巴斯克神話 (Basque Mythology)
 
@@ -67,7 +74,7 @@
 
 希臘的蓋亞崇拜、伊特魯里亞的占卜系統、克里特的蛇女神——所有這些單獨看來有些模糊的前印歐遺留，都可以在巴斯克神話中找到更完整、更系統的對應。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Barandiarán, J.M. de. *Mitología Vasca*, 1960
 - Gimbutas, M. *The Goddesses and Gods of Old Europe*, 1974

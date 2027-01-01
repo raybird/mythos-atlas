@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: aboriginal
+layer: synthesis
+---
 # 跨文化比較：騙子神靈 — 混亂中的創造力量
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較概述
 
@@ -36,7 +43,7 @@
 
 騙子神靈在全球神話中扮演了同一個深層角色：**保持宇宙的熵值不至於過低**。如果秩序過度僵硬，文明將失去適應變化的能力——騙子透過引入隨機性與混亂，迫使社會更新其規範。北歐 Loki 引發諸神黃昏的毀滅後迎來了世界的重生；澳洲 Bamapana 打破禁忌後部落重新確認禁忌的神聖性——破壞者同時是秩序的維護者，這是騙子原型最深刻的悖論。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Radin, P. *The Trickster: A Study in American Indian Mythology*. 1956.
 - Berndt, R. M. *Djanggawul: An Aboriginal Religious Cult of North-Eastern Arnhem Land*. 1952.

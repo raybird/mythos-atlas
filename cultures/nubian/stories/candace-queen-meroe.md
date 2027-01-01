@@ -1,3 +1,9 @@
+---
+type: story
+culture: nubian
+layer: sourced
+verification: unverified
+---
 # 坎蒂絲的復興——麥羅埃女王與亞歷山大大帝的衝突傳奇
 
 - **文化：** 努比亞神話 (Nubian Mythology)，麥羅埃王國的歷史傳說

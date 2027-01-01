@@ -1,3 +1,9 @@
+---
+type: story
+culture: mapuche
+layer: sourced
+verification: unverified
+---
 # 古涅爾維與獵人的黎明 (Güñelve and the Hunter's Dawn)
 
 - **文化：** 馬普切神話 (Mapuche Mythology)

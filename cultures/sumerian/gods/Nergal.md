@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 尼爾加爾 (Nergal / Erra / Meslamtaea)
 
 - **文化：** 蘇美爾神話 (Sumerian Mythology)

@@ -1,3 +1,9 @@
+---
+type: god
+culture: ainu
+layer: sourced
+verification: unverified
+---
 # Horkew-Kamuy — 神聖熊之使徒
 
 Horkew-Kamuy（霍爾克烏·卡穆伊）是阿伊努神話中以熊形態降臨人間的神靈使徒，與 Kim-un-kamuy（山之主）密切關聯但具有獨特的神話角色。Horkew-Kamuy 不是熊本身，而是「以熊之形旅行至人間的 Kamuy」——一個跨越神人邊界的使者，每年秋季循固定路徑從山界（Kim-un mosir）降臨河谷的人類村落。

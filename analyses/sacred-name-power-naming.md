@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖之名：跨文化神話中的真名與命名力量
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Sacred Name: True Names and the Power of Naming in World Mythology
 
@@ -126,7 +132,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Budge, E. A. Wallis. (1904). *The Gods of the Egyptians*. Vol. 1. London: Methuen.
 2. Frazer, James George. (1890). *The Golden Bough: A Study in Comparative Religion*. London: Macmillan.

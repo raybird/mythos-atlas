@@ -1,3 +1,9 @@
+---
+type: god
+culture: phoenician
+layer: sourced
+verification: unverified
+---
 # 塔尼特（Tanit）— 迦太基的偉大女神
 
 - **文化：** 腓尼基／迦太基神話（Phoenician/Punic Mythology）

@@ -1,3 +1,9 @@
+---
+type: god
+culture: inuit
+layer: sourced
+verification: unverified
+---
 # 伊伊卡爾德克 (Eeyeekalduk)
 
 - **文化：** 因紐特神話 (Inuit Mythology) – 加拿大中央北極（巴芬島、坎伯蘭灣一帶）

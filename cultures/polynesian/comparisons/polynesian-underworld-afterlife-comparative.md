@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: polynesian
+layer: synthesis
+---
 # 波利尼西亞的冥界：跨島嶼的來世觀比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 波利尼西亞神話（泛波利尼西亞比較）
 - **比較對象：** 毛利（紐西蘭）、夏威夷、社會群島（大溪地）、庫克群島、薩摩亞、東加
@@ -77,7 +84,7 @@ Pulotus由兩位神祇統治：Saveasiʻuleo（冥界之神）與其女Nafanua�
 
 4. **氣味分類的獨特性**：大溪地的嗅覺分類在波利尼西亞乃至全球冥界神話中幾乎是獨一無二的。它可能與使用芳香植物（tiare、sandalwood）的社會儀式有關。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Buck, P. (Te Rangi Hīroa) (1949). *The Coming of the Māori*. Wellington.（毛利Te Pō）
 - Kamakau, S. M. (1991). *Tales and Traditions of the People of Old*. Bishop Museum Press.（夏威夷三界）

@@ -1,3 +1,10 @@
+---
+type: culture
+culture: caucasian
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 高加索神話 (Caucasian (Nart) Mythology)
 
 - **區域：** 高加索山脈(奧塞提亞/切爾克斯/阿布哈茲)

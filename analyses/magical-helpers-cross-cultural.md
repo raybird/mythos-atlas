@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神助者母題跨文化比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -65,7 +71,7 @@
 
 值得注意的是，神助者與反派之間的邊界往往模糊。芭芭雅嘎既是食人巫婆又是命運引導者；都鄙既能賜予財富又能帶來災禍；希茲爾雖是永生的聖者，卻也可能以令人困惑的方式行事。這種善惡一體的特質暗示，在前理性思維的世界觀中，「超自然力量」本身並無道德色彩——其效果取決於凡人如何與之互動。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Propp, Vladimir. *Morphology of the Folktale*. 2nd ed. Trans. Laurence Scott. Austin: University of Texas Press, 1968.
 2. Propp, Vladimir. *Istoricheskie korni volshebnoi skazki* (Historical Roots of the Wondertale). Trans. Jean Perrot. Austin: University of Texas Press, 2010.

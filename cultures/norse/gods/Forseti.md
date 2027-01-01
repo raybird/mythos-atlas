@@ -1,3 +1,9 @@
+---
+type: god
+culture: norse
+layer: sourced
+verification: unverified
+---
 # 福爾塞提 Forseti（正義與和解之神）
 
 ## 基本資料

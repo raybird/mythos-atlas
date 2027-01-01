@@ -1,3 +1,9 @@
+---
+type: god
+culture: baltic
+layer: sourced
+verification: unverified
+---
 # Patollo（佩刻爾斯）
 
 - **文化：** 波羅的神話 (Baltic / Old Prussian Mythology)

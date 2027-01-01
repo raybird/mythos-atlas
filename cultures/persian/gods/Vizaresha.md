@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 維扎雷沙 (Vīzaresha / Vizaresha)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

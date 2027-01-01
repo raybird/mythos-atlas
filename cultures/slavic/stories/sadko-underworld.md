@@ -1,3 +1,9 @@
+---
+type: story
+culture: slavic
+layer: sourced
+verification: unverified
+---
 # 薩德科 (Садко / Sadko) — 諾夫哥羅德的商人與海王的宮殿
 
 - **文化：** 斯拉夫神話（Slavic Mythology）—基輔羅斯（Kievan Rus）的民間敘事詩（Bylina）

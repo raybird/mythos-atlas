@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: philippine
+layer: synthesis
+---
 # 神聖穀物與稻米起源跨文化比較 (The Sacred Grain: Rice, Maize, Wheat and Barley Across Cultures)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -33,7 +40,7 @@
 
 值得注意的是，穀物之神普遍呈女性化或雙性特徵：希臘的得墨忒耳、阿茲特克的七穗女神、日本的稻荷大神（兼有男女相）、印度的安娜普爾娜皆為女神，而中國的神農與后稷、阿茲特克的 Centéotl 則為男性或兼具兩性。這與穀物「大地孕生」的隱喻一致——稻穗與子宮、穀粒與種子、播種與妊娠，共享同一套生命語言，使穀物之神成為神話中最具生育象徵的一族。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Sagcal, J. (2022). "The Origin of Rice, According to Ibaloi Legend." *Manila Bulletin*.
 - Beyer, H. O. (1913). *Origin Myths Among the Mountain Peoples of the Philippines*. Philippine Journal of Science.

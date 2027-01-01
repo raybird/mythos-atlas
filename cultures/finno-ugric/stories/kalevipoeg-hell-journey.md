@@ -1,3 +1,9 @@
+---
+type: story
+culture: finno-ugric
+layer: sourced
+verification: unverified
+---
 # 卡勒維波格的地獄之行（Kalevipoeg ja Põrgu）— 愛沙尼亞民族英雄的地獄征途
 
 - **文化：** 芬蘭—烏戈爾神話（Finno-Ugric，愛沙尼亞）

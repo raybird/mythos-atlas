@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 胡拉坎 (Huracan / Hurakan / Heart of Sky)
 
 - **文化：** 馬雅神話 (Mayan Mythology)

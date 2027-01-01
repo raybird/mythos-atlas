@@ -1,3 +1,9 @@
+---
+type: god
+culture: inuit
+layer: sourced
+verification: unverified
+---
 # Nanook 與 Amarok — 北極熊之主與巨狼
 
 - **文化：** 因紐特神話 (Inuit Mythology)

@@ -1,3 +1,9 @@
+---
+type: god
+culture: egyptian
+layer: sourced
+verification: unverified
+---
 # 瑟爾凱特 (Serket)
 
 - **文化：** 埃及神話 (Egyptian Mythology)

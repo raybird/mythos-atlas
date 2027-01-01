@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: aboriginal
+layer: synthesis
+---
 # 骨針與詛咒：指骨巫術與跨文化詛咒魔法比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 澳洲原住民神話 (Australian Aboriginal Mythology)
 - **主題：** 指骨巫術（bone pointing）、習俗法中的制裁、詛咒與反詛咒、象徵致死
@@ -61,7 +68,7 @@
 
 指骨巫術之所以令人不安，並非因為骨頭本身，而是因為它揭露了信念的力量：當一個社群共同相信某事能致死，身體便可能真的走向死亡。把澳洲的指骨與埃及咒文、希臘詛咒板、北歐咒柱、中國厭勝、非洲 obeah 並置比較，我們看到的不只是各地的「詛咒術」，而是一套共通的人類學課題——社會如何以象徵維繫秩序，又如何在崩解時，讓象徵成為最鋒利的那根骨。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Elkin, A. P. *Aboriginal Men of High Degree: Initiation and Sorcery in the World's Oldest Tradition*. Inner Traditions, 1977.
 - Warner, W. Lloyd. *A Black Civilization: A Social Study of an Australian Tribe*. Harper, 1937.

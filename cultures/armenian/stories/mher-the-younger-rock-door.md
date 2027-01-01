@@ -1,3 +1,9 @@
+---
+type: story
+culture: armenian
+layer: sourced
+verification: unverified
+---
 # 小梅爾的石門：等待復歸的王者（Mher the Younger and the Door of Mher）
 
 - **文化：** 亞美尼亞神話（Armenian Mythology）

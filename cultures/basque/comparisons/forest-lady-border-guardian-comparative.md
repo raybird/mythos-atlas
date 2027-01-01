@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: basque
+layer: synthesis
+---
 # 山野之女：女性荒野精魂與文明界線的跨文化比較（Forest Ladies as Boundary Guardians）
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 巴斯克神話 (Basque Mythology)
 
@@ -42,7 +49,7 @@
 
 五個案例共享一個結構：**荒野的焦慮被性別化為「女性的美麗」與「伴隨美麗的懲罰」**。文明對「界外」的畏懼，透過「美」來吸引視線、透過「禁忌」來執行排除——這是可怖與迷人並存的一體兩面。差異點在於：中國山鬼與希臘寧芙把邊界置於「不可得」（永恆的分離），北歐與巴斯克則把邊界置於「可被談判的日常」（獻祭、警覺與文字遊戲），而羅馬阿里恰把邊界置於「制度」之內。巴斯克的巴士安德里因此既典型又獨特：她與巴薩豪恩成雙，又與教堂鐘聲對峙，是最貼近「日常生活邊界」的一位。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Barandiarán, José Miguel de. *Mitología vasca*；法譯 *Mythologie basque*, tr. O. de Marliave, Toulouse: E.S.P.E.R., 1989。
 - Webster, Wentworth. *Basque Legends*. London: Griffith and Farran, 1879。

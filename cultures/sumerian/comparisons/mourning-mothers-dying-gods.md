@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 哀慟之母：喪子母親女神跨文化比較 (Mourning Mothers of Dying Gods)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -32,7 +39,7 @@ Duttur 的塔穆茲哀悼、Demeter 的厄琉西斯秘儀、Isis 的哀歌皆由
 
 相對於近東三位母神的哀慟最終迎來循環性的復歸，Frigg 的哀慟（巴德爾之死）在諸神黃昏傳統中不可逆轉，象徵北歐宇宙的悲劇性；印度教母神則以毀滅—再生的一體性超越哀慟。此差異凸顯不同文化對「死亡可逆性」的根本態度。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - James Frazer, *The Golden Bough*, Macmillan, 1922（阿多尼斯—塔穆茲比較）
 - Mircea Eliade, *Patterns in Comparative Religion*, Sheed & Ward, 1958

@@ -1,3 +1,9 @@
+---
+type: story
+culture: celtic
+layer: sourced
+verification: unverified
+---
 # 達達爾加客棧之毀滅 (Togail Bruidne Dá Derga)
 
 - **文化：** 凱爾特神話 (Celtic Mythology) — 愛爾蘭神話（阿爾斯特／薩迦傳統）

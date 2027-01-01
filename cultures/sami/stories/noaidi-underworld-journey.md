@@ -1,3 +1,9 @@
+---
+type: story
+culture: sami
+layer: sourced
+verification: unverified
+---
 # Noaidi 薩滿入冥界之旅 — 靈魂醫治與 Sáivu 世界
 
 ## 故事背景

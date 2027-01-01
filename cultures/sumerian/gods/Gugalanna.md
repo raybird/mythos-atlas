@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # Gugalanna — 天之公牛
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

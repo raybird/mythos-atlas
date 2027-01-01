@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: basque
+layer: synthesis
+---
 # 歐洲大地母神比較：Mari、蓋亞與前印歐女神的連續性 (European Earth Mother Goddesses: Mari, Gaia, and the Pre-Indo-European Substrate)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 巴斯克神話 (Basque Mythology)
 
@@ -60,7 +67,7 @@ Mari 的洞窟（koba）崇拜與蓋亞的德爾斐地洞、米諾斯的克里�
 
 Mari 不是孤立的地方神，而是歐洲前印歐大地母神連續體的最後活見證。透過 Mari，我們可以反向推測新石器時代到青銅時代歐洲的宗教面貌：一個以女性神為宇宙核心、蛇為象徵、洞窟為聖所的宗教體系，後來在印歐民族的入侵與希臘-羅馬文明的擴張下絕大部分消失，只有巴斯克因其語言隔離性將其保存至近代。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Barandiarán, J.M. de. *Mitología Vasca*, 1960
 - Gimbutas, M. *The Goddesses and Gods of Old Europe*, 1974

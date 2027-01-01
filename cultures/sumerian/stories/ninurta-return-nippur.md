@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 尼努爾塔返回尼普爾 (Ninurta's Return to Nippur)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

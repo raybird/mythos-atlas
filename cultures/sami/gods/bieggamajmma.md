@@ -1,3 +1,9 @@
+---
+type: god
+culture: sami
+layer: sourced
+verification: unverified
+---
 # 碧加瑪伊瑪 (Bieggamajmmá / Biegga-Májmmá)
 
 - **文化：** 薩米神話 (Sami Mythology)

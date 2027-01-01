@@ -1,3 +1,9 @@
+---
+type: god
+culture: philippine
+layer: sourced
+verification: unverified
+---
 # 阿尼頓・塔布 (Anitun Tabu)
 
 - **文化：** 菲律賓神話（Tagalog）

@@ -1,3 +1,9 @@
+---
+type: story
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # 赫達姆之歌：深淵中的海怪
 
 - **文化：** 赫梯／西臺神話（Hittite/Hurrian Mythology）

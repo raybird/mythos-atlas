@@ -1,3 +1,9 @@
+---
+type: story
+culture: ainu
+layer: sourced
+verification: unverified
+---
 # 火鑽的起源：Kotan-kar-kamuy 的取火發明
 
 在阿伊努的創世敘事中，火並非一開始就存在於人間。人類得到火的過程有數個版本：有杜鵑（kupi-kupi）銜火種降世的傳說（見〈杜鵑與火的起源〉）、有風神 Rera 盜火的版本（見〈火之竊取者 Rera〉），而本則故事講述的是火——以及兩對善惡 Kamuy——如何從「發明取火工具」的過程中誕生。此傳說由 John Batchelor 在 20 世紀初記錄，為阿伊努神話中最著名的火起源敘事之一。

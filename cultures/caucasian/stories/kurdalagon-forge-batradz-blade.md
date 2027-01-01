@@ -1,3 +1,9 @@
+---
+type: story
+culture: caucasian
+layer: sourced
+verification: unverified
+---
 # 庫爾達拉貢的熔爐：巴特拉德的鋼刃 (Kurdalagon's Forge: Batradz's Steel Blade)
 
 - **文化：** 高加索神話—納爾特史詩 (Caucasian Mythology — Nart Sagas)

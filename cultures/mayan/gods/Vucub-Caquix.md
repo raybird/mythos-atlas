@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 烏庫布·卡基什 (Vucub-Caquix) — 七金剛鸚鵡
 
 烏庫布·卡基什（Vucub-Caquix，基切語意為「七金剛鸚鵡」）是馬雅神話《波波爾·武》（Popol Vuh）中第一位出現的巨獸型反派。他是在創世後洪水消退、世界初成之際，妄圖偽裝成太陽與月亮的傲慢存在，代表著創世之前的虛假秩序與必須被英雄擊敗的原始混沌力量。

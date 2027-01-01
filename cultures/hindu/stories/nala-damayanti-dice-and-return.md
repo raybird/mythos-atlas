@@ -1,3 +1,9 @@
+---
+type: story
+culture: hindu
+layer: sourced
+verification: unverified
+---
 # 入身的惡魔與翻本的骰子：那羅與達摩衍蒂的失國與復國
 
 - **文化：** 印度神話（Hindu Epic Mythology）

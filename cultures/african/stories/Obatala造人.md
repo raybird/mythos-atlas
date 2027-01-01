@@ -1,3 +1,10 @@
+---
+type: story
+culture: african
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 奧巴塔拉造人
 
 - **文化：** 非洲諸神話 (African Mythologies) — 約魯巴 (Yoruba)

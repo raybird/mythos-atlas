@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 凱·霍斯羅夫升天——王者之王的神聖隱沒
 
 - **文化：** 波斯神話 (Persian Mythology)，凱揚王朝（Kayanian）傳統

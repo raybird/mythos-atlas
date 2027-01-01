@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 卡布拉坎 (Cabrakan) — 地震之神
 
 - **文化：** 瑪雅神話 (Mayan Mythology)，《波波爾·烏》中的地震巨靈

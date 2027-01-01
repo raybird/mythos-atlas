@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: slavic
+layer: synthesis
+---
 # 巨人與大地之重：力量極限的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Comparative Analysis of Giants and the Weight of the Earth
 
@@ -38,7 +45,7 @@
 
 從波羅的海到愛琴海、從兩河流域到黃河流域，神話一致地以「大地／天宇的分量」為英雄力量劃定邊界。斯維亞托戈爾的獨特貢獻在於它以最純粹的形式呈現這個命題：巨人連「全部地之重」的皮囊都扛不起，卻要獨自承受大地之母的負載而活。當後世英雄接過他的力量時，接過的不只是力氣，還有關於「力有所止」的教訓——謙卑，正是至強者的最終美德。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Snorri Sturluson. *Prose Edda*, Gylfaginning（托爾在烏特加德宮的試煉）．13 世紀
 - Apollodorus. *Bibliotheca*（阿特拉斯與安泰俄斯）．約 2 世紀

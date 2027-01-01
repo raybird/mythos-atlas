@@ -1,3 +1,10 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 布盧克·查布坦 (Buluc Chabtan)
 
 - **文化：** 馬雅神話（Maya Mythology，猶加敦）

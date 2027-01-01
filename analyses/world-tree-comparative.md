@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 世界樹與宇宙軸：跨文化神話中的宇宙樹母題比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## World Tree and Axis Mundi: A Comparative Analysis of the Cosmic Tree Motif in Global Mythology
 
@@ -130,7 +136,7 @@ Ceiba 在《波波爾·武》的英雄雙子敘事中扮演關鍵角色：胡納
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Eliade, Mircea. *Shamanism: Archaic Techniques of Ecstasy*. Princeton University Press, 1964 [1972].
 

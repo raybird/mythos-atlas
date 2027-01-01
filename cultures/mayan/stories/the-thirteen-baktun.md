@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 十三巴克頓：瑪雅長曆法的世界終結與重生
 
 ## 文化背景

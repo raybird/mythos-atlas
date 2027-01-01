@@ -1,3 +1,9 @@
+---
+type: story
+culture: basque
+layer: sourced
+verification: unverified
+---
 # 拉米亞克的夜橋：巴斯克水精靈與魔鬼橋的契約
 
 - **文化：** 巴斯克神話 (Basque Mythology)

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖結晶神話跨文化比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -85,7 +91,7 @@
 
 結晶神話的跨文化普遍性揭示了一個深層的人類認知傾向：我們傾向將自然物的物理屬性（透明、幾何、色彩）轉化為宇宙論與倫理學命題。從希臘哲人對 *krystallos* 的元素論思考，到阿茲特克祭司在黑曜石鏡中窺見命運，到漢代皇帝身著玉衣期待不朽，結晶始終是人類試圖在物質世界中辨識神聖秩序的媒介。它提醒我們：神話並非對自然的錯誤解釋，而是人類賦予世界意義的基本行為。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Pliny the Elder. *Naturalis Historia*. 77 CE.（紫水晶防醉記述）
 2. Saunders, Nicholas J. "A dark light: reflections on obsidian in Mesoamerica." *World Archaeology* 33(2): 220-236, 2001.

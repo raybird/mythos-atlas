@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 尚戈與跨文化雷神比較 (Shango and Thunder Gods Across Cultures)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -44,7 +51,7 @@
 
 尚戈是在非裔美洲宗教中保存最完整的非洲神祇之一。在古巴薩泰里阿 (Santería) 中，尚戈被等同於聖芭芭拉；在巴西康東布雷 (Candomblé) 中，Xangô 是雷電與正義的王者；在海地巫毒 (Vodou) 中亦有其變體。這種從西非到美洲的宗教連續性使得尚戈成為研究跨大西洋文化傳播的重要案例。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《奧里沙的神聖王權：尚戈的傳統》(J. Omosade Awolalu, 1979)
 - 《鐵之神：約魯巴奧貢與跨文化比較》(Sandra T. Barnes, 1997)

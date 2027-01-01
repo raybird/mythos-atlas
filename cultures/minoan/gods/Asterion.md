@@ -1,3 +1,9 @@
+---
+type: god
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # Asterion（阿斯特里翁）— 克里特的星之王
 
 - **文化：** 米諾斯神話 (Minoan Mythology)／希臘神話 (Greek Mythology)

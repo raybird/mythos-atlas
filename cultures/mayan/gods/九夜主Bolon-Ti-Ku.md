@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 九夜主 Bolon Ti Ku
 
 - **文化：** 馬雅神話 (Mayan Mythology)

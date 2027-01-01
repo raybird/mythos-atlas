@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sami
+layer: synthesis
+---
 # 跨文化比較：北極圈薩滿主義 — 薩米、西伯利亞、因紐特與愛努
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 薩米神話 (Sámi Mythology)
 - **跨文化比較：** 西伯利亞薩滿傳統、因紐特薩滿、愛努 Kamuy 信仰
@@ -42,7 +49,7 @@
 
 北極圈薩滿文化的共通性不能僅以「文化擴散」（從某個中心向外傳播）來解釋——更可能的解釋是「平行適應」：在相似的極地環境壓力下，不同文化的薩滿獨立發展出相似的宇宙觀與儀式結構。薩米 Noaidi 的特殊性在於：(1) 水界通道（而非飛升通道）；(2) 馴鹿作為核心動物守護靈（而非熊或鷹）；(3) 與芬-烏戈爾語系的深層語言聯繫。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Eliade, M. (1964). *Shamanism: Archaic Techniques of Ecstasy*. Princeton University Press.
 - Hultkrantz, Å. (1991). "The Religions of the Sami." in *Religions of the World*. Garland Publishing.

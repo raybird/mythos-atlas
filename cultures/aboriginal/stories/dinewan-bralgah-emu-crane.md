@@ -1,3 +1,9 @@
+---
+type: story
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # 鴯鶓與鶴的翅膀之爭 (The Emu and the Crane)
 
 - **文化：** 澳洲原住民神話 (Aboriginal Australian Mythology) — 維多利亞西部 Wotjobaluk 部落口傳

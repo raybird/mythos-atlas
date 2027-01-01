@@ -1,3 +1,10 @@
+---
+type: culture
+culture: korean
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 韓國神話 (Korean Mythology)
 
 - **區域：** 東亞—朝鮮半島

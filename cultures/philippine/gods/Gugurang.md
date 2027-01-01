@@ -1,3 +1,9 @@
+---
+type: god
+culture: philippine
+layer: sourced
+verification: unverified
+---
 # Gugurang（火山至高神）
 
 - **文化：** 菲律賓神話 (Philippine Mythology)

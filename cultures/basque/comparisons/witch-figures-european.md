@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: basque
+layer: synthesis
+---
 # 歐洲神話中的女巫形象比較——從巴斯克 Sorgin 出發
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -61,7 +68,7 @@ Zugarramurdi 的 Sorginak 審判是歐洲女巫恐慌中最具爭議的案件之
 
 歐洲女巫形象的比較研究揭示了一個雙層結構：底層是史前時期遍佈歐洲的薩滿式女性儀式專家——草藥治療、預言、與自然靈體的溝通——上層是基督教惡魔學對這些實踐的系統性重寫。巴斯克的 Sorgin 在這兩層之間保持了最完整的連續性，使她成為理解歐洲女巫信仰起源的關鍵節點。她不是魔鬼的僕人，而是 Mari 的助手、自然的守護者、社群的治療者——一個在歷史暴力中被扭曲卻未曾完全消失的古老形象。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Ginzburg, C. (1991). *Ecstasies: Deciphering the Witches' Sabbath*. Pantheon Books.
 2. Henningsen, G. (1980). *The Witches' Advocate: Basque Witchcraft and the Spanish Inquisition*. University of Nevada Press.

@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 奧朗米揚出走的傳說 (The Departure of Ọ̀rànmíyàn)
 
 - **文化：** 約魯巴神話

@@ -1,3 +1,9 @@
+---
+type: story
+culture: slavic
+layer: sourced
+verification: unverified
+---
 # 庫帕拉與科斯特羅馬：溺亡雙生的禁忌之愛
 
 - **文化：** 斯拉夫神話（東斯拉夫民間傳統）

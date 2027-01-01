@@ -1,3 +1,9 @@
+---
+type: god
+culture: baltic
+layer: sourced
+verification: unverified
+---
 # Puškaitis（普什卡伊提斯）
 
 - **文化：** 立陶宛／古普魯士神話（Lithuanian / Old Prussian Mythology）

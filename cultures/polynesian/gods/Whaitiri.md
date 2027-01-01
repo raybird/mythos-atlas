@@ -1,3 +1,9 @@
+---
+type: god
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # 懷提里 (Whaitiri) — 雷母與食人女神
 
 - **文化：** 波利尼西亞神話 (Polynesian / Māori Mythology)

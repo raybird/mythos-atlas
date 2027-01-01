@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 會聽、會來、會離開的冰：冰川敘事比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 命題
 
@@ -86,7 +92,7 @@
 
 冰川變小，使其中幾個故事也產生新的問題。原本用來避免冰靠近的祈禱，現在請它留下；搬冰的人改為看守冰；卡斯汀的後代繼續在冰前叫她的名字。敘事沒有阻止暖化，卻讓人看見，當一個曾經強大的鄰居開始離開，留下來的不只是空出的山谷，也有仍須重新安排的關係。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Cruikshank, Julie. *Do Glaciers Listen? Local Knowledge, Colonial Encounters, and Social Imagination*. UBC Press, 2005.
 - Cruikshank, Julie. "Glaciers and Climate Change: Perspectives from Oral Tradition." *Arctic* 54, no. 4 (2001): 377–393.

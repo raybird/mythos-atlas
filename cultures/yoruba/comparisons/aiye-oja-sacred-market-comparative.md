@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 世界即市集：約魯巴 Ọ̀jà 神聖市場與活人亡者交界跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -79,7 +86,7 @@
 - [路口聖地比較（分析）](../../../analyses/crossroads-sacred-space-comparative.md)
 - [門檻與十字路口之神（分析）](../../../analyses/crossroads-sacred-space-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Bolaji Idowu, *Olodumare: God in Yoruba Belief* (London: Longmans, 1962)——「世界是市集，天界是家」諺語的經典討論。
 2. J. Omosade Awolalu, *Yoruba Beliefs and Sacrificial Rites* (London: Longman, 1979)——Ọya、Ọ̀ṣun 與市集祭祀的民族誌紀錄。

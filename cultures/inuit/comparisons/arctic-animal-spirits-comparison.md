@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: inuit
+layer: synthesis
+---
 # 北極圈動物神靈跨文化比較 (Arctic Animal Spirits: A Cross-Cultural Comparison)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 因紐特神話 (Inuit Mythology) / 北極圈神話 (Circumpolar Mythologies)
 
@@ -39,7 +46,7 @@
 
 因紐特的動物神靈體系在整個北極文化圈中具有獨特的複雜性：它是唯一將所有海洋動物置於單一女神（Sedna）管轄之下，同時保留每種陸地動物獨立靈體地位的系統。這個「中央集權的海洋＋分散自治的陸地」的結構反映了因紐特人獨特的生存現實——海洋是主要食物來源且不可預測（需要單一分配者的邏輯），而陸地動物多樣且分散（對應獨立靈體的邏輯）。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Rasmussen, Knud. *The Intellectual Culture of the Iglulik Eskimos*, 1929
 - Boas, Franz. *The Central Eskimo*, 1888

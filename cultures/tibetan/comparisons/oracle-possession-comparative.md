@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: tibetan
+layer: synthesis
+---
 # 聖靈附體——西藏神諭、韓國巫俗與西伯利亞薩滿教的降神傳統比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、導論
 
@@ -67,7 +74,7 @@
 
 西藏乃瓊神諭、韓國巫堂與西伯利亞薩滿展示了「神靈附體」這一古老宗教技術的三種截然不同的命運：在西藏被建制為國家級神諭機構，在韓國被邊緣化為女性的民間療法，在西伯利亞被鎮壓後重新復興。然而三者在儀式結構與靈性世界觀上的深層相似性，強烈暗示了一個跨越高原與草原的共同文化遺產。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Nebesky-Wojkowitz, R. (1956). *Oracles and Demons of Tibet*. The Hague: Mouton.
 2. Samuel, G. (1993). *Civilized Shamans: Buddhism in Tibetan Societies*. Washington: Smithsonian.

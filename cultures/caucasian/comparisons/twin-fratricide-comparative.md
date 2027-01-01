@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: caucasian
+layer: synthesis
+---
 # 跨文化比較：雙子相殘——建國神話的原罪
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -46,7 +53,7 @@ Akhsar 與 Akhsartag 的故事中最獨特的是 **Afsati 的預言**。預言�
 
 從維吉爾的史詩到莎士比亞的《哈姆雷特》，從中國的曹丕與曹植（「本是同根生，相煎何太急」）到日本神話中的速須佐之男命與天照大神，「兄弟相殘」母題的持久影響力說明了一個痛苦的真理：文明的建立往往伴隨著親密的暴力。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Dumézil, Georges. *Mythes et dieux des Indo-Européens*. Flammarion, 1992.
 - Wiseman, T.P. *Remus: A Roman Myth*. Cambridge University Press, 1995.

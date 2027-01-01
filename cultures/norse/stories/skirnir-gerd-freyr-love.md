@@ -1,3 +1,9 @@
+---
+type: story
+culture: norse
+layer: sourced
+verification: unverified
+---
 # 斯基爾尼爾的使命——弗雷與蓋爾德的婚戀
 
 - **文化：** 北歐神話（Norse Mythology）

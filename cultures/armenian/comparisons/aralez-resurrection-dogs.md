@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: armenian
+layer: synthesis
+---
 # 舔傷復生的靈犬：Aralez
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 Aralez（亞美尼亞語 Արալեզ，古文獻又作 arlez）是亞美尼亞傳說中的超自然存在，形象近犬，會舔舐戰死者的傷口使人復活。它的證據主要來自基督教時代的作者，而且多半是為了否定它。
 
@@ -31,7 +38,7 @@ Aralez（亞美尼亞語 Արալեզ，古文獻又作 arlez）是亞美尼亞�
 - [Aralez 神祇頁](../gods/Aralez.md)
 - [阿拉與沙米拉姆](../stories/ara-semiramis.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Movses Khorenatsi. *History of the Armenians* I.15. https://12historians.armeniancathedral.org/book/t06Khor1_15.htm
 - *Buzandaran Patmut'iwnk'*（舊題 Faustus of Byzantium）V.36. https://12historians.armeniancathedral.org/book/t03Buz5_36.htm

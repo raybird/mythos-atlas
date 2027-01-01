@@ -1,3 +1,9 @@
+---
+type: god
+culture: sami
+layer: sourced
+verification: unverified
+---
 # Stállu — 薩米巨人與惡靈
 
 - **文化：** 薩米神話 (Sámi Mythology)

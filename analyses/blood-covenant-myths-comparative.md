@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 血盟神話：跨文化比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Blood Covenant Myths: A Cross-Cultural Comparative Analysis
 
@@ -138,7 +144,7 @@
 
 這些實踐的跨文化一致性並非傳播擴散的結果——它們在地理隔絕的環境中獨立出現，證明了血盟是人類面對「如何建立信任」這一根本問題時的普遍解答。隨著國家與法律的興起，血盟逐漸從公共政治領域退入秘密結社與宗教儀式——但其核心邏輯——**以生命交換生命，以血肉建立紐帶**——至今仍在人類社會的深層結構中運作。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Walton, J. H. *Ancient Near Eastern Thought and the Old Testament*. Grand Rapids: Baker Academic, 2006, 118-120.
 2. Coogan, M. D. "Treaty and Covenant." In *The Oxford Companion to the Bible*, ed. B. M. Metzger & M. D. Coogan. New York: Oxford University Press, 1993, 861-862.

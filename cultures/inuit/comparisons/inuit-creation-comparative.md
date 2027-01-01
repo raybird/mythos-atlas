@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: inuit
+layer: synthesis
+---
 # 因紐特創世神話與跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -41,7 +48,7 @@ Sedna 的故事是因紐特最著名的神話之一。一位少女 Sedna 被父�
 
 與大部分舊大陸父權創世神話形成對比，因紐特的創世神話多位女性主導——A'akuluujjusi 以衣物創世，Sedna 的犧牲創造海獸，Malina 帶來白晝（她是太陽女神）。這可能反映了因紐特社會中女性作為衣料加工者（獸皮處理、衣物縫製）與食物分配者的實際角色，投射到了創世敘事之中。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 - Rasmussen, K. *The Intellectual Culture of the Iglulik Eskimos* (Gyldendalske Boghandel, 1929)
 - Boas, F. *The Central Eskimo* (Bureau of American Ethnology, 1888)
 - Laugrand, F. & Oosten, J. *Inuit Shamanism and Christianity: Transitions and Transformations in the Twentieth Century* (McGill-Queen's, 2010)

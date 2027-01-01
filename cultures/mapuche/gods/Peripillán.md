@@ -1,3 +1,9 @@
+---
+type: god
+culture: mapuche
+layer: sourced
+verification: unverified
+---
 # 佩里皮揚 (Peripillán) — 馬普切火山與地下之火之神
 
 - **文化：** 馬普切神話 (Mapuche Mythology)

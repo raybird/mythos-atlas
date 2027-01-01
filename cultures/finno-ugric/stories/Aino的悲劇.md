@@ -1,3 +1,9 @@
+---
+type: story
+culture: finno-ugric
+layer: sourced
+verification: unverified
+---
 # Aino的悲劇 (Ainon tarina)
 
 - **文化：** 芬蘭-烏戈爾神話 (Finno-Ugric Mythology)

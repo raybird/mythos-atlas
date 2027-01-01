@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 葉瑪雅的海洋王國 (Yemaya's Ocean Kingdom)
 
 - **文化：** 約魯巴神話

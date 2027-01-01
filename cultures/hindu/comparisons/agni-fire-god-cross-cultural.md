@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: hindu
+layer: synthesis
+---
 # 阿耆尼與世界火神：跨文化比較（Agni）
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
 
 ## 主題說明
 

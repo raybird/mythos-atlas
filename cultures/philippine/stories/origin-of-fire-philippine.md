@@ -1,3 +1,9 @@
+---
+type: story
+culture: philippine
+layer: sourced
+verification: unverified
+---
 # 火的起源：菲律賓神話的火之謎
 
 ## 文化背景

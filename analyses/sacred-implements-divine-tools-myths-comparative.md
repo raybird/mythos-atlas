@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖之器：跨文化神話中的錘、杵與敲擊工具比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、導言：工具作為宇宙權力的物質載體
 
@@ -97,7 +103,7 @@
 
 這些神聖之器的共同特質在於：它們不僅是工具，更是**宇宙權力的物質化與可傳遞化**。索爾之錘可以被帶到婚禮上聖化新娘，金剛杵可以從戰鬥武器轉化為宗教法器，雷石可以被嵌入屋頂保護建築——工具的物理形態使其成為跨越神人界限的完美載體，既可觸摸又充滿超自然力量。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Blinkenberg, Christian. *The Thunderweapon in Religion and Folklore: A Study in Comparative Archaeology*. Cambridge University Press, 1911.
 - Davidson, Hilda Ellis. *Gods and Myths of Northern Europe*. Penguin, 1964.

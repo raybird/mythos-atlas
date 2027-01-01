@@ -1,3 +1,9 @@
+---
+type: god
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # 湯加洛阿（Tangaloa）
 
 - **文化：** 波利尼西亞神話 — 東加王國（Tonga）

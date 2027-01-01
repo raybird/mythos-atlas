@@ -1,3 +1,10 @@
+---
+type: story
+culture: nubian
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # 坎達瑟女王與亞歷山大大帝——《亞歷山大傳奇》中的麥羅埃女王
 
 - **文化：** 希臘語傳奇文學（以麥羅埃為舞台）

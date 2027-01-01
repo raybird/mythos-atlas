@@ -1,3 +1,10 @@
+---
+type: story
+culture: etruscan
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # 伊特魯里亞創世神話：宇宙的誕生 (The Etruscan Creation: Birth of the Cosmos)
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)

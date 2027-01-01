@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 石榴神話跨文化比較分析：生死中介的聖果
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 緒論
 
@@ -90,7 +96,7 @@
 
 石榴在全球神話版圖中佔有獨一無二的位置：它可能是唯一一個在橫跨六千年、三大洲的範圍內，圍繞著完全相同的象徵核心（生育、豐饒、死亡、重生、契約、統一）反覆出現的果實。無論在希臘冥界的契約、波斯英雄的血祭、以色列聖殿的祭司袍、基督教聖母手中的受難預示，還是華人婚禮上的多子祝福——石榴總是扮演同一個角色：它是人類最古老的神話需求——將對立雙方縫合為一——的終極果實。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Bezzant, M. (2019). "Pomegranate Imagery: A Symbol of Conquest and Victory." *Studia Antiqua*, 18(1).
 - Black, J. & Green, A. (1992). *Gods, Demons and Symbols of Ancient Mesopotamia*. British Museum Press.

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 土裡長出的祖先：塊根作物作為神聖主食與肉身轉化的跨文化神話比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -58,7 +64,7 @@
 
 **五、保存技術的神聖化。** 芋之 poi、甘藷之地窖、山藥之倉、馬鈴薯之 chuño——每一種塊根主食都伴隨一套高度儀式化的保存技術。食物不是即時性消費，而是經由「死亡（乾燥／發酵／冷藏）」轉化為長存的儲備，恰如神話中「犧牲→埋葬→再生」的循環：**塊根作物的保藏技術，是死亡與復活母題在廚房裡的重演。**
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Malo, David. *Hawaiian Antiquities (Moolelo Hawaii)*. Trans. N. B. Emerson. Honolulu: Bishop Museum Press, 1898（1951 再版）.（Hāloa 與芋之起源）
 - Handy, E. S. Craighill, and Mary Kawena Pukui. *The Polynesian Family System in Ka-ʻu, Hawaiʻi*. Wellington: Polynesian Society, 1958.

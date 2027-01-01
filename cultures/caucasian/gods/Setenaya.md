@@ -1,3 +1,9 @@
+---
+type: god
+culture: caucasian
+layer: sourced
+verification: suspect
+---
 # Setenaya（賽坦納亞）
 
 - **文化：** 高加索神話（Nart 史詩傳統，Ossetian／Circassian／Abkhaz）

@@ -1,3 +1,9 @@
+---
+type: story
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # 帕西法厄與公牛——米諾陶洛斯的起源
 
 ## 故事背景

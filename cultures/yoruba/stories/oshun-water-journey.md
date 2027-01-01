@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 奧順的水域之旅 (Oshun's Journey Through the Waters)
 
 - **文化：** 約魯巴神話

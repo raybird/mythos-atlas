@@ -1,3 +1,9 @@
+---
+type: story
+culture: tupi-guarani
+layer: sourced
+verification: unverified
+---
 # 金屬之主 Kandire 的誤會 (The Kandire Misunderstanding) — 「會煉鐵的祖先」如何變成一個神話
 
 - **文化：** 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology)／Chiriguano 相關材料

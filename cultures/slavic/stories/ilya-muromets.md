@@ -1,3 +1,9 @@
+---
+type: story
+culture: slavic
+layer: sourced
+verification: unverified
+---
 # 伊利亚·穆羅梅茨 (Ilya Muromets)：靜坐三十三年的勇士
 
 - **文化：** 斯拉夫神話 (Slavic Mythology)

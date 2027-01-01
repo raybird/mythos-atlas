@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 輪的神話學：車輪、轉輪與輪迴的跨文化象徵比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Wheel in World Mythology: Cosmic Wheels, Dharmacakra, Samsara, and the Rota Fortunae
 
@@ -105,7 +111,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. 《梨俱吠陀》I.155, V.86, VII.100（妙見神輪的早期文獻線索）
 2. 《阿希爾布德尼亞本集》（Ahirbudhnya Saṃhitā），約7世紀（妙見神輪的系統神學）

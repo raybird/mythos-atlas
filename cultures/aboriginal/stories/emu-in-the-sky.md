@@ -1,3 +1,9 @@
+---
+type: story
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # 天鴯鶓 — 澳洲星空的神秘鳥
 
 - **文化：** 澳洲原住民神話 (Aboriginal Australian Mythology)

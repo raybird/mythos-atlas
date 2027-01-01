@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: tupi-guarani
+layer: synthesis
+---
 # 水中掠食者與水域禁忌跨文化比較 (Aquatic Predators and Water Taboos)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology) × 多文化
 
@@ -41,7 +48,7 @@
 - [神聖之水 (sacred-waters)](../../../themes/sacred-waters.md) — 水的神聖性與危險性雙重面向
 - [混沌鬥爭 (chaoskampf)](../../../themes/chaoskampf.md) — 英雄對水域怪獸的制服母題
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Gândavo, Pero de Magalhães. *História da Província de Santa Cruz*. Lisboa, 1576.
 - Anchieta, José de. *Carta de São Vicente* (1560). 收於 *Cartas, Informações, Fragmentos Históricos*.

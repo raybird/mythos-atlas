@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 赫瓦雷·赫沙埃塔 (Hvare-khshaeta)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

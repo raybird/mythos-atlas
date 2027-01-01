@@ -1,3 +1,9 @@
+---
+type: god
+culture: indigenous-americas
+layer: sourced
+verification: unverified
+---
 # Sedna（塞德娜）— 海洋女神與動物之母
 
 - **文化：** 美洲原住民神話 (Indigenous American Mythologies)，核心為因紐特（Inuit）與愛斯基摩（Yupik）傳統

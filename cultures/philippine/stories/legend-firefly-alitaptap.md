@@ -1,3 +1,9 @@
+---
+type: story
+culture: philippine
+layer: sourced
+verification: unverified
+---
 # 螢火蟲的傳說——星辰碎片的悲歌
 
 ## 故事背景

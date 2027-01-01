@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 像之禁：破像、無像與被重劃的可見神聖——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、論題與三條否定性起點
 
@@ -89,7 +95,7 @@
 
 第一，**破像神話是授權史，不是美學史**。把拜占庭、伊斯蘭、唐朝與宗教改革並列，不會得到一條「越進步越反偶像」的單線；只會得到不同機構在不同危機中重新分配可見性的紀錄。第二，**沒有統一的「形象—偶像」翻譯語法**：拜占庭爭的是基督論與敬禮層級，葉齊德爭的是教堂空間，武宗爭的是稅役與銅，加爾文爭的是崇拜的感官秩序；把它們都譯成「反偶像崇拜」，等於抹去最具解釋力的差異。第三，**現代沒有去神話化，只是更換了神職人員**：當碎片走進博物館、統計走進論文、修復走進文化政策，神聖的認證者從祭司與皇帝變成考古學家、策展人與國家，而「什麼值得被看見」仍然是被良好管理的權力。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Christian C. Sahner, “The First Iconoclasm in Islam: A New History of the Edict of Yazīd II (AH 104/AD 723),” *Al-Masāq* 29(1), 2017. https://eurasia.org.uk/wp-content/uploads/2025/05/2017_The_First_Iconoclasm_in_Islam_A_Ne.pdf
 2. Leslie Brubaker, “Representation c. 800: Arab, Byzantine, Carolingian,” *Transactions of the Royal Historical Society* 19 (2009): 37–55. https://www.cambridge.org/core/journals/transactions-of-the-royal-historical-society/article/abs/representation-c-800-arab-byzantine-carolingian/325C075E5431F7E0815682A143E970B8

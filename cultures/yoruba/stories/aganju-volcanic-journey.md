@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 阿甘朱的火山之旅 (Aganju's Volcanic Journey)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

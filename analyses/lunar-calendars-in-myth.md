@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 月亮與曆法：神話如何安放時間
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 導言
 
@@ -71,7 +77,7 @@
 
 敘事大致有三類：神設定月序（巴比倫）、聖王授時（中國）、故事解釋多出的日子（埃及）。另一方面，置閏權掌握在誰手上是政治問題，王令、官員或固定算法各有利弊。流行說法常把閏月一律說成「危險的時間」，各地情況並不相同，需要有具體禮俗依據才能如此判斷。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Stern, Sacha. *Calendars in Antiquity: Empires, States, and Societies*. Oxford University Press, 2012.
 - *Enūma Eliš* 第五板。

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: nubian
+layer: synthesis
+---
 # 跨文化比較：努比亞與埃及宗教的融合與獨立
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -40,7 +47,7 @@ Apedemak是努比亞宗教獨立性的最強證據——在埃及萬神殿中沒
 
 努比亞宗教與埃及的關係並非簡單的「邊陲模仿中心」，而是一個持續千年的雙向文化協商過程。努比亞吸收了埃及的神學框架與神靈系統，但將其重新詮釋以適應本地的政治需求與文化身份。正如學者T. Kendall所言：「努比亞選擇性地埃及化——吸收了他們需要的，保留了屬於自己的。」這種「既吸收又抵抗」的動力，使庫什宗教成為非洲宗教史上極具啟發性的比較研究對象。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - S. Wenig, *Africa in Antiquity: The Arts of Ancient Nubia and the Sudan*
 - D. Welsby, *The Kingdom of Kush*

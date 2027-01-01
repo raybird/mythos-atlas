@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: baltic
+layer: synthesis
+---
 # 加比亞火神與跨文化火神比較 (Gabija and Cross-Cultural Fire Deities Comparison)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 波羅的神話 (Baltic Mythology)
 
@@ -56,7 +63,7 @@
 
 3. **傳遞之火的共同結構**：儘管文化不同，羅馬維斯塔貞女維護聖火、波羅的海家庭搬家攜帶火種、阿茲特克新火儀式——三者共享一個深層信念：火的神聖性必須透過人為的連續傳遞來維持，熄滅代表文明中斷。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Dundulienė, Pranė. *Lietuvių mitologija*（立陶宛神話）.
 - Eliade, Mircea. *The Sacred and the Profane*（論聖火之連續性）.

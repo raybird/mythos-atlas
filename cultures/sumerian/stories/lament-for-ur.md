@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 烏爾哀歌 (Lamentation over the Destruction of Ur)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

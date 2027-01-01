@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 降入冥界：跨文化神話中的死亡之旅與重生原型
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Descent to the Underworld: Katabasis as a Cross-Cultural Mythological Motif
 
@@ -97,7 +103,7 @@ MacCulloch 在其經典研究中指出，赫爾（Hel）作為一個「地方」
 
 4. 「不可能從冥界無代價地取回任何事物」的法則在多個文化中獨立出現，暗示了一種跨文化的宇宙正義觀：死亡的秩序不可輕易動搖。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Kozhevnikov, M. "The Descent of Inana and the Rape of Persephone: a Study of Two Literary Sources on the Myths of Death and Resurrection." *Вестник древней истории* 17, no. 1 (2023): 138-151.
 2. Buccellati, G. & Heimpel, W. "The Descent of Inanna and Venus Deities." *State Archives of Assyria Bulletin* 4, no. 3 (1982).

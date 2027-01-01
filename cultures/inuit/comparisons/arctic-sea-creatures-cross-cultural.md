@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: inuit
+layer: synthesis
+---
 # 極地海洋怪物跨文化比較：Qallupilluit、海蛇與冰下威脅
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 導論
 
@@ -76,7 +83,7 @@ Qallupilluit 以兒童為首要目標——這是因紐特教化傳統中最直�
 
 因紐特的 Qallupilluit 保留了最古老的層次——它們不是「邪惡」的存在，而是宇宙秩序的必要組成部分。這種觀念與因紐特整體的萬物有靈世界觀一致：力量本身無善惡之分，只有遵守或違背自然法則之別。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Macdonald, John. *The Arctic Sky: Inuit Astronomy, Star Lore, and Legend*. Toronto: Royal Ontario Museum, 1998.
 2. Munsch, Robert, and Michael Kusugak. *A Promise Is a Promise*. Toronto: Annick Press, 1988.

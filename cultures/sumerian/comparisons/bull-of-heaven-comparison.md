@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 跨文化比較：天之公牛與神聖公牛 (The Bull of Heaven and Sacred Bulls Across Cultures)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 核心文本對照
 
@@ -34,7 +41,7 @@ Gugalanna 的名字「天之公牛」直接對應金牛座。在公元前4000年
 
 在所有神話中，神聖公牛與女性神祇的關係極為密切：伊南娜/伊什塔爾要求釋放天之公牛、波賽頓（雖然為男性）將公牛送給米諾斯王時其實是為了幫助其妻子帕西淮的欲望、埃及的 Hasor（哈托爾）是牛首女神、印度的母牛崇拜連接到地母傳統。公牛作為男性力量象徵卻經常用於服務女神的情節，暗示了神話中陰陽力量的互補——看似暴烈的男性力量最終服務於女性所代表的文明與生命延續。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Andrew George, *The Epic of Gilgamesh* (1999)
 - Jeremy Black & Anthony Green, *Gods, Demons and Symbols of Ancient Mesopotamia* (1992) — 「Bull」條目

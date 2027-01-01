@@ -1,3 +1,9 @@
+---
+type: god
+culture: maori
+layer: sourced
+verification: unverified
+---
 # Tanioro — 毛利海洋守護神
 
 - **文化：** 毛利神話 (Māori Mythology)

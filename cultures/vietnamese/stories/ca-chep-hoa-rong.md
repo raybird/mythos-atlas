@@ -1,3 +1,9 @@
+---
+type: story
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # 鯉魚躍龍門：刻苦者的變形
 
 - **文化：** 越南神話（Vietnamese Mythology）

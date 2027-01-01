@@ -1,3 +1,10 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 羅斯坦七道關 (Haft Khān-e Rostam)
 
 - **文化：** 波斯神話／《王書》(Shahnameh)

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 瑪雅四位先祖與跨文化第一人類比較 (The Maya Four First Fathers in Cross-Cultural Perspective)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -46,7 +53,7 @@
 
 瑪雅的四先祖神話在全球第一人類敘事中佔有獨特的位置：它不是單人起源（亞當）、也不是雙人起源（Ask與Embla），而是方陣式四人群體的同時創生。此結構不僅反映了瑪雅宇宙觀的核心數字原則（四向、四色、四巴卡布、四年份承載者），也深刻地影響了瑪雅社會的組織方式——王權、城邦聯盟與曆法制度都以四為基礎單位。四先祖的知識完整而後被遮蔽的神話母題，則為跨文化神學中「人類智識限制」的永恆命題提供了獨特的瑪雅解答。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - *Popol Vuh*, translated by D. Tedlock, 1996
 - Christenson, A.J. *Popol Vuh: The Sacred Book of the Maya*, 2007

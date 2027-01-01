@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: norse
+layer: synthesis
+---
 # 神車巡行與地母崇拜的跨文化比較 (Sacred Cart Processions of Earth Goddesses: A Cross-Cultural Comparison)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較概觀
 
@@ -43,7 +50,7 @@
 
 涅爾圖絲的聖車巡行並非孤立的日耳曼奇俗，而是印歐—東亞地母崇拜網絡中保存最完整、文獻最古老的樣本之一。透過與庫柏勒、得墨忒耳、哈索爾、杜爾迦與日本神轎的比較，可以歸納出地母巡行儀式的三個普世結構：(1) 神以走動賦予土地生命力；(2) 巡行必挾帶神聖休戰或禁忌期；(3) 以犧牲或隔離封存神聖接觸的代價。北歐以「湖中清洗、奴僕溺斃」的冷峻影像，為這套結構保留了最戲劇化的文獻見證。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Tacitus. *Germania*. (98 CE), ch. 40.
 - Glob, P.V. *The Bog People: Iron-Age Man Preserved*. Faber & Faber, 1969.

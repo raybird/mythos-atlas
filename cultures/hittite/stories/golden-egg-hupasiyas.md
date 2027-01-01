@@ -1,3 +1,9 @@
+---
+type: story
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # 太陽女神的金牛之夢（CTH 264）— 西臺農業占卜神話
 
 - **文化：** 赫梯／西臺神話（Hittite Mythology）

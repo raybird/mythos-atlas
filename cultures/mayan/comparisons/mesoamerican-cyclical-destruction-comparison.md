@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 中美洲與全球文明的宇宙毀滅循環比較 (Mesoamerican Cyclical World Destruction: Global Comparison)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 馬雅神話 (Mayan Mythology) 與跨文化比較
 
@@ -59,7 +66,7 @@
 - 死而復生神（Dying and Rising Deity）
 - 自我獻祭與宇宙維繫（Auto-S sacrifice and Cosmic Maintenance）
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Karl Taube. *Aztec and Maya Myths*. University of Texas Press, 1993.
 - Miguel León-Portilla. *The Broken Spears: The Aztec Account of the Conquest of Mexico*. Beacon Press, 1962.

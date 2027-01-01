@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: african
+layer: synthesis
+---
 # 西非創世神話四大傳統比較——豐族、約魯巴、阿坎與多貢
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 | 面向 | 豐族（Fon） | 約魯巴（Yoruba） | 阿坎（Akan） | 多貢（Dogon） |
 |------|-----------|-----------------|-------------|-------------|
@@ -39,7 +46,7 @@
 
 值得注意的是，豐族、約魯巴與多貢都發展出精密的雙子／雙性創世體系，這可能在跨撒哈拉貿易路線上有古老的擴散關係。而阿坎的「地底胚胎」說在西非之外幾乎沒有平行案例，是極其獨特的創世想像。
 
-## 參考資料
+## 延伸閱讀（AI 列出，未查證）
 
 - Herskovits, M. J. (1938). *Dahomey: An Ancient West African Kingdom*. J. J. Augustin.（豐族神話田野調查）
 - Herskovits, F. S., & Herskovits, M. J. (1958). *Dahomean Narrative*. Northwestern University Press.

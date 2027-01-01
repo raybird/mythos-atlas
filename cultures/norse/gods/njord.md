@@ -1,3 +1,9 @@
+---
+type: god
+culture: norse
+layer: sourced
+verification: unverified
+---
 # 尼奧爾德 (Njörðr / Njord)
 
 - **文化：** 北歐神話 (Norse Mythology)

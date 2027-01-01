@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 瑪努切赫爾的復仇 (Manuchehr's Revenge)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

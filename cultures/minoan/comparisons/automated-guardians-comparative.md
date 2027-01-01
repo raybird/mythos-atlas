@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: minoan
+layer: synthesis
+---
 # 自動化守護者神話比較——從塔洛斯到金剛力士
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -68,7 +75,7 @@
 
 從比較的視角來看，建造守護者的文明往往面臨一個共同的技術倫理困境：完美的守護者一旦存在，如何被關閉或管理？塔洛斯的腳踝之釘、芬里爾的魔法鎖鏈、墓穴守護的咒語——都是神話為這個困境提供的想像性解決方案。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Mayor, Adrienne. *Gods and Robots: Myths, Machines, and Ancient Dreams of Technology*. Princeton University Press, 2018.
 - Dick, B. F. "Ancient Greek Automata and the Concept of Technology." *Arethusa* 23 (1990): 87–108.

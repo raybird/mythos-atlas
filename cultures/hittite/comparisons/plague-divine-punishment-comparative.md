@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: hittite
+layer: synthesis
+---
 # 跨文化比較：瘟疫作為神罰——降疫、診因與修復
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -40,7 +47,7 @@
 
 赫梯瘟疫神罰論的執行者是誓言之后伊什哈拉（Išḫara）與瘟疫之神伊亞里（Iyarri）——前者以「伊什哈拉之病」懲罰背誓者（見[伊什哈拉](../gods/Ishara.md)），後者正是哈提瘟疫祈禱文中被求助的對象。穆爾西里的禱詞因此不只是文學，更是赫梯「誓約宇宙觀」在瘟疫時刻的總體實踐。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Cohn, Samuel K. Jr. (2018). *Epidemics: Hate and Compassion from the Plague of Athens to AIDS*. Oxford: Oxford University Press.
 - Faraone, Christopher A. (1992). *Talismans and Trojan Horses: Guardian Statues in Ancient Greek Myth and Ritual*. New York: Oxford University Press.（希臘驅疫儀式）

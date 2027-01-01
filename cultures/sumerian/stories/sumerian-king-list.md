@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 蘇美王表 (Sumerian King List)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

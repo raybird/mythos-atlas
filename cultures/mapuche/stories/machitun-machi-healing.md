@@ -1,3 +1,9 @@
+---
+type: story
+culture: mapuche
+layer: sourced
+verification: unverified
+---
 # 馬奇特恩（Machitún）：馬普切薩滿除病儀式的起源
 
 - **文化：** 馬普切神話（Mapuche Mythology）

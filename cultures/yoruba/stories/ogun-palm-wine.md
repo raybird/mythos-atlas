@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # Ogun 與棕櫚酒 (Ogun and the Palm Wine)
 
 - **文化：** 約魯巴神話

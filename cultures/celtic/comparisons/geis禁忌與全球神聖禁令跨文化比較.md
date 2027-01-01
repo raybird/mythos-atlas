@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: celtic
+layer: synthesis
+---
 # geis 禁忌與全球神聖禁令跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 凱爾特神話 (Celtic Mythology)
 
@@ -74,7 +81,7 @@ geis 的幾個結構特徵，使它有別於一般禁忌：
 
 geis 不是凱爾特神話的裝飾性怪癖，而是一套把語言、身分與命運縫在一起的技術。它讓英雄的榮耀始終帶著倒數的聲音：每一條禁令都是一個未來的死因。當我們把 geis 與 tapu、bwt、miasma、拿細耳願、vrata、kegare、eiðr 與 eewo 並置，看到的不只是「禁忌」的多樣形式，更是各文明對「不可協商之物」的不同安排：有些用儀式軟化它，有些用契約平分它，有些則讓英雄獨自撞上它。凱爾特的選擇，是把界線寫進名字裡，然後讓故事證明：名字比人長壽。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Rees, Alwyn & Brinley Rees. *Celtic Heritage: Ancient Tradition in Ireland and Wales*. Thames & Hudson, 1961.（geis 與凱爾特宇宙觀）
 - Ó hÓgáin, Dáithí. *Myth, Legend and Romance: An Encyclopaedia of the Irish Folk Tradition*. Prentice Hall, 1991.（geis 詞條與敘事傳統）

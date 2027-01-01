@@ -1,3 +1,10 @@
+---
+type: culture
+culture: roman
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 羅馬神話 (Roman Mythology)
 
 - **區域：** 地中海—義大利半島

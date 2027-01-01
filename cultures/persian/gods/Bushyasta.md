@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 布沙斯帕 (Bushyasta / Būšāsp) — 怠惰之魔
 
 - **文化：** 波斯神話 (Persian Mythology)，瑣羅亞斯德教（Zoroastrian）傳統

@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 沃胡・瑪納 (Vohu Manah／Bahman)
 
 - **文化：** 波斯神話（Zoroastrian）

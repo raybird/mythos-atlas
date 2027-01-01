@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 禁忌知識：跨文化神話中的「智慧代價」母題
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 導論
 
@@ -97,7 +103,7 @@
 
 這些問題在現代科技倫理中依然迴響：基因編輯、人工智慧、核能技術——人類是否正在重複普羅米修斯的僭越？禁忌知識的神話不僅是古代敘事的遺產，更是對當下文明危機的永恆隱喻。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Detienne, M. & Vernant, J.-P. (1989). *The Cuisine of Sacrifice Among the Greeks*. University of Chicago Press.
 2. Larrington, C. (trans.) (2014). *The Poetic Edda*. Oxford University Press.

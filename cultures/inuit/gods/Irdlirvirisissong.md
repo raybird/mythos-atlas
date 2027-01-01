@@ -1,3 +1,9 @@
+---
+type: god
+culture: inuit
+layer: sourced
+verification: unverified
+---
 # Irdlirvirisissong — 月神之女與吞噬罪人的冥界存在
 
 Irdlirvirisissong（伊爾德利爾維里西松）是格陵蘭因紐特神話中令人敬畏的冥界存在，被記載為月神 Aningan 的姊妹或女兒。她的名字本身就暗示著「吞食」的力量——傳說中，違反禁忌者在死後會被送入她的領域，接受內臟被吞噬的處罰。她是因紐特禁忌體系的「懲罰性」神格代表，與守護禁忌的 Issitoq 形成「執法—監督」的雙重結構。

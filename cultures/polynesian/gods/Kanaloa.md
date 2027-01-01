@@ -1,3 +1,9 @@
+---
+type: god
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # Kanaloa — 海洋、冥界與魔法之神
 
 - **文化：** 波利尼西亞神話——夏威夷傳統（Hawaiian Tradition）

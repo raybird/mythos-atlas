@@ -1,3 +1,9 @@
+---
+type: god
+culture: tibetan
+layer: sourced
+verification: unverified
+---
 # 度母 — 西藏佛教的救度女神
 
 - **文化：** 西藏神話 (Tibetan Mythology)

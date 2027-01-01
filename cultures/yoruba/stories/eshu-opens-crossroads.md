@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 埃舒打開世界之間的道路——埃舒的惡作劇與人類的誕生
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)，埃舒（Eshu）的惡作劇傳統

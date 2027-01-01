@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖湖泊：跨文化比較神話學分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -66,7 +72,7 @@
 
 世界神話中的湖泊具有三個層次的象徵功能：在最基本的層次上，湖泊是宇宙起源的地點——創世從水中浮現；在中間層次上，湖泊是日常世界與超自然世界之間的門檻——薩滿穿越湖面、朝聖者浸入湖水、死者透過湖迸湧現；在最抽象的層次上，湖泊是心靈自身的隱喻——意識如湖水般靜止而深不可測，映照萬物卻不執著於萬物。這三重結構——創世、門檻、心靈——反覆出現在所有擁有聖湖傳統的文化中，暗示了人類對靜止水域的集體深層反應。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Betanzos, J. D. (1551). *Narrative of the Incas*. Translated by R. Hamilton & D. Buchanan (1996). University of Texas Press.
 2. Kenny, M. G. (1982). "The Stranger from the Lake: A Theme in the History of the Lake Victoria Shorelands." *Azania*, 17(1), 1-26.

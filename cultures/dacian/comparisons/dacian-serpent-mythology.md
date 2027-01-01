@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: dacian
+layer: synthesis
+---
 # 達基亞蛇龍神話與跨文化比較 (Dacian Serpent Mythology in Cross-Cultural Perspective)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 達基亞/羅馬尼亞神話 (Dacian/Romanian Mythology)
 
@@ -91,7 +98,7 @@ Balaur 是羅馬尼亞語中對多頭龍的稱呼，其詞源可能源自拉丁�
 
 達基亞蛇龍神話是印歐 Chaoskampf 傳統的重要分支，同時保留了歐洲較為罕見的蛇神雙重性觀念。Balaur 作為多頭混沌巨龍的功能對應於全球範圍內的蛇龍神話，但其白樺木武器、九頭數字象徵與道德模糊性使它在跨文化比較中具有獨特價值。透過達基亞蛇龍神話的比較分析，我們可以更清楚地看到印歐語系民族共享的「雷神戰蛇/英雄屠龍」原型如何在不同的地理與文化環境中產生變體，同時保持核心結構的穩定性。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Romulus Vulcănescu《Mitologia Română》（羅馬尼亞神話學）
 - Mircea Eliade《Patterns in Comparative Religion》（蛇崇拜跨文化分析）

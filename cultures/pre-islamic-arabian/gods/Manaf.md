@@ -1,3 +1,9 @@
+---
+type: god
+culture: pre-islamic-arabian
+layer: sourced
+verification: unverified
+---
 # 馬納夫 (Manaf / مناف)
 
 - **文化：** 前伊斯蘭阿拉伯神話 (Pre-Islamic Arabian Mythology)

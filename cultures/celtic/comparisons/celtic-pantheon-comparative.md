@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: celtic
+layer: synthesis
+---
 # 跨文化比較：凱爾特萬神殿的功能對應——戈伊德爾與高盧神祇在印歐視野中
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -52,7 +59,7 @@
 
 凱爾特萬神殿在印歐神話比較中佔有獨特地位。一方面，它清楚展示了杜梅吉爾三功能結構的完整性——達格達（第一功能）、盧格／努阿達（第二功能）、布里吉德（第三功能）構成了完整的印歐神系骨架。另一方面，凱爾特神話女神的三重化傾向遠遠超出了其他印歐傳統，形成了一個極度強調三相（triplism）的神話體系——三尊雕像、三面對稱、三種功能集於一身。這種「三重思維」（triadic thought）可能是凱爾特文化對印歐遺產最獨特的貢獻。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Dumézil, Georges. *Mythe et épopée I: L'idéologie des trois fonctions dans les épopées des peuples indo-européens*. Gallimard, 1968.
 - Rees, Alwyn & Rees, Brinley. *Celtic Heritage: Ancient Tradition in Ireland and Wales*. Thames & Hudson, 1961.

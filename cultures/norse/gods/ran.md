@@ -1,3 +1,9 @@
+---
+type: god
+culture: norse
+layer: sourced
+verification: unverified
+---
 # 蘭 (Rán)
 
 - **文化：** 北歐神話 (Norse Mythology)

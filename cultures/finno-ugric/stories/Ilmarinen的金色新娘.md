@@ -1,3 +1,9 @@
+---
+type: story
+culture: finno-ugric
+layer: sourced
+verification: unverified
+---
 # Ilmarinen 的金色新娘 (Ilmarisen kultamorsian)
 
 - **文化：** 芬蘭-烏戈爾神話 (Finno-Ugric Mythology)

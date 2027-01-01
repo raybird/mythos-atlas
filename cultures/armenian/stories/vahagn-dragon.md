@@ -1,3 +1,10 @@
+---
+type: story
+culture: armenian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 瓦哈格恩誕生歌與屠龍（Վահագն Վիշապաքաղ）
 
 - **文化：** 亞美尼亞神話（Armenian Mythology）

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: aboriginal
+layer: synthesis
+---
 # 跨文化比較：非凡誕生——腋下、頭頂與大腿的神性出生
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -43,7 +50,7 @@
 
 「非凡誕生」不是神話的怪癖，而是神話以身體為論證工具的核心策略：讓神性跳過凡人必經的生育過程，藉以宣告其權威自始即超越塵世。從卡洛拉的腋下到雅典娜的頭頂，從密特拉斯的岩石到佛陀的右脅，各文明以各自的象徵語言回答了同一個問題——神何以是神？
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Spencer, Baldwin & Gillen, F. J. *The Native Tribes of Central Australia*. London: Macmillan, 1899.
 - Mudrooroo (Colin Johnson). *Aboriginal Mythology: An A–Z*. London: Thorsons, 1994.

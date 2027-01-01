@@ -1,3 +1,10 @@
+---
+type: culture
+culture: tupi-guarani
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology)
 
 - **區域：** 南美洲—巴西/巴拉圭/玻利維亞

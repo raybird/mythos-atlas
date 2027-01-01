@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: polynesian
+layer: synthesis
+---
 # 跨文化比較：海神與海洋王國——從 Tangaroa 到波賽頓
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -35,7 +42,7 @@ Tangaroa 最特別之處，在於他與森林之神 Tāne 的宿怨——這是�
 
 海神的跨文化比較顯示：海洋神格是每個文明「自我定位」的鏡子。大陸文明（埃及、美索不達米亞）視原水為創世的背景；農耕文明（迦南、希臘）將海塑造為必須征服的混沌；而海洋文明（波利尼西亞）則將海視為養育與掠奪並存的伙伴與敵手。Tangaroa／Kanaloa 在世界海神譜系中的獨特地位，正在於他以「與森林結仇的兄弟」之姿，精準捕捉了海洋民族日常生活中最深刻的人地關係。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Grey, G. (1855). *Polynesian Mythology*. London: John Murray.
 - Best, E. (1924). *Maori Religion and Mythology*, Part 1. Dominion Museum Bulletin.

@@ -1,3 +1,9 @@
+---
+type: god
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # 母上巒（Mẫu Thượng Ngàn）
 
 - **文化：** 越南神話（Đạo Mẫu／越南母道教）

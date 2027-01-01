@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: inuit
+layer: synthesis
+---
 # 因紐特海豹獵祭與獵物靈魂歸還跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 因紐特（Inuit，格陵蘭／加拿大北極／阿拉斯加）
 - **核心概念：** Sedna 禁忌治理、獵物靈魂（inua）歸還、淡水祭、薩滿釋放海獸
@@ -55,7 +62,7 @@ Sedna 神話把這個倫理具體化為一位受傷的海洋母神。她的手�
 - [Anguta](../gods/Anguta.md)
 - [因紐特神話](../index.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Boas, Franz. *The Central Eskimo*. Bureau of American Ethnology, 1888.
 2. Rasmussen, Knud. *Intellectual Culture of the Iglulik Eskimos*. Report of the Fifth Thule Expedition, 1929.

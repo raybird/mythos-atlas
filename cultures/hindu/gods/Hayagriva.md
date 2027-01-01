@@ -1,3 +1,9 @@
+---
+type: god
+culture: hindu
+layer: sourced
+verification: unverified
+---
 # 迦嚆尸羅（Hayagriva）— 馬頭明王
 
 - **文化：** 印度神話 (Hindu Mythology)

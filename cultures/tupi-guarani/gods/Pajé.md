@@ -1,3 +1,10 @@
+---
+type: god
+culture: tupi-guarani
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # Pajé — 薩滿：人間與神靈之間的中介
 
 - **文化：** 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology)

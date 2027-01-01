@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 西巴爾巴領主 (Xibalba Lords) — 冥界十二審判者
 
 西巴爾巴領主（Ajaw Xibalba，冥界之主）是馬雅神話冥界西巴爾巴（Xibalba，基切語「恐懼之地」）的統治階層。根據《波波爾·武》（Popol Vuh）的記載，冥界由十二位領主共同統治，以雙人成對的結構組成審判團——每位領主掌管一種疾病、痛苦或恐懼。他們是宇宙平衡中的黑暗極端，既是死亡的執行者，也是人類靈魂必經的考驗。

@@ -1,3 +1,9 @@
+---
+type: story
+culture: mapuche
+layer: sourced
+verification: unverified
+---
 # 佩維恩的奇蹟：至高神的禮物
 
 - **文化：** 馬普切神話（Mapuche Mythology）

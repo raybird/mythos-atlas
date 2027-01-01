@@ -1,3 +1,9 @@
+---
+type: theme
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 雷神跨文化比較
 ## Thunder Gods Across Cultures
 

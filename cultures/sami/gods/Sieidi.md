@@ -1,3 +1,10 @@
+---
+type: god
+culture: sami
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 西埃迪 (Sieidi)
 
 - **文化：** 薩米神話 (Sámi Mythology)

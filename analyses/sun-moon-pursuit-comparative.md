@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 臉上的煤灰：太陽與月亮兄妹的追逐
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、一個用手印破案的故事
 
@@ -98,7 +104,7 @@
 
 不同的說書人給了她不同的反應：割下乳房、溫柔試探、當面斥責，或者帶著燒傷逃走。月亮的反應也不一樣，有人繼續追趕，有人慚愧得縮成一條線。每逢月圓，那片洗不掉的陰影又升上天空。故事並沒有說事情已經得到補償，只說**它再也無法被隱藏**。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Boas, Franz. *The Central Eskimo*. Sixth Annual Report of the Bureau of Ethnology, 1888. https://www.gutenberg.org/ebooks/42084
 - Saladin d'Anglure, Bernard. "Incestuous Moon Brother Chases Sun Sister." In *Inuit Stories of Being and Rebirth*, 74–100. University of Manitoba Press, 2018. https://doi.org/10.1515/9780887555596-010

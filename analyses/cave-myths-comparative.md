@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 洞穴與地窟神話：跨文化比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 > 洞穴是人類神話意識中最古老的原型空間之一——它是大地的子宮、冥界的大門、啟示的聖所，也是靈魂轉化的渡口。
 
@@ -61,7 +67,7 @@
 
 洞穴作為神話母題，橫跨舊石器時代的壁畫聖地到中世紀的煉獄洞穴傳說，展現了人類心靈中一組深層的結構性隱喻。它既是起源之地，也是歸宿之所；既是孕育生命的大地子宮，也是靈魂穿越死亡的中陰空間。這些跨文化的共鳴，指向人類深層心靈中一個普遍的象徵語言——在最黑暗的深處，存在著通往光明與再生的祕道。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Eliade, Mircea. *The Sacred and the Profane: The Nature of Religion*. Harcourt Brace, 1959.
 2. Eliade, Mircea. *Patterns in Comparative Religion*. Sheed & Ward, 1958.

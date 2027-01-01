@@ -1,3 +1,9 @@
+---
+type: story
+culture: inuit
+layer: sourced
+verification: unverified
+---
 # 卡格薩蘇克與阿馬洛克 — 巨狼的摔跤試煉
 
 - **文化：** 因紐特神話 (Inuit Mythology) — 格陵蘭

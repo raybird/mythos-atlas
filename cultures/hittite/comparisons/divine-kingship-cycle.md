@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: hittite
+layer: synthesis
+---
 # 跨文化比較：神王更替循環——Kumarbi 與 Hesiod《神譜》
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -40,7 +47,7 @@ Ullikummi 是 Kumarbi 以石頭創造的巨怪，出生後從海中生長直迫�
 
 Kumarbi 循環是現存最詳盡的「神系交替」神話文本之一，其結構精確地在數個世紀後重現於赫西俄德的《神譜》。這不僅證明古代近東與希臘之間的神話流播，也說明了人類對於神界權力正當性的普遍焦慮：每一代暴力奪權者在建立新秩序時，必須面對來自過去的幽靈——被推翻的前代神永遠不會真正消失，總有一天會以各種形式回歸。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Gary Beckman, *Hittite Myths*, 1991.
 - M. L. West, *The East Face of Helicon*, Oxford, 1997.

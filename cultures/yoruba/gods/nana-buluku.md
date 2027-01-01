@@ -1,3 +1,9 @@
+---
+type: god
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 娜娜・布盧庫 (Nana Buluku / Nàná Bùlúkù)
 
 - **文化：** 約魯巴神話 — 芳族 (Fon)／達荷美 (Dahomey) 體系（約魯巴鄰近文化）

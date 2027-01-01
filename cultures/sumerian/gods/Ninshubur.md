@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # Ninshubur — 伊南娜的忠誠宰相
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

@@ -1,3 +1,9 @@
+---
+type: god
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # 雄王 (Hùng Vương)：越南建國的始祖君王
 
 - **文化：** 越南神話 (Vietnamese Mythology)

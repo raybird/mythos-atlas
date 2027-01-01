@@ -1,3 +1,9 @@
+---
+type: god
+culture: phoenician
+layer: sourced
+verification: unverified
+---
 # 普瑪伊 (Pumay)
 
 - **文化：** 腓尼基/迦南神話 (Phoenician/Canaanite Mythology)

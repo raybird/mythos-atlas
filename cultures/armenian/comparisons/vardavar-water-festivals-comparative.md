@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: armenian
+layer: synthesis
+---
 # 瓦爾達瓦與全球潑水節：水的淨化、祈福與狂歡跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -44,7 +51,7 @@
 
 全球潑水節共享三層結構：**以水淨化舊歲、以水祈求降雨豐產、以水重構社會關係**。亞美尼亞瓦爾達瓦的特殊性在於，它同時包含洪水記憶（挪亞囑咐）、愛情血痕（阿斯特吉克）與異教—基督教雙重編碼，使這一個節日囊括了「水之慶典」在世界各地的幾乎所有核心面向——這使它成為比較宗教學研究節慶轉化的理想標本。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Eliade, M. *Patterns in Comparative Religion*. Sheed & Ward, 1958.（水的象徵與淨化理論）
 - Bakhtin, M. *Rabelais and His World*. Indiana University Press, 1965.（嘉年華階序倒轉理論）

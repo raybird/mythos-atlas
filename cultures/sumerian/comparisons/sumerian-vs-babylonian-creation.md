@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 蘇美創世與巴比倫創世比較 (Sumerian vs. Babylonian Creation Myths)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 蘇美神話 (Sumerian Mythology)
 
@@ -37,7 +44,7 @@
 
 蘇美創世的結構較為鬆散，是在多個神話片段（《Eridu 創世》、《Enki 與 Ninmah》等）中拼合。巴比倫版本則有嚴密的統一結構：第一塊泥板：諸神起源與衝突；第二至四塊：Marduk 的登場、挑戰與武器製造；第四至五塊：Marduk 擊敗 Tiāmat 後以屍體創世；第六塊：人類的創造；第七塊：Marduk 的五十個聖名讚頌。這種緊密的敘事結構使《埃努瑪·埃利什》不僅是宗教文本，更是政治宣傳。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - 《Eridu 創世》，ETCSL t.1.1.3
 - 《Enki 與 Ninmah》，ETCSL t.1.1.2

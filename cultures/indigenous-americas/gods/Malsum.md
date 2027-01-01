@@ -1,3 +1,9 @@
+---
+type: god
+culture: indigenous-americas
+layer: sourced
+verification: unverified
+---
 # Malsum (Malsumis) — 格盧斯卡普的邪惡孿弟與北美二元創世
 
 - **文化：** 美洲原住民神話 (Indigenous American Mythologies)，東北林地區華巴納基（Wabanaki）聯盟——阿本納基、馬利塞特、米克馬克、帕薩馬科迪等族

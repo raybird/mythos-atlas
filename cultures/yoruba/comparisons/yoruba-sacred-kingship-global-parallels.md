@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 約魯巴神聖王權與全球神權君主制跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 約魯巴神話 (Yoruba Mythology) 為核心，對比全球六大文明體系
 
@@ -70,7 +77,7 @@ Alaafin 在統治一定年限後（七年一個週期），必須經歷名為「
 - themes/ritual-death-rebirth（儀式性死亡與重生）
 - themes/checks-and-balances（權力制衡）
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《約魯巴王權與 Ogboni 社會》(J. Omosade Awolalu, 1979)
 - 《非洲王國的政治結構》(Cyril Daryll Forde, 1966)

@@ -1,3 +1,9 @@
+---
+type: god
+culture: ainu
+layer: sourced
+verification: unverified
+---
 # Kenas-unarpe（ケナスウナルペ）— 沼澤姨母
 
 - **文化：** 愛努神話 (Ainu Mythology)

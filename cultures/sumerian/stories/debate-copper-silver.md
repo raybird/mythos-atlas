@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 銅與銀的辯論 (The Debate between Copper and Silver)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

@@ -1,3 +1,10 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 英雄雙子與冥界試煉
 
 - **文化：** 基切 (K'iche') 馬雅神話

@@ -1,3 +1,9 @@
+---
+type: god
+culture: philippine
+layer: sourced
+verification: unverified
+---
 # 拉昂（Laon）— 米沙鄢的火山與豐收至高神
 
 - **文化：** 菲律賓神話——米沙鄢 (Visayan Mythology)

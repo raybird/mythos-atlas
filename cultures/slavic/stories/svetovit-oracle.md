@@ -1,3 +1,9 @@
+---
+type: story
+culture: slavic
+layer: sourced
+verification: unverified
+---
 # Svetovit 的神諭 — 阿爾科納神廟的白馬預言
 
 - **文化：** 斯拉夫神話 (Slavic Mythology) — 溫德人分支

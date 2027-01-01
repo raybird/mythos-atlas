@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # Jacawitz — 山神、守護者與基切人始祖
 
 - **文化：** 馬雅神話（Mayan Mythology）

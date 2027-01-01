@@ -1,3 +1,10 @@
+---
+type: god
+culture: inuit
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Angakkuq — 因紐特的薩滿
 
 - **文化：** 因紐特社會 (Inuit)

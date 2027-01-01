@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 咳之律：咳嗽、預兆缺席與禮法靜音的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Sound That Must Be Explained: Cough, Omen-Absence, and Etiquette Silencing in Cross-Cultural Myth
 
@@ -122,7 +128,7 @@
 - [耳中之語：耳鳴占、無源之聲與左右吉凶的跨文化神話學](tinnitus-ear-ringing-omen-comparative.md)
 - [肺之贈禮：呼吸與生命氣息的跨文化神話學](lung-breath-gifted-life-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 ### 原始文本與歷史記載
 

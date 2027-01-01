@@ -1,3 +1,10 @@
+---
+type: god
+culture: basque
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 巴薩豪恩與拉米亞克 (Basajaun & Lamiak)
 
 - **文化：** 巴斯克神話 (Basque Mythology)

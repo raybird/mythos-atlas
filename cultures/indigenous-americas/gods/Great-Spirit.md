@@ -1,3 +1,9 @@
+---
+type: god
+culture: indigenous-americas
+layer: sourced
+verification: unverified
+---
 # Great Spirit（大神）— 至高力量與宇宙的呼吸
 
 - **文化：** 美洲原住民神話 (Indigenous American Mythologies)，廣泛分布於平原區、東部林地與大盆地部落

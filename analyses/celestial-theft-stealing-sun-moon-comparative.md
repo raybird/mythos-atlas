@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 竊日與竊月：偷走天體的跨文化神話比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Stealing the Sun and Moon: Cross-Cultural Myths of Celestial Theft
 
@@ -151,7 +157,7 @@
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Grey, Sir G. (1956). *Polynesian Mythology*. Christchurch: Whitcombe and Tombs.
 2. Boas, F. (1895). *Indian Legends from the North Pacific Coast of America*. San Francisco: Germania Publishing Company.

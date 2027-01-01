@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 雙生神明：跨文化神話中的神聖雙子母題比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Divine Twins: A Comparative Analysis of the Sacred Twin Motif in World Mythology
 
@@ -116,7 +122,7 @@
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Ward, Donald J. "The Separate Functions of the Indo-European Divine Twins." In *Myth and Law Among the Indo-Europeans*, edited by Jaan Puhvel, 193–202. Berkeley: University of California Press, 1970.
 2. West, M. L. *Indo-European Poetry and Myth*. Oxford: Oxford University Press, 2007.

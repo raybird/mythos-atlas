@@ -1,3 +1,9 @@
+---
+type: god
+culture: siberian
+layer: sourced
+verification: unverified
+---
 # Mir-Susne-Khum — 世界巡視者
 
 - **文化：** 西伯利亞神話（漢特 / 曼西，鄂畢-烏戈爾）

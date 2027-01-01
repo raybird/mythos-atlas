@@ -1,3 +1,9 @@
+---
+type: god
+culture: dacian
+layer: sourced
+verification: unverified
+---
 # Sabazios（薩巴茲奧斯）
 
 - **文化：** 達基亞/羅馬尼亞神話 (Dacian/Romanian Mythology) —— 色雷斯-弗里吉亞共有神

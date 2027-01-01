@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 跨文化比較：神聖王權 (Divine Kingship)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 核心文本對照
 
@@ -26,7 +33,7 @@
 
 5. **儀式：神聖婚姻（Hieros Gamos）**：蘇美國王每年與伊南娜的女祭司舉行聖婚儀式，透過與女神的性結合確保土地的豐收——此制度在烏爾第三王朝（Ur III）達到巔峰。類似的儀式在埃及（法老與哈托爾女祭司）、印度（Asvamedha馬祭中的王后儀式）以及希臘（Hieros Gamos節慶）中都可以找到平行。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《蘇美王表》（The Sumerian King List, WB 444）
 - 《吉爾伽美什史詩》

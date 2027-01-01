@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 臉紅之印：羞恥、臉紅與不自主誠實的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Seal of the Blush: Shame, Facial Flushing, and Involuntary Truth in Cross-Cultural Myth
 
@@ -93,7 +99,7 @@
 
 三條否定性結論：**其一，臉紅不是某個「恥感文化」的專利**——aidōs、lajjā、ḥayāʾ、愧、恥是同一器官在不同歸戶制度下的五種戶名，「恥感／罪感」的界線被這片血管反覆跨越；**其二，臉紅不是可偽造的社交表演**——它的全部價值恰在不可偽造，把臉紅讀成演技等於把測謊儀讀成舞台道具，而實驗證據（違規後臉紅者獲更多信任）站在神話檔案一邊；**其三，現代醫學與生理學重分配了歸因，未取消臉紅的意義負荷**——切斷交感神經可以讓臉不紅，不能讓臉不羞；視訊可以抹平漸層，不能取消「被看見」這件事本身。只要他者的目光仍是人類境況的一部分，這份檔案就會繼續書寫——書寫者從元老院的紅臉、戲台的紅忠，一路寫到像素的曠野裡那些刪了又打的字。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Charles Darwin, *The Expression of the Emotions in Man and Animals*, London: John Murray, 1872（第十三章：臉紅為「人類所有表情中最奇特、最具人性者」，含盲童臉紅與「想像的注視」討論）。
 2. W. Ray Crozier & Peter J. de Jong (eds.), *The Psychological Significance of the Blush*, Cambridge: Cambridge University Press, 2013。

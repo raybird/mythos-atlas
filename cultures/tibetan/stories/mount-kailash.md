@@ -1,3 +1,9 @@
+---
+type: story
+culture: tibetan
+layer: sourced
+verification: unverified
+---
 # 岡仁波齊神山傳說 — 宇宙的中心
 
 - **文化：** 西藏神話 (Tibetan Mythology)

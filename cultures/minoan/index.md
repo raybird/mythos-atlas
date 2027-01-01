@@ -1,3 +1,10 @@
+---
+type: culture
+culture: minoan
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 米諾斯神話 (Minoan (Cretan) Mythology)
 
 - **區域：** 愛琴海—克里特島

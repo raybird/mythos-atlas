@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 奧里沙與奧林帕斯眾神：萬神殿結構的跨文化比較 (Comparative Study: Yoruba Orishas and Greek Olympians)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -48,7 +55,7 @@
 
 兩個萬神殿在各自的文化圈中產生了深遠的影響，並在現代世界中以不同方式延續。約魯巴的奧里沙體系通過奴隸貿易傳播到美洲，發展出古巴桑特利亞 (Santería)、巴西坎東布雷 (Candomblé)、海地伏都教 (Vodou) 等混合宗教，至今仍有數百萬信徒。希臘的奧林帕斯則通過羅馬神話的翻譯和文藝復興的復興，深刻塑造了西方文學、藝術和哲學——從但丁的《神曲》到現代的超級英雄漫畫，希臘神話的結構不斷被重新詮釋。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Idowu, E. Bolaji. *Olodumare: God in Yoruba Belief*. London: Longmans, 1962.（約魯巴至高信仰與萬神殿結構研究）
 - Burkert, Walter. *Greek Religion*. Cambridge: Harvard University Press, 1985.（希臘宗教的權威綜合研究）

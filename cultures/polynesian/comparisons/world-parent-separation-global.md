@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: polynesian
+layer: synthesis
+---
 # 跨文化比較：天父地母分離——世界父母神話的全球變奏
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -45,7 +52,7 @@
 
 世界父母神話反映了人類對宇宙起源的普遍思考：為什麼天與地是分開的？黑暗如何轉變為光明？波利尼西亞神話的 Tāne 分離 Rangi 與 Papa 是全球此母題中的「最溫和版本」——它以分離而非殺戮、以邏輯而非暴力，達成了宇宙秩序的建立。這可能反映了波利尼西亞社會對於集體決策與最小暴力衝突價值的重視。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Eliade, M. (1959). *The Sacred and the Profane*. Harcourt Brace.
 - Leeming, D. A. (2010). *Creation Myths of the World: An Encyclopedia*. ABC-CLIO.

@@ -1,3 +1,10 @@
+---
+type: story
+culture: maori
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Māui 釣起北島
 
 - **文化：** 毛利神話 (Māori Mythology)

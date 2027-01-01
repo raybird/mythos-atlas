@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 被拒絕的史詩：費爾多西、馬赫穆德與《王書》的誕生
 
 - **文化：** 波斯神話（Persian Literary Mythology）

@@ -1,3 +1,9 @@
+---
+type: god
+culture: tupi-guarani
+layer: sourced
+verification: unverified
+---
 # Kurupi（庫魯皮）— 圖皮—瓜拉尼的性愛之神
 
 - **文化：** 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology)

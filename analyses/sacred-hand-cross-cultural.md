@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖之手：跨文化神話中的手部符號、護身手勢與神聖手印
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、引言：人類最古老的符號
 
@@ -148,7 +154,7 @@
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Dundes, Alan (ed.). *The Evil Eye: A Casebook*. University of Wisconsin Press, 1992.
 2. Hildburgh, W. L. "Images of the Human Hand as Amulets in Spain." *Journal of the Warburg and Courtauld Institutes*, vol. 18, 1955, pp. 67–89.

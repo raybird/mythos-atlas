@@ -1,3 +1,9 @@
+---
+type: god
+culture: tibetan
+layer: sourced
+verification: unverified
+---
 # 金剛手菩薩（Vajrapāṇi）
 
 - **文化：** 西藏神話 (Tibetan Mythology)

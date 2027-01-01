@@ -1,3 +1,9 @@
+---
+type: story
+culture: mapuche
+layer: sourced
+verification: unverified
+---
 # 加爾瓦里諾（Galvarino）——雙刃勇士的悲壯傳說
 
 - **文化：** 馬普切神話 (Mapuche Mythology)

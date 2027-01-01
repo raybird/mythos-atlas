@@ -1,3 +1,10 @@
+---
+type: story
+culture: phoenician
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 摩洛克與陀斐特：腓尼基世界的孩童獻祭爭議 (Molek and the Tophet)
 
 - **文化：** 腓尼基神話 (Phoenician / Canaanite Mythology)

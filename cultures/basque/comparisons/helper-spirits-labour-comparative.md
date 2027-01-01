@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: basque
+layer: synthesis
+---
 # 僕役精靈與勞務契約：紅褲精靈與跨文化家宅幫手比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Comparative Analysis of Household Helper Spirits and the Labour Contract
 
@@ -65,7 +72,7 @@
 
 從巴斯克的紅褲精靈、蘇格蘭的布朗尼、斯拉夫的杜莫沃伊、德國的科隆小矮人與科伯德、北歐的尼斯／湯姆特，到日本的座敷童子，僕役型家宅精靈以「超自然勞工」的身分，凝結了農業社會對勞動、繁榮與禁忌的集體想像。祂們象徵家庭生產力的神聖化，也警示「不勞而獲」的風險；祂們是豐足的賜予者，卻也是越界者的報復者。當人類在深夜入睡、相信有一群看不見的紅褲精靈正在穀倉裡忙碌時，我們看見的其實是自己對「勤奮」與「豐足」最深的渴望與恐懼。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Barandiarán, J.M. de (1973). *Mitología Vasca*. Madrid: Editorial Txertoa.（Galtzagorriak 田野資料）
 - Webster, W. (1877). *Basque Legends*. London: Griffith and Farran.

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 月神與月亮神話跨文化比較 (Moon Goddesses Across Cultures)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 馬雅神話 (Mayan Mythology)
 
@@ -36,7 +43,7 @@
 
 月神的神話往往在「孤寂」與「守護」之間擺盪：嫦娥在月宮獨居，象徵流放與思念；伊希切爾在月中織布，象徵守護與預知；塞勒涅在夜空中獨行，卻以月光陪伴沉睡者。月亮作為「夜的光源」，天然地被賦予「在黑暗中的陪伴者」角色——這解釋了為何月神普遍與醫療、占卜、分娩等「夜間關懷」職掌相關。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Mary Miller & Karl Taube. *An Illustrated Dictionary of the Gods and Symbols of Ancient Mexico and the Maya*. Thames & Hudson, 1993.
 - J. Eric S. Thompson. *Maya History and Religion*. University of Oklahoma Press, 1970.

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 輪迴轉世神話：靈魂遷移的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 前言
 
@@ -57,7 +63,7 @@
 
 同一個詞可能掩蓋差異。「靈魂」在漢譯中同時對應 ātman、psychē 與北美各語言裡的多種生命成分；有些民族認為一人有數個靈魂，其中一個轉生，另一個前往亡者之地，兩件事並不衝突。轉述者若先假定一人只有一魂，就會把這種安排看成矛盾。同樣，現代「前世記憶」流行文化重視個人身分的追尋，與本生故事的教化目的、親族認名的社會功能都不相同。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Obeyesekere, Gananath. *Imagining Karma: Ethical Transformation in Amerindian, Buddhist, and Greek Rebirth*. University of California Press, 2002.
 2. Mills, Antonia, and Richard Slobodin, eds. *Amerindian Rebirth: Reincarnation Belief Among North American Indians and Inuit*. University of Toronto Press, 1994.

@@ -1,3 +1,9 @@
+---
+type: god
+culture: incan
+layer: sourced
+verification: unverified
+---
 # 卡維拉恰（Cavillaca）— 印加海岸山谷的女神
 
 - **文化：** 印加神話（Incan Mythology）

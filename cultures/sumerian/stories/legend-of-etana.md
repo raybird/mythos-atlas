@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 埃塔那的升天傳說 (The Legend of Etana)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

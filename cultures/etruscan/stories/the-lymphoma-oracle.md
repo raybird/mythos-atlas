@@ -1,3 +1,9 @@
+---
+type: story
+culture: etruscan
+layer: sourced
+verification: unverified
+---
 # 塔格斯的犁溝神啟——占卜的起源 (The Lymphoma Oracle: Origin of Haruspicy)
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)

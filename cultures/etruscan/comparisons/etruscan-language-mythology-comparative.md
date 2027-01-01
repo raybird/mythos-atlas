@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: etruscan
+layer: synthesis
+---
 # 語言作為神話的骨架：伊特魯里亞語與地中海神話比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)
 
@@ -37,7 +44,7 @@
 
 伊特魯里亞神話之所以與其鄰近文化（希臘、羅馬、腓尼基）呈現「熟悉卻又陌生」的面貌，其根源部分在於語言的孤立性。一個不屬於印歐語系的語言不僅缺少與希臘、拉丁的詞源共享，也無接入印歐神話敘事母題庫的管道。這迫使伊特魯里亞人以不同的認知模式構建神話——以空間、儀式、圖像取代了印歐語系神話偏好的時間、史詩、文本。語言與神話的交織關係在此得到了一個絕佳的研究案例。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Bonfante, Giuliano & Bonfante, Larissa. *The Etruscan Language: An Introduction*. 2nd ed., Manchester University Press, 2002.
 - de Grummond, Nancy Thomson. *Etruscan Myth, Sacred History, and Legend*. University of Pennsylvania Museum, 2006.

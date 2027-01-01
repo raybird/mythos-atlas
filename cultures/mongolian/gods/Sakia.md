@@ -1,3 +1,9 @@
+---
+type: god
+culture: mongolian
+layer: sourced
+verification: unverified
+---
 # 蒙古神馬（Sakia / 蒙古天馬）
 
 - **文化：** 蒙古神話 (Mongolian Mythology)

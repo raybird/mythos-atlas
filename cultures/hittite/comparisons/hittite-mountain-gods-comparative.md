@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: hittite
+layer: synthesis
+---
 # 聖山——赫梯山神信仰與跨文化聖山崇拜比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、導論
 
@@ -48,7 +55,7 @@ Zaliyanu 山是赫梯宗教中最重要的單一山神，位於黑海沿岸的�
 
 赫梯的山神信仰為比較神話學提供了一個罕見的樣本——山的「神格化」在此達到最高強度，遠超過將山視為「神居」的範式。從雅茲勒卡亞的扛山者浮雕到條約中作為誓言見證人的山神，赫梯人發展出一套完整的「神聖地理學」：山既是宇宙結構的支柱，也是神靈移行的路徑，更是人類與神靈之間立約的見證者。此體系與希臘的奧林帕斯、以色列的西奈、印度的凱拉什、日本的富士、安地斯的阿普構成了一幅人類將垂直自然景觀轉化為神聖主體的全球圖譜。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Hawkins, J.D. (1995). *The Hieroglyphic Luwian Inscriptions of the Iron Age*. Berlin: de Gruyter.（雅茲勒卡亞銘文）
 - Güterbock, H.G. (1982). "The Hittite Religion." In *The Ancient History of the Near East*. Chicago: University of Chicago Press.

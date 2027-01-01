@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 摶土為器：黏土、陶輪與火的文明起源——跨文化製陶神話比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Potter's Craft: Clay, The Wheel, and Fire in Comparative Mythology
 
@@ -82,7 +88,7 @@
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Voth, H. R. *The Traditions of the Hopi*. Chicago, 1905.（霍皮創世與蜘蛛祖母敘事）
 2. Courlander, Harold. *The Fourth World of the Hopis*. University of New Mexico Press, 1982.（霍皮神話學專書）

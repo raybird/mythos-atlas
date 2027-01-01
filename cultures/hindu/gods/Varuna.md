@@ -1,3 +1,10 @@
+---
+type: god
+culture: hindu
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 伐樓拿 (Varuna)
 
 - **文化：** 印度神話 (Hindu Mythology)／吠陀宗教

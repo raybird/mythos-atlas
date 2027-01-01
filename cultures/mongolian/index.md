@@ -1,3 +1,10 @@
+---
+type: culture
+culture: mongolian
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 蒙古神話 (Mongolian Mythology)
 
 - **區域：** 中亞—蒙古高原

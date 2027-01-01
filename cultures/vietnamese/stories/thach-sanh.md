@@ -1,3 +1,9 @@
+---
+type: story
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # Thạch Sanh（石山英雄）
 
 - **文化：** 越南神話 (Vietnamese Mythology)

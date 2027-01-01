@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 死亡的起源 (Ìkú Àbíyè / Why Humans Must Die)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

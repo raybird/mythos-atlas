@@ -1,3 +1,9 @@
+---
+type: god
+culture: roman
+layer: sourced
+verification: unverified
+---
 # 福爾圖娜（Fortuna）— 命運之輪與機運女神
 
 - **文化：** 羅馬神話

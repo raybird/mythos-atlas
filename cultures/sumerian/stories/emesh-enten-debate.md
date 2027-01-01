@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 埃美什與恩滕的爭辯 (The Debate Between Emesh and Enten) — 夏與冬的對話
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

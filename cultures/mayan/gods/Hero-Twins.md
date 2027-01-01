@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 英雄雙子——胡納普與斯巴蘭克 (Hunahpu & Xbalanque / The Hero Twins)
 
 - **文化：** 馬雅神話 (Mayan Mythology)

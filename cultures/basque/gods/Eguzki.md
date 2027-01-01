@@ -1,3 +1,10 @@
+---
+type: god
+culture: basque
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Eguzki（太陽女神）
 
 Eguzki（也作 Eki、Ekhi、Iguzki 等）是巴斯克語的「太陽」，在民間傳統中被人格化為女性。巴斯克語學者巴蘭迪亞蘭（José Miguel de Barandiarán）二十世紀初起採錄的資料，是認識這個形象的主要依據。

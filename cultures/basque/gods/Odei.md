@@ -1,3 +1,10 @@
+---
+type: god
+culture: basque
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 奧代（Odei／Hodei）——風暴雲之靈
 
 - **文化：** 巴斯克神話（Basque Mythology）

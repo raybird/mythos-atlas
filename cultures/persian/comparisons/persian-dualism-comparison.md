@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: persian
+layer: synthesis
+---
 # 波斯善惡二元論與跨文化二元體系比較 (Persian Dualism and Comparative Dualistic Systems)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)
 
@@ -46,7 +53,7 @@
 
 波斯二元論並非一個粗糙的黑白二分。在阿胡拉·馬茲達與安格拉·曼紐之間存在著「米揚·阿赫瓦尼」（Miyānč ī Ahwān，中間狀態）——靈魂在終末審判前的存在形式，以及世界中那些既非純善也非純惡的領域。三聖靈之一的 Mithra 被描述為「兩陣營之間的中介者」，Sraosha 則引導靈魂通過 Chinvat 橋——這些角色顯示波斯二元論保留了一定的灰色地帶，並非完全的極端二元論。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《阿維斯塔》，〈耶斯納〉Yasna 30（查拉圖斯特拉的二原靈啟示——最原始的二元論文本）
 - 《阿維斯塔》，〈萬迪達德〉Vendidad 第 1 章（安格拉·曼紐創造的邪惡事物）

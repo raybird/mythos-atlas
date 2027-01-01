@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 玉米人的創造 (The Creation of the Maize People)
 
 - **文化：** 馬雅神話 (Mayan Mythology)

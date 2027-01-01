@@ -1,3 +1,9 @@
+---
+type: god
+culture: african
+layer: sourced
+verification: unverified
+---
 # Mwari (Mwali)
 
 - **文化：** 非洲諸神話（非洲神話）— 紹納（Shona）神話為主，遍及馬拉威、贊比亞、莫三比克

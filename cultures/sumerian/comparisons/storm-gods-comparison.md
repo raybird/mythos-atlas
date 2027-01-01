@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 蘇美爾伊什庫爾與世界風暴神話比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 蘇美爾神話 (Sumerian Mythology)
 
@@ -56,7 +63,7 @@
 
 蘇美爾的伊什庫爾／阿達德雖然在文字記載中不如因陀羅或索爾擁有豐富的敘事神話，但他是已知最早的城市文明所崇拜的風暴神之一。他的存在證明了風暴神原型的跨文化普遍性——從兩河流域到印度河流域，從北歐到安地斯山脈，人類在雷鳴中聽到了同一種力量，並為其賦予了相似的神格。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Schwemer, D. *The Storm-Gods of the Ancient Near East: Summary, Synthesis, Recent Studies*, Journal of Ancient Near Eastern Religions, 2007
 - Green, M.W. *"Ishkur"*, Reallexikon der Assyriologie, 1976

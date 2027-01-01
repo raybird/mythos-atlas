@@ -1,3 +1,9 @@
+---
+type: god
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 阿謝 (Àṣẹ — 使萬物成真的存在之力)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

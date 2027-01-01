@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 旗上寄魂：跨文化神話中的神聖旗幟與軍旗母題比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Sacred Banners and Battle Standards in World Mythology
 
@@ -51,7 +57,7 @@
 
 從羅馬軍團營帳中的神龕，到鄂爾多斯草原八百年不熄的祭纛；從卡雷之鷹的慘痛恥辱，到鳥羽伏見的兵不血刃——軍旗神話展演了人與物、政治與神學最深的交匯。旗被賦予受生之敘事、儀式之功力與寄魂之不朽，最後成為文明衡量「誰才是歷史正統」的標準竿。這根竿子今日仍以國旗的形式飄揚，只是我們多半忘了：那塊布，曾是神明棲居的聖體，也是亡者靈魂最後的家。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. D'Amato, Raffaele. *Roman Standards & Standard-Bearers*（羅馬軍旗與旗手專著），Osprey 出版，敘述 signa／aquila／vexillum 之制度、聖化儀式與失旗後果。
 2. Tacitus. *Annales* I.39（castra infausta）；Cassius Dio, *Roman History* XL（克拉蘇渡河之兆）；Tertullian, *Apologeticum* 16。

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 地底工匠與林中精靈：小神靈的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Dwarfs, Elves, and Small Spirit Beings in World Mythology
 
@@ -101,7 +107,7 @@ Muqui是安地斯銀礦中的矮小礦工精靈，身著傳統礦工裝束、頭
 3. 日本的Kodama與芬蘭的Maahinen顯示：無冶金傳統也可發展小神靈——只要有「地底自然力」的概念
 4. 不同於善惡二元的巨型神靈，小神靈的道德是中立的——他們的「善惡」完全取決於人類如何對待他們
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Snorri Sturluson.《散文埃達》Gylfaginning, 13世紀
 2. Davidson, H.R.E.《北歐神話中的神與神話》, 1964

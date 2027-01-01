@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 翼之兆：鳥占、飛行與鳴聲——從 augur 到 siliq 的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、論題與三條否定性起點
 
@@ -118,7 +124,7 @@
 
 第三，**現代沒有離開鳥占，只是把兆鳥交給新的機構**。環評指標、生物多樣性監測與資料儀表板仍以鳥的出現與消失作為是否繼續工程的開關；不同的是，解讀者穿上白色的實驗服，坐在會議室裡。鳥仍被用來把不確定的世界變成可以表決的風險。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Felice S. Wyndham and Karen E. Park, “‘Listen Carefully to the Voices of the Birds’: A Comparative Review of Birds as Signs,” *Journal of Ethnobiology* 38:4 (2018): 533–549. https://bioone.org/journals/journal-of-ethnobiology/volume-38/issue-4/0278-0771-38.4.533/Listen-Carefully-to-the-Voices-of-the-Birds--A/10.2993/0278-0771-38.4.533.full
 2. “Bird Divinations in the Ancient World (Two),” in *Birds in the Bronze Age: A North European Perspective* (Cambridge University Press, 2019): 53–70. https://www.cambridge.org/core/books/birds-in-the-bronze-age/bird-divinations-in-the-ancient-world/F18352D1B7136D1D0677366564A591C1

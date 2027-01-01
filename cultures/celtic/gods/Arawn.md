@@ -1,3 +1,9 @@
+---
+type: god
+culture: celtic
+layer: sourced
+verification: unverified
+---
 # Arawn (阿勞恩)
 
 - **文化：** 凱爾特神話（威爾斯分支）

@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 尼普爾哀歌 (Lamentation over the Destruction of Nippur)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

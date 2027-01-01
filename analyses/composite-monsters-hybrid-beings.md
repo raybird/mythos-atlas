@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 複合怪物：跨文化神話中的嵌合體之謎
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Composite Monsters: Hybrid Beings in World Mythology
 
@@ -100,7 +106,7 @@ Knowlton與Roberts（2023）的全球研究提供了引人深思的觀察。透�
 
 - **禁忌與異常的標記**：跨越物種邊界的存在本身就是對分類系統的挑戰，因此常被賦予警示或教訓的功能——如日本鵺的現身預示災厄。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Hesiod. *Theogony*. Trans. M.L. West. Oxford University Press, 1988.
 - Black, Jeremy A. and Anthony Green. *Gods, Demons and Symbols of Ancient Mesopotamia: An Illustrated Dictionary*. University of Texas Press, 1992.

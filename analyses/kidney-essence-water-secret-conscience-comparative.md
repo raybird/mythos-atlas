@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 腎中之秘：腎臟、精水與夜間良知的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Hidden Pair: Kidneys, Essence-Water, and the Night Conscience in Cross-Cultural Myth
 
@@ -82,7 +88,7 @@
 | 東亞民俗 | 腎虧與補腎 | 六味地黃丸、腰子食補、漢方「腎虚」 | 精力財政的赤字焦慮 |
 | 現代腎科學 | 透析・移植・腎上腺素 | 1954 首例腎移植（Merrill & Murray 1956）；Fox & Swazey 1974；epinephrine | 可分享的器官＋勇氣回家 |
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Homer, *Odyssey* 14.427–436（歐邁俄斯為赫爾墨斯焚長腎），A. T. Murray 英譯，Loeb Classical Library, Harvard University Press, 1919.
 2. Homer, *Iliad*（貫腰穿腎之致命傷敘事），A. T. Murray 英譯，Loeb Classical Library, Harvard University Press, 1924–1925.

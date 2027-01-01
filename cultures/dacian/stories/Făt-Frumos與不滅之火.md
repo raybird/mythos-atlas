@@ -1,3 +1,9 @@
+---
+type: story
+culture: dacian
+layer: sourced
+verification: unverified
+---
 # 菲特・弗魯摩斯與不滅之火 (Făt-Frumos și Focul Viu)
 
 - **文化：** 達基亞 / 羅馬尼亞神話 (Dacian/Romanian Mythology)

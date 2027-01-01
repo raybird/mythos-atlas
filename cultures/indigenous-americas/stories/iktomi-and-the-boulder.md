@@ -1,3 +1,9 @@
+---
+type: story
+culture: indigenous-americas
+layer: sourced
+verification: unverified
+---
 # 伊克托米與巨石——平原騙子神的傲慢教訓
 
 - **文化：** 美洲原住民神話 (Indigenous American Mythologies)，拉科塔（Lakota）／蘇族（Sioux）傳統

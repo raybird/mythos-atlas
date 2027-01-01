@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: incan
+layer: synthesis
+---
 # 印加創世與洪水神話的跨文化比較——Viracocha 的創造與毀滅
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 核心比較：Viracocha 的雙重角色
 
@@ -43,7 +50,7 @@ Viracocha 創造的第一批人類是巨人——此母題橫跨全球：北歐�
 
 3. **時間的循環性：** 創世—毀滅—再創造雖非無限循環（不像中美洲的五次太陽紀），但 Inti 與 Supay 的日夜鬥爭、Viracocha 的歸來預言皆暗示時間具有循環與回歸的結構。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - De la Vega, G. (1609). *Comentarios Reales de los Incas*.
 - Urton, G. (1999). *Inca Myths*. University of Texas Press.

@@ -1,3 +1,9 @@
+---
+type: story
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # 格勞科斯的死而復活——蛇藥、先知與米諾斯宮廷
 
 - **文化：** 米諾斯神話（Minoan Mythology，通過希臘文獻保留）

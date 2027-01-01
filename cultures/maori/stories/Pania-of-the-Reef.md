@@ -1,3 +1,9 @@
+---
+type: story
+culture: maori
+layer: sourced
+verification: unverified
+---
 # 潘妮亞 (Pania of the Reef) — 納皮爾暗礁的海之少女
 
 - **文化：** 毛利神話 (Māori Mythology)

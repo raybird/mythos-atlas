@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: indigenous-americas
+layer: synthesis
+---
 # 跨文化比較：納瓦荷／迪內創世與西南原住民神話比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -51,7 +58,7 @@
 
 這個比較顯示：即使共享地理區域與部分材料文化，神話仍是**族群認同的最後堡壘**——每個版本都精確地反映了該民族對世界秩序的核心假設。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Zolbrod, Paul G. *Diné Bahaneʼ: The Navajo Creation Story*. University of New Mexico Press, 1984.
 - Courlander, Harold. *The Fourth World of the Hopis*. University of New Mexico Press, 1971.

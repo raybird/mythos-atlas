@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: armenian
+layer: synthesis
+---
 # 神聖孿生建國英雄跨文化比較：薩納薩與巴格達薩 vs 羅慕路斯 vs 馬雅英雄雙子 vs 雙馬童
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -53,7 +60,7 @@
 - 下冥界取寶
 - 奇蹟受孕與神祐英雄
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - 亞美尼亞：《薩松的勇士》第一循環，記於 Srvandziants（1873）、Abeghian（1936–1951）；Shalian英譯本（1964）
 - 羅馬：Livy, *Ab Urbe Condita*, Book I；Plutarch, *Life of Romulus*

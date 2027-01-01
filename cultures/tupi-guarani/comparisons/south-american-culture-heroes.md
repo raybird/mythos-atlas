@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: tupi-guarani
+layer: synthesis
+---
 # 美洲南部文化英雄比較：Mair、Quetzalcoatl 與 Viracocha
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -47,7 +54,7 @@ Mair 和 Quetzalcoatl 都是典型的「盜火者」，而 Viracocha 不具此�
 
 Mair 的狩獵禁忌與生態律法、Quetzalcoatl 的自我犧牲與禁慾戒律、Viracocha 的社會秩序——每一位文化英雄同時是道德邊界的制訂者。他們的教導不只是技術（農耕、建築、曆法），更重要的是區分了「何爲人類、何爲野蠻」。因此在比較神話學中，文化英雄的出現往往標誌一個文明從神話時代進入歷史時代的關鍵轉捩點。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Lévi-Strauss, Claude. *The Raw and the Cooked*. 1964.
 - Sullivan, Lawrence E. *Icanchu's Drum: An Orientation to Meaning in South American Religions*. 1988.

@@ -1,3 +1,9 @@
+---
+type: god
+culture: roman
+layer: sourced
+verification: unverified
+---
 # Carmenta (卡爾緬塔)
 
 - **文化：** 羅馬神話 (Roman Mythology)

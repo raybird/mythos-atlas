@@ -1,3 +1,10 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 奧倫米拉與 Ifá 占卜的起源 (Orunmila and the Origin of Ifá)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

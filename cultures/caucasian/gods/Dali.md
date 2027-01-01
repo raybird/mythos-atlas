@@ -1,3 +1,9 @@
+---
+type: god
+culture: caucasian
+layer: sourced
+verification: unverified
+---
 # 達麗（Dali）— 斯凡山林的狩獵女神
 
 - **文化：** 高加索神話 — 卡特維利（斯凡／Khevsureti, Svaneti）

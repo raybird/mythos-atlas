@@ -1,3 +1,9 @@
+---
+type: god
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # Tūmatauenga — 圖馬圖恩加，毛利戰爭之神
 
 - **文化：** 波利尼西亞神話——毛利傳統 (Polynesian Mythology — Māori Tradition)

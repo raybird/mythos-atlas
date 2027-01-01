@@ -1,3 +1,9 @@
+---
+type: story
+culture: dacian
+layer: sourced
+verification: unverified
+---
 # 德澤拉斯與聖蛇 (Derzelas and the Sacred Serpent)
 
 - **文化：** 達基亞/羅馬尼亞神話 (Dacian/Romanian Mythology)

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 奧里沙在大西洋奴隸航線上的存續 (Orisha Survival Across the Middle Passage)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -61,7 +68,7 @@
 
 Orisha信仰在跨大西洋奴隸貿易中的存續，展示了宗教作為文化「最後防線」的強大力量。從古巴的天主教融合、到巴西的社群保留、到海地的結構性變異，Orisha們以不同的形式在新的土地上重生——但核心的宇宙觀、倫理結構與儀式邏輯始終保持一致。這種存續不是偶然的——它依賴於三個關鍵機制：口傳知識的頑強生命力、Ifá占卜系統的數學結構化（使得知識可以精確傳遞）、以及Orisha體系的模組化結構（每個Orisha可以獨立運作，即使社群被拆散）。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Robert Farris Thompson, *Flash of the Spirit: African & Afro-American Art & Philosophy* (1983)
 - J. Omosade Awolalu, "Yoruba Sacrificial Practice in the Diaspora" (1979)

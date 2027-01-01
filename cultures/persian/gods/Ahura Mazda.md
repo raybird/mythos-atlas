@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 阿胡拉·馬茲達 (Ahura Mazda)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

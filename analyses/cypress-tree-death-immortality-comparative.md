@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 柏樹：死亡與不朽的常青之樹——跨文化比較神話研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Evergreen of Death and Immortality: A Cross-Cultural Study of the Cypress (Cupressus sempervirens)
 
@@ -90,7 +96,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Ovid．*Metamorphoses* X.106-142（居帕里索斯；「你將永遠站立於他人的悲傷之處」；錐形如賽道界標 meta）
 - Pliny the Elder．*Natural History* XVI.60(33)（柏樹為普魯托之樹、喪宅門前之哀悼標識）

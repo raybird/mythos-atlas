@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: nubian
+layer: synthesis
+---
 # 庫什王國的太陽船：從皮耶石碑到王室墓葬
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 努比亞／庫什（Nubian / Kushite）
 - **主題：** 太陽船、太陽夜行、王權、死後重生
@@ -64,7 +71,7 @@
 - [努比亞死後世界比較](nubian-afterlife-comparison.md)
 - [埃及太陽船晝夜航行跨文化比較](../../egyptian/comparisons/太陽船晝夜航行跨文化比較.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Ritner, Robert K., trans. "The Victory Stela of Piye." In *The Literature of Ancient Egypt*, 3rd ed., edited by William Kelly Simpson, 367–385. Yale University Press, 2003. <https://www.attalus.org/egypt/piye.html>
 - Parker, Richard A., Jean Leclant, and Jean-Claude Goyon. *The Edifice of Taharqa by the Sacred Lake of Karnak*. Brown University Press, 1979.

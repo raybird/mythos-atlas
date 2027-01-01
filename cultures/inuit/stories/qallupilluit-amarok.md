@@ -1,3 +1,9 @@
+---
+type: story
+culture: inuit
+layer: sourced
+verification: unverified
+---
 # Qallupilluit 與 Amarok — 極地冰下的妖怪與荒野巨狼
 
 - **文化：** 因紐特神話 (Inuit Mythology)

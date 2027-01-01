@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 阿塔爾 (Atar) — 聖火之神
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

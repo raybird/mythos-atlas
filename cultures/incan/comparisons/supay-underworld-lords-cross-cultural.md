@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: incan
+layer: synthesis
+---
 # 跨文化比較：蘇帕伊與各文明冥界之王 (Supay and the Underworld Lords across Cultures)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較主題
 
@@ -52,7 +59,7 @@
 
 蘇帕伊與全球冥界之王的比較顯示：冥界之王的角色類型可以分為「存放者」、「審判者」、「平衡者」三種理想型。印加的蘇帕伊屬於最古樸的「平衡者」型——他與哈迪斯、赫爾共享「無道德評判」的樸素宇宙觀，但又因同時執掌礦藏與幻象，而比後兩者更積極地介入人世。若說歐西里斯與閻羅王告訴我們「死後有人會審判你」，蘇帕伊則提醒我們「地下的力量從未消失，它只是在一層薄土之下等待」。這正是安地斯三界觀最深刻的啟示：生死並非對立，而是同一世界的不同樓層。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Salomon, F. & Urioste, G. L. (1991). *The Huarochirí Manuscript*. University of Texas Press.
 - Urton, G. (1999). *Inca Myths*. University of Texas Press.

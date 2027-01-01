@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: siberian
+layer: synthesis
+---
 # 失魂與追魂——西伯利亞薩滿的喚魂治癒與全球靈魂迷失母題跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 西伯利亞（通古斯 Tungus／雅庫特 Yakut／布里亞特 Buryat／楚科奇 Chukchi）
 - **體裁：** 靈魂迷失與喚魂治癒跨文化比較（comparative soul-loss and soul-retrieval）
@@ -76,7 +83,7 @@
 - 《亡靈書》第八十五章「使巴重返身體」
 - 北美原住民與因紐特巫醫的 soul loss 民族誌材料
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Shirokogoroff, S. M. *The Psychomental Complex of the Tungus*. London: Kegan Paul, 1935.（通古斯 *habi* 與薩滿診斷的經典民族誌）
 2. Hamayon, Roberte. *La chasse à l'âme: Esquisse d'une théorie du chamanisme sibérien*. Nanay: Société d'Ethnologie, 1990.（「靈魂狩獵」理論）

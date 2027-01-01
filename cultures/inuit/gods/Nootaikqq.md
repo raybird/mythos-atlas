@@ -1,3 +1,9 @@
+---
+type: god
+culture: inuit
+layer: sourced
+verification: unverified
+---
 # Nootaikqq — 冰川之靈
 
 - **文化：** 因紐特神話 (Inuit Mythology)

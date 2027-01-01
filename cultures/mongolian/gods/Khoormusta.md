@@ -1,3 +1,10 @@
+---
+type: god
+culture: mongolian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 霍爾穆斯塔 (Qormusta / Khormusta Tengri)
 
 - **文化：** 蒙古神話 (Mongolian Mythology)

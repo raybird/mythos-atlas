@@ -1,3 +1,10 @@
+---
+type: story
+culture: tupi-guarani
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # 無惡之地 (Yvy Marãe'ỹ: The Land Without Evil)
 
 - **文化：** 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology)

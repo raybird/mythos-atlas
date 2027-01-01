@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 妮妮西娜的尼普爾之旅 (Ninisina's Journey to Nippur)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

@@ -1,3 +1,9 @@
+---
+type: god
+culture: baltic
+layer: sourced
+verification: unverified
+---
 # Velnias (維爾尼亞斯)
 
 - **文化：** 波羅的神話 (Baltic (Lithuanian/Latvian) Mythology)

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: philippine
+layer: synthesis
+---
 # 月神跨文化比較——東亞與東南亞的女性月亮女神 (Lunar Deity Cross-Cultural Comparison: Female Moon Goddesses of East and Southeast Asia)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 東亞與東南亞 (East and Southeast Asia)
 
@@ -44,7 +51,7 @@
 
 菲律賓的 Mayari 與 Haliya 在東亞月神類型中佔據獨特位置——她們是不被囚禁、不受制於男性、並且積極戰鬥的女性月神。與中國嫦娥的孤獨、被動形象形成鮮明對比，菲律賓的月神神話傳達了性別平等甚至女性主導的宇宙觀，這與菲律賓前殖民時期女性 babaylan（祭司）享有高度社會權力的歷史背景相符。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Jocano, F.L. *Philippine Mythology*, 1969
 - Demetrio, F.R. *Encyclopedia of Philippine Folk Beliefs and Customs*, 1990

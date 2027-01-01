@@ -1,3 +1,9 @@
+---
+type: story
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # 瓦瓦拉格姊妹 — 彩虹蛇與生命循環
 
 - **文化：** 澳洲原住民神話 (Aboriginal Australian Mythology)

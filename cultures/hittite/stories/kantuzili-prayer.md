@@ -1,3 +1,9 @@
+---
+type: story
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # 康圖茲里的祈禱：當個人神沉默（The Prayer of Kantuzili）
 
 - **文化：** 赫梯神話（Hittite Mythology）

@@ -1,3 +1,9 @@
+---
+type: story
+culture: baltic
+layer: sourced
+verification: unverified
+---
 # Birutė與Perkūnas的女祭司 (Birutė, vaidilutė)
 
 - **文化：** 波羅的神話 (Baltic (Lithuanian/Latvian) Mythology)

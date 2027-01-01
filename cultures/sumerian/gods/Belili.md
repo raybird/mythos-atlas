@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # Belili — 杜姆茲之妹與冥界奏哀者
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

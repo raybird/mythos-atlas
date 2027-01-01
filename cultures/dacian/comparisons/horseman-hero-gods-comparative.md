@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: dacian
+layer: synthesis
+---
 # 神聖騎士：達基亞騎士英雄神跨文化比較 (The Horseman Hero-God: Dacian Heros in Cross-Cultural Perspective)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 達基亞/羅馬尼亞神話 (Dacian/Romanian Mythology)
 
@@ -32,7 +39,7 @@
 
 達基亞 Heros 並非孤立的神話發明，而是歐亞「騎士英雄神」大傳統在巴爾幹半島的具體化身。透過與希臘、波斯、北歐、印度、基督教與中國騎士神的比較可以看出：跨文化的「持矛騎士降服野獸」意象，反映的是人類面對自然混沌時的共同心理——以速度征服距離、以秩序征服無序、以勇氣征服死亡。達基亞的版本以其「獵人—戰士—亡魂引導者」三位一體的性格，為這個普世母題提供了最貼近日常生活的詮釋。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - 斯特拉波《地理學》卷七（蓋塔—達基亞不死信仰）
 - Mihail Dimitrov《The Thracian Horseman: Iconography and Cult》

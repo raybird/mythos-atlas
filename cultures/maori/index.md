@@ -1,3 +1,10 @@
+---
+type: culture
+culture: maori
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 毛利神話 (Māori Mythology)
 
 - **區域：** 紐西蘭—玻里尼西亞三角

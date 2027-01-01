@@ -1,3 +1,10 @@
+---
+type: culture
+culture: sami
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 薩米神話 (Sámi Mythology)
 
 - **區域：** 北歐—芬諾斯堪的亞

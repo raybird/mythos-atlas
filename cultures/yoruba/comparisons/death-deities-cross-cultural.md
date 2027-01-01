@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 死亡之神跨文化比較：伊庫、巴巴盧·阿耶與全球死亡神祇 (Death Deities: Iku, Babalu-Aye, and Global Counterparts)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -43,7 +50,7 @@ Babalu-Aye 是約魯巴神話中最矛盾的神祇之一。祂帶來天花、痲
 
 Babalu-Aye（在古巴薩泰里阿中稱為 Babalú Aye）在跨大西洋傳播中經歷了重要的轉變。在古巴，祂與天主教聖人拉撒路（San Lázaro）融合——拉撒路是聖經中被耶穌從死裡復活的乞丐，身上覆蓋著瘡疤。每年 12 月 17 日的聖拉撒路節，數以萬計的古巴信徒穿著紫色長袍、以狗為伴、拄著拐杖前往教堂——這幾乎是 Babalu-Aye 在西非傳統的完整再現。Babalu-Aye 成為非裔美洲宗教中跨越基督教與非洲傳統最成功的橋樑之一。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《約魯巴的死亡與再生》(J. Omosade Awolalu, 1976)
 - 《非洲宗教中的死亡概念》(John S. Mbiti, 1969)

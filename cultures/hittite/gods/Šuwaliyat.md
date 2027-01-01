@@ -1,3 +1,9 @@
+---
+type: god
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # Šuwaliyat（舒瓦利亞特）— 胡里安風暴神的侍從宰相
 
 - **文化：** 赫梯／胡里安神話（Hittite/Hurrian Mythology）

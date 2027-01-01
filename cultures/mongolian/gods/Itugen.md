@@ -1,3 +1,9 @@
+---
+type: god
+culture: mongolian
+layer: sourced
+verification: unverified
+---
 # 亦突艮 (Itügen/Etügen) — 蒙古大地女神
 
 - **文化：** 蒙古神話 (Mongolian Mythology)，薩滿教傳統與史詩傳統

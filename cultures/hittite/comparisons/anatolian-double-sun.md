@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: hittite
+layer: synthesis
+---
 # 雙重太陽——安納托利亞的日間太陽與地下太陽女神
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 前言
 
@@ -56,7 +63,7 @@
 
 全球太陽神大致可分為男神（印歐、埃及、美索不達米亞、瑪雅）與女神（安納托利亞、日本、阿伊努、部分日耳曼）。西臺的雙太陽皆為女神的安排使其在太陽神話學中極為突出。學者推測這與安納托利亞原始母系社會的持續影響有關——即使在西臺帝國變成父權國家後，最高宇宙力量仍保留了女性特質。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Beckman, Gary. *Hittite Myths*. 2nd ed., Scholars Press, 1991.
 - Haas, Volkert. *Geschichte der hethitischen Religion*. Brill, 1994.

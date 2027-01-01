@@ -1,3 +1,9 @@
+---
+type: story
+culture: incan
+layer: sourced
+verification: unverified
+---
 # 印卡里傳說 (Inkarrí)
 
 - **文化：** 印加神話 (Incan Mythology)

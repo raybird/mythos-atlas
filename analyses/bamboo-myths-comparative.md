@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 竹子神話的跨文化比較分析：從創世母胎到宇宙之柱
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -96,7 +102,7 @@
 
 在生態危機與文化均質化的當代，重新審視竹子神話的深層智慧——竹的韌性、適應性、中空而能容物的精神——或許能為人類提供一則關於如何在變動中保持內在堅韌的古老寓言。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Beckwith, Martha. *Hawaiian Mythology*. Yale University Press, 1940.
 2. Cole, Mabel Cook. *Philippine Folk Tales*. Chicago: A. C. McClurg & Co., 1916.

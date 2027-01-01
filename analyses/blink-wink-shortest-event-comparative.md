@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 眨之隙：眨眼、瞬目與最短事件的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Gap of the Blink: Blinking, Winking, and the Shortest Event in Cross-Cultural Myth
 
@@ -98,7 +104,7 @@
 
 西方有句話說「 blink and you miss it 」——眨眼間你就錯過了。神話學要反過來讀這句話：正因為你眨了眼，你才有「之間」可以談；正因為世界會短暫中斷，復活、悟道與啟示才可能被設想為「在一瞬之間」發生。敵人的眯眼是共謀，神的眯眼是寬容，而你的眨眼，是一整部時間尺度史在你眼皮上一秒的綵排。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Blinking — Wikipedia（存取於 2026-11；含半自主眨眼、眼輪匝肌與上瞼提肌、100–150 ms 與 100–400 ms、microsleep >1000 ms、嬰兒 1–2 次／分、成人約 17 次／分、閱讀 4–5 次／分）
 2. Nakano, T. et al. (2013). Blink-related momentary activation of the default mode network while viewing videos. *PNAS*, 110(2), 702–706.

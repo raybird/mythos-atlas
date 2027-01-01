@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: vietnamese
+layer: synthesis
+---
 # 水神信仰跨文化比較：越南水域神靈與世界水神
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 越南神話 vs 印度神話 vs 中國神話 vs 希臘神話 vs 北歐神話 vs 美索不達米亞神話
 
@@ -52,7 +59,7 @@ Thủy Tinh 作為越南水神的代表，其角色與世界神話中的「混�
 
 Thủy Tinh 的故事與這些神話共享「秩序 vs 混沌」的 Chaoskampf 原型，但其獨特之處在於：這不是一次性的勝利，而是年復一年的循環——它反映了紅河三角洲每年雨季的真實洪水經驗，而非一次性的宇宙創世事件。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Nguyễn Đổng Chi, *Kho Tàng Truyện Cổ Tích Việt Nam*
 - Đinh Gia Khánh, *Văn Hóa Dân Gian Việt Nam*

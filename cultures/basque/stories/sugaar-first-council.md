@@ -1,3 +1,9 @@
+---
+type: story
+culture: basque
+layer: sourced
+verification: unverified
+---
 # 蘇加爾的第一次議會：巴斯克律法的神聖起源
 
 - **文化：** 巴斯克神話 (Basque Mythology)

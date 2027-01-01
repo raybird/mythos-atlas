@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # Chak Ek'（察克·艾克）
 
 - **文化：** 瑪雅神話（馬雅文明，古典—後古典時期）

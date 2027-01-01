@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 水占術：跨文化的水面占卜神話與實踐
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Hydromancy: Cross-Cultural Water Divination Myths and Practices
 
@@ -135,7 +141,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Del Rio, M. A. *Disquisitiones Magicarum* (Liber Secundus). 1599–1600.
 2. Pausanias. *Description of Greece*, Book 2 (Attica) and Book 9 (Boeotia), 2nd century CE.

@@ -1,3 +1,10 @@
+---
+type: culture
+culture: aboriginal
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 澳洲原住民神話 (Aboriginal Australian Mythology)
 
 - **區域：** 大洋洲—澳洲

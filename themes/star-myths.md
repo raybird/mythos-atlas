@@ -1,3 +1,9 @@
+---
+type: theme
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 星辰神話與天文信仰
 ## Star Myths and Celestial Beliefs
 

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 奧里沙附身與神明降臨：約魯巴與日本神道教的神人媒介比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 約魯巴神話 vs. 日本神話 (Yoruba vs. Japanese Mythology)
 
@@ -78,7 +85,7 @@
 - 神人關係的宇宙論框架
 - 非裔散居宗教與亞洲宗教的結構性平行
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Johnson, Oyekan Owomoyela. *Yoruba Prophets: Prophecy in the Early History of a West African People*. Wiesbaden: Franz Steiner Verlag, 1982.
 - Lambek, Michael. *Knowledge and Practice in Mayotte: The Local Description of an African Society*. Toronto: University of Toronto Press, 1993.

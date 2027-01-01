@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 伊克斯皮亞科克 (Ixpiyacoc / Xpiyacoc) — 創世祖父與預言之神
 
 - **文化：** 馬雅神話 (Mayan Mythology)

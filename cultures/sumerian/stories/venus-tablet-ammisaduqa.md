@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 阿米薩杜卡金星泥板 (The Venus Tablet of Ammisaduqa)
 
 - **文化：** 蘇美—巴比倫神話 (Sumerian-Babylonian Mythology)

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mongolian
+layer: synthesis
+---
 # 跨文化比較：地母神——大地母親的全球面貌
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -61,7 +68,7 @@
 
 蒙古的亦突艮代表了一種「非擬人化的地母神」傳統——她不具有人類的形式與情感，她就是大地。這與農耕文明中擬人化、具有神話傳記的地母神（德墨忒爾）形成了鮮明的對照。兩種地母神都滿足了人類對大地之母的崇拜需求——但前者通過直接敬畏自然來表達，後者則通過敘事與形象來理解。天父地母的二元結構則橫跨各大洲，可能是人類認知中最古老的神話框架之一。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Heissig, Walther. *The Religions of Mongolia*. University of California Press, 1980.
 - Banzarov, Dorji. *The Black Faith or Shamanism Among the Mongols*. 1846.

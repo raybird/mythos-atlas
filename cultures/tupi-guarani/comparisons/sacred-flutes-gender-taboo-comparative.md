@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: tupi-guarani
+layer: synthesis
+---
 # 神聖樂器與性別禁忌比較：尤魯帕里號角及其跨文化平行
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -59,7 +66,7 @@
 
 尤魯帕里的神聖號角禁忌並非孤立的亞馬遜現象，而是人類社會普遍存在的「性別化聲音權威」結構的多種表現之一。從比較神話學的視角來看，這些傳統展示了同一個核心命題：一個社會如何透過控制「聽覺經驗」來維繫權力結構與知識傳承。圖皮-瓜拉尼版本的獨特貢獻在於，它的禁忌敘事與神聖號角的儀式實踐至今仍保留著相當的完整性——這使我們得以觀察一個活的（而非考古的）神話-儀式系統如何實際運作。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Clastres, Pierre. *Society Against the State: Essays in Political Anthropology*. 1974.
 - Hugh-Jones, Stephen. *The Palm and the Pleiades: Initiation and Cosmology in Northwest Amazonia*. 1979.

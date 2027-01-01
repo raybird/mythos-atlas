@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 奇斯塔 (Chista / Čistā)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

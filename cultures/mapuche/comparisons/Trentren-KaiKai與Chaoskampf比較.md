@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mapuche
+layer: synthesis
+---
 # 山蛇戰海蛇：Chaoskampf 混沌之戰比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較：馬普切神話 vs 其他文化
 
@@ -27,7 +34,7 @@ Trentren 與 Kai-Kai 的故事與印歐神話的 Chaoskampf 有多個關鍵差�
 
 3. **倫理審判功能**：在馬普切版本中，Trentren 不只是防禦者，同時也是道德審判者——祂在洪水中測試人類是否遵守 Admapu，並懲罰不義之人。這種「神蛇作為道德執行者」的功能在中國應龍協助大禹治水的故事中有平行對應，但比較少見於其他 Chaoskampf 神話。
 
-### 參考來源
+### 延伸閱讀（AI 列出，未查證）
 
 1. Alonso de Ovalle, *Histórica relación del Reyno de Chile* (1646) — 最早記錄馬普切神話的歐洲文獻
 2. Tom Dillehay, *Monuments, Empires, and Resistance: The Araucanian Polity and Ritual Narratives* (2007) — 安地斯南部考古與神話重建研究

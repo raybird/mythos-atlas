@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: incan
+layer: synthesis
+---
 # 跨文化比較：印加 Uku Pacha 與埃及 Duat——地下世界的兩種宇宙藍圖
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 核心比較——地理與道德的雙重平行
 
@@ -54,7 +61,7 @@ Inti 與 Supay、Ra 與 Apophis 的日夜鬥爭是兩個神話之間最引人注
 
 這個比較顯示：神話結構的共通性雖令人驚嘆，但每個文明在共享的結構內填充的價值判斷與世界觀細節才是理解該文明思維方式的真正鑰匙。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Urton, G. (1999). *Inca Myths*. University of Texas Press.
 - Taylor, G. (1980). "Supay: El Dios del Más Allá en el Mundo Andino." *Bulletin de l'Institut Français d'Études Andines*.

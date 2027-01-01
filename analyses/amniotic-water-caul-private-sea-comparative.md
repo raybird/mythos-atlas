@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 水之私海：羊水、胎膜與出生前的水界——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Private Sea: Amniotic Fluid, the Caul, and the Prenatal Water-World in Cross-Cultural Myth
 
@@ -106,7 +112,7 @@
 | 24 | 阿爾巴尼亞神話 | *dragua* 對 *kulshedra* | 回歸水域完成再生 | 守護與毀滅同源 |
 | 25 | 當代產科 | 羊水穿刺、胎兒尿液、超音波 | 液體成遺傳與風險文本 | 命運改寫為判讀報告 |
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Museo de Ecología Humana. 2022. “Born with a caul.” https://museoecologiahumana.org/en/obras/born-with-a-caul
 2. Doja, Albert. 2005. “Mythology and Destiny.” *Anthropos* 100: 449–462. https://www.inlibra.com/document/download/pdf/uuid/da801089-635d-3dcb-a87f-0effdb726027

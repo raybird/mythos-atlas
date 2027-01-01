@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: minoan
+layer: synthesis
+---
 # 雙斧（Labrys）跨文化比較——從克里特到中國的權力象徵
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -51,7 +58,7 @@ Vajra的演變路徑展示了神聖武器如何從物質工具轉化為抽象哲
 
 然而，在其他所有比較文明中，雙刃武器/斧鉞都是男性權力的象徵：中國的鉞由王或將軍持有；印度的Vajra由因陀羅（男性雷神）持有；凱爾特的戰斧由戰士持有。米諾斯的「女性使用雙斧」是一個獨特的例外——它進一步證實了米諾斯宗教的女性中心特質。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Evans, Arthur. *The Palace of Minos at Knossos*. Macmillan, 1921-1935, Vol. I, pp. 728-736.
 - Gimbutas, Marija. *The Language of the Goddess*. Harper & Row, 1989, pp. 144-165.

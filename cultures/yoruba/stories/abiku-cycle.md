@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 阿比庫的循環 (The Abíkú Cycle)
 
 - **文化：** 約魯巴神話

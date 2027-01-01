@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 齊普之禮 — 馬雅獵人的神聖狩獵祭典 (The Rite of the Zip)
 
 - **文化：** 馬雅神話 (Mayan Mythology)

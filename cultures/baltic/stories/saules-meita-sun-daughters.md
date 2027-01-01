@@ -1,3 +1,9 @@
+---
+type: story
+culture: baltic
+layer: sourced
+verification: unverified
+---
 # 太陽的女兒們（Saulės dukterys）
 
 - **文化：** 波羅的神話（立陶宛／拉脫維亞）

@@ -1,3 +1,9 @@
+---
+type: god
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 奧里沙・奧納 (Ọ̀rìṣà Ọ̀nà)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

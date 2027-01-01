@@ -1,3 +1,9 @@
+---
+type: god
+culture: siberian
+layer: sourced
+verification: unverified
+---
 # 庫拜霍屯 (Kuubai-khotun / Кубай-хотун)
 
 - **文化：** 西伯利亞神話 (Siberian Mythology, Yakut/Sakha)

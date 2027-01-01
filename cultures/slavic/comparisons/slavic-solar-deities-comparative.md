@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: slavic
+layer: synthesis
+---
 # 斯拉夫太陽神譜：Svarog、Dazbog、Khors 跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較前言
 
@@ -43,7 +50,7 @@ Khors 是斯拉夫三重太陽中最神秘的一位——他的名諱可能源�
 
 斯拉夫的太陽神不是一位而是三位，形成了印歐神話中最為獨特的「太陽三重奏」。Svarog 作為印歐天父的鐵匠變體，Dazbog 作為太陽「賜予」功能的人格化，Khors 作為太陽運動的純粹象徵——三者各有其歷史層次：Svarog 可追溯至原始印歐的 \*Dyḗus，Dazbog 為斯拉夫本土對太陽的感恩理解，Khors 則見證了斯拉夫與伊朗語民族的深度文化交流。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Gieysztor, Aleksander. *Mitologia Słowian* (1982/2006)
 - Brückner, Aleksander. *Mitologia słowiańska* (1918)

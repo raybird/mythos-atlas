@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 約魯巴奧里沙與日本神道：神靈階序與附身實踐的比較 (Yoruba Orishas and Japanese Shinto Kami: Divine Hierarchies and Possession Practices)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **比較文化：** 約魯巴神話 ↔ 日本神道
 
@@ -61,7 +68,7 @@
 | 現代傳承 | Santería / Candomblé diaspora | 國家神道 → 民間宗教 |
 | 世界遺產 | Osogbo 聖林 | 伊勢神宮 / 出雲大社 |
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《約魯巴神靈附身研究》(William R. Bascom, 1944)
 - 《日本民間宗教中的附身現象》(佐佐木宏幹, 1984)

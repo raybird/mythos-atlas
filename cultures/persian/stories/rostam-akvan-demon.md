@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 魯斯塔姆與惡魔阿克萬——波斯英雄的深海試煉
 
 - **文化：** 波斯神話（伊朗）

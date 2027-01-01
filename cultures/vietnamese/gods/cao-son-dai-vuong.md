@@ -1,3 +1,10 @@
+---
+type: god
+culture: vietnamese
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Cao Sơn Đại Vương（高山大王）
 
 - **文化：** 越南神話 (Vietnamese Mythology)

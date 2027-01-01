@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: armenian
+layer: synthesis
+---
 # 建國神話與射日英雄：Hayk-Bel vs 羅慕路斯 vs 哈努曼 vs 突厥 Ashina
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -50,7 +57,7 @@ Hayk 的故事被設定為**永恆反覆**——每年 Hayots（亞美尼亞人�
 - 天神後裔與王權合法性
 - 聖山與世界中心
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Russell, J.R. "Hayk and the Haykazuni Dynasty in the Light of New Soviet Evidence." In *Armenian Review*, 44:1-2, 1991, pp. 1-40.
 2. Khorenatsi, M. *Patmutiwn Hayots*, Book I, Ch. 14-15. Trans. R.W. Thomson. Cambridge, 1978.

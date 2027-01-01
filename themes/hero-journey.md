@@ -1,3 +1,9 @@
+---
+type: theme
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 英雄之旅：神話原型的全球比較
 ## Hero's Journey: The Monomyth Across Cultures
 

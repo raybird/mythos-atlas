@@ -1,3 +1,9 @@
+---
+type: god
+culture: scythian
+layer: sourced
+verification: unverified
+---
 # Colaxais — 斯基泰始祖王與金器守護者
 
 - **文化：** 斯基泰神話 (Scythian Mythology)

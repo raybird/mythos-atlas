@@ -1,3 +1,9 @@
+---
+type: story
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # 婆倍湖的傳說（Sự tích Hồ Ba Bể）
 
 - **文化：** 越南神話（北越民間傳說）

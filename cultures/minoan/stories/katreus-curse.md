@@ -1,3 +1,9 @@
+---
+type: story
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # 卡特柔斯的王權詛咒 — 神諭弒親的克里特悲劇
 
 ## 故事背景

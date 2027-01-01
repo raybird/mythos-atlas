@@ -1,3 +1,9 @@
+---
+type: god
+culture: ainu
+layer: sourced
+verification: unverified
+---
 # Rera Kamuy — 風神雷拉·卡穆伊
 
 Rera Kamuy（雷拉·卡穆伊）是阿伊努神話中的風神，掌控風、天氣與季節轉變，也是乘風傳遞 Kamuy 旨意給人類的訊息者。Rera 一名本身即「風」之義，在 Kamuy Yukar（神謠）中常以年輕男子的形象現身，與其兄長火神 Kamuy-huci（阿佩·富奇）及山神體系保持緊密關係。

@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 馬茲達克起義——波斯社會革命與神話化敘事
 
 - **文化：** 波斯神話（Persian / Zoroastrian Mythology）

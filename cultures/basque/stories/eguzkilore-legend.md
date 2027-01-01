@@ -1,3 +1,9 @@
+---
+type: story
+culture: basque
+layer: sourced
+verification: unverified
+---
 # 太陽花護符：埃古斯基洛雷的起源傳說
 
 - **文化：** 巴斯克神話 (Basque Mythology)

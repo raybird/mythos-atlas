@@ -1,3 +1,9 @@
+---
+type: god
+culture: indigenous-americas
+layer: sourced
+verification: unverified
+---
 # 初人初女 (Áłtsé Hastiin / Áłtsé Asdzą́ą́) — 納瓦荷創世始祖
 
 - **文化：** 美洲原住民神話 (Indigenous American Mythology)，納瓦荷（Navajo／Diné）傳統

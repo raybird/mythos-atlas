@@ -1,3 +1,9 @@
+---
+type: story
+culture: scythian
+layer: sourced
+verification: unverified
+---
 # 蛇足女神與 Heracles
 
 - **文化：** 斯基泰神話 (Scythian Mythology)／希臘神話 (Greek Mythology)

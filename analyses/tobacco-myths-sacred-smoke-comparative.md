@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖煙草：獻祭之霧與幻視之門——跨文化神話中的煙草
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -84,7 +90,7 @@ pituri 的珍貴在於它的生產與貿易網絡。穆里根河（Mulligan Rive
 
 煙草的神話史，是一部「煙霧的雙向旅行」的歷史。在美洲與大洋洲，煙草是人類與靈界之間最尋常、最莊嚴的橋梁：契羅基人以煙送上祈禱，馬雅人以煙餵養諸神，阿茲特克人以煙締結契約，瓦勞薩滿以煙醫治病體，澳洲老者以煙開啟幻視，中國文人以煙寄託相思。當這株植物橫渡大西洋進入舊大陸，它卻被統治者與教會妖魔化為「無底深淵的冥河煙」，成為神聖與褻瀆之間一條被激烈爭奪的界線。然而無論被賦予何種價值，煙草在所有這些文化中都指向同一個核心事實：**人類需要一種讓煙霧升起的植物，來象徵性地完成從此岸到彼岸、從肉身到靈界的過渡**。它既是獻祭之霧，也是幻視之門——這是煙草在神話學上無法被取代的位置。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Mooney, J. *Myths of the Cherokee*. Nineteenth Annual Report of the Bureau of American Ethnology, 1897–98, Part I. Washington: Government Printing Office, 1900（其中第六則〈How They Brought Back the Tobacco〉）
 - Robicsek, F. *The Smoking Gods: Tobacco in Maya Art, History, and Religion*. Norman: University of Oklahoma Press, 1978（Michael D. Coe 序）

@@ -1,3 +1,10 @@
+---
+type: god
+culture: nubian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 庫施的王室祭祀與祖先
 
 庫施王國（首都重心先在納塔帕一帶，後在麥羅埃）的王權與神廟、王陵緊密相連。現有知識主要來自王室銘文、神廟浮雕和墓葬發掘，神話敘事很少。

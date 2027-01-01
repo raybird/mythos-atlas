@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: inuit
+layer: synthesis
+---
 # 風與意識：因紐特 Sila 與全球風神跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -79,7 +86,7 @@ Oya 與 Sila 的比較揭示了「風」在不同文化中的截然不同象徵�
 - 《原初編年史》中 Stribog 的記載
 - 約魯巴 Ifá 占卜文獻中 Oya 的相關 Odù
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Nuttall, Mark. "Sila and the Concept of World among the Polar Inuit." *Études/Inuit/Studies* 18, no. 1-2 (1994): 81-98.
 - Rasmussen, Knud. *The Intellectual Culture of the Iglulik Eskimos*. Copenhagen: Gyldendalske Boghandel, 1929.

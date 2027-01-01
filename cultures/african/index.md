@@ -1,3 +1,10 @@
+---
+type: culture
+culture: african
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 非洲諸神話 (African Mythologies)
 
 - **區域：** 撒哈拉以南非洲

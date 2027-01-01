@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 血之溢：鼻衄、自出之血與不可自主的徵兆——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Nosebleed, Unbidden Blood, and the Involuntary Portent: A Comparative Mythology
 
@@ -83,7 +89,7 @@
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. *Huangdi Neijing* / 《黃帝內經》相關鼻衄、衄血辨治傳統；參見華莉、董雪峰、李雲英，〈淺談《黃帝內經》對鼻出血的辨治〉，《新中醫》，2007。  
 2. Hippocrates / Hippocratic Corpus, *Aphorisms* and related passages on epistaxis and menstruation; see classical discussions of vicarious menstruation in Greek medicine.  

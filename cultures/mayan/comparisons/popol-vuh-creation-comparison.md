@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 《波波爾·烏》創世神話的跨文化比較 (Popol Vuh Creation: Global Comparison)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 馬雅神話 (Mayan Mythology)
 
@@ -41,7 +48,7 @@
 
 《波波爾·烏》的創世敘事雖有其中美洲獨特的文化色彩（玉米、球賽、冥界考驗），但核心創世結構（原始混沌 → 言語創造 → 多次人類試驗 → 洪水毀滅 → 成功創造）與全球創世神話共享深層的共通模式，尤其與美索不達米亞創世及聖經創世的基因性親緣值得注意。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - *Popol Vuh*, translated by D. Tedlock, 1996
 - Christenson, A.J. *Popol Vuh*, 2007

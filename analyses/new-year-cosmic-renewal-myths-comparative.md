@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 新年與宇宙更新神話跨文化比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## New Year and Cosmic Renewal in World Mythology: A Comparative Analysis
 
@@ -85,7 +91,7 @@ Zoroastrian Nowruz 也帶有此元素：在古波斯傳統中——Nowruz 期間
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Eliade, M. (1954). *The Myth of the Eternal Return: Cosmos and History*. Princeton University Press.
 - Eliade, M. (1959). *The Sacred and the Profane: The Nature of Religion*. Harcourt.

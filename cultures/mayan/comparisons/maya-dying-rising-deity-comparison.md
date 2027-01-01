@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 瑪雅玉米神復活與跨文化「死後復生神」比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Comparative Analysis: The Dying-and-Rising Deity Motif across Cultures
 
@@ -59,7 +66,7 @@ James George Frazer 在《金枝》（The Golden Bough, 1890）中將死後復�
 - Christenson, A. J. (2007). *Popol Vuh: Sacred Book of the Quiché Maya People*. Norman: University of Oklahoma Press.
 - Miller, M. E. & Taube, K. (1993). *The Gods and Symbols of Ancient Mexico and the Maya*. London: Thames & Hudson.
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Frazer, J. G. (1890). *The Golden Bough*. London: Macmillan.
 - Campbell, J. (1949). *The Hero with a Thousand Faces*. New York: Pantheon Books.

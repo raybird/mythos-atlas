@@ -1,3 +1,9 @@
+---
+type: story
+culture: ainu
+layer: sourced
+verification: unverified
+---
 # 貓頭鷹與人類的約定—阿伊努陸地守護神的契約
 
 - **文化：** 阿伊努神話（Ainu Mythology）

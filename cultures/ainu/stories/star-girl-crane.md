@@ -1,3 +1,9 @@
+---
+type: story
+culture: ainu
+layer: sourced
+verification: unverified
+---
 # 星女與鶴：天鵝處女的阿伊努版本
 
 ## The Star Maiden and the Crane: An Ainu Swan Maiden Tale

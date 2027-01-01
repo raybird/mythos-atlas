@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: caucasian
+layer: synthesis
+---
 # 音樂英雄跨文化比較：以樂創世與以樂求婚
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Comparative Analysis of Musical Heroes
 
@@ -56,7 +63,7 @@
 
 音樂英雄的比較顯示：音樂在人類神話中從不是純粹的美學——它是媒介（阿特薩馬茲）、是超越（俄耳甫斯）、是創世（維納莫寧）、是本體（黑天）、是秩序（中國樂律）。高加索的阿特薩馬茲提供了一個罕見的「美滿型」音樂英雄樣本，與希臘的悲劇型、芬蘭的薩滿型、印度的顯現型、中國的制度型音樂英雄相互對照，構成一幅完整的「以樂通神」的跨文化圖景。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Colarusso, J. (trans.) (2002). *Nart Sagas from the Caucasus*. Princeton: Princeton University Press.
 - Burkert, W. (1985). *Greek Religion*. Cambridge: Harvard University Press.（俄耳甫斯與冥界）

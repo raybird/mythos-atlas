@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: etruscan
+layer: synthesis
+---
 # 伊特魯里亞－希臘－羅馬：地中海三角神話的影響與嬗變 (The Mediterranean Mythological Triangle: Etruscan, Greek, and Roman)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)
 
@@ -65,7 +72,7 @@ Hercle（Heracles）是理解此過程的最佳案例：
 
 忽略伊特魯里亞，就無法真正理解羅馬宗教——套用 Pallottino 的經典表述：「Roma sine Etruscis non intellegitur。」（沒有伊特魯里亞人就無法理解羅馬。）
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - de Grummond, N.T. *Etruscan Myth, Sacred History, and Legend*, 2006
 - Pallottino, M. *The Etruscans*, 1975

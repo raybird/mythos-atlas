@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 巨人的石頭——世界神話中的巨石建築解釋
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、導論
 
@@ -83,7 +89,7 @@
 
 巨石建造神話是人類面對巨大物質遺產時發展出的集體認知策略。從希臘獨眼巨人的工匠傳說到安地斯神靈一夜之間的建造，從北歐的建築契約到凱爾特的英雄對決——各大文明以其獨特的世界觀解釋了同一現象。其共同結構是：人類將那些無法解釋的技術成就歸因於一段已經終結的、擁有超人力量的歷史時期。此結構在現代以「外星人建造金字塔」或「失落文明」的形式繼續存活——巨石神話從未真正退場，它只是改變了載體。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Pausanias. *Description of Greece*. trans. W. H. S. Jones. Loeb Classical Library.（關於梯林斯的 Cyclopean 城牆，Book II.16.5）
 2. Snorri Sturluson. *Edda: Prologue and Gylfaginning*. trans. A. Faulkes. Oxford University Press, 1982.（Masterbuilder 神話，Ch. 42）

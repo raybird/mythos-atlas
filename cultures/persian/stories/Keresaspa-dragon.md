@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 克雷薩斯帕斬蛇 (Keresaspa Slays the Horned Serpent)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

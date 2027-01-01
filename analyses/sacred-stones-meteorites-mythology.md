@@ -1,4 +1,11 @@
+---
+type: analysis
+layer: synthesis
+---
 # 聖石與隕石：跨文化神話中的石頭崇拜
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
+
 ## Sacred Stones and Meteorites: Litholatry in World Mythology
 
 ## 摘要
@@ -133,7 +140,7 @@ Baetylus（希臘語 βαίτυλος，源於閃米特語 bethel =「神的房�
 
 石頭神話的跨文化比較揭示了人類對物質世界的精神分類：石頭既不是活的（不是動物也不是植物），也不是死的（它在地質時間尺度上生長的）。石頭在神聖的分類學上佔有獨特的「閾限」位置——這就是為什麼它既可以做為世界中心、也可以做為界碑、也可以做為生命容器、也可以做為死亡懲罰。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Eliade, M. *Patterns in Comparative Religion*, 1958（石頭神聖性章節）
 - Frazer, J.G. *The Golden Bough*, 1922（石化與石頭崇拜）

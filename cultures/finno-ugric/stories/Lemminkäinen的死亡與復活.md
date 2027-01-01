@@ -1,3 +1,9 @@
+---
+type: story
+culture: finno-ugric
+layer: sourced
+verification: unverified
+---
 # Lemminkäinen的死亡與復活 (Lemminkäisen kuolema ja herääminen)
 
 - **文化：** 芬蘭-烏戈爾神話 (Finno-Ugric Mythology)

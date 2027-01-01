@@ -1,3 +1,9 @@
+---
+type: god
+culture: tupi-guarani
+layer: sourced
+verification: unverified
+---
 # 特胡·雅瓜 (Teju Jagua)：洞穴火神與寶藏之主
 
 - **文化：** 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology)

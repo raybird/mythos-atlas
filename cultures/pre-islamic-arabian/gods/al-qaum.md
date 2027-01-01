@@ -1,3 +1,9 @@
+---
+type: god
+culture: pre-islamic-arabian
+layer: sourced
+verification: unverified
+---
 # Al-Qaum (阿爾·考姆) — 納巴泰的戰爭之夜神、商旅守護者
 
 - **文化：** 前伊斯蘭阿拉伯神話 (Pre-Islamic Arabian Mythology)

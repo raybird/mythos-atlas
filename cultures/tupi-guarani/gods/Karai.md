@@ -1,3 +1,10 @@
+---
+type: god
+culture: tupi-guarani
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 卡拉伊 (Karaí)
 
 - **文化：** 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology)

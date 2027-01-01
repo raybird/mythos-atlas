@@ -1,3 +1,10 @@
+---
+type: story
+culture: vietnamese
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 山神如何成為村社守護神：越南的城隍信仰 (Thành hoàng làng)
 
 - **文化：** 越南神話 (Vietnamese Mythology)

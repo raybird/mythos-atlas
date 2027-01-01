@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 伊什塔蘭 (Ištaran / Ishtaran)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

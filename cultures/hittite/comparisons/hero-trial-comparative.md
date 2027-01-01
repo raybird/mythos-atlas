@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: hittite
+layer: synthesis
+---
 # 跨文化比較：英雄試煉神話 — 從西臺的 Illuyanka 到希臘的赫拉克勒斯
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -95,7 +102,7 @@
 
 西臺的 Illuyanka 敘事是英雄試煉神話的早期典範。它在結構上確立了「失敗→策略→犧牲→勝利」的敘事模板，這一模板在希臘、印度、北歐與日本的英雄神話中反覆出現。西臺版本最獨特的貢獻在於其「雙版本」結構——策略版與犧牲版同時存在，為同一個英雄勝利提供了兩種截然不同的宇宙觀解釋：一種是樂觀的（智慧必然戰勝混沌），另一種是悲劇的（秩序的重建必須以血為代價）。這種雙重性在其他文化的英雄試煉中極為罕見，是赫梯宗教思想對世界神話學的獨特貢獻。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Gary Beckman, *Hittite Myths*, 2nd ed., Scholars Press, 1991.
 - Harry A. Hoffner Jr., *Hittite Myths*, SBL Writings from the Ancient World, 1990.

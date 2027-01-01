@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 杜姆茲之夢 (Dumuzi's Dream)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

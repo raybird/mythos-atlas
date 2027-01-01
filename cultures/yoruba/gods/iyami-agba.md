@@ -1,3 +1,9 @@
+---
+type: god
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # Ìyámi Àgbá (Ìyá Mọjága / The Great Mother)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

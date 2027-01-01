@@ -1,3 +1,9 @@
+---
+type: god
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 阿耶拉拉 (Ayelala)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

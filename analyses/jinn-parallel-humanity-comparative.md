@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 無形的他者：鎮尼（Jinn）與「平行凡人性」神話的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Invisible Other: Jinn and the Myth of "Parallel Humanity" Across Cultures
 
@@ -59,7 +65,7 @@
 | 守護中介 | genius、daimon、地靈 | 一對一護衛 | 非道德主體 | 羅馬家神、蘇格拉底之神靈 |
 | 墮落天使 | Tuatha Dé 理性化版、基督教 demon | 實際共存但神學上「墮落」 | 有限 | 修道史家筆下的仙族 |
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - 《古蘭經》：15:26-27、18:50、38:76、55:15、34:12-14、51:56、72:1-28 等章節。
 - 《一千零一夜》（Alf Layla wa-Layla）．阿拉伯—波斯民間敘事集．中古。

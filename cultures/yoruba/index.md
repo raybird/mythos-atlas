@@ -1,3 +1,10 @@
+---
+type: culture
+culture: yoruba
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 約魯巴神話 (Yoruba Mythology)
 
 - **區域：** 西非—奈及利亞/貝南

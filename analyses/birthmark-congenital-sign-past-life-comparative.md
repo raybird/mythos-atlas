@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 胎之印：胎記、先天斑痕與被讀出的前身——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、論題與三條否定性起點
 
@@ -87,7 +93,7 @@
 
 第三，**現代醫學沒有終結胎記神話，而是接管了部分認證權**。當「蒙古斑」被改名為先天性真皮黑素細胞增生症，醫學移除了人種學污名，卻也宣告：這塊斑的合法來源是胚胎發育，不是祖母的手掌或前世的刀傷。胎記因此仍是神話學對象——因為圍繞它的爭論，始終是關於誰有權決定身體印記從何而來、屬於誰、意味著什麼。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Ian Stevenson, *Reincarnation and Biology: A Contribution to the Etiology of Birthmarks and Birth Defects*, 2 vols. (Praeger, 1997).
 2. Ian Stevenson, “Birthmarks and Birth Defects Corresponding to Wounds on Deceased Persons,” *Journal of Scientific Exploration* 7:4 (1993): 403–410.

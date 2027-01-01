@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 曆法循環比較：馬雅長紀曆與印度宇宙循環 (Yugas)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -40,7 +47,7 @@
 
 兩種文明都拒絕直線進步的歷史觀——歷史不是走向終點的過程，而是不斷重複的循環。在現代環保運動中，這兩種循環時間觀被重新審視，被認為比西方工業文明的直線進步論更適合描述可持續發展。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Anthony Aveni,《古馬雅天文學》(Skywatchers of Ancient Mexico), 1980
 - Sylvianne Léon,《馬雅宇宙》(L'Univers Maya), 1998

@@ -1,3 +1,9 @@
+---
+type: story
+culture: armenian
+layer: sourced
+verification: unverified
+---
 # 阿赫塔馬爾——凡湖上的火炬與絕望的愛
 
 - **文化：** 亞美尼亞神話／民間傳說（Armenian Mythology/Folklore），凡湖（Lake Van）地區傳說

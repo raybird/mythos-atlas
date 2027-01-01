@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 觀世音的旅行：從 Avalokiteśvara 到觀音、Kannon 與堅熱斯
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
 
 ## 一、同一位菩薩，不同的故事
 

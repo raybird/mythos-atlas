@@ -1,3 +1,9 @@
+---
+type: story
+culture: caucasian
+layer: sourced
+verification: unverified
+---
 # 薩法的爐灶與誓言 — 納爾特的契約之神
 
 - **文化：** 高加索神話 — 納爾特史詩（Caucasian Mythology — Nart Sagas）

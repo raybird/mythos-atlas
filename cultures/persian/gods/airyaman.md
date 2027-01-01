@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 艾里亞曼 (Airyaman)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

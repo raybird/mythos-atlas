@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 阿沙·瓦希什塔 (Aša Vahišta) — 波斯至高真理之神
 
 - **文化：** 波斯神話 (Persian Mythology)，瑣羅亞斯德教傳統

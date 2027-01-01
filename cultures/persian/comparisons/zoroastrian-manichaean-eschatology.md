@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: persian
+layer: synthesis
+---
 # 瑣羅亞斯德教與摩尼教末世論比較 (Zoroastrian and Manichaean Eschatology)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **比較文化：** 波斯神話 (Persian / Zoroastrian Mythology) ↔ 摩尼教 (Manichaeism)
 
@@ -68,7 +75,7 @@
 - 基督教的「啟示錄」（Apocalypse of John）→ 共享的末世論結構
 - 諾斯替主義的「靈知」（Gnosis）→ 通過知識解脫的機制
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - 《阿維斯塔》〈萬迪達德〉(Vendidad)第19章——末世論
 - 《班達希申》(Bundahishn)第30-34章——世界更新

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: aboriginal
+layer: synthesis
+---
 # 澳洲原住民靈魂觀與冥界跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較對象
 
@@ -64,7 +71,7 @@
 
 在許多澳洲部落中——個人的影子（Kia）被視為靈魂的視覺表現。踩到一個人的影子被視為對這個人的靈魂攻擊——因此踏影被嚴格禁止。此觀念與古希臘人認為影子是死者靈魂的弱化形象——以及漢代以前中國人認為影子是魂魄的一部分——具有一致性。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Stanner, W. E. H. (1979). *White Man Got No Dreaming: Essays 1938–1973*. Canberra: ANU Press.
 - Berndt, R. M. & Berndt, C. H. (1989). *The Speaking Land: Myth and Story in Aboriginal Australia*. Melbourne: Penguin.

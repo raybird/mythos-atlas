@@ -1,3 +1,10 @@
+---
+type: god
+culture: philippine
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 迪安·瑪薩蘭塔（Dian Masalanta）
 
 - **文化：** 菲律賓神話 (Philippine Mythology)

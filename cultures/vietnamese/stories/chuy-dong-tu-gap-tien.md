@@ -1,3 +1,9 @@
+---
+type: story
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # 褚童子遇仙：貧窮漁夫的奇緣
 
 - **文化：** 越南神話 (Vietnamese Mythology)

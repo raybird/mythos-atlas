@@ -1,3 +1,10 @@
+---
+type: god
+culture: siberian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 布加 (Buga)
 
 - **文化：** 通古斯神話（鄂溫克及鄰近群體）

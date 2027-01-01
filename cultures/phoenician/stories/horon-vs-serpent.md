@@ -1,3 +1,9 @@
+---
+type: story
+culture: phoenician
+layer: sourced
+verification: unverified
+---
 # 荷龍戰蛇神 (Horon vs. the Serpent)
 
 - **文化：** 腓尼基/迦南神話 (Phoenician/Canaanite Mythology)

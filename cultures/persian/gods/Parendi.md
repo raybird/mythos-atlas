@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 帕倫迪 (Parendi / Payrendi) — 財富與寶藏女神
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

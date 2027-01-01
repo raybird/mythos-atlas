@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 阿格莫與市場女長老 (Agèmò àti Iyalode Ojà)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

@@ -1,3 +1,9 @@
+---
+type: god
+culture: armenian
+layer: sourced
+verification: unverified
+---
 # Aram (Արամ)
 
 - **文化：** 亞美尼亞神話 (Armenian Mythology)

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: slavic
+layer: synthesis
+---
 # 斯拉夫死者之域 Nav 與靈魂引導跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 斯拉夫（東斯拉夫、西斯拉夫、南斯拉夫民間傳統）
 - **核心概念：** Nav／Navia、Prav-Yav-Nav 三界、Veles（死者引導）、psychopomp（靈魂引導者）
@@ -59,7 +66,7 @@ Nav 與 Yav 的邊界不是牆，而是需要維護的門檻。斯拉夫喪葬�
 
 - [斯拉夫神話](../index.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Jakobson, Roman. "The Slavic God Velesъ and His Indo-European Cognates." In *Studi linguistici in onore di Vittore Pisani*. Paideia, 1969.
 - Marjanić, Suzana. "The Dyad of the Slavic Gods Veles and Perun." *Studia mythologica Slavica*, 2003.

@@ -1,3 +1,9 @@
+---
+type: god
+culture: scythian
+layer: sourced
+verification: unverified
+---
 # Kultana — 斯基泰月神
 
 - **文化：** 斯基泰神話 (Scythian Mythology)

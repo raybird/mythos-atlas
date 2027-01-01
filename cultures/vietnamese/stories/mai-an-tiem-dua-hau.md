@@ -1,3 +1,9 @@
+---
+type: story
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # 梅安漸與西瓜的起源：荒島上的文明奇蹟
 
 - **文化：** 越南神話 (Vietnamese Mythology)

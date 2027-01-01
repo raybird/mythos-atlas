@@ -1,3 +1,9 @@
+---
+type: god
+culture: armenian
+layer: sourced
+verification: unverified
+---
 # 巴爾沙敏 (Barsamin / Barshamin)
 
 - **文化：** 亞美尼亞神話 (Armenian Mythology)

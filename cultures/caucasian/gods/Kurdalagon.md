@@ -1,3 +1,9 @@
+---
+type: god
+culture: caucasian
+layer: sourced
+verification: unverified
+---
 # 庫爾達拉貢 (Kurdalagon / Kurdalægon)
 
 - **文化：** 高加索神話—納爾特史詩 (Caucasian Mythology — Nart Sagas)

@@ -1,3 +1,9 @@
+---
+type: god
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 因勒 (Inle / Erinlẹ́)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

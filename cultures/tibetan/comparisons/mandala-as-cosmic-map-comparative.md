@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: tibetan
+layer: synthesis
+---
 # 跨文化比較：壇城（Mandala）作為宇宙地圖
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -31,7 +38,7 @@
 
 在上述四傳統中，西藏壇城把「曼陀羅」從一套圖像擴張成完整的行動劇：築壇前的「淨空」儀式先將所在場域化入空性；築沙過程中音聲（咒）、色彩（沙）與形制（宮殿）三者並進；臨近完成時由金剛上師引導本尊與觀者「入住」壇城；最後再將壇城拆解入河。也正因如此，西藏壇城兼具印度式的方位宇宙學與納瓦荷式的「在場治療」，並疊加上一套只屬於它的「（無常）表演性」——它在造與毀之間，把宇宙的生成與還滅，濃縮成一次可見的儀式。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Brauen, M. (1997). *The Mandala: Sacred Circle in Tibetan Buddhism*. Serindia Publications / Shambhala.（西藏壇城分類、時輪壇城之宇宙層次「宇宙之鏡」）
 - Kramrisch, S. (1976). *The Hindu Temple*. Motilal Banarsidass.（Vāstupuruṣamaṇḍala 之「方形即大地」與 32 神配屬）

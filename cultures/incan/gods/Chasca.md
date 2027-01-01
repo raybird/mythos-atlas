@@ -1,3 +1,9 @@
+---
+type: god
+culture: incan
+layer: sourced
+verification: unverified
+---
 # 查斯卡 (Chasca) — 印加曙光與金星女神
 
 - **文化：** 印加神話 (Incan Mythology)

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: dacian
+layer: synthesis
+---
 # 達基亞聖山 Kogaionon 與跨文化宇宙山比較 (Kogaionon and the Cosmic Mountains of the World)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 達基亞/羅馬尼亞神話 (Dacian/Romanian Mythology)
 
@@ -59,7 +66,7 @@ Kogaionon 在達基亞文化中不僅是宗教場所，更是政治心臟——�
 
 Kogaionon 是全球宇宙山神話中的重要案例，其獨特性在於：(1) 冥界位於山腹而非山頂的「向下天堂」概念；(2) 王權直接通過洞穴祭祀與神溝通的強烈政治化神聖空間；(3) 達基亞人將聖山與不死信仰緊密連結——攀登 Kogaionon 不僅是政治行為，更是象徵性地進入永恆。此三點使 Kogaionon 有別於奧林帕斯（純粹的天界山）或崑崙（不可企及的神話山），而更接近北歐 Yggdrasil（以體驗與犧牲為核心的連接結構）以及美索不達米亞的廟塔（人工建造的天界階梯）。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 斯特拉波《地理學》卷七（第 3 章第 5 節：Kogaionon 聖山記載）
 - 達基亞 Sarmizegetusa Regia 考古報告（Orăștie 山脈遺址群）

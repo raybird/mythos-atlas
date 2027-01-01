@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 尋妻神話：為愛入冥的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Quest for the Lost Wife: Descent for a Loved One in Comparative Mythology
 
@@ -114,7 +120,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Apollodorus. *The Library*. Translated by J.G. Frazer. Loeb Classical Library. Cambridge: Harvard University Press, 1921.
 2. Atwood, Margaret. "Orpheus and Eurydice Cycle." In *Poems II: Poems Selected and New 1976-1986*. Boston: Houghton Mifflin, 1987.

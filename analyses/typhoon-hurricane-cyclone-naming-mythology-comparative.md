@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 怒風之名：颱風、颶風與熱帶氣旋——從 juracán 到「風痴」的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、論題與三條否定性起點
 
@@ -93,7 +99,7 @@ Maya 的 Huracán 是「天空之心」，在《Popol Vuh》中與其他創世�
 
 由此得到三項否定性結論。其一，沒有普世颱風神；中文「颱」有獨立的方言演化鏈，「希臘 Typhon→阿拉伯 ṭūfān→中文颱風」的單線家譜缺乏證據（Wu 2020）。其二，科學命名不是去神話化，而是換了一批祭司與另一種身體隱喻：Piddington 的 *cyclone* 仍把風想成蛇圈，WMO 的命名表仍讓風有姓名與退休（Piddington 1848；Bhattacharyya 2022）。其三，今日「颱／颶／氣旋」的界線不是永恆自然分類；香港 1950 年十號風球仍並稱「颶風或颱風」，直到二十世紀後半才統一（HKO 2014）。颱風不是被現代科學解開的謎，而是一部仍在增修的神譜：每一個新名字，都是人對不可馴之物再一次說「我認得你」。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Pané, Ramón. *An Account of the Antiquities of the Indians*（約 1498），E. G. Bourne 英譯，1906，第 XXIII 章。
 2. Schwartz, Stuart B. *Sea of Storms: A History of Hurricanes in the Greater Caribbean from Columbus to Katrina*. Princeton University Press, 2015, ch. 1.

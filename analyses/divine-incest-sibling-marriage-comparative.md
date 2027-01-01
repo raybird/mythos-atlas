@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖的亂倫：跨文化神話中的兄妹婚與近親婚姻母題
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Divine Incest and Sibling Marriage: A Cross-Cultural Study
 
@@ -100,7 +106,7 @@ xwēdōdah 的功效被描寫得具體而駭人：每行一次，上千惡魔（
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - 《梨俱吠陀》10.10（Yama—Yamī 對話詩；「人稱近親之合為罪」，Griffith 英譯）
 - Bodewitz, H. W.．"The Dialogue of Yama and Yamī (RV 10, 10)"．*Indo-Iranian Journal* 52, 2009, pp. 251-285.

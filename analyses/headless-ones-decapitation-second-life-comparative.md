@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 無頭者：斬首後的第二生命——頭身分離與「無首之魂」的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Headless: Second Life after Decapitation — Severed Heads and Unbodied Souls across Cultures
 
@@ -65,7 +71,7 @@
 
 三種處置背後，其實只有一條底層邏輯：**無頭者從來不是「丟失頭的人」，而是「身體被重新登記給另一套主人」的存在。**刑天的身體歸屬於頑抗的「武」，迦般陀歸屬於等待解除的詛咒，杜拉罕歸屬於死亡收債，無頭騎士歸屬於歷史的廢墟，無頭騾歸屬於道德刑罰，綠騎士歸屬於契約。因此，斬首在這些故事裡從不做為「結束」出現——它總是一張過戶契約，把身體從一個主人手中移到另一個主人手中，而故事問的只有一件事：**這副無主的皮囊，接下來為誰所驅策？**（另參 [Wild Hunt Spectral Procession](wild-hunt-spectral-procession.md) 中無首成員作為亡靈行伍的一員。）
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 #### 原始文獻
 

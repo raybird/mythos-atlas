@@ -1,3 +1,9 @@
+---
+type: god
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # 米諾斯少年神——克里特的死而復生植物神
 
 - **文化：** 米諾斯神話 (Minoan Mythology)

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mongolian
+layer: synthesis
+---
 # 天窗、火塘與四方——蒙古包的神聖空間與遊牧住居宇宙觀跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 蒙古（Mongolia／蒙古高原遊牧傳統）
 - **體裁：** 神聖空間跨文化比較（comparative study of sacred dwelling space）
@@ -70,7 +77,7 @@
 - 蒙古民間祭火詞（*gal tahilga*）、新房架設儀式與搬家禮
 - 薩滿口傳中天窗—宇宙樹—三界相通的敘事
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. 《蒙古秘史》（*Mongγol-un niγuca tobčiyan*），約 1240 年；Igor de Rachewiltz 英譯注，《The Secret History of the Mongols》，Brill，2004。
 2. 《黃金史》（*Altan Tobči*），17 世紀；Charles Bawden 校訂，《The Mongol Chronicle Altan Tobči》，Wiesbaden，1955。

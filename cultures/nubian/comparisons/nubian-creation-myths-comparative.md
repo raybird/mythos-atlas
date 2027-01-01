@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: nubian
+layer: synthesis
+---
 # 跨文化比較：努比亞創世神話的多元版本
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -60,7 +67,7 @@
 
 努比亞創世神話以其多元版本構成一個獨特的神話複合體：它既屬於埃及文明圈（原水聖丘版本），也屬於更廣泛的非洲創世傳統（化身版本），同時保留了泛舊大陸的「大地潛水者」深層結構。對於比較神話學而言，努比亞提供了一個在有限地理範圍內觀察神話如何因文化接觸而疊加、融合與分化的重要案例。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - L. Török, *The Kingdom of Kush: Handbook of Napatan-Meroitic Civilization*, Brill, 1997
 - D. Welsby, *The Kingdom of Kush*, British Museum Press, 1996

@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 巴赫拉姆·古爾的最後狩獵 (Bahrām Gūr's Final Hunt)
 
 - **文化：** 波斯神話（Persian Mythology），《王書》（Shahnameh）傳統

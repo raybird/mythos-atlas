@@ -1,3 +1,9 @@
+---
+type: story
+culture: inuit
+layer: sourced
+verification: unverified
+---
 # 貓頭鷹與烏鴉——極地羽色的起源
 
 ## 故事背景

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: slavic
+layer: synthesis
+---
 # 水靈主宰跨文化比較：沃佳諾伊、奈基、凱爾皮與河童
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -60,7 +67,7 @@
 - 水馬（Kelpie）意象的南方對應可參見澳洲原住民神話的班尼普（Bunyip）條目
 - 水下王國跨文化分析請見《海底王國與水下世界神話跨文化比較》
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Ivanits, L. J. *Russian Folk Belief*. M.E. Sharpe, 1989
 - Ryan, W. F. *The Bathhouse at Midnight*. Penn State University Press, 1999

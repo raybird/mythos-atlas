@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 噁之防：厭惡、穢與純淨界線的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Fence of Disgust: Nausea, Pollution, and the Purity Boundary in Cross-Cultural Myth
 
@@ -95,7 +101,7 @@
 
 三條否定性結論：**其一，噁心不是單純生理反射**——道德噁心的面部證據、以西結的抗命、與「可憎之事」的雙關語法，都證明嘔意從味蕾出發後立刻進入文化帳戶；**其二，純淨不等於衛生**——miasma、kegare、aśuddhi 各自的邏輯先於病原學且不等於它，把圣潔法典讀作原始醫學等於把憲法讀作家政手冊；**其三，現代衛生革命重分配了歸因，未取消界線政治**——微生物取代穢靈，消毒取代祓禊，但「誰定義髒、誰承擔髒、誰負責洗」的三問仍然有效。只要人類還有口與膚，這條界線就會繼續存在；而只要它存在，神話學的任務就不會結束——**在每一次作嘔的瞬間，問一句：這個否決權，是誰授權的？**
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Mary Douglas, *Purity and Danger: An Analysis of Concepts of Pollution and Taboo*, London: Routledge & Kegan Paul, 1966（《利未記》走獸的分類學讀法）。
 2. Julia Kristeva, *Powers of Horror: An Essay on Abjection*, trans. Leon S. Roudiez, New York: Columbia University Press, 1982（abjection 理論）。

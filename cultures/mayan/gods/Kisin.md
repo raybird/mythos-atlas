@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 基辛 (Kisin / Cizin)
 
 - **文化：** 馬雅神話 (Mayan Mythology)

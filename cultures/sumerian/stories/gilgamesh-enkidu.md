@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 吉爾伽美什與恩奇都 (Gilgamesh and Enkidu)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

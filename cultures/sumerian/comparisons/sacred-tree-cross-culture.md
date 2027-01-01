@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 跨文化比較：神聖之樹與生命之樹 (The Sacred Tree and Tree of Life Across Cultures)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 蘇美神話 (Sumerian Mythology)
 
@@ -35,7 +42,7 @@
 
 目前已知最早的生命樹圖像出現在烏魯克時期（約公元前 3200 年）的滾筒印章上——一棵棕櫚狀的樹被兩隻對稱的獅子（或水神 Enki 的化身）所守衛。此圖像模式傳播至敘利亞（拉斯沙姆拉的烏加里特文獻中的「生命樹」）、安納托利亞（赫梯的「生命樹」浮雕）、希臘（米諾斯的「聖樹」印章）乃至克里特島。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - *Inanna and the Huluppu Tree*，ETCSL 編號 t.1.3.1（約公元前 1900 年的尼普爾泥板）
 - Kramer, S.N. *Sumerian Mythology*, 1944（第三章：神聖之樹與伊南娜）

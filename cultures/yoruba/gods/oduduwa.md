@@ -1,3 +1,10 @@
+---
+type: god
+culture: yoruba
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 奧杜杜瓦 (Odùduwà)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

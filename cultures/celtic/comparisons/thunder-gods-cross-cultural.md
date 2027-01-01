@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: celtic
+layer: synthesis
+---
 # 雷神跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較對象
 
@@ -74,7 +81,7 @@ Indra 是吠陀時期的戰神，以殺死巨蛇 Vritra（弗栗多）奪回水�
 2. **輪形崇拜：** Taranis 的雷電輪（Wheel of Taranis）是一種獨立的考古證據，遍佈高盧與不列顛，證明了其崇拜的廣泛性與持久性。
 3. **羅馬融合：** Taranis 被羅馬人視為 Jupiter 的高盧對應，這種「Jupiter Taranis」的混合身份反映了文化接觸中的宗教調適。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Miranda Green《The Gods of the Celts》, 1986
 - Georges Dumézil《Mitra-Varuna》, 1948

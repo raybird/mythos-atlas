@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 雄雞神話跨文化比較 (Rooster Myths in Cross-Cultural Perspective)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -63,7 +69,7 @@
 
 5. **占卜與神判的工具（The Divinatory Instrument）**：羅馬的雞卜（Alectryomancy）與中美洲的雞臟占卜將雄雞的行為解讀為神諭——不是人類在預測未來，而是神透過雞的行為揭示命運。此實踐使雄雞成為人類與神之間的溝通媒介。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Lucian. *Gallus*（《雄雞》對話錄）.
 - Pausanias. *Description of Greece*.

@@ -1,3 +1,9 @@
+---
+type: god
+culture: indigenous-americas
+layer: sourced
+verification: unverified
+---
 # 塔瓦（Tawa / Taiowa）— 霍皮人的太陽創造神
 
 - **文化：** 美洲原住民神話 — 霍皮（Hopi）

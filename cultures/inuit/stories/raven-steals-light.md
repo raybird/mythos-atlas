@@ -1,3 +1,9 @@
+---
+type: story
+culture: inuit
+layer: sourced
+verification: unverified
+---
 # 烏鴉盜光：因紐特的創世與光明起源
 
 - **文化：** 因紐特神話 (Inuit Mythology)

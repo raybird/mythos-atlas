@@ -1,3 +1,9 @@
+---
+type: story
+culture: inuit
+layer: sourced
+verification: unverified
+---
 # 天空中的足球賽——因紐特北極光傳說 (Aqsarniit)
 
 - **文化：** 因紐特神話 (Inuit Mythology)

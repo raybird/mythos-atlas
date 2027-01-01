@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: persian
+layer: synthesis
+---
 # 波斯與印度神話的深層結構平行：從語源到宇宙論的系統比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)
 
@@ -110,7 +117,7 @@
 
 波斯與印度神話是印歐宗教傳統中最接近的兩對姊妹——它們共享同一套語言術語、同一個宇宙秩序概念（Aša/Ṛta）、同一個火焰崇拜（Atar/Agni）、同一個聖飲傳統（Haoma/Soma）、同一個屠龍英雄原型（Thraētaona/Trita Āptya）。然而，在數千年的歷史分化中，波斯發展出了二元論的倫理宇宙觀，印度發展出了循環論的業報宇宙觀——這兩種世界觀的分歧，至今仍是人類宗教思想史上最深刻的分裂之一。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Witzel, Michael. "Indocentrism." In *The Indo-Aryan Controversy* (2005): 256–262
 - Dumézil, Georges. *Gods of the Ancient Northmen* (1973): 38–52

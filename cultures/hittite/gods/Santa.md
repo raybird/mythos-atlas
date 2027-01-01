@@ -1,3 +1,9 @@
+---
+type: god
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # Santa（桑塔／桑達斯）— 赫梯冥界戰神
 
 - **文化：** 赫梯／安納托利亞神話（Hittite/Anatolian Mythology）

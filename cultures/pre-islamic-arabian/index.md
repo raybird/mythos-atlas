@@ -1,3 +1,10 @@
+---
+type: culture
+culture: pre-islamic-arabian
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 前伊斯蘭阿拉伯神話 (Pre-Islamic Arabian Mythology)
 
 - **區域：** 阿拉伯半島

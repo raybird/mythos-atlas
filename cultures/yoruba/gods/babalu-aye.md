@@ -1,3 +1,9 @@
+---
+type: god
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 巴巴魯・艾耶 (Babalú-Ayé / Omolu / Ṣọpọna)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

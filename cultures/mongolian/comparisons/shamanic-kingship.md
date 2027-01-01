@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mongolian
+layer: synthesis
+---
 # 內亞薩滿王權的比較：從成吉思汗到突厥可汗
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -64,7 +71,7 @@ Jean-Paul Roux 指出，草原王權的「天界起源」與中國的「天子�
 
 內亞薩滿王權的核心特徵是「不須中介」——可汗透過薩滿式的變形直接與 Tengri 溝通，其權力來自宇宙結構本身而非人間制度。這一模式與農業文明的祭司型王權（如法老的太陽神性、中國皇帝的天子身份）形成了本質差異：草原王權是動態的、恍惚的、以血統為基礎的神聖存在，而非由複雜官僚體系支撐的制度化權威。成吉思汗的蒙古帝國是這一傳統的最後也是最偉大的呈現——而他的統治模式深刻影響了近代歐亞大陸的政治想像，從帖木兒到莫臥兒，內亞王權的神話架構跨越了帝國、宗教與語言的邊界。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Roux, J.-P. (1959). "L'origine céleste de la souveraineté dans les inscriptions paléo-turques de Mongolie et de Sibérie." In *La Regalità Sacra / The Sacral Kingship*, 231-241. Leiden: Brill.
 2. Eliade, M. (1964). *Shamanism: Archaic Techniques of Ecstasy*. Princeton University Press.

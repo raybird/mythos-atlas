@@ -1,3 +1,10 @@
+---
+type: god
+culture: dacian
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # Zalmoxis（札爾莫克西斯）
 
 - **文化：** 蓋塔／達基亞宗教

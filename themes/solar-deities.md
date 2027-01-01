@@ -1,3 +1,9 @@
+---
+type: theme
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 太陽崇拜與太陽神
 ## Solar Deities Across Cultures
 

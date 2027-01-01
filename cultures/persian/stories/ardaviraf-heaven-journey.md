@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 阿爾達·維拉夫的升天之旅 (Ardā Wirāz Namāg)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

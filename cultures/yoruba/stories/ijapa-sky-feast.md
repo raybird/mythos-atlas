@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 伊賈帕赴天宴：龜殼碎裂的起源 (Ìjàpà àti Àṣekuse / The Tortoise and the Feast in the Sky)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

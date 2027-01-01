@@ -1,3 +1,9 @@
+---
+type: god
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # 威羅（Whiro-te-tipua）— 黑暗與邪惡之神
 
 - **文化：** 波利尼西亞神話 — 毛利（Māori）

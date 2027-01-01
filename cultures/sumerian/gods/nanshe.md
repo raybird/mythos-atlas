@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # Nanshe (南舍) — 正義、預言與水域女神
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 賈姆希德的七環金杯 (Jamshid's Seven-Ringed Cup)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

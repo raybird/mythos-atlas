@@ -1,3 +1,9 @@
+---
+type: story
+culture: african
+layer: sourced
+verification: unverified
+---
 # 松迪亞塔史詩（The Epic of Sundiata / Sunjata）
 
 - **文化：** 非洲諸神話—曼德（Mande）文化，馬利帝國傳統

@@ -1,3 +1,9 @@
+---
+type: god
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # Poliahu — 雪之女神、Mauna Kea 之主
 
 - **文化：** 波利尼西亞神話——夏威夷傳統（Hawaiian Tradition）

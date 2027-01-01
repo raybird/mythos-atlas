@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 加圖姆杜 (Gatumdu)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

@@ -1,3 +1,9 @@
+---
+type: story
+culture: roman
+layer: sourced
+verification: unverified
+---
 # 搶奪薩賓婦女——羅馬與薩賓人的融合神話
 
 搶奪薩賓婦女（Rape of the Sabine Women）是羅馬建國初年的關鍵事件，發生於 Romulus 建城不久之後。這個充滿暴力與和解的故事，揭示了羅馬民族如何從異族衝突中誕生，並為羅馬與薩賓的融合提供了神話基礎。

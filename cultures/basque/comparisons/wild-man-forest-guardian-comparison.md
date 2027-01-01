@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: basque
+layer: synthesis
+---
 # 森林主人：Basajaun 與全球野人／森林守護者比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 巴斯克神話 (Basque Mythology)
 
@@ -59,7 +66,7 @@ Basajaun 位於「友善－敵對」光譜的中間偏友善側——他不是�
 2. **歐洲外圍的古老傳統**：Basajaun 的獨特性可能源於巴斯克文化作為歐洲最後的前印歐（Pre-Indo-European）殘餘——在印歐語系民族的神話中，森林巨人通常被描繪為需要被英雄屠殺的怪物（如希臘的獨眼巨人，北歐的霜巨人），而非文明的傳授者。Basajaun 保留了更古老的前印歐人與自然共處的思維模式。
 3. **森林守護者的雙重性**：儘管各文化的森林主人差異巨大，他們共享一個核心特徵：森林不是無主之地。無論是友善的 Basajaun 還是警覺的 Sasquatch，所有森林守護者的存在都暗示了一個倫理命題——人類進入森林時處於「被觀察」的狀態，自然有自己的守護者與規則。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Barandiarán, José Miguel de. *Mitología Vasca*. Txertoa, 1972.（Basajaun 章節）
 - Jochelson, Waldemar. "The Wild Man of the Woods in European and Asiatic Folklore." *Journal of American Folklore*, 1906.（歐洲亞洲野人的早期比較）

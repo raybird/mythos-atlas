@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: etruscan
+layer: synthesis
+---
 # 伊特魯里亞冥界與全球死後世界比較 (The Etruscan Underworld in Global Perspective)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)
 
@@ -40,7 +47,7 @@ Vanth 則是 Charun 的對應——女性形象、白色翅膀、手持火炬與
 
 伊特魯里亞冥界是地中海世界最色彩豐富、最注重社交宴飲的死後世界想像。它的三大特徵——雙嚮導系統（Charun/Vanth）、集體宴飲場景、缺乏統一審判程序——使其在全球死後世界比較中佔有獨特地位。經由對羅馬冥界的深層影響（Orcus 與 Proserpina），其遺產間接進入了中世紀基督教的煉獄與地獄圖像之中。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - de Grummond, N.T. *Etruscan Myth, Sacred History, and Legend*, 2006
 - Jannot, J.-R. *Religion in Ancient Etruria*, 2005

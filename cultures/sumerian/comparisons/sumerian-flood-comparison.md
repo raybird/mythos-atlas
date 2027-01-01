@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 蘇美爾洪水神話與全球洪水比較 (The Sumerian Flood Myth in Global Perspective)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 蘇美爾神話 (Sumerian Mythology)
 
@@ -54,7 +61,7 @@ Ziusudra（蘇美爾, ~2100 BCE）→ Atrahasis（巴比倫, ~1700 BCE）→ Utn
 
 蘇美爾 Ziusudra 洪水神話是全世界書面記錄中最早的洪水敘事——不僅是美索不達米亞的祖先，也是希伯來聖經諾亞故事的間接來源。其核心敘事結構在超過 1,500 年的傳播過程中保持了驚人的穩定性。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - *The Sumerian Flood Story*（Ziusudra 泥板），ETCSL 編號 t.1.7.4
 - *Atrahasis* 史詩，Lambert & Millard 版本，1969

@@ -1,3 +1,9 @@
+---
+type: story
+culture: caucasian
+layer: sourced
+verification: unverified
+---
 # Sosruko 從石中誕生 — 納爾特人的文化英雄
 
 - **文化：** 高加索神話 — 納爾特史詩（Caucasian Mythology — Nart Sagas）

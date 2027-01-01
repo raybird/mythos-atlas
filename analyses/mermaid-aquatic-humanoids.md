@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 人魚與水妖神話：跨文化比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Mermaids and Aquatic Humanoids: A Cross-Cultural Comparative Study
 
@@ -89,7 +95,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Berossus (trans. Verbrugghe, G. P. & Wickersham, J. M.). (1996). *Berossos and Manetho, Introduced and Translated*. University of Michigan Press.
 2. Homer (trans. Murray, A. T.). (1919). *The Odyssey*. Harvard University Press.

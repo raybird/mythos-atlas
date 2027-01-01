@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: hittite
+layer: synthesis
+---
 # 烏利庫米：石頭所生的挑戰者跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 赫梯神話（Hittite Mythology，故事源自胡里安傳統）
 - **母題：** 石生者（petra genetrix）、挑戰天神的怪物、腳部弱點
@@ -62,7 +69,7 @@
 - [米諾斯的塔洛斯](../../minoan/gods/Talos.md)
 - [天地分離神話比較](../../../analyses/separation-of-heaven-and-earth-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Rieken, Elisabeth, et al. (eds.). CTH 345.I.1–345.I.3.1, *Das Lied von Ullikummi*. hethiter.net, 2009.（赫梯文轉寫與德譯）
 - Hoffner, Harry A., Jr. *Hittite Myths*. 2nd ed. Writings from the Ancient World 2. Scholars Press, 1998.

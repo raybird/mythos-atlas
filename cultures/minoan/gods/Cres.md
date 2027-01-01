@@ -1,3 +1,9 @@
+---
+type: god
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # 克瑞斯 (Cres, Κρής) — 克里特的神聖始祖
 
 - **文化：** 米諾斯神話 (Minoan Mythology)／希臘神話 (Greek Mythology)

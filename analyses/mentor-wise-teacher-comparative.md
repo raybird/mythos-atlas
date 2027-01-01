@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 導師原型：英雄神話中的智慧教師跨文化比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **主題：** 導師／智慧教師原型（Mentor / Wise Teacher Archetype）— 在英雄旅程中指引、教導或贈予關鍵知識的引導者
 - **類型：** 跨文化比較神話學分析
@@ -113,7 +119,7 @@
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Campbell, Joseph. *The Hero with a Thousand Faces*. 3rd ed. New World Library, 2008.
 2. Jung, C.G. *The Archetypes and the Collective Unconscious*. Trans. R.F.C. Hull. Princeton University Press, 1969.

@@ -1,3 +1,9 @@
+---
+type: theme
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 雙生神與英雄雙子比較
 ## Divine Twins and Hero Twins Across Cultures
 

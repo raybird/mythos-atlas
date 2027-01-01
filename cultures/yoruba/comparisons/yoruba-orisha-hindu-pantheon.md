@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 約魯巴奧里沙與印度神系結構比較 (Yoruba Orisha and Hindu Pantheon: A Structural Comparison)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -51,7 +58,7 @@
 
 兩種宗教體系在現代的擴散路徑也有明顯對比。約魯巴宗教透過大西洋奴隸貿易被帶到美洲（古巴、巴西、海地、千里達），在那裡與天主教融合形成薩泰里阿 (Santería)、康東布雷 (Candomblé) 與巫毒 (Vodou) 等非裔美洲宗教，並在 20 世紀後期回流傳播到奈及利亞以外的非洲。印度教則透過貿易、殖民與現代移民傳播到東南亞（吳哥窟、峇里島）、加勒比海（圭亞那、千里達）以及歐美各地。這兩種宗教的離散路徑雖然驅動力不同，但都在異地展現了驚人的適應力與融合能力。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《約魯巴宗教：神祇與崇拜》(J. Omosade Awolalu, 1979)
 - 《印度神話手冊》(Cornelia Dimmitt & J. A. B. van Buitenen, 1978)

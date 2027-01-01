@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: inuit
+layer: synthesis
+---
 # 伊努克蘇克：人形石堆與跨文化路標聖物比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 因紐特神話 (Inuit Mythology)
 - **主題：** inuksuk（人形石堆）、路標與記憶建築、景觀書寫、旅人與石頭的盟約
@@ -57,7 +64,7 @@
 
 伊努克蘇克提醒我們：書寫不只發生在紙上，也發生在風與雪掠過的荒原上。一座石堆，可以是箭塔、可以是墓碑、可以是糧倉，也可以只是「有人在這裡站過」的證據。從希臘的岔路石堆到安地斯的 apacheta，人類一再以石頭向大地留言——留言給旅人，也留言給未來的自己。當我們在旗幟上再現 inuksuk 時，最重要的或許不是它的形狀，而是那個最初的功能：**告訴彼此，這條路上曾有人走過**。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Hallendy, Norman. *Inuksuit: Silent Messengers of the Arctic*. Douglas & McIntyre, 2000.
 - Boas, Franz. *The Central Eskimo*. Bureau of American Ethnology, 1888.

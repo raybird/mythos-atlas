@@ -1,3 +1,9 @@
+---
+type: story
+culture: philippine
+layer: sourced
+verification: unverified
+---
 # 風與海之婚：米沙鄢的創世 (The Marriage of Wind and Sea)
 
 - **文化：** 菲律賓神話（米沙鄢 Visayan）

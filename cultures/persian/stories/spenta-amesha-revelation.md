@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 斯彭塔·曼紐與七聖者的降臨 (The Revelation of Spenta Mainyu and the Amesha Spentas)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

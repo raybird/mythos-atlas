@@ -1,3 +1,10 @@
+---
+type: story
+culture: finno-ugric
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # Kullervo 的復仇與命運 (Kullervon kohtalo ja kosto)
 
 - **文化：** 芬蘭-烏戈爾神話 (Finno-Ugric Mythology)

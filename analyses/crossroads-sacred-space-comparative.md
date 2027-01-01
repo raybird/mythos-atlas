@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 十字路口：跨文化神聖空間比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -158,7 +164,7 @@
 
 十字路口的跨文化一致性揭示了人類對界限空間的深層共鳴：在道路交匯之處，世界的結構性秩序暫時鬆動，超自然力量得以介入。無論是恐懼（斯拉夫的不潔力量）、敬畏（希臘的赫卡忒）、還是渴望（美洲藍調的魔鬼交易），十字路口始終是人類與未知遭遇的原型空間。這一母題的普遍性暗示著，人類文明對「選擇」與「過渡」的深層焦慮，可能根植於我們共同的認知結構之中。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Turner, Victor (1969). *The Ritual Process: Structure and Anti-Structure.* Aldine Publishing.
 2. Eliade, Mircea (1957). *The Sacred and the Profane: The Nature of Religion.* Harcourt, Brace.

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: minoan
+layer: synthesis
+---
 # 米諾斯宮殿宗教 vs 埃及神廟國家：青銅時代兩個神權政體的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較對象
 
@@ -81,7 +88,7 @@
 
 米諾斯宮殿宗教與埃及神廟國家代表了青銅時代兩種截然不同的神權國家模式。米諾斯以女性神靈為中心、以宮殿為宗教場所、以海洋為象徵體系核心的模式，與埃及以太陽神為中心、以神廟為宗教場所、以尼羅河為象徵體系核心的模式，構成了東地中海宗教多樣性的兩個極端。兩者在公元前 2000 年左右的並存與交流，深刻塑造了後來希臘、羅馬乃至整個西方文明的宗教想像。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - N. Marinatos, *Minoan Religion: Ritual, Image, and Symbol in the Ancient Mediterranean World* (University of South Carolina Press, 1993)
 - J.A. Sakellarakis and E. Sapouna-Sakellaraki, *Archanes: Minoan Crete in a New Light* (Athens, 1997)

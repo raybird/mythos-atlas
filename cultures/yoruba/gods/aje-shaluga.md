@@ -1,3 +1,9 @@
+---
+type: god
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 阿傑·沙盧加 (Ajé Shaluga / Ajé)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

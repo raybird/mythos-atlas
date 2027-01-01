@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 冰封之域——跨文化神話中的冰雪霜神比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Ice and Snow Deities: A Cross-Cultural Comparative Analysis
 
@@ -126,7 +132,7 @@ Gearóid Ó Crualaoich指出，卡莉亞赫不僅是神話人物，更是一個�
 
 在氣候變遷日益嚴峻的當代，這些古老的冰雪神話獲得了新的意義——它們不僅是過去人類適應環境的智慧結晶，也提醒我們：冰雪既是自然的賜予，也是不可輕視的力量。正如卡莉亞赫的披風覆蓋大地、雪女的禁忌終將被打破、塞德娜的憤怒以薩滿的旅程才能平息——人類與冰雪的關係，從神話時代至今，始終是一場關於敬畏、適應與共存的故事。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Sturluson, Snorri. *Prose Edda* (Gylfaginning). 13th century. Trans. Anthony Faulkes. London: Everyman, 1995.
 2. *Poetic Edda* (Völuspá, Grímnismál, Vafþrúðnismál). Trans. Carolyne Larrington. Oxford: Oxford University Press, 2014.

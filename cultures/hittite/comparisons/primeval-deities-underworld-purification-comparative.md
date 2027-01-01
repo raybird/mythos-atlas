@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: hittite
+layer: synthesis
+---
 # 跨文化比較：被囚於「黑暗大地」的上古神——冥界淨化、禽鳥祭品與坑中祭祀
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -79,7 +86,7 @@
 
 結論是：**「囚禁舊代」是一種敘事資源，「淨化容器」才是一種制度性需求。** 泰坦的功能在文學，赫梯上古神的功能在教會。希臘人不需要他們，因為希臘的驅魔法由 Hecate 與家庭層的 ritual 承擔，冥界則由葬禮與水禮管理；安納托利亞的宮廷需要他們，因為這裡的神廟經濟極度依賴血祭，而每一次血祭都會在宮殿與城牆上留下必須被清除的汙痕。**制度壓力塑造了神學。**
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Anna Maria Polvani, "The god Eltara and the Theogony", *Studi Micenei ed Egeo-Anatolici* XLVI (2006), pp. 613–628
 - Alfonso Archi, "Orality, Direct Speech and the Kumarbi Cycle", *Altorientalische Forschungen* 36/2 (2009), pp. 207–238

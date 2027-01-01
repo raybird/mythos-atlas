@@ -1,3 +1,9 @@
+---
+type: story
+culture: baltic
+layer: sourced
+verification: unverified
+---
 # 神聖草蛇：扎爾蒂斯 (Žaltys / Žalčiai)
 
 - **文化：** 波羅的神話 (Baltic (Lithuanian/Latvian) Mythology)

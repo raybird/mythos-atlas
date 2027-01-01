@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 夜鳥與母親之力：約魯巴 Àjẹ́ 女巫信仰的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較緣起
 
@@ -35,7 +42,7 @@
 - [騙徒原型](trickster-archetype.md)
 - [神靈附體與出神狀態](orisha-possession-trance.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Drewal, Margaret Thompson, and Henry John Drewal. *Gèlèdé: Art and Female Power among the Yoruba*. Indiana University Press, 1983.
 2. Lawal, Babatunde. *The Gèlèdé Spectacle: Art, Gender, and Social Harmony in an African Culture*. University of Washington Press, 1996.

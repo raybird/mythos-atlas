@@ -1,3 +1,9 @@
+---
+type: story
+culture: baltic
+layer: sourced
+verification: unverified
+---
 # Jūratė與Kastytis琥珀傳說 (Jūratė un Kastytis)
 
 - **文化：** 波羅的神話 (Baltic (Lithuanian/Latvian) Mythology)

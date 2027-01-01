@@ -1,3 +1,9 @@
+---
+type: god
+culture: scythian
+layer: sourced
+verification: unverified
+---
 # Neuri 的化狼變形 (Werewolves of the Neuri)
 
 - **文化：** 斯基泰神話 (Scythian Mythology)／黑海北岸

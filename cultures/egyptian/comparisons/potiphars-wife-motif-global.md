@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: egyptian
+layer: synthesis
+---
 # 波提乏之妻母題：遭誣陷的貞潔少年跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較對象
 
@@ -37,7 +44,7 @@
 
 波提乏之妻母題橫跨地中海、近東與東亞，在三千餘年間反覆再生，卻始終維持四個不變元素：**貞潔少年的拒絕、無據的誣陷、外在的苦難、終極的正名**。從巴塔到約瑟，從希波呂托斯到童貝爾，故事反覆教誨同一種信念——即使證據皆指向惡，公義終將穿透謊言而光照真相。此母題或許正是人類文明最早的自證需求：在司法與神判尚未分途的時代，人們以故事中介的信天者，為世間最無助的清白者發聲。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Stith Thompson, Motif-Index of Folk-Literature, K 2111（1955–1958）
 - Alan Dundes, "Projective Inversion in the Ancient Egyptian Tale of Two Brothers," Journal of American Folklore, 115(456), 2002

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: armenian
+layer: synthesis
+---
 # 命運記錄者跨文化比較：格羅赫、摩伊賴、諾恩與生命之書
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -33,7 +40,7 @@
 
 「命運記錄者」的跨文化結構可歸納為：**超自然的觀察者 → 無法逃脫的記錄 → 終點的公開清算**。無論以紡線、泥板、天秤或天使之筆呈現，此結構都承載著同一個神學命題——人類行為在宇宙層面被保存、被衡量，並於生命的終點（或末日）得到回應。格羅赫以其「異教之神蛻變為基督教天使」的獨特身份，成為此命題在歷史連續性中最有力的見證。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Ananikian, M. H. "Armenian Mythology." In *The Mythology of All Races*, vol. 7. Marshall Jones, 1925.
 - Russell, J. R. *Zoroastrianism in Armenia*. Harvard University Press, 1987.

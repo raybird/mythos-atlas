@@ -1,3 +1,9 @@
+---
+type: god
+culture: tupi-guarani
+layer: sourced
+verification: unverified
+---
 # 塞烏西（Ceuci / Ceiuci）— 星辰女神與眾星之母
 
 - **文化：** 圖皮—瓜拉尼神話（Tupi-Guarani Mythology）

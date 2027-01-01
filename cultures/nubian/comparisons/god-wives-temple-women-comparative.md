@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: nubian
+layer: synthesis
+---
 # 跨文化比較：神之妻與神廟貞女——宗教女官制度的全球模式
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -32,7 +39,7 @@
 
 庫什神之妻制度證明：在神話與政治的交界，女性往往握有比名義上更高的實權。以「出嫁給神」的形式，庫什王室把征服包裹成婚姻、把佔領包裹成繼承——這是比較神話學中「儀式合法化權力」最精緻的個案之一。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Angelika Lohwasser, "Nubianess and the God's Wives of the 25th Dynasty", 2017
 - Mariam Ayad, *God's Wife, God's Servant*, 2009

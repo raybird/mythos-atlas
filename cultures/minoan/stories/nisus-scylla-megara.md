@@ -1,3 +1,9 @@
+---
+type: story
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # 尼索斯與斯庫拉——紫髮國王的淪陷
 
 - **文化：** 米諾斯／希臘神話 (Minoan / Greek Mythology)

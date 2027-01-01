@@ -1,3 +1,9 @@
+---
+type: god
+culture: inuit
+layer: sourced
+verification: unverified
+---
 # Qailertetang — 風雪與狩獵的女神
 
 - **文化：** 因紐特神話 (Inuit Mythology)

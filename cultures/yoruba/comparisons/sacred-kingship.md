@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 約魯巴神聖王權跨文化比較 (Yoruba Sacred Kingship in Cross-Cultural Perspective)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -51,7 +58,7 @@
 
 約魯巴神聖王權在巴西的康東布雷 (Candomblé) 中轉化為 Xangô（尚戈）與國王崇拜的融合；在古巴薩泰里阿 (Santería) 中，每位 Babalavo（高階祭司）都在某種程度上繼承了約魯巴王權的儀式性角色。這種美洲延續性使約魯巴王權成為研究殖民地文化韌性的關鍵案例。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《約魯巴宗教》(E. Bolaji Idowu, 1962)
 - 《奧約帝國：西非的權力與儀式》(Robin Law, 1977)

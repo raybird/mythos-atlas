@@ -1,4 +1,11 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖的笑聲：跨文化神話中的笑與幽默
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
+
 ## Divine Laughter: The Role of Laughter and Humor in World Mythology
 
 ## 摘要
@@ -80,7 +87,7 @@ Coyote（欺騙者）在所有美洲原住民故事中最具標誌性的特徵�
 
 在所有文化中，笑的神話角色共享一個共同基礎：**笑是秩序的短暫中斷**——它懸掛了既有的規則、分類與邊界，使世界在笑的瞬間處於未確定的開放狀態。正是這種開放狀態使得治療、創造、抵抗與揭示成為可能。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - *Homeric Hymn to Demeter* (7th c. BCE) — Iambe 使 Demeter 大笑的段落
 - *Kojiki*（古事記）— 天鈿女命在天岩戶前的舞蹈與眾神的笑

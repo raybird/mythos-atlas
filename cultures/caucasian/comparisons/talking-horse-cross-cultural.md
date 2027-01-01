@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: caucasian
+layer: synthesis
+---
 # 會說話的神馬跨文化比較：納爾特天馬與歐亞戰馬的平行
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -38,7 +45,7 @@
 
 從高加索到突厥、從希臘到北歐，「會說話的神馬」是一條貫穿歐亞的神話脊梁。它的三重功能——同日誕生的命運綁定、危難時刻的真理之聲、跨界的宇宙行旅——反映出古代遊牧與戰爭文化中，馬從「馱畜」上升為「人與神之間的仲介」。納爾特天馬的特殊性在於其與銀河的連結：英雄的征途被刻寫在天空之上，成為整個民族仰望的共同記憶。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Tavkul, Ufuk. "Kafkas Nart Destanlarında At Motifi." *Türkoloji Araştırmaları*（納爾特史詩中的馬母題研究，詳述各系天馬之飛行、言語與同日誕生）
 - Colarusso, John. *Nart Sagas from the Caucasus*. Princeton University Press, 2002

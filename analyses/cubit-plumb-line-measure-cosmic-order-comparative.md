@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 尺之衡：度量、準繩與被量出的宇宙——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、論題與三條否定性起點
 
@@ -104,7 +110,7 @@
 
 第三，**標準化同時是解放與約束**。它讓交易可預期、建築可協作、祭儀可重複，也讓偏差可被懲罰、地方慣例被改寫、身體差異被收編。神話學要問的不是「尺是否準」，而是「誰的身體被選為尺、誰的繩被准許拉直、誰的誤差被命名為罪」。一條拉緊的繩，既是幾何線，也是權力線。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Jacob R. Stone, “The Cubit: A History and Measurement Commentary,” *Journal of Anthropology* 2014 (2014). https://onlinelibrary.wiley.com/doi/10.1155/2014/489757
 2. “Measurement in Antiquity,” *IOP Conference Series: Materials Science and Engineering* 16 (2011). https://iopscience.iop.org/issue/1757-899X/16/1

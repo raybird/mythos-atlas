@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: ainu
+layer: synthesis
+---
 # 植被與穀物之神跨文化比較 (Cross-Cultural Comparison of Vegetation & Grain Deities)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 愛努神話 (Ainu Mythology)
 
@@ -36,7 +43,7 @@
 
 從北海道的山林到希臘的田疇，從黃河的粟田到中美洲的玉米地，穀物與植被之神以三種面貌反覆出現：教養者傳授知識，被食者獻出肉身，支撐者擎舉世界。阿伊努的 Shiramba Kamuy 與 Turep-kamuy 恰好涵蓋了這三種形態中的「支撐者」與「被食者／教養者」——這提醒我們，狩獵採集與半農的民族並非沒有穀物神，而是以自己獨特的「送靈」邏輯，在每一次採掘與播種中，讓植物之神死而復生。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - John Batchelor. *The Ainu and Their Folk-Lore*. London: Religious Tract Society, 1901
 - 知里幸恵（Chiri Yukie）編譯.《アイヌ神謡集》. 1923

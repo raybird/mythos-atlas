@@ -1,3 +1,9 @@
+---
+type: god
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # 魯奧莫科 (Ruaumoko)
 
 - **文化：** 波利尼西亞神話（毛利／玻里尼西亞）

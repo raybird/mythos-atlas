@@ -1,3 +1,9 @@
+---
+type: story
+culture: etruscan
+layer: sourced
+verification: unverified
+---
 # 命運之釘：Nortia 與伊特魯里亞的紀年儀式
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)

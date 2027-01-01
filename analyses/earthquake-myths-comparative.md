@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 地震神話跨文化比較：大地震動的宇宙根源
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -68,7 +74,7 @@
 
 地震神話是人類面對自然威力時所創造的**宇宙敘事**。從日本海底的巨鯰到希臘海神的三叉戟，從北歐洞穴中被縛的洛基到北美巨龜的跋涉，全球各地文明各自演化出解釋地動的獨特故事，卻在「地下存在被鎮壓與掙脫」的底層結構上達成驚人的一致。這些神話不僅是古人世界觀的投影，也是理解板塊運動帶對人類文化深遠影響的鑰匙。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Burkert, W. (1985). *Greek Religion*. Harvard University Press.
 2. Ludwin, R. S., et al. (2005). "Dating the 1700 Cascadia Earthquake: Great Coastal Earthquakes in Native Stories." *Seismological Research Letters*, 76(2), 140–148.

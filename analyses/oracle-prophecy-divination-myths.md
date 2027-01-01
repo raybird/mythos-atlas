@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神諭、預言與占卜：求問未知的幾種方式
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 導言
 
@@ -71,7 +77,7 @@ Evans-Pritchard 研究的中非阿贊德人使用毒藥神諭：給雞餵下 ben
 
 三條軸線有助於比較。其一是中介：出神發言、技術判讀或受召傳話。其二是答案是否可變：希臘故事偏向不可避而可誤解，約拿故事則可藉悔改改變。其三是權威來源：訓練、世系、王權或個人召命。占卜在實務上常提供停下來討論的程序，使重大決定有公認依據；這是功能面的解釋，不能取代當事人自己的信仰理解。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Johnston, Sarah Iles. *Ancient Greek Divination*. Wiley-Blackwell, 2008.
 - Keightley, David N. *Sources of Shang History*. University of California Press, 1978.

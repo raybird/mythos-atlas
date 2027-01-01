@@ -1,3 +1,9 @@
+---
+type: god
+culture: etruscan
+layer: sourced
+verification: unverified
+---
 # Morta（莫爾塔）— 死亡與審判女神
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)

@@ -1,3 +1,10 @@
+---
+type: god
+culture: mongolian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 埃瑟格·馬蘭 (Esege Malan Tengri)
 
 - **文化：** 蒙古神話 (Mongolian Mythology)，布里亞特傳統

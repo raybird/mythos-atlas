@@ -1,3 +1,9 @@
+---
+type: god
+culture: african
+layer: sourced
+verification: unverified
+---
 # Ngai（恩蓋）— 輝光之主
 
 - **文化：** 非洲諸神話（東非——吉庫尤／坎巴／馬賽等）

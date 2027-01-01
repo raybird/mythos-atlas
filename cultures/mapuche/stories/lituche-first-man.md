@@ -1,3 +1,9 @@
+---
+type: story
+culture: mapuche
+layer: sourced
+verification: suspect
+---
 # 利圖切：大洪水後的第一人 (Lituche: The First Man After the Great Flood)
 
 - **文化：** 馬普切神話 (Mapuche Mythology)

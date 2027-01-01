@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 七歲的復仇——扎里爾之死、巴斯瓦爾與《扎里爾紀念》
 
 - **文化：** 波斯神話（瑣羅亞斯德教／伊朗史詩傳統）

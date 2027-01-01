@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 英雄史詩之旅：吉爾伽美什、奧德賽與羅摩衍那的比較 (The Heroic Epic Journey: Gilgamesh, Odyssey, and Ramayana)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 蘇美神話 (Sumerian Mythology)
 
@@ -62,7 +69,7 @@
 
 三部史詩雖然來自不同的文化土壤，卻共享人類敘事深層結構中的共同密碼：英雄因失去（死亡/故鄉/國家）而啟程，在邊界與異域經歷磨難，獲得智慧與力量後回歸，最終轉化為更好的自己。吉爾伽美什代表**人對抗死亡**的追求（人類最原始的恐懼），奧德賽代表**人對歸屬**的渴望（人類最根本的情感），羅摩衍那則代表**人對義務**的履行（人類最崇高的理想）——三者分別觸及了人類存在的三個基本面向。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - J. Campbell《The Hero with a Thousand Faces》（1949, Princeton University Press）
 - A. George《The Epic of Gilgamesh: The Babylonian Epic Poem》（1999, Penguin）

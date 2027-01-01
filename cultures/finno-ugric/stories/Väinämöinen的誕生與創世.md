@@ -1,3 +1,9 @@
+---
+type: story
+culture: finno-ugric
+layer: sourced
+verification: unverified
+---
 # Väinämöinen的誕生與創世 (Väinämöisen syntymä ja maailman luominen)
 
 - **文化：** 芬蘭-烏戈爾神話 (Finno-Ugric Mythology)

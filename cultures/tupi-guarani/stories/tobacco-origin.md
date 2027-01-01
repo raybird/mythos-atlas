@@ -1,3 +1,9 @@
+---
+type: story
+culture: tupi-guarani
+layer: sourced
+verification: unverified
+---
 # 菸草的起源：薩滿的煙霧與神靈的對話
 
 - **文化：** 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology)

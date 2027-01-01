@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: pre-islamic-arabian
+layer: synthesis
+---
 # 精靈 (Jinn) 與跨文化靈魂存在比較 (Jinn and Cross-Cultural Spirit Beings)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 前伊斯蘭阿拉伯神話 → 跨文化比較
 
@@ -36,7 +43,7 @@ Jinn 與精靈（Elves）、Sidhe 共享「居住在人類文明邊緣空間」�
 
 Jinn 與其他文化靈魂存在的最關鍵差異在於伊斯蘭神學中的改造——Jinn 從前伊斯蘭時期模糊的「沙漠精靈」被提升為具備宗教法律地位的受造物（與人類平行）。《古蘭經》第 72 章〈精靈〉明確 Jinn 擁有聽從啟示與選擇信仰的能力——這將 Jinn 從混沌的靈異存在轉化為具道德責任的行為主體。此外，Jinn 與撒旦（Iblis）的區別也反映了阿拉伯思維中細膩的靈性分類——Iblis 原為 Jinn 而非天使（因他由「 smokeless fire」而非光創造），基於自由意志違抗神命，成為人類永恆的誘惑者。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《古蘭經》第 72 章〈精靈〉(Sūrat al-Jinn)
 - Ibn al-Kalbi《書集》

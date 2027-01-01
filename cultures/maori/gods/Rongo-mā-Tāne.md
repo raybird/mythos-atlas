@@ -1,3 +1,9 @@
+---
+type: god
+culture: maori
+layer: sourced
+verification: unverified
+---
 # Rongo-mā-Tāne — 毛利農耕與和平之神
 
 - **文化：** 毛利神話 (Māori Mythology)

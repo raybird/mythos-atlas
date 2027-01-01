@@ -1,3 +1,9 @@
+---
+type: story
+culture: finno-ugric
+layer: sourced
+verification: unverified
+---
 # Sampo的鍛造與爭奪 (Sammon taonta ja ryöstö)
 
 - **文化：** 芬蘭-烏戈爾神話 (Finno-Ugric Mythology)

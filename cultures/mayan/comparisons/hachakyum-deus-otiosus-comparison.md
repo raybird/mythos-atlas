@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 退隱的至高創世神：哈查基烏姆與「神隱」跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -44,7 +51,7 @@
 
 哈查基烏姆案例最特別處，在於退隱的「緣由」保存於口傳神話中，並被信徒自覺地援引：老強金解釋哈查基烏姆不作儀式中介，「因為他的替身被基辛殺死」。馬林諾夫斯基主張神話為儀式提供特許狀與正當性——此處可見反向作用：儀式事實（創世主不受祈祀）反過來由神話情節（替身之死）加以解釋。神話與儀式互相支撐，使「神隱」成為一個自洽、可持續的宗教系統，而非單純的信仰退化。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Boremanse, Didier. "A Comparative Study in Lacandon Maya Mythology." *Journal de la Société des Américanistes* 68 (1982): 7–24
 - Boremanse, Didier. *Hach Winik: The Lacandon Maya of Chiapas, Southern Mexico*. Albany: Institute for Mesoamerican Studies, 1998

@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 棗椰樹與檉柳之辯 (The Debate between Date Palm and Tamarisk)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

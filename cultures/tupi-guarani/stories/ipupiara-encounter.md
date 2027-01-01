@@ -1,3 +1,9 @@
+---
+type: story
+culture: tupi-guarani
+layer: sourced
+verification: unverified
+---
 # 與伊普皮亞拉之戰 (The Battle with the Ipupiara)
 
 - **文化：** 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology)

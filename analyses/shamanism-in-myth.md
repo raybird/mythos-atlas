@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神話中的薩滿：跨文化比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Shamanism in Myth: A Cross-Cultural Comparative Study
 
@@ -80,7 +86,7 @@
 
 薩滿在神話中的形象——無論是北歐的奧丁、韓國的巫堂、西伯利亞的Oyuun還是亞馬遜的Onanya——共享一套深層的結構特徵：透過某種形式的「象徵性死亡」獲得超自然知識、以宇宙軸連結不同層次的世界、與動物靈結盟、並將所得知識用於社群的治療與保護。這些跨文化共性暗示薩滿現象可能源自舊石器時代晚期人類的共同認知框架——一種透過意識轉變來理解宇宙與疾病的原始技術。正如伊利亞德所言：「薩滿是入迷技術的大師——這也許是人類宗教經驗中最古老、最普及的形式之一。」（Eliade, 1951）
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Eliade, M. (1951/1964). *Shamanism: Archaic Techniques of Ecstasy*. Princeton University Press.
 2. Price, N. S. (2002). *The Viking Way: Religion and War in Late Iron Age Scandinavia*. Uppsala University.

@@ -1,3 +1,9 @@
+---
+type: god
+culture: maori
+layer: sourced
+verification: unverified
+---
 # Punga — 毛利鯊魚與爬蟲之祖
 
 - **文化：** 毛利神話 (Māori Mythology)

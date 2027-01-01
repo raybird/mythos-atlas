@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: tibetan
+layer: synthesis
+---
 # 面具神舞（Cham）與全球儀式舞蹈 — 西藏、巴厘、非洲、美洲
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 西藏神話 (Tibetan Mythology) 跨文化比較
 
@@ -68,7 +75,7 @@
 
 面具舞蹈是人類最古老的表演藝術之一——它先於戲劇、音樂與舞蹈而存在。所有面具舞蹈傳統共享一個核心信念：面具是可穿越的邊界——戴上它，人可以成為神。西藏的Cham舞蹈因其宗教的精密性（結合天文曆法、密宗觀想與降魔敘事）而在全球面具舞蹈中佔有獨特地位。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - 圖齊（Giuseppe Tucci）《Tibetan Religious Scrolls》(1949)
 - Robert E. Fischer《A Sculptural Pilgrimage of Lhasa》(1959)，論Cham舞蹈

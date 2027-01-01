@@ -1,3 +1,9 @@
+---
+type: story
+culture: caucasian
+layer: sourced
+verification: unverified
+---
 # 阿特薩馬茲的魔笛：以音樂贏得天女 (Atsæmæz and the Magic Flute)
 
 - **文化：** 高加索神話 (Caucasian Mythology, Nart 史詩)

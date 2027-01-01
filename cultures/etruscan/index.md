@@ -1,3 +1,10 @@
+---
+type: culture
+culture: etruscan
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 伊特魯里亞神話 (Etruscan Mythology)
 
 - **區域：** 義大利—托斯卡尼

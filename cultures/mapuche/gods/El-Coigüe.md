@@ -1,3 +1,9 @@
+---
+type: god
+culture: mapuche
+layer: sourced
+verification: unverified
+---
 # El Coigüe（庫依格樹靈）
 
 - **文化：** 馬普切神話 (Mapuche Mythology)

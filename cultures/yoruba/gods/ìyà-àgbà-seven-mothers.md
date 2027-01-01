@@ -1,3 +1,9 @@
+---
+type: god
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 伊亞阿格巴：七位太母 (Ìyà Àgbà / Àwọn Ìyá Méje)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: slavic
+layer: synthesis
+---
 # 斯拉夫家宅與自然精靈比較：Domovoi、Rusalka 與跨文化對應
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -56,7 +63,7 @@ Poludnitsa（波盧德尼察/полудница）是炎夏正午出現的田野
 
 隨著斯拉夫民族基督教化，Domovoi 與 Leshy 等精靈未被消滅，而是被重新解釋為「墮落的天使」或聖經中的惡魔。然而在民間實踐中，狩獵、捕魚、紡織、建築等日常活動的精靈保佑儀式持續至 19 世紀乃至 20 世紀初期。波蘭的 Domovoi 信仰以「Podziomki」或「Skrzaty」（地精）的名義在鄉村保留；俄羅斯的 Domovoi 崇拜於住房祝福儀式中以「主人的麵包與鹽」的習俗隱蔽流傳。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Afanasyev, A. N. *Поэтические воззрения славян на природу*（斯拉夫人對自然的詩意觀照），3 卷，1865–1869
 - Ryan, W. F. *The Bathhouse at Midnight: An Historical Survey of Magic and Divination in Russia*，1999

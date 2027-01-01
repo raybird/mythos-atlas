@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: incan
+layer: synthesis
+---
 # 跨文化比較：印加 Ayni 與全球互惠倫理
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 核心比較——互惠作為宇宙原則
 
@@ -49,7 +56,7 @@ Ayni 在 20 世紀後期通過安地斯原住民運動與生態倫理的對話�
 
 Ayni 不是一個孤立的安地斯概念——它是全球人類文明中反覆出現的「宇宙互惠」原則的安地斯版本。其獨特性在於其極強的實踐性與即時性——在安地斯，理論與實踐、神話與日常生活、人類與自然之間沒有邊界，全都被織入同一個 ayni 的互惠網絡之中。Ayni 提醒我們：神話不僅是敘事，更是深刻的倫理算則——它們告訴人們如何在存在於宇宙中時，不欠宇宙任何事物。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Allen, C. J. (1988). *The Hold Life Has: Coca and Cultural Identity in an Andean Community*. Smithsonian Institution Press.
 - Mauss, M. (1925). *Essai sur le don*（《禮物：古式社會中交換的形式與理由》）。

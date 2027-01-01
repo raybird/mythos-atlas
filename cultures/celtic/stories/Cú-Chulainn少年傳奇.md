@@ -1,3 +1,10 @@
+---
+type: story
+culture: celtic
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 庫·胡林少年事蹟 (Macgnímrada Con Culainn)
 
 - **文化：** 愛爾蘭神話，阿爾斯特故事集

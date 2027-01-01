@@ -1,3 +1,10 @@
+---
+type: god
+culture: caucasian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 巴拉斯提爾（Barastyr）：奧塞提亞的冥界之主
 
 - **文化：** 高加索神話 — 納爾特史詩（Caucasian, Ossetian Mythology）

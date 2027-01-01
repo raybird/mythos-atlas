@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖蜜酒：跨文化比較神話學分析 (Sacred Mead & Divine Nectar)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **母題類型：** 神聖飲料／不死仙釀 (Sacred Drink / Elixir of Immortality)
 - **涉及文化：** 北歐、吠陀印度、阿維斯陀伊朗、希臘、凱爾特、日本、中國
@@ -173,7 +179,7 @@
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Beck, Nicolas. (2009). *Sacred Drink and Otherworld Feast in Celtic and Germanic Mythologies*. Thèse de doctorat, Université de Lyon 2.
 2. Dodge, Erick James. (2020). "Orpheus, Odin, and the Indo-European Underworld: A Response to Bruce Lincoln's Article 'Waters of Memory, Waters of Forgetfulness'." *Cosmology and Self in the Experience of Being Human*, doi:10.5281/zenodo.3946767.

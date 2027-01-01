@@ -1,3 +1,9 @@
+---
+type: story
+culture: nubian
+layer: sourced
+verification: unverified
+---
 # 阿瑪尼托雷與納迦的神廟群
 
 - **文化：** 努比亞/庫什神話 (Nubian/Kushite Mythology)

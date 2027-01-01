@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 跨文化比較：蘇美與埃及的神聖王權 (Sumerian and Egyptian Divine Kingship)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 核心文本對照
 
@@ -38,7 +45,7 @@
 
 兩大文明都將大洪水視為王權秩序的重大斷裂。蘇美王表記載洪水之前有「八位國王在位共 241,200 年」，洪水之後王權從天堂降至地面（Eridu → Bad-tibira → Larak → Sippar → Shuruppak）。埃及方面，赫利奧波利斯神學中，拉神以洪水（哈托爾/塞赫麥特的屠殺）毀滅悖逆的人類——這被視為 Maat 崩潰後的宇宙重置。洪水之後，神聖王權需要重新建立，而這正是「第二個創世」的神學意義。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Samuel Noah Kramer, *Sumerian Mythology* (1944), Chapter 6: "Sumerian Religion and the Sumerian State"
 - John A. Wilson, "The Nature of the Universe," in *Before Philosophy* (eds. Henri Frankfort et al., 1946), pp. 37–55

@@ -1,3 +1,9 @@
+---
+type: god
+culture: nubian
+layer: sourced
+verification: unverified
+---
 # Menhit（努比亞獅頭戰女神）
 
 - **文化：** 努比亞神話 (Nubian Mythology)

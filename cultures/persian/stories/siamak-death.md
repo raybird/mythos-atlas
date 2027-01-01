@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 西亞馬克之死（Death of Siamak）—— 費雷敦復仇的神話起源
 
 - **文化：** 波斯神話（《阿維斯塔》／《王書》）

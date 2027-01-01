@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 玉米神話：美洲主食的起源敘事
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 導言
 
@@ -65,7 +71,7 @@ Mooney 版本還有幾個常被略去的細節。兄弟中的一個是所謂「�
 
 三類主題反覆出現：其一，取得（螞蟻與糧山）；其二，身體（以玉米造人、或玉米出自母親身體）；其三，照料義務（不照做就歉收）。共同點是把耕作寫成一種關係而非單純技術。神格性別並不固定：馬雅的玉米神以青年男性為主，北美多為母親或姊妹。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Christenson, Allen J., trans. *Popol Vuh*. University of Oklahoma Press, 2007.
 - Taube, Karl A. "The Classic Maya Maize God: A Reappraisal." In *Fifth Palenque Round Table, 1983*, 1985.

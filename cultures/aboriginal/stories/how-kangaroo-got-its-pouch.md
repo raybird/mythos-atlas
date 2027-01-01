@@ -1,3 +1,9 @@
+---
+type: story
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # 袋鼠育兒袋的由來 — 友誼與犧牲的傳說
 
 ## 故事背景

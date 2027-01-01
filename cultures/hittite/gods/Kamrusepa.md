@@ -1,3 +1,9 @@
+---
+type: god
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # 卡姆魯塞帕 (Kamrušepa) — 西臺的魔法與醫療女神
 
 - **文化：** 赫梯／西臺神話（Hittite/Hurrian Mythology）

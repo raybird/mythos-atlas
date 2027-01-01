@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 埃斯凡迪亞爾的七項試煉 (Esfandiyar's Seven Labors / هفتخوان اسفندیار)
 
 - **文化：** 波斯神話

@@ -1,3 +1,10 @@
+---
+type: story
+culture: hittite
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 蘇庇路里烏瑪一世與贊南扎事件
 
 - **文化：** 赫梯（Hittite）

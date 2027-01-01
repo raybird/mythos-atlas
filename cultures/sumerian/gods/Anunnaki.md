@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 安努納奇 (Anunnaki) — 天界最高審議團
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

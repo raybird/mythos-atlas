@@ -1,3 +1,9 @@
+---
+type: story
+culture: ainu
+layer: sourced
+verification: unverified
+---
 # Okikurumi 英雄傳說 — 阿伊努文化奠基者
 
 Okikurumi（奧基庫魯米）是阿伊努 Yukar（英雄敘事詩）中最核心的英雄人物之一。他被視為阿伊努文明的奠基者，教導人類律法與道德，同時以超凡力量擊敗威脅族群的妖魔鬼怪。

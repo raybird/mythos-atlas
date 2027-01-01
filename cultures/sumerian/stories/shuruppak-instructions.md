@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 舒魯帕克教誨 (The Instructions of Shuruppak)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

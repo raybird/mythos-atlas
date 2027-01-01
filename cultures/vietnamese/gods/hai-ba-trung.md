@@ -1,3 +1,9 @@
+---
+type: god
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # 二徵夫人 (Hai Bà Trưng)：率領河川起義的民族戰神
 
 - **文化：** 越南神話 (Vietnamese Mythology)

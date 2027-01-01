@@ -1,3 +1,9 @@
+---
+type: story
+culture: scythian
+layer: sourced
+verification: unverified
+---
 # Ariantas 與箭鏃人口普查——用一隻巨釜清點一個民族
 
 - **文化：** 斯基泰神話 (Scythian Mythology)

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 肝之祭壇：肝臟、臟器占卜與再生懲罰的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Altar Within: Liver, Hepatoscopy, and the Regenerating Organ in Cross-Cultural Myth
 
@@ -101,7 +107,7 @@
 - [舌上之界：舌頭、味覺與言語的跨文化神話學](tongue-taste-speech-comparative.md)
 - [無頭者：斬首後的第二生命](headless-ones-decapitation-second-life-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 ### 原始文本與歷史記載
 

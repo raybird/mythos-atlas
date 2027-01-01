@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 創造動物——《波波爾·烏》的第一場失敗
 
 - **文化：** 瑪雅神話 (Mayan Mythology)，基切瑪雅聖典《波波爾·烏》

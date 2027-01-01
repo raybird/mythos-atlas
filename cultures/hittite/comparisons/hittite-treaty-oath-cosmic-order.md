@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: hittite
+layer: synthesis
+---
 # 赫梯條約與誓言的宇宙秩序觀 — 跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -74,7 +81,7 @@
 
 赫梯條約體系是古代近東最系統化的「宇宙法」實踐——它將政治契約提升為宇宙事件，將違誓等同於宇宙秩序的崩潰。此觀念通過敘利亞—迦南的中介，深刻影響了聖經的「約」概念、希臘的誓言傳統以及印度的 Rta 宇宙法觀念。赫梯條約的災禍目錄——從自然災害到社會災難的層級結構——反映了安納托利亞農業帝國對「秩序崩潰」的深刻恐懼，這種恐懼在數千年後的近東文明中仍然迴響。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Trevor Bryce, *The Kingdom of the Hittites*, 1998.
 - Albrecht Alt, *Die Ursprüngliche Struktur des Alttestamentlichen Bundes*, 1930.

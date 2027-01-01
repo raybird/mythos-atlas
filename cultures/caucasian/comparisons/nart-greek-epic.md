@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: caucasian
+layer: synthesis
+---
 # 納爾特史詩與希臘史詩的平行比較 (Nart Sagas and Greek Epic Parallels)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
 
 - **文化：** 高加索神話 (Caucasian Mythology)
 

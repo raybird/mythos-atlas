@@ -1,3 +1,9 @@
+---
+type: god
+culture: armenian
+layer: sourced
+verification: unverified
+---
 # 哈爾迪 (Ḫaldi)
 
 - **文化：** 亞美尼亞神話／烏拉爾圖神話 (Armenian / Urartian Mythology)

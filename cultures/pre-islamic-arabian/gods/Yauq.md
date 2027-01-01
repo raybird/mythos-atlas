@@ -1,3 +1,10 @@
+---
+type: god
+culture: pre-islamic-arabian
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # Ya'uq (يَعُوق)
 
 - **文化：** 前伊斯蘭阿拉伯神話 (Pre-Islamic Arabian Mythology)

@@ -1,3 +1,10 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 伊希塔布 (Ix Tab)
 
 - **文化：** 馬雅神話 (Mayan Mythology)

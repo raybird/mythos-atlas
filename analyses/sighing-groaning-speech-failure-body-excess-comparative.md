@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 嘆息與呻吟：身體溢出語言邊界的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Sighing and Moaning: When the Body Exceeds Speech, a Cross-Cultural Mythology
 
@@ -83,7 +89,7 @@ O 是情緒超過言語容量的溢出狀態（毛詩序的「言之不足」、
 - [噴嚏神話：呼吸、靈魂與吉凶預兆的跨文化比較](sneezing-breath-soul-omens-comparative.md)
 - [呵欠：空隙、傳染與靈魂通道的跨文化神話學](yawn-gap-contagion-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - 荷馬，《伊利亞德》18.35–71（阿基里斯的嘆息與忒提斯聞聲而上）。
 - 索福克勒斯，《菲羅克忒忒斯》（疼痛呼號作為戲劇引擎）。

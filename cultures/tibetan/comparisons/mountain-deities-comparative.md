@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: tibetan
+layer: synthesis
+---
 # 聖山守護神：跨文化山神崇拜比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 西藏神話 (Tibetan Mythology)
 
@@ -59,7 +66,7 @@
 
 在六種文化中，只有中國的泰山具有「冥界入口」的功能。此獨特性可能源於中國早期信仰中「山」作為人神溝通的通道——住在泰山附近的部落最早將死者歸於泰山管轄，形成了「泰山治鬼」的獨特信仰。此信仰後來與佛教地獄概念混合，發展為複雜的十殿閻王系統。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Blondeau, Anne-Marie & Buffetrille, Katia (eds.). *Authenticating Tibet: Answers to China's 100 Questions*. University of California Press, 2008.（西藏山神文化）
 - Nebesky-Wojkowitz, René de. *Oracles and Demons of Tibet*. Mouton, 1956.（藏傳護法神體系）

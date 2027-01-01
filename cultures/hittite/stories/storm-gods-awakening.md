@@ -1,3 +1,9 @@
+---
+type: story
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # 風暴神之子與失蹤的 Telepinu — 西臺農業拯救神話
 
 - **文化：** 赫梯／西臺神話（Hittite/Hurrian Mythology）

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: celtic
+layer: synthesis
+---
 # Otherworld（仙域）— 跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較：凱爾特仙域 vs 希臘 Elysium vs 北歐 Valhalla vs 印度 天界
 
@@ -41,7 +48,7 @@
 
 凱爾特 Otherworld 在跨文化比較中最接近的是**同時包含北歐 Valhalla 的榮耀戰士面向與希臘 Elysium 的永恆和平面向，但又保留了薩滿式的現世可達性與道德中立性**。它對西方奇幻文學的影響深遠——從《魔戒》的維林諾（Valinor）到《哈利波特》中的死後車站無不見其痕跡。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Mac Cana, Proinsias. *Celtic Mythology*. Hamlyn, 1970.
 - Rees, Alwyn & Brinley Rees. *Celtic Heritage: Ancient Tradition in Ireland and Wales*. Thames & Hudson, 1961.

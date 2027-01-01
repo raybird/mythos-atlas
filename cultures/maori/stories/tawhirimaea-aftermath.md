@@ -1,3 +1,9 @@
+---
+type: story
+culture: maori
+layer: sourced
+verification: unverified
+---
 # 天空之淚 — Tāwhirimātea 的風暴餘波
 
 - **文化：** 毛利神話 (Māori Mythology)

@@ -1,3 +1,9 @@
+---
+type: story
+culture: inuit
+layer: sourced
+verification: unverified
+---
 # Nuliajuk 的深海復仇 — 沉入海底的少女
 
 - **文化：** 因紐特神話 (Inuit Mythology)

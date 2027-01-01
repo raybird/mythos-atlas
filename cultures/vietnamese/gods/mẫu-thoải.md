@@ -1,3 +1,9 @@
+---
+type: god
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # Mẫu Thoải（水母／河川之母）
 
 - **文化：** 越南神話 (Vietnamese Mythology)

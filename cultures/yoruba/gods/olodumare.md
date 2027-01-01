@@ -1,3 +1,10 @@
+---
+type: god
+culture: yoruba
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 奧洛杜馬雷 (Olodumare / Olorun)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

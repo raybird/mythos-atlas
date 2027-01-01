@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 宇宙神夢：世界作為神聖夢境的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -127,7 +133,7 @@ Robert Ford Campany 在《中國夢境景觀，公元前 300 年至公元 800 �
 
 在當代語境中，這一古老的神話母題正獲得新的回響：從「駭客任務」（The Matrix）到「全面啟動」（Inception），從量子力學的觀察者效應到虛擬實境技術，「世界可能不是它表面看起來的樣子」這一古老直覺正在以新的形式重新進入全球文化的核心。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Eliade, Mircea. *The Forge and the Crucible: The Origins and Structures of Alchemy*. University of Chicago Press, 1962.
 2. Campany, Robert Ford. *The Chinese Dreamscape, 300 BCE–800 CE*. Harvard University Asia Center, 2003.

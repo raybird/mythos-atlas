@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 夢境神話：跨文化比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 摘要
 
@@ -65,7 +71,7 @@
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. 安德魯·喬治（Andrew George）譯，《吉爾伽美什史詩：巴比倫版本與蘇美殘片》（*The Epic of Gilgamesh*），Penguin Classics，2003 年。
 2. 榮格（Carl G. Jung），《夢的分析研討會》（*Seminar on Dream Analysis*, 1928–30），Routledge，2012 年。

@@ -1,3 +1,9 @@
+---
+type: god
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # Hine-nui-te-pō — 冥界女王與死亡女神
 
 - **文化：** 波利尼西亞神話——毛利傳統 (Polynesian Mythology — Māori Tradition)

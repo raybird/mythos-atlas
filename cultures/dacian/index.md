@@ -1,3 +1,10 @@
+---
+type: culture
+culture: dacian
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 達基亞/羅馬尼亞神話 (Dacian/Romanian Mythology)
 
 - **區域：** 東南歐—喀爾巴阡山脈

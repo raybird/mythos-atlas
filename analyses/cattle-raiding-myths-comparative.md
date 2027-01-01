@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 牛群奪還神話：掠奪、單挑與印歐宇宙秩序的修復
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -79,7 +85,7 @@ Lincoln 整理出此原型的諸多變體：
 ### 五、杜梅吉爾框架下的補完
 杜梅吉爾（Dumézil）以 \*Manu 與 \*Yemo 的創世犧牲神話說明「第一功能」（祭司與王權）；Lincoln 則論證 \*Trito 神話是「第二功能」（戰士）的奠基敘事，而牛群本身即「第三功能」（財富與豐饒）的原型象徵。三項結合，印歐的三功能社會結構在神話層次上得到完整的自我解釋。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Lincoln, Bruce. "The Indo-European Cattle-Raiding Myth." *History of Religions* 16.1 (1976): 42–65.
 - Lincoln, Bruce. *Priests, Warriors and Cattle: A Study in the Ecology of Religions*. Berkeley: University of California Press, 1981.

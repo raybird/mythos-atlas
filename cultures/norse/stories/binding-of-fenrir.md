@@ -1,3 +1,9 @@
+---
+type: story
+culture: norse
+layer: sourced
+verification: unverified
+---
 # 縛狼記——芬里爾的束縛與提爾之手
 
 ## 背景

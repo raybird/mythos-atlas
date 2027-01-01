@@ -1,3 +1,9 @@
+---
+type: story
+culture: incan
+layer: sourced
+verification: unverified
+---
 # 神鷹與牧羊女：安地斯天鷹擄妻傳說
 
 - **文化：** 印加／安地斯神話 (Inca/Andean Mythology)

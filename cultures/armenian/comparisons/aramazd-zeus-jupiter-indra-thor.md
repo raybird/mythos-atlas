@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: armenian
+layer: synthesis
+---
 # 天父神比較：Aramazd、Zeus、Jupiter、Indra 與 Thor
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -41,7 +48,7 @@ Indra 與 Thor 則代表了 *Dyēus ph₂tēr 的「功能性繼承」——他�
 
 Aramazd 的獨特之處在於其「至高神」的抽象性——他是五者中最不擬人化、最接近一神教的天父。Zeus 與 Thor 都有豐富的人格特質（Zeus 的情慾、Thor 的暴躁），Indra 有具體的戰爭事蹟，Jupiter 在羅馬被帝國化為國族保護神。Aramazd 則更接近波斯 Ahura Mazda 的抽象智慧之主——這反映了亞美尼亞作為印歐與伊朗文化交匯地帶的特殊位置。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Watkins, C. (1995). *How to Kill a Dragon: Aspects of Indo-European Poetics*. Oxford University Press.
 - West, M. L. (2007). *Indo-European Poetry and Myth*. Oxford University Press.

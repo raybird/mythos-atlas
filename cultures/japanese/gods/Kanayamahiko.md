@@ -1,3 +1,9 @@
+---
+type: god
+culture: japanese
+layer: sourced
+verification: unverified
+---
 # 金山毘古神 (Kanayamahiko)
 
 - **文化：** 日本神話 (Japanese Mythology)

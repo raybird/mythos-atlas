@@ -1,3 +1,9 @@
+---
+type: god
+culture: baltic
+layer: sourced
+verification: unverified
+---
 # Vėjopatis（韋約帕蒂斯）— 風神與樂土門衛
 
 - **文化：** 波羅的神話（立陶宛／拉脫維亞／古普魯士）

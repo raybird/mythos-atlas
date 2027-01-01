@@ -1,3 +1,9 @@
+---
+type: god
+culture: tibetan
+layer: sourced
+verification: unverified
+---
 # 金剛亥母 — 西藏佛教的憤怒空行母
 
 - **文化：** 西藏神話 (Tibetan Mythology)

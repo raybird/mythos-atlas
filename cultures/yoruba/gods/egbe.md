@@ -1,3 +1,9 @@
+---
+type: god
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 厄格貝 (Egbe / Ẹgbẹ́)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

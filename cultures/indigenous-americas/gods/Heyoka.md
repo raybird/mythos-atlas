@@ -1,3 +1,9 @@
+---
+type: god
+culture: indigenous-americas
+layer: sourced
+verification: unverified
+---
 # Heyoka（嘿約卡）
 
 - **文化：** 美洲原住民（達科他／拉科他，蘇族）

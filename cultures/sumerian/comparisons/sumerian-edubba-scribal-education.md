@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 蘇美 Edubba 抄寫教育與跨文化書寫傳統比較 (Sumerian Edubba Scribal Education and Cross-Cultural Writing Traditions)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 蘇美神話 (Sumerian Mythology)
 
@@ -57,7 +64,7 @@ Edubba 的獨特之處在於它的「辯論詩」（Disputation Poem）教育法
 3. **最早的教科書體系**：蘇美泥板練習是人類最早的「標準化教科書」
 4. **最早的教育階級分化**：Edubba 區分「初級學生」（ummunua）與「高級學生」（dubsar），形成系統性的教育等級
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - <Kramer, Samuel Noah. *The Sumerians: Their History, Culture, and Character*. Chicago: University of Chicago Press, 1963, pp. 116–127.>
 - <Veldhuis, Niek. *Elementary Education at Nippur: The Lists, the Stories and the Problems*. Groningen: Styx Publications, 1997.>

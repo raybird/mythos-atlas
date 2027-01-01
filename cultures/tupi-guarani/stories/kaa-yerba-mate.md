@@ -1,3 +1,9 @@
+---
+type: story
+culture: tupi-guarani
+layer: sourced
+verification: unverified
+---
 # 卡阿與馬黛茶的起源 (Ka'a and the Origin of Yerba Mate)
 
 - **文化：** 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology)

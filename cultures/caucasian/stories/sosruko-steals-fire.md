@@ -1,3 +1,10 @@
+---
+type: story
+culture: caucasian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Sosruko 取火
 
 為寒冷中的納爾特人帶回火種，是 Sosruko 在阿迪格（切爾克斯）與阿布哈茲傳統中最著名的功業。各版本彼此不同，下面整理學者記錄的共同架構。

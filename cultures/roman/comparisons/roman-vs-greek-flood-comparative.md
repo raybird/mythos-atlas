@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: roman
+layer: synthesis
+---
 # 羅馬與希臘洪水神話跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -66,7 +73,7 @@
   └── 特里同吹貝殼號角召退洪水（新增：希臘海神的羅馬化）
 ```
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Ovid. *Metamorphoses*, Book 1. Edited by A. D. Melville. Oxford: Oxford University Press, 1998.
 - Hesiod. *Works and Days*, lines 106-201. Edited by M. L. West. Oxford: Clarendon Press, 1978.

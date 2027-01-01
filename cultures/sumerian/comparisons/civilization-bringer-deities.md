@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 文明賜予者神祇比較：恩基、普羅米修斯、伏羲、羽蛇神 (Civilization-Bringer Deities: Enki, Prometheus, Fu Xi, Quetzalcoatl)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 蘇美神話 × 希臘神話 × 中國神話 × 中美洲神話
 
@@ -29,7 +36,7 @@
 
 文明賜予者神話的核心意義在於解釋人類與神聖秩序之間的關係。蘇美神話中，人類被創造為神的僕人，文明法則（Me）則是維持宇宙運作的神聖規範——恩基將Me賜予人類是宇宙秩序的一部分。希臘神話中，普羅米修斯盜火象徵人類從自然中掙脫獨立的關鍵一步——火是文明與野蠻的分界線。中國神話中，伏羲的文明貢獻來自對天地規律的觀察與類比——強調人類通過智慧與勞動自我提升。中美洲神話中，羽蛇神的教導則強調宇宙節律——人必須遵循神的曆法才能與宇宙和諧共存。四者共同回答了同一個問題：人類文明從何而來？答案各有不同，但都指向神聖源頭與人類能動性之間的交織。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Samuel Noah Kramer, *The Sumerians: Their History, Culture, and Character*
 - Hesiod, *Theogony* & *Works and Days*

@@ -1,3 +1,9 @@
+---
+type: god
+culture: inuit
+layer: sourced
+verification: unverified
+---
 # Aningan 與 Malina — 月神與太陽女神
 
 - **文化：** 因紐特神話 (Inuit Mythology)

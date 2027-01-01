@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 蒼鷺與烏龜：恩基的因果裁決 (The Heron and the Turtle)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

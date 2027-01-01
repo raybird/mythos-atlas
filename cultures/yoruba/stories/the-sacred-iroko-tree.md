@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 聖伊羅科樹的傳說 (Itàn Igbo Iroko)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

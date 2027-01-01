@@ -1,3 +1,9 @@
+---
+type: god
+culture: baltic
+layer: sourced
+verification: unverified
+---
 # 奧絲泰亞 (Austēja)
 
 - **文化：** 波羅的神話 (Baltic (Lithuanian/Latvian) Mythology)

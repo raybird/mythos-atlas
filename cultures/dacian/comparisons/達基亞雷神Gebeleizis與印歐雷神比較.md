@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: dacian
+layer: synthesis
+---
 # 達基亞雷神 Gebeleizis 與印歐雷神比較 (Gebeleizis and the Indo-European Thunder Gods)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 達基亞/羅馬尼亞神話 (Dacian/Romanian Mythology)
 
@@ -45,7 +52,7 @@ Gebeleizis 在印歐雷神家族中的獨特性表現在以下方面：
 
 Gebeleizis 在基督教化後並未完全消失——他的特質分散潛入羅馬尼亞民間宗教中。聖 Elijah（Sfântul Ilie）在羅馬尼亞民間被認為掌管雷電，駕著雷車奔馳天空——聖 Elijah 的圖像混合了 Gebeleizis 的雷電元素與基督教聖人的身份。聖 Elijah 節（7 月 20 日）前後禁止雷鳴般的喧嘩，以免觸怒聖人降下雷擊——此禁忌可能溯源至 Gebeleizis 的雷電禁忌。此外，Gebeleizis 的「黃金雷箭」在羅馬尼亞民間醫療中轉化為「聖箭草」（planta de săgeată）——一種被認為能治療發燒與雷擊後遺症的草藥。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Herodotus《歷史》卷四（第 93–94 章）
 - 比較語言學：印歐雷神 *Perkʷunos 的語言重建（Georges Dumézil 三功能假說）

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 從龍骨播種戰士：龍牙母題的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -67,7 +73,7 @@
 
 「播種龍牙」母題之所以在全球多個文明中反覆出現，或許是因為它精確地捕捉了一個普遍的人類經驗：**文明的建立總是始於暴力**。每一座城市都建立在某種「屠龍」之上——無論是對自然的征服、對敵人的擊敗，還是對混沌的鎮壓。而從這些暴力的殘骸中「播種」出來的，不是純粹的和平，而是混亂與秩序的永恆張力。卡德摩斯的石頭、美狄亞的魔法、克察爾科阿特爾的鮮血——都是人類試圖控制這份張力的象徵性努力。龍牙戰士的故事最終教導的不是如何避免暴力，而是如何在暴力的必然性中提煉出文明的可能。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Apollodorus. *Bibliotheca* 3.4.1–2. Trans. J.G. Frazer. Loeb Classical Library. Cambridge, MA: Harvard University Press, 1921.
 2. Ovid. *Metamorphoses* 3.28–137. Trans. A.D. Melville. Oxford World's Classics. Oxford: Oxford University Press, 1986.

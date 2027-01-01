@@ -1,3 +1,9 @@
+---
+type: story
+culture: basque
+layer: sourced
+verification: unverified
+---
 # 薩爾瓦多爾的燭台（The Candlestick of Salbatore）
 
 - **文化：** 巴斯克神話 (Basque Mythology)

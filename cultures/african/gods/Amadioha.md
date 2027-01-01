@@ -1,3 +1,9 @@
+---
+type: god
+culture: african
+layer: sourced
+verification: unverified
+---
 # 阿瑪迪歐哈 (Amadioha / Kamalu) — 伊博雷電與正義之神
 
 - **文化：** 非洲諸神話 (African Mythologies) — 伊博 (Igbo，奈及利亞東南部)

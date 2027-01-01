@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: incan
+layer: synthesis
+---
 # 跨文化比較：Illapa 與全球雷神神話
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -54,7 +61,7 @@ Illapa 在天空的對應星象是獵戶座。安第斯天文學家注意到，�
 
 西班牙征服後，Illapa 的信仰並未消失，而是與天主教聖人融合。在當代安第斯民間天主教中，Illapa 被等同於聖地牙哥（Santiago，聖雅各）——傳說中騎白馬揮劍斬殺敵人的聖戰士——因為閃電的視覺意象與揮劍的聖人形象重合。至今祕魯與玻利維亞的農村在雷雨季節仍舉行聖地牙哥祭典，儀式中包含大量前印加時代的 Illapa 元素。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - De la Vega, G. (1609). *Comentarios Reales de los Incas*.
 - Urton, G. (1999). *Inca Myths*. University of Texas Press.

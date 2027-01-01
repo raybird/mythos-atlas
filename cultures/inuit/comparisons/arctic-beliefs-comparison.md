@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: inuit
+layer: synthesis
+---
 # 跨文化比較：北極圈知識體系——因紐特、薩米、西伯利亞與古愛斯基摩神話
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 北極圈作為文化走廊
 
@@ -53,7 +60,7 @@
 | Nanook / Amarok | Stállu（熊/巨靈） | Baj Tös / Wolf-God | 動物之主 |
 | Adlivun | Jabmi | 祖先世界 | 死後世界 |
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Knud Rasmussen《極地之旅》
 - Merete Demant Jakobsen《因紐特薩滿》

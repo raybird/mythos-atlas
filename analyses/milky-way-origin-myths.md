@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 銀河的起源：天上的乳、路與河
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 導言
 
@@ -72,7 +78,7 @@ Mooney 記錄的切羅基故事中，南方有人用臼舂玉米粉，幾個早�
 
 意象的選擇大體取自可見的形狀：細長、斑駁、橫貫全天。乳、草屑解釋「斑點是什麼灑的」；路解釋「它通向何處」；河解釋「它隔開或連接什麼」。功能上，路與河常通往他界，因而和亡靈旅程相接。不同社會生業會影響取譬，但「農耕區講草、水域區講河」之類的概括有太多反例，不宜當成規律。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Krupp, E. C. *Beyond the Blue Horizon*. HarperCollins, 1991.
 - Urton, Gary. *At the Crossroads of the Earth and the Sky: An Andean Cosmology*. University of Texas Press, 1981.

@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 伊克斯·切爾 (Ix Chel / Ixchel)
 
 - **文化：** 馬雅神話 (Mayan Mythology)

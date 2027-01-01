@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: polynesian
+layer: synthesis
+---
 # 跨文化比較：航海神話——波利尼西亞尋路智慧與全球海事信仰
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -53,7 +60,7 @@
 
 波利尼西亞航海神話與信仰體系在全球海事傳統中獨一無二——因為沒有其他文明像他們一樣，將跨越數千公里的海洋航行視為日常生存的一部分而非英雄冒險。他們的海洋既是糧倉也是道路，海洋之神 Tangaroa 既是創造者也是敵人。波利尼西亞尋路的復興提醒我們：神話中的知識往往是真實的、經驗性的、可驗證的——神話是祖先以他們的語言記錄的科學。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Finney, B. (1994). *Voyage of Rediscovery: A Cultural Odyssey through Polynesia*. University of California Press.
 - Lewis, D. (1972). *We, the Navigators: The Ancient Art of Landfinding in the Pacific*. University of Hawaii Press.

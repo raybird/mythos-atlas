@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: philippine
+layer: synthesis
+---
 # 靈魂渡者：跨文化冥河擺渡比較 (Soul Ferries Across Cultures)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 菲律賓神話 (Philippine Mythology)
 
@@ -39,7 +46,7 @@
 
 Magwayen 不是孤立的個案，而是「靈魂渡河」母題在東南亞海洋文化中的代表：祂與希臘卡戎、中國孟婆、日本奪衣婆、印度毘陀羅尼河及北歐吉歐爾橋共享「亡魂須越水、付代價、經守關者引領」的深層結構，但以「女性海神兼冥界之王」的身分，保留了南島語族將海洋視為生死交界、以船航向祖先之鄉的獨特面貌。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Jocano, F. L. *Outline of Philippine Mythology*. Centro Escolar University, 1969.
 - Scott, W. H. *Barangay: Sixteenth-Century Philippine Culture and Society*. Ateneo de Manila University Press, 1994.

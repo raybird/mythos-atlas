@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 加奧克雷納聖樹傳說 (Gaokerena / White Haoma)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

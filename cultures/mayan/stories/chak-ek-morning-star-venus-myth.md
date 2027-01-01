@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 晨星之怨：察克·艾克與太陽之爭
 
 ## 背景

@@ -1,3 +1,9 @@
+---
+type: god
+culture: ainu
+layer: sourced
+verification: unverified
+---
 # Cikap-kamuy — 阿伊努鴞神／村落守護神
 
 Cikap-kamuy（奇卡普·卡穆伊）是阿伊努神話中的鴞神與大地守護者。其名直譯即為「鳥之神」，在阿伊努語中「cikap」泛指鳥類。他的神格與 Blakiston 魚鴞（シマフクロウ，學名 Ketupa blakistoni）緊密相連——此為世界最大的貓頭鷹物種，僅棲息於北海道、庫頁島與千島群島。

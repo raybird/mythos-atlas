@@ -1,3 +1,9 @@
+---
+type: god
+culture: scythian
+layer: sourced
+verification: unverified
+---
 # Don — 河神與冥界守衛者
 
 - **文化：** 斯基泰神話 (Scythian Mythology)

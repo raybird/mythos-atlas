@@ -1,3 +1,9 @@
+---
+type: story
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # 烏魯魯的兩個傳說：庫尼亞之戰與瑪拉人的逃離
 
 - **文化：** 澳洲原住民神話 (Aboriginal Australian Mythology) — 阿南古族（Aṉangu），中部澳洲烏魯魯

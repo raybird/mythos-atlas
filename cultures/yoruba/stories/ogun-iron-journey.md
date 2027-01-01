@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 奧貢的鐵之旅 (Ogun's Journey for Iron)
 
 - **文化：** 約魯巴神話

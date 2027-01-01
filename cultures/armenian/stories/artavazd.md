@@ -1,3 +1,10 @@
+---
+type: story
+culture: armenian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 被囚於馬西斯山的阿爾塔瓦茲德（Արտավազդ）
 
 - **文化：** 亞美尼亞神話（Armenian Mythology）

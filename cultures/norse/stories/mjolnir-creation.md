@@ -1,3 +1,9 @@
+---
+type: story
+culture: norse
+layer: sourced
+verification: unverified
+---
 # 妙爾尼爾的鑄造——洛基的賭注與侏儒的巧藝 (The Creation of Mjölnir)
 
 - **文化：** 北歐神話 (Norse Mythology)

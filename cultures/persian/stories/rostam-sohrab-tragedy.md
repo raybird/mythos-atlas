@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 蘇赫拉布之死 (Sohrāb's Death)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology) ——《王書》(Shāhnāmeh) 史詩

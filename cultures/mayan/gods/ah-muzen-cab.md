@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # Ah Muzen Cab (阿穆岑·卡布) — 馬雅蜜蜂之神
 
 - **文化：** 馬雅神話 (Mayan Mythology)

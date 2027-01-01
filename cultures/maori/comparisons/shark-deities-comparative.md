@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: maori
+layer: synthesis
+---
 # 鯊魚神祇跨文化比較 — 從毛利 Punga 到斐濟與夏威夷
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -32,7 +39,7 @@
 
 鯊魚神祇的跨文化比較揭示一個深層結構：鯊魚位於「海洋的頂層掠食者」與「人類的生存資源」之間，故神話必須同時安頓敬畏與利用兩種情感。毛利人以系譜（祖先）安頓之，斐濟與夏威夷人以祭祀與變形安頓之。無論何種模式，鯊魚神都是「人與海洋契約」的神聖中介者——這也正是 Punga 在毛利神話中同時是「醜陋之祖」與「守護之源」的原因。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Best, Elsdon. *Māori Religion and Mythology Part 1*. Dominion Museum Bulletin 10, 1924.
 - Te Ara Encyclopedia of New Zealand, “Ngārara – reptiles” 條目.

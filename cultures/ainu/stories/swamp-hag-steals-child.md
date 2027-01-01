@@ -1,3 +1,9 @@
+---
+type: story
+culture: ainu
+layer: sourced
+verification: unverified
+---
 # 討奶的孩子——沼澤姨母奪嬰與 tokitto 鳥的起源
 
 - **文化：** 愛努神話 (Ainu Mythology)

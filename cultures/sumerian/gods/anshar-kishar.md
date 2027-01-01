@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 安沙爾與基沙爾（Anšar / Kišar）— 蘇美宇宙地平線雙神
 
 - **文化：** 蘇美神話（Sumerian Mythology）

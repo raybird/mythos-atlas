@@ -1,3 +1,9 @@
+---
+type: god
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 達達 (Dada)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

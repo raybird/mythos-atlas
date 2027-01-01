@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 帕瓦頓 (Pawahtun / God N / Pauahtun) — 扛天老人神
 
 - **文化：** 馬雅神話 (Mayan Mythology)

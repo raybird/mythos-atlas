@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: minoan
+layer: synthesis
+---
 # 米諾斯特有聖器——奉獻之角 vs. 跨文化角形祭壇
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較概述
 
@@ -74,7 +81,7 @@ Levy 提出奉獻之角的形狀源自米諾斯「舉手女神」（Goddess with
 
 4. **作為空間的框架**：埃文斯注意到克諾索斯東側的奉獻之角恰好將尤克塔斯山框入視野——這暗示奉獻之角不僅是保護性符號，也是一種「宇宙框架」，將神聖的自然景觀框定為建築的延伸。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Evans, A. (1928). *The Palace of Minos at Knossos*, Vol. II. Macmillan.
 2. Diamant, S. & Rutter, J. (1969). "Horned Objects in Anatolia and the Near East and Possible Connexions with the Minoan 'Horns of Consecration'." *Anatolian Studies*, 19, 147–177.

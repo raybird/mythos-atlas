@@ -1,3 +1,9 @@
+---
+type: god
+culture: tibetan
+layer: sourced
+verification: unverified
+---
 # 多傑雷帕（Dorje Legpa）— 忿怒護法之首
 
 - **文化：** 西藏神話 (Tibetan Mythology)

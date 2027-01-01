@@ -1,3 +1,9 @@
+---
+type: story
+culture: nubian
+layer: sourced
+verification: unverified
+---
 # 麥羅埃金字塔的建造神話——努比亞王室的永恆居所
 
 - **文化：** 努比亞／庫什神話（Nubian/Kushite Mythology）

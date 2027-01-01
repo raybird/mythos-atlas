@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 反覆投胎的孩童：Abíkú 與跨文化「再生兒」概念比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -47,7 +54,7 @@ Abíkú 的另一個獨特之處在於它們是「群體行動」——一群靈
 
 關於 Abíkú 與其他文化「再生兒」概念的關係，學術界存在分歧。Pierre Fatumbi Verger（1954）認為 Abíkú 是約魯巴宗教的獨特創造，與其他非洲文化的靈魂觀無直接關聯。然而，E. E. Evans-Pritchard（1937）在研究蘇丹阿贊德人時發現了類似的「反覆死亡兒童」信仰，暗示這一母題可能有泛非洲的根源。更激進的觀點來自 Marcel Mauss（1906），他認為「再生兒」信仰是人類對高嬰兒死亡率的普遍心理反應，而非特定文化的產物。這一爭議至今未有定論，但 Abíkú 研究為理解跨文化神話母題的「普遍性 vs 獨特性」提供了重要的案例。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Bascom, William. *Ifa Divination: Communication between Gods and Men in West Africa*. Bloomington: Indiana University Press, 1969.（Ifá 占卜系統與 Abíkú 相關 Odu 的記錄）
 - Evans-Pritchard, E. E. *Witchcraft, Oracles and Magic among the Azande*. Oxford: Clarendon Press, 1937.（非洲其他文化中的類似信仰比較）

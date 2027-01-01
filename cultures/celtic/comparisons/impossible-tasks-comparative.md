@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: celtic
+layer: synthesis
+---
 # 跨文化比較：不可能的任務——英雄試煉與巨人難題
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -40,7 +47,7 @@
 
 「不可能的任務」模因之所以跨文化普遍，是因為它同時滿足了敘事的三重需求：對個人能力的極限測試、對族群知識（名錄）的保存，以及對「新舊秩序更替」的宇宙性表達。凱爾特版本的特色在於其集體性與巨人-主權女神框架的深度結合——庫爾威赫的故事不僅是英雄冒險，更是一部以任務為骨架的威爾斯神話百科與土地主權寓言。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Bromwich, Rachel & Simon D. Evans (eds). *Culhwch and Olwen: An Edition and Study of the Oldest Arthurian Tale*. University of Wales Press, 1992.
 - Davies, Sioned (trans.). *The Mabinogion*. Oxford World's Classics, 2007.

@@ -1,3 +1,9 @@
+---
+type: god
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 奧坎蘭 (Ọkànràn / The God of Plain Speech)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

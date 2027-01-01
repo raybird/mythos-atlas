@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 奧里沙的跨大西洋旅程：從約魯巴到伏都、桑特里亞與坎東布雷 (Orishas Across the Atlantic: From Yoruba to Vodou, Santería, and Candomblé)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化比較：** 約魯巴神話 (Yoruba) ↔ 海地伏都 (Haitian Vodou) ↔ 古巴桑特里亞 (Santería / Lucumí) ↔ 巴西坎東布雷 (Candomblé)
 
@@ -52,7 +59,7 @@
 - **印度教的全球化**：印度教隨移民傳播至千里達、蘇利南、斐濟，保留了 Puja（供奉）核心但加入了當地元素
 - **伊斯蘭的西非化**：伊斯蘭傳入西非後與本地信仰融合，產生了蘇非兄弟會等混合形式——宗教適應的反向過程
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《非洲奧里沙在美洲》(J. Lorand Matory, 1999)
 - 《約魯巴宗教在新世界》(Roger D. Abrahams, 1983)

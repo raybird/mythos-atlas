@@ -1,3 +1,10 @@
+---
+type: god
+culture: armenian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 米赫爾（Mihr／Միհր）
 
 - **文化：** 亞美尼亞神話（Armenian Mythology）

@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # Ki — 蘇美大地母神
 
 Ki（阿卡德語 Ninhursag 或 Nintu 的原始形態）是蘇美神話中與天空之神 Anu 配對的大地女神，代表肥沃的土壤、山脈與所有從土地中生長的事物。她是蘇美萬神殿中最古老、最基本的神祇之一，與 Anu 共同構成「天地合一」的原始宇宙對。

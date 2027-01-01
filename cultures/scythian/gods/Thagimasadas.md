@@ -1,3 +1,10 @@
+---
+type: god
+culture: scythian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Thagimasadas（塔吉馬薩達斯）— 王族斯基泰人的神
 
 - **文化：** 斯基泰神話 (Scythian Mythology)

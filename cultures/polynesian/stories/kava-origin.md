@@ -1,3 +1,9 @@
+---
+type: story
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # 卡瓦的起源：神聖飲料的誕生
 
 - **文化：** 波利尼西亞神話（Polynesian Mythology，含夏威夷、薩摩亞、斐濟、東加等傳統）

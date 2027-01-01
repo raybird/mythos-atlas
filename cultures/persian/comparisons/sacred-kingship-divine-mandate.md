@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: persian
+layer: synthesis
+---
 # 神聖王權與天命授予：波斯、埃及、中國與美索不達米亞的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)
 
@@ -68,7 +75,7 @@ Khvarenah的授予機制極為獨特：它不是一次性的「任命」，而�
 | 北歐·Valhalla | 英靈殿的戰士選拔 | 只選拔戰士，不涉及政治合法性 |
 | 日本·天照授權 | 天孫降臨 | 血脈神聖化，不可轉移 |
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Gnoli, Gherardo (1989). "FARR(AH)". *Encyclopædia Iranica*. New York: Routledge.
 - Yarshater, Ehsan (1983). "Iranian National History". In *The Cambridge History of Iran*, Vol. 3(1).

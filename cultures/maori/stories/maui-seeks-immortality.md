@@ -1,3 +1,9 @@
+---
+type: story
+culture: maori
+layer: sourced
+verification: unverified
+---
 # 毛伊求取永生——半神進入死亡女神之體的終極賭注
 
 - **文化：** 毛利神話 (Māori Mythology)，波利尼西亞傳統

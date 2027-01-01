@@ -1,3 +1,10 @@
+---
+type: story
+culture: philippine
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # 菲律賓創世神話：世界從何而來 (The Creation of the Philippines)
 
 - **文化：** 菲律賓神話 (Philippine Mythology)

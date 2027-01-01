@@ -1,3 +1,9 @@
+---
+type: god
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # Rongo — 和平、農業與豐收之神
 
 - **文化：** 波利尼西亞神話（Polynesian Mythology，含毛利、夏威夷、大溪地等）

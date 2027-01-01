@@ -1,3 +1,9 @@
+---
+type: god
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # 納貢 (Nargun) — 石皮女靈與暗夜綁架者
 
 - **文化：** 澳洲原住民神話 (Aboriginal Australian Mythology)

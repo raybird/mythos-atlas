@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: polynesian
+layer: synthesis
+---
 # 塔普與諾亞：波利尼西亞的神聖禁制與解禁 (Tapu, Noa, Kapu)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
 
 - **文化：** 波利尼西亞神話 (Polynesian Mythology)
 - **比較範圍：** 毛利 (Māori)、夏威夷 (Hawaiʻi)、東加 (Tonga)

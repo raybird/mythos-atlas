@@ -1,3 +1,9 @@
+---
+type: story
+culture: incan
+layer: sourced
+verification: unverified
+---
 # 庫尼拉亞·維拉科查與卡維拉恰：騙子創世神的偽裝與女神的追逐
 
 - **文化：** 印加神話（Incan Mythology）

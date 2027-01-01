@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: indigenous-americas
+layer: synthesis
+---
 # 神聖小丑的節慶反轉：嘿約卡與全球儀式小丑的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較對象
 
@@ -36,7 +43,7 @@
 
 全球神聖小丑可以被理解為一個「以儀式性褻瀆守護神聖」的普世機構。Heyoka 以雷夢賦權，Koyemshi 以結社擔職，宮廷弄臣以王權寄生——背景各異，結構相同：他們都是唯一獲准說「為什麼」、唯一獲准在聖地撒野的人。正是因為社群深知秩序之貴，才需要這群「反著活」的人，替眾人活出那片刻被允許的混沌。聖小丑不是秩序的敵人，而是秩序的影子——有光處必有影，有聖處必有笑。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Julian H. Steward, "The Ceremonial Buffoon of the American Indian," Papers of the Michigan Academy of Science, Arts and Letters, Vol. 11, 1930
 - Jean Cazeneuve, Les dieux dansent à Cibola（1957）

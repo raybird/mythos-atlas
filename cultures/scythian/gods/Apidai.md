@@ -1,3 +1,9 @@
+---
+type: god
+culture: scythian
+layer: sourced
+verification: unverified
+---
 # Apidai（阿庇代）——斯基泰神聖馬群
 
 - **文化：** 斯基泰神話 (Scythian Mythology)

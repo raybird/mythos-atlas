@@ -1,3 +1,9 @@
+---
+type: story
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # 仲水與媚珠：弩機與背叛的悲劇
 
 - **文化：** 越南神話 (Vietnamese Mythology)

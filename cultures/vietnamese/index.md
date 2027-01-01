@@ -1,3 +1,10 @@
+---
+type: culture
+culture: vietnamese
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 越南神話 (Vietnamese Mythology)
 
 - **區域：** 東南亞—紅河流域

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 約魯巴創世神話的跨文化定位 (Yoruba Creation Myths in Comparative Context)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -36,7 +43,7 @@ Obatala 因醉酒而導致造人不完美的故事在比較神話學中極具價
 
 約魯巴創世與 Ifá 占卜系統密不可分：Olodumare 在創造之前通過 Ifá 預見了 Obatala 的失誤與 Oduduwa 的成功。Ifá 作為創世前的藍圖與創世後的解碼工具——此一角色使得約魯巴世界觀具有某種「先驗編碼」的哲學色彩，接近於柏拉圖的理型論 (Theory of Forms) 或老子的道。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《非洲創世神話比較研究》(Jacob K. Olupona, 2004)
 - 《約魯巴創世神話》(J. Omosade Awolalu, 1979)

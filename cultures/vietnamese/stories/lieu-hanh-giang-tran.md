@@ -1,3 +1,9 @@
+---
+type: story
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # 柳杏公主下凡：天女歷劫與母神顯靈
 
 - **文化：** 越南神話 (Vietnamese Mythology)

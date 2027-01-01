@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: nubian
+layer: synthesis
+---
 # 戰女神跨文化比較：Menhit、Sekhmet、Athena、Durga 與 Morrigan
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 努比亞神話 (Nubian Mythology)
 
@@ -52,7 +59,7 @@ Morrigan 是凱爾特神話中的戰爭與命運女神，以三位一體的形�
 
 3. **治療與毀滅的連接**：Menhit 與 Sekhmet 共享「能夠毀滅的人也能治療」的邏輯——此觀念在 Durga 中較弱（她的保護是對抗外敵而非醫療），在 Athena 中幾乎不存在，在 Morrigan 中完全不存在。界線越模糊的文化，其戰女神就越具有醫療功能。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Sauneron, Serge. *Esna: Le Temple*. IFAO, 1959.（Menhit 的 Esna 崇拜）
 - Wilkinson, Richard H. *The Complete Gods and Goddesses of Ancient Egypt*. Thames & Hudson, 2003.（Sekhmet）

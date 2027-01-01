@@ -1,3 +1,9 @@
+---
+type: story
+culture: etruscan
+layer: sourced
+verification: unverified
+---
 # 神聖的界限：伊特魯里亞占卜 (Haruspicy: The Etruscan Art of Divination)
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)

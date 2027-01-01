@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 胞衣之藏：胎盤、埋藏的地契與出生前的第二身體——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Buried Double: Placenta, Land Deed, and the Prenatal Second Body in Cross-Cultural Myth
 
@@ -98,7 +104,7 @@ Young 與 Benyshek 的跨文化調查顯示，在 179 個社會中，109 個有�
 
 胎盤的歷史不是一部產科史，而是一部**歸屬史**。它從子宮中的屋變成土中的契，從弟妹變成衣，從禁忌物變成藥材，從部族地權變成私人選擇。本文結論有三：無胎盤神，只有被親屬化的第二身體；「胎盤即土地」是地方性神學而非普遍原型；現代胎盤膠囊與個人埋葬不是古老復興，而是把土地契約改寫為醫療廢棄物體制下的自我管理。**人埋的不是胎盤，而是為新生兒簽下第一份不可抹銷的戶籍。**
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Moeti, Cecilia 等, "The Disposal of Placenta among Indigenous Groups Globally: An Integrative Literature Review," *Cureus* / PMC10622600, 2023-10-26。
 2. Young, Sharon M. & Benyshek, Daniel C., "In Search of Human Placentophagy: A Cross-Cultural Survey of Human Placenta Consumption, Disposal Practices, and Cultural Beliefs," *Ecology of Food and Nutrition* 49:6, 2010。

@@ -1,3 +1,10 @@
+---
+type: god
+culture: basque
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # 蘇加爾 (Sugaar) — 雷蛇與地下之主
 
 - **文化：** 巴斯克神話 (Basque Mythology)

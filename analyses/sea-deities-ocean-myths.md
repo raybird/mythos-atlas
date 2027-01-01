@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 海神神話：跨文化海洋信仰的比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
 
 ## Sea Deities: A Comparative Study of Ocean Faith Across Cultures
 

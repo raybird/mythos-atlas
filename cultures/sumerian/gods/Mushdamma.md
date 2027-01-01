@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # Mushdamma (穆什達瑪) — 建築之神、宇宙秩序的營造者
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

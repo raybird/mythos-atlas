@@ -1,3 +1,9 @@
+---
+type: story
+culture: basque
+layer: sourced
+verification: unverified
+---
 # 塔塔洛與牧羊人：巴斯克的獨眼巨人傳說
 
 - **文化：** 巴斯克神話 (Basque Mythology)

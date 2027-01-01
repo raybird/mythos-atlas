@@ -1,3 +1,9 @@
+---
+type: story
+culture: nubian
+layer: sourced
+verification: unverified
+---
 # 伊里克-阿馬諾特的神選：卡瓦石碑上的加冕之旅
 
 - **文化：** 努比亞／庫什神話（Nubian/Kushite Mythology）

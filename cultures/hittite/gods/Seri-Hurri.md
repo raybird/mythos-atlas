@@ -1,3 +1,9 @@
+---
+type: god
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # Šeri 與 Ḫurri（舍里與胡里）— 風暴神特修布的聖牛
 
 - **文化：** 赫梯／胡里安神話（Hittite/Hurrian Mythology）

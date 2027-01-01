@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: aboriginal
+layer: synthesis
+---
 # 跨文化比較：夢境時間創世與全球創世神話模式
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 澳洲原住民神話 (Aboriginal Australian Mythology) 與全球創世傳統
 - **類型：** 跨文化比較分析
@@ -57,7 +64,7 @@
 
 此模式在澳洲某些部落版本中存在（鵡鴒 Earth-Diver），與以下文化直接平行：西伯利亞（Buga 命動物潛水）↔ 芬蘭（潛水鳥取蛋）↔ 波羅的海（Velnias 潛水取泥）↔ 北美原住民（大地潛水者取泥造龜島）
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - 米爾恰·伊利亞德《比較宗教的模式》(Patterns in Comparative Religion, 1958)
 - A. P. Elkin《澳洲原住民》(The Australian Aborigines, 1938)

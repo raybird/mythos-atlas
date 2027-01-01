@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 神聖醉酒：蘇美與跨文化的迷醉儀式比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Sacred Intoxication: A Cross-Cultural Comparison
 
@@ -34,7 +41,7 @@
 
 蘇美的啤酒、希臘的葡萄酒、印度的蘇摩與中國的米酒——雖然釀造材料與儀式形式各異——但它們共享一個核心觀念：酒精是神靈賜予人類的禮物，是溝通二界的橋樑，是需要被儀式嚴格管理的物質。迷醉既是神聖的體驗——因為它讓凡人短暫觸摸超自然的領域——也是危險的——因為它模糊了文明與野蠻的界線。蘇美文明對啤酒的日常神聖化處理是所有後續傳統的原型。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - ETCSL 2.7.7.1. "The Hymn to Ninkasi." The Electronic Text Corpus of Sumerian Literature, Oxford.
 - Hartman, L. F. & Oppenheim, A. L. (1950). "On Beer and Brewing Techniques in Ancient Mesopotamia." *Supplement to the Journal of the American Oriental Society* 10: 1–55.

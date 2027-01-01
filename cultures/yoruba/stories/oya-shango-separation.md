@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 奧雅與尚戈的分離 (Ọya's Separation from Ṣàngó)
 
 - **文化：** 約魯巴神話

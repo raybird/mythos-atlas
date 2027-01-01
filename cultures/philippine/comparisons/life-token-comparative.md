@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: philippine
+layer: synthesis
+---
 # 生命信物跨文化比較：樹苗、火炬與外在靈魂 (The Life-Token Motif Across Cultures: Sapling, Firebrand, and the External Soul)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 摘要
 
@@ -41,7 +48,7 @@
 
 生命信物母題橫跨大洋洲、地中海、北歐與東亞，證明「以物象生命、以物控生命」是人類敘事的深層結構。從印達拉帕特拉的樹苗到墨勒阿格的火炬，信物同時是敘事工具（推動情節）、象徵系統（生命的隱喻）與倫理裝置（親情與命運的抉擇），構成了比較神話學中一條貫穿全球的母題軸線。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Thompson, S. *Motif-Index of Folk-Literature*. 6 vols. Bloomington: Indiana University Press, 1955–1958.（E761 Life-token; E765 Life dependent on external object）
 - Frazer, J. G. *The Golden Bough*, Vol. 10: "The External Soul in Folk-Tales". London: Macmillan, 1922.

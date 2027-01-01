@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 瑪雅與韓國的「中間世界」巫俗傳統比較：Xibalba 與內院 (Naewon)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較：瑪雅巫俗（Maya Shamanism） vs 韓國巫俗（Korean Muism / Musok）
 
@@ -50,7 +57,7 @@
 
 兩者的治病儀式因此共享相同的邏輯結構：**症狀診斷 → 尋找靈界病因 → 與冥界談判 → 獻祭修復關係 → 症狀解除**。瑪雅治病儀式的結尾通常有「放血」（自動放血或穿刺）作為清潔與補償；韓國 Gut 的結尾則有「餵神飯」（진지상）與「燒紙錢」（지전태우기）作為與冥界和解的象徵。
 
-### 參考來源
+### 延伸閱讀（AI 列出，未查證）
 
 - Freidel, David, Schele, Linda & Parker, Joy. *Maya Cosmos: Three Thousand Years on the Shaman's Path*. William Morrow, 1993.
 - Tedlock, Dennis. *Popol Vuh: The Definitive Edition of the Maya Book of the Dawn of Life and the Glories of Gods and Kings*. Touchstone, 1985.

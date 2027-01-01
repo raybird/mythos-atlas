@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: incan
+layer: synthesis
+---
 # 跨文化比較：安地斯 Apu 與全球山嶽神靈
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 核心比較——山脈作為神聖存在
 
@@ -48,7 +55,7 @@ Apu 信仰中最引人注目的社會層面是它的「領土性」——每一�
 
 這些特徵使安地斯的 Apu 信仰成為比較宗教學中山嶽崇拜研究的典範案例——它展示了人類如何在完全依賴山脈水源的環境中，將對自然的依賴轉化為一套全面的宗教、倫理與社會組織體系。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Allen, C. J. (1988). *The Hold Life Has: Coca and Cultural Identity in an Andean Community*. Smithsonian Institution Press.
 - Bastien, J. W. (1978). *Mountain of the Condor: Metaphor and Ritual in an Andean Ayllu*. West Publishing.

@@ -1,3 +1,9 @@
+---
+type: story
+culture: nubian
+layer: sourced
+verification: unverified
+---
 # 塔哈爾卡的獅身人面像之夢——努比亞法老的神聖使命
 
 - **文化：** 努比亞／庫什神話（Nubian/Kushite Mythology）

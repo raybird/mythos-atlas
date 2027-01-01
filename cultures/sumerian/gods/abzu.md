@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # Abzu — 蘇美深淵之神
 
 Abzu（阿卡德語 Apsu）是蘇美神話中代表地下淡水海洋的原初神祇與空間概念。他是所有河流、泉水與地下水的源頭，也是智慧與魔法力量的所在。在蘇美宇宙觀中，Abzu 位於大地之下，與地上的鹹水（Tiamat 的領域）形成對應，共同構成宇宙的基本結構。

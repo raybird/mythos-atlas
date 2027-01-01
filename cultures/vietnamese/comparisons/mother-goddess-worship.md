@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: vietnamese
+layer: synthesis
+---
 # 母神信仰比較：越南 Mẫu Thượng Ngàn 與跨文化大地母親
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 越南神話 vs 印度神話 vs 希臘神話 vs 非洲神話 vs 美洲原住民神話
 
@@ -33,7 +40,7 @@ Mẫu Thủy（水母）的形象與約魯巴的Yemaya（海洋之母）、希�
 
 2016年，越南的「Tín ngưỡng Mẫu／母神信仰」被聯合國教科文組織列入人類非物質文化遺產代表作名錄。這標誌著越南母神信仰從「迷信」到「文化遺產」的身份轉變。這一復興與全球範圍內的女神運動（Goddess Movement）同步——西方的新異教主義（Wicca）、印度的Shakti崇拜復興、非洲散居社區的Orisha信仰復興，都反映了20世紀末至21世紀初的「女神復興」浪潮。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Đinh Gia Khánh, *Văn Hóa Dân Gian Việt Nam*
 - Ngô Đức Thịnh, *Tín Ngưỡng Mẫu Thượng Ngàn* (2002)

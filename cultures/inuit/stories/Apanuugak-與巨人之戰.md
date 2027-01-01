@@ -1,3 +1,9 @@
+---
+type: story
+culture: inuit
+layer: sourced
+verification: unverified
+---
 # Apanuugak 與巨人之戰 — 銅因紐特的文化英雄
 
 - **文化：** 因紐特神話（銅因紐特 Copper Inuit）(Inuit Mythology)

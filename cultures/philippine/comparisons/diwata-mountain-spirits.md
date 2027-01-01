@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: philippine
+layer: synthesis
+---
 # 山靈的跨文化比較——從菲律賓 Diwata 到世界的山嶽守護者
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -70,7 +77,7 @@
 
 菲律賓的 diwata 山靈絕非孤立現象。從馬基林山到阿拉亞特山，從雲霧繚繞的熱帶山峰到西藏高原的雪域神山，人類透過山靈神話將不可控制的地質力量轉化為可理解的人際關係——山靈可以談判、可以討好、可以被愛、可以被背叛——而不會噴發的火山只是一個地質事實。將山變為故事，就是人類將自然納入文化秩序的方式。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Clark, J. (2016). "The Diwata of Philippine Mythology." *The Aswang Project*.
 2. Seki, K. (2012). "Rethinking Maria Cacao: Legend-making in the Visayan Context." *Philippine Studies*, 60(2).

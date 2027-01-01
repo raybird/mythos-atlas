@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: persian
+layer: synthesis
+---
 # 波斯與日本神道的聖火崇拜：光明、淨化與王權
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology) vs 日本神話 (Japanese Mythology / Shintō)
 
@@ -68,7 +75,7 @@
 4. **火的淨化力**：兩者都以火作為淨化儀式的核心元素
 5. **火與文明**：兩者都視火的掌握為文明的標誌
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《阿維斯塔》（Avesta），〈耶斯納〉（Yasna）第 62 章
 - 《萬迪達德》（Vendidad），第 8 章（聖火的 purification 功能）

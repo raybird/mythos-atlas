@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 跨文化醫藥之神比較 (Medicine Gods Across Cultures)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -44,7 +51,7 @@
 
 在古巴薩泰里阿中，奧薩因（Osain）被等同於聖拉撒路 (San Lázaro / Babalu-Aye)——一位掌管傳染病與治療的聖人。巴西康東布雷的 Ossaim 保留了更純粹的約魯巴傳統，但增加了當地草藥知識。這種醫療之神在跨大西洋後與天主教的疾病聖人融合，構成非裔美洲宗教醫療體系的基礎。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《約魯巴神話中的醫藥知識》(John M. Janzen, 1992)
 - 《希臘的醫藥之神》(E. J. Edelstein, 1945)

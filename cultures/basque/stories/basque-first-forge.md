@@ -1,3 +1,9 @@
+---
+type: story
+culture: basque
+layer: sourced
+verification: unverified
+---
 # 巴斯克的第一座熔爐：Basajaun 與鐵器的贈禮
 
 - **文化：** 巴斯克神話 (Basque Mythology)

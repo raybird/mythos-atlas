@@ -1,3 +1,9 @@
+---
+type: story
+culture: egyptian
+layer: sourced
+verification: unverified
+---
 # 伊西斯的悲泣：奧西里斯之淚與哭喪的起源 (The Weeping of Isis)
 
 - **文化：** 埃及神話 (Egyptian Mythology)

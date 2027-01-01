@@ -1,3 +1,10 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 伊莎·阿薩爾·沃 (Ix Azal Uoh)
 
 - **文化：** 馬雅神話 (Maya Mythology)／殖民時期記錄的尤卡坦馬雅信仰

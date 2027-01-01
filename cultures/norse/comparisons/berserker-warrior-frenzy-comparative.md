@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: norse
+layer: synthesis
+---
 # 狂戰士與戰士之狂：北歐 berserkr 與跨文化戰士狂熱比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 北歐神話 (Norse Mythology)
 - **主題：** 狂戰士（berserkr）、狼皮戰士（úlfhéðnar）、戰鬥狂熱、少年戰士團、熊狼圖騰
@@ -61,7 +68,7 @@
 
 狂戰士之所以令北歐人又敬又懼，正因為他們是秩序的鏡像：沒有他們，國王無法取勝；有了他們，秩序便可能被反噬。從凱爾特的 *ríastrad* 到阿茲特克的鷹豹武士，人類一再把青年的狂暴編入某種形式——或收為工具，或立為傳說。利於統治的狂熱被保有，失控的狂熱則被制服。這其中的分寸，正是每個文明對暴力最根本的態度。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Dumézil, Georges. *Gods of the Ancient Northmen*. University of California Press, 1973.
 - Blaney, Benjamin. "The Berserks and the Baresark." In *The Anthropology of War* (essays).

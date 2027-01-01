@@ -1,3 +1,9 @@
+---
+type: story
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # Māui 與死亡女神的賭注 — 人類為何終須一死
 
 - **文化：** 毛利神話（Māori Mythology），波利尼西亞

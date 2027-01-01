@@ -1,3 +1,9 @@
+---
+type: god
+culture: siberian
+layer: sourced
+verification: unverified
+---
 # Ulu-Toyon（烏盧．托雍，黑暗至高主）
 
 - **文化：** 西伯利亞神話（雅庫特 / 薩哈）

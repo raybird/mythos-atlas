@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 指南之針：司南、羅盤與被馴服的方向——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Pointing Needle: Si Nan, the Compass, and the Tamed Direction in Cross-Cultural Myth
 
@@ -124,7 +130,7 @@ Peregrinus 說磁石「含有天的形象」。這句話可以當作整篇文章
 
 哪裡是北？
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Compass — Wikipedia（存取於 2026-11；含漢代《論衡》「磁石引針」、漢墓未見磁石勺、宋代沈括航海羅盤、1190 西歐、13 世紀伊斯蘭、約 1300 乾燥羅盤、magnetic declination、Qibla compass、luopan、32 rhumbs 與 360 度）
 2. History of the compass — Wikipedia（存取於 2026-11；含 Neckam 1187–1202 英吉利海峽記載與磁指南針傳播）

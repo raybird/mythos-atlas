@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 混沌之戰：神與怪物的宇宙鬥爭（Chaoskampf）
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
 
 ## 一、一個術語的來歷
 

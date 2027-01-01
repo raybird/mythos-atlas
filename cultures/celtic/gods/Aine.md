@@ -1,3 +1,9 @@
+---
+type: god
+culture: celtic
+layer: sourced
+verification: unverified
+---
 # Áine (艾娜)
 
 - **文化：** 凱爾特神話 (Celtic Mythology) — 愛爾蘭神話

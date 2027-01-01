@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 活死人：跨文化屍變與復活死者神話比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 > 本文探討「活死人」（Living Dead）——即死者以肉身之姿重返人間的超自然存在——這一跨文化母題。從美索不達米亞的 Edimmu、北歐的 Draugr、印度的 Vetāla、中國的殭屍、海地的 Zombie，到日本的怨靈與東南亞的 Pocong，各地文明不約而同地建構出「死者不願安息」的敘事。本文系統比較八大文化體系中的活死人原型，分析其產生機制、社會功能與象徵邏輯，揭示這一母題背後共同的人類焦慮：對死亡邊界模糊的恐懼、對葬禮失當的焦慮，以及對社會秩序瓦解的深層隱憂。
 
@@ -154,7 +160,7 @@ Pocong 在現代印尼社會中已超越民俗範疇。最引人注目的是「S
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Chadwick, H. M. (1946). *The Cult of Othin: An Essay in Primitive Religion*. Cambridge: Cambridge University Press.
 2. Davis, Wade. (1985). *The Serpent and the Rainbow: A Harvard Scientist's Astonishing Journey into the Secret Societies of Haitian Voodoo, Zombies, and Magic*. New York: Simon & Schuster.

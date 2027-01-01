@@ -1,3 +1,9 @@
+---
+type: god
+culture: celtic
+layer: sourced
+verification: unverified
+---
 # Crom Cruach（克羅姆克魯阿赫）
 
 - **文化：** 凱爾特神話 (Celtic Mythology)

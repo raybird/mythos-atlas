@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # Ninlil — 寧莉爾，風之女神與恩利爾的伴侶
 
 Ninlil（寧莉爾，又稱 Sud／穆莉爾）是蘇美神話中掌管風與空氣的豐產女神，為大神恩利爾（Enlil）的元配正妻兼女性對應者。其名 Ninlil 即「風之女士」（lil = 風、氣息）。

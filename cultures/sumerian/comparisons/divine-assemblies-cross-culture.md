@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 神議會比較：蘇美安努納奇與各文明的神聖議會
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化比較：** 蘇美、希臘、北歐、埃及、印度
 - **核心母題：** 眾神聚集議事、決策宇宙秩序、仲裁神人關係
@@ -78,7 +85,7 @@
 
 蘇美版本在結構上最接近古代近東的城邦政治——安努納奇議會本質上是一個「諸神的城邦」，恩利爾是議長，恩基是反對派領袖。這種模式通過巴比倫影響了希伯來的「天廷議會」（Divine Council）概念，最終在〈約伯記〉第一章中留下了痕跡。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Ackerman, Susan. "Divine Assembly in the Hebrew Bible." In *Ancient Israelite Religion*, edited by Patrick D. Miller et al., 159–174. Philadelphia: Fortress Press, 1987.
 - Jacobsen, Thorkild. *The Treasures of Darkness: A History of Mesopotamian Religion.* New Haven: Yale University Press, 1976.

@@ -1,3 +1,10 @@
+---
+type: god
+culture: dacian
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # Gebeleizis（格貝雷齊斯）
 
 - **文化：** 蓋塔人宗教（蓋塔人是居住在多瑙河下游一帶的色雷斯族群，常與達基亞人合論）

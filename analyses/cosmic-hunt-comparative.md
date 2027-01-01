@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 宇宙獵神話：跨文化星空獵捕母題的比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Cosmic Hunt: A Comparative Study of the Celestial Chase Myth Across Cultures
 
@@ -110,7 +116,7 @@ Enn Ernits（2010）則從北方歐亞大陸的岩畫藝術中尋找宇宙獵的
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. d'Huy, Julien. "A Cosmic Hunt in the Berber Sky: A Phylogenetic Reconstruction of a Palaeolithic Mythology." *Les Cahiers de l'AARS*, no. 16, 2013, pp. 93–106.
 2. d'Huy, Julien. "Scientists Trace Society's Myths to Primordial Origins." *Scientific American*, December 2016, pp. 62–69.

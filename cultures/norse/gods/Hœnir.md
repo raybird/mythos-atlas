@@ -1,3 +1,9 @@
+---
+type: god
+culture: norse
+layer: sourced
+verification: unverified
+---
 # Hœnir（海尼爾）— 沉默的神與人類心神的贈予者
 
 - **文化：** 北歐神話（Norse Mythology）

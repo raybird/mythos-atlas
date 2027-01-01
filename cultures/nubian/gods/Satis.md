@@ -1,3 +1,9 @@
+---
+type: god
+culture: nubian
+layer: sourced
+verification: unverified
+---
 # Satis（薩提斯）— 努比亞尼羅河第一瀑布女神
 
 Satis（薩提斯，努比亞語亦作 Satit）是努比亞萬神殿中掌管尼羅河第一瀑布（Aswan cataract）的女神，象徵著尼羅河水的源頭力量與狩獵的神聖權威。她的崇拜中心位於 Elephantine 島（象島），此地正是尼羅河進入努比亞的門戶——因此 Satis 在努比亞文化中不僅是河流女神，更是王國北疆的守護者與邊界標記。

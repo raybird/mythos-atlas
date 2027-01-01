@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 罐底之翼：希望、艾爾庇斯與末日之物的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Wing at the Bottom of the Jar: Elpis, Spes, and the Last Evil in Cross-Cultural Myth
 
@@ -115,7 +121,7 @@
 
 三條否定性結論：**其一，「潘朵拉之盒」不是原典，而是伊拉斯莫斯 1508 年的 pyxis 之誤；把 elpis 譯成「希望」也已是一次神學選擇**——原典是 pithos 大甕、是 Anticipation（預期）、是兩義未決的 elpis；「盒」把公共災禍的總庫縮成私人好奇心，「希望」把不可裁決的預期砍成了單向的樂觀。**其二，希望從來不是普世的「樂觀」**——希臘人對它兩歧甚至敵視（歐里庇得斯、尼采），斯多葛與伊比鳩魯學派對它並不重視；佛教把欲望性的 āśā 列為當斷之物，只保留他者主詞的「願」。把希望等同于積極思考，是羅馬 SPES AVGVSTA 與現代量表共同製造的近代壓縮。**其三，現代的心理學化與政治化重新分配了歸因，卻沒有取消甕底的末日物神學地位**——Snyder 把希望拆成路徑與能動性，歐巴馬的 HOPE 海報把它變成競選圖標，貝蘭特則命名其黏性為「殘酷的樂觀」；但人人仍然在最後一秒種下幼苗、仍然愚公式地計算子孫、仍然把災禍之後剩下的那一小塊翅膀叫做希望。**神話檔案沒有關閉，它只是把甕換成了量表、把甕口換成了選舉海報。**
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Hesiod, *Works and Days*, 42–105（尤其 90–105：pithos 與 elpis），Loeb Classical Library, Cambridge, MA: Harvard University Press；2018 年修訂版譯 elpis 為 "Anticipation"。
 2. Hesiod, *Theogony*, 570–589（潘朵拉作為禮物／惡，無甕），Loeb Classical Library。

@@ -1,3 +1,9 @@
+---
+type: story
+culture: roman
+layer: sourced
+verification: unverified
+---
 # Venus 與 Mars——愛與戰的禁忌之戀
 
 Venus（維納斯）與 Mars（馬爾斯）的愛情故事是羅馬神話中最著名的愛情敘事之一。這場發生在美與醜、愛與暴力之間的禁忌之戀，不僅揭示了羅馬人對戰爭與愛欲之關係的深刻理解，更在政治層面將羅馬帝國的起源與神圣血脈緊密相連。

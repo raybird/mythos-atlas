@@ -1,3 +1,9 @@
+---
+type: story
+culture: etruscan
+layer: sourced
+verification: unverified
+---
 # 天之子——伊特魯里亞的雙子卡斯圖爾與普爾圖克
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)

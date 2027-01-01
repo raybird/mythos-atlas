@@ -1,3 +1,9 @@
+---
+type: god
+culture: baltic
+layer: sourced
+verification: unverified
+---
 # 朱米斯 (Jumis)
 
 - **文化：** 波羅的神話 (Baltic Mythology)

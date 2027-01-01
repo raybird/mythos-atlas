@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 跟著動物走：動物指引建城的傳說
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、哪些動物故事算是建城故事
 
@@ -103,7 +109,7 @@
 
 建城故事中的動物很少說話，卻總在關鍵時刻替人作了決定。牠們躺下、停住、繞行，或者乾脆消失。人類接著築牆、命名、舉行祭祀，並把動物的腳印說成命運。真正值得注意的，也許是那些沒有順利收尾的部分：兩兄弟為禿鷲的數目流血，金龜揭露山裡還有前王的後代，年輕的薩賓人跟著公牛離開把他們獻出去的家鄉。動物指出了地點，但城市要付出的代價，仍然由人承擔。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Krappe, Alexander H. "Guiding Animals." *The Journal of American Folklore* 55, no. 218 (1942): 228ff. https://doi.org/10.2307/535865
 - Apollodorus. *The Library* 3.4.1, 3.12.3. Trans. J. G. Frazer. https://www.theoi.com/Text/Apollodorus3.html

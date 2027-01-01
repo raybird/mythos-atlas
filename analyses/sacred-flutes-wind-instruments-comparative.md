@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖之笛：跨文化神話中的管樂禁忌、誘惑與吹禪
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Sacred Flute: Taboo, Seduction, and Blowing Meditation in World Mythology
 
@@ -76,7 +82,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - *Śrīmad Bhāgavata Purāṇa*（《薄伽梵往世書》）Canto 10, ch. 21（牧女歌詠克里須納之笛）及 ch. 16（降伏卡利亞）。(Wisdomlib / Vedavarsity 英譯)
 - Ovid, *Metamorphoses* I（潘與緒任克斯、排笛起源）、VI（馬爾敘阿斯與阿波羅笛賽）、XI（彌達斯之耳與蘆葦）。

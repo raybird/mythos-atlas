@@ -1,3 +1,9 @@
+---
+type: god
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # Gulšeš（古爾舍什）— 赫梯命運女神群
 
 - **文化：** 赫梯／胡里安神話（Hittite/Hurrian Mythology）

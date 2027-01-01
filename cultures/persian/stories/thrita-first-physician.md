@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 思里塔——第一位醫者 (Thrita, the First Physician)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

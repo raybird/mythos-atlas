@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 阿爾達希爾的神聖起源 (Ardashir's Divine Origin)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology) ——薩珊王朝建國神話

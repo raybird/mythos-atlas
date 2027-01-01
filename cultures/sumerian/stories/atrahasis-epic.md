@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 阿特拉哈西斯史詩 (Atrahasis Epic)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

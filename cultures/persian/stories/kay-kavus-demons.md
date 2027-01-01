@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 卡烏斯王乘魔升天 (Kay Kavus's Flight to Heaven)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

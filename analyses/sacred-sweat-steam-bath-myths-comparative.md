@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖汗水與蒸汽浴場：跨文化神話比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -92,7 +98,7 @@ Te Arawa 部落八百年來持續使用地熱資源：waiariki（大型沐浴池
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Vecsey, Christopher. "The Genesis of Phillip Deere's Sweat Lodge." In *Imagine Ourselves Richly: Mythic Narratives of North American Indians*. New York: Crossroad, 1988.
 2. Kailo, Kaarina. *Sauna Culture, Sweat and Spirituality: On the Architectonics and Cosmology of Sacred Space*. Springer, 2025.

@@ -1,3 +1,9 @@
+---
+type: god
+culture: dacian
+layer: sourced
+verification: unverified
+---
 # Zburătorul（斯布拉托魯：夜飛者）
 
 - **文化：** 達基亞/羅馬尼亞神話 (Dacian/Romanian Mythology)

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 馬雅與印度「宇宙犧牲」創世比較：玉米神、原人 Purusha 與穀物的神聖死亡
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -66,7 +73,7 @@
 | 以犧牲確立社會等級 | 希臘 Mithra 的屠牛獻祭 → 萬物從牛血中誕生 |
 | 國王重演神聖犧牲 | 埃及法老扮演荷魯斯；中國天子的郊祀大典 |
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - *Rig Veda* 10.90 (Purusha Sukta) — 印度原人犧牲頌歌
 - Dennis Tedlock, trans. *Popol Vuh: The Definitive Edition of the Mayan Book of the Dawn of Life and the Glories of Gods and Kings*. Simon & Schuster, 1985.

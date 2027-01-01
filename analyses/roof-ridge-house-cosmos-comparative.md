@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 屋脊之界：屋頂、天蓋與被架起的宇宙——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、論題與三條否定性起點
 
@@ -110,7 +116,7 @@ C 是製造「簷下」；A 是保留與天相通的孔、窗或脆弱性；X �
 
 其三，現代屋頂沒有去神話化。拆除脊獸之後，避雷針、太陽能板、風機、天窗與日照權仍在做同一件事：決定人與天的距離，以及誰有權在距離上簽名。屋頂仍是最貼近日常的宇宙論——它每天都在頭上，只是我們難得抬頭。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Eliade, Mircea. *Cosmos and History: The Myth of the Eternal Return*. Trans. Willard R. Trask. New York: Harper, 1954.
 2. Eliade, Mircea. *The Sacred and the Profane: The Nature of Religion*. Trans. Willard R. Trask. New York: Harcourt, Brace, 1959.

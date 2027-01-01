@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 四十日與四十年：數字四十的試煉、淨化與重生週期——跨文化神話比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Forty Days and Forty Years: The Number Forty as a Cross-Cultural Cycle of Trial, Purification and Rebirth
 
@@ -88,7 +94,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 **原始文獻（Primary Sources）**
 

@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 寧阿蘇 (Ninazu) — 冥界治癒與蛇之神
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

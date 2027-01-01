@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: hittite
+layer: synthesis
+---
 # 跨文化比較：近東神王更替循環 — 從庫馬爾比到宙斯
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 神王更替循環比較表
 
@@ -46,7 +53,7 @@ Kumarbi 創造石巨神 Ullikummi 的情節，在巴比倫對應 Tiamat 創造�
 
 兩種觀點在現代學界並存，但多數學者傾向於承認西臺文本與希臘文本之間存在某種形式的影響關係——至少在地中海東部的文化交流圈內。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - M. L. West, *The East Face of Helicon: West Asiatic Elements in Greek Poetry and Myth*, Oxford University Press, 1997.
 - Peter Walcot, *Hesiod and the Near East*, Cardiff, 1966.

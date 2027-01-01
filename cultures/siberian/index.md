@@ -1,3 +1,10 @@
+---
+type: culture
+culture: siberian
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 西伯利亞神話 (Siberian (Tungus/Chukchi/Yakut) Mythology)
 
 - **區域：** 西伯利亞—通古斯/雅庫特/楚科奇

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: indigenous-americas
+layer: synthesis
+---
 # 和平締造者與建國神話跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Comparative Analysis of Peacemakers and Founding Myths
 
@@ -33,7 +40,7 @@
 
 易洛魁《大和平法》傳說在比較神話學上的價值，在於它證明了「建國神話」不必以暴力敘事為必然核心。當多數文明將王權神聖化於征戰與征服時，易洛魁以締約、說服、轉化敵人建立了六族共治的聯邦制度——它既是神話，也是實際運作至今的政治遺產。透過與摩西、漢摩拉比、忒修斯、堯舜與羅慕路斯的對照，我們可以看到「和平締造者」原型在全球神話中相對稀有卻意義深遠：它提醒我們，文明秩序的起源除了刀與火，也可以是一場圍爐長談。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Parker, A. C. (1916). *The Constitution of the Five Nations or The Iroquois Book of the Great Law*. New York State Museum Bulletin 184.（大和平法原始文本）
 - Johansen, B. E. (1995). *Debating Democracy: Native American Legacy of Freedom*. Santa Fe: Clear Light.（易洛魁聯盟與雅典、羅馬政治結構比較）

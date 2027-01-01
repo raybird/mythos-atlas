@@ -1,3 +1,9 @@
+---
+type: story
+culture: maori
+layer: sourced
+verification: unverified
+---
 # 庫佩與巨章魚——追獵、命名與「長白雲之鄉」的發現
 
 - **文化：** 毛利神話 (Māori Mythology)，跨域流傳於 Te Ika a Māui（北島）與 Te Tai Tokerau（北地）等部族傳統

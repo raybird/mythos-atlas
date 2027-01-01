@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 月中人影：月面人像與「月宮駐人」母題的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Face and Figure in the Moon: Cross-Cultural Readings of the Man in the Moon
 
@@ -85,7 +91,7 @@
 - `analyses/laurel-moon-cassia-honor-tree-comparative.md`：吳剛所依的桂樹與「蟾宮折桂」
 - `analyses/celestial-theft-stealing-sun-moon-comparative.md`：竊取天體的母題
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Snorri Sturluson, *Gylfaginning*（《散文埃達》）第 11 章，13 世紀。
 - Grimm, Jacob. *Teutonic Mythology*（《條頓神話》，Stallybrass 英譯 1883–88），論瑪尼、希尤基／比爾與「月中負柴者」。

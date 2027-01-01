@@ -1,3 +1,9 @@
+---
+type: god
+culture: maori
+layer: sourced
+verification: unverified
+---
 # Matariki — 昂宿星團與毛利新年歲首之星
 
 - **文化：** 毛利神話 (Māori Mythology)

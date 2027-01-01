@@ -1,3 +1,10 @@
+---
+type: god
+culture: philippine
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Bathala（至高神／造物主）
 
 - **文化：** 菲律賓神話 (Philippine Mythology)

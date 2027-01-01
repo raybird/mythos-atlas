@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: african
+layer: synthesis
+---
 # 格里奧與口承檔案：讚頌者、譜系與沒有文字的圖書館
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 非洲諸神話 (African Mythologies)
 - **主題：** griot（格里奧／曼德語 jeli）、讚頌詩與諷刺之權、世襲言人種姓、口承檔案制度
@@ -65,7 +72,7 @@
 
 格里奧提醒我們：圖書館不一定有牆。在西非的庭院與王庭裡，記憶以血統世襲、以旋律上鎖、以讚頌流通、以諷刺執法，運行了七百年而不潰散。從德里的誦經世家到京都的琵琶法師，從塔拉王的宮廷詩人到魯地的瞽史，人類一再證明：只要制度夠堅韌，**言語本身就可以是石碑**。而當我們在搜尋框裡鍵入歷史的瞬間，或許該記得庫亞特的開場白——世界沒有謎題，只有無知的人。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Niane, D. T. *Sunjata: An Epic of Old Mali*. Trans. G. D. Pickett. Longman, 1965.
 - Hale, Thomas A. *Griots and Griottes: Masters of Words and Music*. Indiana University Press, 1998.

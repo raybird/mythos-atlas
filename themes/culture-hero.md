@@ -1,3 +1,9 @@
+---
+type: theme
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 文化英雄：盜火、農耕與文明奠基者
 ## Culture Hero: Fire Theft, Agriculture & Civilizing Gifts
 

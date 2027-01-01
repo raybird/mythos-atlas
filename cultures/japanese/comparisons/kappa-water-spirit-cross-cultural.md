@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: japanese
+layer: synthesis
+---
 # 跨文化比較：河童——水域精怪、頭頂之皿與從恐怖到萌化的跨域比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 日本（兼及東亞、大洋洲與歐亞水神信仰）
 - **核心概念：** kappa、河童／川太郎、sara（頭皿）、mizuchi（水蛇）、folklorism（民俗主義）
@@ -59,7 +66,7 @@ Michael Dylan Foster 以「folklorism（民俗主義）」描述河童的近代�
 
 - [日本神話](../index.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Ishida, Eiichiro. "The Kappa Legend: A Comparative Ethnological Study on the Japanese Water-Spirit Kappa and Its Habit of Trying to Lure Horses into the Water." *Asian Folklore Studies*, 1950.
 - Foster, Michael Dylan. "The Metamorphosis of the Kappa: Transformation of Folklore to Folklorism in Japan." *Asian Folklore Studies* 57 (1998): 1–24.

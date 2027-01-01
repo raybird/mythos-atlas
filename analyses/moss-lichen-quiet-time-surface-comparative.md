@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 苔之緩：苔蘚、地衣與被時間覆寫的表面——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Moss and Lichen: Surfaces Written Over by Time in Cross-Cultural Myth
 
@@ -108,7 +114,7 @@
 | 24 | 冰島／北歐 | Iceland moss、reindeer moss | 湯粥、麵粉、馴鹿冬季食物 | 地衣是最後食物 |
 | 25 | 染色／環境監測 | 染料地衣、苔 bioindicator | 化學產物轉成顏色與污染報告 | 用之轉延續神話性 |
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Ando, H. 1992. “Symbolism of bryophytes IV: II. 日本編（つづき）.” *Proceedings of the Bryological Society of Japan* 5(11). https://www.jstage.jst.go.jp/article/koke/5/11/5_KJ00009029367/_pdf/-char/ja
 2. Ando, H. 2018. “Symbolism of Bryophytes VI.” *Journal of Bryology / Koke* 6(6). https://www.jstage.jst.go.jp/article/koke/6/6/6_KJ00009032660/_article/-char/en

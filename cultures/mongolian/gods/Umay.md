@@ -1,3 +1,10 @@
+---
+type: god
+culture: mongolian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 烏麥 (Umay / Umai)
 
 - **文化：** 突厥語民族信仰為主，蒙古語有同形詞彙

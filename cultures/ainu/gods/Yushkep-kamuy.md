@@ -1,3 +1,9 @@
+---
+type: god
+culture: ainu
+layer: sourced
+verification: unverified
+---
 # Yushkep-kamuy — 阿伊努蜘蛛女神
 
 Yushkep-kamuy（尤希凱普·卡穆伊，亦作 Yaoshkep Kamuy）是阿伊努神話中的蜘蛛女神，又被稱為 Ashketanne Mat（アシケタンネ・マツ，意為「長手指的女子」）。在阿伊努語中，yushkep／yaushkep 即為「蜘蛛」，因此祂是蜘蛛這一物種的守護神，同時也是女性薩滿（tusu-guru）的守護靈與分娩之神。與北亞、東北亞其他萬物有靈信仰相似，阿伊努人並不把蜘蛛視為可厭的蟲子，而是尊崇牠編織蛛網、懸絲於屋簷的日常行為——蛛網象徵守護、技巧與耐心，而蜘蛛纖細修長的前肢更被想像成能靈巧接生嬰兒的「長手指」。在阿伊努的 Kamuy Yukar（神謠，以第一人稱詠唱神靈事蹟的敘事詩）中，蜘蛛女神佔有獨特而鮮明的地位。

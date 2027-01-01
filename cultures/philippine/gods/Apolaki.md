@@ -1,3 +1,9 @@
+---
+type: god
+culture: philippine
+layer: sourced
+verification: unverified
+---
 # 阿波拉基 (Apolaki / Adlaw)
 
 - **文化：** 菲律賓神話 (Philippine Mythology)

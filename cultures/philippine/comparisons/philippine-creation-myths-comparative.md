@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: philippine
+layer: synthesis
+---
 # 菲律賓創世神話的多元性與南島語系比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較前言
 
@@ -39,7 +46,7 @@
 
 菲律賓創世神話以其「多元中的統一」成爲南島比較神話學的關鍵窗口。竹生人作為南島指紋母題在菲律賓保存最完整；三層 vs. 七層宇宙的對立反映了地理環境對宇宙觀的塑造力；而洪水兄妹婚的在地版本（黑狗生各民族）展現了同一個全球母題如何在不同生態條件下產生意義變形。深化菲律賓創世神話的研究，不僅是理解一個國家的神話，更是理解整個南島語系五億人的精神起源。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Jocano, F. Landa. *Outline of Philippine Mythology* (1969)
 - Demetrio, Francisco. *The Flood Motif in Philippine Mythology* (1970)

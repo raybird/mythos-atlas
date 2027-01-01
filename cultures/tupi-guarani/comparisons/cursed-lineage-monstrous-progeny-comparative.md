@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: tupi-guarani
+layer: synthesis
+---
 # 受詛血脈與魔物後裔跨文化比較 (Cursed Lineage and Monstrous Progeny: A Comparative Study)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -34,7 +41,7 @@
 
 瓜拉尼七怪物的敘事在比較視野下顯示出驚人的完整性：它同時具備二元對立（Tau/Angatupyry）、神義論詛咒（Arasy）、部分救贖（Tupã 的馴化）、英雄犧牲（Porâsý）與星空紀念（昴宿）五個環節。它提醒我們，「怪物家族」母題的核心從來不是怪物本身，而是各文化如何回答：惡是可以根除的敵人、必須看管的囚犯，還是需要安置的親屬？
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Cadogan, León. *Ayvu Rapyta: Textos míticos de los Mbyá-Guarani del Guairá*. São Paulo, 1959.
 - Hesiod. *Theogony*（《神譜》，堤豐與 Echidna 後裔）.

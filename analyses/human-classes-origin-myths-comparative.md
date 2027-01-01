@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 天生的階級：宇宙解剖與人類分等——「分等母題」的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Born Hierarchies: Cosmic Anatomy and the Origin of Social Rank — A Cross-Cultural Study of the Stratification Motif
 
@@ -133,7 +139,7 @@ RV 10.90 是全部材料中最常被引用、也最常被誤讀的一條。頌�
 - 與〈創生人類：泥、露珠、骨與血〉（creation-of-humans）及〈圖騰與氏族的動物祖先〉（totemism-clan-animal-ancestry-comparative）可互讀：本母題中的「血」與「汗」同時是生命媒介與汙染介質，這一語義疊加是本母題在衛生學解釋之外的第二條解釋路徑。
 - 與〈賤民與被排除者〉類主題可對讀：旃陀羅、侏儒、奴隸之子的醜陋名單（Drumba、Kumba）與八族的「回去」命令，構成三種不同的排除機制。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 **原始文獻**
 

@@ -1,3 +1,10 @@
+---
+type: god
+culture: finno-ugric
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Ilmatar（伊爾瑪塔）
 
 - **文化：** 芬蘭神話（《卡勒瓦拉》）

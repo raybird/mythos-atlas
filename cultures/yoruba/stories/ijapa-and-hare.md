@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 伊賈帕與野兔 (Ìjápá àti Ẹfùn / The Tortoise and the Hare)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

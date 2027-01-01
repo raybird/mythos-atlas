@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: persian
+layer: synthesis
+---
 # 瑣羅亞斯德教與佛教的末世論比較 (Zoroastrian and Buddhist Eschatology)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology) ↔ 印度神話 (Hindu / Buddhist Mythology)
 
@@ -53,7 +60,7 @@
 - **Chinvat橋的審判** ↔ 埃及的死者審判（瑪亞特）、基督教的末日審判、伊斯蘭的密茲巴爾——道德審判作為來世門檻的普遍母題
 - **以神聖液體獲得不朽** ↔ 基督教的聖餐酒、印度的蘇摩/阿姆利塔、北歐的蜜酒——跨文化共有的「聖飲帶來永生」主題
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - 《阿維斯塔》〈耶什特〉第13卷（Fravashi Yasht）、〈萬迪達德〉第19章
 - 《班達希申》（Bundahishn）第30-36章——Frashokereti的詳細描述

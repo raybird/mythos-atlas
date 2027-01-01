@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: phoenician
+layer: synthesis
+---
 # 腓尼基殖民擴張與神話傳播 — 跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較：地中海殖民網路中的神話移植與在地化
 
@@ -23,7 +30,7 @@
 
 **第三，文字與口傳的雙軌傳播。** 腓尼基人以字母文字聞名，其殖民神話同時透過文字銘文與口傳傳統傳播。烏加里特泥板的破壞（公元前1185年）後，迦南神話體系轉為以口傳為主，但在殖民城市中，部分神話以腓尼基字母銘刻於神殿牆壁與祭器上。這種雙軌傳播使迦南神話在不同地區產生了顯著的變異——北非的迦太基版本與西地中海的加的斯版本在細節上差異甚大，而希臘殖民神話因較依賴口傳（荷馬史詩為核心）反而保持了更高的跨地區一致性。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Bonnet, C. (1988). *Melqart: Cultes et mythes de l'Héraclès tyrien en Méditerranée*. Leuven: Peeters.
 - Markoe, G. (2000). *Phoenician Bronze and Silver Bowls from Cyprus and the Mediterranean*. Berkeley: University of California Press.

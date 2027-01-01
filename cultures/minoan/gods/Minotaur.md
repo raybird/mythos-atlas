@@ -1,3 +1,10 @@
+---
+type: god
+culture: minoan
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 米諾陶洛斯：迷宮中的牛首人
 
 米諾陶洛斯 (Minotauros，「米諾斯之牛」) 是希臘神話中人身牛首的怪物。這個故事由希臘人講述，目前沒有任何米諾斯文獻能證明克里特人自己有同樣的傳說。據偽阿波羅多羅斯《書庫》，他本名阿斯忒里俄斯 (Asterius)。

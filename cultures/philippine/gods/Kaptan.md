@@ -1,3 +1,9 @@
+---
+type: god
+culture: philippine
+layer: sourced
+verification: unverified
+---
 # Kaptan — 米沙鄢的至高天神
 
 - **文化：** 菲律賓神話 (Philippine Mythology)

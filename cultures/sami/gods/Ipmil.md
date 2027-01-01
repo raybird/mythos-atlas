@@ -1,3 +1,9 @@
+---
+type: god
+culture: sami
+layer: sourced
+verification: unverified
+---
 # Ipmil — 薩米至高神概念與基督教融合
 
 - **文化：** 薩米神話 (Sámi Mythology)

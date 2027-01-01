@@ -1,3 +1,9 @@
+---
+type: god
+culture: egyptian
+layer: sourced
+verification: unverified
+---
 # 舒（Shu）—— 空氣之神
 
 - **文化：** 古埃及（赫利奧波利斯神學）

@@ -1,3 +1,10 @@
+---
+type: culture
+culture: scythian
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 斯基泰神話 (Scythian Mythology)
 
 - **區域：** 歐亞草原—黑海北岸至阿爾泰

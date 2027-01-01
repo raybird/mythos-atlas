@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sami
+layer: synthesis
+---
 # 風結與縛風術：薩米風袋與跨文化風之束縛比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 薩米神話 (Sámi Mythology)
 - **跨文化比較：** 芬蘭風袋（pussin tuulet）、希臘埃俄洛斯風袋、北歐航海風術、日本風神風袋、中國風伯與馭風術、西伯利亞薩滿氣象儀式、波利尼西亞航海風向知識、蘇格蘭／愛爾蘭風結販售傳說、中世紀歐洲巫術風結
@@ -69,7 +76,7 @@
 - [北極薩滿主義的全球比較](arctic-shamanism-global.md)
 - [薩米與芬蘭烏戈爾創世神話比較](薩米與芬蘭烏戈爾創世神話比較.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Læstadius, L. L. *Fragments of Lappish Mythology*, 1838–1845（ed. Juha Pentikäinen, 1997）
 - Pentikäinen, J. *Saami Shamanism: Culture and Cosmos*, 1998

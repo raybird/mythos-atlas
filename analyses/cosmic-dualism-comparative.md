@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 宇宙二元論：善惡、光暗與兩位造物者的比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、什麼才算二元論
 
@@ -101,7 +107,7 @@
 
 二元論常被視為一種簡單的世界觀，彷彿只要把萬物分成黑白兩邊即可。實際的文本並不簡單。《班達希申》以約定期限來保證善的勝利；摩尼教把世界變成分離光明的機器；東歐故事讓魔鬼成為不可缺少的潛水伕；易洛魁的雙胞胎則提醒我們，紀錄者也可能把自己的善惡觀帶進故事裡。比較這些傳統時，與其問「誰是善神、誰是惡神」，不如問：這個社會覺得世界的哪一部分不對勁，又把責任交給了誰？
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - *Yasna* 30.3–6. trans. C. Bartholomae. 轉錄自 I. J. S. Taraporewala, *The Divine Songs of Zarathushtra*. https://avesta.org/yasna/yasna.htm
 - *Greater Bundahishn*, ch. 1, trans. B. T. Anklesaria. https://www.avesta.org/mp/grb1.htm

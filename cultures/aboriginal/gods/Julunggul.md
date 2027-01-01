@@ -1,3 +1,9 @@
+---
+type: god
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # Julunggul — 彩虹蛇與生命循環之神
 
 - **文化：** 澳洲原住民神話 (Aboriginal Australian Mythology)

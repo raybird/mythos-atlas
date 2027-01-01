@@ -1,3 +1,10 @@
+---
+type: culture
+culture: mayan
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 馬雅神話 (Mayan Mythology)
 
 - **區域：** 中美洲

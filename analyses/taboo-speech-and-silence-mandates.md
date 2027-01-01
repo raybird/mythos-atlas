@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 禁忌語音：跨文化神話中的命名禁忌與沉默律令
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Silence Mandate: Cross-Cultural Taboos on Naming, Speaking, and Forgetting
 
@@ -131,7 +137,7 @@ YHWH 禁忌的哲學基礎與埃及「真名」概念形成了完美的鏡像對
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Assmann, Jan. *The Search for God in Ancient Egypt*. Trans. David Lorton. Cornell University Press, 2001.
 2. Assmann, Jan. *Death and Salvation in Ancient Egypt*. Trans. David Lorton. Cornell University Press, 2005.

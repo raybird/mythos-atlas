@@ -1,3 +1,9 @@
+---
+type: god
+culture: maori
+layer: sourced
+verification: unverified
+---
 # Papatūānuku — 毛利大地之母
 
 - **文化：** 毛利神話 (Māori Mythology)

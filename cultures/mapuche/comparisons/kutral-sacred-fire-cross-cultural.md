@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mapuche
+layer: synthesis
+---
 # 家屋火塘與聖火——馬普切 Kütral 與全球火崇拜跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 馬普切（Mapuche／Mapudungun）
 - **體裁：** 宗教現象跨文化比較（comparative study of sacred fire）
@@ -52,7 +59,7 @@
 
 - [馬普切神話](../index.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Lévi-Strauss, Claude. *Mythologiques, Vol. I: La chasse au dahut*. Paris: Plon, 1964（火作為自然／文化中介的結構分析）。
 - Bastide, Roger. *Le christianisme des Indes et des Amériques*. Paris, 1958（馬普切祭儀與火塘民族誌）。

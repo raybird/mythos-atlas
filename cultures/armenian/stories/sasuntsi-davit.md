@@ -1,3 +1,10 @@
+---
+type: story
+culture: armenian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 薩遜的大衛（Սասունցի Դավիթ）
 
 - **文化：** 亞美尼亞神話（Armenian Mythology）

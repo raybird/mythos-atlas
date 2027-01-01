@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # Àṣẹ 與 Me：約魯巴與蘇美神聖權能觀念比較 (Yoruba Àṣẹ and Sumerian Me: Divine Power Concepts Compared)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 約魯巴神話 (Yoruba Mythology) × 蘇美神話 (Sumerian Mythology)
 
@@ -58,7 +65,7 @@ Me 則具有明確的「秩序屬性」——它代表了文明對混沌的勝�
 - 約魯巴：Ifá 占卜典籍（Odù）、祭司口傳訓練、Olodumare 崇拜文獻
 - 蘇美：〈伊南娜偷取 Me〉泥板、〈恩基與世界秩序〉、恩基神廟文獻
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - E. Bolaji Idowu, *Olodumare: God in Yoruba Belief* (1962)
 - Samuel Noah Kramer, *History Begins at Sumer* (1956)

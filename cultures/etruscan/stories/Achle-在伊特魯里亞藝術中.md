@@ -1,3 +1,9 @@
+---
+type: story
+culture: etruscan
+layer: sourced
+verification: unverified
+---
 # Achle（阿基里斯）在伊特魯里亞藝術中
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)

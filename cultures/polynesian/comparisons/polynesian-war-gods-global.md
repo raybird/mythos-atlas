@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: polynesian
+layer: synthesis
+---
 # 跨文化比較：戰神——以波利尼西亞 Kū 為中心
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -51,7 +58,7 @@ Kū 與 Lono 的二元對位 also 在結構上與美索不達米亞的馬爾杜�
 
 此敘事暗示了一種深刻的反思：戰爭之神不應該被供奉，而應該被約束。與夏威夷的 Kū 崇拜（人祭、戰前獻祭）相比，毛利的 Tūmatauenga 更像是一種警示——戰爭是必要的邪惡，而非值得歌頌的事物。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Martha Beckwith, *Hawaiian Mythology*, Yale University Press, 1940.
 - David Malo, *Hawaiian Antiquities*, Bishop Museum Press, 1951.

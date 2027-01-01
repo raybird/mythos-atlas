@@ -1,3 +1,9 @@
+---
+type: story
+culture: incan
+layer: sourced
+verification: unverified
+---
 # Yaraví 的起源——哀歌中的印加靈魂
 
 - **文化：** 印加神話 (Incan Mythology)

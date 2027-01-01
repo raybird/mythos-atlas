@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 沙拉 vs. 寧吉爾蘇：烏瑪與拉格什的邊界戰爭神話
 
 - **文化：** 蘇美神話

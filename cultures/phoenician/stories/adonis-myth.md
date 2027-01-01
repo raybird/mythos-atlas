@@ -1,3 +1,9 @@
+---
+type: story
+culture: phoenician
+layer: sourced
+verification: unverified
+---
 # 阿多尼斯神話 (The Myth of Adonis)
 
 - **文化：** 腓尼基神話 (Phoenician Mythology)

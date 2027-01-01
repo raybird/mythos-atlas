@@ -1,3 +1,10 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 娜娜 (Nana / Nanaia)
 
 - **文化：** 伊朗語族地區（大夏、粟特）所崇奉、源自美索不達米亞的女神

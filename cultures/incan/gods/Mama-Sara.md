@@ -1,3 +1,9 @@
+---
+type: god
+culture: incan
+layer: sourced
+verification: unverified
+---
 # 瑪瑪·薩拉 (Mama Sara / Mama Zara)
 
 - **文化：** 印加神話 (Incan Mythology)

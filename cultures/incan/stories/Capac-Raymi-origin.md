@@ -1,3 +1,9 @@
+---
+type: story
+culture: incan
+layer: sourced
+verification: unverified
+---
 # 卡帕克·拉伊米——太陽祭的起源 (Cápac Raymi / Qhapaq Raymi)
 
 - **文化：** 印加神話 (Incan Mythology)

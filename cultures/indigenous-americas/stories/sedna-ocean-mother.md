@@ -1,3 +1,9 @@
+---
+type: story
+culture: indigenous-americas
+layer: sourced
+verification: unverified
+---
 # 塞德娜的手指——海洋動物的起源與因紐特的海母
 
 - **文化：** 美洲原住民神話 (Indigenous American Mythologies)，因紐特（Inuit）與尤皮克（Yup'ik）傳統，分布於北極圈（阿拉斯加、加拿大、格陵蘭）

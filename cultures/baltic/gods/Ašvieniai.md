@@ -1,3 +1,9 @@
+---
+type: god
+culture: baltic
+layer: sourced
+verification: unverified
+---
 # Ašvieniai (阿什維尼雙子)
 
 - **文化：** 波羅的神話 (Baltic (Lithuanian/Latvian) Mythology)

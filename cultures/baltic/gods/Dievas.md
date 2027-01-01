@@ -1,3 +1,9 @@
+---
+type: god
+culture: baltic
+layer: sourced
+verification: unverified
+---
 # Dievas (迪耶瓦斯)
 
 - **文化：** 波羅的神話 (Baltic (Lithuanian/Latvian) Mythology)

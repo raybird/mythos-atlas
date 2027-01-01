@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 鐵的神話學：天降金屬的跨文化象徵 (The Mythology of Iron: A Cross-Cultural Analysis)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 摘要
 
@@ -72,7 +78,7 @@
 
 從西藏的天鐵護身符到愛爾蘭的冷鐵辟邪傳說、從非洲鐵匠的性禁忌儀式到日本的刀劍神格化——鐵作為神聖材料、文化轉折的標誌與邊界守護者的角色，在世界神話中展現了驚人的跨文化一致性。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Eliade, Mircea. *The Forge and the Crucible: The Origins and Structure of Alchemy*. University of Chicago Press, 1978.
 - Haaland, Randi. "Say it in Iron: Symbols of Transformation and Reproduction in the European Iron Age." *Current Swedish Archaeology*, 2008.

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 天地分離：撐開、切斷與遠去的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、母題
 
@@ -77,7 +83,7 @@
 
 同樣是「天地分開」，可以是兒子的叛逆、戰勝者的工程、氣的自然分層，或禮制的劃界。比較時先問誰分、用什麼分、分完之後誰得益，便能看出每個傳統真正關心的事。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Dundes, Alan, ed. *Sacred Narrative: Readings in the Theory of Myth*. University of California Press, 1984.
 2. Kramer, Samuel Noah. *Sumerian Mythology*. Rev. ed. University of Pennsylvania Press, 1972.

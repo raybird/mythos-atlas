@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: african
+layer: synthesis
+---
 # 神騎其馬：附身儀式與被神佔用的身體
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 非洲諸神話 (African Mythologies)
 - **主題：** 附身（possession）、伏都（vodun）降神、zar 風靈治療團、Candomblé 神坐頭頂、身體的暫時產權移轉
@@ -59,7 +66,7 @@
 
 **四、協商而非驅逐：zar 的治療經濟學。** 面對作祟的靈，歐洲式驅魔的答案是趕，非洲 zar 的答案是**收編為房客**：簽約、供養、年年款待。這一差異背後是兩種神學勞動觀——靈是敵人，還是必須維繫關係的親戚？zar 把病理轉為制度、把患者轉為主持人，並在父權社會裡闢出女性的儀式領土；其現代回聲，是臨床心理學把「症狀」重新框定為「訊息」的同構操作。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - I. M. Lewis, *Ecstatic Religion: An Anthropological Study of Spirit Possession and Shamanism*. Penguin, 1971.
 - Janice Boddy, *Wombs and Alien Spirits: Women, Men, and the Zār Cult in Northern Sudan*. University of Wisconsin Press, 1989.

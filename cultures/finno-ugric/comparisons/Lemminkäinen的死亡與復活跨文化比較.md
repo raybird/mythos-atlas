@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: finno-ugric
+layer: synthesis
+---
 # Lemminkäinen的死亡與復活：跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 芬蘭-烏戈爾神話 (Finno-Ugric Mythology)
 - **比較對象：** 希臘、埃及、基督教、北歐、印度神話
@@ -63,7 +70,7 @@ Lemminkäinen 的母親以蜂蜜（sini）與吟唱（laulu）作為復活的媒
 
 芬蘭神話學者 Martti Haavio 認為 Lemminkäinen 的復活故事可能源自古代的入會儀式（initiation ritual）——年輕薩滿必須象徵性地死亡並重生，才能獲得通靈的能力。這個詮釋得到了民族誌的支持：芬蘭-烏戈爾語系的薩滿傳統中，入會過程常包含「靈魂旅行至冥界」的象徵性經歷。與此同時，Marija Gimbutas 將 Lemminkäinen 的母親與歐洲的「大母神」傳統聯繫——她認為復活母親的角色反映了新石器時代女性宗教權威的殘留。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《卡勒瓦拉》(Kalevala) 第十五至十六詩篇（Lemminkäinen 的死亡與復活）
 - Martti Haavio《芬蘭神話中的死亡與復活》

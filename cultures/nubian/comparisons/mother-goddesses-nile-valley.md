@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: nubian
+layer: synthesis
+---
 # 大母神的跨文化比較：穆特、伊西斯與全球母神
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -39,7 +46,7 @@
 
 母神「既滋養又毀滅」的雙面性，源於農業文明對大地本身的體驗——大地賜予豐收，也能以洪水、乾旱與瘟疫奪走生命。因此大母神恆常配備獅子、禿鷹等掠食性動物化身，象徵自然界「恩惠與威脅並存」的真相。庫什的獨特之處在於將此雙面性制度化：坎達凱既是「哺育王國」的國母，也是率軍對抗羅馬的戰士——母神神學在此直接服務於真實的政治權力，而非僅止於宗教想像。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Barbara S. Lesko, *The Great Goddesses of Egypt* (University of Oklahoma Press, 1999)
 - László Török, *The Kingdom of Kush: Handbook of the Napatan-Meroitic Civilization* (Brill, 1997)

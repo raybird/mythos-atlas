@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: norse
+layer: synthesis
+---
 # 海洋死亡女神跨文化比較 (Ocean Death Goddesses Across Cultures)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -53,7 +60,7 @@
 4. **不可逆轉性：** 所有模式中，進入海洋死亡領域者都無法返回人間
 5. **平等性：** 蘭的海底大殿中，維京勇士與被掠奪者平等共處——海洋死亡面前無貴賤
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Snorri Sturluson. *Prose Edda*. (c. 1220).
 - Homer. *Odyssey* Book 12. (c. 8th century BCE).

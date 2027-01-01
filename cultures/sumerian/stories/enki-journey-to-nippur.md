@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 恩基前往尼普爾 (Enki's Journey to Nippur)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

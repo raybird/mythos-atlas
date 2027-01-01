@@ -1,3 +1,9 @@
+---
+type: god
+culture: baltic
+layer: sourced
+verification: unverified
+---
 # 烏辛什 (Ūsiņš)
 
 - **文化：** 波羅的神話 (Baltic Mythology)

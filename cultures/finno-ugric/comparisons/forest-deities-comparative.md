@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: finno-ugric
+layer: synthesis
+---
 # 森林之神與林靈跨文化比較：從芬蘭塔皮奧到世界樹靈
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較基準
 
@@ -78,7 +85,7 @@
 
 森林之神是自然神話中最多樣化同時又最一致的類別。無論在芬蘭的北國密林、希臘的橄欖山坡還是日本的杉木神社中，森林神靈的核心功能從未改變：以神聖術語編碼人類與森林之間的可持續關係，並在人類侵犯此關係時執行象徵性的懲罰。塔皮奧、潘與塞爾努諾斯所守護的從不只是樹木——它們守護的是文明與野性之間那條永遠需要談判的界線。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Siikala, A.-L. (2002). *Mythic Images and Shamanism*. Finnish Literature Society.
 - Green, M. (1992). *Dictionary of Celtic Myth and Legend*. Thames & Hudson.（塞爾努諾斯章節）

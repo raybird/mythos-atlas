@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: siberian
+layer: synthesis
+---
 # 鍛造之神與鐵匠文化英雄跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Comparative Analysis of Divine Smiths and Iron Heroes
 
@@ -65,7 +72,7 @@
 
 從西伯利亞的雅庫特到西非的約魯巴，鐵匠神祇以驚人的一致性存在於全球神話中。他們共同分享「以火與鐵實現轉化」的核心神力，並以「惡靈畏鐵」的驅邪信仰、「身體缺陷與神技並存」的弔詭形象，以及「掌握戰爭與王權」的文明角色，構成跨文化的鍛造之神原型。雅庫特的庫代巴赫西作為其中「薩滿與鐵匠並列」的獨特案例，證明了冶鐵技術在神話思維中的深層地位——鐵匠不僅是工匠，更是以火焰重造世界的文化英雄。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Eliade, M. (1964). *Shamanism: Archaic Techniques of Ecstasy*. Princeton: Princeton University Press.（鐵匠與薩滿）
 - Eliade, M. (1962). *The Forge and the Crucible*. Chicago: University of Chicago Press.（鍛造與煉金術）

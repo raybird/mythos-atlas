@@ -1,3 +1,10 @@
+---
+type: story
+culture: etruscan
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # 伊特魯里亞世代神話：命運的釘子與世界的期限 (The Etruscan Saecula: The Nail of Fate and the Term of the World)
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)

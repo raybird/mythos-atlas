@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 奧貢的七條道路 (Ògún Méje / Ògún's Seven Roads)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

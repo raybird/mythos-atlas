@@ -1,3 +1,9 @@
+---
+type: story
+culture: celtic
+layer: sourced
+verification: unverified
+---
 # 迪兒德麗的悲傷（Deirdre of the Sorrows）
 
 ## 文化背景

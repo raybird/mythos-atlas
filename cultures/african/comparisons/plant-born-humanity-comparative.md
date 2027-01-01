@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: african
+layer: synthesis
+---
 # 植物生人跨文化比較：蘆葦、樹木與人類的誕生
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Comparative Analysis of Plant-Born Humanity
 
@@ -28,7 +35,7 @@
 
 「植物生人」是全球創世神話中與「泥土造人」並行的重要原型。祖魯的蘆葦中生人以其「造物主即始祖」「人類自植物中湧現」的獨特結構，與北歐 Ask/Embla、希臘橡樹人、大洋洲竹/椰生人共同勾勒出人類對自然母體的普遍想像：我們不只是生於大地，更是大地自身長出的生命。蘆葦生人的深層意涵——人類與植物共享再生與死亡的循環——至今仍在祖魯的蘆葦舞（Umhlanga）儀式中被反覆重演，提醒世人：文明的根，長在自然的泥土之中。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Werner, A. (1933). *Myths and Legends of the Bantu*. London: George G. Harrap & Co.
 - Callaway, H. (1868). *The Religious System of the Amazulu*. London: Springvale.

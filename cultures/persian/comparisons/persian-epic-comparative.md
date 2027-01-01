@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: persian
+layer: synthesis
+---
 # 波斯《王書》與世界史詩傳統比較 (Shahnameh and World Epic Traditions)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)
 
@@ -46,7 +53,7 @@
 
 《王書》的結構體現了波斯史觀的獨特性：神話時代（Pishdadian國王如Gayomart、Hushang、Yima）→英雄時代（Kayanian王朝如Kavadh、Siyavash、Rostam）→歷史時代（薩珊王朝的歷史人物Ardashir、Shapur、Khosrow）。三大時代之間沒有明顯的斷裂——這與荷馬史詩聚焦單一戰爭、以及《摩訶婆羅多》以戰爭為中心的結構截然不同。《王書》更像是一部「以史詩體寫成的歷史」。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Ferdowsi, A. (1010). *Shahnameh*. 英譯本：Dick Davis (2006). New York: Viking.
 - Davidson, O. M. (1994). *Poet and Hero in the Persian Book of Kings*. Ithaca: Cornell University Press.

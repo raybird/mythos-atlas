@@ -1,3 +1,9 @@
+---
+type: story
+culture: roman
+layer: sourced
+verification: unverified
+---
 # 科里奧拉努斯——放逐、復仇與母親的城邦
 
 - **文化：** 古羅馬（Ancient Rome／共和早期傳說）

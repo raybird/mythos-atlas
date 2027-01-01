@@ -1,3 +1,9 @@
+---
+type: god
+culture: celtic
+layer: sourced
+verification: unverified
+---
 # 歐格瑪 (Ogma) — 凱爾特雄辯與文字之神
 
 - **文化：** 凱爾特神話 (Celtic Mythology) — 戈伊德爾分支（愛爾蘭神話）

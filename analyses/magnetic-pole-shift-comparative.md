@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 天傾地陷：地磁極移的神話線索
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -105,7 +111,7 @@
 
 - **折衷派**：Woefli 與 Baltensperger (2010)在arXiv論文中指出，假如一個行星級天體曾以極端橢圓軌道接近地球，其潮汐力可能造成快速極移。他們引用柏拉圖、希羅多德、奧維德、《伊普威爾紙草》、吉爾伽美什史詩、聖經及美洲印第安傳說作為佐證。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. de Santillana, G. & von Dechend, H. (1969). *Hamlet's Mill: An Essay on Myth and the Frame of Time*. Gambit Inc.
 

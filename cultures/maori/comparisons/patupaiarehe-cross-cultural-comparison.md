@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: maori
+layer: synthesis
+---
 # 帕圖派阿雷赫：毛利霧中族群的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 毛利神話（Māori Mythology）
 - **原名：** 帕圖派阿雷赫（Patupaiarehe）；相關名稱有圖雷胡（Tūrehu）
@@ -68,7 +75,7 @@
 - [海中少女與水靈比較](sea-maiden-water-spirits-comparative.md)
 - [紡織女神比較](weaving-goddesses-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Cowan, James. *Fairy Folk Tales of the Maori*. Whitcombe and Tombs, 1925.（第 2 章恩戈恩戈塔哈山）
 - Cowan, James. "The Patu-paiarehe: Notes on Maori Folk-Tales of the Fairy People. Part II." *Journal of the Polynesian Society* 30, no. 119 (1921): 142–151.

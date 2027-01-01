@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 溫良品格之神與神聖之光：埃拉 (Èlà) 與跨文化善靈比較 (Ela and Cross-Cultural Deities of Virtue and Light)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -37,7 +44,7 @@
 
 善靈原型的研究對現代宗教學具有重要意義。當代宗教對話常聚焦於神話中的「大能者」，卻忽略了各文明都保存著以溫良為核心的倫理神靈。埃拉、Vohu Manah 與「仁」的跨文化對應提醒我們：在權力崇拜與衝突敘事的表層之下，人類對「良善如何可能」的追問是共通的。這些善靈或許沒有宏大的神廟與史詩，卻以最樸素的方式守護著文明——正如埃拉的水，靜靜地冷卻著人間的怒火。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Abimbola, Wande. *Ifa: An Exposition of Ifa Literary Corpus*. Ibadan: Oxford University Press, 1976.
 - Idowu, E. Bolaji. *Olodumare: God in Yoruba Belief*. London: Longmans, 1962.

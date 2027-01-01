@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 呵欠之隙：張口、氣息與傳染的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Gap of the Yawn: Opening, Breath, and Contagion in Cross-Cultural Myth
 
@@ -156,7 +162,7 @@ G 是口的張開，A 是被交換的氣息、聲音與內部狀態，C 是呵�
 - [神聖面具](sacred-masks-mythology.md)
 - [神聖剃度與苦行](sacred-asceticism-fasting-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 ### 原始文本與歷史記載
 

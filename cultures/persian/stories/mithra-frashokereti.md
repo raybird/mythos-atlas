@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 密特拉在最終更新中的角色 (Mithra and the Frashokereti)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 馬雅與日本神道自然精靈信仰跨文化比較 (Maya and Shinto Nature Spirit Comparison)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較概述
 
@@ -47,7 +54,7 @@
 
 3. **農業文明的功能主義解釋**：兩者皆為依賴降雨的農業文明，因此自然崇拜與精靈信仰的核心功能在於確保農業生產的穩定性——通過與自然靈體建立互惠關係（祭祀換取豐收）來降低不確定性。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Dennis Tedlock, trans. *Popol Vuh: The Definitive Edition of the Mayan Book of the Dawn of Life and the Glories of Gods and Kings*. Simon & Schuster, 1985.
 - Michael D. Coe. *The Maya*. 9th ed. Thames & Hudson, 2011.

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 諸神也會挨餓：祭祀中斷與神明飢餓的比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、問題的範圍
 
@@ -132,7 +138,7 @@
 
 神明飢餓的故事暴露了祭祀制度的一個弱點：如果祭品真的有用，神就不是完全自足的。各傳統處理這個弱點的方式並不相同。巴比倫史詩讓諸神出醜，再把教訓寫進宇宙秩序；赫梯國王把它化為禱文中的理由；雅典喜劇拿它來開玩笑；《薄伽梵歌》把它改寫為互惠的義務；《左傳》把它縮小為家族的焦慮；《詩篇》則乾脆否認。把這些文本放在一起，看到的並不是一個共同的「飢餓之神」，而是人們面對同一個問題時的幾種答法：我們供養的對象，究竟需不需要我們？
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Lambert, W. G., and A. R. Millard. *Atra-ḫasīs: The Babylonian Story of the Flood*. Clarendon Press, 1969.
 - Dalley, Stephanie. *Myths from Mesopotamia: Creation, the Flood, Gilgamesh, and Others*. Oxford University Press, 1991.

@@ -1,3 +1,9 @@
+---
+type: story
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # 庫瑞特斯的盾牌之舞——宙斯誕生於克里特
 
 - **文化：** 米諾斯神話 (Minoan Mythology) / 希臘神話 (Greek Mythology)

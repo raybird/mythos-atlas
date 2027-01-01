@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: polynesian
+layer: synthesis
+---
 # 跨文化比較：死亡起源神話——人類為何終須一死
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -54,7 +61,7 @@ Māui 挑戰死亡的失敗屬於一個更廣泛的全球母題：「不死藥�
 
 Māui 挑戰死亡神話以其獨特的「意外致死」打破了全球死亡起源神話中常見的「道德懲罰」或「原罪」模式。在波利尼西亞視野中，死亡不是審判的結果，而是界限——即使在最偉大的英雄面前，也存在著無法跨越的存在界線。Māui 雖然失敗了，但他的嘗試為人類留下了珍貴的遺產：一種對生命短暫的清醒認識和對珍貴生命的集體尊重。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Abrahamsson, H. (2015). *The Death of the Hero: Global Patterns in Death Origin Myths*. Oxford University Press.
 - Campbell, J. (1949). *The Hero with a Thousand Faces*. Pantheon.

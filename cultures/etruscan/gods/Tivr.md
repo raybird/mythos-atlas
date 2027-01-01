@@ -1,3 +1,9 @@
+---
+type: god
+culture: etruscan
+layer: sourced
+verification: unverified
+---
 # Tivr／Tiv（蒂夫，月亮神）
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)

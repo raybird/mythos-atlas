@@ -1,3 +1,9 @@
+---
+type: god
+culture: sami
+layer: sourced
+verification: unverified
+---
 # 魯奧塔 (Ruohtta / Ruto)
 
 - **文化：** 薩米神話 (Sámi Mythology)

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 狂獵與百鬼夜行：幽冥行軍神話的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Wild Hunt and the Night Parade: Spectral Procession Myths in Cross-Cultural Perspective
 
@@ -123,7 +129,7 @@ Mesnie Hellequin（赫勒昆的家臣）是幽冥行軍母題在法語世界最�
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Berthelot, A. (2010). La Mesnie Hellequin en conte et en rime: Mémoire mythique et poétique de la recomposition (review). *Arthuriana*, 20(4), 118-120.
 2. Davis, J. M. (2024). From Bestiaries to Pokédexes: Ordering the Otherworldly in Japan's Monster Traditions. *Education About Asia*, 29(1).

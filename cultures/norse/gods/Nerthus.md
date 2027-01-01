@@ -1,3 +1,9 @@
+---
+type: god
+culture: norse
+layer: sourced
+verification: unverified
+---
 # 涅爾圖絲 (Nerthus)
 
 - **文化：** 北歐／日耳曼神話 (Norse/Germanic Mythology)

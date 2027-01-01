@@ -1,3 +1,9 @@
+---
+type: story
+culture: roman
+layer: sourced
+verification: unverified
+---
 # 賀雷修斯獨守橋樑——羅馬共和的英雄典範
 
 Horatius Cocles 是羅馬共和早期最著名的軍事英雄之一。公元前6世紀末，伊特魯里亞國王 Lars Porsenna 大軍壓境，賀雷修斯獨自堅守台伯河上的蘇布里基烏斯橋（Pons Sublicius），為羅馬人爭取拆橋時間。此故事濃縮了羅馬共和美德的理想——個人勇氣為集體犧牲的最高境界。

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: polynesian
+layer: synthesis
+---
 # 跨文化比較：Trickster 文化英雄——Māui 與全球對應
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -41,7 +48,7 @@ Loki 變為母馬生下 Sleipnir 是 Trickster 性別流動性的極端例子。
 1. **他的騙術永遠為人類服務**——不同於 Loki 的破壞性、Anansi 的自利性，Māui 的每一項行為都有明確的「公共效益」（造島、取火、延長白天）
 2. **他具有真正的神性血統**——他是半神（demi-god），而非像 Coyote 那樣純粹的動物精靈或像 Hermes 那樣的正神
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Paul Radin, *The Trickster: A Study in American Indian Mythology*, 1956.
 - Lewis Hyde, *Trickster Makes This World: Mischief, Myth, and Art*, 1998.

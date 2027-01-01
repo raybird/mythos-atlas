@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: tibetan
+layer: synthesis
+---
 # 忿怒女性護法神跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 前言
 
@@ -39,7 +46,7 @@
 
 忿怒女性護法神的跨文化普遍性，反映出人類宗教思維中一個深層結構：守護的力量必須能夠摧毀威脅，而最極致的守護往往展現為最極致的怖畏。從喜馬拉雅山到尼羅河谷，從美索不達米亞到愛爾蘭，這些女神的面容雖異，其本質共通——她們是文明為了自我保存而投射出的終極保護者，象徵著宇宙秩序抵抗混沌的永恆鬥爭。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Nebesky-Wojkowitz, René de. *Oracles and Demons of Tibet*. Mouton, 1956.
 - Kinsley, David. *Hindu Goddesses: Visions of the Divine Feminine in the Hindu Religious Tradition*. University of California Press, 1986.

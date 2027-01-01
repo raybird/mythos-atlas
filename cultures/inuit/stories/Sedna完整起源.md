@@ -1,3 +1,9 @@
+---
+type: story
+culture: inuit
+layer: sourced
+verification: unverified
+---
 # Sedna 的完整起源
 
 - **文化：** 因紐特神話 (Inuit Mythology)

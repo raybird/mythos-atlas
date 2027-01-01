@@ -1,3 +1,10 @@
+---
+type: god
+culture: hittite
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 西臺主要神靈
 
 ## 「千神之國」

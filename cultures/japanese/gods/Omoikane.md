@@ -1,3 +1,9 @@
+---
+type: god
+culture: japanese
+layer: sourced
+verification: unverified
+---
 # 思兼神（Omoikane）— 智慧與謀略之神
 
 - **文化：** 日本神話 — 神道（Shinto）

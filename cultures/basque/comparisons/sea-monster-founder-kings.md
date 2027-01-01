@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: basque
+layer: synthesis
+---
 # 海獸之父與神異血統：建國始祖的跨文化比較 (Founder Kings and Supernatural Ancestry)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -70,7 +77,7 @@ Jaun Zuria 的白膚金髮、「白色奧拉夫」的別名、Scyld 之名（與
 
 從庇里牛斯山的海蛇神之子，到台伯河畔的母狼養子，再到玄鳥感生的商契，「神異血統」是跨文化最穩定的建國敘事母題之一。它使王權神聖化、以水域為神聖血脈的媒介、以異邦人為整合者、並以身體記號證明揀選。巴斯克的 Jaun Zuria 之所以能在千年後仍被比斯開人視為祖先，正因為這則傳奇為世俗的領主權提供了一套完整的宇宙論敘事——而這套敘事，幾乎在所有文明中都能找到同構的回響。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Lope García de Salazar. *Bienandanzas e Fortunas*, ed. Ángel Rodríguez Herrero (1967). Bilbao.
 - Bilbao, Jon (1982). *Sobre la leyenda de Jaun Zuria, primer Señor de Vizcaya*. Bilbao.

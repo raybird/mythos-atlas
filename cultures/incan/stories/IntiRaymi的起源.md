@@ -1,3 +1,9 @@
+---
+type: story
+culture: incan
+layer: sourced
+verification: unverified
+---
 # Inti Raymi 的起源——太陽歸來的儀式
 
 - **文化：** 印加神話 (Incan Mythology)

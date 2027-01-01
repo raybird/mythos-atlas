@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 羅斯塔姆與拉赫什 — 以伊朗為價碼的神駒契約
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology) — 主要文獻：《王書》(Shahnameh)

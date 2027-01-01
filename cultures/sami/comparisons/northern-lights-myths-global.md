@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sami
+layer: synthesis
+---
 # 跨文化比較：北極光神話 — 薩米、因紐特、芬蘭、北歐與日本
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 薩米神話 (Sámi Mythology)
 - **跨文化比較：** 因紐特神話、芬蘭神話、北歐神話、日本神話
@@ -37,7 +44,7 @@
 
 北極光神話的跨文化比較揭示了一個深層結構：在極地環境中，北極光是夜空中最顯著的、不可解釋的自然現象——它既壯觀又令人不安，既美麗又不可預測。不同文化以各自的宇宙觀來「解釋」這一現象——狐狸的尾巴、死者的舞蹈、神的橋樑、祖先行進——但核心邏輯是一致的：天空中的光是超自然世界向人間的「顯示」。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Magoun, F. P. (1946). "The Buck Skinning Ceremonies of the Shaman in the Lapps." *Traditio* 4.
 - Balikci, A. (1970). *The Netsilik Eskimo: The Social Life of the Netsilik Eskimos*. Doubleday.

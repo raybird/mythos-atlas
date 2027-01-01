@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 羅斯坦之死——沙加德的背叛
 
 - **文化：** 波斯神話 (Persian/Zoroastrian Mythology)

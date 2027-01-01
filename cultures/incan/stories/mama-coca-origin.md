@@ -1,3 +1,9 @@
+---
+type: story
+culture: incan
+layer: sourced
+verification: unverified
+---
 # 古柯葉的神聖起源——Mama Coca 的犧牲與轉化
 
 - **文化：** 印加神話 / 安地斯傳統

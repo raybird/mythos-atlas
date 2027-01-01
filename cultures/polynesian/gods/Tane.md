@@ -1,3 +1,10 @@
+---
+type: god
+culture: polynesian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Tāne：森林之神與天地的分隔者
 
 Tāne 是波利尼西亞廣泛可見的神名，詞義與「男子」相關。以下以紐西蘭毛利傳統為主，並說明與其他島群的差別。毛利人稱他 Tāne-mahuta，視為森林與鳥類之主。

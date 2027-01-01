@@ -1,3 +1,9 @@
+---
+type: god
+culture: nubian
+layer: sourced
+verification: unverified
+---
 # 阿梅塞米（Amesemi）— 麥羅埃月神與王權守護者
 
 - **文化：** 努比亞／庫什神話（Nubian/Kushite Mythology）

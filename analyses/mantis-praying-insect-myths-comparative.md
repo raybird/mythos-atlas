@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 祈禱的掠食者：螳螂的跨文化神話比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Praying Predator: A Comparative Study of Mantis Mythology
 
@@ -74,7 +80,7 @@
 
 螳螂以一隻「祈禱的掠食者」身分，橫跨了桑人、希臘、埃及、美索不達米亞、中國、歐洲、伊斯蘭世界、尼加拉瓜與北美原住民的神話。祂是／卡根——創造世界並化身萬物的原初薩滿；祂是希臘的先知與埃及的冥界引路人；祂是中國「知進不知退」的勇士與螳螂拳的祖師；祂也是尼加拉瓜的蛇母與歐洲的魔鬼縫針。這一切詮釋，都源於同一個生物事實：一隻以前足「合掌」的蟲子。螳螂的神話提醒我們——人類解讀自然的方式，往往不是觀察其行為，而是將自己的價值觀投射其上。而那雙合攏的前足，既是祈禱，也是獵殺；既是虔誠，也是耐心。螳螂最終成為神話中的一則寓言：表象與本質之間，永遠隔著人類想像的距離。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Lewis-Williams, J.D. (1981). *Believing and Seeing: Symbolic Meanings in Southern San Rock Paintings*. London: Academic Press.（／卡根與桑人薩滿）
 - Bleek, D.F. & Lloyd, L.C. (1911). *Specimens of Bushman Folklore*. London: George Allen.（／卡根創世與跳羚神話）

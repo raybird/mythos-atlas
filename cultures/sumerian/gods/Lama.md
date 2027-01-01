@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 拉瑪 (Lama / Lamma) — 蘇美守護女神
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

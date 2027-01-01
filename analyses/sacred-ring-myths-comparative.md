@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖戒指：跨文化神話中的權力、詛咒與永恆之環
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Sacred Ring: Power, Curse, and the Eternal Circle in Cross-Cultural Mythology
 
@@ -156,7 +162,7 @@
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Plato. *Republic*, Book 2, 359a-360d. 原文見 Stephanus 頁碼。
 2. Snorri Sturluson. *Prose Edda* (*Gylfaginning*), ch. 25. Andy Orchard 譯, *Dictionary of Norse Myth and Legend* (Cassell, 1997).

@@ -1,3 +1,9 @@
+---
+type: god
+culture: philippine
+layer: sourced
+verification: unverified
+---
 # 麗妲嘉 (Lidagat)
 
 - **文化：** 菲律賓神話——米沙鄢 (Visayan Mythology)

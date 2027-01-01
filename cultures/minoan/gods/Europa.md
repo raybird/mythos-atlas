@@ -1,3 +1,9 @@
+---
+type: god
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # 歐羅巴 (Europa)
 
 - **文化：** 米諾斯神話 / 希臘神話 (Minoan / Greek Mythology)

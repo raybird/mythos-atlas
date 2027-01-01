@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖繩結：跨文化神話中的束縛與解縛母題比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Sacred Knots: Binding and Loosing in Cross-Cultural Mythology
 
@@ -121,7 +127,7 @@ Raffaele Pettazzoni 在他的研究中指出，繩結在懺悔儀式中扮演特
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Frazer, J. G. (1911). *The Golden Bough*, 3rd ed., Vol. 3: *Taboo and the Perils of the Soul*. London: Macmillan.
 2. Scheftelowitz, I. (1912). *Das Schlingen- und Netzmotiv im Glauben und Brauch der Völker*. Giessen: Töpelmann.

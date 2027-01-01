@@ -1,3 +1,10 @@
+---
+type: story
+culture: celtic
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 達努神族登陸愛爾蘭
 
 - **文化：** 愛爾蘭神話

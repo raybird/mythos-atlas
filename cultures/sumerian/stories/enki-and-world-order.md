@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 恩基與世界秩序 (Enki and the World Order)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

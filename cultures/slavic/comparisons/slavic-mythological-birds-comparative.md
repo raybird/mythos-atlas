@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: slavic
+layer: synthesis
+---
 # 天界之鳥——斯拉夫神鳥與跨文化神話鳥類比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、導論
 
@@ -64,7 +71,7 @@
 
 斯拉夫的 Sirin-Alkonost-Gamayun 三鳥體系可視為從希臘（賽蓮與阿爾庫俄涅經拜占庭輸入）與波斯（西摩格經絲路輸入）神鳥傳統融合本地薩滿信仰的結果。她們的獨特之處在於建立了明確的三重功能分工——誘惑（Sirin）、祝福（Alkonost）、預言（Gamayun）——形成一種較希臘或波斯原型更為系統的神鳥分類學。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Rowe, M. (1980). *Sirin, Alkonost, Gamayun: Birds of Paradise in Russian Lubok*. New York: Metropolitan Museum of Art.
 2. Attar, Farid ud-Din (1177 / trans. Darbandi & Davis 1984). *The Conference of the Birds*. London: Penguin.

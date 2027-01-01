@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 奧里沙·奧科與農業的起源 (Orisha Oko and the Gift of Farming)
 
 - **文化：** 約魯巴神話

@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 魯斯塔姆大戰白魔 (Rostam and the White Div)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

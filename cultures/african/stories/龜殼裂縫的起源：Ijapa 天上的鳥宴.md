@@ -1,3 +1,9 @@
+---
+type: story
+culture: african
+layer: sourced
+verification: unverified
+---
 # 龜殼裂縫的起源：Ijapa 天上的鳥宴
 
 ## 故事

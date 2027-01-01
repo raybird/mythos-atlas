@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: minoan
+layer: synthesis
+---
 # 跨文化比較：米諾斯來世信仰——墓葬、靈魂旅程與重生
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -69,7 +76,7 @@
 
 米諾斯印章與戒指上反覆出現靈魂（以小人形或蝴蝶形態）在植物之間出現的圖案。學者推測這些圖像暗示靈魂以其他生命形式重返人間。特別是蝴蝶——從毛蟲到蛹到成蟲的三階段生命歷程——在米諾斯藝術中出現頻率極高，可能象徵靈魂的蛻變與輪迴。米諾斯人可能是歐洲最早發展輪迴概念的文明之一——此概念後來在希臘的奧菲斯教（Orphism）與畢達哥拉斯學派中得到充分發展，而其源頭部分學者認為可追溯至米諾斯—愛琴海宗教。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Marinatos, N. (1993). *Minoan Religion: Ritual, Image, and Symbol*. University of South Carolina Press.（第七章：墓葬與來世信仰）
 - Nilsson, M. P. (1950). *The Minoan-Mycenaean Religion and Its Survival in Greek Religion*. Gleerup.

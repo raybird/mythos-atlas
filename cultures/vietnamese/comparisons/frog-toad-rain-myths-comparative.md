@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: vietnamese
+layer: synthesis
+---
 # 蛙蟾與雨水：跨文化求雨神話比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 越南神話 vs 中國神話 vs 印度神話 vs 埃及神話 vs 中美洲神話 vs 澳洲原住民神話
 
@@ -35,7 +42,7 @@
 
 這些神話最終沉澱為日常民俗：「蛤蟆是玉帝的舅舅，打牠者遭天譴」的童謠，既是求雨習俗的記憶，也是保護益蟲的自然禁忌。在世界各地，蛙蟾神話共同的社會功能是：將「雨」這種掌握農民生死、又無法被操控的自然現象，交託給一個弱小、可笑卻受上天寵愛的生物，藉此撫平人對干旱的焦慮。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Nguyễn Đổng Chi, *Kho Tàng Truyện Cổ Tích Việt Nam*（越南民間故事寶藏），1982
 - 《梨俱吠陀》7.103〈蛙頌〉；Jamison, Stephanie & Brereton, Joel, *The Rigveda* (Oxford University Press, 2014)

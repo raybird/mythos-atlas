@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # Damu — 早逝的復甦之神
 
 Damu（達穆）是蘇美神話中的植物與治癒之神，以「死而復生」的核心神話著稱。他是治癒女神 Ninisina（或 Gula）之子，其名在蘇美語中意為「幼兒」或「孩子」，暗示其早逝與回歸的循環本質。

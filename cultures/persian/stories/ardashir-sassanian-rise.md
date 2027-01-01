@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 阿爾達希爾與薩珊帝國的崛起 (Ardashir and the Rise of the Sassanian Empire / اردشیر بابکان)
 
 - **文化：** 波斯神話

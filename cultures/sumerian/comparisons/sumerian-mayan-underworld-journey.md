@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 跨文化比較：蘇美與馬雅的冥界之旅
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -52,7 +59,7 @@
 
 英雄雙子的故事與馬雅宇宙觀緊密相連。Xibalba 不僅是死亡之地，更是再生之地——玉米（maize）從冥界的骨頭中長出，成為馬雅文明的食物基礎。雙子的死亡與復活直接解釋了玉米的生長循環：播種（死亡）→地下生長（冥界）→收割（復活）。這使冥界之旅成為一個農業 calendrical myth（曆法神話），與馬雅複雜的天文曆法系統直接關聯。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - 塞繆爾·諾亞·克萊默《蘇美神話》（*Sumerian Mythology*）
 - 丹尼斯·特洛克《波波爾·烏：馬雅人的創世之書》（*Popol Vuh: The Definitive Edition of the Mayan Sacred Book*）

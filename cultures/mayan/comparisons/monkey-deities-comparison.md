@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 猿猴神靈跨文化比較 (Monkey Deities in World Mythology)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較概述
 
@@ -54,7 +61,7 @@
 - [搗蛋鬼](../../../themes/trickster-figures.md)
 - [渾巴茨](../gods/hun-batz.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Christenson, Allen J., trans. *Popol Vuh: The Sacred Book of the Maya*. University of Oklahoma Press, 2007. 兩兄弟變成猴子的段落。
 - Braakhuis, H. E. M. "Artificers of the Days: Functions of the Howler Monkey Gods among the Mayas." *Bijdragen tot de Taal-, Land- en Volkenkunde* 143, no. 1 (1987): 25–53.

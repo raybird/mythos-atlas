@@ -1,3 +1,9 @@
+---
+type: god
+culture: mapuche
+layer: sourced
+verification: unverified
+---
 # Anchmalén（昴宿星團之靈）
 
 - **文化：** 馬普切神話 (Mapuche Mythology)

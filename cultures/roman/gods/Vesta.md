@@ -1,3 +1,9 @@
+---
+type: god
+culture: roman
+layer: sourced
+verification: unverified
+---
 # Vesta — 維斯塔，羅馬爐竈與聖火女神
 
 Vesta 是羅馬神話中最古老、最核心的神祇之一，司掌家庭爐竈、城邦聖火與家族延續。不同於其他主要神祇，Vesta 極少以人形雕像呈現——她的真實存在即為火焰本身。她的希臘對應為 Hestia，但 Vesta 在羅馬宗教中的地位遠高於希臘版本，成為國家存續的神聖象徵。

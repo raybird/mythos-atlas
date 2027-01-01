@@ -1,3 +1,10 @@
+---
+type: story
+culture: african
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 前往亡者之國：非洲的奧菲斯式故事
 
 - **文化：** 非洲諸神話 (African Mythologies) — 安哥拉的姆邦杜人 (Mbundu) 與東非的查加人 (Chaga)

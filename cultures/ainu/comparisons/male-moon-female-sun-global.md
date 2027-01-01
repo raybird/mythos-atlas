@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: ainu
+layer: synthesis
+---
 # 男性月神與女性太陽：阿伊努與其他傳統的比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
 
 - **文化：** 阿伊努神話 (Ainu Mythology)
 

@@ -1,3 +1,10 @@
+---
+type: god
+culture: caucasian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Dzerassa（德澤拉莎）
 
 - **文化：** 高加索神話（奧塞提亞納爾特史詩）

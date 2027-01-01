@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: etruscan
+layer: synthesis
+---
 # 鏡面即正典：伊特魯里亞青銅鏡與神話的隨身媒材
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)
 - **主題：** 青銅鏡（speculum）線刻神話、標名圖像、女性隨葬器物、無文獻之民的圖像正典、器物作為神話載體
@@ -80,7 +87,7 @@
 
 銅鏡入墓，是隨身媒材的集體命運：埃及男女墓中都有鏡，漢鏡是標準隨葬品，日本首長墓以鏡陳列身份，伊特魯里亞女性墓以鏡總結一生。日常器物進入墓穴，完成了從「用物」到「冥界裝備」的轉職——照容的鏡子在無光之境不再反射，卻以圖像、銘文與材質繼續生產意義。這提示了一個普遍結構：**隨葬是媒介的第二次出版**。第一版印給生者的日常，第二版印給死者的永恆；一個文明的神話，就同時活在這兩個版本裡。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - de Grummond, Nancy Thomson. *Etruscan Myth, Sacred History, and Legend*. Philadelphia: University of Pennsylvania Museum of Archaeology and Anthropology, 2006.
 - Gerhard, Eduard. *Etruskische Spiegel*. 5 vols. Berlin, 1839–1867.

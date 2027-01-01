@@ -1,3 +1,9 @@
+---
+type: story
+culture: roman
+layer: sourced
+verification: unverified
+---
 # 羅慕路斯與雷慕斯——羅馬建國神話
 
 Romulus 與 Remus 是羅馬最核心的建國神話人物。這對孿生兄弟由母狼哺育長大，最終 Remus 被殺、Romulus 建立羅馬城，成為羅馬第一位國王。此神話濃縮了羅馬人對自身命運的理解——劫難、存活、暴力與偉大之間的永恆張力。

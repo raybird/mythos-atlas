@@ -1,3 +1,9 @@
+---
+type: god
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # 山精與水精：越南季風神話的永恆對抗
 
 - **文化：** 越南神話 (Vietnamese Mythology)

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: vietnamese
+layer: synthesis
+---
 # 生育女神與分娩護神跨文化比較：從越南婆姆到全球產房神靈
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較基準
 
@@ -62,7 +69,7 @@
 
 從越南的十二婆姆到希臘的莫伊萊再到埃及的塔威蕾，生育女神們構成了宗教史上最接近「普世人性」的神話類別——沒有一個文化不需要應對生育的風險與喜悅。然而，這些回應反映了看似一致的功能之下截然不同的神話邏輯：越南的婆姆以集體教育模式回應；希臘的莫伊萊以個體命運決定回應；埃及的塔威蕾以動物保護回應。這些差異示範了「同樣的問題」（生育）如何在不同宇宙觀中產生完全不同的神聖構造。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Nguyễn, V. K. (2002). *Tín ngưỡng Thờ Mẫu Ở Việt Nam*. Nhà Xuất Bản Văn Hoá Thông Tin.
 - Dror, O. (2007). *Cult, Culture, and Authority: Princess Liễu Hạnh in Vietnamese History*. University of Hawaii Press.

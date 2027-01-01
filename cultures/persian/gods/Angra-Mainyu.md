@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 安格拉·曼紐 (Angra Mainyu / Ahriman)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

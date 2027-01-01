@@ -1,3 +1,9 @@
+---
+type: story
+culture: philippine
+layer: sourced
+verification: unverified
+---
 # 印達拉帕特拉與蘇萊曼：四怪獸的征服 (Indarapatra and Sulayman: The Slaying of the Four Monsters)
 
 - **文化：** 菲律賓神話——馬京達瑙 (Maguindanao Mythology, Mindanao)

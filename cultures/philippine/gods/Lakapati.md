@@ -1,3 +1,10 @@
+---
+type: god
+culture: philippine
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Lakapati（豐收之神）
 
 - **文化：** 菲律賓神話 (Philippine Mythology)

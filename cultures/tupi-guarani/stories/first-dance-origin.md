@@ -1,3 +1,9 @@
+---
+type: story
+culture: tupi-guarani
+layer: sourced
+verification: unverified
+---
 # 第一支舞蹈 — 薩滿的腳步與天界的回響
 
 - **文化：** 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology)

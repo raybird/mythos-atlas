@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 阿卡德的詛咒——王權的傲慢與毀滅
 
 ## 故事背景

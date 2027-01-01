@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 約魯巴萬神殿中的性別與權力 (Gender and Power in Yoruba Polytheism)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -55,7 +62,7 @@ Egungun——祖先面具 masquerade——是約魯巴宗教中最神秘、最�
 
 約魯巴萬神殿中的性別結構不是簡單的「平等」或「不平等」——它是一種精密的「功能互補」系統。男性Orisha掌管鐵、戰爭、雷電與開路；女性Orisha掌管水、愛情、生育、風暴與死亡。但關鍵在於：兩者的權力來源是平等的——沒有哪一種力量被認為「更高」或「更重要」。Ogun的鐵可以斬斷Oshun的河流，但Oshun的河流可以淹沒Ogun的鐵器。這種「功能性平等」在古代多神教體系中是極為罕見的——它反映了一個社會對「不同類型的力量」給予同等尊重的文化價值。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Bolaji Idowu, *Olodumare: God in Yoruba Belief* (1962)
 - Oyeronke Oyěwùmí, *The Invention of Women: Making an African Sense of Western Gender Discourses* (1997)

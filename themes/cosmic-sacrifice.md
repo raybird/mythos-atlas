@@ -1,3 +1,9 @@
+---
+type: theme
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 宇宙獻祭：原始巨人死亡創造世界
 ## Cosmic Sacrifice: Creation from a Primordial Being
 

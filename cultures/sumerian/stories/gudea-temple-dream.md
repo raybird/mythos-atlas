@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 古迪亞的建廟之夢 (Gudea's Temple-Building Dream)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

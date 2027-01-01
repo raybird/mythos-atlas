@@ -1,3 +1,9 @@
+---
+type: god
+culture: sami
+layer: sourced
+verification: unverified
+---
 # 亞布梅阿卡 (Jahbme akka / Jabmeakka)
 
 - **文化：** 薩米神話 (Sami Mythology)

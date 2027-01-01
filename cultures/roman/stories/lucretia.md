@@ -1,3 +1,9 @@
+---
+type: story
+culture: roman
+layer: sourced
+verification: unverified
+---
 # 盧克蕾蒂亞之死：共和的誕生
 
 ## 故事背景

@@ -1,3 +1,9 @@
+---
+type: god
+culture: roman
+layer: sourced
+verification: unverified
+---
 # Pietas — 羅馬虔敬女神
 
 Pietas（皮埃塔斯）是羅馬宗教中「虔敬／義務」德性的神格化。拉丁語 pietas 涵蓋人對神明、祖國、父母、親屬與恩主的一切應盡義務，範圍遠比希臘語 eusebeia（僅指對神的敬虔）寬廣——它同時是「孝」與「忠」、「敬神」與「愛國」的總稱。英語 piety（虔誠）與 pity（憐憫）皆由此詞衍生，可見此一德性對西方倫理語彙影響之深。

@@ -1,3 +1,9 @@
+---
+type: god
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # 卡爾瑪斯 (Karmas) — 米諾斯的冥界守護者
 
 - **文化：** 米諾斯神話 (Minoan Mythology)

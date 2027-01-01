@@ -1,3 +1,9 @@
+---
+type: story
+culture: ainu
+layer: sourced
+verification: unverified
+---
 # 村落創造者——科坦卡爾卡穆伊教導人類定居
 
 - **文化：** 愛努神話（Ainu Mythology）

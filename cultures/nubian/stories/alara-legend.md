@@ -1,3 +1,9 @@
+---
+type: story
+culture: nubian
+layer: sourced
+verification: unverified
+---
 # 阿拉拉傳奇——庫什建國英雄
 
 ## 故事背景

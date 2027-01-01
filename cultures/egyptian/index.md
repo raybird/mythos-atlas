@@ -1,3 +1,10 @@
+---
+type: culture
+culture: egyptian
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 埃及神話 (Egyptian Mythology)
 
 - **區域：** 北非—尼羅河流域

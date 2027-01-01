@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: maori
+layer: synthesis
+---
 # 跨文化比較：彩虹神話與彩虹神祇
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -52,7 +59,7 @@
 
 Uenuku 在全球彩虹神祇中最獨特的特徵在於戰爭與彩虹的密切連結。世界多數彩虹神（Iris、Oshunmare、聖經彩虹）偏向和平、契約或傳訊功能，而 Uenuku 的主要身分是勇士之神——這可能與毛利社會中戰士文化的高度發展有關。此外，Uenuku 的雙重性（戰爭預兆 vs 暴風雨後和平）體現了彩虹最深刻的自然辯證：它既出現在最危險的風暴之後，又被解讀為平靜的保證。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Grey, George. *Polynesian Mythology*. 1855.
 - Best, Elsdon. *Māori Religion and Mythology Part 2*. 1924.

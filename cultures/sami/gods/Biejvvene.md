@@ -1,3 +1,9 @@
+---
+type: god
+culture: sami
+layer: sourced
+verification: unverified
+---
 # Biejvvene — 薩米春陽女神
 
 - **文化：** 薩米神話 (Sámi Mythology)

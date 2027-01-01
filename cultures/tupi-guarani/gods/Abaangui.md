@@ -1,3 +1,9 @@
+---
+type: god
+culture: tupi-guarani
+layer: sourced
+verification: suspect
+---
 # 阿班圭 (Abaanguí)：單足造月的混沌之神
 
 - **文化：** 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology)

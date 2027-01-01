@@ -1,3 +1,10 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Inanna（伊南娜）— 愛與戰爭的女神
 
 - **文化：** 蘇美神話

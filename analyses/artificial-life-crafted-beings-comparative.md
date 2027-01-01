@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 人造生命與工藝造物：跨文化神話中「非生而造」的人造人母題比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 前言
 
@@ -107,7 +113,7 @@ Moshe Idel 指出，高崙傳說的核心矛盾在於：創造人造生命是對
 
 當我們在21世紀面對真正的人工智能、仿生人與基因編輯時，這些數千年前的神話仍然構成我們集體想像的深層框架——它們是古老靈魂的迴聲，告訴我們在成為造物者的路上，哪些門不可輕啟，哪些腳踝不可輕觸。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Mayor, Adrienne. *Gods and Robots: Myths, Machines, and Ancient Dreams of Technology*. Princeton University Press, 2018.
 2. Idel, Moshe. *Golem: Jewish Magical and Mystical Traditions on the Artificial Anthropoid*. State University of New York Press, 1990.

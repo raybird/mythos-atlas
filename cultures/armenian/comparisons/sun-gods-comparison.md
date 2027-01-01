@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: armenian
+layer: synthesis
+---
 # 太陽之神：Mihr、Mithra、Apollo 與 Ra 比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -30,7 +37,7 @@ Mihr 與 Mithra 共享「契約之神」的核心定位——這在太陽神中�
 
 Mihr 與其他三位太陽神的最大差異在於他始終從屬於 Aramazd 的萬神殿結構——他不曾像 Ra 那樣升格為至高神，也不曾如密特拉教中的 Mithra 那樣獨立成為祕密宗教的核心。Mihr 的角色穩定地保持在「太陽光明、守護誓言、見證盟約」的框架內，融合了亞美尼亞基督教化前的宗教穩定性。Garni 神廟（亞美尼亞唯一保存的希臘化神廟）被認為最初可能獻祭給 Mihr，其方位精確對齊夏至日出——顯示了 Mihr 崇拜的精確天文知識。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Boyce, M. (1975). *A History of Zoroastrianism*.
 - Burkert, W. (1985). *Greek Religion*.

@@ -1,3 +1,9 @@
+---
+type: story
+culture: indigenous-americas
+layer: sourced
+verification: unverified
+---
 # Coyote 與雷鳥之戰
 
 - **文化：** 美洲原住民神話 (Indigenous American Mythologies)

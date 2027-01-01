@@ -1,3 +1,9 @@
+---
+type: god
+culture: celtic
+layer: sourced
+verification: unverified
+---
 # Macha（瑪查）
 
 - **文化：** 凱爾特神話 (Celtic Mythology)

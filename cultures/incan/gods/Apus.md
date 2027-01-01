@@ -1,3 +1,9 @@
+---
+type: god
+culture: incan
+layer: sourced
+verification: unverified
+---
 # Apus — 安地斯山神
 
 - **文化：** 印加神話 (Incan Mythology)

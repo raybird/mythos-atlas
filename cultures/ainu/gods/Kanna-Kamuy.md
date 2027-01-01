@@ -1,3 +1,9 @@
+---
+type: god
+culture: ainu
+layer: sourced
+verification: unverified
+---
 # Kanna Kamuy — 阿伊努雷電神
 
 Kanna Kamuy（坎納·卡穆伊）是阿伊努神話中的雷電與暴風之神。其名意為「上方的神」或「天空之神」，是天空界（Kamuy Mosir）與人間界（Ainu Mosir）之間最具威懾力的存在之一。他的雷聲被視為神的語言，閃電則是他懲戒邪惡、警示人類的工具。

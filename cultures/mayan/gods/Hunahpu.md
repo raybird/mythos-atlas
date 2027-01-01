@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # Hunahpu — 烏納普，英雄雙子之一
 
 Hunahpu（烏納普，又作 Hun-Ahpu，意為「吹箭獵人」）是瑪雅神話中核心的英雄人物。他與孿生兄弟斯巴蘭克（Xbalanque）合稱「英雄雙子」（Hero Twins），是《波波爾·烏》中最關鍵的敘事主線。

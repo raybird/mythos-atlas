@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mapuche
+layer: synthesis
+---
 # 馬普切恩根（Ngen）自然守護靈與跨文化自然精靈比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 馬普切神話 (Mapuche Mythology)
 
@@ -53,7 +60,7 @@ Ngen 體系的地域綁定性是跨文化比較中最強的：每個地理特徵
 
 馬普切的 Ngen 體系在全球自然精靈傳統中佔有獨特的位置。它不是神，不是鬼，不是祖先魂——它是自然資源的永恆管理者。與希臘的 Nymph、日本的 Kami、斯拉夫的 Domovoi 相比，Ngen 的非人格化特質使之成為最接近「純粹生態功能的神聖化」的信仰系統。在當代環境倫理的討論中，Ngen 所體現的原則——所有自然資源的使用必須通過儀式協商，且使用權與尊重義務不可分割——提供了一種與現代「可持續發展」概念高度呼應的前現代生態智慧。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Faron, L.C. (1964). *Hawks of the Sun: Mapuche Morality and Its Ritual Attributes*. Pittsburgh: University of Pittsburgh Press.
 - Grebe, M.E. (1974). "Presencia del dualismo en la cultura y la música mapuche." In *Revista Musical Chilena*, 28(126): 47-66.

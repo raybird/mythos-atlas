@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 巴赫蘭五世與七宮（Haft Paykar）：七色穹頂下的敘事之夜
 
 - **文化：** 波斯神話（Persian Mythology）

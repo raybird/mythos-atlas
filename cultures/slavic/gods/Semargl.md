@@ -1,3 +1,9 @@
+---
+type: god
+culture: slavic
+layer: sourced
+verification: unverified
+---
 # Semargl (Семаргл) — 斯拉夫火與種子之神
 
 - **文化：** 斯拉夫神話 (Slavic Mythology)

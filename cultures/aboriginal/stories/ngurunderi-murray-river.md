@@ -1,3 +1,9 @@
+---
+type: story
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # 恩古倫德里與墨累河的創造
 
 - **文化：** 澳洲原住民神話 (Aboriginal Mythology)

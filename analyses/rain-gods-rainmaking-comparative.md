@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 祈雨與雨神：跨文化雨神話比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Rain Gods and Rainmaking: A Cross-Cultural Comparative Analysis
 
@@ -73,7 +79,7 @@ Tlaloc 既能降下滋養玉米的甘霖，也能引發洪水、冰雹與饑荒�
 
 《詩經·大雅·雲漢》則保存了君王在大旱中的呼告：詩中的周王說祭祀未曾遺漏任何神明，犧牲不敢吝惜，圭璧也已用盡，上帝與祖先卻仍不降臨救助。這首詩沒有寫出降雨的結局，也沒有斬除水怪的英雄；它呈現的是禮數做盡之後仍無回應的焦慮，以及旱災如何直接動搖統治者與神、祖先之間的互惠關係。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - de Visser, M. W. (1913). *The Dragon in China and Japan*. J. Müller.
 - Miller, M. & Taube, K. (1993). *An Illustrated Dictionary of The Gods and Symbols of Ancient Mexico and the Maya*. Thames & Hudson.

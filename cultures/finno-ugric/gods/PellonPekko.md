@@ -1,3 +1,9 @@
+---
+type: god
+culture: finno-ugric
+layer: sourced
+verification: unverified
+---
 # Pellon Pekko（佩爾沃·佩科）
 
 - **文化：** 芬蘭-烏戈爾神話 (Finno-Ugric Mythology)

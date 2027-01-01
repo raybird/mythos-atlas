@@ -1,3 +1,10 @@
+---
+type: story
+culture: celtic
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 莫伊圖拉之戰 (Cath Maige Tuired)
 
 - **文化：** 凱爾特神話 (Celtic Mythology) — 愛爾蘭神話循環 (Mythological Cycle)

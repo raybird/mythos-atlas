@@ -1,3 +1,10 @@
+---
+type: god
+culture: baltic
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 奧什琳涅 (Aušrinė)
 
 - **文化：** 波羅的海神話 (Baltic Mythology)／立陶宛

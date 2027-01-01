@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 太陽捕捉神話：太陽被隱藏、被偷竊與被束縛的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Sun Snaring Across Cultures: The Hidden, Stolen, and Bound Sun
 
@@ -104,7 +110,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Beckwith, M. (1970). *Hawaiian Mythology*. University of Hawaii Press.
 - de Cora, M. M. (1957). *Kuai-Mare: Mitos Aborígenes de Venezuela*. Editorial Oceanida.

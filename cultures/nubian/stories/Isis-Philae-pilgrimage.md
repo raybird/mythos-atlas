@@ -1,3 +1,9 @@
+---
+type: story
+culture: nubian
+layer: sourced
+verification: unverified
+---
 # Isis 在菲萊島的朝聖——努比亞復活聖地的傳奇
 
 - **文化：** 努比亞／庫什神話 (Nubian/Kushite Mythology)

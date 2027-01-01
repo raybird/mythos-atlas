@@ -1,3 +1,9 @@
+---
+type: god
+culture: roman
+layer: sourced
+verification: unverified
+---
 # 索爾·因維克圖斯 (Sol Invictus) — 無敵太陽神
 
 - **文化：** 羅馬神話 (Roman Mythology)

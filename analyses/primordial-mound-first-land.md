@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 原初之丘——跨文化神話中的第一塊土地
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -80,7 +86,7 @@
 
 原初之丘作為跨文化神話母題，其力量不在於單一的來源解釋，而在於它所體現的**地理性本體論**：人類需要相信，在大地的某處——無論是金字塔頂、廟塔之巔、還是聖山之上——存在著一個最初的立足點，那是世界從無序走向有序的起源。從埃及的奔奔到毛利人的毛伊之魚，從印度的梅魯山到美洲的龜島，不同文明以不同的敘事回答了同一個根本問題：「世界如何開始？」而答案的重合——第一塊土地從水中升起——則揭示了人類想像力在面對宇宙起源時的共同結構傾向。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Allen, James P. *Genesis in Egypt: The Philosophy of Ancient Egyptian Creation Accounts*. Yale Egyptological Seminar, 1988.
 - Eliade, Mircea. *The Sacred and the Profane: The Nature of Religion*. Harcourt, 1959.

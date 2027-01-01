@@ -1,3 +1,10 @@
+---
+type: story
+culture: tupi-guarani
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # Mair 盜火 — 從禿鷲手中取得的火
 
 - **文化：** 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology)

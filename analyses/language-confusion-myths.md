@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 語言混亂神話的跨文化比較：從巴別塔到世界的語言多樣性
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Language Confusion Myths: A Cross-Cultural Study of Linguistic Diversification Narratives
 
@@ -75,7 +81,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Frazer, J. G. (1918). *Folk-Lore in the Old Testament: Studies in Comparative Religion, Legend and Law*. London: Macmillan.
 - Gaster, T. H. (1969). *Myth, Legend, and Custom in the Old Testament*. New York: Harper & Row.

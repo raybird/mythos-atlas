@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # Ningal — 蘆葦女神與月神之妻
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

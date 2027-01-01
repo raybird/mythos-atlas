@@ -1,3 +1,9 @@
+---
+type: god
+culture: incan
+layer: sourced
+verification: unverified
+---
 # Mama Nina（瑪瑪·妮娜）— 印加火之母
 
 - **文化：** 印加神話 (Incan Mythology)

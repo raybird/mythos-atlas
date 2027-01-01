@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: celtic
+layer: synthesis
+---
 # 冬日女神與神聖老嫗跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 前言
 
@@ -35,7 +42,7 @@
 
 冬季女神分布的範圍非常明確——僅出現於北方溫帶／寒帶地區（愛爾蘭、蘇格蘭、斯堪地納維亞、德國、俄羅斯、日本北部）。這並非偶然：在那些冬季長達半年的地區，寒冷不是異常，而是常態。蓋爾人對凱莉赫的敬畏、北歐人對絲卡蒂的崇拜，反映的是人對自然的適應而非對抗——這些女神的神話幫助人們將嚴冬理解為有意義的宇宙過程，而非無意義的苦難。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Mackenzie, Donald Alexander. *Wonder Tales from Scottish Myth and Legend*. 1917.
 - Ó Crualaoich, Gearóid. *The Book of the Cailleach*. Cork University Press, 2003.

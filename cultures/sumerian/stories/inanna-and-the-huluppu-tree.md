@@ -1,3 +1,10 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 伊南娜與胡盧普樹 (Inana and the Ḫuluppu Tree)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

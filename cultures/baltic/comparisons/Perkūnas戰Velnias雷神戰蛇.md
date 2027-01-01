@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: baltic
+layer: synthesis
+---
 # Perkūnas戰Velnias：印歐雷神戰蛇母題比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 波羅的神話 (Baltic Mythology)
 - **比較對象：** 北歐、印度、希臘、斯拉夫、中國神話
@@ -28,7 +35,7 @@
 
 Georges Dumézil 在其比較神話學框架中將雷神歸為第二功能（戰爭與武力）的代表，Perkūnas 同時擔負正義制裁者的社會功能。Marija Gimbutas 則強調波羅的海版本保存了更多古老農業社會的要素——雷神的任務不僅是殺敵，更重要的是帶來雨水滋潤大地。原始印歐語 \*Perkʷunos 的重建（J. P. Mallory & D. Q. Adams）確認此神在印歐宗教中的古老地位。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Georges Dumézil《Mythe et épopée》
 - Marija Gimbutas《波羅的海宗教》

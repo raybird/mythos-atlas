@@ -1,3 +1,9 @@
+---
+type: god
+culture: indigenous-americas
+layer: sourced
+verification: unverified
+---
 # 海諾 (He-No) — 易洛魁雷神與天界戰士
 
 - **文化：** 美洲原住民神話 (Indigenous American Mythologies) — 易洛魁聯盟（Haudenosaunee／五族聯盟）

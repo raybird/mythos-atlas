@@ -1,3 +1,9 @@
+---
+type: story
+culture: african
+layer: sourced
+verification: unverified
+---
 # Kintu 與 Nambi：第一位人類與死亡的起源
 
 - **文化：** 非洲諸神話 (African Mythologies) — 巴干達 (Buganda)

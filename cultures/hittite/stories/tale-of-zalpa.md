@@ -1,3 +1,9 @@
+---
+type: story
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # 札爾帕的故事：卡內什王后與三十對子女（The Tale of Zalpa）
 
 - **文化：** 赫梯神話（Hittite Mythology）

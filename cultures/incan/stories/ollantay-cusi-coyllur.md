@@ -1,3 +1,9 @@
+---
+type: story
+culture: incan
+layer: sourced
+verification: unverified
+---
 # 奧揚泰與庫西·科約爾——印加禁忌之戀與王權的寬恕
 
 - **文化：** 印加神話 (Incan Mythology)

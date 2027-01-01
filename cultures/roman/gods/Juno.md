@@ -1,3 +1,10 @@
+---
+type: god
+culture: roman
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Juno：天后與城邦守護者
 
 Juno 是羅馬重要的女神，朱庇特之妻，與朱庇特、密涅瓦同祀於卡比托利歐山。羅馬人把她與希臘的赫拉對應，但她的許多稱號與祭祀出自義大利傳統。

@@ -1,3 +1,9 @@
+---
+type: story
+culture: maori
+layer: sourced
+verification: unverified
+---
 # Rātā 與巨舟 — 森林之神的報恩與儀式之禮
 
 - **文化：** 毛利神話 (Māori Mythology)

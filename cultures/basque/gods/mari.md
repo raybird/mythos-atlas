@@ -1,3 +1,9 @@
+---
+type: god
+culture: basque
+layer: sourced
+verification: unverified
+---
 # 瑪麗 (Mari) — 巴斯克神話至高女神
 
 - **文化：** 巴斯克神話 (Basque Mythology)

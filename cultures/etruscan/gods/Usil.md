@@ -1,3 +1,9 @@
+---
+type: god
+culture: etruscan
+layer: sourced
+verification: unverified
+---
 # Usil（太陽神）
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)

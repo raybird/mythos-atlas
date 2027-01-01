@@ -1,3 +1,9 @@
+---
+type: god
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 阿格莫 (Agèmò / The Chameleon Trickster Fly)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

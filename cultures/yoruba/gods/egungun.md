@@ -1,3 +1,10 @@
+---
+type: god
+culture: yoruba
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Egungun（埃貢貢）— 祖靈面具
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

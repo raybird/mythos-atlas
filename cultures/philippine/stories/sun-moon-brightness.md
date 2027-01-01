@@ -1,3 +1,9 @@
+---
+type: story
+culture: philippine
+layer: sourced
+verification: unverified
+---
 # 阿波拉基與瑪雅莉——太陽與月亮的光輝之爭
 
 - **文化：** 菲律賓神話（他加祿 Tagalog）

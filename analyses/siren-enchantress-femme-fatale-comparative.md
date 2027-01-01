@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 妖女與塞壬：跨文化神話中的致命女性母題
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 摘要
 
@@ -119,7 +125,7 @@ Mami Wata 是致命女性母題中最複雜的變體：她同時是水神、財�
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Homer. *Odyssey*, Book XII (ca. 8th century BCE).
 2. Zelenin, D. K. (1916). *Očerki russkoj mifologii: umeršie neestestvennoju smert'ju i rusalki*. Petrograd.

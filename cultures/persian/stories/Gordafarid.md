@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 戈爾達法里德 — 波斯女戰士的智勇之役
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology) — 主要文獻：《王書》(Shahnameh)

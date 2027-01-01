@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: basque
+layer: synthesis
+---
 # 河水精靈跨文化比較：拉米亞克、寧芙與水中仙女
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 巴斯克神話 vs 希臘神話 vs 日本神話 vs 凱爾特神話 vs 菲律賓神話
 
@@ -51,7 +58,7 @@
 
 拉米亞克代表了歐洲最古老的水精靈傳統之一——可能早於印歐語系到來（巴斯克語為孤立語言），因此保存了前印歐時期的自然崇拜結構。她們與全球水精靈的對應並非源於直接的文化傳播，而是源於人類面對水源時共同的心理反應：將水的恩賜與威脅同時人格化，創造出既可愛又可怕的水中女性形象。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Barandiarán, José Miguel de. *Mitología Vasca*. San Sebastián: Editorial Stock, 1972.
 - Wikipedia contributors. "Lamia (Basque mythology)." *Wikipedia*.

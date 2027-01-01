@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 跛行之聖：跛足、拐杖與殘缺步伐的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Sacred Limp: Lameness, Crutches, and the Irregular Gait in Cross-Cultural Mythology
 
@@ -131,7 +137,7 @@
 
 因此，下次在神話中讀到「他瘸了」時，不妨多問一句：**他換到了什麼？** 答案往往不是拐杖，而是一整套看待世界的方式。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 ### 原始文獻
 

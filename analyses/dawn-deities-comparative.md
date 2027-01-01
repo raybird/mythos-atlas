@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 曙光與黎明——跨文化神話中的黎明神祇比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -145,7 +151,7 @@ Aurora 的拉丁文原意即「黎明」，其詞根 aus- 與晨風（Auster）�
 
 印歐語系各民族共享的 \*H₂éwsōs 遺產是比較神話學中最完整、最令人信服的語言學證據之一。而非印歐文化（中國、日本、埃及）的黎明相關神話則證明，即便沒有共同的語言傳承，人類對黎明時分的敬畏與想像依然產生了驚人相似的象徵系統——玫瑰色的光芒、天門的開啟、戰車的馳騁、母親的懷抱。這正是比較神話學最動人的發現：在表面紛呈的文化差異之下，人類心靈以相似的方式結構著對宇宙最基本節奏的理解。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Mallory, J. P. & Adams, D. Q. (2006). *The Oxford Introduction to Proto-Indo-European and the Proto-Indo-European World*. Oxford University Press.
 2. Kinsley, D. (1986). *Hindu Goddesses: Visions of the Divine Feminine in the Hindu Religious Tradition*. University of California Press.

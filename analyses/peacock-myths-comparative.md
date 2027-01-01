@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 孔雀神話跨文化比較分析：不朽之鳥與天堂使者
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Peacock Myths Across Cultures: The Bird of Immortality and Paradise
 
@@ -98,7 +104,7 @@
 | 喜悅與舞蹈 | 雨季開屏（核心） | 無 | 無 | 無 | 無 | 孔雀舞 | 無 | 無 |
 | 驕傲之罪 | 無（全為正面） | 伊索寓言：孔雀怨聲 | 普林尼批評奢華 | 中世紀道德劇：虛榮之鳥 | 引誘魔鬼入園（核心） | 無 | 少見 | 無（全為正面） |
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - 李時珍（1596/1975）。《本草綱目》（劉衡如校點）。北京：人民衛生出版社。
 - Augustine of Hippo (5th c./1998). *The City of God against the Pagans* (R. W. Dyson, Trans.). Cambridge: Cambridge University Press.

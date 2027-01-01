@@ -1,3 +1,9 @@
+---
+type: god
+culture: indigenous-americas
+layer: sourced
+verification: unverified
+---
 # 有角蛇神 (Horned Serpent / Unktehi) — 水界巨蛇與雷鳥的對手
 
 - **文化：** 美洲原住民神話 (Indigenous American Mythologies)，分布於易洛魁、拉科塔、阿爾岡昆、切羅基、曼丹等各族

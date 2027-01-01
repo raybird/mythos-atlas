@@ -1,3 +1,10 @@
+---
+type: story
+culture: ainu
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Yukar（神謠）與口傳敘事
 
 本頁原以一則「火神把歌吹進少女口中」的故事解釋 yukar 的起源，找不到任何採錄來源支持，已改為介紹這個口傳傳統本身。

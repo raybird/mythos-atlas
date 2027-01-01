@@ -1,3 +1,10 @@
+---
+type: story
+culture: celtic
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Balor 的邪眼 (Balor of the Evil Eye)
 
 - **文化：** 凱爾特神話 (Celtic Mythology)

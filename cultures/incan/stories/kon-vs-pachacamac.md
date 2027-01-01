@@ -1,3 +1,9 @@
+---
+type: story
+culture: incan
+layer: sourced
+verification: unverified
+---
 # 康與帕查卡馬克——海岸創世神的交替
 
 - **文化：** 印加神話（Inca Mythology），前印加秘魯海岸傳統

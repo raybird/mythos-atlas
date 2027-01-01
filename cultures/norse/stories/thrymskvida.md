@@ -1,3 +1,9 @@
+---
+type: story
+culture: norse
+layer: sourced
+verification: unverified
+---
 # 索爾的婚禮——巨人斯瑞姆偷走妙爾尼爾
 
 ## 故事背景

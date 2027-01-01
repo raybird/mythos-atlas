@@ -1,3 +1,9 @@
+---
+type: story
+culture: finno-ugric
+layer: sourced
+verification: unverified
+---
 # Ilmarinen的遠征與失敗 (Ilmarisen retki Pohjolaan)
 
 - **文化：** 芬蘭-烏戈爾神話 (Finno-Ugric Mythology)

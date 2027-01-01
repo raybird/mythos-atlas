@@ -1,3 +1,10 @@
+---
+type: god
+culture: inuit
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Sila／Silap Inua（大氣與天氣之靈）
 
 - **文化：** 因紐特神話 (Inuit Mythology)

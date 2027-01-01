@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 約魯巴 Ori 與北歐命運紡織：跨文化命運觀念比較 (Yoruba Ori and Norse Fate-Weaving: A Cross-Cultural Comparison of Destiny Concepts)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 約魯巴神話 (Yoruba Mythology) ↔ 北歐神話 (Norse Mythology)
 
@@ -50,7 +57,7 @@ Ifá 占卜是約魯巴文化中最精密的命運解讀系統。Diviner（ Baba
 | 道德責任 | 磨亮 Ori | 英勇面對 Wyrd | 即使受限仍有選擇 |
 | 女性角色 | Iyami Aje 集體力量 | Norns 掌控命運 | 女性作為命運的守護者 |
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 1. Bascom, William. *Ifa Divination: Communication between Gods and Men in West Africa*. Bloomington: Indiana University Press, 1969.
 2. Larrington, Carolyne (trans.). *The Poetic Edda*. Oxford: Oxford University Press, 2014.

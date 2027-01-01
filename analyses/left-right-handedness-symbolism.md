@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 左與右：手的方位象徵比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 導言
 
@@ -73,7 +79,7 @@ Hertz 的論文大量引用毛利材料：右側與生命、力量、男性相�
 
 左右對立常見，但內容不固定。有三點較可靠：第一，它多半嵌在一整組對偶裡；第二，儀式常靠「反向」標記死亡、喪葬或非常狀態；第三，弱勢一側在特定故事中可以成為出奇制勝的資源。以大腦功能直接解釋各文化的善惡分派，超出了現有證據。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Hertz, Robert. *Death and the Right Hand*. Trans. R. and C. Needham. 1960（含〈右手的優越〉）.
 - Needham, Rodney, ed. *Right & Left: Essays on Dual Symbolic Classification*. University of Chicago Press, 1973.

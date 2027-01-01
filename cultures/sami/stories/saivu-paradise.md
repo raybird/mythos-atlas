@@ -1,3 +1,9 @@
+---
+type: story
+culture: sami
+layer: sourced
+verification: suspect
+---
 # Sáivu — 薩米靈魂世界與死者樂園
 
 - **文化：** 薩米神話 (Sámi Mythology)

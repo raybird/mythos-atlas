@@ -1,3 +1,10 @@
+---
+type: god
+culture: hittite
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Ḫannaḫanna — 西臺母親女神
 
 - **文化：** 西臺（赫梯）神話 (Hittite Mythology)

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: polynesian
+layer: synthesis
+---
 # 跨文化比較：塔內——波利尼西亞森林之神與全球自然神靈
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Tāne as World-Shaper: The Forest God in Cross-Cultural Perspective
 
@@ -35,7 +42,7 @@
 
 如果說存在一個跨越歐洲、亞洲與大洋洲的「自然之神」原型——它可能包含塔內、潘、塞爾努諾斯、維達爾的某些共同特徵：與樹木的親密連結、與動物的語言或協定、既是保護者也是審判者的雙重性。塔內在這個類型中是「最明亮的版本」——他沒有潘的獸性、沒有塞爾努諾斯的死亡連結、沒有維達爾的暴力復仇——他是真正的人類朋友、眾神的建造者、森林中的父親形象。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Orbell, M. (1995). *The Illustrated Encyclopedia of Māori Myth and Legend*. Canterbury University Press, pp. 196–200.
 - Best, E. (1924). *Māori Religion and Mythology*. Dominion Museum Bulletin 10, pp. 156–180.

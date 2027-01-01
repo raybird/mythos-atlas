@@ -1,3 +1,9 @@
+---
+type: story
+culture: maori
+layer: sourced
+verification: unverified
+---
 # Rongo-mā-Tāne 與甘藷的起源 — 從地母懷中到人間田園
 
 - **文化：** 毛利神話 (Māori Mythology)

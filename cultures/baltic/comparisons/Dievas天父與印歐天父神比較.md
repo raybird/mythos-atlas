@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: baltic
+layer: synthesis
+---
 # Dievas天父：印歐天父神比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 波羅的神話 (Baltic Mythology)
 - **比較對象：** 印度、希臘、羅馬、北歐、斯拉夫神話
@@ -27,7 +34,7 @@ Dievas 在波羅的海的功能分化反映了印歐宗教演變的典型模式�
 
 Dievas 在波羅的海社會中的角色與希臘 Zeus 有顯著差異——Dievas 較少直接干預人間，而是透過 Perkūnas、Laima 與其他神執行意志。人類不對 Dievas 進行頻繁獻祭，而是透過自然與日常行為（耕作、婚禮、立誓）與他互動。這使 Dievas 更接近中國的「天」（Tian）——一種抽象的宇宙道德秩序，而非人格化的干預者。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Mallory, J. P. & Adams, D. Q.《The Oxford Introduction to Proto-Indo-European and the Proto-Indo-European World》
 - West, M. L.《Indo-European Poetry and Myth》

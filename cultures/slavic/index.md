@@ -1,3 +1,10 @@
+---
+type: culture
+culture: slavic
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 斯拉夫神話 (Slavic Mythology)
 
 - **區域：** 東歐—巴爾幹

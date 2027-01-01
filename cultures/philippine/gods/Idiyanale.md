@@ -1,3 +1,9 @@
+---
+type: god
+culture: philippine
+layer: sourced
+verification: unverified
+---
 # Idiyanale（伊迪亞納萊）
 
 - **文化：** 菲律賓神話（他加祿 Tagalog）

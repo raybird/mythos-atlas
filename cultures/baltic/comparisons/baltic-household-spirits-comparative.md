@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: baltic
+layer: synthesis
+---
 # 屋簷下的精靈——波羅的海家宅守護靈與跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、導論
 
@@ -54,7 +61,7 @@
 
 波羅的海的家宅精靈（Kaukas、Aitvaras、Laumė）與羅馬 Lares、日耳曼 Kobold、斯拉夫 Domovoi、日本 Zashiki-warashi、英格蘭 Brownie 構成了一幅跨文化家宅宇宙觀的地圖。所有這些傳統都共享一個核心信仰：家不僅是一棟建築，而是一個與看不見的居民共享的空間——這些居民的善意需要透過儀式與供品來保持。波羅的海版本最具特色的貢獻是將「穀物與金幣的流動」**神話化**——經濟繁榮被歸因於一位地下精靈從隔壁搬運穀物，揭示前現代農村中財富分配不均的民間解釋。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Šmits, P. (1926). *Latviešu mitoloģija*. Riga: Valters un Rapa.（Kauķi 與 Laumiņas 專章）
 2. Vėlius, N. (1987). *Baltų mitologijos skyriai*. Vilnius: Mokslas.

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: greek
+layer: synthesis
+---
 # 神聖款待與賓客之神——希臘 xenia、宙斯·克塞尼奧斯與跨文化比較 (Sacred Hospitality and the God of Guests: Greek Xenia, Zeus Xenios, and Cross-Cultural Parallels)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 希臘神話（Greek Mythology）為核心，延伸羅馬、北歐、埃及、印度、希伯來、阿拉伯、毛利、因紐特與中國
 - **母題：** 款待禮（xenia）、客人—主人互惠、神明喬裝試探、門檻與宣誓
@@ -71,7 +78,7 @@
 
 《奧德賽》第一至四卷、第九卷、第十四至十七卷；奧維德《變形記》第八卷；《哈瓦馬爾》；《泰提利亞奧義書》；《聖經·創世記》第十八章、《利未記》第十九章；《禮記·曲禮上》；《布哈里聖訓實錄》禮儀篇。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Homer. *The Odyssey*. Translated by Richmond Lattimore, Harper & Row, 1951（尤其卷 9、14–17）。
 2. Ovid. *Metamorphoses*. Book VIII（Philemon and Baucis），translated by A. S. Kline, 2000.

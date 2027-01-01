@@ -1,3 +1,9 @@
+---
+type: god
+culture: maori
+layer: sourced
+verification: unverified
+---
 # Rūaumoko — 毛利地震之神
 
 - **文化：** 毛利神話 (Māori Mythology)

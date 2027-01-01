@@ -1,3 +1,9 @@
+---
+type: god
+culture: etruscan
+layer: sourced
+verification: unverified
+---
 # Turan（愛與生命力女神）
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)

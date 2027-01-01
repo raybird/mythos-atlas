@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: persian
+layer: synthesis
+---
 # 波斯與韓國的死後世界：靈魂橋梁、審判與重生
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology) vs 韓國神話 (Korean Mythology)
 
@@ -72,7 +79,7 @@ Chinvat 橋上的審判是嚴格的道德審判——拉什努（Rashnu）天使
 4. **光明即善**：兩者都以光明象徵善、以黑暗象徵惡
 5. **祖先的影響力**：兩者都承認祖先在死後世界中的角色（波斯的 Daena 源自生前行為，韓國的祖先直接接引）
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《阿維斯塔》（Avesta），〈耶什特〉（Yasht）第 22 章（Chinvat 橋）
 - 《耶斯納》（Yasna）第 46 章

@@ -1,3 +1,10 @@
+---
+type: story
+culture: african
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 阿南西與裝智慧的葫蘆
 
 - **文化：** 非洲諸神話 (African Mythologies) — 阿散蒂 (Asante / Akan)

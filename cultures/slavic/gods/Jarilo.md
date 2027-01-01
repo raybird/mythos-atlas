@@ -1,3 +1,9 @@
+---
+type: god
+culture: slavic
+layer: sourced
+verification: unverified
+---
 # 雅里洛 (Jarilo)
 
 - **文化：** 斯拉夫神話 (Slavic Mythology)

@@ -1,3 +1,9 @@
+---
+type: story
+culture: baltic
+layer: sourced
+verification: unverified
+---
 # 熊殺者拉奇普萊西斯 (Lāčplēsis)
 
 - **文化：** 波羅的神話 (Baltic Mythology)

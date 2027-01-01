@@ -1,3 +1,9 @@
+---
+type: god
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # Māui — 波利尼西亞半神與文化英雄
 
 - **文化：** 波利尼西亞神話（Polynesian Mythology，含毛利、夏威夷、大溪地、薩摩亞、東加等）

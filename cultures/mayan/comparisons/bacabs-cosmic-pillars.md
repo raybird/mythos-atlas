@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 撐天巨人巴卡布與中國崑崙撐天柱比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -49,7 +56,7 @@
 
 四棵 vs 一棵——再次呈現分散與集中的宇宙模型差異。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《波波爾·烏》(Popol Vuh)，Dennis Tedlock 英譯本
 - 《奇蘭·巴蘭經文》(Chilam Balam of Chumayel)，Ralph L. Roys 英譯本

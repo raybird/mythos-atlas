@@ -1,3 +1,9 @@
+---
+type: god
+culture: philippine
+layer: sourced
+verification: unverified
+---
 # Tala — 星辰之女神
 
 - **文化：** 菲律賓神話 (Philippine Mythology)

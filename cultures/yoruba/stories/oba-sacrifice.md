@@ -1,3 +1,10 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 奧巴的犧牲 (Oba's Sacrifice)
 
 - **文化：** 約魯巴神話

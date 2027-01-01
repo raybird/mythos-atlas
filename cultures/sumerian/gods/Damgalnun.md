@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # Damgalnun (Damkina) — 大配偶、恩基之妻
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

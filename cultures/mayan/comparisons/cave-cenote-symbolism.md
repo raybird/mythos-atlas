@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 洞穴、天然井與冥界入口：馬雅洞穴崇拜的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Caves and Cenotes as Underworld Portals: Cross-Cultural Comparison of Cave Symbolism
 
@@ -34,7 +41,7 @@
 
 馬雅國王在繼位與重要祭儀前會在洞穴進行血祭與幻象儀式——以煙霧與失血引發幻覺——在幻覺中下降到冥界與祖先對話。道教中修道者進入洞穴修行的目的相似——在「人間與仙界的邊界」中轉換意識狀態——以獲得超越死亡的能力。兩者都認為洞穴是跨越存在層次的技術性場所——而非僅僅是崇拜對象。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Stone, A. J. (1995). *Images from the Underworld: Naj Tunich and the Tradition of Maya Cave Painting*. University of Texas Press, pp. 30–62.
 - Brady, J. E. & Prufer, K. M. (2005). *In the Maw of the Earth Monster: Mesoamerican Ritual Cave Use*. University of Texas Press, pp. 1–28.

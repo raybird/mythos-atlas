@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 方位的神聖秩序：跨文化四方宇宙觀比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 核心命題
 
@@ -168,7 +174,7 @@
 
 當Charlemagne在九世紀將風向名稱改為基於太陽運行的方位名稱（nord、est、sund、oëst）時，他完成了一項神話學的世俗化——方向從神靈的領域轉移到了天文學的領域。但今天，「東方」（Orient）與「西方」（Occident）仍然是隱含神話價值的詞彙，證明了方位分類從未真正離開神話。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Brotton, J. (2024). *Four Points of the Compass: The Unexpected History of Direction*. Atlantic Books.
 - Eliade, M. (1959). *The Sacred and the Profane: The Nature of Religion*. Harcourt.（第五章關於神聖空間的結構化）

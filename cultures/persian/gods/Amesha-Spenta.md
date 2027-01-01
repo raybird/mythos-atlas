@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 阿梅沙·斯彭塔（Amesha Spenta）— 祆教的七大聖靈
 
 - **文化：** 波斯祆教神話（Persian Zoroastrian Mythology）

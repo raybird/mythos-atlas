@@ -1,3 +1,10 @@
+---
+type: god
+culture: celtic
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 布麗姬 (Brigit)
 
 - **文化：** 愛爾蘭神話

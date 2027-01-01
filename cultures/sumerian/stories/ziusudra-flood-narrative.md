@@ -1,3 +1,10 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # 齊烏蘇德拉洪水：蘇美語的滅世與重生 (Ziusudra: The Sumerian Flood Story)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

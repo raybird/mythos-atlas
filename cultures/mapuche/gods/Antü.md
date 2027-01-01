@@ -1,3 +1,10 @@
+---
+type: god
+culture: mapuche
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Antü（太陽神）
 
 - **文化：** 馬普切神話 (Mapuche Mythology)

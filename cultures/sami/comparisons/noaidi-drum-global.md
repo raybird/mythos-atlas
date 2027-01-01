@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sami
+layer: synthesis
+---
 # 跨文化比較：薩滿鼓 — 薩米 Goavddis、西伯利亞 Dungur、因紐特 Qilaut 與韓國鼓
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 薩米神話（Sámi Mythology）
 - **跨文化比較：** 西伯利亞薩滿鼓、因紐特鼓、韓國農鼓、芬蘭 Ukko 鼓
@@ -42,7 +49,7 @@
 
 薩滿鼓作為跨文化的普遍現象，不能僅以「文化传播」（從某個中心向外擴散）來解釋——更可能的解釋是「功能對等」：在相似的極地環境壓力下，不同文化的薩滿獨立發展出以「圓形振動面」作為靈魂交通工具的技術。薩米 Goavddis 的特殊性在於：(1) 水界宇宙圖（而非地下世界）；(2) 漸進加速的節奏模式（而非穩定嗡嗡聲）；(3) 馴鹿皮而非馬皮或海豹皮（反映半馴鹿放牧文化）。這些差異揭示了薩米文化在共享北極圈薩滿技術的同時，保持了獨特的宇宙觀與物質文化特徵。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Eliade, M. (1964). *Shamanism: Archaic Techniques of Ecstasy*. Princeton University Press.
 - Hultkrantz, Å. (1991). "The Religions of the Sami." In *Religions of the World*. Garland Publishing.

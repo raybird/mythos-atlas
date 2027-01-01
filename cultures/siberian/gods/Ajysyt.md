@@ -1,3 +1,9 @@
+---
+type: god
+culture: siberian
+layer: sourced
+verification: unverified
+---
 # 阿吉瑟特 (Ajysyt) — 雅庫特生育與命運女神
 
 - **文化：** 西伯利亞神話 (Siberian Mythology) — 雅庫特（薩哈）傳統

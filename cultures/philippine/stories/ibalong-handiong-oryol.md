@@ -1,3 +1,9 @@
+---
+type: story
+culture: philippine
+layer: sourced
+verification: unverified
+---
 # 伊巴隆史詩：Handiong 與蛇女 Oryol
 
 - **文化：** 菲律賓神話 (Philippine Mythology)

@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 齊烏蘇德拉 (Ziusudra)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

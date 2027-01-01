@@ -1,3 +1,9 @@
+---
+type: story
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # 歐羅巴與公牛——從腓尼基到克里特的文明轉移
 
 - **文化：** 米諾斯／希臘神話 (Minoan / Greek Mythology)

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 黃金蘋果與禁果：跨文化神話中的蘋果母題比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Golden Apple and the Forbidden Fruit: A Comparative Study of the Apple Motif in World Mythologies
 
@@ -103,7 +109,7 @@ H.R. 艾利斯·戴維森（H. R. Ellis Davidson）進一步指出，蘋果與�
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Apollodorus. *Bibliotheca* (The Library). 2.5.11. Trans. J. G. Frazer. Loeb Classical Library, 1921.
 2. Bächtold-Stäubli, H. (1935). *Handwörterbuch des deutschen Aberglaubens*. Berlin: de Gruyter.

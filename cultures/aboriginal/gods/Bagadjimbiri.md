@@ -1,3 +1,9 @@
+---
+type: god
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # Bagadjimbiri（巴加吉姆比里）— 卡拉杰里族的野狗雙生創世兄弟
 
 - **文化：** 澳洲原住民神話 (Aboriginal Australian Mythology) — 卡拉杰里族（Karadjeri），澳洲西北部

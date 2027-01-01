@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 倒落之疾：癲癇、神聖病與附身的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Falling Sickness: Epilepsy, the Sacred Disease, and Possession in Comparative Mythology
 
@@ -120,7 +126,7 @@
 2. **醫學與驅邪的二分是近代劃線。** 從五十二病方到 SA.GIG，處方從來藥咒同框；「迷信／科學」的分線不落在古代文本上，只落在近代對古代文本的回讀上。
 3. **神經學重分配歸因，而非取消事件。** 「非我」從靈換成放電，但旁觀者的急救手冊、法定的駕駛限制與病恥感證明：發作的公共事件結構原封不動——治療的是腦，管理的仍是倒落。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Hippocrates, *On the Sacred Disease*, Loeb Classical Library Vol. II, trans. W. H. S. Jones（Harvard UP, 1923）。
 2. Hippocrates, *On the Sacred Disease*, trans. Francis Adams（Perseus Digital Library / MIT Classics）。

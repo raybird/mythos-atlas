@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: philippine
+layer: synthesis
+---
 # 菲律賓變形生物與跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 菲律賓神話 (Philippine Mythology)
 - **類型：** 跨文化比較分析
@@ -80,7 +87,7 @@ Diwata（自然精靈）和 Engkanto（被魅惑者/誘惑精靈）代表了菲�
 
 4. **女性力量的雙重性：** 菲律賓最強大的變形者多為女性（Manananggal、diwata、babaylan），反映了菲律賓母系社會傳統中女性力量的 both 渴望與恐懼。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Ramos, M.V. *Creatures of Philippine Lower Mythology*, 1971
 - Jocano, F.L. *The Philippines: Prehistory and Early History*, 1975

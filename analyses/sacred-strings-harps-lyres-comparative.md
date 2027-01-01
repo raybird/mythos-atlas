@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖之弦：里拉琴、豎琴與古琴的跨文化神話比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Sacred String: Comparative Mythology of Lyres, Harps, and Zithers
 
@@ -92,7 +98,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Ovid, *Metamorphoses*, Books X–XI（奧菲斯以琴馴化萬物、下冥府；琴化為天琴座）。
 - *Cath Maige Tuired*（《莫伊圖拉之戰》），ed. & trans. Elizabeth A. Gray, Irish Texts Society 52, 1982（達格達豎琴 Uaithne、Daur Dá Bláo、Cóir Cetharchair、呼名而琴飛、三聖調）；另見 CELT 線上版。

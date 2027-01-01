@@ -1,3 +1,9 @@
+---
+type: god
+culture: celtic
+layer: sourced
+verification: unverified
+---
 # Tailtiu — 凱爾特大地養母
 
 Tailtiu（塔爾蒂烏）是愛爾蘭神話中的大地女神，也是太陽神 Lugh 的養母。她以一己之力清除愛爾蘭平原的森林與荊棘以利農耕，最終力竭而死。她的葬禮成為著名節日 Tailteann Games（塔爾提運動會）的起源，被比較神話學視為古代奧林匹克的凱爾特平行。

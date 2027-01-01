@@ -1,3 +1,9 @@
+---
+type: story
+culture: philippine
+layer: sourced
+verification: unverified
+---
 # Bulan 與太陽神的追逐：晝夜與月相的起源 (Bulan and the Sun God: The Origin of Day, Night and the Moon)
 
 - **文化：** 菲律賓神話 (Philippine Mythology)

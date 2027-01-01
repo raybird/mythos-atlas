@@ -1,3 +1,9 @@
+---
+type: god
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # Appaliunas — 威魯沙的守護神，阿波羅的前身？
 
 ## 概述

@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 渾巴茨與渾楚恩化猴記
 
 ## 故事背景

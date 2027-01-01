@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖裸體：跨文化神話中的裸身象徵與儀式性裸露
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 摘要
 
@@ -65,7 +71,7 @@
 4. **裸體的性別不對稱**：男性裸體更容易被賦予正面價值（力量、勇氣、完美），女性裸體則更常與危險、誘惑、羞恥或非理性力量相關。此不對稱反映了父權社會對女性身體的控制慾望。
 5. **裸體與「非日常」的連結**：沒有任何神話或宗教傳統將日常裸體視為正常——裸體永遠是「節慶的」、「危急的」、「儀式的」或「禁忌的」。它之所以具有力量，正是因為它脫離了日常秩序。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Bonfante, Larissa. "Nudity as a Costume in Classical Art." *American Journal of Archaeology* 93, no. 4 (1989): 543–570.
 - Asher-Greve, Julia M. "The Essential Body: Mesopotamian Conceptions of the Gendered Body." *Gender and History* 9, no. 3 (1997): 432–461.

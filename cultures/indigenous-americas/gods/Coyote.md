@@ -1,3 +1,9 @@
+---
+type: god
+culture: indigenous-americas
+layer: sourced
+verification: unverified
+---
 # Coyote（郊狼）— 騙子英雄與文化的悖論
 
 - **文化：** 美洲原住民神話 (Indigenous American Mythologies)，核心為大盆地與平原區部落

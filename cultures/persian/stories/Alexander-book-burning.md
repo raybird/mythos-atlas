@@ -1,3 +1,10 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 亞歷山大焚書傳奇 (Alexander's Burning of the Avesta)
 
 - **文化：** 波斯／瑣羅亞斯德教傳統 (Persian / Zoroastrian)

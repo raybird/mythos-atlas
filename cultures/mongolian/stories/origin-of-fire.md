@@ -1,3 +1,9 @@
+---
+type: story
+culture: mongolian
+layer: sourced
+verification: unverified
+---
 # 火焰之母的誕生：蒙古人的聖火起源
 
 - **文化：** 蒙古神話 (Mongolian Mythology)

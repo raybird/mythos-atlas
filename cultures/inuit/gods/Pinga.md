@@ -1,3 +1,10 @@
+---
+type: god
+culture: inuit
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # Pinga — 看顧生靈的天上女靈
 
 Pinga（平加）是加拿大哈德遜灣以西內陸因紐特人（舊稱「馴鹿愛斯基摩人」，Caribou Eskimos）傳述中的女性神靈。丹麥探險家拉斯穆森（Knud Rasmussen）在第五次圖勒探險途中（1920 年代初），從薩滿伊格尤加爾朱克（Igjugaarjuk）等人那裡記下了她。拉斯穆森形容，她是一位女子形象的靈，據說居於空中某處，只在特別需要時顯現；人人都敬畏她，把她看作嚴厲的家中女主人，時時留意人類的舉動，尤其是人如何對待獵殺的動物。

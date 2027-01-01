@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 眉之界：眉毛、可讀的表情與眉心之眼——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Brow as Boundary: Eyebrows, Legible Expression, and the Eye at the Brow in Cross-Cultural Myth
 
@@ -110,7 +116,7 @@
 
 眉毛的歷史不是一部毛髮史，而是一部**可讀性史**。它從演化信號變成宙斯裁決，從壽命祝禱變成兄弟宮，從保食神屍體化生變成毛利祖先紋，從濕婆焚慾之眼變成佛陀放光白毫，最後變成可被畫、被剃、被移植、被凍結的身分面板。本文結論有三：無眉毛崇拜，眉只是借來的索引；眉心不是普世第三眼，而是被反覆安裝的座標；現代眉部工程不是神話終結，而是同一套可讀性制度的技術化延續。**人不是在追求美眉，而是在爭奪誰有權解讀他的臉。**
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Wikipedia, "Eyebrow"（最後存取 2026-11-20）：解剖、功能、表情溝通、化妝改造、*hikimayu*、伊莉莎白時代剃眉、1919 Passot 提眉、1970 年代肉毒。
 2. Godinho, Ricardo Miguel; Spikins, Penny; O’Higgins, Paul, "Supraorbital morphology and social dynamics in human evolution," *Nature Ecology & Evolution* 2 (2018): 956–961。

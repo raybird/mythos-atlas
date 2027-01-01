@@ -1,3 +1,9 @@
+---
+type: story
+culture: philippine
+layer: sourced
+verification: unverified
+---
 # 稻米的起源：達克邦干的天空世界之旅 (The Origin of Rice: Dackbongan's Journey to the Skyworld)
 
 - **文化：** 菲律賓神話——伊巴洛伊（Ibaloi）／科迪勒拉（Cordillera）地區

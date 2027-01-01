@@ -1,3 +1,9 @@
+---
+type: god
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # 米諾斯大地母神——克里特的萬物之母
 
 - **文化：** 米諾斯神話 (Minoan Mythology)

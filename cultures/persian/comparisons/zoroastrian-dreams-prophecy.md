@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: persian
+layer: synthesis
+---
 # 瑣羅亞斯德教的夢境與預言——跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)
 - **類型：** 跨文化比較 (Cross-Cultural Comparison)
@@ -56,7 +63,7 @@
 
 伊斯蘭教的「真夢」（al-ru'ya al-ṣādiqa）概念——即先知或虔誠者的夢境為真實的神聖啟示——直接承襲自瑣羅亞斯德教的夢境神學。伊斯蘭聖訓（Hadith）中記載：「真夢是四十-six分之一的先知性」（Sahih al-Bukhari），這一觀念在波斯伊斯蘭化的過程中被廣泛接受。波斯蘇菲傳統（如 Rūmī、Hāfez）進一步將夢境發展為靈性修行的核心工具，融合了瑣羅亞斯德教的夢境神學與伊斯蘭的神秘主義。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《阿維斯塔》，〈萬迪達德〉（Vendidad）第7章（夢境的神聖分類）
 - 《阿維斯塔》，〈扎姆亞德·亞什特〉（Zamyād Yasht, Yasht 19）

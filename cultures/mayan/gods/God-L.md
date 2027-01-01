@@ -1,3 +1,10 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 神 L (God L)
 
 - **文化：** 馬雅神話 (Mayan Mythology)

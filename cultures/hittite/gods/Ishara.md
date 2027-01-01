@@ -1,3 +1,9 @@
+---
+type: god
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # 伊什哈拉（Išḫara）— 誓言之主與蠍之女神
 
 - **文化：** 赫梯／胡里安—安納托利亞神話（Hittite/Hurrian Mythology，源於敘利亞埃布拉）

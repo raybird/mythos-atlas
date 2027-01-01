@@ -1,3 +1,9 @@
+---
+type: god
+culture: finno-ugric
+layer: sourced
+verification: unverified
+---
 # 伊庫-圖爾索 (Iku-Turso)
 
 - **文化：** 芬蘭神話 (Finnish Mythology)／芬蘭-烏戈爾神話 (Finno-Ugric Mythology)

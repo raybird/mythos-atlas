@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: persian
+layer: synthesis
+---
 # 永恆的更新：波斯弗拉肖凱雷提（Frashokereti）與印度末世論（Pralaya/Kalki）比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化A：** 波斯瑣羅亞斯德教末世論（Persian Zoroastrian Eschatology）
 - **文化B：** 印度教／吠陀末世論（Hindu/Vedic Eschatology）
@@ -84,7 +91,7 @@
 - 波斯—吠陀神話平行（comparisons / persian-vedic-parallel）
 - 印度宇宙循環與瑪雅世界週期（cultures / mayan / comparisons / 瑪雅世界週期與印度宇宙循環比較）
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《阿維斯塔》，〈亞斯納〉Yasna 32.3（宇宙一萬兩千年論）
 - 《班達希申》（Bundahishn）第 1、30 章（弗拉肖凱雷提的完整敘述）

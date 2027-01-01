@@ -1,3 +1,9 @@
+---
+type: god
+culture: mapuche
+layer: sourced
+verification: unverified
+---
 # 阿爾韋（Alwe）— 馬普切的亡者之靈
 
 - **文化：** 馬普切神話（Mapuche Mythology）

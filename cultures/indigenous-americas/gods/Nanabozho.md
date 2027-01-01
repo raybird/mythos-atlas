@@ -1,3 +1,10 @@
+---
+type: god
+culture: indigenous-americas
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Nanabozho（納納博卓）
 
 - **文化：** 美洲原住民神話 (Indigenous American Mythologies)

@@ -1,3 +1,9 @@
+---
+type: god
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # Kāne — 波利尼西亞造物主與生命之源
 
 - **文化：** 波利尼西亞神話——夏威夷傳統 (Hawaiian Tradition)

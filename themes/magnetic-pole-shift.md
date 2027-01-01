@@ -1,3 +1,9 @@
+---
+type: theme
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 天傾地陷：地磁極移的神話線索
 ## Sky Fall: Mythological Clues to Pole Shift
 

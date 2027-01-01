@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 跨文化比較：火崇拜與火神體系
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 核心文本對照
 
@@ -36,7 +43,7 @@ Agni 在吠陀宗教中被稱為「信使」（*dūta*），負責將祭祀品�
 
 火崇拜體系揭示了三層結構：（1）**工具層**——火為冶金、取暖、烹飪所用，對應工匠之神（Hephaestus、Gibil）；（2）**祭祀層**——火為溝通神人的媒介，對應信使之火（Agni、Nusku）；（3）**宇宙層**——火為世界秩序的維繫者與毀滅者，對應宇宙火（維斯塔、Atar、Rudra）。這三層結構在所有主要文明中均可辨識，差異僅在於各文明對不同層級的強調程度。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Eliade, Mircea. *The Forge and the Crucible: The Origins and Structures of Alchemy*. University of Chicago Press, 1962
 - Hinnells, John R. "The Zoroastrian Doctrine of Salvation in the Roman World." *Man*, 10(4), pp 626-639, 1975

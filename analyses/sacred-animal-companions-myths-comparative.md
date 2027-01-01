@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 動物靈伴：跨文化比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 母題概述
 
@@ -71,7 +77,7 @@
 
 動物靈伴母題的跨文化普遍性揭示了人類認知的一個深層結構：**人與動物之間的關係不是單向的利用或崇拜，而是雙向的靈性交流**。無論是北歐戰士的 fylgja、印度神祇的 vāhana，還是北美各族的護佑靈，這些傳統都表達了同一個信念——動物不是沉默的旁觀者，而是宇宙秩序的積極參與者。在現代世界的去魅化過程中，這一信念正在透過新時代的「靈性動物」概念復興，儘管去脈絡化的挪用也引發了文化挪用的爭議。理解動物靈伴的原始文化脈絡，對於尊重並保存這些古老的靈性傳統至關重要。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Mundal, Else. *Fylgjemotiva i norrøn litteratur*. Universitetsforlaget, 1974.
 2. Lindow, John. *Norse Mythology: A Guide to the Gods, Heroes, Rituals, and Beliefs*. Oxford University Press, 2001.

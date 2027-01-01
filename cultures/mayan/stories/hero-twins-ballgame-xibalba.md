@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 英雄雙子在 Xibalba 的球戲之戰
 
 - **文化：** 馬雅神話 (Mayan Mythology)

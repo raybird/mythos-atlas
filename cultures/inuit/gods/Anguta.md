@@ -1,3 +1,10 @@
+---
+type: god
+culture: inuit
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # 安古塔 (Anguta)
 
 - **文化：** 因紐特神話 (Inuit Mythology)

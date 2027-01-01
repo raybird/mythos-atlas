@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 奠基之血：建築犧牲與活人奠基神話的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Foundation Sacrifice and Immurement: A Cross-Cultural Analysis of Building Blood
 
@@ -93,7 +99,7 @@ Diehl（2013）區分出兩種類型：
 - **中美洲**：特奧蒂瓦坎（Teotihuacán）的太陽金字塔地基中發現了犧牲遺骸
 - **斯堪地納維亞**：丹麥的沼泽中發現了可能與奠基相關的犧牲者
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Armistead, S. G. & Silverman, J. H. "A Judeo-Spanish Derivative of the Ballad of The Bridge of Arta." *Journal of American Folklore*, 1963.
 - Diehl, R. H. "Human Pillars and Hungry Bridges: An Ethnological Study of Construction Sacrifice." Illinois Wesleyan University, 2013.

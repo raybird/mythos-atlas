@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 可可的起源 (The Origin of Cacao)
 
 - **文化：** 馬雅神話 (Mayan Mythology)

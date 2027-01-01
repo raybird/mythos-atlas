@@ -1,3 +1,10 @@
+---
+type: god
+culture: dacian
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # Kotys（科提斯）
 
 - **文化：** 色雷斯宗教（本頁收於達基亞分類；現存文獻並未記載達基亞人崇拜 Kotys）

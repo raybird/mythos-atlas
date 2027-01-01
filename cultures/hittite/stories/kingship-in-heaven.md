@@ -1,3 +1,10 @@
+---
+type: story
+culture: hittite
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # 天廷王權（Kingship in Heaven）— 赫梯神王更替史詩
 
 - **文化：** 赫梯／胡里安神話（Hittite/Hurrian Mythology）

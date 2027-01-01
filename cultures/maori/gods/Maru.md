@@ -1,3 +1,9 @@
+---
+type: god
+culture: maori
+layer: sourced
+verification: unverified
+---
 # 瑪魯 (Maru) — 毛利戰神
 
 - **文化：** 毛利神話 (Māori Mythology)，波利尼西亞傳統

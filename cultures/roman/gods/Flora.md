@@ -1,3 +1,9 @@
+---
+type: god
+culture: roman
+layer: sourced
+verification: unverified
+---
 # 芙洛拉（Flora）—— 花與春天女神
 
 - **文化：** 羅馬／義大利

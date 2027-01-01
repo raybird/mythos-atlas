@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 殼之餘：蛋殼、被擊碎的容器與可讀的殘片——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Eggshell, the Broken Vessel, and the Legible Residue: A Comparative Mythology
 
@@ -122,7 +128,7 @@ Simoons 彙整 Eberhard 對中國蛋卜的描述，正顯示這兩種運算的�
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Frederick J. Simoons, “Eggs,” in *Encyclopedia of Food and Culture* (CRC Press, 2014), DOI: 10.1201/9781482259322-24.
 2. Wolfram Eberhard, *Chinese Festivals*（蛋卜論述轉引自 Simoons 2014, pp. 419–21）。

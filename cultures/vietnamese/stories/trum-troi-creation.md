@@ -1,3 +1,10 @@
+---
+type: story
+culture: vietnamese
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # 撐天神分天地：越南創世神話
 
 - **文化：** 越南神話 (Vietnamese Mythology)

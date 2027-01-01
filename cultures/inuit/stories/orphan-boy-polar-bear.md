@@ -1,3 +1,9 @@
+---
+type: story
+culture: inuit
+layer: sourced
+verification: unverified
+---
 # 孤兒與北極熊——復仇與友誼的極地傳奇
 
 - **文化：** 因紐特神話 (Inuit Mythology)

@@ -1,3 +1,10 @@
+---
+type: story
+culture: african
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 姆溫多史詩 (The Mwindo Epic)
 
 - **文化：** 非洲諸神話 (African Mythologies) — 剛果民主共和國東部的尼揚加人 (Nyanga)

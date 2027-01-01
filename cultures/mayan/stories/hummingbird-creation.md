@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 蜂鳥的誕生：眾神遺落的羽毛
 
 - **文化：** 馬雅神話 (Mayan Mythology)

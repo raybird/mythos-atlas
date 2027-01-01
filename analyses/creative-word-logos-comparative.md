@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 創世之言：跨文化神話中的言說造物母題比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Creative Word: Comparative Myths of Creation Through Speech
 
@@ -125,7 +131,7 @@ Pei Te Hurinui Jones 在其著作《Tainui》中記錄了這條創世系譜：�
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Breasted, J. H. (1912). *Development of Religion and Thought in Ancient Egypt*. Charles Scribner's Sons.
 - Carpenter, D. (2016). "The Cosmos as a Sound: Śabda Brahma in Early Indian Philosophy." *Journal of Indian Philosophy*, 44(1), 112-135.

@@ -1,3 +1,10 @@
+---
+type: story
+culture: basque
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 向巴薩豪恩偷學：小麥、鋸子、焊鐵與磨軸
 
 - **文化：** 巴斯克神話（Basque Mythology）

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: aboriginal
+layer: synthesis
+---
 # 火的竊取與火的秩序：澳洲原住民竊火神話的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -84,7 +91,7 @@
 
 澳洲版本的貢獻，在於它拒絕把火的故事收束為單一英雄的勝利。火被偷走，也被分送；取得者獲得力量，也留下傷痕；守火者失去特權，卻成為物種特徵的起源。這種多聲部的敘事結構，讓火在澳洲神話中始終保持為一個「關係」，而非一件「物品」——這或許正是竊火母題最古老的智慧。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Frazer, J. G. *Myths of the Origin of Fire*. London: Macmillan, 1930.
 - Hough, W. “Fire-Making Apparatus in the United States National Museum.” *Report of the United States National Museum*, 1890.

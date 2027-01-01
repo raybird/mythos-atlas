@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # Iku 與 Orunmila 的賭約 (Iku and Orunmila's Wager)
 
 - **文化：** 約魯巴神話

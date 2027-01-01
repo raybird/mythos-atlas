@@ -1,3 +1,10 @@
+---
+type: god
+culture: vietnamese
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Tản Viên Sơn Thánh（傘圓山聖）
 
 - **文化：** 越南神話 (Vietnamese Mythology)

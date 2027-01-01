@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖植物：跨文化致幻與宗教啟蒙比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -63,7 +69,7 @@
 
 寫作和引用時也宜標明年代：吠陀讚歌的證詞屬三千年前的祭司詩歌，亞馬遜與佩奧特的多數描述出自近現代田野調查。把現代參與者的感受直接填進古代文本的空白，是蘇摩與厄琉息斯討論中最常見的跳躍。化學假說可以提出可檢驗的問題，例如容器殘留或植物遺存中能否找到對應物質；在取得這類證據前，它仍是假說。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. *Rigveda* 8.48 and Book 9; *Homeric Hymn to Demeter* 208–211.
 2. Flattery, David Stophlet, and Martin Schwartz. *Haoma and Harmaline*. University of California Press, 1989.

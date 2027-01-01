@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 胡尚格發現火——人類文明的曙光
 
 - **文化：** 波斯神話（Persian / Zoroastrian Mythology）

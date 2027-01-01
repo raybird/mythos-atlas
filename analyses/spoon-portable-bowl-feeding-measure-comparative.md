@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 匙之容：湯匙、可攜的碗與被餵養的他者——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Portable Bowl: Spoons, Feeding the Other, and the Measure of Risk in Cross-Cultural Myth
 
@@ -118,7 +124,7 @@ Wierzbicka 以自然語義學比較英語 *spoon* 與漢語 *tāngchí*，指出
 | 24 | 美國博覽會 | 1893 紀念銀匙 | 收藏城市記憶 | 不必舀湯，拿著即有效 |
 | 25 | 當代 | 塑膠匙、spork、🥄 | 稀釋的匙性 | 科技改寫而非消滅 |
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Wierzbicka, Anna. 2015. “The idea of a ‘spoon’: semantics, prehistory, and cultural logic.” *Language Sciences*. https://www.sciencedirect.com/science/article/abs/pii/S0388000114001120
 2. Jackson, C. J. 1892. “IV.—The Spoon and its history; its form, material, and development, more particularly in England.” *Archaeologia* 53(1): 107–146. https://www.cambridge.org/core/journals/archaeologia/article/ivthe-spoon-and-its-history-its-form-material-and-development-more-particularly-in-england/104BEF62AA7920D3BBE3C65FF908F352

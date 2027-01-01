@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 聖睡托夢：跨文化神話中的夢境孵化儀式
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -90,7 +96,7 @@ Laughlin和Rock的研究揭示了一個關鍵分野：夢境孵化在「多相�
 
 古代的夢境孵化在現代以多種形式延續：榮格心理學的夢境分析繼承了祭司解夢的傳統；清醒夢（Lucid Dreaming）的科學研究呼應了佛教夢瑜伽的修行；MIT的Dormio設備嘗試以科技手段實現定向夢境孵化；而夢境日記的實踐則延續了數千年來朝聖者記錄夢境的傳統。從阿斯克勒庇俄斯的聖蛇到現代睡眠實驗室的腦電圖——夢境孵化的故事，是人類對意識邊界永恆探索的故事。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Kapotsis, G. et al. "Sleep incubation [enkoimesis] in medical practice at Asclepieia of ancient Greece – The ancient Greek sleep medicine." *Sleep Medicine* 130 (2025): 31-35.
 - Barrett, Deirdre. *The Committee of Sleep: How Artists, Scientists, and Athletes Use their Dreams for Creative Problem Solving—and How You Can Too.* NY: Crown Books/Random House, 2001.

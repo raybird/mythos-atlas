@@ -1,3 +1,9 @@
+---
+type: god
+culture: sami
+layer: sourced
+verification: unverified
+---
 # 蒂爾梅斯 (Tiermes) — 南薩米雷神與燧石之槌
 
 - **文化：** 薩米神話 (Sámi Mythology)

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 獅子神話：跨文化比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Lion Myths: A Cross-Cultural Comparative Analysis
 
@@ -176,7 +182,7 @@
 
 這一悖論的解答在於：獅子的象徵力量如此強大，以至於它能夠容納人類意識中幾乎所有對立範疇——力量與慈悲、毀滅與保護、野性與文明、動物與神性。正因如此，獅子成為人類文明中最具「多義性」（polysemic）的動物原型，它的每一種文化變體都是人類對「權力本質」這一永恆問題的不同回答。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Vemsani, Lavanya. "Narasimha, Lord of Transitions, Transformations, and Theater Festivals: God and Evil in Hindu Cosmology, Myth, and Practice." *Journal of Hindu-Christian Studies*, vol. 29, 2016. DOI: 10.7825/2164-6279.1628
 2. Policardi, Chiara. "The Goddess on the Lion." *Cambridge Iran Studies*, vol. 26, 2024. DOI: 10.12797/cis.26.2024.02.07

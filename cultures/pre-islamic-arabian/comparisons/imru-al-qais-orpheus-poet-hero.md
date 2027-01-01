@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: pre-islamic-arabian
+layer: synthesis
+---
 # 阿拉伯流浪詩人與希臘神話歌者的跨文化比較：Imru' al-Qais vs Orpheus
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較：Imru' al-Qais（伊姆魯·阿爾·蓋斯）vs Orpheus（奧菲斯）
 
@@ -47,7 +54,7 @@ Orpheus 死後成為 Orphism（奧菲斯教）的創始先知——一個以他�
 
 二者的經典化路徑反映了各自文化的差異：希臘將詩人轉化為**宗教先知**，阿拉伯將詩人轉化為**語言美學的基準**。但共享的邏輯更值得注意：**詩人英雄必須死亡才能成為經典**。生前的失敗（Orpheus 失去 Eurydice、Imru' al-Qais 未能復仇）在死後被轉化為詩歌的永恆價值——這或許揭示了古代文化對詩人的基本理解：真正的詩是失去的產物，而不是擁有的產物。
 
-### 參考來源
+### 延伸閱讀（AI 列出，未查證）
 
 - Arberry, A.J. *The Seven Odes: The First Chapter in Arabic Literature*. Routledge, 2009.
 - Graf, Fritz. *Orpheus: A Poet Among Men*. Johns Hopkins University Press, 1993.

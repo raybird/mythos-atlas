@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: finno-ugric
+layer: synthesis
+---
 # Hiisi：從聖林之靈到魔鬼——被新宗教改名的舊神跨文化比較（Demonizing the Old Gods）
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -63,7 +70,7 @@ Hiisi 的三層身分（聖地名、史詩對手、魔鬼罵名）完整示範�
 - 跨文化：[Ragana](../../baltic/gods/Ragana.md)、[Supay 的冥界王國](../../incan/stories/supay-underworld-kingdom.md)、[潘](../../greek/gods/潘.md)
 - 分析：[天魔地鬼：惡魔與邪靈比較](../../../analyses/demons-evil-spirits-comparative.md)、[驅蠅符與蒼蠅之主](../../../analyses/fly-averter-and-lord-of-flies-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Lönnrot, E.（編）．《卡勒瓦拉》（Kalevala）；Kirby, W. F. 英譯 (1907)
 - Pentikäinen, J. (1999). *Kalevala Mythology*. Indiana University Press

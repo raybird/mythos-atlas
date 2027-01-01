@@ -1,3 +1,10 @@
+---
+type: god
+culture: etruscan
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Menrva（智慧與戰爭女神）
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 屍身不朽：防腐術、聖髑與虹色之軀——「屍身不朽母題」的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Incorrupt Corpse: Embalming, Relics and the Rainbow Body — A Cross-Cultural Comparative Study of the Undying Body Motif
 
@@ -277,7 +283,7 @@ Bloch 的著作還記錄了該地的 *fady* 禁忌體系，說明馬達加斯加
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Budge, E. A. Wallis. *The Book of the Dead: The Papyrus of Ani in the British Museum*. London: Kegan Paul, Trench, Trubner & Co., 1895.（BD 21–23 開啟之口、BD 89/91/92 靈魂出入、BD 154「使屍體不腐敗」；引 Saite Sa-Imentes 語句）
 2. Renouf, P. Le Page. *The Religion of Ancient Egypt*. London: Williams & Norgate, 1880.（開卷演講「Egyptian religion」；涵蓋《死者之書》與埃及喪葬信仰的早期英國埃及學代表作）

@@ -1,3 +1,9 @@
+---
+type: story
+culture: armenian
+layer: sourced
+verification: unverified
+---
 # 太陽之子：亞美尼亞童話中的太陽英雄
 
 - **文化：** 亞美尼亞神話 (Armenian Mythology)

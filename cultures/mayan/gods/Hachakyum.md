@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 哈查基烏姆 (Hachakyum / Hachäkyum)
 
 - **文化：** 馬雅神話 (Mayan Mythology) — 拉坎敦馬雅（Lacandon Maya / Hach Winik「真人」）

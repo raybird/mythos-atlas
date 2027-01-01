@@ -1,3 +1,9 @@
+---
+type: story
+culture: celtic
+layer: sourced
+verification: unverified
+---
 # 阿爾斯特人的虛弱：Macha 的賽馬詛咒 (Noínden Ulad)
 
 - **文化：** 凱爾特神話 — 阿爾斯特故事集 (Ulster Cycle)

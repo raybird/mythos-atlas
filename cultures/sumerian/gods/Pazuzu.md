@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # Pazuzu (帕祖祖) — 風魔之王與驅邪守護者
 
 - **文化：** 蘇美神話 / 美索不達米亞神話 (Sumerian / Mesopotamian Mythology)

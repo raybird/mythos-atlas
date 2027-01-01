@@ -1,3 +1,9 @@
+---
+type: story
+culture: philippine
+layer: sourced
+verification: unverified
+---
 # Aswang 之夜：菲律賓群島的鬼怪傳說
 
 - **文化：** 菲律賓神話 (Philippine Mythology)

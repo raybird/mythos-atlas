@@ -1,3 +1,10 @@
+---
+type: god
+culture: caucasian
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # 薩塔娜 — 納爾特史詩的智慧女主人
 
 薩塔娜（Satana，切爾克斯語 Сэтэнай／Satanaya，卡巴爾達語 Sataney）是北高加索納爾特（Nart）史詩許多故事圈中的核心女性。她常被稱為「納爾特人之母」。她是史詩人物，不是有固定祭儀的神祇，但具有超出常人的智慧與法術。

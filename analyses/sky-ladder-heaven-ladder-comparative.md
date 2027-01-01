@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 天梯：垂直昇天的跨文化神話母題
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Sky Ladder: Cross-Cultural Motifs of Vertical Ascent to Heaven
 
@@ -188,7 +194,7 @@ Mircea Eliade 在《比宗教中的模式》（Patterns in Comparative Religion,
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Eliade, Mircea. *Patterns in Comparative Religion*. New York: Sheed & Ward, 1958. pp. 265–303, 367–387.
 2. Eliade, Mircea. *The Sacred and the Profane: The Nature of Religion*. New York: Harcourt, 1959. pp. 20–67.

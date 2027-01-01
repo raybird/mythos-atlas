@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: persian
+layer: synthesis
+---
 # 跨文化比較：納吾魯孜與全球新年／春季慶典
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -84,7 +91,7 @@
 4. **宗教-民俗的雙重性**：同時保留了瑣羅亞斯德教的神學深度與民間慶祝的活力
 5. **跨宗教的延續性**：從瑣羅亞斯德教到伊斯蘭教，節慶的核心結構保持不變
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Boyce, Mary. *Festivals, Fasts and Days of the Zoroastrian World*. Leiden: Brill, 2001.
 - Malikov, A. "Akitu and Nowruz: Babylonian-Persian Festival Connections." *Iranian Studies* 41, no. 4 (2008): 481-501.

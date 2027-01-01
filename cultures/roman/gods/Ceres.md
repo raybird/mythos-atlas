@@ -1,3 +1,9 @@
+---
+type: god
+culture: roman
+layer: sourced
+verification: unverified
+---
 # Ceres — 羅馬農業與母親之愛女神
 
 Ceres（克瑞斯）是羅馬神話中的農業女神、穀物守護者與母親之愛的化身，對應希臘女神 Demeter。她的名字衍生出「cereal」（穀物）一詞。Ceres 在羅馬宗教中具有獨特的雙重身份——既是平民的守護神（Ceres 與 Liber、Libera 構成平民三神），也是羅馬最古老的希臘化神秘儀式（Ceres 祭，Sacrum Cereris）的核心。她的女兒 Proserpina（對應希臘 Persephone）被冥王 Pluto 劫掠的神話，為羅馬人解釋季節更替與生命循環提供了神聖敘事。

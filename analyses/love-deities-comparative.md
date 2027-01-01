@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 愛神比較：欲望、婚姻與危險
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 導言
 
@@ -68,7 +74,7 @@
 
 愛神大致有兩型：激發欲望者（阿芙蘿黛蒂、迦摩）與安排結合者（月下老人、希臘的赫拉就婚姻而言）。強大的女神常把愛欲與戰爭、死亡合於一身，表示古人視欲望為不可控制、後果重大的力量。名稱與職能的相似不代表同源；伊南娜—伊絲塔與阿芙蘿黛蒂之間的近東影響是研究上常見的主張，而北歐、印度與中國的形象須分別理解。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Wolkstein, Diane, and Samuel Noah Kramer. *Inanna, Queen of Heaven and Earth*. Harper & Row, 1983.
 - Cyrino, Monica S. *Aphrodite*. Routledge, 2010.

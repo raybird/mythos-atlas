@@ -1,3 +1,9 @@
+---
+type: story
+culture: roman
+layer: sourced
+verification: unverified
+---
 # 大西庇阿——羅馬的漢尼拔剋星與東方征服者
 
 Publius Cornelius Scipio Africanus（大西庇阿，公元前236-183年）是羅馬共和時期最偉大的軍事統帥之一。他在第二次布匿戰爭中擊敗漢尼拔，終結了迦太基對羅馬的致命威脅。西庇阿不只是軍事天才——他是羅馬英雄神話的現實化身，被視為「神所寵愛的人」，其征戰生涯融合了戰略才華與宗教神聖性，成為羅馬從共和走向霸權的關鍵人物。

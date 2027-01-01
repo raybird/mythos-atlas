@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 楠利奧桑哈 (Nairyōsangha)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: polynesian
+layer: synthesis
+---
 # 鳥人競賽與神選之賽：拉帕努伊 Tangata manu 制度與跨文化的神聖職位分配
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -61,7 +68,7 @@
 - [鳥類之王與鳥的選舉](../../../analyses/king-of-birds-bird-elections-comparative.md) — 以鳥類為神意的裁判：鳥類徵兆的比較研究
 - [收穫、穀靈與初熟果實](../../../analyses/harvest-corn-spirit-first-fruits-comparative.md) — 「第一份」神學的農業版本
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Métraux, Alfred. 1940. *Ethnology of Easter Island*. Bernice P. Bishop Museum Bulletin 160. Honolulu: Bishop Museum Press.（鳥人賽制、四神組合與角色分工的基礎民族誌）
 2. Routledge, Katherine. 1919. *The Mystery of Easter Island*. London: Sifton, Praed.（Orongo 場址調查與賽事流程的早期完整記錄）

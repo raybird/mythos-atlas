@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 海退、海來：海嘯的神話、傳說與災害記憶
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 命題
 
@@ -86,7 +92,7 @@
 
 這三種功能可以互相轉換。滕滕山同時有蛇神與避難地，宮古的老故事會被新災難吸收，希臘人在同一世紀裡既談神罰也談地震。海嘯神話的價值因此不在於證明古人早已懂得地震學，而在於顯示一個社會在幾十年、幾百年才遇到一次的災難之間，選擇記住什麼，又遺漏了什麼。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - 赤嶺政信〈沖縄における津波と「油雨」に関する伝承〉，收於高良倉吉編《沖縄の災害情報に関する歴史文献を主体とした総合的研究》，琉球大學，2009。
 - Barrera-Campos, Francisca. "Cristianización del mito indígena en la *Historia General del Reino de Chile, Flandes Indiano*. Del jesuita Diego de Rosales." *Araucaria* 21, no. 42 (2019).

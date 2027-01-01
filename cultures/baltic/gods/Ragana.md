@@ -1,3 +1,9 @@
+---
+type: god
+culture: baltic
+layer: sourced
+verification: unverified
+---
 # Ragana（拉格娜）
 
 - **文化：** 波羅的神話 (Baltic (Lithuanian and Latvian) Mythology)

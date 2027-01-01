@@ -1,3 +1,9 @@
+---
+type: god
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # 米諾斯精靈 — 持壺的淨化半神
 
 - **文化：** 米諾斯神話 (Minoan Mythology)

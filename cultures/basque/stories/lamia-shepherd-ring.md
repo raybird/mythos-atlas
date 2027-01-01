@@ -1,3 +1,9 @@
+---
+type: story
+culture: basque
+layer: sourced
+verification: unverified
+---
 # 拉米亞與牧羊人的戒指——人界與靈界之間的愛情與背叛
 
 ## 故事背景

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: hittite
+layer: synthesis
+---
 # 聖林與文明的盡頭：雪松森林與世界邊境遠征的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 跨文化比較（赫梯／美索不達米亞／希臘／埃及／中國／愛爾蘭）
 - **母題：** 聖林作為文明邊界、世界盡頭遠征、王者／英雄的身分試煉
@@ -52,7 +59,7 @@
 
 從薩爾貢的雪松山到穆天子的崑崙，從吉爾伽美什的香柏林到布倫丹的承許之島，世界盡頭的神話結構驚人地一致：文明借「敢不敢走到邊界之外」來定義自己。邊境之寶往往不是最貴重的，卻總是最能說明「我來自哪裡」。聖林與遠征，因此是比較神話學中最能代表「文明地圖」的一類母題——它讓神話學家得以畫出每一種文明心中的宇宙輪廓。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Beckman, Gary (trans.). "The King of Battle." *Hittite Myths*. Atlanta: SBL, 1991.
 2. Westenholz, Joan Goodnick. *Legends of the Kings of Akkade*. Winona Lake: Eisenbrauns, 1997.

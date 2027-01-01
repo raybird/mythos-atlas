@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 療癒的起源：跨文化醫藥神話比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 導言
 
@@ -68,7 +74,7 @@
 
 這些敘事裡的知識來源大致有師承（喀戎、妙聞傳承）、試驗（神農）、奪取秘密（伊西斯）與自然生發（米阿赫墓草）。限度的說明同樣常見：死亡不可越、藥性記錄散亂、掌醫者亦掌疾。神話因此一面賦予醫者權威，一面解釋醫療為何會失敗。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Edelstein, Emma J., and Ludwig Edelstein. *Asclepius: A Collection and Interpretation of the Testimonies*. Johns Hopkins Press, 1945.
 - Nutton, Vivian. *Ancient Medicine*. Routledge, 2004.

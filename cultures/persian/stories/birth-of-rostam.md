@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 羅斯誕的誕生——神鳥養育的英雄 (The Birth of Rostam)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

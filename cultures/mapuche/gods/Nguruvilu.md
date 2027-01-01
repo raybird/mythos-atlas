@@ -1,3 +1,9 @@
+---
+type: god
+culture: mapuche
+layer: sourced
+verification: unverified
+---
 # Nguruvilu（水狐蛇）
 
 - **文化：** 馬普切神話 (Mapuche Mythology)

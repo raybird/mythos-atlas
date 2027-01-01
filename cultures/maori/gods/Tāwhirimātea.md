@@ -1,3 +1,9 @@
+---
+type: god
+culture: maori
+layer: sourced
+verification: unverified
+---
 # Tāwhirimātea — 毛利風暴與天氣之神
 
 - **文化：** 毛利神話 (Māori Mythology)

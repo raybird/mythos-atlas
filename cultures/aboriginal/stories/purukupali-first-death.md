@@ -1,3 +1,9 @@
+---
+type: story
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # 普魯庫帕利與第一次死亡：提維人的死亡立法
 
 - **文化：** 澳洲原住民神話——提維人（Tiwi，梅爾維爾島／巴瑟斯特島）

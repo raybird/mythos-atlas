@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: scythian
+layer: synthesis
+---
 # Tabiti — 印歐火神跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較：斯基泰 Tabiti vs 印歐諸火神
 
@@ -37,7 +44,7 @@ Tabiti 的爐火是最神聖的誓言見證，違誓被視為直接挑戰王權�
 
 Tabiti 的獨特之處在於她集合了以下通常分散在不同文化中的功能：**女性火神**（如 Hestia/Vesta）+ **至上神地位**（如印度 Agni 的祭祀重要性）+ **王權象徵**（如伊朗 Atar）+ **誓言制裁者** + **宇宙第一因**。這種功能的高度集中使 Tabiti 成為研究印歐火神崇拜演變的重要比較標本。她可能代表了前印歐分化時期（或早期印歐）女性火神崇拜的殘留型態，後來在印度—伊朗分支中被男性火神取代。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Herodotus, *Histories* 4.59, 4.127
 - Dumézil, G. *La religion romaine archaïque*

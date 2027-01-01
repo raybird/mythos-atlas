@@ -1,3 +1,9 @@
+---
+type: god
+culture: pre-islamic-arabian
+layer: sourced
+verification: unverified
+---
 # Dhu-Samawi（都·薩馬維）— 南阿拉伯天之主
 
 - **文化：** 前伊斯蘭阿拉伯神話 (Pre-Islamic Arabian Mythology) — 南阿拉伯／薩巴文化圈

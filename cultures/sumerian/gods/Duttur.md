@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # Duttur — 母羊女神與杜姆茲之母
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

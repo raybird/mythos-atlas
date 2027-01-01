@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 伊西克·卡布 (Ixik Kab / Goddess I) — 大地與蜜蜂女神
 
 伊西克·卡布（Ixik Kab，或稱 Goddess I）是古典馬雅萬神殿中的大地女神，以蜜蜂、蜂蜜與大地豐饒為核心職掌。她的名字在猶加敦馬雅語中 Ixik 意為「女性」，Kab 意為「大地」或「蜂蜜」——這一雙關語精確地捕捉了她既是地母又是蜂蜜守護者的雙重身份。她是馬雅農業社會中不可或缺的神祇，代表著人與自然之間共生互惠的神聖關係。

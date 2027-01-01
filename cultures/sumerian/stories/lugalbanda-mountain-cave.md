@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 魯加爾班達在山洞中 (Lugalbanda in the Mountain Cave)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

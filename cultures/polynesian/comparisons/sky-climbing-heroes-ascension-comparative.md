@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: polynesian
+layer: synthesis
+---
 # 攀天之徑：登天求法史詩的跨文化比較 (Ascents to Heaven: Cross-Cultural Comparison of Sky-Climbing Heroes)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 跨文化比較 (Cross-Cultural Comparison) — 主軸：波里尼西亞塔瓦基 (Tāwhaki) vs 巴比倫埃塔納、希臘柏勒羅豐、聖經雅各、日本、中國等
 
@@ -32,7 +39,7 @@
 
 從毛利天藤上的塔瓦基，到巴比倫鷹背上的埃塔納，登天史詩共享四重律令：**天路有名、目的為取、僭越受罰、媒介與地同根**。它們回答的是同一個千古之問：「人，究竟能不能到達神所在的地方？」波里尼西亞的答案尤為積極——能，但必須攀對藤、誦對咒、守對禮。登天的盡頭不是成為神，而是成為「更好的凡人」。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Teara.govt.nz《Māori myths and traditions》Tāwhaki 篇；Grey《Polynesian Mythology》
 - Wikipedia：「Tāwhaki」「Etana」「Bellerophon」「Ame-no-wakahiko」

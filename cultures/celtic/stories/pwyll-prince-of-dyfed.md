@@ -1,3 +1,10 @@
+---
+type: story
+culture: celtic
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 普伊爾，達費德的王子（Pwyll Pendefig Dyfed）
 
 - **文化：** 凱爾特神話（威爾斯）

@@ -1,3 +1,9 @@
+---
+type: story
+culture: maori
+layer: sourced
+verification: unverified
+---
 # 昂宿升空——毛利新年與歲首星象的由來
 
 - **文化：** 毛利神話 (Māori Mythology)，泛玻里尼西亞天文傳統

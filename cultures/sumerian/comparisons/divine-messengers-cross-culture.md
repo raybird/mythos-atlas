@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 神使與信使：跨文化比較 (Divine Messengers Across Cultures)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 蘇美神話 (Sumerian Mythology)
 
@@ -45,7 +52,7 @@ Ninshubur 最著名的事蹟出現在〈伊南娜下冥界〉(Inanna's Descent t
 
 3. **文化英雄**：他們往往帶來文明的關鍵要素——Ninshubur 帶來占卜與預言的知識，荷米斯帶來文字與音樂，Narayana 帶來法律 (Dharma)。信使因此不僅是「傳話者」，更是「文明的管道」。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - PETTINATO, Giovanni. "Ninshubur: Goddess or God?" *Orientalia*, vol. 44, 1975, pp. 1–22.
 - Wolkstein, Diane & Kramer, Samuel Noah. *Inanna: Queen of Heaven and Earth*. New York: Harper & Row, 1983.

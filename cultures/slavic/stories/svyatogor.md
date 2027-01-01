@@ -1,3 +1,9 @@
+---
+type: story
+culture: slavic
+layer: sourced
+verification: unverified
+---
 # 斯維亞托戈爾與大地之重 (Svyatogor and the Earth's Weight)
 
 - **文化：** 斯拉夫神話 (Slavic Mythology) — 東斯拉夫勇士史詩（Byliny）

@@ -1,3 +1,9 @@
+---
+type: story
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # 威亞姆巴（Wayamba）— 烏龜如何取得龜殼
 
 - **文化：** 澳洲原住民神話 (Aboriginal Australian Mythology) — 北部與東北部沿海部族

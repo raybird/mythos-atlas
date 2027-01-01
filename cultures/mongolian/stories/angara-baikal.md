@@ -1,3 +1,9 @@
+---
+type: story
+culture: mongolian
+layer: sourced
+verification: unverified
+---
 # 貝加爾湖的女兒：安加拉河的出走與薩滿石
 
 - **文化：** 蒙古神話 (Mongolian Mythology)／布里亞特口傳傳統

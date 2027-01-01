@@ -1,3 +1,9 @@
+---
+type: god
+culture: tupi-guarani
+layer: sourced
+verification: unverified
+---
 # 雅拉 (Yara / Iara / Uiara)
 
 - **文化：** 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology)

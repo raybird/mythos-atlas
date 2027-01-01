@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 光之神話：創世光明與啟蒙象徵的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Light Myths in World Mythology: Primordial Light and the Symbolism of Enlightenment
 
@@ -75,7 +81,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Allen, J. P. (1988). *Genesis in Egypt: The Philosophy of Ancient Egyptian Creation Accounts*. Yale Egyptological Seminar.
 2. Berndt, R. M. & Berndt, C. H. (1988). *The World of the First Australians*. Aboriginal Studies Press.

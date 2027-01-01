@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 巴卡布四兄弟撐天 (The Bacabs Hold Up the Sky)
 
 - **文化：** 馬雅神話

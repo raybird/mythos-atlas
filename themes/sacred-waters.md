@@ -1,3 +1,9 @@
+---
+type: theme
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 聖水與創世源泉
 ## Sacred Waters and Primordial Springs
 

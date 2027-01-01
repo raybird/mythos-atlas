@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mapuche
+layer: synthesis
+---
 # 南美洲洪水神話跨文化比較：馬普切、印加與亞馬遜
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較基準
 
@@ -46,7 +53,7 @@
 
 馬普切的 Trentren 與 Kai-Kai 大戰可能是最古老的版本之一——它保存了一個非常具體的地質記憶：智利南部的火山地帶與太平洋海岸之間的地形變化。Trentren（山蛇）代表安地斯山脈的隆起，Kai-Kai（海蛇）代表太平洋海水的入侵。兩者的對抗不是抽象的善惡之爭，而是對一個真實地質事件的神話化敘述。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Dillehay, T. D. (2007). *Monuments, Empires, and Resistance: The Araucanian Polity and Ritual Narratives*. Cambridge University Press.
 - Valadez Azúa, R. & Pancorvo de Fernández, G. (1999). *El Diluvio en la Cosmogonía Mesoamericana*. Universidad Iberoamericana.

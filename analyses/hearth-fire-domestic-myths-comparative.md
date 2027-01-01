@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 家火不滅：爐灶與家宅之火的比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 導言
 
@@ -76,7 +82,7 @@ Vernant 把赫斯提亞和赫耳墨斯看作一對：一個代表固定的中心
 
 家火神格大致扮演四種角色：中心（赫斯提亞、維斯塔）、監察者（灶君）、中介者（阿耆尼）、同住的脾氣成員（多莫沃伊、荒神）。共同的儀式語法比神話情節更明顯：新成員要向爐火報到、遷居要延續舊火、爐邊有言行禁忌。爐灶少有宏大敘事，它的意義主要在每天重複的照料裡。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Vernant, Jean-Pierre. "Hestia-Hermes: The Religious Expression of Space and Movement among the Greeks." *Social Science Information* 8(4), 1969.
 - Chard, Robert L. "Rituals and Scriptures of the Stove Cult." In David Johnson, ed., *Ritual and Scripture in Chinese Popular Religion*. Chinese Popular Culture Project, 1995.

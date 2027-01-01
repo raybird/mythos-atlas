@@ -1,3 +1,9 @@
+---
+type: god
+culture: indigenous-americas
+layer: sourced
+verification: unverified
+---
 # Wakan Tanka — 拉科塔至高神秘
 
 - **文化：** 美洲原住民神話 (Indigenous American Mythologies)

@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 太陽的罈與月亮的燧石——約魯巴《太陽與月亮的創造》(The Jar of the Sun and the Flint Moon)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

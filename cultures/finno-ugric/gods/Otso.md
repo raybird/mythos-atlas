@@ -1,3 +1,9 @@
+---
+type: god
+culture: finno-ugric
+layer: sourced
+verification: unverified
+---
 # Otso / Karhu（奧特索／卡爾胡）
 
 - **文化：** 芬蘭-烏戈爾神話 (Finno-Ugric Mythology)

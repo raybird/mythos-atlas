@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # Lahar — 畜牧與畜群之神
 
 Lahar（𒀭𒆲𒂠，拉哈爾）是蘇美神話中的畜牧之神，掌管牛、羊、驢等牲畜的繁衍與豐饒。他與穀物女神阿什南（Ashnan）為兄妹，二者共同構成蘇美文明的食物基礎——動物性與植物性營養的雙元供應。

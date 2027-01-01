@@ -1,3 +1,9 @@
+---
+type: god
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # Allani（阿拉尼）— 胡里安—赫梯冥界女王
 
 - **文化：** 赫梯／胡里安神話（Hittite/Hurrian Mythology）

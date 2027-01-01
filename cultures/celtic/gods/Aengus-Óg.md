@@ -1,3 +1,9 @@
+---
+type: god
+culture: celtic
+layer: sourced
+verification: unverified
+---
 # Aengus Óg (安格斯·奥格)
 
 - **文化：** 凱爾特神話 (Celtic Mythology) — 愛爾蘭神話

@@ -1,3 +1,9 @@
+---
+type: god
+culture: indigenous-americas
+layer: sourced
+verification: unverified
+---
 # White Buffalo Calf Woman (Ptesáŋwiŋ) — 神聖女人、煙斗與七聖禮的贈予者
 
 - **文化：** 美洲原住民神話 (Indigenous American Mythologies)，拉科塔（Lakȟótiyapi）與黑腳族（Blackfoot / Niitsitapi）傳統

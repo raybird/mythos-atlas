@@ -1,3 +1,9 @@
+---
+type: story
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # 粽子與糯米糕的起源：郎柳的智慧
 
 - **文化：** 越南神話 (Vietnamese Mythology)

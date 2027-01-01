@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 死亡的誤判：跨文化神話中死亡因錯誤而降臨的比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 導言
 
@@ -68,7 +74,7 @@
 
 這些「死亡的誤判」神話，最終指向的是人類對死亡本質的最深層直覺：死亡是多餘的。它不應該存在。它的存在本身就是一個需要被解釋的異常。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Abrahamsson, Hans. *The Origin of Death: Studies in African Mythology*. Uppsala: Studia Ethnographica Upsaliensia, 1951.
 - Berezkin, Yuri E. "The 'Muddled Message' and the Origin of Death in African Mythology." *Journal of African Mythologies* (2020).

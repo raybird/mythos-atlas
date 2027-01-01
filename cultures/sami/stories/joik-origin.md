@@ -1,3 +1,10 @@
+---
+type: story
+culture: sami
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # Joik 的由來 — 薩米吟唱的起源傳說
 
 - **文化：** 薩米神話 (Sámi Mythology)

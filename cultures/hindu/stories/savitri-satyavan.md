@@ -1,3 +1,9 @@
+---
+type: story
+culture: hindu
+layer: sourced
+verification: unverified
+---
 # 莎維德麗與薩提亞萬——愛與智慧戰勝死亡
 
 - **文化：** 印度神話 (Hindu Mythology)，史詩《摩訶婆羅多》中的插話

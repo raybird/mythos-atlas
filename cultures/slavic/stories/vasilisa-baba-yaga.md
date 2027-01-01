@@ -1,3 +1,9 @@
+---
+type: story
+culture: slavic
+layer: sourced
+verification: unverified
+---
 # 瓦西麗莎與巴巴雅加：火燄頭骨的試煉
 
 ## 文化背景

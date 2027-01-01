@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: persian
+layer: synthesis
+---
 # 波斯—中美洲二元論神話比較 (Persian-Mesoamerican Dualism)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **比較文化：** 波斯神話 (Persian / Zoroastrian Mythology) ↔ 中美洲神話 (Mesoamerican Mythology, 主要為阿茲特克與馬雅)
 
@@ -54,7 +61,7 @@
 - [ dying and rising deities](../../themes/)：死亡與重生的神聖模式
 - [Zoroastrian-Judeo-Christian Eschatology](zoroastrian-judeochristian-eschatology.md)：波斯二元論對一神教的影響
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《阿維斯塔·萬迪達德》（Avesta, Vendidad），尤其是 Fargard 1 對善惡宇宙論的闡述
 - 《波波爾·烏》（Popol Vuh），Ralph Lincoln 英譯 (1985)，創世與太陽紀章節

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 謎語與王權考驗的跨文化比較 (Riddles and the Trial of Kingship: A Cross-Cultural Comparison)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 馬雅神話（以蘇尤亞謎語為核心案例）
 - **跨文化比較：** 希臘、希伯來、北歐、中國、日本、波斯、古埃及
@@ -32,7 +39,7 @@
 
 馬雅蘇尤亞謎語並非孤立奇俗，而是「謎語－王權－神聖語言」三位一體結構的中美洲表達。與希臘斯芬克斯、希伯來所羅門、北歐智慧問答、中國隱語進諫、波斯詩歌對句並置後可看出：人類普遍以「破解隱喻」作為統治資格的最後檢驗，因為它同時測驗記憶、血統、機智與對神聖秩序的領悟。馬雅的獨特之處，在於將這套考驗納入卡特恩二十年的時間循環——使每一次朝代更迭都成為重演的宇宙審判。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Roys, R. L. trans. (1933). *The Book of Chilam Balam of Chumayel*. University of Oklahoma Press（蘇尤亞謎語原文與譯注）。
 - Edmonson, M. S. (1986). *Heaven Born Merida and Its Destiny*. University of Texas Press。

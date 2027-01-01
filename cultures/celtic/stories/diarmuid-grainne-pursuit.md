@@ -1,3 +1,9 @@
+---
+type: story
+culture: celtic
+layer: sourced
+verification: unverified
+---
 # 迪爾穆德與格蘭妮的追捕 (Tóraíocht Dhiarmada agus Ghráinne)
 
 - **文化：** 凱爾特神話／芬尼亞故事集 (Celtic Mythology / Fenian Cycle)

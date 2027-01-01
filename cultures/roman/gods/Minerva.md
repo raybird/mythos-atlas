@@ -1,3 +1,9 @@
+---
+type: god
+culture: roman
+layer: sourced
+verification: unverified
+---
 # Minerva — 密涅瓦，羅馬智慧、工藝與策略女神
 
 Minerva 是羅馬十二主神之一，卡比托利歐三神（Capitoline Triad）的第三位成員，與 Jupiter、Juno 共享卡比托利歐山神廟的主祭壇。她司掌智慧、戰爭策略、紡織、醫藥、雕刻、詩歌與一切需要技藝的領域。她的希臘對應為 Athena，但 Minerva 在羅馬的宗教職能與社會角色具有顯著本土特徵。

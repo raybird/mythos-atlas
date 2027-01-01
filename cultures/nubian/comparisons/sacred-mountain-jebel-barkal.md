@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: nubian
+layer: synthesis
+---
 # 跨文化比較：聖山之神居
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 從努比亞的加爾聖山到希臘的奧林帕斯、從北歐的世界樹到中國的崑崙，「聖山作為眾神居所」是神話學中最普遍也最核心的母題之一。本比較聚焦於不同文明如何將特定的山峰或高地建構為連接天地的神聖軸心（Axis Mundi）。
 
@@ -39,7 +46,7 @@ Jebel Barkal 最獨特之處在於它直接服務於王權建構：國王必須�
 
 Jebel Barkal 作為巨蛇的信仰，與印度的那伽（Nāga）、埃及的瓦吉特（Wadjet）、中美洲的羽蛇神形成一條獨特的蛇神聖山脈絡。蛇既是守護者，也是神靈的原始形態。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Kendall, T. *Jebel Barkal Guide*. Sudan Antiquities Service, 2001.
 - Eliade, Mircea. *The Sacred and the Profane: The Nature of Religion*. Harcourt, 1957.（聖山與 Axis Mundi 理論）

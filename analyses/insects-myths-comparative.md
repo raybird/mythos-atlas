@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 六足之靈：昆蟲神話的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 導言
 
@@ -75,7 +81,7 @@ Matthews 一八九七年整理的納瓦霍（Diné）出世故事裡，第一世
 
 昆蟲象徵有三條常見路徑。第一是變態：蛻殼、化蛹使它們代表過渡與更新。第二是群體：蟻與蝗因數量而具有力量，可以是新族群，也可以是災禍。第三是聲音與光等感官特徵。同一習性的評價可以相反，取決於敘事者處在農田、墓室還是書房。把昆蟲一概當作「靈魂象徵」並不準確，需要看具體文本。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Laufer, Berthold. *Jade: A Study in Chinese Archaeology and Religion*. Field Museum of Natural History, 1912.
 - Plato, *Phaedrus* 259a–d.

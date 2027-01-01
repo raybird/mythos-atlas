@@ -1,3 +1,9 @@
+---
+type: god
+culture: inuit
+layer: sourced
+verification: unverified
+---
 # Pukkeenegak（普克尼加克）— 家宅、針線與孩童女神
 
 - **文化：** 因紐特神話 (Inuit Mythology)

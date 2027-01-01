@@ -1,3 +1,9 @@
+---
+type: story
+culture: basque
+layer: sourced
+verification: unverified
+---
 # 奧爾科大戰赫倫蘇格：庇里牛斯山的雷龍之戰
 
 - **文化：** 巴斯克神話 (Basque Mythology)

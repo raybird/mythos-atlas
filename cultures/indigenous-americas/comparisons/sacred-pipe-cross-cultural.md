@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: indigenous-americas
+layer: synthesis
+---
 # 神聖煙斗（Sacred Pipe）跨文化比較 — 從拉科塔到全球的煙祭傳統
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -70,7 +77,7 @@
 - [北美創世神話三大類型比較](北美創世神話三大類型比較.md) — Emergence 敘事與煙斗的宇宙論關聯
 - [北美原住民靈性傳統比較](北美原住民靈性傳統比較.md) — Vision Quest、 Sweat Lodge 與煙斗的整體靈性體系
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Brown, Joseph Epes. *The Sacred Pipe: Black Elk's Account of the Seven Rites of the Oglala Sioux*. University of Oklahoma Press, 1953.
 - Eliade, Mircea. *Shamanism: Archaic Techniques of Ecstasy*. Princeton University Press, 1964.

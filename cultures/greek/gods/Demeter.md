@@ -1,3 +1,10 @@
+---
+type: god
+culture: greek
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 狄蜜特 (Demeter)
 
 - **文化：** 希臘神話 (Greek Mythology)

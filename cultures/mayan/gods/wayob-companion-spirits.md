@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # Wayob（瓦尤布）— 馬雅伴靈、命運守護與超自然同伴
 
 - **文化：** 馬雅神話 (Mayan Mythology)

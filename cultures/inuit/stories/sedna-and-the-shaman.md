@@ -1,3 +1,10 @@
+---
+type: story
+culture: inuit
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 薩滿下海見 Takánakapsâluk
 
 - **文化：** 因紐特神話 (Inuit Mythology)

@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 埃雷什基伽爾 (Ereshkigal) — 冥界之后
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

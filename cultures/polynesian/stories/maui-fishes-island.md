@@ -1,3 +1,9 @@
+---
+type: story
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # Māui 釣起北島
 
 - **文化：** 毛利神話（Māori Mythology），波利尼西亞

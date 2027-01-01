@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: inuit
+layer: synthesis
+---
 # 大地潛水者：因紐特與跨文化創世神話比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 摘要
 
@@ -51,7 +58,7 @@
 
 因紐特的大地潛水者神話在地理與類型上都處於西伯利亞與北美之間的過渡位置。它與西伯利亞共享烏鴉作為英雄、以及潛水取泥的核心動作；但它與北美阿爾岡昆共享動物自主行動的意志。因紐特文化的宇宙觀因此在「聽命於神的動物僕人」與「自主採取行動的動物英雄」之間擺盪——這反映了因紐特人在北極生存的真實經驗：他們既依賴自然力量的恩賜（類似於聽命），也必須自主行動以求生存（類似於自主）。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Eliade, M. (1964). *Shamanism: Archaic Techniques of Ecstasy*. Princeton University Press.（大地潛水者章節）
 2. Hultkrantz, Å. (1967). "The Origin of the World in North American Indian Mythology." *Ethnos*, 32(1), 96–112.

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖唾液：世界神話中的唾沫、生命力與療癒轉化
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、引言
 
@@ -121,7 +127,7 @@ MIT Press Reader 在一篇關於唾液文化史的文章中指出：「所有動
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Banerjee, S. (1994). *Dangerous Outcast: The Prostitute in Nineteenth-Century Bengal*. Seagull Books.
 - Benjamin, G. (1986). "Fermentation and the Spirit World among the Dayak." *Borneo Research Bulletin*, 18.

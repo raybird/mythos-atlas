@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 渡死者之舟——跨文化冥河渡者母題比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -85,7 +91,7 @@
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Apollodorus, *The Library*, Book 1, trans. J.G. Frazer (Loeb Classical Library, 1921).
 2. Virgil, *Aeneid*, Book 6, trans. Robert Fagles (Penguin Classics, 2006).

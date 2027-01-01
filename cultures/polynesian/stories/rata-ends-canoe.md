@@ -1,3 +1,9 @@
+---
+type: story
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # 拉塔與不會倒的樹：魔法獨木舟的故事
 
 - **文化：** 波利尼西亞神話 — 毛利（Māori）

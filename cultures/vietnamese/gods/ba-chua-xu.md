@@ -1,3 +1,9 @@
+---
+type: god
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # 主處聖母 (Bà Chúa Xứ)：南部平原的守護女神
 
 - **文化：** 越南神話 (Vietnamese Mythology)

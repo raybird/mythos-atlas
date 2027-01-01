@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: hittite
+layer: synthesis
+---
 # 跨文化比較：冥界女王——阿拉尼、艾蕾什基伽勒與波瑟芬妮
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -33,7 +40,7 @@
 
 阿拉尼是古代近東唯一以「熱情女主人」形象被完整描繪的冥界女王——她的冥府宴飲場景（四指托杯的斟酒細節）在近東神話中獨一無二。這說明冥界在赫梯人心目中並非全然恐怖之地，而是宇宙秩序中不可或缺的、甚至是待客有禮的神聖領域。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Erich Neu, *Das hurritische Epos der Freilassung I*, Harrassowitz, 1996.
 - Volkert Haas, *Geschichte der hethitischen Religion*, Brill, 1994.

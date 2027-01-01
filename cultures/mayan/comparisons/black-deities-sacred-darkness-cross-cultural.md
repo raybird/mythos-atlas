@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 黑色神祇與神聖之黑——馬雅「Ek」黑神、冥界與轉化的跨文化比較 (Black Deities and Sacred Blackness: Maya Ek' Gods, the Underworld, and Transformation)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 馬雅神話（Mayan Mythology）為核心，延伸阿茲特克、古埃及、印度、藏傳佛教、斯拉夫、中國、北歐、希臘與美索不達米亞
 - **母題：** 黑色的神聖性、方位色、冥界、黑曜石、商旅與邊界跨越
@@ -74,7 +81,7 @@
 - 《埃及亡靈書》（*Book of the Dead*）：阿努比斯與防腐儀式
 - 《梨俱吠陀》與《女神頌》（*Devī Māhātmya*）：迦梨與時間之黑
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Tozzer, Alfred M.（譯註）．*Landa's Relación de las Cosas de Yucatán*．Peabody Museum of Archaeology and Ethnology, 1941（四方位配色與 Ek' 神記載）．
 - Taube, Karl A.．*The Major Gods of Ancient Yucatan*．Dumbarton Oaks, 1992（God L、Ek' Chuaj 與黑曜石研究）．

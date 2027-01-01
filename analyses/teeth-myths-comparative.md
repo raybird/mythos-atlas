@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 牙齒神話跨文化比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、引言：牙齒作為神話母題的普遍性
 
@@ -112,7 +118,7 @@
 
 牙齒神話作為一個跨文化的比較母題，不僅揭示了人類對身體變遷的普遍焦慮，更展現了不同文明如何以各自的宇宙觀和社會結構，將一顆小小的乳牙編織成意義深長的文化織錦。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Parsons, C.L.B., Mountain, R.V., Jacobsson, K., Bidlack, F.B., Lehmann, L.S., & Dunn, E.C. (2024). "Cultural diversity of traditions for the disposal of exfoliated teeth: Implications for researchers." *Community Dentistry and Oral Epidemiology*, 52(1).
 2. Parsons, C.L.B., Mountain, R.V., Lau, A., Troulis, M.J., Bidlack, F.B., & Dunn, E.C. (2021). "The Meaning and Purpose of Primary Tooth Disposal Rituals: Implications for Pediatric Dental Professionals." *Frontiers in Dental Medicine*, 2:698144.

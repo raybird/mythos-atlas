@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 脊中之柱，髓中之源：脊柱與骨髓的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Pillar Within: Spine and Marrow in Cross-Cultural Myth
 
@@ -94,7 +100,7 @@
 - [體液與宇宙：血、膽、黏液與風的跨文化神話學](humors-bodily-fluids-cosmology-comparative.md)
 - [肝之祭壇：肝臟、臟器占卜與再生懲罰的跨文化神話學](liver-hepatomancy-seat-of-life-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 ### 原始文本與歷史記載
 

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: polynesian
+layer: synthesis
+---
 # 卡瓦與跨文化神聖飲料比較：從太平洋到世界的儀式性飲用
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 波利尼西亞神話 vs 印度神話 vs 希臘神話 vs 美索不達米亞神話 vs 中美洲神話 vs 亞馬遜傳統
 
@@ -63,7 +70,7 @@
 
 此限制在薩摩亞傳說中得到神話解釋：卡瓦起源故事中犧牲的少女 Leutogitupa 是女性——她的犧牲是「一次性」的，因此當代女性無需再次進入卡瓦的神聖空間。此解釋迴避了真正的性別歧視問題，但揭示了神聖飲料與性別之間的深層文化邏輯：神聖飲料的製作過程被認為具有與性相關的能量，因此需要嚴格的性別隔離。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Lebot, Vincent; Merlin, Mark; Lindstrom, Lamont. *Kava: The Pacific Drug*. Yale University Press, 1992.
 - Beckwith, Martha. *Hawaiian Mythology*. Yale University Press, 1940.

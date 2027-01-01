@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: etruscan
+layer: synthesis
+---
 # 伊特魯里亞海神 Nethuns 與世界水域神靈跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)
 - **比較母題：** 水域神靈（sea and water deity）——航海守護、淡水賜予、宇宙邊界
@@ -67,7 +74,7 @@ Nethuns 的案例說明：一個文明的航海現實會直接塑造其神靈性
 - [伊特魯里亞冥界之旅與跨文化死後世界](伊特魯里亞冥界之旅與跨文化死後世界.md) — 海洋與冥界的過渡
 - [伊特魯里亞神聖空間的劃分](etruscan-sacred-space-cross-cultural.md) — 青銅肝的宇宙分區
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Varro, *De Lingua Latina* V.72（Nethuns → Neptūnus 的詞源記載）。
 - Pliny the Elder, *Naturalis Historia*（伊特魯里亞占卜與海神祭祀）。

@@ -1,3 +1,9 @@
+---
+type: story
+culture: scythian
+layer: sourced
+verification: unverified
+---
 # Tauri 與「少女」——被認出來的 Iphigenia 與插在屋頂的頭顱
 
 - **文化：** 斯基泰神話 (Scythian Mythology)／陶里奇海峽 (Tauric Chersonese)

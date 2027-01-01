@@ -1,3 +1,9 @@
+---
+type: god
+culture: basque
+layer: sourced
+verification: unverified
+---
 # 吉佐索（Gizotso）
 
 - **文化：** 巴斯克神話 (Basque Mythology)

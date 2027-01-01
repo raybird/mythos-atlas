@@ -1,3 +1,9 @@
+---
+type: god
+culture: sami
+layer: sourced
+verification: unverified
+---
 # Madder-Attje（馬德爾阿提耶）— 薩米始祖父神與身體造者
 
 - **文化：** 薩米神話 (Sámi Mythology)

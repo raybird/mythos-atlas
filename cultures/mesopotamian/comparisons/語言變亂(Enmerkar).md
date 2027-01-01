@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mesopotamian
+layer: synthesis
+---
 # 語言變亂——Enmerkar 與巴別塔，跨文化語言分散神話比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 美索不達米亞神話與跨文化比較
 
@@ -39,7 +46,7 @@
 - **語言變亂 ↔ 洪水後分散：** 聖經中巴別塔緊接洪水之後，與蘇美「洪水後重建文明」的序列呼應
 - **非洲口傳傳統 ↔ 巴別塔：** 非洲多種口傳故事以「神的懲罰」解釋語言分裂，結構上同屬「語言變亂」母題
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Samuel Noah Kramer, "The Babel of Tongues: A Sumerian Version", *Journal of the American Oriental Society*, 88(1), 1968
 - 蘇美史詩〈Enmerkar and the Lord of Aratta〉（約公元前2100—2000年泥板）

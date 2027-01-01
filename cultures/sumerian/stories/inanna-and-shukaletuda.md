@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 伊南娜與舒卡勒圖達：花園與復仇 (Inanna and Shukaletuda: The Garden of Revenge)
 
 - **文化：** 蘇美爾神話 (Sumerian Mythology)

@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 寧努爾塔與烏龜 (Ninurta and the Turtle)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

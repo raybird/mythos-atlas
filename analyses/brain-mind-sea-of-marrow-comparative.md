@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 無職之海：腦、髓海與心智治外法權的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Unemployed Sea: The Brain, the Marrow-Ocean, and the Extraterritorial Mind in Comparative Mythology
 
@@ -115,7 +121,7 @@
 2. **腦的加冕不是科學對迷信的單線勝利，而是制度改選。** 蓋倫腦室說領先神經元學說一千四百年，泥丸宮與元神之府先於王清任的彈劾狀——翻案的話語一直在場，缺的始終是編制；而改選一旦完成，最先被改寫的是死亡定義，不是教科書。
 3. **現代神經科學只重分配歸因，未終結身體官制。** 腦腸軸、神經內分泌、「第二腦」的命名顯示加冕之後的分封仍在進行——「誰管思維」的問題被回答了，「誰管什麼」的官僚制問題剛剛開了新卷。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Herodotus, *The Histories*, II.86–88（防腐流程與取腦），trans. R. Waterfield（Oxford, 1998）。
 2. Breasted, J. H., *The Edwin Smith Surgical Papyrus*（University of Chicago Press, 1930），顱腦創傷諸病例。

@@ -1,3 +1,9 @@
+---
+type: god
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # 庫雷特斯 (Kouretes)：武裝盾舞的護嬰神靈
 
 - **文化：** 米諾斯神話 (Minoan Mythology)

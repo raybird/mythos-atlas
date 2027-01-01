@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 瑪雅與北美原住民「大地潛水者」創世神話比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Maya and Indigenous American Earth-Diver Creation: A Comparative Analysis
 
@@ -60,7 +67,7 @@
 
 瑪雅版本的缺席可能支持一種中介假說：大地潛水者在瑪雅文化傳播路徑的末端被「智識化」了——原始的動物潛水故事被祭司階級提煉為抽象的語言創世論，但保留了「從水中喚醒大地」的核心結構。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Tedlock, Dennis. *Popol Vuh: The Definitive Edition of the Mayan Book of the Dawn of Life and the Glories of Gods and Kings*. Touchstone, 1996.
 - Christenson, Allen J. *Popol Vuh: The Sacred Book of the Maya*. University of Oklahoma Press, 2007.

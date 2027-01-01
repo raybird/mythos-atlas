@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: minoan
+layer: synthesis
+---
 # 宮殿—神廟經濟體制比較：米諾斯 vs 美索不達米亞 vs 埃及
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -60,7 +67,7 @@
 
 米諾斯的「海洋型」宮殿經濟在古代世界是獨特的——它依賴於持續的海上貿易網絡，而這一網絡在Thera火山爆發（約公元前1600年）後可能遭受了毀滅性打擊。蘇美和埃及的「陸地型」經濟則更具韌性——即使貿易中斷，本地農業仍能維持宮殿/神廟的運作。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Evans, Arthur. *The Palace of Minos at Knossos*. Macmillan, 1921-1935.
 - Marinatos, Nanno. *Minoan Religion*. University of South Carolina Press, 1993.

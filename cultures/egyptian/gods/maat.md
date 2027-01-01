@@ -1,3 +1,10 @@
+---
+type: god
+culture: egyptian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 瑪亞特 (Ma'at)
 
 - **文化：** 埃及神話 (Egyptian Mythology)

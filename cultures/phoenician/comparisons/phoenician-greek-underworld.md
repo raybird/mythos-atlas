@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: phoenician
+layer: synthesis
+---
 # 腓尼基與希臘冥界觀念之比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較：死後世界的建構與靈魂旅程
 
@@ -27,7 +34,7 @@
 
 冥界觀念的差異深刻影響了兩種文明的生死態度。希臘的分級冥界催生了哲學性的靈魂不朽觀念——從奧菲斯教的靈魂輪迴到柏拉圖的理型世界，死後世界的結構化為倫理學提供了基礎。迦南的Sheol則強調此世的重要性——既然死後無差異，那麼生命的價值只能在現世的儀式、家族延續與土地耕作中實現。這一差異也解釋了為何希臘發展出 elaborate 的來世宗教（奧菲斯教、狄奧尼索斯秘儀），而迦南宗教則更注重祖先祭祀與農業儀式。腓尼基殖民者將這些冥界觀念帶到了地中海各地——迦太基的托菲特（Tophet）遺址中發現的骨灰與獻祭銘文，正是迦南冥界觀念在北非的物質證據。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Smith, M.S. (2002). *The Early History of God: Yahweh and the Other Deities in Ancient Israel*. Grand Rapids: Eerdmans.
 - Verderame, L. (2018). "The Underworld in Mesopotamian and Biblical Literature." *Journal of Ancient Near Eastern Religions*, 18(1), 1–25.

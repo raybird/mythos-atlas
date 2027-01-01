@@ -1,3 +1,9 @@
+---
+type: story
+culture: greek
+layer: sourced
+verification: unverified
+---
 # 珀爾修斯與梅杜莎——英雄的考驗與飛馬的誕生
 
 - **文化：** 希臘神話 (Greek Mythology)

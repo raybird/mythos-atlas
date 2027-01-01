@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 約魯巴與埃及神話跨文化比較 (Yoruba and Egyptian Mythology: A Cross-Cultural Comparison)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -117,7 +124,7 @@ Ifá 的系統性與統一性在非洲乃至全球都是罕見的——256個Od�
 
 約魯巴與埃及神話的比較揭示了非洲大陸宗教思想的豐富性與多樣性。兩者共享一些深層結構（原水創世、泥土造人、神聖王權），但在具體實現上展現了各自文明的獨特性格：約魯巴的分散式Orisha體系 vs 埃及的集中式Ra循環；約魯巴的 reincarnation 循環 vs 埃及的線性死後旅程；約魯巴的制衡式王權 vs 埃及的絕對神權。這些差異並非隨機的，而是反映了兩個文明對宇宙、時間與權力的不同哲學理解。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - E. Bolaji Idowu, *Olodumare: God in Yoruba Belief* (1962)
 - Jan Assmann, *Egyptian Solar Religion in the New Kingdom* (1995)

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: philippine
+layer: synthesis
+---
 # 月食神話跨文化比較——Bakunawa 與全球巨蛇食月
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -60,7 +67,7 @@ Rahu 的月食動力是復仇而非食慾——或者說是「永遠無法滿足
 
 從 Bakunawa 的愛慾到 Rahu 的復仇，從天狗的單純飢餓到 Hati 的命運性追逐——月食神話是全人類集體心理中「天空被掠奪」這一恐懼的映射。噪音驅魔的共同儀式反映了一種深層信念：即使在天體尺度上，集體人類行動仍然可以影響宇宙的進程。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Fansler, Dean S. *Filipino Popular Tales*. 1921.
 - Demetrio, Francisco R. *The Flood Motif in Philippine Mythology*. 1978.

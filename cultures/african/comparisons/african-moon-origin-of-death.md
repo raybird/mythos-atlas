@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: african
+layer: synthesis
+---
 # 月亮與死亡：非洲起源神話中的月亮母題比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -56,7 +63,7 @@
 
 **4. 月亮為共存可逆的象徵**：無論在哪一版本中，月亮都代表「可逆性」——死亡不是終點，而是循環的一部分。即使在太陽被認為「不可逆轉」的阿肯版本中，月亮仍然在人類儀式中持續作為重生與祖先對話的媒介。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Baumann, H. (1936). *Schöpfung und Urzeit des Menschen im Mythus der afrikanischen Völker*. Berlin: Dietrich Reimer.
 - Werner, A. (1933). *Myths and Legends of the Bantu*. London: George G. Harrap & Co.

@@ -1,3 +1,9 @@
+---
+type: god
+culture: incan
+layer: sourced
+verification: unverified
+---
 # Mama Cocha（瑪瑪·科查）— 印加海洋之母
 
 - **文化：** 印加神話 (Incan Mythology)

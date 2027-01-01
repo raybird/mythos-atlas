@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: nubian
+layer: synthesis
+---
 # 跨文化比較：努比亞來世觀念與全球死亡文化
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -55,7 +62,7 @@
 
 努比亞的來世觀在非洲與地中海世界之間佔據了獨特的位置：它吸收了埃及的審判與引導概念，但添加了更強烈的戰士倫理與祖先參與。努比亞人不是走向一個抽象的天堂——他們留在他們的金字塔中、留在他們的家族中、留在阿佩德馬克的照顧下，作為家族的一部分繼續存在。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Torök, László. *The Kingdom of Kush: Handbook of the Napatan-Meroitic Civilization*. Brill, 1997.
 - Welsby, Derek. *The Kingdom of Kush: The Napatan and Meroitic Empires*. British Museum Press, 1996.

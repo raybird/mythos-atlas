@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 奧順與尚戈的火水之戀 (Oshun and Shango: Fire and Water)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

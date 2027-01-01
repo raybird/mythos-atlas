@@ -1,3 +1,10 @@
+---
+type: god
+culture: nubian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 阿佩德馬克 (Apedemak)：庫施的獅神
 
 阿佩德馬克是庫施王國麥羅埃 (Meroe) 時期的重要神祇，以獅頭男身出現。他是本土色彩鮮明的神：埃及的獅神多為女神，例如塞赫麥特 (Sekhmet)，阿佩德馬克則是男性，而且在庫施王權圖像中占有顯著位置。

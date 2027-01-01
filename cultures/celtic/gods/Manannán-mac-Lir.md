@@ -1,3 +1,9 @@
+---
+type: god
+culture: celtic
+layer: sourced
+verification: unverified
+---
 # Manannán mac Lir（曼納南·麥克·李爾）
 
 - **文化：** 凱爾特神話 (Celtic Mythology)

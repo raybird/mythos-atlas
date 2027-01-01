@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神籤定命：跨文化神話與儀式中的抽籤、擲骰與神意之兆
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Sortilege and the Sacred Lot: Drawing, Casting and Dicing in Cross-Cultural Myth
 
@@ -103,7 +109,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - 《伊里亞德》（Homer, *Iliad* 15.185–195：波塞頓言三兄弟搖籤分疆）
 - 柏拉圖．《理想國》（Plato, *Republic* 617d–620d：厄爾神話、拉刻西斯之籤、「咎在選擇者，神無可歸咎」）

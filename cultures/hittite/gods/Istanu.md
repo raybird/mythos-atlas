@@ -1,3 +1,9 @@
+---
+type: god
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # 伊什塔努 (Ištanu) — 西臺太陽正義之神
 
 - **文化：** 西臺神話 (Hittite Mythology)

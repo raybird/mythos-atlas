@@ -1,3 +1,10 @@
+---
+type: story
+culture: vietnamese
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # 昇龍（Thăng Long, 1010）——金龍見於御舟，與一座都城的定名
 
 - **文化：** 越南神話 (Vietnamese Mythology)

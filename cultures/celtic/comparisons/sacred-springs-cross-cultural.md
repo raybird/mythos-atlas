@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: celtic
+layer: synthesis
+---
 # 聖泉崇拜跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較對象
 
@@ -81,7 +88,7 @@
 | 日本 | 池、川、瀧 | 龍神、地主神 | 禊（淨化） | 極高 | 神道本身延續 |
 | 基督教 | 洗禮池 | 聖靈 | 原罪洗淨 | 強 | — |
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Logan, P. (1980). *The Holy Wells of Ireland*. London: Colin Smythe.
 - ó Giolláin, D. (2005). "Patterns of Pilgrimage: Holy Wells in Ireland." *Folklore*, 116(2), 144–162.

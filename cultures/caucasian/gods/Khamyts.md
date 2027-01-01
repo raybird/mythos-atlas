@@ -1,3 +1,9 @@
+---
+type: god
+culture: caucasian
+layer: sourced
+verification: unverified
+---
 # Khamyts（哈梅茨）— 納爾特戰士與巴特拉茲之父
 
 - **文化：** 高加索神話—納爾特史詩（奧塞提亞傳統）

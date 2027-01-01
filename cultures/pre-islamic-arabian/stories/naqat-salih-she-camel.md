@@ -1,3 +1,9 @@
+---
+type: story
+culture: pre-islamic-arabian
+layer: sourced
+verification: unverified
+---
 # 撒立哈的母駝：泉水之神的考驗 (Nāqat Ṣāliḥ)
 
 - **文化：** 前伊斯蘭阿拉伯神話 (Pre-Islamic Arabian Mythology)

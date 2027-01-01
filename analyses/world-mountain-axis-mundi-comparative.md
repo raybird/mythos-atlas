@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 世界山與宇宙軸心：跨文化 Axis Mundi 比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The World Mountain and the Cosmic Axis: A Cross-Cultural Comparative Study of the Axis Mundi
 
@@ -114,7 +120,7 @@ Axis Mundi 母題的跨文化普遍性暗示了一種深植於人類認知結構
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Eliade, Mircea. *The Sacred and the Profane: The Nature of Religion*. Translated by Willard R. Trask. New York: Harcourt Brace Jovanovich, 1957.（中譯本：《神聖與凡俗》，蔡怡琪譯，聯經出版。）
 2. Eliade, Mircea. *Patterns in Comparative Religion*. Translated by Rosemary Sheed. Lincoln: University of Nebraska Press, 1958.

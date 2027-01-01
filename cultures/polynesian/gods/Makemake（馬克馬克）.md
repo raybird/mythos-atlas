@@ -1,3 +1,9 @@
+---
+type: god
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # 馬克馬克（Makemake）
 
 - **文化：** 波利尼西亞神話 — 拉帕努伊／復活節島（Rapa Nui / Easter Island）

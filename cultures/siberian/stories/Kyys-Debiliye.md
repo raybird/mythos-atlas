@@ -1,3 +1,9 @@
+---
+type: story
+culture: siberian
+layer: sourced
+verification: unverified
+---
 # Kyys Debiliye（少女勇士黛比利耶）
 
 - **文化：** 西伯利亞神話（雅庫特 / 薩哈）— 奧隆霍（Olonkho）史詩傳統

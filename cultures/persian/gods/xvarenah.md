@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 赫瓦雷納 (Xvarenah / Khvarenah / Farr)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

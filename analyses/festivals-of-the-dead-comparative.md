@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 亡者的年度歸訪：跨文化亡靈節慶比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Annual Return of the Dead: Festivals of the Dead in Cross-Cultural Myth
 
@@ -96,7 +102,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - 荷馬史詩以降之希臘節日研究：Jane Ellen Harrison, *Prolegomena to the Study of Greek Religion* (Cambridge, 1903)，第二章論 Anthesteria 為「萬靈節」與閉幕語「Θύραζε Κᾶρες, οὐκέτ' Ἀνθεστήρια」之考證
 - H. W. Parke, *Festivals of the Athenians* (Thames & Hudson, 1977)，Anthesteria 三日（Pithoigia／Choes／Chytroi）之儀式結構

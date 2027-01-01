@@ -1,3 +1,9 @@
+---
+type: god
+culture: celtic
+layer: sourced
+verification: unverified
+---
 # Taranis (塔拉尼斯)
 
 - **文化：** 凱爾特神話 (Celtic Mythology)

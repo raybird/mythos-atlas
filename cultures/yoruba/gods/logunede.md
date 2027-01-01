@@ -1,3 +1,9 @@
+---
+type: god
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 洛貢埃德 (Logunede / Logun Edẹ / Inle)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

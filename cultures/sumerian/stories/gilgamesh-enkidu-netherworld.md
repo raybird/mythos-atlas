@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 吉爾伽美什、恩奇都與冥界 (Gilgamesh, Enkidu and the Netherworld)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

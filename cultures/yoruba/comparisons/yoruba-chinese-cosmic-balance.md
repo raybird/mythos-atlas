@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 約魯巴「 Àṣẹ 」與中國「氣」的宇宙平衡觀比較 (Yoruba Àṣẹ and Chinese Qi: Cosmic Balance in Cross-Cultural Perspective)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -74,7 +81,7 @@
 
 在當代跨文化研究中，Àṣẹ 與氣的比較為「文化普遍性 vs. 文化特殊性」這一根本辯論提供了有力的證據：人類文明在最深層的宇宙觀上具有驚人的共通性，但在最表層的實踐方式上又保持了不可化約的文化獨特性。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Bolaji Idowu, *Olodumare: God in Yoruba Belief* (1962)
 - Wande Abimbola, *Ifá: An Exposition of the Literary Corpus* (1976)

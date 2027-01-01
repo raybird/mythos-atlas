@@ -1,3 +1,9 @@
+---
+type: story
+culture: norse
+layer: sourced
+verification: unverified
+---
 # 瓦夫蘇魯尼爾的智慧賭局 (The Lay of Vafþrúðnir)
 
 - **文化：** 北歐神話 (Norse Mythology)

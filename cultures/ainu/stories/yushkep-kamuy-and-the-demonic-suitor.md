@@ -1,3 +1,9 @@
+---
+type: story
+culture: ainu
+layer: sourced
+verification: unverified
+---
 # 蜘蛛女神與邪魔求婚者 (Yushkep-kamuy and the Demonic Suitor)
 
 - **文化：** 愛努神話（Ainu Mythology）

@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # Nidaba — 蘇美文字與穀物女神
 
 Nidaba（蘇美語：NIDABA，阿卡德語：Nabu）是蘇美神話中的文字女神與穀物女神，她的雙重身份反映了蘇美文明中一個核心觀念：文字書寫與農業豐收同為文明的基石。在蘇美萬神殿中，Nidaba 的地位獨特——她既是世俗知識（文字、計算、記錄）的守護者，也是自然豐饒（小麥、大麥）的賜予者，將抽象的文明成就與具體的生存需求統一於一身。

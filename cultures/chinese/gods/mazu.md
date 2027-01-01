@@ -1,3 +1,9 @@
+---
+type: god
+culture: chinese
+layer: sourced
+verification: unverified
+---
 # 媽祖 Mazu（天后／天妃）
 
 ## 基本資料

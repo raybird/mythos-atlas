@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 死而復生：跨文化神話中的復活類型學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Resurrection: A Typology of Rising from the Dead in World Mythology
 
@@ -109,7 +115,7 @@
 
 現代醫學的瀕死經驗（NDE）研究為復活神話提供了全新的解讀角度。穆迪（Raymond Moody）《生命之後的生命》（1975）記錄的NDE元素——脫離身體、通過隧道、遇見光明、回顧人生——與類型二（冥界往返）的結構驚人一致。格林森（Bruce Greyson）與范·隆（Pim van Lommel）的研究更指出此現象的跨文化普遍性。這引發了一個深刻問題：復活神話是否部分源自古往今來人類共有的終末體驗？
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Eliade, Mircea. *Shamanism: Archaic Techniques of Ecstasy*. Princeton University Press, 1964.
 - Frazer, James. *The Golden Bough: A Study in Magic and Religion*. Macmillan, 1890.

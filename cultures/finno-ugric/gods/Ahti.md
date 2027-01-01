@@ -1,3 +1,9 @@
+---
+type: god
+culture: finno-ugric
+layer: sourced
+verification: unverified
+---
 # 阿赫蒂（Ahti）— 芬蘭的海洋之王
 
 - **文化：** 芬蘭—烏戈爾神話（Finno-Ugric / Finnish Mythology）

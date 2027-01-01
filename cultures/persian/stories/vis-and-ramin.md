@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 維絲與拉敏 (Vis and Ramin)
 
 - **文化：** 波斯神話 (Persian Mythology)

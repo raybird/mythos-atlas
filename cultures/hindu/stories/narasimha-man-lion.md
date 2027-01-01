@@ -1,3 +1,9 @@
+---
+type: story
+culture: hindu
+layer: sourced
+verification: unverified
+---
 # 那羅辛訶 (Narasimha) — 人獅化身與柱中現身
 
 - **文化：** 印度神話 (Hindu Mythology)

@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 恩利爾與寧利爾：冥界之旅 (Enlil and Ninlil: The Journey to the Underworld)
 
 - **文化：** 蘇美爾神話 (Sumerian Mythology)

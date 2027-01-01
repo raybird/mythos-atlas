@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 托希爾之火：馬雅文明的火焰起源神話
 
 ## 故事背景

@@ -1,3 +1,9 @@
+---
+type: story
+culture: maori
+layer: sourced
+verification: unverified
+---
 # Tāwhirimātea 的復仇之戰 — 毛利風暴神的憤怒
 
 - **文化：** 毛利神話 (Māori Mythology)

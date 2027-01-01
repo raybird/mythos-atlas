@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: ainu
+layer: synthesis
+---
 # 夜眼——貓頭鷹神靈的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 前言
 
@@ -55,7 +62,7 @@ Cikap-kamuy 之所以是全球貓頭鷹神話中的異數，原因有三：
 
 貓頭鷹神話的跨文化比較顯示：人類對同一動物的象徵建構並非隨機，而是基於動物本身的生物特徵與人類的互動方式。阿伊努人的 Cikap-kamuy 之所以成為保護神，是因為 Blakiston 魚鴞的巨大體型與生態位置讓「夜間恐懼」轉化為「夜間守護」；中國人之所以視貓頭鷹為凶兆，是因為小型貓頭鷹在夜間尖銳的鳴叫更容易被解讀為警告而非保護。貓頭鷹本身並無善惡——牠的象徵反映的是人類對黑暗的集體情感投射。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Batchelor, John. *The Ainu and Their Folk-lore*. Religious Tract Society, 1901.
 - Austin, Norman. *The Greek World: A Comparative Study of Ancient Cultures*. 1998.

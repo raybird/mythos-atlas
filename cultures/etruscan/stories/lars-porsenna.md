@@ -1,3 +1,9 @@
+---
+type: story
+culture: etruscan
+layer: sourced
+verification: unverified
+---
 # 拉斯·波塞納的傳奇 (Lars Porsenna: The King of Chiusi)
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)

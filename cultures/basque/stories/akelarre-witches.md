@@ -1,3 +1,9 @@
+---
+type: story
+culture: basque
+layer: sourced
+verification: unverified
+---
 # 阿克拉雷：巴斯克女巫集會 (Akelarre: The Witches' Sabbath)
 
 - **文化：** 巴斯克神話 (Basque Mythology)

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: armenian
+layer: synthesis
+---
 # 國家之神：王國護佑神與王權合法化的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## National Gods: Comparative Analysis of Kingdom-Patron Deities and Royal Legitimization
 
@@ -61,7 +68,7 @@
 
 從烏拉爾圖的哈爾迪、亞述的亞述爾、巴比倫的馬爾杜克、以色列的雅威、阿茲特克的維齊洛波奇特利到波斯的阿胡拉·馬茲達，「國家之神」是人類王權神學的核心結構。君王以神的名義征戰、立碑、統治，神則以選寵、勝利與秩序回報君王——這是一套「以信仰支撐權力、以權力強化信仰」的雙向機制。國家神的興衰，正是人類歷史上政治與宗教互動的最深刻縮影：當國家強盛，其神亦被推上雲端；當國家崩塌，其神或隨之沉寂，或蛻變出超越國家的新形態。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Çifçi, A. (2018). "Religion and Kingship Ideology: The God Ḫaldi and the Urartian Monarch." *Ancient West & East* 17: 119-141.
 - Frame, G. (1995). *Rulers of Babylonia*. Toronto: University of Toronto Press.（馬爾杜克與巴比倫王權）

@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 瑟萊塔歐納 (Thraētaona / Freydun / Fereydun)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

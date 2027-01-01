@@ -1,3 +1,9 @@
+---
+type: story
+culture: indigenous-americas
+layer: sourced
+verification: unverified
+---
 # 和平締造者與海亞瓦薩：易洛魁聯盟的建立 (The Peacemaker and Hiawatha — the Founding of the Haudenosaunee Confederacy)
 
 - **文化：** 美洲原住民神話 (Indigenous American Mythologies) — 易洛魁聯盟（Haudenosaunee／五族聯盟）

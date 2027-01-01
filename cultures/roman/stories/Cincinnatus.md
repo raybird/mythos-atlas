@@ -1,3 +1,9 @@
+---
+type: story
+culture: roman
+layer: sourced
+verification: unverified
+---
 # 辛辛那圖斯的犁與獨裁官——農民領袖的共和傳奇
 
 Lucius Quinctius Cincinnatus 是羅馬共和時期最具象徵意義的人物之一。公元前458年，羅馬遭遇外敵入侵，元老院緊急任命正在田間犁地的辛辛那圖斯為獨裁官（Dictator）。他在十六天內擊敗敵軍，隨即辭去獨裁官職位，返回農田繼續犁地。辛辛那圖斯的故事定義了羅馬共和的最高美德——公民責任優先於個人權力，權力必須有始有終。

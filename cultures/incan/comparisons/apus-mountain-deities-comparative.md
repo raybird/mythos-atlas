@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: incan
+layer: synthesis
+---
 # 跨文化比較：安地斯 Apus 山神與全球山嶽崇拜
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 核心比較——山作為神聖空間的跨文化現象
 
@@ -43,7 +50,7 @@ Apus 崇拜並未隨著印加帝國的滅亡而消失——在現代祕魯、玻
 
 有趣的是，Apus 信仰與台灣原住民（如布農族、泰雅族）的山靈崇拜、日本神道中的「神奈備」（kami 降臨的山林）以及希臘神話中奧林帕斯山作為眾神居所的觀念均有所不同——Apus 的獨特之處在於它同時滿足了「神本身」與「保護者」的雙重角色，而其他傳統則傾向將山視為神靈途經或居住的容器而非神靈本身。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Allen, C.J. (1988). *The Hold Life Has: Coca and Cultural Identity in an Andean Community*. Smithsonian Institution Press.
 - Bastien, J.W. (1978). *Mountain of the Condor: Metaphor and Ritual in an Andean Ayllu*. Waveland Press.

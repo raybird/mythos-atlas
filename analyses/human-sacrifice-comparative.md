@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 以人為祭：跨文化神話中的宇宙債務、替代邏輯與廢止敘事
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、緒論
 
@@ -73,7 +79,7 @@
 
 以人為祭的跨文化比較揭示了三重結構。其一，它是**宇宙債務的經濟學**——諸神的創世犧牲要求人類的償還，獻祭使宇宙的收支平衡。其二，它是**替代的鍵結**——從人身到動物到象徵物，犧牲的語法從未斷裂，只是詞彙不斷更替。其三，它是**王權與倫理的戰場**——統治者以人祭購買正當性，先知與悲劇家則以人祭的恐怖質問權力本身。從特奧蒂瓦坎的火堆、Llullaillaco 的冰雪，到摩利亞山上的公羊與易水之畔的悲歌，人類把最深的恐懼與最貴的奉獻都寫進了這條「以人為祭」的母題之中——而每個文明最終都以自己的方式，把刀放下，把犧牲留在神話裡。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Sahagún, Bernardino de. *Florentine Codex: General History of the Things of New Spain* (c. 1577). Translated by A. J. O. Anderson & C. E. Dibble. Santa Fe: School of American Research, 1950-1982.
 2. Carrasco, David. *City of Sacrifice: The Aztec Empire and the Role of Violence in Civilization*. Boston: Beacon Press, 1999.

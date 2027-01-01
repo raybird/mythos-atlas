@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 毒蛇與神聖藥物：毒液即解藥的跨文化神話母題
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Serpent Venom as Divine Medicine: The Cross-Cultural Motif of Poison as Remedy
 
@@ -104,7 +110,7 @@
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Zengiaro, N. & Jaramillo, T. J. (2025). "Mythology and Zoosemiotics: Exploring Snake Narratives in Greek, Aztec, and Amazonian Cultures." *Biosemiotics*, Springer. DOI: 10.1007/s12304-025-09598-x
 2. Dailey, C. W. (2020). "The Serpent Symbol in Tradition: A Study of Traditional Serpent and Dragon Symbolism." University of North Texas Digital Library.

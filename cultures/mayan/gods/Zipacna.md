@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 西帕克納 (Zipacna) — 鱷魚巨怪
 
 - **文化：** 瑪雅神話 (Mayan Mythology)，《波波爾·烏》中的巨怪

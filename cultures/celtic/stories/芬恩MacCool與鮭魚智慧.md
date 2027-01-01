@@ -1,3 +1,10 @@
+---
+type: story
+culture: celtic
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 芬恩與知識鮭魚
 
 - **文化：** 愛爾蘭神話，芬尼亞故事集

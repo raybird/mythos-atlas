@@ -1,3 +1,9 @@
+---
+type: story
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # 彩虹蛇的行走 — 澳洲地形的創造
 
 - **文化：** 澳洲原住民神話 (Aboriginal Australian Mythology)

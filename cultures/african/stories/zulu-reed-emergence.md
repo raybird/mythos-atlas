@@ -1,3 +1,9 @@
+---
+type: story
+culture: african
+layer: sourced
+verification: unverified
+---
 # 蘆葦中生人：Unkulunkulu 的創世 (Emergence from the Reeds)
 
 - **文化：** 非洲諸神話 (African Mythologies) — 祖魯 (Zulu)

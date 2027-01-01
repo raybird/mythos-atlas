@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 禁止回望：回頭禁忌與跨文化神話比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Forbidden Backward Glance: Looking-Back Taboos Across World Myth
 
@@ -73,7 +79,7 @@
 
 若借用艾里亞德（Mircea Eliade）的門檻理論，回頭禁忌是「界線」（limen）的神話操作員：它把不可視的形上界線，轉化為一個可被講述、被違反、被懲罰的行為事件。而每一次違禁的後果（鹽柱、永墜、穢染、島裂、困於他界），都把「界線」銘刻進看得見的世界——鹽柱在曠野矗立，島鏈在太平洋浮沉，穢氣在現世迴盪。回頭禁忌因此不只是「不要回頭」的告誡，而是一整套文明的空間與時間倫理：**它教人相信，有些門一旦跨過，就不該再看——而看，正是跨錯的第一步。**
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Thompson, S. *Motif-Index of Folk-Literature* (rev. ed.). Bloomington: Indiana University Press, 1955-1958.（C331 禁看：回頭；C331.1 越左肩回望；C331.2 往他界者不得回頭；C331.3 逃亡途中不得回頭；C961.1 違禁化鹽柱）
 - Ovid. *Metamorphoses*, Book X（俄耳甫斯與歐律狄刻）。Loeb Classical Library.

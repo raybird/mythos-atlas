@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 跨文化比較：隱形神話——不可見的力量
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -80,7 +86,7 @@
 
 隱形神話的跨文化分布顯示：人類對「不可見的力量」的著迷是普遍的。但不同文明對隱形的理解有顯著差異——希臘將它工具化（英雄的任務裝備），埃及將它本體化（神的不可見本質），日耳曼將它與權力連結（隱形 + 力量增強），蓋吉斯的故事則將它引入道德哲學領域。這些差異反映了每個文明對「可見世界 vs 不可見世界」關係的根本假設。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Hansen, William. *The Book of Greek & Roman Folktales, Legends, and Myths*. Princeton University Press, 2017.
 - Gager, John G. *Curse Tablets and Binding Spells from the Ancient World*. Oxford University Press, 1992.

@@ -1,3 +1,9 @@
+---
+type: god
+culture: indigenous-americas
+layer: sourced
+verification: unverified
+---
 # 變遷之女 (Asdzą́ą́ Nádleehé) — 納瓦荷創世女神
 
 - **文化：** 美洲原住民神話 (Indigenous American Mythology)，納瓦荷（Navajo／Diné）傳統

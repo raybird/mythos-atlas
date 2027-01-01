@@ -1,3 +1,9 @@
+---
+type: god
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # Ông Táo — 越南灶神與家宅守護
 
 - **文化：** 越南神話 (Vietnamese Mythology)

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 騙子原型：越界者、混沌製造者與文化英雄
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Trickster Archetype: Boundary-Crossers, Chaos-Makers, and Cultural Heroes
 
@@ -112,7 +118,7 @@ Lewis Hyde 則從文化創造的角度理解騙子。他認為騙子的偷竊行
 4. **動物原型的地理分布**：犬科（狐狸/豺/郊狼）在歐亞美大陸佔主導，兔子在撒哈拉以南非洲和東亞佔主導，渡鴉在太平洋西北岸佔主導——這反映了古代遷徙路線。
 5. **現代延續性**：騙子原型在中世紀弄臣、現代流行文化（兔八哥、漫畫英雄）和社會運動（廢奴、民權）中持續發揮作用。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Radin, Paul. *The Trickster: A Study in American Indian Mythology*. New York: Greenwood Press, 1956.（含 Karl Kerényi 與 C.G. Jung 之評論）
 2. Hyde, Lewis. *Trickster Makes This World: Mischief, Myth, and Art*. New York: Farrar, Straus and Giroux, 1998.

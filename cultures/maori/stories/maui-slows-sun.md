@@ -1,3 +1,9 @@
+---
+type: story
+culture: maori
+layer: sourced
+verification: unverified
+---
 # Māui 捕捉太陽 — 白晝延長的神話
 
 - **文化：** 毛利神話 (Māori Mythology)

@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # Baba（Bau）——治癒與保護之神犬女神
 
 - **文化：** 蘇美神話（Sumerian Mythology）

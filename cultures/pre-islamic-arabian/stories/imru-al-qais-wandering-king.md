@@ -1,3 +1,9 @@
+---
+type: story
+culture: pre-islamic-arabian
+layer: sourced
+verification: unverified
+---
 # 伊姆魯·阿爾·蓋斯的流浪 (The Wandering of Imru' al-Qais)
 
 - **文化：** 前伊斯蘭阿拉伯神話 (Pre-Islamic Arabian Mythology)

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: persian
+layer: synthesis
+---
 # 哈拉·貝雷扎提：宇宙之山的跨文化比較 (Hara Berezaiti: The Cosmic Mountain in Cross-Cultural Perspective)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -46,7 +53,7 @@
 
 哈拉·貝雷扎提最獨特的次級特徵是「Chinvat 橋」的連接：這座審判之橋從哈拉·貝雷扎提的山頂延伸向天界的光芒。死者靈魂必須穿越此橋——義人的道路寬闊如大道，惡人的道路狹窄如利刃。這使哈拉·貝雷札提不僅是眾神的居所，也是人類最終審判的場所——在其他神話的宇宙之山中，很少同時承擔「天堂入口」的功能。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《阿維斯塔》（Avesta）：《阿班·雅什特》（Aban Yasht）、《扎姆亞德·雅什特》（Zamyad Yasht）
 - 《班達希申》（Bundahishn），第五至九章：宇宙地理

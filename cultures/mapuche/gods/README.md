@@ -1,30 +1,27 @@
 # 馬普切神話 — 神祇
 
-| 檔案 | 名稱 |
-|------|------|
-| [Alwe](Alwe.md) | Alwe |
-| [Anchmalén](Anchmalén.md) | Anchmalén |
-| [Antü](Antü.md) | Antü |
-| [Calcu](Calcu.md) | Calcu |
-| [Cherufe](Cherufe.md) | Cherufe |
-| [El-Coigüe](El-Coigüe.md) | El-Coigüe |
-| [Fütafeüru](Fütafeüru.md) | Fütafeüru |
-| [Gualicho](Gualicho.md) | Gualicho |
-| [Güñelve](Güñelve.md) | Güñelve |
-| [Kai-Kai-Filú](Kai-Kai-Filú.md) | Kai-Kai-Filú |
-| [Lituche](Lituche.md) | Lituche |
-| [Machi](Machi.md) | Machi |
-| [Ngen](Ngen.md) | Ngen |
-| [Ngenechén](Ngenechén.md) | Ngenechén |
-| [Nguruvilu](Nguruvilu.md) | Nguruvilu |
-| [Peripillán](Peripillán.md) | Peripillán |
-| [Pillán](Pillán.md) | Pillán |
-| [Pincoya](Pincoya.md) | Pincoya |
-| [Trentren-Filú](Trentren-Filú.md) | Trentren-Filú |
-| [Wangulen](Wangulen.md) | Wangulen |
-| [Wekufu](Wekufu.md) | Wekufu |
-| [Wünelfe](Wünelfe.md) | Wünelfe |
-| [küyen](küyen.md) | küyen |
-
----
-*Auto-generated on 2026-08-16 16:06 UTC*
+| 檔案 | 名稱 | 查證 |
+|------|------|------|
+| [Alwe](Alwe.md) | 阿爾韋（Alwe）— 馬普切的亡者之靈 | 未查證 |
+| [Anchmalén](Anchmalén.md) | Anchmalén（昴宿星團之靈） | 未查證 |
+| [Antü](Antü.md) | Antü（太陽神） | 已查證 |
+| [Calcu](Calcu.md) | Calcu (Kalku) | 未查證 |
+| [Cherufe](Cherufe.md) | 切魯菲 (Cherufe) — 馬普切火山熔岩巨怪 | 未查證 |
+| [El-Coigüe](El-Coigüe.md) | El Coigüe（庫依格樹靈） | 未查證 |
+| [Fütafeüru](Fütafeüru.md) | Fütafeüru（原始之父） | 未查證 |
+| [Gualicho](Gualicho.md) | Gualicho — 邪靈與災厄之主 | 未查證 |
+| [Güñelve](Güñelve.md) | Güñelve（古涅爾維） | 未查證 |
+| [Kai-Kai-Filú](Kai-Kai-Filú.md) | Kai-Kai Filú | 已查證 |
+| [Lituche](Lituche.md) | Lituche（利圖切） | 未查證 |
+| [Machi](Machi.md) | Machi（薩滿） | 已查證 |
+| [Ngen](Ngen.md) | Ngen（自然守護靈） | 已查證 |
+| [Ngenechén](Ngenechén.md) | Ngenechén (Ngünechen) | 已查證 |
+| [Nguruvilu](Nguruvilu.md) | Nguruvilu（水狐蛇） | 未查證 |
+| [Peripillán](Peripillán.md) | 佩里皮揚 (Peripillán) — 馬普切火山與地下之火之神 | 未查證 |
+| [Pillán](Pillán.md) | Pillán | 已查證 |
+| [Pincoya](Pincoya.md) | Pincoya（平科亞） | 未查證 |
+| [Trentren-Filú](Trentren-Filú.md) | Trentren Filú | 已查證 |
+| [Wangulen](Wangulen.md) | 旺古倫（Wangulén）— 馬普切的星辰精靈 | 已查證 |
+| [Wekufu](Wekufu.md) | Wekufe（Wekufu） | 已查證 |
+| [Wünelfe](Wünelfe.md) | Wünelfe（溫內爾菲） | 未查證 |
+| [küyen](küyen.md) | Küyen — 馬普切的月亮 | 已查證 |

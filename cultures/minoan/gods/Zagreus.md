@@ -1,3 +1,9 @@
+---
+type: god
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # Zagreus（查格柔斯）— 以蛇受孕的克里特神子
 
 - **文化：** 米諾斯／歐菲克神話（Minoan/Orphic Mythology）

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 瀑布神話：跨文化神話中的神聖瀑布與宇宙門檻
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Waterfall Myths: Sacred Cascades and Cosmic Thresholds in World Mythology
 
@@ -114,7 +120,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. 《摩訶婆羅多》（Mahābhārata），〈恆河降世〉（Gangāvataraṇa），V.103-109。
 2. 《薄伽梵往世書》（Bhāgavata Purāṇa），IX.1。

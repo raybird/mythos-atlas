@@ -1,3 +1,9 @@
+---
+type: god
+culture: nubian
+layer: sourced
+verification: unverified
+---
 # 布亨的荷魯斯 (Horus of Buhen) — 努比亞邊境要塞的鷹神
 
 - **文化：** 努比亞／庫什神話（Nubian/Kushite Mythology）

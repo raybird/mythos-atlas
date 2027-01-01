@@ -1,3 +1,9 @@
+---
+type: god
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # Hiʻiaka — 希伊阿卡，治療、風與胡拉舞女神
 
 - **文化：** 波利尼西亞神話——夏威夷傳統 (Polynesian Mythology — Hawaiian Tradition)

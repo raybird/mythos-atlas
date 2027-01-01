@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 西穆爾格與辛努赫：不死鳥的智慧與人間王者的流浪
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

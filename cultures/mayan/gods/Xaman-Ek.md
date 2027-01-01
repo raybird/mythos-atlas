@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 夏曼·埃克 (Xaman Ek / Chak Ek)
 
 - **文化：** 馬雅神話 (Mayan Mythology)

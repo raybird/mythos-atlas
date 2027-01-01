@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: armenian
+layer: synthesis
+---
 # 民族史詩的結構與精神：David of Sassoun、Beowulf 與 Iliad 比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -30,7 +37,7 @@
 
 三者的英雄倫理標示了三種不同的榮譽系統：Beowulf 遵循日耳曼的 comitatus（戰士對領主的絕對忠誠）——他為名聲與部族安全而戰；Achilles 遵循希臘的 kleos（不朽之名）——他為個人榮耀與復仇而戰；David 遵循基督教化的亞美尼亞「正義之戰」倫理——他為民族生存與被壓迫者的正義而戰。David 的戰爭不帶侵略性——史詩明確將他定位為防禦者而非征服者，這使他的英雄形象更接近羅賓漢式的民間英雄而非 Beowulf 或 Achilles 的貴族英雄。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Hovannisian, R. G. (ed.). *The Armenian People from Ancient to Modern Times*.
 - 聯合國教科文組織非物質文化遺產：亞美尼亞史詩《薩遜的大衛》

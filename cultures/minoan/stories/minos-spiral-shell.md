@@ -1,3 +1,9 @@
+---
+type: story
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # 米諾斯王的螺旋貝殼難題——代達洛斯的逃亡與王者之死
 
 - **文化：** 米諾斯／希臘神話 (Minoan / Greek Mythology)

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 冥婚：亡者婚姻的跨文化比較 (Ghost Marriage: Cross-Cultural Perspectives on Posthumous Unions)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 摘要
 
@@ -47,7 +53,7 @@
 
 冥婚的跨文化比較揭示了「婚姻」概念的深層彈性：它既是生殖契約，也是幽冥契約、財產契約與身分契約。從努爾人的幽靈父權、唐宋的幽冥家庭、日本的人偶婚到法國的死後婚姻，每個文明都以自己的方式回答了同一個問題——當婚姻的一方已不在人世，婚姻是否依然有效？答案幾乎一致：有效，因為婚姻所維繫的，從來不只是兩具肉體的結合，而是整個社會對秩序、血脈、情感與尊嚴的想像。冥婚因此不是婚姻的異常形態，而是婚姻本質——作為「超越生死的社會存續技術」——最直接的顯影。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Evans-Pritchard, E. E. *Kinship and Marriage among the Nuer*. Oxford University Press, 1951.（努爾人幽靈婚經典研究）
 - Singer, Alice. "Marriage Payments and the Exchange of People." *Man* 8:1, 1973.（努爾人性別視角）

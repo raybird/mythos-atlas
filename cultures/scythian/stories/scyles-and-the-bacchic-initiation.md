@@ -1,3 +1,9 @@
+---
+type: story
+culture: scythian
+layer: sourced
+verification: unverified
+---
 # Scyles 與酒神入教——在奧爾比亞城牆之內 (Scyles and the Bacchic Initiation)
 
 - **文化：** 斯基泰神話 (Scythian Mythology)／希臘化傳統

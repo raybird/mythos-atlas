@@ -1,3 +1,9 @@
+---
+type: god
+culture: phoenician
+layer: sourced
+verification: unverified
+---
 # 芭拉特．蓋巴爾（Baalat Gebal）
 
 - **文化：** 腓尼基／迦南神話（Phoenician / Canaanite Mythology）

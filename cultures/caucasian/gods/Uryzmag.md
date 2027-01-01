@@ -1,3 +1,9 @@
+---
+type: god
+culture: caucasian
+layer: sourced
+verification: unverified
+---
 # 烏雷茲馬格 (Uryzmag / Уырызмæг)
 
 - **文化：** 高加索神話 (Caucasian Mythology, Nart 史詩)

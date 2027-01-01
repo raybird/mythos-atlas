@@ -1,3 +1,9 @@
+---
+type: god
+culture: ainu
+layer: sourced
+verification: unverified
+---
 # Turu-kamuy — 蛇神與疾病之主
 
 Turu-kamuy（圖魯·卡穆伊，アイヌ語意為「蛇之神」）是阿伊努萬神殿中掌管蛇類、疾病與瘟疫的神祇。在阿伊努泛靈論體系中，蛇具有雙重性——既是危险的疾病攜帶者，也是地下世界與轉化的象徵。Turu-kamuy 正是這組矛盾張力的神格化體現。

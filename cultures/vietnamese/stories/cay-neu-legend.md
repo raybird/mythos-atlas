@@ -1,3 +1,9 @@
+---
+type: story
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # 迎春竿傳說：驅鬼迎新與天地交泰
 
 - **文化：** 越南神話 (Vietnamese Mythology)

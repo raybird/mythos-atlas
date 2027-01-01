@@ -1,3 +1,9 @@
+---
+type: story
+culture: slavic
+layer: sourced
+verification: unverified
+---
 # 雅里洛與瑪爾札娜的四季循環 (Jarilo and Marzanna Seasonal Cycle)
 
 - **文化：** 斯拉夫神話 (Slavic Mythology)

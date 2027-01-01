@@ -1,3 +1,9 @@
+---
+type: story
+culture: dacian
+layer: sourced
+verification: unverified
+---
 # Miorița 命運的羊 (Miorița: The Doomed Sheep)
 
 - **文化：** 達基亞/羅馬尼亞神話 (Dacian/Romanian Mythology)

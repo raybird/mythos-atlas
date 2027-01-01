@@ -1,3 +1,9 @@
+---
+type: god
+culture: roman
+layer: sourced
+verification: unverified
+---
 # Mercury — 墨丘利，羅馬商業、旅行與財富之神
 
 Mercury 是羅馬神話中掌管商業、旅行、財富、口才、盜竊與邊界的神祇。他是 Jupiter 與邁亞（Maia，昴宿七星之一）之子，對應希臘 Hermes。Mercury 在羅馬宗教中獲得極大的商業與金融面向，遠超越希臘 Hermes 的使者與邊界功能——墨丘利的崇拜是羅馬商業帝國擴張的宗教反映。

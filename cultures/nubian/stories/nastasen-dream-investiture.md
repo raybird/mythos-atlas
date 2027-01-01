@@ -1,3 +1,9 @@
+---
+type: story
+culture: nubian
+layer: sourced
+verification: unverified
+---
 # 納斯塔森碑：阿蒙的呼召與「弓地」王權的賜予 (The Stela of Nastasen: Amun's Summons and the Gift of Kingship over Kush)
 
 - **文化：** 努比亞／庫什神話（Nubian/Kushite Mythology）

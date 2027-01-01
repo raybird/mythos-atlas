@@ -1,3 +1,9 @@
+---
+type: god
+culture: basque
+layer: sourced
+verification: unverified
+---
 # 索爾金 (Sorgin) — 巴斯克的智慧女巫
 
 - **文化：** 巴斯克神話 (Basque Mythology)

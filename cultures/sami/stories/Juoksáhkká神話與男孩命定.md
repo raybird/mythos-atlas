@@ -1,3 +1,9 @@
+---
+type: story
+culture: sami
+layer: sourced
+verification: suspect
+---
 # Juoksáhkká 神話與男孩命定
 
 - **文化：** 薩米神話 (Sámi Mythology)

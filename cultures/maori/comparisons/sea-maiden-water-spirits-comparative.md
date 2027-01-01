@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: maori
+layer: synthesis
+---
 # 海洋少女與水岸精靈跨文化比較 — 從毛利潘妮亞到全球水靈
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 毛利神話 (Māori Mythology) 為焦點，跨玻里尼西亞、歐洲與非洲
 
@@ -28,7 +35,7 @@
 
 從納皮爾的暗礁到萊茵河畔，海洋少女的故事訴說的是同一種集體焦慮：人類既渴望跨越自然與文明之間的邊界，又畏懼跨越之後無法回頭。毛利潘妮亞以熟食禁忌、taniwha 後裔與暗礁地貌，將此原型母題在地化為紐西蘭東海岸的地景記憶——當今納皮爾 Marine Parade 上張臂望海的潘妮亞塑像，正是這種「回望」情結的現代化身。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Lévi-Strauss, Claude. *Le Cru et le Cuit*. Paris: Plon, 1964. （《生食與熟食》）
 - Orbell, Margaret. *The Illustrated Encyclopedia of Maori Myth and Legend*. Christchurch: Canterbury University Press, 1995.

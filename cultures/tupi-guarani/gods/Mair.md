@@ -1,3 +1,9 @@
+---
+type: god
+culture: tupi-guarani
+layer: sourced
+verification: unverified
+---
 # Mair — 文化英雄與教化者
 
 - **文化：** 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology)

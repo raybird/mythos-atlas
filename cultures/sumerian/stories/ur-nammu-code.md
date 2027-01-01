@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 烏爾那姆法典 (Code of Ur-Nammu) — 最早的成文法典與天上律法
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

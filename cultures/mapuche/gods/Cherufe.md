@@ -1,3 +1,9 @@
+---
+type: god
+culture: mapuche
+layer: sourced
+verification: unverified
+---
 # 切魯菲 (Cherufe) — 馬普切火山熔岩巨怪
 
 - **文化：** 馬普切神話 (Mapuche Mythology)

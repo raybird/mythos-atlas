@@ -1,3 +1,9 @@
+---
+type: god
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # Halki（哈爾基）— 赫梯穀物與園圃之神
 
 - **文化：** 赫梯／胡里安神話（Hittite/Hurrian Mythology）

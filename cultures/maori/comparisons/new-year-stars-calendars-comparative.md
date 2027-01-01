@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: maori
+layer: synthesis
+---
 # 跨文化比較：歲首星象與新年曆法
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -58,7 +65,7 @@
 
 在全球歲首星象中，Matariki 的特殊之處有三：其一，它同時是**星簇神話**（風神之眼）、**曆法錨點**（六月偕日升）與**當代立法**（2022 公共假日）三位一體，跨越神話、天文與政治的領域；其二，它擁有細緻的功能分工系統（九星對應淡水、海洋、地食、天食、雨水、風向、亡靈、願望），是星簇「領域分工」邏輯的全球最高峰；其三，它以「風神之眼」這種**暴力起源**為曆法奠基，與希臘變星神話同構，但比後者更明確地保留了創世衝突作為宇宙秩序來源的敘事。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Mātāmua, Rangi. *Matariki: The Star of the Year*. Wellington: Huia, 2017.
 - Best, Elsdon. *The Astronomical Knowledge of the Māori*. Wellington: Dominion Museum, 1922.

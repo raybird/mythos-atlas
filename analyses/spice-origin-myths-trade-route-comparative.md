@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 守護者與天堂花園：香料起源神話與「香料之路」的跨文化想像
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Guardians and Paradise Gardens: Spice Origin Myths and the Cross-Cultural Imagination of the Spice Route
 
@@ -111,7 +117,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. 希羅多德（Herodotus）．《歷史》（Histories）2.73–76、3.97、3.107–110、3.111．（肉桂鳥、飛蛇守乳香、鳳凰之記述；阿拉伯千塔蘭特乳香年貢）
 2. 亞里斯多德（Aristotle）．《動物誌》（Historia Animalium）9.14（Loeb 616b）．（肉桂鳥築巢於高樹、鉛墜之箭的採集法）

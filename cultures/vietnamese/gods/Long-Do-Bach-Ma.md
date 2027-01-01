@@ -1,3 +1,9 @@
+---
+type: god
+culture: vietnamese
+layer: sourced
+verification: suspect
+---
 # 龍肚神與白馬大王（Long Đỗ / Bạch Mã Đại Vương）——大城的原始地靈與「昇龍」東鎮守護神
 
 - **文化：** 越南神話 (Vietnamese Mythology)

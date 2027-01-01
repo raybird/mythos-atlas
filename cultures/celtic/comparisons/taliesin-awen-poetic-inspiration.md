@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: celtic
+layer: synthesis
+---
 # 跨文化比較：神聖靈感與詩人之液——從威爾斯的 Awen 到北歐詩酒
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -38,7 +45,7 @@
 
 從威爾斯的大鍋到北歐的詩酒，從吠陀的 Soma 到李白杯中的酒，「詩人之液」是歐亞文明共同的神話語言：它把「創作」這個難以言說的過程，化為一個可以被偷、被飲、被贈與的具體之物。威爾斯 awen 的特殊貢獻，在於它以「大鍋—變形—重生」的敘事，完整保留了「靈感必須以死換生」的古老邏輯——詩人的誕生，永遠是舊我的犧牲。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Williams, Ifor. *Chwedl Taliesin*. University of Wales Press, 1957.
 - Ford, Patrick K. *The Mabinogi and Other Medieval Welsh Tales*. University of California Press, 1977.

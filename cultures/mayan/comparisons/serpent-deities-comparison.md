@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 羽蛇神與蛇神跨文化比較 (Feathered Serpent and Serpent Deities: A Cross-Cultural Comparison)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **主題：** 羽蛇／巨蛇神祇在不同文明中的神話意涵
 - **比較對象：** 馬雅、阿茲特克、印度、埃及、中國、北歐、美索不達米亞
@@ -89,7 +96,7 @@
 
 羽蛇神的獨特性在於其克服了世界神話中普遍存在的「天／地」、「鳥／蛇」、「光明／黑暗」的二元對立，使之統一在一個神格中。馬雅人對羽蛇的想像反映了古中美洲文明對矛盾統一的高密度哲學思考——這個概念在其他蛇神傳統中極為罕見。中國龍雖然也是複合生物，但缺乏冥界屬性；印度那伽雖然智慧深厚，但缺乏飛翔能力；埃及的保護蛇與毀滅蛇被嚴格區分。羽蛇神之所以在中美洲文明中佔據如此核心的位置，正是因為它回答了人類最根本的問題：天與地如何溝通？生者與死者如何聯繫？而答案，在羽蛇的鱗片與羽毛之間。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Miller, M. E. & Taube, K. *The Gods and Symbols of Ancient Mexico and the Maya*, Thames & Hudson (1993)
 - Coe, M.D. *The Maya*, 8th ed., Thames & Hudson (2015)

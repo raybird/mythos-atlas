@@ -1,3 +1,9 @@
+---
+type: god
+culture: finno-ugric
+layer: sourced
+verification: unverified
+---
 # 圖里薩斯（Turisas）——芬蘭的戰爭之神（The Karelian God of War）
 
 - **文化：** 芬蘭-烏戈爾神話（芬蘭／塔瓦斯蒂亞地區）

@@ -1,3 +1,9 @@
+---
+type: god
+culture: tupi-guarani
+layer: sourced
+verification: unverified
+---
 # 陶與克蘭娜 (Tau & Keraná)：邪靈與受詛之母——七大怪物之源
 
 - **文化：** 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology)

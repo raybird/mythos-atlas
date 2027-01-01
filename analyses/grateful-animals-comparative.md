@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 恩義動物：跨文化神話中的動物報恩母題
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Grateful Animal: Comparative Mythology of Kindness Repaid
 
@@ -84,7 +90,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Aulus Gellius, *Noctes Atticae* V.14（安德羅克勒斯與獅子——最早完整記錄：荒野拔刺、競技場相認、皇帝赦免）。
 - Aelian, *De Natura Animalium* VII.48（婦人助產母獅、競技場獲獅保護之變體）；Pliny the Elder, *Natural History* VIII.21（埃爾皮斯為獅取喉骨、獅日後供獵物）。

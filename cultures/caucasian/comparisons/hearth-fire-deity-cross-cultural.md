@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: caucasian
+layer: synthesis
+---
 # 聖火爐神跨文化比較：從高加索 Safa 到希臘 Hestia
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 高加索神話 vs 希臘 vs 羅馬 vs 印度 vs 中國 vs 斯拉夫 vs 日本
 
@@ -51,7 +58,7 @@
 
 從高加索的 Safa 到日本的竈神，爐神是跨文化神話中最「安靜」的一群——他們不像 Zeus 或索爾那樣引人注目，卻是每個文明最不可或缺的守護者。高加索的 Safa 為我們提供了一個獨特的視角：當其他文化的爐神逐漸被邊緣化（如 Hestia 在希臘萬神殿中的「沉默」地位），Safa 仍然活躍在納爾特人的日常生活中——他的公牛形象出現在每一戶的爐灶旁，他的名字被用來祝禱家庭的平安。這種「活著的爐神」傳統在全球範圍內極為罕見，使高加索的 Safa 為理解古代歐亞大陸的爐火崇拜提供了不可替代的窗口。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Dumézil, Georges. *Mythes et dieux des Indo-Européens* (1930)——印歐三功能理論中的爐火功能
 - Colarusso, John. *Nart Sagas from the Caucasus* (2002)——Safa 在納爾特史詩中的角色

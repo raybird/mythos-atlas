@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: celtic
+layer: synthesis
+---
 # 三相女神跨文化比較：Brígit–Boann–Morrígan 與全球 Triformis
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 凱爾特神話 (Celtic Mythology) — 蓋爾語愛爾蘭為主，兼及高盧 Matres
 - **比較母題：** 三相／三重女神（triformitas, triplicity, triunity）
@@ -86,7 +93,7 @@ Robert Graves 在《白女神》（*The White Goddess*, 1948）中提出的「�
 
 **結論**：蓋爾的三相系統是**真實的**，但它是「功能三分」與「形態三分」，不是「生命階段三分」。把它等同於希臘的 Triformis 或 Graves 的模型，是一種反向誤讀——後者是把晚期地中海詮釋讀回早期愛爾蘭。方法論上的教訓是：使用「三相女神」一詞時，必須先標明用的是哪一類結構（職能／形態／界域／時序／年齡），否則比較會在第一個表格列就失準。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Graves, Robert (1948). *The White Goddess: A Historical Grammar of Poetic Myth*. London: Faber & Faber.
 - Gantz, Jeffrey (1981). *Early Irish Myths and Sagas*. Dublin: Four Courts Press. ——〈Cath Maige Tuired〉中 Morrígan 三形的文本。

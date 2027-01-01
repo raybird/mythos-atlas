@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 斷之權：剪刀、生命線與被發明的分離——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Power to Sever: Scissors, the Thread of Life, and the Invented Act of Separation in Cross-Cultural Myth
 
@@ -122,7 +128,7 @@ Bradley Patten 1946 的胚胎學表述被 Buckner 引為起點：「隨著臍帶
 2. **剃髮不是普世「謙卑」符號。** 希臘羅馬的剃髮是奴隸標記，教會把它改為神職冠冕；佛教是放棄身分，清朝是強加身分，辛亥是撕去身分。所謂「宗教剃髮皆象徵謙遜」是把四種相反文法壓成一張標籤。
 3. **現代剪刀取代了刀材，未取代刀的意義。** 非洲診所的剪刀使用率高達 95.5%，但黑線、唾液、鹽、母乳仍被使用；Mbuti 的父親仍須「用自己的刀」。醫療化只是把判決權從儀式專家移交給器械，分離仍然需要被講述、被保存、被安置。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Hesiod, *Theogony*, 218–219（Moirai 給人善惡之份）。
 2. Homer, *Iliad*, 24.209；*Odyssey*, 7.197（生命線與 Klôthes）。

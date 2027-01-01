@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 聖婚（Hieros Gamos）：神聖婚姻的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -60,7 +66,7 @@
 
 此外，聖婚一詞出自希臘，拿它描述其他地區時帶有分類上的預設。蘇美文本自有其詞彙與場合，中國始祖婚屬起源敘事，先知書屬論辯文字。使用統一術語便於並列，但每一例仍應先照自己的脈絡理解，再討論相似之處。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Nissinen, Martti, and Risto Uro, eds. *Sacred Marriages*. Eisenbrauns, 2008.
 2. Lapinkivi, Pirjo. *The Sumerian Sacred Marriage in the Light of Comparative Evidence*. SAAS 15, 2004.

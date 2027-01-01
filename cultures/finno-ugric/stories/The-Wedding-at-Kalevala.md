@@ -1,3 +1,9 @@
+---
+type: story
+culture: finno-ugric
+layer: sourced
+verification: unverified
+---
 # 卡勒瓦拉的婚宴 (The Wedding Feast at Kalevala)
 
 - **文化：** 芬蘭-烏戈爾神話 (Finno-Ugric Mythology)

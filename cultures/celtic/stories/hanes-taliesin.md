@@ -1,3 +1,9 @@
+---
+type: story
+culture: celtic
+layer: sourced
+verification: unverified
+---
 # 塔利埃辛的故事 (Hanes Taliesin)
 
 - **文化：** 凱爾特神話 (Celtic Mythology) — 威爾斯神話

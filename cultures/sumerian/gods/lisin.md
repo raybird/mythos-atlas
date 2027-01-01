@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # Lisin — 瘟疫、眼淚與疾病之神
 
 Lisin（利辛，蘇美語 LÍL-sì-sá）是蘇美萬神殿中掌管瘟疫、疾病與悲傷之淚的神祇。他常被視為 Nergal（內爾伽勒，冥界與戰爭之神）的兄弟或副手，在蘇美醫咒與哀歌文獻中反覆出現，是理解古代美索不達米亞疾病觀與醫療實踐的關鍵角色。

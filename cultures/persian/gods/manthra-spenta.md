@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 聖言曼怛羅 (Manthra Spenta)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

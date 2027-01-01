@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 七金剛鸚鵡的隕落——英雄雙子之戰 (The Defeat of Vucub Caquix / Seven Macaw)
 
 - **文化：** 馬雅神話 (Mayan Mythology)

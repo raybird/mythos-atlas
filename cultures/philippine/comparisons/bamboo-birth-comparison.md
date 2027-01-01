@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: philippine
+layer: synthesis
+---
 # 竹生人神話的跨文化比較 (Bamboo-Birth Myths: A Comparative Study)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 菲律賓神話 (Philippine Mythology)
 
@@ -49,7 +56,7 @@
 
 竹生人神話是南島語系最獨特的神話標誌之一，與竹子作為日常生活核心材料的物質文化密不可分。菲律賓（Malakas 與 Maganda）與馬來西亞版本保存了最完整的「竹子為全人類起源」的敘事，而日本與中國版本則將竹子降級為「特殊人物的誕生地」。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Jocano, F.L. *Philippine Mythology*, 1969
 - Demetrio, F.R. *Philippine Myths and Folklore*, 1990

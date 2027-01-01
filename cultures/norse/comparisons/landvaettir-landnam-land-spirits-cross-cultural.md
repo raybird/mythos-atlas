@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: norse
+layer: synthesis
+---
 # 北歐土地靈（Landvættir）與取土立國——地景守護靈的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 北歐／冰島（Norse／Icelandic）
 - **核心概念：** landvættir（土地靈）、landnám（取土定居）、Úlfljótslǫg（烏爾夫約特法）、níðstöng（羞辱之竿）、地景契約
@@ -59,7 +66,7 @@
 - Snorri Sturluson, *Heimskringla*：*Óláfs saga Tryggvasonar*（四位守護者）
 - *Grágás* 與挪威 *Gulathing* 法（禁止墳塚、樹林、瀑布之祭）
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Benediktsson, Jakob (ed.). *Landnámabók*. Íslenzk fornrit I. Reykjavík: Hið íslenzka fornritafélag, 1986.
 2. Þorgilsson, Ari, and Thomas Ellwood (trans.). *Íslendingabók / The Book of the Settlement of Iceland*. Kendal, 1898.

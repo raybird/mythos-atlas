@@ -1,3 +1,9 @@
+---
+type: god
+culture: tupi-guarani
+layer: sourced
+verification: unverified
+---
 # 尤魯帕里 (Jurupari / Yurupary) — 神聖律法者與秘密儀式之神
 
 - **文化：** 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology)

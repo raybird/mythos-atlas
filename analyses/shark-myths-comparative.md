@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 鯊魚神話跨文化比較：從大洋洲守護神到海洋倫理的仲裁者
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## A Cross-Cultural Comparative Study of Shark Myths
 
@@ -87,7 +93,7 @@
 
 鯊魚神話提供了一個罕見的對照案例：同一個生物，在大洋洲被尊為祖先與仲裁者，在舊大陸神話中則幾乎缺席。這並非生物學事實的差異，而是世界觀的差異——海洋文明的鯊魚神話以「親屬」與「契約」為核心結構，農業文明則以「怪物」與「鎮壓」（chaoskampf）為核心結構。當大洋洲的鯊魚神話出現討伐敘事（如 Tūtaeporoporo、Nanaue），其前提也必然是「鯊魚違背了與人的約定」——怪物化不是起點，而是背叛的後果。鯊魚於是成為一面鏡子：一個文化如何想像頂級掠食者，正是它如何看待自己與自然之間契約的最佳指標。在鯊魚數量急遽下降的今天，大洋洲神話中「人餵養鯊魚、鯊魚護衛人」的互惠圖像，或許比任何生態數據都更早地指出了共存的可能。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Beckwith, M. W. "Hawaiian Shark Aumakua." *American Anthropologist*, 19(4): 503–517, 1917.
 - Beckwith, M. W. *Hawaiian Mythology*. Honolulu: University of Hawai'i Press, 1940.

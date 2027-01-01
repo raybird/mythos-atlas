@@ -1,3 +1,10 @@
+---
+type: culture
+culture: mesopotamian
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 美索不達米亞神話 (Mesopotamian Mythology)
 
 - **區域：** 兩河流域

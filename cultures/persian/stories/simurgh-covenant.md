@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 西莫夫的盟約：神鳥與人間英雄 (Simurgh's Covenant / عهد سیمرغ)
 
 - **文化：** 波斯神話

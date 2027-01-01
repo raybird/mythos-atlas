@@ -1,3 +1,10 @@
+---
+type: god
+culture: inuit
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 托爾納蘇克 (Tornarsuk / Torngarsuk)
 
 - **文化：** 因紐特神話 (Inuit Mythology)，格陵蘭與拉布拉多

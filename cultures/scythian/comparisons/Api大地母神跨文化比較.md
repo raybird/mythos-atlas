@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: scythian
+layer: synthesis
+---
 # Api — 大地母神跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -60,7 +67,7 @@ Api 與 Tabiti（至高火女神）在斯基泰萬神殿中可能代表同一女
 | 水與大地 | Api 同時掌管 | Gaia 含礦藏 | Prithvi 含水源 | Anahita（水女神） | 后土+河伯 |
 | 年度祭祀 | 傾倒牛奶蜂蜜 | Panathenaea | Prithvi Sukta | — | 社稷祭祀 |
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Herodotus, *Histories* 4.59（斯基泰天地父母記述）
 - Dumézil, G. *Mitra-Varuna* (1948) — 印歐天地對偶比較

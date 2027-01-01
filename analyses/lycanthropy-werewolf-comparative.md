@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 化狼神話與戰士祕儀：跨文化比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Lycanthropy and Werewolf Myths: A Cross-Cultural Analysis
 
@@ -92,7 +98,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Adkins, C. D. (2023). Carnivore Incarnate: Wicked Wolves and Noble Bears in Norse Tales of Shape-Shifting. *Preternature*, 12(1), 1-28.
 - de Groot, J. J. M. (1901). *The Religious System of China*. Vol. 4. Brill.

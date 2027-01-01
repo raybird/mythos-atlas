@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: maori
+layer: synthesis
+---
 # 海洋神祇跨文化比較：從毛利 Tangaroa 到全球海洋崇拜
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -57,7 +64,7 @@
 
 海洋神話是人類文明最古老的共同遺產之一。無論是毛利的航海者、希臘的水手、北歐的維京人還是因紐特的捕鯨者，他們都面對著同一片浩瀚的海洋，發展出了相似卻各具特色的神話體系。毛利海洋神話以其獨特的航海整合性、鯨魚神聖化與自然和諧理念，為全球海洋崇拜研究提供了珍貴的視角。在當代海洋生態面臨嚴重威脅的背景下，重溫這些古老的海洋神話——尤其是毛利文化中「與海洋對話而非征服」的理念——對於我們重新思考人與海洋的關係具有深刻的啟示意義。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Eliade, Mircea. *Patterns in Comparative Religion*. London: Sheed and Ward, 1958.
 - Campbell, Joseph. *The Masks of God: Primitive Mythology*. New York: Viking, 1959.

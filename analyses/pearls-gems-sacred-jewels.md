@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 珍珠、寶石與靈玉：跨文化神聖珍寶神話比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Pearls, Gems, and Sacred Jewels: A Cross-Cultural Comparative Analysis
 
@@ -92,7 +98,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. 《古事記》上卷，海神綿津見與潮滿珠潮干珠傳承
 2. 《日本書紀》卷第二，神代下潮汐寶珠記事

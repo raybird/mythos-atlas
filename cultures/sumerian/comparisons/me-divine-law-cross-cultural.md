@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 蘇美 Me 與跨文化神聖法則比較 (Sumerian ME and Global Divine Law Concepts)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 蘇美神話 (Sumerian Mythology)
 
@@ -61,7 +68,7 @@
 
 蘇美的 Me 概念在古代近東宗教思想中獨樹一格——它將文明的所有層面濃縮為具體的、可傳遞的神聖物件，使「文明」本身成為一種可以被擁有、被爭奪的資源。這種具體性與古埃及 Ma'at 的抽象性、印度 Ṛta 的宇宙性、中國天命的道德性、希臘 Themis 的原理性形成鮮明的光譜對比。Me 的神話在〈伊南娜與恩基〉中得到了最完整的敘事表達——這段神話不僅是宗教文本，更是蘇美人對「文明起源」的哲學回答：文明不是人類的發明，而是神的恩賜；獲得文明不是透過努力，而是透過機智、勇氣與眾神的恩寵。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Kramer, S.N. *The Sacred Marriage Rite: Aspects of Faith, Myth, and Ritual in Ancient Sumer*. Indiana University Press, 1969.
 - 饒宗頤〈「ME」考——蘇美文明與中國上古文明的比較〉,《中國文化研究所學報》, 1994.

@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # Oduduwa 創世與約魯巴王朝起源 (Oduduwa: Creation and the Yoruba Kingdom)
 
 - **文化：** 約魯巴神話

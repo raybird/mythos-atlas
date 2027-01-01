@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 不安的亡魂：跨文化幽靈神話比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -84,7 +90,7 @@
 
 跨文化幽靈神話展現了一個深層的悖論：**幽靈既是生者對死亡恐懼的投射，也是生者對死者依戀的延續**。亞洲的餓鬼與歐洲的 revenant 代表了這個悖論的兩個極端——前者強調生者的愧疚（我供養不足），後者強調生者的恐懼（他回來害我）。但兩者在結構上互補：都是對「死亡不是終點」這個普遍直覺的不同回應。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Johnston, S. I. (1999). *Restless Dead: Encounters Between the Living and the Dead in Ancient Greece*. University of California Press.
 - Caciola, N. (1996). "Wraiths, Revenants and Ritual in Medieval Culture." *Past & Present*, 152, 3–45.

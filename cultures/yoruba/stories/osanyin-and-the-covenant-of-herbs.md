@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 奧薩因與百草之約 (Òṣanyìn àti Májẹ̀mú Ewé)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

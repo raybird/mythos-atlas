@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 聖約之力：Ìkìlọ̀ 的神話與實踐 (The Covenant of Ìkìlọ̀)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 煉金術：中國金丹術、印度 Rasāyana 與西方 Hermetism 的比較神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -109,7 +115,7 @@
 
 煉金術的神話學本質，在於它將宇宙、身體、金屬三者視為同一個轉化過程的不同層次。中國的「天地為爐鼎、陰陽為炭」、印度的「肉身是丹爐、氣脈是丹道」、西方的「下界即上界的縮影」——三者共享一套宏觀宇宙與微觀宇宙的對應神話（macrocosm-microcosm correspondence）。煉金術之所以不能被簡化為「前科學的化學誤解」，正是因為在神話學的視角下，它是人類最持續、最有體系的宇宙論實踐——一種將神話付諸行動的儀式。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Pregadio, F. (2006). *Great Clarity: Daoism and Alchemy in Early Medieval China*. Stanford University Press.
 - Pregadio, F. (2012). *The Seal of the Unity of the Three: A Study and Translation of the Cantong qi*. Golden Elixir Press.

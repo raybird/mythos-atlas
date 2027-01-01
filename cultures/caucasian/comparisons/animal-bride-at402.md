@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: caucasian
+layer: synthesis
+---
 # 動物新娘母題（ATU 402）跨文化比較 — 從納爾特青蛙新娘說起
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **主題：** 動物新娘（Animal Bride）、異界婚、禁忌與分離
 - **核心文本：** 高加索納爾特史詩中的 Khamyts 與 Bytsenon 青蛙新娘
@@ -46,7 +53,7 @@
 
 動物新娘母題橫跨歐亞大陸，從高加索的蛙皮新娘到斯拉夫的青蛙公主、從天鵝處女到海豹女，共享「異界妻、皮囊禁忌、分離、尋妻」的深層骨架。納爾特版本的特殊價值在於：它將此國際母題嵌入高加索特有的氏族—世仇倫理之中，並以「從父背誕生」的英雄奇蹟收尾，成為研究東歐—高加索民間敘事交流的關鍵文本。Georges Dumézil 亦曾指出此類異界婚故事與印歐英雄譜系的神話功能相關，顯示動物新娘母題不僅是通俗童話，更是印歐神話比較的重要環節。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Aarne, A., Thompson, S., & Uther, H.-J. *The Types of International Folktales: A Classification and Bibliography*（ATU 400–402）. FF Communications, 2004
 - Thompson, S. *Motif-Index of Folk-Literature*（D361.1；B652）. Indiana University Press, 1955–1958

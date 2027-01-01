@@ -1,3 +1,9 @@
+---
+type: god
+culture: scythian
+layer: sourced
+verification: unverified
+---
 # Dithagoia（迪薩戈伊亞）——斯基泰王室女神
 
 ## 基本資訊

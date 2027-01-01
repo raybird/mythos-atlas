@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 奧索西與白色穿山甲的秘密 (Oshossi and the Secret of the White Pangolin)
 
 - **文化：** 約魯巴神話

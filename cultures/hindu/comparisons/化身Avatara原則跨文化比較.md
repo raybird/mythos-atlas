@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: hindu
+layer: synthesis
+---
 # 化身（Avatāra）原則的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 印度神話（Hindu Mythology）為核心，跨多文明比較
 
@@ -77,7 +84,7 @@ Avatāra（梵語：अवतार，意為「下降」或「降臨」）是印
 | 瑞典 | 創世英雄 | 有限 | 創造/修復世界 | 回歸神界 |
 | 埃及 | 王權神授 | 一代 | 維持 Ma'at | 法老死後成為歐西里斯 |
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Clooney, F. X. (2010). *Comparative Theology: Deep Learning Across Religious Borders*. Wiley-Blackwell.（跨宗教化身概念比較）
 - Doniger, W. (2009). *The Hindus: An Alternative History*. Penguin Press.（十大化身的文化歷史分析）

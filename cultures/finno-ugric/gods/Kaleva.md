@@ -1,3 +1,9 @@
+---
+type: god
+culture: finno-ugric
+layer: sourced
+verification: unverified
+---
 # 卡勒夫（Kaleva）— 芬蘭與愛沙尼亞的始祖巨人
 
 - **文化：** 芬蘭—烏戈爾神話（Finno-Ugric Mythology，芬蘭／愛沙尼亞／卡累利阿）

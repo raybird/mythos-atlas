@@ -1,3 +1,9 @@
+---
+type: story
+culture: tupi-guarani
+layer: sourced
+verification: unverified
+---
 # 陶與克蘭娜的詛咒：七大怪物的誕生 (The Curse of Tau and Keraná)
 
 - **文化：** 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology)

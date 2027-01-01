@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: etruscan
+layer: synthesis
+---
 # Apulu（Aplu）與跨文化預言之神比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)
 
@@ -26,7 +33,7 @@ Aplu 在伊特魯里亞萬神殿中的位置，體現了伊特魯里亞人對「
 
 羅馬人繼承了伊特魯里亞對阿波羅的崇拜，但轉向其希臘形式——羅馬的阿波羅神殿多建於醫療與治病脈絡，這正是伊特魯里亞 Aplu 的治療功能在羅馬的延伸。西塞羅在《論占卜》中詳細記載了伊特魯里亞的占卜系統，顯示羅馬知識分子對伊特魯里亞「預言神學」的敬畏與批判並存。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Cicero. *De Divinatione*（西塞羅《論占卜》）
 - De Grummond, N. T. *Etruscan Myth, Sacred History, and Legend*. University of Pennsylvania Museum, 2006

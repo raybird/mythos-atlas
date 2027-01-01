@@ -1,3 +1,10 @@
+---
+type: god
+culture: maori
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Tāne-mahuta — 毛利森林之神
 
 - **文化：** 毛利神話 (Māori Mythology)

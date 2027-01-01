@@ -1,3 +1,9 @@
+---
+type: story
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # 蛤蟆鳴冤：蛤蟆是玉帝的舅舅（Con Cóc Là Cậu Ông Trời）
 
 - **文化：** 越南神話 (Vietnamese Mythology)

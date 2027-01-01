@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 吉爾伽美什與阿加——城邦民主的史詩見證
 
 - **文化：** 蘇美爾神話 (Sumerian Mythology)

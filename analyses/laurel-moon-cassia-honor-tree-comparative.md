@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 桂冠與折桂：月桂／桂樹作為榮譽與功名之樹的跨文化神話比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Laurel and the Cassia: Cross-Cultural Myths of the Tree of Honour and Success
 
@@ -98,7 +104,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. 奧維德（Ovid）．《變形記》（*Metamorphoses*）I.438–567．英譯 Mary M. Innes (Penguin)；Anthony S. Kline 線上譯本。
 2. 保薩尼亞斯（Pausanias）．《希臘志》（*Description of Greece*）9.10.4（底比斯負桂者）、10.5.9（德爾斐月桂神廟）、10.7.4（皮提亞桂冠）。

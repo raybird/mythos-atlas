@@ -1,3 +1,9 @@
+---
+type: story
+culture: greek
+layer: sourced
+verification: unverified
+---
 # 阿基里斯之怒 (The Wrath of Achilles)
 
 - **文化：** 希臘神話 (Greek Mythology)

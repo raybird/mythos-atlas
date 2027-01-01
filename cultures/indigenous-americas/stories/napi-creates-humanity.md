@@ -1,3 +1,9 @@
+---
+type: story
+culture: indigenous-americas
+layer: sourced
+verification: unverified
+---
 # 納皮造人與野牛的誕生 — 黑腳族的黏土創世
 
 - **文化：** 美洲原住民神話（黑腳聯盟 Blackfoot Confederacy：Siksika、Kainai、Piikani）

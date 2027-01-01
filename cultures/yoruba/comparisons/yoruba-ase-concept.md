@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 跨文化比較：Àṣẹ——約魯巴的神聖權能與世界生命力的對話
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 約魯巴神話／全球比較
 
@@ -49,7 +56,7 @@ Ase 與 De 的核心差異是道德性：De 始終帶有道德內涵——「有
 
 Àṣẹ 在比較宗教學中佔有獨特的地位——它是少數同時涵蓋「語言實現力」「宇宙生命力」與「神聖權威」三個面向的單一概念。在波利尼西亞，這三種力量被分散到 Mana、Tapu 與 Karakia（祈禱）中；在中國，分散到 Qi、De 與言靈式的咒語傳統中；在印度，則分別由 Shakti、Dharma 與 Mantra 承載。約魯巴將三者在一個詞中統一——這反映了約魯巴文化對語言本質的獨特理解：說出來的話語，就是行動。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Idowu, E. Bolaji. *Olódùmarè: God in Yoruba Belief*. Longman, 1962.
 - Thompson, Robert Farris. *Flash of the Spirit*. Vintage, 1984.

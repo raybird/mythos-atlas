@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: maori
+layer: synthesis
+---
 # 全球洪水神話中的毛利版本——大水敘事與跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 毛利神話／比較神話學
 - **比較對象：** 美索不達米亞、希伯來、希臘、印度的洪水敘事
@@ -39,7 +46,7 @@ Tāwhaki 被姻親兄弟謀害未死，之後在高山上建起設防的村落�
 
 另需留意，十九世紀的記錄者常帶著聖經框架尋找「大洪水」，毛利資料中看似相近的措辭，不一定代表原本就有全球性洪水的觀念。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Grey, George. *Polynesian Mythology and Ancient Traditional History of the New Zealand Race*. John Murray, 1855，第一章與第三章。
 - Orbell, Margaret. *The Illustrated Encyclopedia of Māori Myth and Legend*. Canterbury University Press, 1995.

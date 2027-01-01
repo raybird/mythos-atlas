@@ -1,3 +1,9 @@
+---
+type: god
+culture: maori
+layer: sourced
+verification: suspect
+---
 # Pākea — 毛利白鯨之神
 
 - **文化：** 毛利神話 (Māori Mythology)

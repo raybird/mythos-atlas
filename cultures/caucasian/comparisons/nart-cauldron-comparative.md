@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: caucasian
+layer: synthesis
+---
 # 納爾特魔法鍋 Nartyamonga 的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 高加索神話 vs 凱爾特 vs 希臘 vs 印度 vs 日本
 
@@ -44,7 +51,7 @@
 
 Nartyamonga 不僅是魔法器物——它是納爾特社會的核心象徵。英雄們圍鍋而坐，鍋自動區分勇士與懦夫，反映納爾特社會對「英雄價值」的極端重視。掌管鍋的 Satanaya 同時是納爾特人的智慧母親——她的權力在於決定誰能飲宴。在奧塞提亞傳統中，Uatsamonga 名稱中的「Uats」指向某種神聖誓言，暗示這口鍋最初具有法律／審判功能：在鍋前發誓等同於最嚴肅的神聖誓言。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Colarusso, John. *Nart Sagas from the Caucasus*. Princeton University Press, 2002.
 - Littleton, C. Scott. "The Holy Grail, the Cauldron of Annwn, and the Nartyamonga: A Further Note on the Sarmatian Connection." *Journal of American Folklore*, Vol. 92, No. 365, 1979, pp. 326-333.

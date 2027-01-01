@@ -1,3 +1,9 @@
+---
+type: god
+culture: sami
+layer: sourced
+verification: unverified
+---
 # 霍拉加勒斯 (Horagalles / Tordöm / Thurribom)
 
 - **文化：** 薩米神話 (Sami Mythology)

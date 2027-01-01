@@ -1,3 +1,9 @@
+---
+type: god
+culture: slavic
+layer: sourced
+verification: unverified
+---
 # 沃佳諾伊 (Vodyanoy) — 水靈公爵
 
 - **文化：** 斯拉夫神話 (Slavic Mythology)

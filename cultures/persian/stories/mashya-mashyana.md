@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 瑪什亞與瑪什亞娜——波斯神話的第一對人類
 
 - **文化：** 波斯神話（Persian / Zoroastrian Mythology）

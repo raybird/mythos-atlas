@@ -1,3 +1,9 @@
+---
+type: god
+culture: maori
+layer: sourced
+verification: unverified
+---
 # 馬胡伊卡 (Mahuika) — 毛利火之女神
 
 - **文化：** 毛利神話 (Māori Mythology)

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖腰帶：跨文化神話中的力量、誘惑與王權之帶
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -65,7 +71,7 @@
 
 同樣，新羅玉帶與中國官員的玉帶外形用語相近，前者是瑞應故事中的王寶，後者多屬依品級佩用的服制，不宜混同。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Snorri Sturluson. *Edda: Gylfaginning* 21；*Skáldskaparmál*.
 2. Homer. *Iliad* 14.214–221; Apollodorus 2.5.9.

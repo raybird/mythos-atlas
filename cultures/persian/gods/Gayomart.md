@@ -1,3 +1,10 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 伽約馬特 (Gayōmart)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

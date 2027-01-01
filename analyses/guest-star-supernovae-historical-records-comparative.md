@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 客星：歷史超新星的跨文化觀測與神話詮釋 (Guest Stars: Cross-Cultural Observations and Mythological Interpretations of Historical Supernovae)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 > 前言：本文以東亞「客星」概念為軸，比較一百年間中國、日本、阿拉伯、歐洲及美洲原住民對數次歷史超新星（SN 185、1006、1054、1181、1572、1604）的觀測傳統與意義賦予之差異。
 
@@ -69,7 +75,7 @@
 
 客星——天上的過客——以五次盛大造訪串起了東亞的行政天文學、阿拉伯的星占精密傳統、歐洲的修道院編年與美洲的岩石畫布。它們在同一片星空下被仰望，卻因觀測制度、星占系統與書寫習慣之異，而被記為「國之大賢」「災疫之兆」「驚恐之象」與「新月旁的亮點」。**當現代天文學透過蟹狀星雲回首千年，它得到的不是星辰的回答，而是人類文明如何分別面對同一道天光的完整答卷**。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Stephenson, F. R. & Green, D. A., *Historical Supernovae and their Remnants*（Oxford, 2002）
 - Stephenson, F. R., "SN 1006: the brightest supernova," *Astronomy & Geophysics* 51（2010）

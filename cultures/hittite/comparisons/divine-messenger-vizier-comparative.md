@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: hittite
+layer: synthesis
+---
 # 神界信使與宰相（Divine Messenger / Sukkal）跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 赫梯—胡里安為軸的跨文化比較
 - **主題：** 眾神宮廷中的傳令官、宰相與請願者
@@ -33,7 +40,7 @@
 
 從 Ḫattuša 的泥板到約魯巴的路口，神界信使是人類對「溝通如何可能」的神話回答：秩序世界需要制度化的傳聲筒（sukkal、Thoth），而制度的裂縫處則需要冒險的請願者（Ninshubur、Hermodr）與狡獪的中介者（Eshu、Hermes）。赫梯文獻的價值在於保存了最完整的「官僚化神界」，讓我們看見神話如何把帝國的行政日常昇華為宇宙結構。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Harry A. Hoffner Jr., *Hittite Myths*, Atlanta: Scholars Press, 1998.
 - Volkert Haas, *Geschichte der hethitischen Religion*, Leiden: Brill, 1994.

@@ -1,3 +1,9 @@
+---
+type: god
+culture: african
+layer: sourced
+verification: unverified
+---
 # Nomkhubulwane（諾姆庫布爾瓦妮）
 
 - **文化：** 非洲諸神話 (African Mythologies) — 祖魯 (Zulu)

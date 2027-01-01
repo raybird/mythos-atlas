@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: polynesian
+layer: synthesis
+---
 # 雪與冰之神跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -46,7 +53,7 @@
 - Poliahu 的婚禮故事中，繩索結冰象徵生命的「凍結」
 - 雪女在日本民間故事中常在冬夜出現，要求旅人承諾不再見面（類似閻限試煉）
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Davidson, H. R. E. (1964). *Gods and Myths of Northern Europe*. Penguin Books.
 - Eliade, M. (1958). *Patterns in Comparative Religion*. Sheed & Ward.

@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 豪瑪的發現 (Haoma Discovery)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

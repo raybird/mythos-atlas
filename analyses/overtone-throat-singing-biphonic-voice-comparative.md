@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 聲之兩層：泛音、喉音與被聽見的自然——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、論題與三條否定性起點
 
@@ -101,7 +107,7 @@ Britannica 指出，圖瓦人對風格的細分最為發達，次風格或描摹
 
 第三，**現代並未去神話化，而是換了一套神話**。二〇〇九與二〇一〇兩次 UNESCO 登錄、國族品牌的塑造、世界音樂舞台與新時代朝聖，把「鳥教人唱」改寫成「遺產證明民族」；Pegg 的「本體論的音樂性」概念反而提醒我們：泛音不是脱離生活的音響，而是遊牧、山脈、草原、牲畜與祖先共同發聲的方式。當 Hefele 讓基音也開始移動時，我們看見的不只是新技巧，而是把所有「不變的底層」都重新打開的當代神話。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Pegg, Carole. "Throat-singing." *Encyclopaedia Britannica*. https://www.britannica.com/art/throat-singing
 2. Pegg, Carole. "Mongolian conceptualizations of overtone singing (xöömii)." *British Journal of Ethnomusicology* 1 (1992): 31–54. https://www.tandfonline.com/doi/abs/10.1080/09681229208567199

@@ -1,3 +1,10 @@
+---
+type: god
+culture: philippine
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 瑪麗安·馬基林 (Mariang Makiling)
 
 - **文化：** 菲律賓神話 (Philippine Mythology)

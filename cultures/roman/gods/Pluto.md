@@ -1,3 +1,10 @@
+---
+type: god
+culture: roman
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Pluto 與 Dis Pater：羅馬的冥界之主
 
 Pluto 是希臘語 Ploutōn 的拉丁形式，是哈迪斯 (Hades) 的敬稱，與 ploutos（財富）相關。羅馬人另稱冥王為 Dis Pater，Orcus 則指冥界之主或死亡本身。

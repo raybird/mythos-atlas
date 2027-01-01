@@ -1,3 +1,10 @@
+---
+type: god
+culture: nubian
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # 安赫爾（Anhur）— 把遠方女神帶回來的戰神
 
 - **文化：** 埃及神話（與努比亞相關）

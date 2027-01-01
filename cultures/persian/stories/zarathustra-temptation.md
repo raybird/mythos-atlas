@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 瑣羅亞斯德的誘惑 (Zarathustra's Temptation)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

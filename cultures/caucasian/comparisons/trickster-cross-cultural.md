@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: caucasian
+layer: synthesis
+---
 # 搗蛋神跨文化比較：Syrdon、Loki、Eshu、Coyote 與 Hermes
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 高加索神話 vs 北歐神話 vs 約魯巴神話 vs 美洲原住民 vs 希臘神話
 
@@ -45,7 +52,7 @@ Syrdon 與 Loki 則偏向後者——他們的主要動機不是創造而是復�
 
 搗蛋神不是壞人——他們是秩序的影子。沒有 Syrdon，納爾特的英雄就無法顯現勇氣與尊嚴；沒有 Loki，北歐諸神就無法彰顯秩序與犧牲的價值；沒有 Coyote，人類就無法理解混亂中的創造力。搗蛋神告訴我們：每個文明都需要一個能夠打破規則的聲音，即使打破規則的代價是毀滅性的。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Dumézil, Georges. *Mythes et dieux des Germains*. 1939.（Syrdon 與 Loki 的系統比較）
 - Radin, Paul. *The Trickster: A Study in Native American Mythology*. 1956.（搗蛋神原型的奠基之作）

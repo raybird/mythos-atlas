@@ -1,3 +1,9 @@
+---
+type: story
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # 克里特的宙斯之墓 — 一位會死的眾神之王
 
 - **文化：** 米諾斯／克里特神話 (Minoan / Cretan)

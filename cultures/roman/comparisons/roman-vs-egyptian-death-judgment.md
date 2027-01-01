@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: roman
+layer: synthesis
+---
 # 跨文化比較：羅馬與埃及的死後審判神話
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -109,7 +116,7 @@
 - 埃及的心臟稱量 → 基督教的良心審判
 - 羅馬的 Obolus → 基督教的临终圣事
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - 《死者之書》（Book of the Dead），雷蒙德·福克（Raymond O. Faulkner）英譯本
 - 維吉爾《埃涅阿斯紀》卷六（Aeneas 的冥界之旅）

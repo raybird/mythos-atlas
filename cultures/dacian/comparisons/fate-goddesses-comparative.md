@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: dacian
+layer: synthesis
+---
 # 命運女神跨文化比較：烏爾西托亞蕾與紡織命定的三姊妹 (Fate Goddesses in Cross-Cultural Perspective: Ursitoare and the Weaving Triads)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 達基亞/羅馬尼亞神話 (Dacian/Romanian Mythology)
 
@@ -33,7 +40,7 @@
 
 從喀爾巴阡山的小屋到希臘的奧林帕斯、北歐的世界樹，命運三女神以幾乎不變的「三姊妹紡織生命之線」圖像統治了歐亞大陸的民間想像。羅馬尼亞 Ursitoare 作為達基亞、拉丁與斯拉夫傳統的交匯點，既是這個普世母題的最南端見證者，也以其家庭化的親近形象為這個古老主題提供了最溫暖的變體。她的存在證明：無論文明如何分化，人類面對「生命由誰裁定」這個終極問題時，最終都傾向於想像三位持著紡錘的婦人，在夜幕中悄然降臨。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Mircea Eliade《Patterns in Comparative Religion》（1958，命運與紡織章節）
 - Simion Florea Marian《Nașterea la români》（羅馬尼亞人出生習俗）

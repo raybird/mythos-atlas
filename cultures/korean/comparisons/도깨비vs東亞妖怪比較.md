@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: korean
+layer: synthesis
+---
 # 한국 도깨비 vs 동아시아 요괴·요怪 비교（Korean Dokkaebi vs East Asian Supernatural Beings）
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 前言
 
@@ -54,7 +61,7 @@
 - 人妖禁忌之戀
 - 東亞超自然存在比較
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 金在上述《한국 도깨비 연구》（韓國學中央研究院，2010）
 - 任東權《韓國巫俗研究》（集文堂，1980）

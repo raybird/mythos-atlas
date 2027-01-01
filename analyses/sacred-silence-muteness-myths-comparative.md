@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖的沉默：禁語與無聲的跨文化神話分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Sacred Silence: Vows, Muteness and the Power of Not-Speaking in World Mythology
 
@@ -86,7 +92,7 @@
 
 沉默在神話中不是聲音的缺席，而是另一種形式的語言——更具力量、更加危險、更接近神聖的「話」。印度的牟尼以沉默說話，畢達哥拉斯的學生以沉默學習，哈爾波克拉特斯以沉默保護神聖知識，菲洛墨拉以沉默反抗暴力。在跨文化比較中，沉默神話共同表達了一個核心命題：**語言是有限的，而沉默是無限的。** 當人類在儀式中保持沉默，他不是在停止說話，而是在準備傾聽神靈的聲音——在最深層的結構中，沉默才是人類與神靈之間最崇高的溝通方式。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Ovid. *Metamorphoses* VI, 424–674.（菲洛墨拉）
 - Diogenes Laërtius. *Lives of the Eminent Philosophers* VIII.（畢達哥拉斯禁語）

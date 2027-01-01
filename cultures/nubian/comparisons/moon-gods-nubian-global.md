@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: nubian
+layer: synthesis
+---
 # 月神的跨文化比較：孔蘇、南納與全球月神
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -39,7 +46,7 @@
 
 比較顯示，凡月神具備醫治職能的文化（庫什、中美洲、東亞），皆依賴精確的月相觀測來安排農業與宗教曆法——月亮成為「可預測的節奏」象徵，而健康也被視為身體的規律節奏。相反，將月亮視為「旅人」的文化（希臘、日耳曼）偏重狩獵與航海，月神便以嚮導面貌出現。努比亞身處尼羅河流域、依賴氾濫曆法，其月神因此自然長出醫治之職——這為「環境決定神格」提供了一個清晰的個案。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Richard H. Wilkinson, *The Complete Gods and Goddesses of Ancient Egypt* (Thames & Hudson, 2003)
 - Jeremy Black & Anthony Green, *Gods, Demons and Symbols of Ancient Mesopotamia* (British Museum Press, 1992)

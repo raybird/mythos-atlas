@@ -1,3 +1,10 @@
+---
+type: god
+culture: african
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 瑪巫—莉莎 (Mawu-Lisa)
 
 - **文化：** 非洲諸神話 (African Mythologies)／豐族（Fon），達荷美（Dahomey，今貝南）

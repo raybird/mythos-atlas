@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: armenian
+layer: synthesis
+---
 # 新年與初果之神：跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -58,7 +65,7 @@
 
 亞美尼亞的 Vanatur 在這個模型中的獨特性在於：祂的款待面向使祂不只停留在「接受祭祀的神靈」角色，而是反過來成為人類之間款待互惠的超越性擔保者——Vanatur 是最能體現「聖誕精神」的古代神祇。
 
-## 參考資料
+## 延伸閱讀（AI 列出，未查證）
 
 - Agathangelos，《亞美尼亞史》（Vanatur 廟宇記載）
 - Russell, J. R. (1987). *Zoroastrianism in Armenia*. Harvard University Press.（亞美尼亞新年傳統）

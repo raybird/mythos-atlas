@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 漏之頸：沙漏、可翻轉時間與被計量的死——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Neck of Time: The Hourglass, Reversible Duration, and the Measured Death in Cross-Cultural Myth
 
@@ -129,7 +135,7 @@
 2. **沙漏不是普世死亡符號。** 它是歐洲基督教 memento mori／vanitas 的在地語法；漢語刻漏、印度 ghaṭikā、伊斯蘭禮拜計時各有自己的時間器，不必然走向沙。跨文化普遍性存在於「頸／閘」的圖形，不在沙漏這件器物。
 3. **現代沙漏不再是承諾，而是威脅。** 等待游標、無假釋刺青、滅絕符號都把「還會重新開始」改寫成「可能不會再來」；翻轉的權利被從使用者手中拿走了。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Balmer, R. T., "The invention of the sand clock," *Endeavour* 3.3 (1979), pp. 118–122。
 2. Balmer, R. T., "The Operation of Sand Clocks and Their Medieval Development," *Technology and Culture* 19.4 (1978), pp. 615–632。

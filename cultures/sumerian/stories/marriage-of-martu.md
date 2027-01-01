@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 瑪爾圖的婚姻（The Marriage of Martu）
 
 - **文化：** 蘇美神話

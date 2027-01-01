@@ -1,3 +1,10 @@
+---
+type: god
+culture: maori
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # Rehua — 高天與星辰之神
 
 - **文化：** 毛利神話 (Māori Mythology)

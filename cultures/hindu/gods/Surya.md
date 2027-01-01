@@ -1,3 +1,9 @@
+---
+type: god
+culture: hindu
+layer: sourced
+verification: unverified
+---
 # 蘇利耶 (Sūrya) — 印度太陽之神
 
 - **文化：** 印度神話 (Hindu Mythology)，吠陀與往世書傳統

@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 烏圖 (Utu) — 蘇美太陽神、正義與真理之主
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

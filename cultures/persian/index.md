@@ -1,3 +1,10 @@
+---
+type: culture
+culture: persian
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 波斯神話 (Persian (Zoroastrian) Mythology)
 
 - **區域：** 伊朗高原

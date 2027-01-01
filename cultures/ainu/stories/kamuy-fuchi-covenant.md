@@ -1,3 +1,9 @@
+---
+type: story
+culture: ainu
+layer: sourced
+verification: unverified
+---
 # 火女神的契約：家竈之火的規則 (The Covenant of Kamuy-huci)
 
 - **文化：** 愛努神話 (Ainu Mythology)

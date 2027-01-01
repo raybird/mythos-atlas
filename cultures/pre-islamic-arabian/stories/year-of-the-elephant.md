@@ -1,3 +1,9 @@
+---
+type: story
+culture: pre-islamic-arabian
+layer: sourced
+verification: unverified
+---
 # 象年之役（عام الفيل）：阿布拉哈對麥加的遠征
 
 ## 文化背景

@@ -1,3 +1,9 @@
+---
+type: god
+culture: mongolian
+layer: sourced
+verification: unverified
+---
 # Jamsaran（賈姆薩蘭）— 蒙古瘟疫與疾病之神
 
 - **文化：** 蒙古神話 (Mongolian Mythology)

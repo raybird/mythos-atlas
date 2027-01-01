@@ -1,3 +1,9 @@
+---
+type: god
+culture: tibetan
+layer: sourced
+verification: unverified
+---
 # 佩哈爾 (Pehar / dPe-dkar / 貝哈爾)
 
 - **文化：** 西藏神話 (Tibetan Mythology)

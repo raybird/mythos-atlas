@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神鼓之聲——跨文化神話比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -103,7 +109,7 @@
 
 對於比較神話學而言，鼓主題之所以具有特殊價值，是因為它完美展現了「文化多樣性中的結構統一性」：不同文明賦予鼓不同的具體功能與神話情節，卻不約而同地將其定位為人類與超自然世界之間最重要的聽覺橋梁。鼓聲響起的瞬間，人間與神界之間的帷幕即被穿透。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Coomaraswamy, A. K. (1918). *The Dance of Śiva: Fourteen Indian Essays*. The Sunwise Turn.（濕婆舞王形象與達瑪魯鼓的經典研究）
 2. Eliade, M. (1964). *Shamanism: Archaic Techniques of Ecstasy*. Princeton University Press.（薩滿鼓研究的基本文獻）

@@ -1,3 +1,9 @@
+---
+type: story
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # 阿嬌與阿糠 (Tấm Cám)：越南的灰姑娘故事
 
 - **文化：** 越南神話 (Vietnamese Mythology)

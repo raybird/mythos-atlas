@@ -1,3 +1,9 @@
+---
+type: story
+culture: incan
+layer: sourced
+verification: unverified
+---
 # 藜麥的起源 (The Origin of Quinoa)
 
 - **文化：** 印加神話 (Incan Mythology)

@@ -1,3 +1,9 @@
+---
+type: story
+culture: maori
+layer: sourced
+verification: unverified
+---
 # Māui 盜火 — 毛利人類文明起源神話
 
 - **文化：** 毛利神話 (Māori Mythology)

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 受傷的治療者：跨文化神話中的創傷與療癒原型
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -84,7 +90,7 @@
 
 從希臘山洞中的半人馬到西伯利亞草原上的薩滿，從亞瑟王的宮廷到阿茲特克的神廟，「受傷的治療者」原型以驚人的一致性跨越了文化與地理的界限。這些神話共同傳達的訊息是：最深刻的療癒力量不是來自完美無缺的權威，而是來自親身穿越苦難的經歷。正如盧米（Rumi）所言：「傷口是光進入你內在的地方。」這一原型在當代心理治療、護理實踐與創傷 recovery 中持續發揮影響，提醒我們：破碎不是療癒的障礙，而是療癒的起點。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Jung, Carl G. "From the Practical Point of View of Transference" (1946). In *The Collected Works of C. G. Jung*, Vol. 16.
 - von Franz, Marie-Louise. *Aurora Consurgens: A Document Attributed to Thomas Aquinas on the Alchemical Opus*. Spring Publications, 1966.

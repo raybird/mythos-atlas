@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # Timi of Ede — 蒂米變河馬 (The Legend of Timi of Ede)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

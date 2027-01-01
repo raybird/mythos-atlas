@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 月亮神話與太陰崇拜：死而復生的宇宙節奏
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Moon Myths and Lunar Worship: The Cosmic Rhythm of Death and Rebirth
 
@@ -132,7 +138,7 @@
 
 月亮神話的跨文化研究揭示了人類神話思維的核心運作機制：一個天體因其客觀可觀察的特性（盈虧週期、月海斑紋、潮汐關聯）被賦予主觀文化意義——死亡與重生、女性與生殖、時間與曆法、瘋狂與智慧、陰間與審判。不同文化在這些特性中選擇不同的側重點進行神話化，因而產生性別、形象與敘事的多元變異。然而，這些變異底層共享的結構性邏輯——月亮的「消失—復現」作為死亡與重生的宇宙模板——在全球神話中保持了驚人的一致性。正如比較神話學家埃利亞德（Mircea Eliade）所言：「月亮是第一個死者，也是第一個復活者。」正是這一深層象徵，使月亮神話在人類文明中歷久不衰。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Eliade, M. (1958). *Patterns in Comparative Religion*. Sheed & Ward.
 - Thuillard, M. (2021). A Statistical and Comparative Analysis of the 'Man or Animal in the Moon' Motif. *Folklore: Electronic Journal of Folklore*, 84, 87-110.

@@ -1,3 +1,9 @@
+---
+type: story
+culture: hindu
+layer: sourced
+verification: unverified
+---
 # 那吉凱多與閻摩：向死神求道的少年
 
 - **文化：** 印度神話 (Hindu Mythology)

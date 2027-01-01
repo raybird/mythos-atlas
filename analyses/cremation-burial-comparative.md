@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 火化、土葬與曝屍：遺體處置的神話與論辯
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、從大流士的試驗說起
 
@@ -115,7 +121,7 @@
 
 大流士的試驗揭露了一件尷尬的事：雙方都愛自己的父親，卻都認為對方的愛是暴行。火化、土葬與曝屍的神話，正是用來填補這道縫隙的說明。它們告訴活著的人，把親人交給火、交給土或交給鳥，並不是丟棄，而是送往該去的地方。當兩套說明相遇時，有人嘲笑，有人立法禁止，也有人像持統天皇的陵墓那樣，讓兩種作法並排躺在一起。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Herodotus. *The History* 1.140, 3.16, 3.38. Trans. G. C. Macaulay. https://www.gutenberg.org/ebooks/2707
 - *Rigveda* 10.16, 10.18. In *The Hymns of the Rigveda*, trans. Ralph T. H. Griffith. https://en.wikisource.org/wiki/The_Hymns_of_the_Rigveda/Book_10/Hymn_16

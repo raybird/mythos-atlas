@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 扎里爾 (Zarir / Zarēr)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

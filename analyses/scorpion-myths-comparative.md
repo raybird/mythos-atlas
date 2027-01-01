@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 蠍子神話跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Scorpion Myths in Cross-Cultural Perspective
 
@@ -112,7 +118,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Black, J. & Green, A. (1992). *Gods, Demons and Symbols of Ancient Mesopotamia*. British Museum Press.
 - Harris, R. (2000). *Gender and Aging in Mesopotamia: The Gilgamesh Epic and Other Ancient Literature*. University of Oklahoma Press.

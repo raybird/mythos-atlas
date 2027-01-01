@@ -1,3 +1,10 @@
+---
+type: culture
+culture: chinese
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 中國上古神話 (Chinese Mythology)
 
 - **區域：** 東亞

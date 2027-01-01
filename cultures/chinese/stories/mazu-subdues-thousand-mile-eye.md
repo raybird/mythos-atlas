@@ -1,3 +1,9 @@
+---
+type: story
+culture: chinese
+layer: sourced
+verification: unverified
+---
 # 媽祖降伏千里眼與順風耳
 
 ## 背景

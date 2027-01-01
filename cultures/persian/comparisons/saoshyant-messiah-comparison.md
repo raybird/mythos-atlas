@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: persian
+layer: synthesis
+---
 # 救世主比較：波斯 Saoshyant 與全球彌賽亞傳統 (The Saoshyant in Comparative Messianic Perspective)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)
 
@@ -48,7 +55,7 @@ Saoshyant 最終審判中，人通過其言行與 Asha（宇宙真理）的一�
 
 學術界普遍認為，波斯末世論——包括 Saoshyant 救世主、善惡終極對決、死者肉身復活、最後審判與黃金時代——在猶太人被擄巴比倫時期（前 6 世紀）傳入猶太教，並經由猶太教傳入基督教與伊斯蘭教。這是比較宗教學中「波斯影響論證」的核心案例（Boyce 1982: 192–200）。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《阿維斯塔》，〈法拉瓦爾丁·耶什特〉Yasht 13（弗拉瓦西與未來救世主）
 - 《阿維斯塔》，〈萬迪達德〉Vendidad 19（末世進程）

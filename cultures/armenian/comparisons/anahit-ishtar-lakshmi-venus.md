@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: armenian
+layer: synthesis
+---
 # 愛與豐饒女神比較：Anahit、Ishtar、Lakshmi 與 Venus
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -34,7 +41,7 @@ Ishtar 與金星/晨星的關聯是跨文化中最鮮明的——她被稱為「
 
 Anahit 在亞美尼亞同時掌管愛情與戰爭——她既是婚禮的祝福者，也是戰士的守護者。此雙重性直接對應 Ishtar（愛與戰爭女神）。Venus 在羅馬也有此雙重性——Venus Erycina（愛神）與 Venus Victrix（勝利之女神）為其兩個主要面向。Lakshmi 的戰爭面向較弱，但她的化身 Durga（在印度教萬神殿中）承擔了此功能。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - T. Jacobsen, *The Treasures of Darkness: A History of Mesopotamian Religion*, Yale University Press, 1976.
 - A. Parpola, "The Formation of the Assyrian Empire," in *The Ancient Near East*, Blackwell, 2007.

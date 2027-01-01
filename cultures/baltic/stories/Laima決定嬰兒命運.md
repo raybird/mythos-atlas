@@ -1,3 +1,9 @@
+---
+type: story
+culture: baltic
+layer: sourced
+verification: unverified
+---
 # Laima決定嬰兒命運 (Laimas lemšana / Laimos lemtis)
 
 - **文化：** 波羅的神話 (Baltic (Lithuanian/Latvian) Mythology)

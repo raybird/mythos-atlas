@@ -1,3 +1,10 @@
+---
+type: story
+culture: slavic
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Perun 與 Veles 之戰 — 一個重建的神話
 
 ## 性質說明

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 灌溉與水利工程之神 (Irrigation and Waterworks Deities)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 全球比較（蘇美／埃及／中國／印度／波斯／安地斯／易北河流域）
 - **主題：** 灌溉之神是「王權與文明」的技術神學──誰能開渠引水，誰即為正統之主
@@ -42,7 +49,7 @@
 - [sumerian-ekur-cosmic-mountain](sumerian-ekur-cosmic-mountain.md)──「水下的王座」宇宙觀
 - [nammu-primordial-goddess-comparison](nammu-primordial-goddess-comparison.md)──原水女神與創世之水
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - ETCSL c.1.1.3《Enki and the World Order》，Oxford
 - ETCSL c.5.6.3《The Farmer's Instructions》（金色灌溉段落）

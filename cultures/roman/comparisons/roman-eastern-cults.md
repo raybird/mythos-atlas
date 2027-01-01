@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: roman
+layer: synthesis
+---
 # 東方宗教 cultus 與羅馬多神融合
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -64,7 +71,7 @@ Cybele 崇拜的核心神話：Cybele 愛上俊美的牧羊人 Attis，但 Attis
 | 秘密入會等級 | 波斯/敘利亞 | 與摩尼教光明階級、諾斯替派靈魂上升結構相似 |
 | 大母神 | 近東 | 與迦南 Asherah、蘇美 Inanna 的大地母神面向平行 |
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Robert Turcan《The Cults of the Roman Empire》
 - M.J. Vermaseren《Cybele and Attis: The Myth and the Cult》

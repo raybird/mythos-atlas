@@ -1,3 +1,9 @@
+---
+type: god
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # 婆姆（Bà Mụ）— 越南的十二生育婆神
 
 - **文化：** 越南神話／民間信仰（Vietnamese Mythology / Folk Religion）

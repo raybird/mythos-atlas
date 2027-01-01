@@ -1,3 +1,9 @@
+---
+type: story
+culture: maori
+layer: sourced
+verification: unverified
+---
 # Mataora 與 Niwareka——紋身與織藝的起源
 
 - **文化：** 毛利神話 (Māori Mythology)，Ngāti Kahungunu 等 iwi 傳統

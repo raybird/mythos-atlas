@@ -1,3 +1,9 @@
+---
+type: story
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # 〈拉瑪之歌〉：被神群遺忘的篡位者（Song of LAMMA / Song of KAL）
 
 - **文化：** 赫梯／胡里安神話（收錄自北敘利亞—迦爾基米什的胡里安傳統）

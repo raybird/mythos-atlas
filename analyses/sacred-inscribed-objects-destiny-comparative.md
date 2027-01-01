@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖銘刻物與命運記載：跨文化比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 導論
 
@@ -80,7 +86,7 @@
 
 最終，這一母題提醒我們：在人類的集體想像中，宇宙從來不是混沌無序的。它被銘刻、被記錄、被書寫——而書寫者與書寫工具的選擇，深刻地反映了各文明對權力、正義與永恆的理解。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Black, J. & Green, A. (1992). *Gods, Demons and Symbols of Ancient Mesopotamia: An Illustrated Dictionary*. London: British Museum Press.
 2. Jacobsen, T. (1976). *The Treasures of Darkness: A History of Mesopotamian Religion*. New Haven: Yale University Press.

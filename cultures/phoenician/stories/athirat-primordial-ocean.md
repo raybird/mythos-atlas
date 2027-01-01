@@ -1,3 +1,9 @@
+---
+type: story
+culture: phoenician
+layer: sourced
+verification: unverified
+---
 # 阿希拉特與原初之海 (Athirat and the Primordial Ocean)
 
 - **文化：** 腓尼基/迦南神話 (Phoenician/Canaanite Mythology)

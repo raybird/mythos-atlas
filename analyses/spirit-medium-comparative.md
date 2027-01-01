@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 借人的嘴說話：降神、附身與誰來確認神的身分
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 主題與範圍
 
@@ -115,7 +121,7 @@
 
 相關文章：[神諭、預言與占卜](oracle-prophecy-divination-myths.md)、[假先知與假彌賽亞](false-prophets-false-messiahs-comparative.md)。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - 《日本書紀》卷九〈神功皇后〉。
 - 《國語·楚語下》。

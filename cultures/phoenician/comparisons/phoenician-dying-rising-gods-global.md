@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: phoenician
+layer: synthesis
+---
 # 死而復生之神：腓尼基的麥勒卡特、阿多尼斯、艾什穆恩及其比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
 
 - **文化：** 腓尼基/迦南神話 (Phoenician/Canaanite Mythology)
 

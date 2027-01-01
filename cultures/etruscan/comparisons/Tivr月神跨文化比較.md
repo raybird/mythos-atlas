@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: etruscan
+layer: synthesis
+---
 # Tivr 與世界月神：跨文化月神比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)
 
@@ -35,7 +42,7 @@
 
 伊特魯里亞 Tivr 在世界月神光譜中位居「近東占卜傳統」與「地中海幽冥信仰」的交匯點：他的男性神格與曆法功能繼承了美索不達米亞南納的遺產，其幽冥旅程則深化了地中海對月亮與死亡關係的理解。當希臘羅馬將月神柔化為女性、將月亮詩意化，伊特魯里亞人保留了月神作為「智慧—時間—幽冥」三位一體的神聖力量——這是理解伊特魯里亞宗教的關鍵窗口。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Wallace, Rex. "The Dark Side of Etruscan 'Moon': Tiu and Tiur." *International Journal of Arts, Humanities and Social Sciences*, 2023.
 - van der Meer, L. Bouke. *The Bronze Liver of Piacenza: Analysis of a Polytheistic Structure*. Gieben, 1987.

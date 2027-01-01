@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: incan
+layer: synthesis
+---
 # 跨文化比較：印加 Inti 與全球太陽神
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 核心比較——Inti 在太陽神系譜中的位置
 
@@ -41,7 +48,7 @@ Inti 與 Ra 共享一個多數太陽神不具備的敘事模組：太陽在夜�
 3. **Supay 的永恆對手**：日夜鬥爭賦予時間循環以道德維度（秩序 vs 混沌）
 4. **農業與曆法核心**：Inti 的運行決定了播種、收穫與祭典的時間
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - De la Vega, G. (1609). *Comentarios Reales de los Incas*.
 - Urton, G. (1999). *Inca Myths*. University of Texas Press.

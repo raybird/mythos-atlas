@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 哈夫瓦德與蘋果蟲：國運之蟲的興亡 (Haftvād and the Apple Worm / The Rise and Fall of the Fortune-Worm)
 
 - **文化：** 波斯神話 (Persian Mythology)

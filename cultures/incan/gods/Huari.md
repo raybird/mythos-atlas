@@ -1,3 +1,9 @@
+---
+type: god
+culture: incan
+layer: sourced
+verification: unverified
+---
 # 瓦里 (Huari / Wari) — 前印加創世神與戰神
 
 - **文化：** 印加神話 (Incan Mythology) / 瓦里前印加傳承

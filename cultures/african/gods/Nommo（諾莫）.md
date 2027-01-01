@@ -1,3 +1,9 @@
+---
+type: god
+culture: african
+layer: sourced
+verification: unverified
+---
 # 諾莫（Nommo）
 
 - **文化：** 非洲諸神話 — 多貢（Dogon，馬里共和國）

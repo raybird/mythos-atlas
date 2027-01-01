@@ -1,3 +1,9 @@
+---
+type: god
+culture: indigenous-americas
+layer: sourced
+verification: unverified
+---
 # 天空女人 (Sky Woman / Atahensic) — 易洛魁創世女神
 
 - **文化：** 美洲原住民神話 (Indigenous American Mythologies)，易洛魁（Iroquois／Haudenosaunee）聯盟傳統

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 鳥中之王：跨文化神話中的鳥類王權選拔與象徵
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、緒論
 
@@ -82,7 +88,7 @@
 
 「鳥中之王」是人類神話中一則被反覆書寫的命題，卻永遠不是關於「最強」的命題。從蘇格蘭高原的鷦鷯傳說、曼島的聖斯德望日歌謠，到梨俱吠陀的 Garutman、《摩訶婆羅多》的甘露之戰、阿塔爾的七谷之旅與中國的百鳥朝鳳，甚至北美大湖區的隱士鶇與切羅基球場上的蝙蝠，世界各族對「鳥王」的回答驚人地一致：真正的王者，是那個懂得藏身、懂得分享、懂得在最不只起眼處等待，並最終以巧智或德行飛越所有強者之人。鳥王的翅膀，因此不只是生物性的器官，而是一整套關於正義、天命、犧牲與自我實現的宇宙符號——它至今仍在每一面國徽、每一首童謠、每一句「百鳥朝鳳」之中，以天空為舞台，上演著人類對理想政治與理想自我最古老的想像。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Aarne, Antti & Stith Thompson. *The Types of the Folktale: A Classification and Bibliography*. FFC 184. Helsinki: Academia Scientiarum Fennica, 1961（AT 221「Wren becomes King of the Birds」；Motif B236.1「Election of king of birds」）。
 2. Uther, Hans-Jörg. *The Types of International Folktales: A Classification and Bibliography*. FFC 284–286. Helsinki, 2004（ATU 221 The Election of the King of Birds）。

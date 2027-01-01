@@ -1,3 +1,10 @@
+---
+type: god
+culture: african
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Mami Wata（瑪米瓦塔）
 
 Mami Wata 是西非、中非與非洲離散社群中廣受崇奉的水靈。名稱出自洋涇濱英語，可理解為「水之母」或「水的女主人」。它不是單一古老部族的女神，而是一組彼此相通的水靈觀念與圖像，在各地和本土水神結合，形態多變。

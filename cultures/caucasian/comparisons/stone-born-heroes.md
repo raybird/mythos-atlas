@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: caucasian
+layer: synthesis
+---
 # 石中生英雄：索斯魯科與跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 高加索神話 vs 波斯 vs 希臘 vs 北歐 vs 中國 vs 印度
 
@@ -57,7 +64,7 @@ Sosruko 的誕生神話是最典型的「石中英雄」案例：一塊巨大的
 
 石中英雄母題遍布歐亞大陸，從高加索到蒙古、從波斯到中國。Sosruko 作為其中最具體的「鋼鐵石中英雄」案例，為我們提供了理解此母題的極佳切入點。石頭作為神聖子宮的象徵同時出現在世界各地的神話中，證明了此意象的普遍性與人類集體無意識中的深層根源。未來的研究可進一步探討此母題是否可追溯至共同的新石器時代文化源頭，或是否為印歐語系民族所共有的神話遺產。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Colarusso, John. *Nart Sagas from the Caucasus*. Princeton University Press, 2002.
 - Tuite, Kevin. *The Meaning of the Nart*. University of Chicago, 1996.

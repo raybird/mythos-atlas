@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 嚏之應：噴嚏、神意與被迫的第二聲——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Sneeze and the Second Voice: Divine Omen, Mandatory Blessing, and the Cross-Cultural Mythology of Sternutation
 
@@ -131,7 +137,7 @@ Folkloricum 的跨文化清單把剩下的拼图补齊。新幾內亞 Koita 人�
 
 3. **現代醫學把嚏還原為三叉神經反射，只是重分配歸因，未取消第二聲。** 「祝你健康」、yarḥamuka llāh、ἀλήθεια λές、拉耳祝福仍在運行；新的民俗規則（如許愿時打嚏則許愿失效）仍在增生。三叉神經取代了精靈，但**旁人必須開口**這條結構絲毫未變——神話檔案從未關閉，只是換了發言人。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. 《詩經·邶風·終風》，阮元刻《十三經注疏》本。
 2. 鄭玄《毛詩箋》，載《十三經注疏·毛詩正義》卷二。

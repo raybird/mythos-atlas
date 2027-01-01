@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 南那赴尼普爾——月亮神的求婚之旅
 
 - **文化：** 蘇美神話（Sumerian Mythology）

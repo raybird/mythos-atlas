@@ -1,3 +1,9 @@
+---
+type: story
+culture: basque
+layer: sourced
+verification: unverified
+---
 # 巴約訥的木盒：買回來的紅褲精靈 (The Box of Galtzagorriak)
 
 - **文化：** 巴斯克神話 (Basque Mythology)

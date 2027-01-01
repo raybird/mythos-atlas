@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 火鸚鵡的降臨 — 伊察馬爾的祭品 (The Fire Macaw's Descent at Izamal)
 
 - **文化：** 馬雅神話 (Mayan Mythology)

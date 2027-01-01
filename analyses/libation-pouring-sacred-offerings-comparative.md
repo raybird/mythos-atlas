@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 傾注之禮：奠酒——液體供獻的跨文化比較神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -108,7 +114,7 @@
 
 倒下去的是酒，接通的是世界。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Benveniste, É. (1973). *Indo-European Language and Society*, trans. Elizabeth Palmer. London: Faber & Faber.（〈Themis〉章：\*gʰeu- 與 \*spend- 諸語形式）
 2. Burkert, W. (1985). *Greek Religion: Archaic and Classical*, trans. John B. Raffan. Cambridge, MA: Harvard University Press.

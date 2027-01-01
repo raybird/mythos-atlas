@@ -1,3 +1,10 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Enlil（恩利爾）— 眾神之主
 
 - **文化：** 蘇美與阿卡德神話

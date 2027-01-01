@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: indigenous-americas
+layer: synthesis
+---
 # 北美變形者比較——Glooscap、Coyote、Raven、Nanabozho
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -56,7 +63,7 @@ Nanabozho（又稱 Wisakedjak 或 Michabo）的故事是「大地潛水者」(Ea
 
 北美的變形者神話提供了一種與歐亞大陸截然不同的神聖敘事：不是由全能的神自上而下地佈置世界，而是由一個既神聖又可笑、既創造又破壞的角色，在試誤中將世界塑造成今日的模樣。Glooscap 的秩序性、Raven 的創造力、Coyote 的欺騙性與 Nanabozho 的重建者角色——四位變形者涵蓋了北美大陸所有主要的敘事模式。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Leland, Charles G. *The Algonquin Legends of New England*. 1884.
 - Boas, Franz. *Tsimshian Mythology*. 1916.

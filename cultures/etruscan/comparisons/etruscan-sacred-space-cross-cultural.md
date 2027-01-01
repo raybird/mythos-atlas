@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: etruscan
+layer: synthesis
+---
 # 神聖空間的劃分：伊特魯里亞 Templum 與全球聖域傳統比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)
 
@@ -44,7 +51,7 @@
 
 伊特魯里亞的 Templum 觀留下的最深遠遺產，是「為人類活動劃定神聖框架」的思想本身——今天的「temple」一詞即直接衍生自伊特魯里亞的 templum，而「世俗」（secular）與「神聖」（sacred）之間的邊界概念，也可追溯至伊特魯里亞人對空間的分類。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 - de Grummond, Nancy Thomson. *Etruscan Myth, Sacred History and Legend* (2006)
 - *The Religions of the Etruscans* (University of Texas Press, 2006)
 - Serrano, Enrique 與 Pulido：〈Divisione dello spazio etrusco〉，《Archeologia Classica》

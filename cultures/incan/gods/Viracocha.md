@@ -1,3 +1,10 @@
+---
+type: god
+culture: incan
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # 維拉科查 (Viracocha) — 印加創世神
 
 - **文化：** 印加神話 (Incan Mythology)

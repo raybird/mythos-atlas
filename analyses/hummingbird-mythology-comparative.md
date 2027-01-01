@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 蜂鳥神話：跨文化比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Hummingbird Mythology: A Cross-Cultural Comparative Analysis
 
@@ -102,7 +108,7 @@
 
 蜂鳥是所有美洲神話體系唯一共享的鳥類原型——由於其地理分布完全局限於新大陸，各美洲文化獨立發展出以蜂鳥為核心的神話敘事，卻在象徵結構上呈現驚人的一致性。從戰神到信使，從犧牲的象徵到生命復甦的推動者，蜂鳥的跨文化形象不僅反映了美洲原住民對自然界的精細觀察，更展現了多樣文化透過同一生物達成對宇宙秩序之理解的深層一致性。蜂鳥神話為比較神話學提供了一個獨特的案例：同樣的生物在不同的文化脈絡中，如何以不同的敘事方式表達共通的宇宙認知。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Chinchilla Mazariegos, Oswaldo. "Of Birds and Insects: The Hummingbird Myth in Ancient Mesoamerica." *Ancient Mesoamerica* 21, no. 2 (2010): 299–316.
 - Miller, Mary Ellen, and Karl Taube. *The Gods and Symbols of Ancient Mexico and the Maya: An Illustrated Dictionary of Mesoamerican Religion*. Thames & Hudson, 1993.

@@ -1,3 +1,9 @@
+---
+type: story
+culture: finno-ugric
+layer: sourced
+verification: unverified
+---
 # 坎特雷的誕生：巨梭魚的琴 (Kanteleen Synty: Haugin Hampaat)
 
 - **文化：** 芬蘭神話 (Finnish Mythology)／芬蘭-烏戈爾神話 (Finno-Ugric Mythology)

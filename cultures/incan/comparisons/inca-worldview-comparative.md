@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: incan
+layer: synthesis
+---
 # 跨文化比較：印加三界宇宙觀及其對應體系
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -60,7 +67,7 @@ Paqo 的旅程技術包括使用聖古柯葉（Coca）的集中儀式、以動�
 
 印加的三界宇宙觀屬於全球廣泛分布的「多重世界」神話類型。其獨特之處在於：恰卡納符號極度視覺化與幾何化的表達方式（將複雜宇宙模型壓縮為一個可雕刻在石頭上的符號）、印加皇帝作為世界橋樑的人格化設計、以及烏庫·帕查作為中性死者與種子倉庫的非懲罰性定位。透過比較可以發現，印加的三界模型最接近北歐（三界 + 世界樹）與西伯利亞薩滿傳統，而與印度的輪迴模型或希臘的地獄模型有顯著的結構差異。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - de la Vega, Garcilaso. *Royal Commentaries of the Incas*. 1609.
 - Rowe, John H. "Inca Culture at the Time of the Spanish Conquest." *Handbook of South American Indians* 2, 1946.

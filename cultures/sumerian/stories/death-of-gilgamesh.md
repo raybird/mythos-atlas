@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 吉爾伽美什之死 (The Death of Gilgamesh)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

@@ -1,3 +1,10 @@
+---
+type: god
+culture: roman
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Neptunus：水域與海洋之神
 
 Neptunus 是羅馬的水神，後來等同於希臘的波塞頓 (Poseidon)，成為海神。許多學者認為他原先主要與泉水、河流等淡水相關，因為早期羅馬以內陸農業生活為主；這是從節日時令與詞源推論的看法。

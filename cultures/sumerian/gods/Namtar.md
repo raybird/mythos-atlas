@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 納姆塔 (Namtar) — 命運與死亡之神
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

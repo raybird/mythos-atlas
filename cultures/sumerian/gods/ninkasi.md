@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # Ninkasi — 蘇美啤酒女神
 
 Ninkasi（寧卡西）是蘇美神話中的啤酒與釀造女神。她的名字字面意為「妳將我灌滿」或「使妳豐滿的女子」——直接指向酒的沉醉效應。一首保存於公元前 1800 年的讚美詩詳細描述了她的釀造過程，是迄今為止人類最古老的啤酒配方。

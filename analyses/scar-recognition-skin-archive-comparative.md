@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 疤之證：傷疤、刺痕與皮膚檔案的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Scar as Testimony: Wounds, Marks, and the Skin-Archive in Cross-Cultural Myth
 
@@ -96,7 +102,7 @@
 
 三條否定性結論：**其一，疤不是「殘缺」的專用符碼**——同一張皮膚上登記著刑罰（墨刑、烙印、入墨刑）、救恩（該隱印記、taw、釘痕）、榮譽（狄青的涅文、聖痕、moko）、親屬辨識（奧德修斯、abiku 返子）與防衛技術（àbìkú 劃痕）；把它一律讀成創傷，是現代心理學加給神話的窄化。**其二，「以身體為檔案」不是前現代的迷信殘餘**——疫苗疤、生物辨識與病歷制度延續著同一技術；集中營編號甚至證明，追求「絕對可靠檔案」的衝動在現代行政中可以比古代更極端。**其三，疤的意義不來自皮膚本身，而來自讀疤的制度**——同一道膝上的白痕，在伊塔卡是重逢的門票；同一種額上的印記，在耶路撒冷是過濾生死的名冊，在羅馬是標價的所有權，在集中營是取代名字的號碼。疤是介面，不是訊息；神話檔案從未關閉，它只是不斷更換讀疤的人。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Homer, *Odyssey* 19.386–475（歐律克勒亞觸疤與 σῆμα、野豬狩獵與命名宴的倒敘），trans. A. T. Murray, Loeb Classical Library, Cambridge, MA: Harvard University Press, 1919。
 2. Erich Auerbach, *Mimesis: The Representation of Reality in Western Literature*, ch. 1 "Odysseus' Scar", trans. W. R. Trask, Princeton: Princeton University Press, 1953。

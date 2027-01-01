@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 農家之訓 (The Farmer's Instructions)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

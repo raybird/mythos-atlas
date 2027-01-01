@@ -1,3 +1,9 @@
+---
+type: god
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # 雒龍君與甌姬：龍父仙母的始祖傳說
 
 - **文化：** 越南神話 (Vietnamese Mythology)

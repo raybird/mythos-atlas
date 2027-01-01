@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 凱·阿巴德登基與卡尼亞王朝的建立
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology) — 主要文獻：《王書》(Shahnameh)、《班達希申》(Bundahishn)

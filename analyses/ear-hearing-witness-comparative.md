@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 耳之門：傾聽、見證與歸屬的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Gate of the Ear: Hearing, Witnessing, and Belonging in Cross-Cultural Myth
 
@@ -132,7 +138,7 @@
 - [牙齒神話：齒、咬與身體秩序的跨文化比較](teeth-myths-comparative.md)
 - [頭髮的象徵：髮、力與身分的跨文化神話學](hair-symbolism-mythology-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 ### 原始文本與歷史記載
 

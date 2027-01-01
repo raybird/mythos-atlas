@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 班達希申 — 波斯創世記
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

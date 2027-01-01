@@ -1,3 +1,9 @@
+---
+type: story
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # Mirrabooka — 南十字星的澳洲原住民起源
 
 ## 故事背景

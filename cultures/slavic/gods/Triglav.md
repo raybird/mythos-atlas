@@ -1,3 +1,10 @@
+---
+type: god
+culture: slavic
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # Triglav — 斯拉夫三頭神
 
 - **文化：** 斯拉夫神話 (Slavic Mythology)

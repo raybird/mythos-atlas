@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 時間的神格化：Chronos、Zurvān、Kāla 與 Neheh-Djet 的跨文化比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Deified Time: Chronos, Zurvān, Kāla, and Neheh-Djet as Cross-Cultural Sacred Categories
 
@@ -64,7 +70,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - West, M. L. *The Orphic Poems*. Oxford University Press, 1983.（奧菲斯教 Chronos 創世與宇宙卵傳統的文本重建）
 - Edmonds III, Radcliffe G. *Redefining Ancient Orphism: A Study in Greek Religion*. Cambridge University Press, 2013.（奧菲斯教時間神話相對赫西俄德的權威宣稱）

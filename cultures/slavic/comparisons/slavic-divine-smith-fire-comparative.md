@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: slavic
+layer: synthesis
+---
 # 天火、鐵砧與文明技藝——斯拉夫神聖鍛造神的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、導論：火作為文明的起點
 
@@ -66,7 +73,7 @@ Svarog 一般被認為源自斯拉夫語詞根 *svar-（熱、光，亦有爭執
 - [太陽崇拜與太陽神](../../../themes/solar-deities.md)
 - [雷神跨文化比較](../../../themes/thunder-gods.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. 《希帕提烏斯編年史》（Hypatian Chronicle，約 1114 年插入段落），收錄於 *Polnoe sobranie russkikh letopisei*, vol. 2.
 2. Иванов, В. В. & Топоров, В. Н. (1974). *Исследования в области славянских древностей*. Moscow: Nauka.

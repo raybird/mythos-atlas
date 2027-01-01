@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: philippine
+layer: synthesis
+---
 # 林間誘路精怪跨文化比較——提克巴朗、列希與全球「迷途者」
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 菲律賓神話為主軸，對照斯拉夫、愛爾蘭、希臘、東斯拉夫傳統
 
@@ -42,7 +49,7 @@
 - [神聖之水與自然靈](../../../themes/sacred-waters.md)
 - [創世神話](../../../themes/creation-myths.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Ramos, Maximo D. *Creatures of Philippine Lower Mythology*. Quezon City: University of the Philippines Press, 1971.
 - Clark, Jordan. "Tikbalang: History and Origins of the Horse-Headed Being." *The Aswang Project*, 2015.

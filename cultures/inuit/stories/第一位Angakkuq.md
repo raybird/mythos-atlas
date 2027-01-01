@@ -1,3 +1,9 @@
+---
+type: story
+culture: inuit
+layer: sourced
+verification: unverified
+---
 # 第一位 Angakkuq：Kumagdlak 的召喚
 
 - **文化：** 因紐特神話 (Inuit Mythology)

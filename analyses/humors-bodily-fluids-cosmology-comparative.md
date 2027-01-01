@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 體液與宇宙：血、膽、黏液與風的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言：會流動的邊界
 
@@ -83,7 +89,7 @@
 
 **三條否定性結論：**（1）四體液論不是普世結構——印度三 dosha、中國氣血津液、埃及 metu 是不同的解法，四元數字是希臘特色而非人類共識；（2）體液體系不是「原始科學」——它們是可操作、可教學、可修正的長效模型，其技術遺產（放血適應症的收縮、催吐劑量學）持續進入現代醫學；（3）現代生理學重分配了歸因（血液循環、荷爾蒙、體液電解質），但並未取消體液的儀式意義——禁血、聖餐、禊祓、放血祭仍在運作，因為體液神話處理的從來不是生理學問題，而是跨界主權問題。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Polybus，《論人的本性》（On the Nature of Man），收於 Hippocrates, Vol. IV, Loeb Classical Library, Harvard University Press, 1931。
 2. Jouanna, J., *Greek Medicine from Hippocrates to Galen*, Brill, 2012。

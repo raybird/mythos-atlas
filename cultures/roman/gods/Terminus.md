@@ -1,3 +1,9 @@
+---
+type: god
+culture: roman
+layer: sourced
+verification: unverified
+---
 # 特米努斯 (Terminus) — 羅馬的邊界之神
 
 Terminus 是羅馬最古老也最獨特的土著神祇之一，掌管地界、界碑與疆域的不可侵犯性。他沒有成套的英雄敘事，而是以儀式、法律精神與一個著名的「拒絕讓位」傳說而存在——在羅馬人的宇宙觀中，Terminus 象徵著邊界的聖潔與羅馬疆域永續不滅的保證。

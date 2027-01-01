@@ -12,6 +12,9 @@ Validates that new gods/stories/comparisons pages meet project standards:
 import re
 import sys
 from pathlib import Path
+from urllib.parse import unquote
+
+import page_meta
 
 ROOT = Path(__file__).resolve().parent.parent
 CULTURE = "phoenician"
@@ -22,10 +25,7 @@ NEW_PAGES = {
     "comparisons": ["phoenician-greek-underworld.md"],
 }
 
-REF_PATTERN = re.compile(
-    r"^#{2,4}\s*(參考文獻|參考來源|參考資料|References|Sources|Bibliography)\s*$",
-    re.MULTILINE,
-)
+REF_PATTERN = page_meta.REF_HEADING
 
 CROSS_CULTURAL_KEYWORDS = [
     "希臘", "希腊", "Greek",
@@ -40,7 +40,7 @@ CROSS_CULTURAL_KEYWORDS = [
 
 def count_body_chars(text: str) -> int:
     """Count characters in body text, excluding headings and metadata lines."""
-    lines = text.split("\n")
+    lines = page_meta.plain_body(text).split("\n")
     body_lines = []
     for line in lines:
         stripped = line.strip()

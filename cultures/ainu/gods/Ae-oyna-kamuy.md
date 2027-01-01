@@ -1,3 +1,10 @@
+---
+type: god
+culture: ainu
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # Ae-oyna-kamuy（阿伊努的文化英雄）
 
 - **文化：** 阿伊努神話（Ainu Mythology）

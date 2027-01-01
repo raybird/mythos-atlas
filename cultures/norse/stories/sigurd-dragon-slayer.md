@@ -1,3 +1,10 @@
+---
+type: story
+culture: norse
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 西格德屠龍 (Sigurd Fáfnisbani)
 
 - **文化：** 北歐英雄傳說（Norse Heroic Legend）

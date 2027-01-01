@@ -1,3 +1,9 @@
+---
+type: story
+culture: tibetan
+layer: sourced
+verification: unverified
+---
 # 米拉日巴與那若本瓊的鬥法之歌
 
 - **文化：** 西藏神話 (Tibetan Mythology)

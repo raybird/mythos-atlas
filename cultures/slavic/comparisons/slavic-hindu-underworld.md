@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: slavic
+layer: synthesis
+---
 # 斯拉夫冥界與印度冥界比較：Veles, Yama, Narakа 的跨文化對照
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 斯拉夫神話 (Slavic Mythology) 跨文化比較
 
@@ -59,7 +66,7 @@ Veles 和 Yama 的共同特徵可能追溯至原始印歐語系的冥界統治�
 | 英雄下冥界 | Sadko | Arjuna | Orpheus | Baldr |
 | 犧牲動物獻祭 | 馬/牛獻祭 | 馬祭（Aśvamedha） | 動物獻祭 | 馬獻祭 |
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Ivanits, L.J. *Russian Folk Belief*, 1989
 - Doniger, W. *The Hindus: An Alternative History*, 2009

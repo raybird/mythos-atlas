@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 烏魯克哀歌 (Lament for Uruk)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

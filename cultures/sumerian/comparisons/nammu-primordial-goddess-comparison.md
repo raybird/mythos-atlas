@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 南姆與跨文化原始母神比較（Nammu and the Primordial Mother Goddesses）
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -31,7 +38,7 @@
 3. **天地分離：** 原始母神產生的第一代神祇往往負責分離天地（恩利爾分離安與琪、蓋亞的子女分離她與烏拉諾斯）
 4. **逐漸退隱：** 原始母神完成創世後往往淡出主要敘事，由年輕的男性神祇取代主導地位
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - 克萊默《蘇美神話》Kramer, S. N. (1961). *Sumerian Mythology*. University of Pennsylvania Press.
 - 《埃努瑪·埃利什》——巴比倫創世史詩標準巴比倫版本

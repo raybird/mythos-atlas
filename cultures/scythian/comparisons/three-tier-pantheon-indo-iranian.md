@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: scythian
+layer: synthesis
+---
 # 斯基泰三層萬神殿與印歐三功能神話結構比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 核心論題
 
@@ -116,7 +123,7 @@
 
 斯基泰作為最早被記錄的伊朗語族神話之一，為理解整個印歐宗教體系的原始面貌提供了不可替代的窗口。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Herodotus, *Histories*, Book 4.59（斯基泰萬神殿記錄）
 2. Dumézil, Georges. *Ouranisch-Boyarische Erzählungen*（1932，三功能假說奠基作）

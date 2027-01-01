@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 聖火長明：跨文化神話中的永恆之火與聖火崇拜
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Eternal Flame: Sacred Fire Veneration in World Mythology
 
@@ -96,7 +102,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Burkert, Walter. *Greek Religion*. Harvard University Press, 1985.
 - Beard, Mary. "The Sexual Status of Vestal Virgins." *Journal of Roman Studies* 70, 1980.

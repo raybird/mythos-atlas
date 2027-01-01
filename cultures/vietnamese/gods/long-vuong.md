@@ -1,3 +1,9 @@
+---
+type: god
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # 龍王 (Long Vương / Vua Thủy Tề)：越南水域的至高統治者
 
 - **文化：** 越南神話 (Vietnamese Mythology)

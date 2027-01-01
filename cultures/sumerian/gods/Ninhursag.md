@@ -1,3 +1,10 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Ninhursag — 大地之母
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

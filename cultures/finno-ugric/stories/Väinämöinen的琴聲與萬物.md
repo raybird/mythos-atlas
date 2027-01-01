@@ -1,3 +1,9 @@
+---
+type: story
+culture: finno-ugric
+layer: sourced
+verification: unverified
+---
 # Väinämöinen的琴聲與萬物共鳴 (Väinämöisen kanteleensoitto)
 
 - **文化：** 芬蘭-烏戈爾神話 (Finno-Ugric Mythology)

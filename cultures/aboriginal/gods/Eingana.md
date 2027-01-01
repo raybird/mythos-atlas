@@ -1,3 +1,9 @@
+---
+type: god
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # Eingana — 夢蛇母神
 
 - **文化：** 澳洲原住民神話 (Aboriginal Australian Mythology) — 雍古族（Yolngu）

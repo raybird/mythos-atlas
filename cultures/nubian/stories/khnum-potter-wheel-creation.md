@@ -1,3 +1,9 @@
+---
+type: story
+culture: nubian
+layer: sourced
+verification: unverified
+---
 # 庫努姆的陶輪——尼羅河源頭的造人神話
 
 - **文化：** 努比亞／庫什神話（Nubian/Kushite Mythology）

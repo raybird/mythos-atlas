@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 瑣羅亞斯德 (Zarathustra / Zoroaster)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

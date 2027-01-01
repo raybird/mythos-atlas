@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: etruscan
+layer: synthesis
+---
 # 伊特魯里亞死亡惡魔與跨文化冥界守衛比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)
 
@@ -88,7 +95,7 @@ Charun 的鐵鎚與 Vanth 的卷軸構成了「暴力/強制」與「書寫/秩�
 - 占卜學與命運觀 (Divination and Fatalism)
 - 伊特魯里亞與希臘的冥界差異 (Etruscan vs Greek Underworld)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Steingräber, Stephan. *Abundance of Life: Etruscan Wall Painting*. Getty Publications, 2006.
 - de Grummond, Nancy Thomson. *Etruscan Myth, Sacred History, and Legend*. University of Pennsylvania Museum, 2006.

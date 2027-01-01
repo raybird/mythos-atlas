@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 新年節的命運銘刻：Nabu 與巴比倫的 akitu
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

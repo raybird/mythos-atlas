@@ -1,3 +1,9 @@
+---
+type: god
+culture: etruscan
+layer: sourced
+verification: unverified
+---
 # 富夫倫斯 (Fufluns) — 伊特魯里亞酒神與生長之神
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)

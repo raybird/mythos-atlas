@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 邪眼——跨文化神話中的嫉妒之凝視
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、導論
 
@@ -71,7 +77,7 @@ Allan Dundes 與普魯塔克的理論共享一個跨文化假設：眼睛不僅�
 
 邪眼作為一種神話與民俗信仰複雜體，其持久生命力來自三個層面的共鳴：**認知層面**（眼睛發射能量的直覺）、**社會層面**（有限資源環境下的嫉妒管理）、**語言層面**（讚美與傷害之間的話語困境）。它塑造了從乾杯文化到小費制度的現代社會行為，而藍色 nazar 眼飾從古老的護符轉變為時尚符號，顯示邪眼信仰即使在世俗化社會中仍然以美學化的形式存活。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Dundes, A. (ed.) (1981). *The Evil Eye: A Casebook*. Madison: University of Wisconsin Press.（邪眼研究的權威論文集）
 2. Dundes, A. (1992). "Wet and Dry, the Evil Eye: An Essay in Indo-European and Semitic Worldview." In *The Evil Eye: A Folklore Casebook*.

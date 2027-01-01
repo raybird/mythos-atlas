@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 夜魔與魅魔：夢中交合與睡眠癱瘓的跨文化神話比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Night Demons and Sleep Paralysis: A Cross-Cultural Comparative Study
 
@@ -71,7 +77,7 @@ James VI of Scotland（即英王詹姆士一世）在其《Dæmonologie》（159
 
 **第三層：社會功能**——夜魔神話往往承擔了特定的社會功能：中世紀歐洲用以解釋性夢與非婚懷孕（如 Boto、Trauco 在南美的功能）、中國用於警示睡眠衛生與身體調養、日本則作為妖怪傳說的一部分服務於孩童的紀律教育。正因為睡眠癱瘓是人人可能經驗的普遍現象，夜魔神話得以在文化的代際傳遞中持續保持其解釋力與儀式功能。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Cheyne, J., Rueffer, S., & Newby-Clark, I. (1999). "Hypnagogic and Hypnopompic Hallucinations during Sleep Paralysis: Neurological and Cultural Construction of the Night-Mare." *Consciousness and Cognition*, 8(3), 319-337.
 

@@ -1,3 +1,10 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 馬雅的洪水與前一個世界 (The Maya Flood and the Previous World)
 
 - **文化：** 馬雅神話 (Mayan Mythology)

@@ -1,3 +1,9 @@
+---
+type: god
+culture: celtic
+layer: sourced
+verification: unverified
+---
 # Dian Cecht（迪安·切赫特）
 
 - **文化：** 凱爾特神話（Celtic Mythology）— 艾琳（愛爾蘭）

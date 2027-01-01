@@ -1,3 +1,9 @@
+---
+type: theme
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 死而復生：救贖與重生的神話原型
 ## Resurrection and Rebirth Myths
 

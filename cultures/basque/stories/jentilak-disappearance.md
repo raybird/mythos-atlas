@@ -1,3 +1,9 @@
+---
+type: story
+culture: basque
+layer: sourced
+verification: unverified
+---
 # 亨提拉克的消失——巴斯克巨人的終章
 
 - **文化：** 巴斯克神話 (Basque Mythology)

@@ -1,3 +1,10 @@
+---
+type: god
+culture: siberian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 紐爾貢·博圖爾 (Nurgun Bootur)
 
 - **文化：** 薩哈（雅庫特）英雄史詩奧隆霍

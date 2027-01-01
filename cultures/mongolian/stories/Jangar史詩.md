@@ -1,3 +1,10 @@
+---
+type: story
+culture: mongolian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 江格爾史詩 (Jangar Epic)
 
 - **文化：** 蒙古神話 (Mongolian Mythology)，衛拉特與卡爾梅克傳統

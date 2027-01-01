@@ -1,3 +1,9 @@
+---
+type: god
+culture: incan
+layer: sourced
+verification: unverified
+---
 # 瑪瑪·基利亞 (Mama Quilla) — 印加月亮女神
 
 - **文化：** 印加神話 (Incan Mythology)

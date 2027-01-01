@@ -1,3 +1,9 @@
+---
+type: god
+culture: maori
+layer: sourced
+verification: unverified
+---
 # Hine-te-iwaiwa — 毛利月亮、紡織與生育女神
 
 - **文化：** 毛利神話 (Māori Mythology)

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: caucasian
+layer: synthesis
+---
 # Setenaya 與跨文化大母神（Great Mother）原型比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較前言
 
@@ -52,7 +59,7 @@ Setenaya 的特別之處在於：她的手段不是織布機而是**銀鏡**—�
 
 Setenaya 代表的「文明之母」原型填補了全球母神類型中的一個關鍵空缺：**社會組織型的智慧母親**。她的權力不在於生育豐產（Demeter），也不在於處女戰士的身分（Athena），而在於她作為一個社會整體的母親——她養育的不是個別英雄而是整個民族。此角色的獨特性可能反映了高加索地區在山地農業中女性在社會資源分配與衝突調解中扮演的核心角色。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Neumann, Erich. *The Great Mother* (1955)——大母神原型的奠基著作
 - Dumézil, Georges. *La courtisane et les seigneurs colorés* (1983)——Setenaya 的印歐比較分析

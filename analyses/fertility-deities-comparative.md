@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 豐饒之神的跨文化比較：從大地之母到穀物之神
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Fertility Deities in Cross-Cultural Perspective: From Earth Mothers to Grain Gods
 
@@ -136,7 +142,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Gimbutas, Marija. *The Language of the Goddess: Unearthing the Hidden Symbols of Western Civilization*. Thames & Hudson, 1989.
 2. Frazer, James George. *The Golden Bough: A Study in Magic and Religion*. Macmillan, 1890（第 29–40 章「垂死之神」「阿多尼斯、阿提斯、歐西里斯」）.

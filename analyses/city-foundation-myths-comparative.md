@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 城市創建神話的跨文化比較：從羅馬到特諾奇蒂特蘭
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -67,7 +73,7 @@ Dido 割牛皮為條圈地的故事（牛皮 = byrsa 詞源雙關）體現了物
 
 城市創建神話的核心功能在於將一座特定城市的位置、居民與政治秩序「自然化」與「神聖化」——使一座城市看起來不是人類歷史的偶然產物，而是宇宙秩序的必要組成部分。從羅馬的犁溝到特諾奇蒂特蘭的仙人掌，從底比斯的龍牙到庫斯科的金杖，這些神話共享著深層的結構邏輯：命令、遷徙、記號、暴力、建城。每一座城市的創建都是一次微型的宇宙創生——而神話正是將這一人類行為提升為宇宙事件的敘事工具。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Rüpke, J. (2023). "Urbanity: The Religious Foundation of Cities." *Journal of Ancient Civilizations*, 38(1), 1-25.
 2. Berman, D. W. (2004). "The Double Foundation of Boiotian Thebes." *Transactions of the American Philological Association*, 134(1), 1-22.

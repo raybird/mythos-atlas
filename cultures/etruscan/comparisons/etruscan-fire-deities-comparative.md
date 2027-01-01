@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: etruscan
+layer: synthesis
+---
 # 伊特魯里亞火神與全球火神比較 (Etruscan Fire Deities in Cross-Cultural Perspective)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)
 
@@ -54,7 +61,7 @@
 
 伊特魯里亞的塞特蘭斯在古代火神譜系中佔有獨特地位：他是唯一一個同時將**技術功能**（鍛造）與**自然力量**（火山）**與神聖武器製作**（蒂尼亞的雷電）集於一身的火神。這種三重功能使他成為古代世界中最完整的火神形象——不僅是工匠，更是自然力量的化身與神王武器的創造者。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - de Grummond, Nancy Thomson. *Etruscan Myth, Sacred History, and Legend*. University of Pennsylvania Museum, 2006.
 - Eliade, Mircea. *The Forge and the Crucible: The Origins and Structures of Alchemy*. University of Chicago Press, 1962.

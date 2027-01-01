@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: chinese
+layer: synthesis
+---
 # 海洋女神與航海守護神跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 前言
 
@@ -47,7 +54,7 @@
 
 海洋女神的跨文化比較揭示了人類海洋經驗的普遍結構：海洋既是母親也是兇手，既是生路也是死途。不同文明對這兩端的不同側重——媽祖的全然慈愛、塞德娜的敬畏平衡、瀾的冷酷無情——反映了各自海洋環境與生計方式的差異。溫帶海域（媽祖的南海、伊西斯的地中海）與極寒海域（塞德娜的北極海、瀾的北大西洋）產生了截然不同的神話氣質。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Watson, James L. "Standardizing the Gods." *Popular Culture in Late Imperial China*, 1985.
 - Santamaría Canales, Israel. "How Does a Goddess of the Earth Become the Mistress of the Sea?" *Arys*, 2018.

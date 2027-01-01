@@ -1,3 +1,9 @@
+---
+type: story
+culture: tupi-guarani
+layer: sourced
+verification: unverified
+---
 # 樹薯的起源：少女化為糧食 (The Origin of Manioc: The Maiden Who Became Bread)
 
 - **文化：** 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology)

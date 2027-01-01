@@ -1,3 +1,9 @@
+---
+type: god
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # 庫倫塔（Kurunta / Rundas）— 赫梯的鹿神與荒野之主
 
 - **文化：** 赫梯／安納托利亞神話（Hittite/Anatolian Mythology）

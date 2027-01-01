@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 索什揚特 (Saoshyant)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

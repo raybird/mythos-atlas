@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 被詛咒的血脈：跨文化神話中的世代詛咒與血債延續
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -115,7 +121,7 @@
 
 這一轉變的影響深遠。羅馬的十二銅表法、現代的法律正義觀念，都可追溯到這一神話中的「制度覺醒」。世代詛咒的神話不僅是恐懼的敘事，更是人類文明從暴力走向法治的寓言。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Aeschylus. *Oresteia* (Agamemnon, Libation Bearers, Eumenides). c. 458 BCE. 埃斯庫羅斯，《奧瑞斯提亞》三部曲。
 2. Sophocles. *Oedipus Tyrannus*; *Antigone*. c. 429–441 BCE. 索福克勒斯，《俄狄浦斯王》《安提戈涅》。

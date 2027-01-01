@@ -1,3 +1,9 @@
+---
+type: god
+culture: celtic
+layer: sourced
+verification: unverified
+---
 # Rhiannon（麗安儂）
 
 - **文化：** 凱爾特神話 (Celtic Mythology) — 威爾斯神話

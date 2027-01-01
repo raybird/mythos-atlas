@@ -1,3 +1,9 @@
+---
+type: god
+culture: slavic
+layer: sourced
+verification: unverified
+---
 # 庫帕拉（Kupalo／Kupala）— 斯拉夫夏至之火神
 
 - **文化：** 斯拉夫神話 (Slavic Mythology)

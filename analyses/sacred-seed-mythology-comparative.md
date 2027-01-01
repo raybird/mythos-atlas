@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖種子：跨文化神話中的播種、犧牲與再生母題
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Sacred Seed: Sowing, Sacrifice, and Regeneration in Cross-Cultural Mythology
 
@@ -153,7 +159,7 @@
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Campbell, Joseph. *The Hero with a Thousand Faces*. Princeton University Press, 1949.
 2. Dumézil, Georges. *Mitra-Varuna: An Essay on Two Indo-European Representations of Sovereignty*. Zone Books, 1988.

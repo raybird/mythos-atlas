@@ -1,4 +1,11 @@
+---
+type: analysis
+layer: synthesis
+---
 # 天罰：跨文化神話中的神聖懲罰比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
+
 ## Divine Retribution: The Wrath of Gods Across Cultures
 
 ## 摘要
@@ -104,7 +111,7 @@
 
 沒有一個文化認為天罰是隨機的——所有天罰神話都反映了人類對宇宙正義的深層需求：錯誤不應被放過，平衡終將恢復。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Hesiod, *Works and Days* (c. 700 BCE) — 希臘 Hubris-Nemesis 概念最早的文本
 - Aeschylus, *Agamemnon* (458 BCE) — Hubris 導致毀滅的經典悲劇結構

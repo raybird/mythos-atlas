@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 不死之追尋：跨文化神話中的永生_quest 比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Quest for Immortality: A Cross-Cultural Comparative Study of the Eternal Life Motif in World Mythology
 
@@ -135,7 +141,7 @@
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Campbell, Joseph. *The Hero with a Thousand Faces*. Princeton University Press, 1949.
 2. Fallahnejad, Asal. "The Quest for Immortality: Contrasting Perspectives in Gilgamesh and Vishnu." *PhilArchive*, 2025.

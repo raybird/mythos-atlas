@@ -1,3 +1,9 @@
+---
+type: god
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # 維爾坎諾斯 (Velchanos) — 克里特的雙斧少年神
 
 - **文化：** 米諾斯／克里特神話 (Minoan / Cretan Mythology)

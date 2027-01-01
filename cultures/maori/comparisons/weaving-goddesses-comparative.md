@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: maori
+layer: synthesis
+---
 # 紡織與工藝女神跨文化比較 — 從毛利 Hine-te-iwaiwa 到全球織神
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -36,7 +43,7 @@ Hine-te-iwaiwa 與馬雅月神 Ixchel 的平行最為完整：兩者同時身兼
 
 「織布女神」之所以跨文明地與月亮、生育、命運連結，是因為織機本身就是一套宇宙隱喻：經線（warp）如時間與譜系貫穿始終，緯線（weft）如每一個此刻被織入其中。毛利人稱織布經線為 whenu，與「土地」whenua 同源，正是這套隱喻最精確的語言表達——織布、生育與大地皆為「織入生命」的行動。比較各文明的織神，可見「織」由具體工藝昇華為「創世、護生與定命」的三重象徵，而 Hine-te-iwaiwa 恰好同時佔據這三個位置。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Best, Elsdon. *Māori Religion and Mythology Part 2*. Dominion Museum Bulletin 11, 1924.
 - Eliade, Mircea. *Patterns in Comparative Religion*. Sheed & Ward, 1958.

@@ -1,3 +1,9 @@
+---
+type: story
+culture: phoenician
+layer: sourced
+verification: unverified
+---
 # 埃爾的醉宴 (El's Drunken Banquet)
 
 - **文化：** 腓尼基/迦南神話 (Phoenician/Canaanite Mythology)

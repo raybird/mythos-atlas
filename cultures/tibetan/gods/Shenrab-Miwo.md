@@ -1,3 +1,9 @@
+---
+type: god
+culture: tibetan
+layer: sourced
+verification: unverified
+---
 # 辛饒米沃 — 苯教的創始人與覺者
 
 - **文化：** 西藏神話 (Tibetan Mythology)

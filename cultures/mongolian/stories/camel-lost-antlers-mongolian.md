@@ -1,3 +1,9 @@
+---
+type: story
+culture: mongolian
+layer: sourced
+verification: unverified
+---
 # 駱駝失去鹿角的傳說 (How the Camel Lost Its Antlers)
 
 - **文化：** 蒙古神話 (Mongolian Mythology)

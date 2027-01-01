@@ -1,3 +1,10 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 托希爾 (Tohil)
 
 - **文化：** 馬雅神話 (Maya Mythology)／基切馬雅（K'iche' Maya）

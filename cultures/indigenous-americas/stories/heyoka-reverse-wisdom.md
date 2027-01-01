@@ -1,3 +1,9 @@
+---
+type: story
+culture: indigenous-americas
+layer: sourced
+verification: unverified
+---
 # 雷夢之人：嘿約卡的反向智慧
 
 ## 背景

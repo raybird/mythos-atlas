@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 扎爾與魯達貝 — 白髮英雄的愛情與史詩誕生
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology) — 主要文獻：《王書》(Shahnameh)

@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # Ix Chebel Yax — 織繪與色彩的女神
 
 - **文化：** 馬雅神話 (Mayan Mythology)

@@ -1,3 +1,9 @@
+---
+type: story
+culture: etruscan
+layer: sourced
+verification: unverified
+---
 # Mares 的三死三生：Ausones 祖先的不死傳說
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)

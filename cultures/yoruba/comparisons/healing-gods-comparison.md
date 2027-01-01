@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 醫神跨文化比較 (Comparative Study: Gods of Healing and Disease)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -48,7 +55,7 @@
 
 巴巴魯的名號「世界的父親」與他作為疾病化身的本質形成尖銳對比——一個為孩子帶來痛苦與死亡的父親。這種悖論尚未在其他醫神體系中找到完全對應：阿斯克勒庇俄斯是慈父（他治癒所有人），古拉女神是母親（她保護信徒），但巴巴魯既是父親也是懲罰者。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《約魯巴神話中的巴巴魯・艾耶》(J. Omosade Awolalu, 1979)
 - 《希臘宗教中的阿斯克勒庇俄斯》(Emma J. Edelstein & Ludwig Edelstein, 1945)

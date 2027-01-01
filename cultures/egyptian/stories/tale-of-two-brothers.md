@@ -1,3 +1,9 @@
+---
+type: story
+culture: egyptian
+layer: sourced
+verification: unverified
+---
 # 兩兄弟的故事（The Tale of Two Brothers）
 
 - **文化：** 古埃及（新王國，第十九王朝）

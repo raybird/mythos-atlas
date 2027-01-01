@@ -1,3 +1,9 @@
+---
+type: god
+culture: basque
+layer: sourced
+verification: unverified
+---
 # 加爾查戈里亞克 (Galtzagorriak)
 
 - **文化：** 巴斯克神話 (Basque Mythology)

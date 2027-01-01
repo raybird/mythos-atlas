@@ -1,3 +1,10 @@
+---
+type: god
+culture: hittite
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Inara — 西臺的野地女神
 
 - **文化：** 西臺（赫梯）神話 (Hittite Mythology)

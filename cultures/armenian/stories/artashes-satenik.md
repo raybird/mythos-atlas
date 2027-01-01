@@ -1,3 +1,9 @@
+---
+type: story
+culture: armenian
+layer: sourced
+verification: unverified
+---
 # Artashes 與 Satenik 的故事（Արdelays Շdelays）
 
 - **文化：** 亞美尼亞神話 (Armenian Mythology)

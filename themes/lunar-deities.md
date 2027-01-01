@@ -1,3 +1,9 @@
+---
+type: theme
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 月神崇拜與月神話
 ## Lunar Deities and Moon Myths
 

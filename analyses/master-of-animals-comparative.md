@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 萬獸之主——跨文化神話中的動物之主母題
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、導論
 
@@ -88,7 +94,7 @@ Hathor——牛角日盤女神——同樣具有動物之主特質。在Dendera�
 
 萬獸之主不僅是一個古老的神話母題，更是人類理解自身在自然中地位的永恆鏡像。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Marshall, J. (1931). *Mohenjo-daro and the Indus Civilization*. London: Arthur Probsthain.
 2. Kenoyer, J. M. (2010). "Master of Animals and Animal Masters in the Iconography of the Indus Tradition." In *The Master of Animals in Old World Iconography*, ed. D. B. Counts & B. Arnold. Budapest: Archaeolingua, 37–58.

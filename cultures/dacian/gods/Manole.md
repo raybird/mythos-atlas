@@ -1,3 +1,9 @@
+---
+type: god
+culture: dacian
+layer: sourced
+verification: unverified
+---
 # Manole（馬諾列）
 
 - **文化：** 達基亞神話（Dacian Mythology）／羅馬尼亞民間傳說

@@ -1,3 +1,9 @@
+---
+type: god
+culture: norse
+layer: sourced
+verification: unverified
+---
 # 布拉基 (Bragi) — 北歐詩歌之神
 
 - **文化：** 北歐神話 (Norse Mythology)

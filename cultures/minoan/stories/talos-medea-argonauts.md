@@ -1,3 +1,9 @@
+---
+type: story
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # 塔洛斯與阿爾戈英雄——青銅巨人的終結
 
 - **文化：** 米諾斯／希臘神話 (Minoan / Greek Mythology)

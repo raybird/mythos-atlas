@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 眼瞼之兆：眼皮跳動、左右吉凶與不自主徵候的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Twitching Eyelid: Lateral Omen, Involuntary Sign, and the Cross-Cultural Mythology of Ocular Myokymia
 
@@ -85,7 +91,7 @@
 2. **眼皮跳動徵兆不是古代醫學的失敗版本。**它處理的主要不是病因，而是偶發身體事件如何進入意義與社會關係；將其簡化為「不懂科學」會忽略其敘事與安頓功能。
 3. **現代醫學解釋不是徵兆系統的終結。**神經學取消的是「眼皮跳必然預告外部命運」的強主張，卻保留了「顫動可作為疲勞、壓力或疾病訊號」的弱徵兆邏輯；身體仍在說話，只是聽眾與語法改變了。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. HowStuffWorks, "Eye Twitching Superstition: Unveiling the Mysteries." https://people.howstuffworks.com/right-eye-twitching-superstition-meaning.htm
 2. Healthwire, "All You Need To Know About Eye Twitching Superstition." https://healthwire.pk/healthcare/all-you-need-to-know-about-eye-twitching-superstition

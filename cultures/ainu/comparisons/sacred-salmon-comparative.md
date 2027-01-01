@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: ainu
+layer: synthesis
+---
 # 神聖鮭魚：愛努鮭魚信仰與跨文化鮭魚神話比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 愛努神話 (Ainu Mythology)
 
@@ -46,7 +53,7 @@
 
 鮭魚是罕見地同時作為「食物」與「神聖存在」存在的神話動物。愛努人對鮭魚的信仰——迎靈、感恩、骨歸河——構成了世界上最完整、最深刻的鮭魚神話體系之一。與凱爾特的知識鮭魚、北歐的魔法鮭魚相比，愛努與西北岸的鮭魚神話更接近生態倫理的原始形態：人類與鮭魚之間不是掠食者與獵物的關係，而是訂立契約的共生夥伴——鮭魚獻出生命，人類獻出尊敬，兩者共同維繫生命循環的永續。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Batchelor, J. (1901). *The Ainu and Their Folklore*. London: Religious Tract Society.
 - Philippi, D.L. (trans.) (1979). *Songs of Gods, Songs of Humans: The Epic Tradition of the Ainu*. Tokyo: University of Tokyo Press.

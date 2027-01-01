@@ -1,3 +1,9 @@
+---
+type: story
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # 伊拉瓦魯：化狗的男人 (Irawaru: The Man Who Became a Dog)
 
 - **文化：** 波利尼西亞神話——毛利與東波利尼西亞傳統 (Māori / Eastern Polynesian)

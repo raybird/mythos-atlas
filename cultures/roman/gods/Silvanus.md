@@ -1,3 +1,9 @@
+---
+type: god
+culture: roman
+layer: sourced
+verification: unverified
+---
 # Silvanus — 羅馬森林與邊界之神
 
 Silvanus（席爾瓦努斯）是古羅馬宗教中司掌森林、樹木、田野與邊界的神祇，被譽為「所有樹木與森林之主」。他是義大利半島最古老的原生神祇之一，遠早於希臘文化影響的滲透，在拉丁農民的日常信仰中佔有核心地位。

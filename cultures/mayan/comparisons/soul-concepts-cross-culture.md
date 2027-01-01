@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 馬雅靈魂概念的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Maya Concepts of the Soul: A Cross-Cultural Comparison
 
@@ -41,7 +48,7 @@
 - Pixan（呼吸、離開身體）= 魂（上升至天／泰山）
 但馬雅體系多了一層 Way——將個人的外在命運（守護靈）從內在靈魂中獨立出來——這是中國靈魂觀中不具備的結構。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Houston, S. & Stuart, D. (1989). "The Way Glyph: Evidence for 'Co-essences' Among the Classic Maya." *Research Reports on Ancient Maya Writing* 30: 1–16.
 - Fitzsimmons, J. (2009). *Death and the Classic Maya Kings*. University of Texas Press, pp. 55–80.

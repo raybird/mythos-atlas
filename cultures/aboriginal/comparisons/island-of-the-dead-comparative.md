@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: aboriginal
+layer: synthesis
+---
 # 跨文化比較：死者之島——從巴拉庫到亞法隆
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -34,7 +41,7 @@
 
 巴拉庫提供了「死者之島」最完整的敘事體系：它既是雙嘎兀的創世出發地、晨星的居所、喪葬儀式的航程終點，也是現代晨星柱藝術的主題。將「島嶼、晨星、羽繩、祖靈」整合為單一象徵系統的作法，使雍古族成為比較「海上冥界」神話時不可取代的案例。它提醒我們：對海洋民族而言，死亡不是往地心的下墜，而是向地平線外的航行。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Berndt, Ronald M. *Djanggawul: An Aboriginal Religious Cult of North-Eastern Arnhem Land*. London: Routledge, 1952.
 - Haynes, Raymond, Malin, David & McGee, Richard. *Explorers of the Southern Sky: A History of Australian Astronomy*. Cambridge University Press, 1996.

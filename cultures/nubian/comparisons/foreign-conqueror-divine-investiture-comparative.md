@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: nubian
+layer: synthesis
+---
 # 「神把疆域交給異鄉之王」：征服者如何取得神授的正當性 (When a God Hands Over the World: Divine Legitimation of Foreign Conquerors)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 努比亞／庫什神話為主軸的跨文化比較
 - **比較母題：** 征服者的正當性（divine legitimation of conquest）
@@ -69,7 +76,7 @@
 - 聖婚作為政治聯盟（[comparisons/divine-consort-alliance-comparative.md](divine-consort-alliance-comparative.md)）
 - 巡遊與節慶的神學（[stories/apedemak-victory.md](../stories/apedemak-victory.md)）
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - *Victory Stela of King Piye*（原始文獻；G. A. T. Middleton 英譯，Nauheim 公有領域抄本）
 - *Stela of Nastasen*, Berlin ÄM 2268（原始文獻；R. H. Pierce 英譯，見 *Fontes Historiae Nubiorum*, vol. 2, no. 84）

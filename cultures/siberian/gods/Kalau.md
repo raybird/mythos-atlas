@@ -1,3 +1,10 @@
+---
+type: god
+culture: siberian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 卡拉 (Kala，複數 Kalau)
 
 - **文化：** 科里亞克神話

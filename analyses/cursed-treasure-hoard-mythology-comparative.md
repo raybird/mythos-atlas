@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 受詛咒的寶藏——跨文化神話中的寶藏、黃金與貪婪
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、導論
 
@@ -78,7 +84,7 @@
 
 從萊茵河底的黃金到攪乳海中湧出的至寶，從邁達斯的金手指到龍宮中的夜明珠，世界神話反覆提醒：寶藏不僅是慾望的對象，更是慾望的鏡子。每一筆橫財都在質問持有者：你準備付出什麼代價？這些神話的共同智慧在於，它們從不否認黃金的美麗與價值——但它們堅持指出，試圖將這份美麗獨佔的人，最終將被黃金的美麗吞噬。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Byock, J.L. (tr.) (1990). *The Saga of the Volsungs: The Norse Epic of Sigurd the Dragon Slayer*. Berkeley: University of California Press.
 2. Ovid. *Metamorphoses* XI.85-145.（邁達斯故事）

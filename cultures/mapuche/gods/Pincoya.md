@@ -1,3 +1,9 @@
+---
+type: god
+culture: mapuche
+layer: sourced
+verification: unverified
+---
 # Pincoya（平科亞）
 
 - **文化：** 馬普切神話／奇洛埃神話 (Mapuche / Chiloé Mythology)

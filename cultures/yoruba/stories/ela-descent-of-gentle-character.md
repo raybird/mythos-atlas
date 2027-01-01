@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 埃拉的降臨：溫良品格的起源 (The Descent of Ela: Origin of Gentle Character)
 
 - **文化：** 約魯巴神話

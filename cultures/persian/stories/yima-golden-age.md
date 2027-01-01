@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 伊瑪的黃金時代與墮落——樂園的王者與他的隕落
 
 - **文化：** 波斯祆教神話（Persian Zoroastrian Mythology）

@@ -1,3 +1,10 @@
+---
+type: god
+culture: celtic
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 科爾努諾斯 (Cernunnos)
 
 - **文化：** 高盧與高盧—羅馬宗教

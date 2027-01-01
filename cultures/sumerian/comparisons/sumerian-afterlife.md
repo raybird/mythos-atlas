@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 蘇美爾冥界與全球死後世界比較 (The Sumerian Underworld in Global Perspective)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 蘇美爾神話 (Sumerian Mythology)
 
@@ -59,7 +66,7 @@
 
 蘇美爾的 Kur 是全球書面文獻中最早記錄的冥界概念之一。它的無區別原則與七門結構對後世冥界想像的影響遠超過其原始文獻的保存程度。透過對巴比倫的影響，Kur 的基因進入了希臘的 Hades 與希伯來的 Sheol——從而在西方對死亡的想像中留下了無法抹去的印記。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - *Inanna's Descent to the Netherworld*，ETCSL 編號 t.1.4.1
 - *Gilgamesh, Enkidu, and the Netherworld*，ETCSL 編號 t.1.8.1.4

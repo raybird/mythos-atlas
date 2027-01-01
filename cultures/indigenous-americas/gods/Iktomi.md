@@ -1,3 +1,9 @@
+---
+type: god
+culture: indigenous-americas
+layer: sourced
+verification: unverified
+---
 # 伊克托米 (Iktómi)
 
 - **文化：** 美洲原住民神話（拉科塔 Sioux）

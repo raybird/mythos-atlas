@@ -1,3 +1,10 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Hun Batz（一吼猴）與 Hun Chouen
 
 - **文化：** 基切 (K'iche') 馬雅神話

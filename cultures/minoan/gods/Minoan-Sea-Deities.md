@@ -1,3 +1,9 @@
+---
+type: god
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # 米諾斯海神與海豚信仰——克里特的海洋神聖力量
 
 - **文化：** 米諾斯神話 (Minoan Mythology)

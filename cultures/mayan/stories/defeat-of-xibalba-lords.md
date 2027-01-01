@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 英雄雙子擊敗冥界領主 (The Hero Twins Defeat the Lords of Xibalba)
 
 - **文化：** 馬雅神話 (Mayan Mythology)

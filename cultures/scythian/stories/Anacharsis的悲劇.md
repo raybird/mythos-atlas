@@ -1,3 +1,9 @@
+---
+type: story
+culture: scythian
+layer: sourced
+verification: unverified
+---
 # Anacharsis 的悲劇
 
 - **文化：** 斯基泰神話 (Scythian Mythology)／希臘歷史傳統

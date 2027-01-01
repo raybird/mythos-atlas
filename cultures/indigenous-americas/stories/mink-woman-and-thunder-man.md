@@ -1,3 +1,9 @@
+---
+type: story
+culture: indigenous-americas
+layer: sourced
+verification: unverified
+---
 # 貂女與雷人 (Mink Woman and Thunder Man) — 一條牛皮繩的下降與被驅走的雷
 
 - **文化：** 美洲原住民神話 (Indigenous American Mythologies)，黑腳族（Blackfoot / Niitsitapi）傳統

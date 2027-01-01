@@ -1,3 +1,9 @@
+---
+type: story
+culture: ainu
+layer: sourced
+verification: unverified
+---
 # 鮭魚的旅程：Waka-ush Kamuy 的禮物
 
 ## The Salmon's Journey: A Gift from the Water God

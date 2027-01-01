@@ -1,3 +1,10 @@
+---
+type: god
+culture: siberian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 凱列特昆 (Keretkun)
 
 - **文化：** 楚科奇神話（濱海楚科奇人），亞洲愛斯基摩人（尤皮克）亦祭祀

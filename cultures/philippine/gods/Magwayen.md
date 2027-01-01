@@ -1,3 +1,9 @@
+---
+type: god
+culture: philippine
+layer: sourced
+verification: unverified
+---
 # Magwayen（麥圭延）— 海洋與冥界女神
 
 - **文化：** 菲律賓神話 (Philippine Mythology)

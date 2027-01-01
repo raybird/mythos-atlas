@@ -1,3 +1,9 @@
+---
+type: story
+culture: scythian
+layer: sourced
+verification: unverified
+---
 # Enarees 與雌雄同體的薩滿
 
 - **文化：** 斯基泰神話 (Scythian Mythology)

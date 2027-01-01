@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 宇宙柱：世界之軸的柱形原型比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Cosmic Pillars: A Comparative Analysis of the World Pillar Motif
 
@@ -171,7 +177,7 @@ Churinga 柱常被豎立在神聖場域（Sacred Site）的中心，標定祖靈
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Eliade, Mircea. *The Sacred and the Profane: The Nature of Religion*. Trans. Willard R. Trask. New York: Harcourt, 1959.
 2. Eliade, Mircea. *Shamanism: Archaic Techniques of Ecstasy*. Trans. Willard R. Trask. Princeton: Princeton UP, 1964.

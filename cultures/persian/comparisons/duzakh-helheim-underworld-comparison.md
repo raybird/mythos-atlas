@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: persian
+layer: synthesis
+---
 # 波斯冥界 Duzakh 與北歐冥界 Helheim 的結構比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology) × 北歐神話 (Norse Mythology)
 
@@ -53,7 +60,7 @@
 2. **有限 vs. 永恆**：Duzakh 在末世論中有明確的終結點（Frashokereti），Helheim 則是開放式的永恆——這反映了兩個文明對「宇宙是否有目的」的不同回答
 3. **寒冷意象的共享**：儘管波斯與北歐的冥界在其他方面差異巨大，兩者都以「寒冷」作為核心懲罰意象——波斯 Duzakh 的冰冷（與 Garōdmāna 的光明溫暖對比）、北歐 Helheim 的永冬（Niflheim 的延伸）。這種共享可能追溯到印歐共同的「死亡=寒冷/缺乏生命力」的原型隱喻
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《阿維斯塔》，〈萬迪達德〉（Vendidad）第19章：Duzakh 最詳細的結構描述
 - 《散文埃達》（Prose Edda），Snorri Sturluson，「Gylfaginning」章節：Helheim 的核心文獻

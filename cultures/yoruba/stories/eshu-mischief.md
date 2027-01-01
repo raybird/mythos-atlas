@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 埃舒的惡作劇 (The Mischief of Èṣù)
 
 - **文化：** 約魯巴神話

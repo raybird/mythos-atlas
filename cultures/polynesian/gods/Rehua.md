@@ -1,3 +1,9 @@
+---
+type: god
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # 瑞華 (Rehua)
 
 - **文化：** 波利尼西亞神話——毛利傳統 (Polynesian Mythology — Māori Tradition)

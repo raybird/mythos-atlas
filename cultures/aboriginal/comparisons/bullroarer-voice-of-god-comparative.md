@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: aboriginal
+layer: synthesis
+---
 # 牛吼器與神聖之聲：澳洲 bullroarer 與跨文化神聖音響比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 澳洲原住民神話 (Australian Aboriginal Mythology)
 - **主題：** 牛吼器（bullroarer／*tjurunga*）、聲音作為神靈臨在的物質化、祕密儀式與性別禁忌、神話遮蔽
@@ -63,7 +70,7 @@
 
 **四、從神聖到玩具：聲音的世俗化光譜。**同一器物在澳洲是神嗓、在毛利是兩用、在歐洲是驅冬道具、在今天是世界各地的兒童玩具。這條世俗化光譜提醒我們：器物的神聖性不在物質本身，而在社群賦予它的敘事與禁忌——禁忌鬆脫之處，神聖之聲便退回物理噪音；禁忌森嚴之處，一塊旋轉的木片就是神本身。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Berndt, R. M. & Berndt, C. H. *The World of the First Australians*. Sydney: Ure Smith, 1964.
 2. Elkin, A. P. *The Australian Aborigines*. 4th ed. Sydney: Angus & Robertson, 1964.

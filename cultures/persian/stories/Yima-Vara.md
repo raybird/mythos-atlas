@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 伊瑪的黃金時代與地下堡壘 (Yima's Golden Age and the Vara)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

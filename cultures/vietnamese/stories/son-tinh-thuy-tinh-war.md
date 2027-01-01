@@ -1,3 +1,9 @@
+---
+type: story
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # 山精水精之戰：季風與洪水的神話起源
 
 - **文化：** 越南神話 (Vietnamese Mythology)

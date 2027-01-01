@@ -1,3 +1,10 @@
+---
+type: god
+culture: roman
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Jupiter：羅馬的最高神
 
 Jupiter（亦作 Iuppiter）是天空、雷電與誓約之神，羅馬國家宗教的中心。名字源自原始印歐語的「天父」呼格，與希臘的 Zeus patēr、吠陀的 Dyaus pitṛ 同源。

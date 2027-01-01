@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 盧加爾班達與安祖鳥 (Lugalbanda and the Anzu Bird)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

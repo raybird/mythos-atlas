@@ -1,3 +1,10 @@
+---
+type: god
+culture: nubian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 阿倫斯努菲斯 (Arensnuphis)
 
 阿倫斯努菲斯是起源於庫施、後來在下努比亞與上埃及南端受祭的男神。名字是希臘文形式，常見解釋是源自埃及語 ỉry-ḥms-nfr，意為「好伴侶」一類的稱號；詞源仍有討論。

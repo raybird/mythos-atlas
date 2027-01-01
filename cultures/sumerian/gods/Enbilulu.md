@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 恩比盧盧 (Enbilulu)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

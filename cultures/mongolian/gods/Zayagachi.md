@@ -1,3 +1,9 @@
+---
+type: god
+culture: mongolian
+layer: sourced
+verification: unverified
+---
 # 扎亞加奇 (Zayagachi / Zayan) — 蒙古的命運神
 
 - **文化：** 蒙古神話 (Mongolian Mythology)

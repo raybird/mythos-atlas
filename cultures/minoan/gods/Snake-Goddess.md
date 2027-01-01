@@ -1,3 +1,10 @@
+---
+type: god
+culture: minoan
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 蛇女神：克諾索斯的持蛇彩陶像
 
 「蛇女神」是現代學者對克里特出土持蛇女性像的稱呼。米諾斯人怎麼稱呼她、她是神還是主持儀式的女祭司，都沒有文字可查。

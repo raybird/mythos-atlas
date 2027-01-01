@@ -1,3 +1,9 @@
+---
+type: god
+culture: scythian
+layer: sourced
+verification: unverified
+---
 # 斯基泰的赫拉克勒斯 (Heracles Scythicus)
 
 - **文化：** 斯基泰神話 (Scythian Mythology)

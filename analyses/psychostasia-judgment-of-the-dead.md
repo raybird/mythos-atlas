@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 靈魂審判：死後世界的天平與裁決
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Psychostasia: The Weighing of Souls and Judgment After Death
 
@@ -99,7 +105,7 @@
 
 中國的十王體系則是在佛教東傳後，將印度的閻摩信仰與中國本土的泰山治鬼說、官僚制度想像融為一爐，創造出獨特的「冥界官僚審判」模式。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Brandon, S. G. F. (1969). *The Weighing of the Soul: A Study in the History of Ideas*. In *Myths and Symbols: Studies in Honor of Mircea Eliade*, pp. 91–110.
 - Brandon, S. G. F. (1967). *The Judgment of the Dead: The Idea of Life after Death in the Major Religions*. Weidenfeld & Nicolson.

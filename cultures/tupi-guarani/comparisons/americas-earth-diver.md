@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: tupi-guarani
+layer: synthesis
+---
 # 美洲大地潛水者神話比較 (Earth Diver Myths of the Americas: A Comparative Study)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology)
 
@@ -49,7 +56,7 @@
 
 大地潛水者神話在美洲大陸的分布提供了比較神話學中「獨立起源 vs 傳播論」的經典案例。南北美洲之間相距數千英里，文化差異極大（阿爾岡昆的狩獵採集 vs 圖皮-瓜拉尼的園藝農業），但兩者共享大地潛水者創世的核心結構——這說明了此神話類型不是簡單的傳播結果，而是人類在面對原始水域意象（大洪水記憶或海洋景觀）時獨立發展出的深層認知模式。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Lévi-Strauss, C. *The Raw and the Cooked*, 1964（南美大地潛水者的結構分析）
 - Métraux, A. *The Tupi-Guarani*, 1948

@@ -1,3 +1,10 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # 恩基與寧瑪赫造人 (Enki and Ninmah Create Humanity)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

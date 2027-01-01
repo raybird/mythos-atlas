@@ -1,3 +1,9 @@
+---
+type: story
+culture: slavic
+layer: sourced
+verification: unverified
+---
 # 多布里尼亞·尼基季奇與三頭龍 (Добрыня Никитич и Змей Горыныч)
 
 - **文化：** 斯拉夫神話／基輔羅斯史詩 (Slavic Mythology / Kievan Rus' Bylina)

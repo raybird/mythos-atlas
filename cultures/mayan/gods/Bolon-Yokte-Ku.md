@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # Bolon Yokte' Ku（波隆·約克特·庫）
 
 - **文化：** 瑪雅神話（Mayan Mythology）

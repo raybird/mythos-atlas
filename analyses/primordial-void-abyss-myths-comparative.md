@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 原初虛空與深淵：跨文化創世神話中的「無」之母題
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -72,7 +78,7 @@
 
 原初虛空的跨文化母題揭示了一個深刻的人類認知傾向：我們無法想像「之前」，因此必須為宇宙的起源設定一個「非存在」的起點。這個起點在不同文化中被賦予不同的名字和性質——它是裂口、是深淵、是暗水、是金卵、是未鑿七竅的面容——但它們共同回答的是同一個問題：「在一切之前，是什麼？」這個問題至今仍在物理學（大爆炸之前的奇點）、哲學（海德格爾的「無」的問題）和宗教（creatio ex nihilo）中迴響。原初虛空不僅是古代敘事的起點，也是人類理解自身存在的一面永恆的鏡子。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Hesiod. *Theogony*. Trans. M.L. West. Oxford: Oxford University Press, 1988.
 2. *The Poetic Edda*. Trans. Carolyne Larrington. Oxford: Oxford University Press, 2014.

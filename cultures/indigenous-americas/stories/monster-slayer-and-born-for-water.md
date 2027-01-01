@@ -1,3 +1,9 @@
+---
+type: story
+culture: indigenous-americas
+layer: sourced
+verification: unverified
+---
 # 怪物殺手與水中生者——納瓦荷英雄雙子的征途
 
 - **文化：** 美洲原住民神話（Indigenous American Mythology），納瓦荷（Navajo／Diné）傳統

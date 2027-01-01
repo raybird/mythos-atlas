@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: celtic
+layer: synthesis
+---
 # 跨文化比較：馬女神與神聖馬權——從 Rhiannon、Epona 到阿舍瓦美德
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -39,7 +46,7 @@
 
 馬之所以能同時承載豐饒（Epona）、主權（Rhiannon、Macha）、宇宙（Aśvamedha、日月馬）與文明（龍馬負圖），是因為馬本身即為「邊界之民」——既馴服於人又保有野性，既能奔馳於地又能馳騁於夢。凱爾特馬女神是這個全球模因中最具人格化的一支：她不是被崇拜的坐騎，而是主動揀選與懲罰國王的王權本身。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Green, Miranda. *The Horse in Celtic Myth*. Routledge, 1992.
 - Mallory, J.P. & Adams, D.Q. *The Oxford Introduction to Proto-Indo-European and the Indo-European World*. Oxford University Press, 2006（馬與馬祭詞條）。

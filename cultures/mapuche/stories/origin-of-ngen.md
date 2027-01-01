@@ -1,3 +1,9 @@
+---
+type: story
+culture: mapuche
+layer: sourced
+verification: unverified
+---
 # 恩根的起源：馬普切自然之靈的誕生 (The Origin of the Ngen)
 
 - **文化：** 馬普切神話 (Mapuche Mythology)

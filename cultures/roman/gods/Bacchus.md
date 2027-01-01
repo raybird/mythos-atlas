@@ -1,3 +1,9 @@
+---
+type: god
+culture: roman
+layer: sourced
+verification: unverified
+---
 # Bacchus — 羅馬酒神與狂喜之神
 
 Bacchus（巴克斯）是羅馬神話中掌管葡萄酒、豐收、劇場與狂喜狀態的神祇，對應希臘神話中的 Dionysus。在羅馬宗教中，Bacchus 的地位複雜——他既是帶來歡愉與藝術靈感的恩賜之神，也是威脅社會秩序的混沌力量。羅馬元老院曾於公元前186年頒布《senatus consultum de Bacchanalibus》（元老院關於酒神祭的敕令），大規模鎮壓 Bacchus 秘密祭儀，這是羅馬共和國歷史上最大規模的宗教清洗行動之一。

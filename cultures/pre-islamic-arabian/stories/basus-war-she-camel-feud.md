@@ -1,3 +1,9 @@
+---
+type: story
+culture: pre-islamic-arabian
+layer: sourced
+verification: unverified
+---
 # 巴蘇斯之戰——一峰母駝、詩歌與四十年的血親復仇
 
 - **文化：** 前伊斯蘭阿拉伯神話

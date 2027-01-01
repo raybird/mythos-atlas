@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: caucasian
+layer: synthesis
+---
 # 水沉寶劍：英雄之死的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -64,7 +71,7 @@ Grisward（1969）指出，巴特拉德之死與亞瑟之死共享一個極為�
 | 後續 | 墓室封閉 | 帶往阿瓦隆 | 劍被重鑄 | 升天 |
 | 文化功能 | 英雄時代的自毀式終結 | 王權的神聖移轉 | 武器的循環使用 | 靈魂解脫 |
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Grisward, J. H. "Le motif de l'épée jetée au lac: la mort d'Artur et la mort de Batradz." *Romania* 90 (1969), pp. 289–340 & 473–514.（巴特拉德與亞瑟王比較研究的奠基之作）
 - Colarusso, John, and Tamirlan Salbiev (eds.). *Tales of the Narts: Ancient Myths and Legends of the Ossetians*. Princeton University Press, 2016.

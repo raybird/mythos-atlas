@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 巫術與魔法：跨文化神話中的巫覡、咒術與超凡力量比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Magic and Witchcraft: A Comparative Analysis of Shamans, Sorcery, and Supernatural Power in World Mythologies
 
@@ -119,7 +125,7 @@
 
 跨文化比較揭示，魔法神話反映了人類面對「不可控力量」時的集體策略：透過將力量神聖化（魔法是諸神的禮物）、儀式化（使用魔法必須遵循精確程序）、道德化（區分善惡用途）與社會化（集體監管魔法的使用）——人類在想像中馴服了那些真實存在中無法馴服的部分。當代魔法小說與電影（從《哈利波特》到《魔戒》）之所以持續吸引我們，正是因為這些古老的神話結構從未真正消失——它們只是以新的形式，持續回答著同一個問題：如果你能改變世界的規則，你會怎麼做？
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Sauneron, Serge. *The Priests of Ancient Egypt*. New York: Grove Press, 1960.（埃及赫卡與神殿魔法）
 2. Budge, E. A. Wallis. *The Gods of the Egyptians*, Vol. 1. London: Methuen, 1904.（伊西斯與拉神真名神話）

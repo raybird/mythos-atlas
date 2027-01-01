@@ -1,3 +1,9 @@
+---
+type: story
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # 泰利皮努的消失與回歸
 
 - **文化：** 西臺神話（Hittite Mythology）

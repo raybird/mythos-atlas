@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 聖泉與神井：跨文化神話中的活水崇拜比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -67,7 +73,7 @@
 
 在全球化與現代基礎建設的壓力下，這些古老的聖泉信仰正面臨消亡。南非文達族的聖泉正因商業化與人口增長而受到威脅；希臘的古代泉源在基督教化後被覆蓋為聖母堂；切羅基的「長人」河在殖民時代被重新命名。然而，正如 UNESCO 所認定的——**水體是最古老的聖地類型，也是最需要保護的文化與生物多樣性遺產**。理解聖泉在全球神話中的共通結構，不僅是學術的比較研究，更是為當代水危機提供文化視角的基礎工作。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. de Boer, E. T., et al. (2014). "The Geological Foundations of the Oracle of Delphi, Greece." *Geological Society of America Abstracts with Programs*, 46(2), 36-5.
 2. Eliade, M. (1958). *Patterns in Comparative Religion*. Translated by R. Sheed. Sheed & Ward.

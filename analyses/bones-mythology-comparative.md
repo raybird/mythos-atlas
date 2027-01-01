@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神話中的骨：從創世到重生的跨文化母題
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Bones in World Mythology: A Cross-Cultural Motif from Creation to Rebirth
 
@@ -77,7 +83,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Eliade, Mircea. *Shamanism: Archaic Techniques of Ecstasy*. Princeton University Press, 1964 [1951].
 2. 董作賓.《甲骨學五十年》. 藝文印書館, 1955.

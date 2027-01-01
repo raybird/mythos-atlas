@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 土之翻：鼴鼠、被看見的土丘與盲目作為方法——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Turned Earth: Moles, Visible Mounds, and Blindness as a Method in Cross-Cultural Myth
 
@@ -102,7 +108,7 @@
 | 24 | 英美民間療法 | 前爪護身、握死的治能手 | 疼痛與邪眼轉移 | 力量須被奪取 |
 | 25 | 當代 | 打地鼠、間諜、排水 | 此起彼落與隱蔽 | 土丘被改寫為風險 |
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. National Geographic. 2021. “Moles, facts and photos.” https://www.nationalgeographic.com/animals/mammals/facts/moles
 2. Encyclopaedia Britannica. “Mole.” https://www.britannica.com/animal/mole-mammal

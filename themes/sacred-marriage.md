@@ -1,3 +1,9 @@
+---
+type: theme
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 天地父母與神聖婚姻
 ## Sky Father & Earth Mother: Sacred Marriage
 

@@ -1,3 +1,9 @@
+---
+type: story
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # 出現之歌（Song of Emergence）— 赫梯末世論讚歌
 
 - **文化：** 赫梯／胡里安神話（Hittite/Hurrian Mythology）

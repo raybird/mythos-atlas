@@ -1,3 +1,10 @@
+---
+type: god
+culture: roman
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Janus：門戶與開端之神
 
 Janus 是羅馬掌管門、通道與開端的神，以朝向前後的雙面著稱。拉丁語的門 (ianua) 與拱道 (ianus) 和他的名字同源。奧維德指出希臘沒有與他對應的神。

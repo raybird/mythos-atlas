@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: slavic
+layer: synthesis
+---
 # 斯拉夫二元神話與瑣羅亞斯德教善惡二元論比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 斯拉夫神話 (Slavic Mythology) 跨文化比較
 
@@ -47,7 +54,7 @@
 
 兩種二元論可能共享更古老的印歐宗教遺產。印歐語言中「光明/善」與「黑暗/惡」的詞根對應關係（如梵語 *deva*（神/光明）vs *asura*（非神/黑暗），以及斯拉夫 *bog*（神）的詞源）暗示印歐民族的原始宗教可能已包含某種善惡二元對立的原型。斯拉夫與伊朗（波斯）民族在語言學上同屬印歐語系 Indo-Iranian 分支與 Balto-Slavic 分支的近親關係，進一步支持這一假說。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Rybakov, B.A. *Язычество древних славян*, 1981
 - Boyce, M. *Zoroastrians: Their Religious Beliefs and Practices*, 1979

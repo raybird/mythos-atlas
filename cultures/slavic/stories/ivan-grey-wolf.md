@@ -1,3 +1,9 @@
+---
+type: story
+culture: slavic
+layer: sourced
+verification: unverified
+---
 # 伊凡王子與灰狼 (Ivan Tsarevich and the Grey Wolf)
 
 - **文化：** 斯拉夫神話 (Slavic Mythology)

@@ -1,3 +1,9 @@
+---
+type: god
+culture: sami
+layer: sourced
+verification: unverified
+---
 # 貝伊維 (Beaivi / Beiwe / Biejvve)
 
 - **文化：** 薩米神話 (Sami Mythology)

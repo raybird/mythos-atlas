@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 哈奧斯拉瓦 (Haosravah / Kavi Husravah)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

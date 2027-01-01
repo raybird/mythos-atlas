@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 第一道曙光——玉米人的誕生與初日 (The First Dawn: Creation of the Maize People)
 
 - **文化：** 馬雅神話 (Mayan Mythology)

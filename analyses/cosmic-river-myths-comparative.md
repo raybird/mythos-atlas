@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 宇宙之河：跨文化神話中的神聖河流母題比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 導論：水作爲宇宙邊界的原型意象
 
@@ -123,7 +129,7 @@ Gaṅgā洗淨六萬亡者的罪業，道教儀式中以天河之水沐浴靈魂
 
 這一母題的持久性或許正因爲它同時回應了人類最基本的存在焦慮：生與死的界線在哪裡？已知與未知的邊緣在何方？宇宙是否有秩序？河流——流動、永恆、不可逆轉——提供了對這些問題最直覺也最深刻的隱喻性回答。正如赫西俄德筆下的斯提克斯河，這條宇宙之河不僅分隔了此岸與彼岸，更成爲了秩序本身的基石。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Barnhart, E. L. (2003). *The Milky Way as the Path to the Otherworld: A Comparison of Pre-Columbian New World Cultures*. Maya Exploration Center.
 2. Berezkin, Y. (2009). "The Pleiades as Openings, the Milky Way as the Path of Birds, and the Girl on the Moon: Cultural Links across Northern Eurasia." *Folklore: Electronic Journal of Folklore*, 44, 113-134.

@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 赫沙特拉·瓦伊里亞 (Khshathra Vairya / Shahrevar)
 
 - **文化：** 波斯祆教神話 (Persian Zoroastrian Mythology)

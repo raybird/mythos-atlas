@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: tibetan
+layer: synthesis
+---
 # 八吉祥與吉祥結——藏傳八寶與全球神聖符號跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 西藏（藏傳佛教／Tibetan Buddhism）
 - **體裁：** 宗教符號跨文化比較（comparative study of auspicious emblems）
@@ -56,7 +63,7 @@
 - 印度 Ashtamaṅgala 與 Śrīvatsa 圖像學
 - 漢地盤長與八吉祥紋、日本結び、凱爾特結、伊斯蘭幾何結的跨文化對照
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Beer, Paul (2003). *The Handbook of Tibetan Buddhist Symbols*. Serindia Publications.（八吉祥各件的藏梵名稱、次序與法義詮釋）
 - Rhie, Marylin M. & Thurman, Robert A. F. (1999). *Worlds of Transformation: Tibetan Art of Wisdom and Compassion*. Tibet House.（唐卡與寺院裝飾中的八寶實例）

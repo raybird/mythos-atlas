@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 黏土造人：跨文化神話中人類從泥土中誕生的母題比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 前言
 
@@ -128,7 +134,7 @@
 
 在全球化的今天，這些古老的敘事依然具有深刻的當代意義：它提醒我們，無論膚色、階級、能力如何，所有人類都源自同一種泥土，共享同一份脆弱——而這份共同的脆弱，或許正是我們彼此連結的最深基礎。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Lambert, W. G. & Millard, A. R. (1969). *Atraḫasīs: The Babylonian Story of the Flood*. Oxford: Clarendon Press.
 2. Hesiod. *Works and Days* (c. 700 BCE). Trans. M. L. West (1978). Oxford: Oxford University Press.

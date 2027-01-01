@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 鐵與神的誕生：Ogun 與跨文化鐵匠之神比較 (Ogun and Iron Gods Across Cultures)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -36,7 +43,7 @@ Ogun 在約魯巴神話中第一個降臨人間，以鐵刀斬斷森林與荊棘
 
 Ogun 在跨大西洋奴隸貿易中隨著約魯巴人抵達美洲，在古巴的薩泰里阿 (Santería) 中與聖彼得融合，在巴西的康東布雷 (Candomblé) 中以 Ogum 的型態被崇拜，在海地巫毒 (Vodou) 中成為 Ogou。鐵路工人、計程車司機與機械師均以 Ogun 為守護神——成功地將鐵的領域擴大到了現代工業社會。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《鐵之神：Ogun 與跨文化比較》(Sandra T. Barnes, 1997)
 - 《赫菲斯托斯：希臘工匠之神》(Frank Brommer, 1978)

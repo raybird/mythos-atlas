@@ -1,3 +1,9 @@
+---
+type: god
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # Kamapuaʻa — 卡馬普阿（半人半豬之神）
 
 - **文化：** 波利尼西亞神話——夏威夷傳統 (Polynesian Mythology — Hawaiian Tradition)

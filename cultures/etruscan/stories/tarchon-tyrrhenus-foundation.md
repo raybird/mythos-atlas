@@ -1,3 +1,9 @@
+---
+type: story
+culture: etruscan
+layer: sourced
+verification: unverified
+---
 # 塔爾孔與提倫諾斯：伊特魯里亞文明的奠基
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)

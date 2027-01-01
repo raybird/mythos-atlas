@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: phoenician
+layer: synthesis
+---
 # 三女神合一：Qudshu–Astarte–Anat 與跨文化女神融合比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較：從「三女神之石」看女神合一現象
 
@@ -27,7 +34,7 @@
 
 Qudshu–Astarte–Anat 之石的價值，在於它把「女神合一」從隱喻提升為銘文事實：腓尼基商人與埃及工匠在新王國帝國的流動世界裡相遇，將聖（qdš）、愛（Astarte）與戰（Anat）收束於一尊獅上裸身女神。此後兩千年，同樣的「多樣統一」衝動在印度的摩訶提毗、佛教的觀音與基督教的聖三中一再重演——差別只在於融合的動機與宇宙論框架。女神「三」之形制，實為東地中海至歐亞大陸宗教想像力最持久的結構母題之一。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Olyan, S.M. *Asherah and the Cult of Yahweh in Israel*. Scholars Press, 1988.
 - Cornelius, I. "Qudshu". *Iconography of Deities and Demons in the Ancient Near East* (IDD). Brill, 2008.

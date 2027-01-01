@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 換子：床榻上的調包——替身嬰兒母題的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Changelings and Substituted Infants: The Cross-Cultural Motif of the Swapped Child
 
@@ -148,7 +154,7 @@ Agazue（2021）的研究把這條線與歐洲直接接上：在非洲，兒童�
 - [神聖之名與命名的權力](sacred-name-power-naming.md)
 - [神聖王權](sacred-kingship-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 ### 原始文本與歷史檔案
 

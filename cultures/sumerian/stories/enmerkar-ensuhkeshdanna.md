@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 恩麥卡爾與恩蘇赫什丹納（Enmerkar and Ensuhkeshdanna）— 阿拉塔術士之敗
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

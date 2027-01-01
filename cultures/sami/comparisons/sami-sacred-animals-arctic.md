@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sami
+layer: synthesis
+---
 # 薩米神聖動物跨文化比較：北極圈的靈性動物觀 (Sacred Animals in Sami Religion: A Circumpolar Comparison)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 薩米神話 (Sami Mythology) / 北極圈神話 (Circumpolar Mythologies)
 
@@ -53,7 +60,7 @@
 
 薩米的神聖動物體系展現了北極狩獵文化的共性與獨特性。共性在於對熊與天鵝的神聖化（在此點上與西伯利亞高度一致），獨特性則在於對馴鹿的全方位崇敬——這是因紐特（依賴海獸）或北歐（依賴農業）文化中所不具有的特徵。狼的矛盾地位——既是最大的威脅同時也被賦予生態調節者的靈性角色——反映了北極牧民與掠食者之間數千年共同演化形成的務實共存智慧。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Holmberg, U. *Finno-Ugric Mythology*, 1927
 - Pentikäinen, J. *Sami Mythology*, 1989

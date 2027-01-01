@@ -1,3 +1,9 @@
+---
+type: story
+culture: pre-islamic-arabian
+layer: sourced
+verification: unverified
+---
 # 以薩夫與納伊拉（Isāf & Nā'ila）：聖所淫行與石化的雙像
 
 ## 文化背景

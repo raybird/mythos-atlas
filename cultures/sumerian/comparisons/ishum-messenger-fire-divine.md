@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 跨文化比較：伊舒姆——火焰中的神聖信使
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較對象
 
@@ -40,7 +47,7 @@
 
 從比較神話學的視角，伊舒姆在信使原型中的獨特貢獻在於：他示範了「信使不僅是信息的載體，也是信息的倫理過濾器」。在諸多神話中，信使只是被動的工具（如伊里斯單純傳話），但伊舒姆展示了信使可以主動評估信息的後果。這一觀念對後世宗教具有深遠影響：猶太教中的天使不僅傳遞神諭，也有建議與辯護的職能（如天使米迦勒在但以理書中為以色列辯護）；伊斯蘭教中的天使加百列不僅傳遞《古蘭經》，也指導先知穆罕默德的回應。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Luigi Cagni, *The Poem of Erra* (Undena Publications, 1977)
 - Jerrold S. Cooper, *The Erra Epic: An Edition of the Cuneiform Texts* (Eisenbrauns, 1993)

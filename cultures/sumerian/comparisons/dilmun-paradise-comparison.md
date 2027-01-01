@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 迪爾蒙樂園與全球樂園神話比較 (Dilmun Paradise and Global Paradise Myths)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 蘇美神話 (Sumerian Mythology)
 
@@ -36,7 +43,7 @@
 
 迪爾蒙的獨特之處在於其可驗證的歷史對應：巴林島的 Qal'at al-Bahrain 考古遺址揭示了公元前 2200–1800 年高度的貿易文明，出土了美索不達米亞、印度河流域的文物，證明迪爾蒙是古代波斯灣最重要的貿易樞紐。這使得迪爾蒙神話成為少數可經由考古學直接驗證的「樂園」地點——樂園不僅是神話的投射，也是真實文明在集體記憶中的理想化重構。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Alster, B. (1983). "Dilmun, Bahrain, and the Alleged Paradise." *Dilmun: New Studies in the Archaeology and Early History of Bahrain.* Dietrich Reimer Verlag.
 - 賓州大學巴林考古項目報告（Penn Museum, Bahrain Expedition）。

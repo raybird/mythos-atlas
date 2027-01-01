@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: minoan
+layer: synthesis
+---
 # 鳥女神與翼神——跨越天空的神聖女性
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -44,7 +51,7 @@
 
 鳥女神現象的三種功能——靈魂載體、預言媒介、母性保護——表面各異，實則共享一個深層邏輯：**鳥是人類能觀察到的、最接近「另一世界」的生物**。牠們飛入雲端（神居之所）、啄食腐肉（死者之所）、在黎明與黃昏鳴叫（晝夜交界之所）。因此，任何需要與「另一世界」溝通的女性神祇，都會自然而然地長出翅膀。米諾斯以環臂姿態留住了這份神聖女性的天空屬性；而後世各文明則將這份屬性寄託於具體的鳥種——貓頭鷹的智慧、鴿子的愛慾、烏鴉的死亡預言——完成了從「儀式圖像」到「神話敘事」的轉化。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Gimbutas, Marija. *The Language of the Goddess*. Thames & Hudson, 1989.（鳥女神與環臂手勢的考古學研究）
 - Goodison, Lucy. *Death, Women and the Sun: Symbolism of Regeneration in Early Aegean Religion*. BICS Supplement, 1989.

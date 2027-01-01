@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: incan
+layer: synthesis
+---
 # 太陽神 Inti 與跨文化太陽崇拜比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -49,7 +56,7 @@ Inti 與日本的天照大神之間的對應在比較神話學中尤為引人注
 
 Inti 在全球太陽神譜系中的獨特定位在於：他同時承擔了自然（農業節奏）、政治（帝國正統）與神話（宇宙秩序）三重功能，且這三者在印加信仰中從未分離。比較而言，埃及的 Ra 偏重宇宙秩序，日本的天照偏重血統正統，而印加的 Inti 將兩者完美融合——並透過 Inti Raymi 每年一度的「太陽復活」儀式，將宇宙秩序與政治正統同時進行社會性的強化與再確認。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - De la Vega, G. (1609). *Comentarios Reales de los Incas*.
 - Urton, G. (1999). *Inca Myths*. University of Texas Press.

@@ -1,3 +1,9 @@
+---
+type: story
+culture: tibetan
+layer: sourced
+verification: unverified
+---
 # 斯蓉瑪 — 獅面護法女的誕生
 
 - **文化：** 西藏神話 (Tibetan Mythology)

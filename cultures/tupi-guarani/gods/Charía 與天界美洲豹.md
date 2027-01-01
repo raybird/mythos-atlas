@@ -1,3 +1,9 @@
+---
+type: god
+culture: tupi-guarani
+layer: sourced
+verification: unverified
+---
 # Charía 與天界美洲豹 (Charía / Onça Celeste) — 吞噬日月的天界猛獸
 
 - **文化：** 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology)

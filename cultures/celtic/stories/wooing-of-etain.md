@@ -1,3 +1,9 @@
+---
+type: story
+culture: celtic
+layer: sourced
+verification: unverified
+---
 # 艾坦的求婚——愛爾蘭的靈魂轉生神話
 
 ## 故事背景

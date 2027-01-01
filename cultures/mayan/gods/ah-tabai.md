@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 阿·塔拜（Ah Tabai / Ahtabai）— 馬雅狩獵之神與「動物之主」西普（Sip）
 
 - **文化：** 馬雅神話 (Mayan Mythology)

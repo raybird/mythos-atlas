@@ -1,3 +1,10 @@
+---
+type: god
+culture: ainu
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Kim-un-kamuy（山中之神：熊）
 
 Kim-un-kamuy 意為「在山裡的神」，指棕熊；知里幸惠註解中也稱熊為 nupuri-kor-kamuy（持山之神）。在山神的排序裡熊居首，其次是狼，再次是管理村落的貓頭鷹神。

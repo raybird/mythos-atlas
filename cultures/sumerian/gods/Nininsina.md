@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # Nininsina（妮妮西娜）— 治療女神與伊辛城守護者
 
 Nininsina（蘇美語：「伊辛的女主人」）是古代美索不達米亞最重要的治療女神之一，為城邦伊辛（Isin）的守護神。她的名字在不同城市有不同變體——在烏瑪（Umma）稱為 Gula，在西帕爾（Sippar）與特爾卡（Terqa）稱為 Ninkarrak，在尼普爾（Nippur）稱為 Nintinugga。這些療癒女神最初是各自獨立的城邦守護神，後在公元前第三千紀末期逐漸融合。

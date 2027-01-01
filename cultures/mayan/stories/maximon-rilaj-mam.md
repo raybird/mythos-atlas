@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # Rilaj Mam / Maximón — 聖地牙哥阿蒂特蘭的押桑神靈
 
 - **文化：** 馬雅神話 (Mayan Mythology)，基切茲哈希拉 (Tz'utujil Maya)

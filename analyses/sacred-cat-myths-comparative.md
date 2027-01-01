@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖之貓：跨文化貓神話比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 摘要
 
@@ -82,7 +88,7 @@ Cat-sìth 與死亡儀式密切相關：蘇格蘭人相信它能在靈魂被神�
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Herodotus. *Histories*, Book 2.59-60 (c. 440 BCE).
 2. Diodorus Siculus. *Bibliotheca Historica*, 1.83.

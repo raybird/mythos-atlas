@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 神聖球賽：馬雅球賽與跨文化儀式性運動比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 摘要
 
@@ -50,7 +57,7 @@
 
 馬雅球賽的社會功能最接近**王權的展示**——統治者在球場上象徵性地擊敗混亂力量，正如法老在狩獵中象徵性地維持秩序。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Whittington, E. M. (ed.) (2001). *The Sport of Life and Death: The Mesoamerican Ballgame*. Thames & Hudson.
 2. Miller, M. E. & Taube, K. (1993). *The Gods and Symbols of Ancient Mexico and the Maya*. Thames & Hudson.

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 跨文化冥界女王比較 (Queens of the Underworld in Global Mythology)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 蘇美神話 (Sumerian Mythology)
 
@@ -32,7 +39,7 @@
 
 蘇美冥界對所有死者一視同仁——無論善惡都進入塵土之屋。希臘冥界發展出分級審判（Elysium、Asphodel、Tartarus）。馬雅冥界則以陷阱與遊戲考驗生者。這些差異反映了不同文化對死後正義的期待度：蘇美認為死亡超越道德，希臘與埃及則以死後審判強化生前倫理。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - 伊南娜下冥界泥板與埃雷什基伽爾片段
 - 《涅伽爾與埃雷什基伽爾》，ETCSL t.1.1.3

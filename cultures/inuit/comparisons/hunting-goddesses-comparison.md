@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: inuit
+layer: synthesis
+---
 # 狩獵女神跨文化比較：因紐特 Pinga、希臘 Artemis、北歐 Skadi、日本木花開耶姬
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較：四大狩獵與生育女神
 
@@ -38,7 +45,7 @@ Artemis 的處女性在她的神格中佔有核心地位——她的神廟中禁
 
 四位女神中，Pinga 與季節的連結最為根本——她的職權直接定義了因紐特人生存的兩季模式。夏季因紐特人進入內陸狩獵馴鹿（Pinga 的領域），冬季回到沿海捕獵海豹（Sedna 的領域）。Pinga 的「出現」與「隱藏」直接對應馴鹿遷徙的路徑與時間。相比之下，Artemis 雖然有季節性節日（Brauronia），但更多是生命階段的過渡而非生態節奏。Skadi 的冬季狩獵形象反映北歐冬季漫長的自然條件，但沒有如 Pinga 般與 Sedna 構成完整的兩季二元體系。
 
-### 參考來源
+### 延伸閱讀（AI 列出，未查證）
 
 - Boas, Franz. *The Central Eskimo* (1888) — 因紐特 Pinga 崇拜記錄
 - Burkert, Walter. *Greek Religion* (1985) — Artemis 祭祀的詳細研究

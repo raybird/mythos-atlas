@@ -1,3 +1,10 @@
+---
+type: god
+culture: caucasian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Donbettyr（水界之主）
 
 Donbettyr（奧塞提亞語 Донбеттыр）是奧塞提亞傳統中統治水域的神靈。名字由 don（水）和 Bettyr 組成，後者即基督教的聖彼得（Peter）。漁夫出身的使徒名號與本土水神相結合，是高加索信仰融合的一個清楚例子。

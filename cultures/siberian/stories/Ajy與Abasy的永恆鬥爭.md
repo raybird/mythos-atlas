@@ -1,3 +1,10 @@
+---
+type: story
+culture: siberian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 艾伊與阿巴瑟：祭典與史詩中的對立
 
 - **文化：** 薩哈（雅庫特）神話

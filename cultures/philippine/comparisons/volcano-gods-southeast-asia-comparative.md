@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: philippine
+layer: synthesis
+---
 # 東南亞火山神跨文化比較 (Volcano Gods of Southeast Asia: A Cross-Cultural Comparison)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 東南亞 (Southeast Asia)
 
@@ -40,7 +47,7 @@
 
 東南亞火山神神話的核心，在於「以神話馴化地質」。面對不可預測的火山，各文化發展出驚人一致的策略：將火山神格化為至高存在、以聖火象徵文明的雙重性、以獻祭儀式安撫狂暴。菲律賓、印尼、巴厘、泰國與夏威夷雖相隔千里，卻共享「火山＝宇宙軸心＝審判之座＝聖火之源」的深層結構——這正是環太平洋「火環帶」文明對地質力量的共同回應，也是地理環境塑造神話形態的最佳例證。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Eugenio, Damiana L. *Philippine Folk Literature: The Myths*. University of the Philippines Press, 1993.
 - Jocano, F. Landa. *Outline of Philippine Mythology*. Centro Escolar University, 1969.

@@ -1,3 +1,9 @@
+---
+type: god
+culture: sami
+layer: sourced
+verification: unverified
+---
 # Tjaetsieålmaj（Tjaetsieålmaj）— 薩米水人與湖泊漁獵之主
 
 - **文化：** 薩米神話 (Sámi Mythology)

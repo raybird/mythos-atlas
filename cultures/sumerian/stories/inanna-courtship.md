@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # Inanna 的求愛 — 蘇美神聖婚姻詩篇
 
 ## 故事背景

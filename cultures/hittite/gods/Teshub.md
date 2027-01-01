@@ -1,3 +1,9 @@
+---
+type: god
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # 特修布 (Teshub) — 西臺風暴之神與神王
 
 - **文化：** 赫梯／西臺神話（Hittite/Hurrian Mythology）

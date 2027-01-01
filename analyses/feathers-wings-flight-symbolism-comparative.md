@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 羽毛與翅膀：跨文化神話中的飛行象徵
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 緒論
 
@@ -75,7 +81,7 @@
 
 羽毛與翅膀的神話象徵揭示了一個深層的人類認知模式：我們通過觀察自然世界——特別是鳥類的自由飛行——來概念化那些不可見的、超越性的概念，如靈魂、真理、神聖與自由。從埃及的真理之羽到美洲的祈禱羽，從印度金翅鳥到希臘的蠟翼，羽毛與翅膀構成了人類神話想像中一個真正跨文化的普世象徵體系。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Faulkner, R. O. (trans.). *The Egyptian Book of the Dead: The Book of Going Forth by Day*. Chronicle Books, 1994.
 2. Fitzwilliam Museum. "Maat." University of Cambridge. https://fitzmuseum.cam.ac.uk/explore-our-collection/highlights/context/tradition-and-change/maat

@@ -1,3 +1,9 @@
+---
+type: story
+culture: roman
+layer: sourced
+verification: unverified
+---
 # 四時代神話 (Ovid's Four Ages)
 
 Ovid《變形記》卷一以金、銀、青銅、黑鐵四個時代描述人類歷史的墮落過程，是羅馬神話中最完整的宇宙退化敘事。此神話借鑑希臘赫西俄德《工作與時日》的五時代說，但將其簡化為四階段，並注入羅馬帝國的政治意識形態。

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 石化神話：跨文化中的「化為石頭」母題比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Petrification in World Mythology: A Comparative Analysis
 
@@ -97,7 +103,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Ovid. *Metamorphoses*（尼奧貝、美杜莎、阿塔蘭塔等石化故事）
 - Forbes Irving, P. M. C. *Metamorphosis in Greek Myths*. Clarendon Press, 1990.

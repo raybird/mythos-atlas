@@ -1,3 +1,9 @@
+---
+type: god
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # Karora（卡洛拉）— 阿倫特人土中誕生的袋狸祖先
 
 - **文化：** 澳洲原住民神話 (Aboriginal Australian Mythology) — 阿倫特族（Arrernte／Arunta），中部澳洲

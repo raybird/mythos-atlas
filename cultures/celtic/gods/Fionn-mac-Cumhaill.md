@@ -1,3 +1,9 @@
+---
+type: god
+culture: celtic
+layer: sourced
+verification: unverified
+---
 # Fionn mac Cumhaill（芬恩·麥·庫維爾）— 芬恩循環的預言者、戰士與詩人
 
 - **文化：** 凱爾特神話 (Celtic Mythology) — 愛爾蘭蓋爾語傳統

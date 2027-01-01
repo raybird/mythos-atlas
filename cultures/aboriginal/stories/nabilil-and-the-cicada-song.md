@@ -1,3 +1,9 @@
+---
+type: story
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # 拿比里爾與蟬之歌：尼特米魯克峽谷的起源 (Nabilil and the Cicada Song)
 
 - **文化：** 澳洲原住民神話 (Aboriginal Mythology)

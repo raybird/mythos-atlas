@@ -1,3 +1,9 @@
+---
+type: story
+culture: nubian
+layer: sourced
+verification: unverified
+---
 # 黃金神殿的抗命——埃爾加梅尼斯（Ergamenes）與庫什「祭司令王死」的終結
 
 - **文化：** 努比亞／庫什神話（Nubian/Kushite Mythology）

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 瓶中精靈：被封器皿的超自然存在——「精靈在瓶中」母題的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Spirit in the Bottle: Bound Supernatural Beings and the Cross-Cultural Motif of the Sealed Vessel (ATU 331)
 
@@ -111,7 +117,7 @@ Lane 的譯本把這個母題的道德結構交代得最清楚。精靈被囚三
 - [Sacred Name Power Naming](sacred-name-power-naming.md)——為什麼「呼名」是捕獲而非攻擊。
 - [Three Wishes Divine Boons](three-wishes-divine-boons-comparative.md)——漁夫第三世紀所許的「每日三願」正是此母題與許願母題的接合處。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Lane, Edward William (tr.). *The Thousand and One Nights: A Plain and Literal Translation of the Arabian Nights Entertainments*, "The Story of the Fisherman." 3 vols. London: C. Knight, 1838–40.（本文所引英譯原文）
 2. *The Book of One Thousand and One Nights*, tr. Richard van Leeuwen [Hans Daiber]. 2 vols. Leiden: E. J. Brill, 1999. 另參 Galland, Antoine (tr.) 1704–17；Burton, Richard F. (tr.) 1885–88；Marzolph, Ulrich. *Arabian Nights Entertainments*. Leiden: E. J. Brill, 2004–（校勘本）。

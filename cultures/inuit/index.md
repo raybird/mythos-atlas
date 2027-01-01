@@ -1,3 +1,10 @@
+---
+type: culture
+culture: inuit
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 因紐特神話 (Inuit Mythology)
 
 - **區域：** 北極—阿拉斯加/加拿大/格陵蘭

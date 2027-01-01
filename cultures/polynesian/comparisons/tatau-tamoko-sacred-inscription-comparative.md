@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: polynesian
+layer: synthesis
+---
 # 跨文化比較：刺青與神聖銘刻——波利尼西亞 tatau／tā moko 與全球的身體書寫
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 波利尼西亞（毛利 Māori、薩摩亞 Samoa、拉帕努伊 Rapa Nui）
 - **核心概念：** tatau、tā moko、tapu、mana、whakapapa
@@ -60,7 +67,7 @@ tatau 的核心不是圖案，而是**承受**。薩摩亞 pe'a 的施作要持�
 
 - [波利尼西亞神話](../index.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Grey, George. *Polynesian Mythology and Ancient Traditional History of the New Zealanders*. 1855.（馬塔歐拉故事的早期採集）
 - Best, Elsdon. *Maori Religion and Mythology: Part 1*. Dominion Museum Bulletin, 1924.

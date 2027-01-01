@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 阿努納奇與諸神會議的跨文化比較 (Anunnaki and Divine Councils Across Cultures)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 蘇美神話 (Sumerian Mythology)
 
@@ -36,7 +43,7 @@
 
 這與希臘的十二主神制度高度相似——每個神系都有核心決策圈、反對派角色、女性神明在會議中的有限但關鍵地位。不同之處在於蘇美會議具有明顯的「官僚」色彩——決策需要書面記錄（楔形文字泥板），會議順序被精心保存，這種官僚文化直接來自神廟的行政管理傳統。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Jacobsen, T. (1943). "Primitive Democracy in Ancient Mesopotamia." *JNES* 2(3): 159–172.
 - Michalowski, P. (2011). "The Mortal Kings of Ur: A Short Century of Divine Rule." *The Sumerian World.* Routledge.

@@ -1,3 +1,9 @@
+---
+type: god
+culture: celtic
+layer: sourced
+verification: unverified
+---
 # 貝雷諾斯 (Belenus) — 凱爾特太陽與療癒之神
 
 - **文化：** 凱爾特神話 (Celtic Mythology) — 高盧與大陸凱爾特

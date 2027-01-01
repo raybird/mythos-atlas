@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 鹿與牡鹿的跨文化神話象徵：從宇宙馱載者到變形使者
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Deer and Stag Across World Mythologies: Cosmic Carriers and Shapeshifting Messengers
 
@@ -125,7 +131,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Apollodorus. *Bibliotheca* (The Library). Trans. J.G. Frazer. Loeb Classical Library, 1921.
 2. Bauer, Karin. *The Mushroom Hunters: On the Trail of an Underground America*. Ballantine Books, 2018.

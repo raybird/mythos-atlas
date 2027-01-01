@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 安達爾 (Andar / Indar) — 否認之魔
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

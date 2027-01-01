@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 尚戈的三位妻子 (Shango's Three Wives)
 
 - **文化：** 約魯巴神話

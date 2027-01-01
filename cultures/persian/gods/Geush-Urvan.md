@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 格烏什·烏爾萬 (Geush Urvan / Gēuš Urvan)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

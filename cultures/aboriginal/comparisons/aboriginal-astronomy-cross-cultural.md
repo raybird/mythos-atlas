@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: aboriginal
+layer: synthesis
+---
 # 澳洲原住民天文學跨文化比較：星塵中的夢世紀
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -44,7 +51,7 @@
 
 澳洲原住民天文學在比較神話學中的獨特價值在於：它打破了「星座＝亮點連線」的既有認知框架，展示了人類認識天穹的另一種可能性——黑暗同樣承載意義。同時，其高度生態化的天文觀（星辰與動植物生命週期的直接對應）為「人類如何將宇宙納入文化秩序」這一永恆問題提供了一個與農耕文明同樣精密、卻完全不同的範例。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Clarke, P. A. (2003). *Where the Ancestors Walked: Australia as an Aboriginal Landscape.* Sydney: Allen & Unwin.
 - Hamacher, D. W. (2012). "On the Astronomical Knowledge and Traditions of Aboriginal Australians." *PhD Thesis*, Macquarie University.

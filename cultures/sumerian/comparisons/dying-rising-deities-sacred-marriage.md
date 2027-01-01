@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 跨文化比較：蘇美神聖婚禮與「死而復生」神話結構
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -64,7 +71,7 @@ Stratton 在《*The Prestige of Death: Mortality, Power, and Gender in Ancient G
 ### 安妮特·雅胡達（Annette Yehudah）的語義分析
 在《*A Sumerian Prayer for Dumuzi*》（1998）的研究中，雅胡達分析了杜姆茲名字的語義層次——「Du」意為「真誠」，「muz」意為「兒子」——暗示杜姆茲是「真誠之子」，其死亡代表了人類對自然秩序的失去。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - 薩繆爾·諾亞·克萊默《蘇美神話》（Sumerian Mythology, 1944）
 - 詹姆斯·弗雷澤《金枝》（The Golden Bough, 1890）

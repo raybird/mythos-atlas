@@ -1,3 +1,9 @@
+---
+type: god
+culture: indigenous-americas
+layer: sourced
+verification: unverified
+---
 # 納皮 (Napi)
 
 - **文化：** 美洲原住民神話（黑腳聯盟 Blackfoot Confederacy：西克西卡 Siksika、卡伊奈 Kainai/Blood、皮伊卡尼 Piikani/Piegan）

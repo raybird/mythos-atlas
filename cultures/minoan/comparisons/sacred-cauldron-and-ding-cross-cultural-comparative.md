@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: minoan
+layer: synthesis
+---
 # 神聖之鍋：從米諾斯三足鼎到中國九鼎 (The Sacred Cauldron: From Minoan Tripod to Chinese Nine Ding)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 米諾斯／邁錫尼 (Minoan–Mycenaean) 為出發點
 - **母題：** 三足容器（tripod）作為祭祀器、神諭之座與王權憑物
@@ -60,7 +67,7 @@
 - [Labyrinth 螺旋比較](labyrinth-spiral-comparative.md) — 神器如何承載宇宙論
 - [Aphaia](../gods/Aphaia.md) — 埃伊納的青銅時代女神祭祀
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - 原始泥板：PY Ta 641（俗稱「三足板」，雅典國家考古博物館藏）；PY Ta 709（皮洛斯宮 Ta 系列祭祀器物清冊）
 - Mnamon, Istituto di Studi sulle Civiltà dell'Egeo e del Vicino Oriente (CNR). "Linear B — Examples of writing"（PY Ta 709 釋文與譯文）

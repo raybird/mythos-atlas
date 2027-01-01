@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: persian
+layer: synthesis
+---
 # 神駿跨文化比較 (Sacred Steeds Across Cultures: Cross-Cultural Comparison)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 跨文化比較 (Cross-Cultural Comparison)
 - **主軸：** 波斯拉赫什 (Rakhsh) vs 希臘佩加索斯／贊蘇斯、北歐斯雷普尼爾、印度烏恰伊什拉瓦斯、阿拉伯布拉格等
@@ -42,7 +49,7 @@
 
 跨越波斯、希臘、北歐、印度、阿拉伯與中國，神駿神話共享四重結構：**以使命為價的契約、以承載度量的天命、同生共死的忠誠、與跨界直行的神通**。馬在人心中既是力量、更是信使——神駿不只跑過地上的草原，更跑過「人與神」「生與死」之間的界線。各民族在馬背上放下各自的王權、天命與哀愁，而拉赫什的故事之所以動人，正在於它把這一切都收束在一句回答裡：這匹馬的價錢，就是你的祖國。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 菲爾多西《王書》（Shahnameh）；Dick Davis 譯本 (Penguin, 2006)
 - "Rakhsh," Wikipedia; Smithsonian NMAA "Rustam & Rakhsh"

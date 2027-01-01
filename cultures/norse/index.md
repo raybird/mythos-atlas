@@ -1,3 +1,10 @@
+---
+type: culture
+culture: norse
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 北歐神話 (Norse Mythology)
 
 - **區域：** 北歐—日耳曼

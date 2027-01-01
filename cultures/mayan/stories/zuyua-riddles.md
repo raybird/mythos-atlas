@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 蘇尤亞謎語——卡特恩輪替的王權試煉 (The Zuyua Riddles: The Trial of Kingship at the Katun Change)
 
 - **文化：** 馬雅神話（猶加敦，《奇拉姆·巴拉姆之書》Chumayel 抄本）

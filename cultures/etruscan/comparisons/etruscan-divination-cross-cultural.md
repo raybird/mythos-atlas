@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: etruscan
+layer: synthesis
+---
 # 伊特魯里亞占卜術與全球占卜傳統比較 (Etruscan Divination in Cross-Cultural Perspective)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)
 
@@ -55,7 +62,7 @@
 
 伊特魯里亞的 haruspicy 在全球占卜傳統中代表了一種極端的「系統化占卜」——它將占卜提升為一門精密的「科學」，具有固定的規則、專業的訓練與完整的宇宙學理論。與中國甲骨占卜的「裂紋解讀」、希臘神諭的「模糊啟示」、印度吠陀占卜的「祭祀中介」相比，伊特魯里亞占卜最接近現代科學的方法論：觀察→分類→規則化→預測。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - de Grummond, Nancy Thomson. *Etruscan Myth, Sacred History, and Legend*. University of Pennsylvania Museum, 2006.
 - Pfiffig, Ambros. *Die Etruskische Religion*. Kohlhammer, 1975.

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 蘇美城市哀歌與跨文化毁滅文學比較 (Sumerian City Laments and Cross-Cultural City Destruction Literature)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 蘇美神話 (Sumerian Mythology)
 
@@ -37,7 +44,7 @@
 
 蘇美哀歌不僅是文學作品，更是宗教儀式的主角：在神廟中以 Balag（豎琴）伴奏吟唱，目的是安撫被冒犯的神靈，祈求城市復興。這與希伯來人在聖殿廢墟中誦讀〈耶利米哀歌〉、中國帝王在宗廟舉行祭祀哀悼、在墨西哥特諾奇蒂特蘭廢墟上阿茲特克人吟唱預言詩——城市哀歌的儀式性功能普遍存在於創傷記憶的文化傳承中。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Samet, N. (2014). *The Lamentation over the Destruction of Ur.* Eisenbrauns.
 - Michalowski, P. (1989). *The Lamentation over the Destruction of Sumer and Ur.* Eisenbrauns.

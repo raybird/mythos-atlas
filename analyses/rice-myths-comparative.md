@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 稻米神話的跨文化比較：從亞洲聖穀到世界餐桌
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 前言
 
@@ -74,7 +80,7 @@
 
 3. **稻米作為人與神靈的中介**：無論是奉獻給佛陀的米飯（泰國）、放置在祭壇上的稻束（日本）、穀倉中的布盧爾（菲律賓），還是豐年祭中以糯米製成的祭品（峇里島），稻米始終扮演著溝通人界與靈界的角色。在亞洲觀念中，食用稻米不僅是營養攝取，更是一種與神靈、祖先和自然力量共融的聖禮。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Sunarti, S., Syahrul, N., Atisah, A., & Yetti, E. (2022). "The Rice Myths in Asia: The Comparative Literature Study." *Proceedings of the International Conference on Interdisciplinary Language, Literature and Education*. EAI. DOI: 10.4108/eai.15-9-2021.2315613
 2. Yang, J. Q. & Lesmana, M. (2022). "Hindu-Buddhist Influence on the Myths of Rice Gods in Southeast Asia and Its Role in Modern Agriculture Development." *International Journal of Research and Innovation in Social Science*, 6(3), 344–352.

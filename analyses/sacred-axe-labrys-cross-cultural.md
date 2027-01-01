@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖之斧：雙刃斧、戰斧與宇宙開闢之器的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、導論
 
@@ -61,7 +67,7 @@ Labrys 與 Oshe Shango 在造型上的相似極為驚人——兩者都是雙刃
 
 神聖之斧在米諾斯、印度、約魯巴、北歐、中國與瑪雅神話中的跨文化出現，揭示了一個被忽略的神話母題。斧頭不僅是武器，還是分割宇宙混沌的閾限工具、執法者對腐敗的懲罰器物、雷電與降雨的催化器。與劍不同，斧頭保留了工具與武器的雙重身分——它提醒我們：一切超自然力量的根源，最終來自人類與物質世界的基本互動：劈砍、分割、與轉化。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Evans, A. (1921-1935). *The Palace of Minos at Knossos*, Vol. I-IV. London: Macmillan.（米諾斯 Labrys 考古學）
 - Gimbutas, M. (1989). *The Language of the Goddess*. San Francisco: Harper & Row.（Labrys 作為女神符號的理論）

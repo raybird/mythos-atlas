@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 阿傑的考驗 (Ajé's Test of Wealth)
 
 - **文化：** 約魯巴神話

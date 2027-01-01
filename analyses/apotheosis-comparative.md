@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 凡人成神：跨文化神話中的神化（Apotheosis）母題
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Apotheosis: The Deification of Mortals in World Mythology
 
@@ -84,7 +90,7 @@
 
 凡人的神化，說到底，是神話為人類保留的最後一條通往永恆的路徑。在各文明的想像中，極少數人——因為他們的智慧（印何闐）、勇氣（海克力斯）、權力（凱撒）、忠義（關羽）、學問（菅原道真）或修行（八仙）——得以跨越那條凡聖之間的界線。而這些神化故事反過來告訴我們：每個文明理想中的「神」，其實就是理想中的「人」的放大版本。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Duara, Prasenjit. 1988. "Superscribing Symbols: The Myth of Guandi, Chinese God of War." *Journal of Asian Studies* 47(4): 778-795.
 - Hall, James. 1983. *A History of Ideas and Images in Italian Art*. London: Murray.

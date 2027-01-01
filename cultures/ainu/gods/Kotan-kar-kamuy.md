@@ -1,3 +1,10 @@
+---
+type: god
+culture: ainu
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Kotan-kar-kamuy（造化之神）
 
 Kotan-kar-kamuy（コタンカㇻカムイ）字面意思是「造村落（國土、世界）的神」。各地傳承對他的描述差異很大：有時是至高的造物者，有時是像日本大太法師（ダイダラボッチ）那樣的巨人，也是開創人間生活的始祖。

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 跨文化比較：魔術對決與變形競賽（Magician Duels and Transformation Contests）
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 魔術對決——兩位施術者以咒術、變形與幻象決一勝負——是世界神話中反覆出現的敘事母題。它最古老的完整文本證據，正是蘇美組詩《恩麥卡爾與恩蘇赫什丹納》中智慧老婦薩格布魯（Sagburru）與阿拉塔術士烏爾吉爾努納（Ur-girnuna）的河畔之戰。本文以蘇美文本為起點，比較希伯來、埃及、印度、威爾斯與中國傳統中的同型故事，歸納出魔術對決的三種決勝邏輯。
 
@@ -40,7 +47,7 @@
 
 從蘇美的薩格布魯到中國的孫悟空、從埃及術士到迦密山的先知，魔術對決母題橫跨四千年的敘事史，但其內在結構始終如一：施術者之間的勝負，永遠是神明意志的顯影。變形層級、天火神判與苦行咒力，只是同一命題的三種答法——誰與神站在一起，誰就能召喚出吞噬對手的老鷹。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Berlin, Adele. *Enmerkar and Ensuhkešdanna: A Sumerian Narrative Poem*. Philadelphia: University Museum, 1979.
 - Black, Jeremy & Green, Anthony. *Gods, Demons and Symbols of Ancient Mesopotamia*. London: British Museum Press, 1992.

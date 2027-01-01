@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 星辰後裔：人類源出於星的跨文化神話比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Star Ancestors: Celestial Origin Myths Across Cultures
 
@@ -86,7 +92,7 @@ Duane Hamacher（2022）的研究表明，原住民甚至觀察到參宿四（Be
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Griaule, Marcel; Germaine Dieterlen. 1950. "A Sudanese Sirius System." *Journal de la Société des Africanistes* 20: 273–294.
 2. Griaule, Marcel; Germaine Dieterlen. 1965. *Le Renard Pâle*. Paris: Institut d'Ethnologie.

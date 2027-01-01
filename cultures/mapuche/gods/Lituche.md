@@ -1,3 +1,9 @@
+---
+type: god
+culture: mapuche
+layer: sourced
+verification: unverified
+---
 # Lituche（利圖切）
 
 - **文化：** 馬普切神話 (Mapuche Mythology)

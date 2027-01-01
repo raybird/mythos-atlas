@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 什塔拜與烏茲科萊爾的傳說 (Xtabay y Utz-Colel)
 
 - **文化：** 馬雅神話（猶加敦半島傳統）

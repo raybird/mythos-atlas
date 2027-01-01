@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: baltic
+layer: synthesis
+---
 # 波羅的海與芬蘭-烏戈爾神話的深層平行
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 波羅的神話 (Baltic Mythology)
 - **比較對象：** 芬蘭-烏戈爾神話 (Finno-Ugric Mythology)
@@ -38,7 +45,7 @@ Perkūnas 與 Ukko（芬蘭雷神）在功能上高度對應：二者都是雷�
 
 愛沙尼亞學者 Ugandi 認為波羅的海與芬蘭-烏戈爾的宗教平行反映了「波羅的海宗教圈」——一個跨越語系的區域性宗教共同體。Marija Gimbutas 也強調波羅的海宗教保存了前印歐的母系元素，這些元素可能與芬蘭-烏戈爾的母系傳統同源。而 Finno-Ugric 學者 Kaarle Krohn 則指出，芬蘭 Kalevala 中的某些母題（如神馬、太陽婚禮）更可能借自波羅的海的印歐傳統。這種雙向借鑒的關係使得兩者成為比較神話學中最引人入勝的案例之一。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Marija Gimbutas《The Baltic》(1963) 及《The Women of Old Europe》(2000)
 - Kaarle Krohn《Finnish Mythology》(1927)

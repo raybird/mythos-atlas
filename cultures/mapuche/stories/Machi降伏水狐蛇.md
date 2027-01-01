@@ -1,3 +1,9 @@
+---
+type: story
+culture: mapuche
+layer: sourced
+verification: unverified
+---
 # Machi 降伏水狐蛇 (Machi tami rume Nguruvilu)
 
 - **文化：** 馬普切神話 (Mapuche Mythology)

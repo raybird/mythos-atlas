@@ -1,3 +1,10 @@
+---
+type: god
+culture: maori
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # Tū-matauenga — 毛利戰神與人的代表
 
 - **文化：** 毛利神話 (Māori Mythology)

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: indigenous-americas
+layer: synthesis
+---
 # 浮現型創世：納瓦荷四世界與跨文化層層宇宙神話比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Emergence Cosmogony: Navajo Four Worlds and Cross-Cultural Layer-Creation Myths
 
@@ -72,7 +79,7 @@
 
 兩者共享「四階段從單純退化到複雜」的大結構，但方向相反：印度的黃金時代在起點（最完美），納瓦荷的完美目標在終點（第四世界）。聯柯·伊利亞德（Mircea Eliade）在《永恆回歸的神話》中將此歸類為兩種對立的時間哲學：印度為**退化論**（失落的黃金時代），納瓦荷為**演化論**（逐步的完善）。然而納瓦荷的「演化」並非進步主義——第四世界仍有怪物、死亡與疾病，真正的完美（hózhǫ́）不在創世終點，而在儀式的周期回歸中。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Zolbrod, Paul G. *Diné Bahaneʼ: The Navajo Creation Story*. University of New Mexico Press, 1984.
 - Matthews, Washington. *Navaho Legends*. Memoirs of the American Folk-Lore Society, 1897.

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: basque
+layer: synthesis
+---
 # 聖洞崇拜：巴斯克洞穴信仰的跨文化比較 (Sacred Cave Worship: A Cross-Cultural Perspective)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 巴斯克神話 (Basque Mythology)
 
@@ -57,7 +64,7 @@
 
 巴斯克的洞穴崇拜在世界洞穴宗教中佔據獨特地位：它既非如希臘德爾斐般以神諭狂喜為核心，也非如馬雅天然井般以人牲獻祭為中心，而是以「沉默的在地性」為特徵——女神居住於具體的山洞中，不直接與人類溝通，以自然徵兆回應人類的道德行為。這種「神不在天上，而在離村子不遠的那個山洞裡」的信仰模式，是巴斯克神話前印歐底層最純粹的表現。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Barandiarán, José Miguel de. *Mitología Vasca*. Txertoa, 1972.
 - Webster, Wentworth. *Basque Legends*. Griffith & Farran, 1877.

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: minoan
+layer: synthesis
+---
 # 跨文化比較：驅邪武裝舞——以兵器、噪音與面具護衛神聖秩序
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -34,7 +41,7 @@ Henri Jeanmaire 的經典研究揭示：庫雷特斯神話是克里特男子成�
 
 七個傳統的比較顯示，「武裝舞」從來不只是武術或娛樂，而是一套完整的儀式技術：以聲音劃出聖俗邊界，以男性集體的身體完成生命過渡，以面具與步法讓神話在時間中循環重生。米諾斯庫雷特斯擊盾護嬰的圖像之所以能跨越三千年仍被理解，正因為它描述的是人類共通的處境——新生的、脆弱的事物必須在喧囂與守衛中長大。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Jane Ellen Harrison. *Prolegomena to the Study of Greek Religion*. Cambridge, 1903；*Themis*. Cambridge, 1912.
 - Henri Jeanmaire. *Couroi et Courètes: Essai sur l'éducation spartiate et sur les rites d'adolescence dans l'antiquité*. Lille, 1939.

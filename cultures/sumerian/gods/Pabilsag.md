@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 帕比爾薩格 (Pabilsag / Pabilsaĝ)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

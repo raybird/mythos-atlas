@@ -1,3 +1,9 @@
+---
+type: god
+culture: vietnamese
+layer: sourced
+verification: suspect
+---
 # 撐天神 (Thần Trụ Trời)：天地分離的巨人
 
 - **文化：** 越南神話 (Vietnamese Mythology)

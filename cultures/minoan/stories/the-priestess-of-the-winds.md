@@ -1,3 +1,10 @@
+---
+type: story
+culture: minoan
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # 風之女祭司 (The Priestess of the Winds) — 克諾索斯油料泥板上的一個職稱
 
 - **文化：** 米諾斯／邁錫尼過渡期 (Minoan–Mycenaean Transition)

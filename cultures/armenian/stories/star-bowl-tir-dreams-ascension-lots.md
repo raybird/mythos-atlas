@@ -1,3 +1,9 @@
+---
+type: story
+culture: armenian
+layer: sourced
+verification: unverified
+---
 # 星辰之碗——提爾的夢殿與亞美尼亞昇天節占運之夜
 
 - **文化：** 亞美尼亞神話 (Armenian Mythology)

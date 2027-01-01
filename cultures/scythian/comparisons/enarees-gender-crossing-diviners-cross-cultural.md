@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: scythian
+layer: synthesis
+---
 # 陰陽之身與神諭——斯基泰 Enarees 與跨文化性別越界祭司比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 斯基泰（Scythian，黑海北岸至阿爾泰草原）
 - **體裁：** 跨文化比較（ritual gender crossing 的比較研究）
@@ -72,7 +79,7 @@ Enarees 既不隸屬於男性戰士社群，也不納入女性家務群體；這
 - Hippocrates，〈空氣、水、地方〉第 9 節（斯基泰「女人化」的占卜者，並試圖以自然病因解釋）
 - 亞述巴尼拔宮殿浮雕中著女裝的斯基泰人物形象（經 Ustinova 1999 中介討論）
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Herodotus. (1999). *The Histories* (A. D. Godley, Trans.; Book IV). Cambridge, MA: Harvard University Press.〔4.67、4.161 逐節核對〕
 2. Hippocrates. (1923). *Airs, Waters, Places* (W. H. S. Jones, Trans.; Loeb Classical Library). Cambridge, MA: Harvard University Press.

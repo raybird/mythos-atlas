@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 約魯巴洪水神話的跨文化比較 (Yoruba Flood Myth in Cross-Cultural Context)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -44,7 +51,7 @@ Olokun 的洪水動機既非道德淨化（如諾亞故事），也非對人類�
 
 在非裔美洲宗教中，Olokun 的洪水神話經歷了重要的轉變。在巴西康東布雷中，Olokun 的洪水與 Yemanjá 的浪潮合併——兩者共同代表大海不可預測的力量。在古巴薩泰里阿中，Olokun 被視為海洋深處的神秘力量，與聖母瑪利亞的 Immaculate Conception 融合。在海地巫毒中，Olokun 的洪水記憶轉化為 Agwé 的海上旅程——奴隸貿易的大西洋航線被重新詮釋為象徵性的洪水經驗。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《約魯巴創世神話》(E. Bolaji Idowu, 1962)
 - 《非洲洪水神話比較》(John S. Mbiti, 1969)

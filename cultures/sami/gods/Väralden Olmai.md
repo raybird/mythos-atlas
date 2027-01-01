@@ -1,3 +1,10 @@
+---
+type: god
+culture: sami
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Väralden Olmai（韋拉爾登奧爾邁）— 薩米的豐饒之神
 
 - **文化：** 薩米神話 (Sámi Mythology)

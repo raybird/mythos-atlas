@@ -1,3 +1,10 @@
+---
+type: culture
+culture: nubian
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 努比亞/庫什神話 (Nubian/Kushite Mythology)
 
 - **區域：** 東北非—尼羅河上游/蘇丹

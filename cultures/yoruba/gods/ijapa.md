@@ -1,3 +1,9 @@
+---
+type: god
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 伊賈帕 (Ìjápá / Tortoise Trickster)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

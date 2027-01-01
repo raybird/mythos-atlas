@@ -1,3 +1,9 @@
+---
+type: story
+culture: tibetan
+layer: sourced
+verification: unverified
+---
 # 蓮花生大士降伏十二丹瑪
 
 - **文化：** 西藏神話 (Tibetan Mythology)

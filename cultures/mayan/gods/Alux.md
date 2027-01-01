@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 阿魯克斯 (Alux / Aluxo'ob)
 
 - **文化：** 馬雅神話 (Mayan Mythology) — 猶加敦與基切傳統

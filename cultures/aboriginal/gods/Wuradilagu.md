@@ -1,3 +1,9 @@
+---
+type: god
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # 武拉迪拉古 (Wuradilagu) — 孤獨行走大地的女祖靈
 
 - **文化：** 澳洲原住民神話 (Aboriginal Australian Mythology)

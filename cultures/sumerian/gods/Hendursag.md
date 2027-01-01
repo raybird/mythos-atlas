@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 亨杜薩格 (Hendursag)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

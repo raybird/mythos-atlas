@@ -1,3 +1,9 @@
+---
+type: god
+culture: mongolian
+layer: sourced
+verification: unverified
+---
 # 蘆斯 (Lus / Луус)
 
 - **文化：** 蒙古神話 (Mongolian Mythology)

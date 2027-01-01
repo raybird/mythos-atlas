@@ -1,3 +1,9 @@
+---
+type: story
+culture: caucasian
+layer: sourced
+verification: unverified
+---
 # Khamyts 與青蛙新娘（海神之女）— 巴特拉茲的誕生
 
 - **文化：** 高加索神話—納爾特史詩（Caucasian Mythology — Nart Sagas）

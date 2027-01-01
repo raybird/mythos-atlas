@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 鮭魚神話跨文化比較：洄游之魚、知識之肉與歸還的契約
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## A Cross-Cultural Comparative Study of Salmon Myths
 
@@ -81,7 +87,7 @@
 
 最後，六個傳統中最耐人尋味的對照，是鮭魚在同一文化內部的雙重地位。北歐的鮭魚既是洛基的逃遁之身（被網羅捕捉），又是奧特之死（導致黃金詛咒）的道具——鮭魚在此是「交換失序」的觸發點；而凱爾特的鮭魚是智慧之禮，威爾斯的鮭魚堰是詩人之繭，太平洋與北亞的鮭魚則是契約之本。換言之：舊大陸以鮭魚敘述「知識如何被竊取或誤得」，北太平洋以鮭魚敘述「恩惠如何被饋贈與償還」。這與鯊魚神話的結構完全對稱——鯊魚是「違約而墮落的守護者」，鮭魚是「守約而回歸的贈禮者」。鮭魚神話的跨文化比較因此指向一個普世結論：人類對「會回來的獵物」的態度，正是其對自然契約態度的縮影；善待歸來者，即善待明天的自己。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. 《費恩的幼年事蹟》（Macgnímartha Finn），約十二世紀古愛爾蘭語文本；英譯見 T. W. Rolleston, *The High Deeds of Finn and other Bardic Romances of Ancient Ireland*（G. G. Harrap & Co., 1910）。
 2. 《哈內斯·塔利辛》（Hanes Taliesin），艾利斯·格魯菲德（Elis Gruffydd）十六世紀手稿；英譯見 Charlotte Guest, *The Mabinogion*（1877）。

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sami
+layer: synthesis
+---
 # 斯塔洛與聖喬治：改宗契約下的惡魔鐵匠
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 薩米神話 (Sámi Mythology)
 - **跨文化比較：** 基督教聖徒傳說（聖喬治屠龍、聖派屈克驅蛇）、北歐民間妖怪學（troll）、芬蘭—科米楚德（Tchude）地窖傳說、希臘奧德修斯與獨眼巨人、《貝奧武夫》格倫德爾、日本鬼退治、歐洲「魔鬼築橋」契約傳說
@@ -69,7 +76,7 @@
 - [北極薩滿主義的全球比較](arctic-shamanism-global.md)
 - [霍拉加勒斯與雷的起源](../stories/horagalles-thunder-origin.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Qvigstad, J. *Lappiske eventyr og sagn* I–IV, 1927–1929
 - Poestion, J. C. *Lappländische Märchen*, 1886

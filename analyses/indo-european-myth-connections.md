@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 印歐神話的共同根源：能重建什麼，不能重建什麼
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 導言
 
@@ -70,7 +76,7 @@ Bruce Lincoln 等人重建過一則創世模式：原初的「雙生者」之一
 
 能較有把握地說的是：說原始印歐語的人群有稱為「天父」的神、有黎明女神，有追求不朽名聲的頌詩傳統，也很可能有英雄或神屠蛇的套語。超出這些的完整神系與故事，應標明是假說。比較研究的價值，在於同時看見共同的詞語遺產和各分支把它改造成什麼。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - West, M. L. *Indo-European Poetry and Myth*. Oxford University Press, 2007.
 - Watkins, Calvert. *How to Kill a Dragon: Aspects of Indo-European Poetics*. Oxford University Press, 1995.

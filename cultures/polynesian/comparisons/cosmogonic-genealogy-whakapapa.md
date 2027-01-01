@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: polynesian
+layer: synthesis
+---
 # 宇宙系譜：波利尼西亞 Whakapapa 與跨文化神譜比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Cosmogonic Genealogy: Whakapapa and Global Theogonic Traditions
 
@@ -34,7 +41,7 @@
 
 希臘的《神譜》與中國的《史記·五帝本紀》——在解釋宇宙起源後——都將系譜繼續延伸到人類國王與朝代。但 Whakapapa 在這方面最為徹底——它不僅延伸到人類——更延伸到具體的風景特徵——每一條河流、每一座山脈都被 Whakapapa 記錄為神的後代——與人類部落共享同一祖先。這種「萬物同源」的世界觀在環境倫理上產生了一個強大的結果：自然不是被創造給人類使用的資源——而是與人類共享同一血緣的親屬。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Buck, P. H. (Te Rangi Hīroa) (1949). *The Coming of the Māori*. Māori Purposes Fund Board, pp. 435–450.
 - Best, E. (1924). *Māori Religion and Mythology*. Dominion Museum Bulletin 10, pp. 88–112.

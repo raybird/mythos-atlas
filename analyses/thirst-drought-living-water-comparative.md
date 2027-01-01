@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 涸之求：口渴、大旱與活水的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Parched Body: Thirst, Drought, and Living Water in Cross-Cultural Myth
 
@@ -95,7 +101,7 @@
 
 三條否定性結論：**其一，渴不是單純生理事件**——它是宇宙失衡的人體副本，把渴還給生理學等於把旱還給氣象學：兩者都準確，合起來才完整；**其二，水從來不是中性資源**——它的分配即神學即政治，「水是權利還是商品」之辯在飢荒石碑與 Meribah 時代已有判例；**其三，現代重分配了取水勞動，未取消渴的意義負荷**——自來水管使渴隱形而非消失，水戰爭、水危機與閉環回收工程證明：這份檔案的書寫，從未停筆。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Homer, *Odyssey* 11.582–592（Tantalus 之刑）。
 2. W. G. Lambert & A. R. Millard, *Atra-ḫasīs: The Babylonian Story of the Flood*, Oxford: Clarendon Press, 1969（饑荒與斷雨篇）。

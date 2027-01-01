@@ -1,3 +1,9 @@
+---
+type: god
+culture: nubian
+layer: sourced
+verification: unverified
+---
 # 哈皮（Hapy）— 尼羅河氾濫之神與庫什邊境的水源
 
 - **文化：** 努比亞／庫什神話（Nubian/Kushite Mythology），與埃及共享

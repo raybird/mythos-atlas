@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mongolian
+layer: synthesis
+---
 # 水靈與河神：跨文化比較（蘆斯、龍王、那伽、克魯與希臘河神）
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 核心比較
 
@@ -27,7 +34,7 @@
 
 **五、佛教融合的連續光譜：** 蘆斯的形成展示了一條清晰的宗教傳播鏈：印度那伽 → 藏傳克魯 → 蒙古蘆斯。在每一站，水靈都與當地既有信仰融合（蒙古的原生水靈與薩布達格），形成「同神異名」的連續光譜。這提醒我們：水神崇拜並非各文明孤立發明，而是沿著絲路與佛教傳播路徑持續交流的共享神學。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 1. Solovyeva, A. "Lords of the Earth and Water in Mongolian Eco-cosmology and Socio-political Environment." *ISFNR Conference*, 2026.
 2. Neklyudov, S. Yu. "Lu [Luu the Dragon]." *Mify narodov mira*, Vol. II, ed. Tokarev, 1987.

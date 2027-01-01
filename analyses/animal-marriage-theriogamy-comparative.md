@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 人獸婚神話的跨文化比較——從天鵝處女到蛇郎君
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Animal Marriage (Theriogamy) in Cross-Cultural Mythology
 
@@ -68,7 +74,7 @@ ATU 425 型（動物新郎）故事則從女性視角出發，描述少女被迫
 
 人獸婚神話是人類想像力中最持久、最普遍的敘事模式之一。從環北極的熊妻傳說到印度的猴妻，從凱爾特的海豹女到日本的鶴妻——動物配偶的故事不僅是娛樂性的民間傳說，更是人類用來思考「婚姻是什麼」、「他者是誰」、「文化與自然的邊界在哪裡」這些根本問題的神話工具。每一則人獸婚故事背後，都潛藏著一個文明對歸屬、轉化與超越的集體夢想。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Berezkin, Yuri. 2005. "The Cosmological Hunt: A Comparative Study of Mythological Motifs." *Archaeology, Ethnology & Anthropology of Eurasia* 24(4): 42-55.
 2. Bettelheim, Bruno. 1976. *The Uses of Enchantment: The Meaning and Importance of Fairy Tales*. New York: Knopf.

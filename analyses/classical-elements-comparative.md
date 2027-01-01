@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 跨文化元素論比較：從希臘四根到印度五大、中國五行與日本五大
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
 
 ## Classical Elements Comparative: From Greek Four Roots to Indian Pañca Mahābhūta, Chinese Wǔxíng and Japanese Godai
 

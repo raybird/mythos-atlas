@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 風神神話：跨文化大氣神靈的比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Wind Deities: A Comparative Study of Atmospheric Gods Across Cultures
 
@@ -111,7 +117,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Black, Jeremy & Green, Anthony. (1992). *Gods, Demons and Symbols of Ancient Mesopotamia*. University of Texas Press.
 2. Burkert, Walter. (1985). *Greek Religion*. Harvard University Press.

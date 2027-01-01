@@ -1,3 +1,10 @@
+---
+type: god
+culture: caucasian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Sosruko（Soslan）：石生英雄
 
 Sosruko 是切爾克斯語的形式，奧塞提亞稱 Soslan，阿布哈茲稱 Sasrykwa。他是納爾特史詩中流傳最廣的英雄之一，各民族版本細節不同，不宜拼成單一生平。

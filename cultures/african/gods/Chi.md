@@ -1,3 +1,9 @@
+---
+type: god
+culture: african
+layer: sourced
+verification: unverified
+---
 # Chi（奇）— 伊博個人命運神與每個人的私人造物主
 
 - **文化：** 非洲諸神話 (African Mythologies) — 伊博 (Igbo，奈及利亞東南部)

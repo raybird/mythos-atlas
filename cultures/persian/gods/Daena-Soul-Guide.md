@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 達埃納 (Daēnā) — 靈魂的引導者與內在良知
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

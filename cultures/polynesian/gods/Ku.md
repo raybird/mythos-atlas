@@ -1,3 +1,10 @@
+---
+type: god
+culture: polynesian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Kū：夏威夷的戰爭與王權之神
 
 - **文化：** 波利尼西亞神話（夏威夷傳統）

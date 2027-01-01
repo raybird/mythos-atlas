@@ -1,3 +1,9 @@
+---
+type: god
+culture: basque
+layer: sourced
+verification: unverified
+---
 # Gaueko（黑夜之神）
 
 - **文化：** 巴斯克神話 (Basque Mythology)

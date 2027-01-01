@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 薩爾貢的誕生傳說 (Legend of Sargon's Birth / The Birth Legend of Sargon)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

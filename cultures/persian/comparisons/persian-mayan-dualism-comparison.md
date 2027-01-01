@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: persian
+layer: synthesis
+---
 # 波斯與馬雅的善惡二元論：宇宙衝突、末世與英雄之旅
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology) vs 馬雅神話 (Mayan Mythology)
 
@@ -74,7 +81,7 @@
 4. **死後的審判**：兩者都有死後審判或考驗的概念
 5. **光明即善**：兩者都以光明象徵善、以黑暗象徵惡
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《阿維斯塔》（Avesta），〈亞斯納〉（Yasna）第 30、44、45 章（Gāthās）
 - 《班達希申》（Bundahishn），第 1 章（宇宙創造與善惡對立）

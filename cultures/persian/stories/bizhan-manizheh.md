@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 比讓與瑪尼日 — 波斯勇士的土蘭愛情與地牢救贖
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology) — 主要文獻：《王書》(Shahnameh)

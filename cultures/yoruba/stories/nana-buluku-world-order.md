@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 納納·布魯庫與世界秩序的建立 (Nàná Bùlùkú and the Cosmic Order)
 
 - **文化：** 約魯巴神話（亦見於馮族 Fon / 達荷美 Dahomey 傳統）

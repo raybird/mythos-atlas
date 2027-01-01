@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: incan
+layer: synthesis
+---
 # 跨文化比較：聖山崇拜——安地斯 Apus 與世界山神信仰
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -53,7 +60,7 @@ Apus 最顯著的特徵是其**數量無上限**——原則上每一座顯著�
 
 安地斯 Apus 的獨特之處在於：(1) 徹底的去中心化（每山一神），(2) 建立在 ayni 互惠倫理上的人神契約關係，(3) 與 Pachamama 形成性別互補的宇宙論結構，(4) 經歷 500 年基督教壓迫後依然存活。在「聖山崇拜」這個全球神話母題中，Apus 代表了「無組織的組織」——一個沒有經文、沒有教皇、沒有神殿（山本身就是神殿）的頑強信仰體系。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Allen, C. J. (2002). *The Hold Life Has: Coca and Cultural Identity in an Andean Community*. Smithsonian Institution Press.
 - Earle, R. (2008). "The Return of the Inca: Apus, Huacas, and the End of the World". *Colonial Latin American Review*, 17(2), 167-189.

@@ -1,3 +1,10 @@
+---
+type: god
+culture: african
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 凱普里 (Khepri)
 
 - **文化：** 非洲諸神話 (African Mythologies) — 埃及神話 (Egyptian Mythology)

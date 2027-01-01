@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: persian
+layer: synthesis
+---
 # 法爾瓦爾丁節與亡靈歸來的年節比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 波斯神話 (Persian/Zoroastrian Mythology)
 
@@ -55,7 +62,7 @@
 - [諾魯茲新年節慶比較](nowruz-new-year-festivals.md)
 - [欽瓦特橋與亡靈審判比較](chinvat-bridge-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Boyce, Mary. *A History of Zoroastrianism, Vol. I*. Leiden: Brill, 1975.
 2. Boyce, Mary. *Textual Sources for the Study of Zoroastrianism*. Manchester: Manchester University Press, 1984.

@@ -1,3 +1,9 @@
+---
+type: story
+culture: scythian
+layer: sourced
+verification: unverified
+---
 # 亞馬遜起源：薩烏洛馬泰人的誕生
 
 ## 故事概述

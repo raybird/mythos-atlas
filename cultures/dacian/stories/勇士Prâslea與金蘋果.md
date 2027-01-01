@@ -1,3 +1,9 @@
+---
+type: story
+culture: dacian
+layer: sourced
+verification: unverified
+---
 # 勇士 Prâslea 與金蘋果 (Prâslea the Brave and the Golden Apples)
 
 - **文化：** 達基亞/羅馬尼亞神話 (Dacian/Romanian Mythology)

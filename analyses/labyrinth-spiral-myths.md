@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 迷宮與螺旋：曲折之路的神話與儀式
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 導言
 
@@ -64,7 +70,7 @@ Linear B 泥板中有向「迷宮女主人」（da-pu2-ri-to-jo po-ti-ni-ja）�
 
 迷宮敘事常見三個元素：難以穿越的結構、位於中心的某物、進出的知識。忒修斯的故事強調返回；舞蹈與行走習俗強調依序走完；籃紋強調一生的路途。把它們統一解作「入冥與重生的成年禮」是二十世紀常見的理論，能解釋部分材料，卻缺少多數地區的直接證據。圖形相似可能來自傳播，也可能來自簡單幾何作法的重複發明。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Kern, Hermann. *Through the Labyrinth: Designs and Meanings over 5,000 Years*. Prestel, 2000.
 - Matthews, W. H. *Mazes and Labyrinths*. Longmans, Green, 1922.

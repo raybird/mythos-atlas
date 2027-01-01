@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 夢遊與夜驚：起身行走的睡者與夜半爆發的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Wandering Sleeper: Sleepwalking, Night Terrors, and the Body Acting Without Its Owner in Cross-Cultural Myth
 
@@ -141,7 +147,7 @@
 - [震顫之軀：顫抖、敬畏與神聖臨在的跨文化神話學](trembling-tremor-numinous-body-comparative.md)
 - [打嗝與噯氣：氣之逆行、言說中斷與餐桌邊界的跨文化神話學](hiccup-belch-eructation-interruption-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 ### 原始文本與歷史記載
 

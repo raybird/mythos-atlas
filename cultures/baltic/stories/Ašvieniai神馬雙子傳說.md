@@ -1,3 +1,9 @@
+---
+type: story
+culture: baltic
+layer: sourced
+verification: unverified
+---
 # Ašvieniai神馬雙子傳說 (Ašvieniai / Dieva zirgi)
 
 - **文化：** 波羅的神話 (Baltic (Lithuanian/Latvian) Mythology)

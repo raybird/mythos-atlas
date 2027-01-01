@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 宇宙和諧與天體之音：跨文化比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **主題：** 宇宙和諧與天體之音（Cosmic Harmony and the Music of the Spheres）
 - **類型：** 跨文化比較分析
@@ -169,7 +175,7 @@
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Rappenglueck, Barbara. "Cosmic Music: Correlations between Music and Cosmos-related Ideas across Ancient Cultures." In *Lights and Shadows in Cultural Astronomy: Proceedings of the SEAC 2005*, pp. 361–369, 2007.
 

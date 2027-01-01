@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 性別變換神話跨文化比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 > 跨文化比較神話學分析文章，探討各文明中性別變換（sex change / gender transformation）的神話母題、神聖閾限性與第三性別制度。
 
@@ -157,7 +163,7 @@
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Doniger, Wendy. *Women, Androgynes, and Other Mythical Beings*. Chicago: University of Chicago Press, 1982.
 - Doniger, Wendy. *Splitting the Difference: Gender and Myth in Ancient Greece and India*. Chicago: University of Chicago Press, 1991.

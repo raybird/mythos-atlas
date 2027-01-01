@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 拉坎敦創世：黏土真人與基辛的毀容
 
 - **文化：** 馬雅神話 (Mayan Mythology) — 拉坎敦馬雅（Lacandon Maya）

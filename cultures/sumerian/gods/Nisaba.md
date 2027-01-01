@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # Nisaba — 穀物與書寫女神
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

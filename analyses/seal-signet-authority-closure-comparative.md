@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 印之封：印章、璽、印戒與被批准的身份——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、論題與三條否定性起點
 
@@ -94,7 +100,7 @@
 
 其三，現代並未去封印化。數位簽章仍須有頒發者、撤銷清單與信賴鏈；防拆貼紙仍以「破了就不能復原」為論證。印記從未消失，只是把神名與王名改寫成金鑰與協定——而「誰有權按下去」仍是同一個神學問題。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Younger, John G. “Seals and Sealing Rings.” 2010. https://hdl.handle.net/1808/5687
 2. Smith, Joanna S. “Authenticity, Seal Recarving, and Authority in the Ancient Near East and Eastern Mediterranean.” Cambridge University Press, 2018. doi:10.1017/9781108160186.009

@@ -1,3 +1,10 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Tepeu — 特佩烏
 
 - **文化：** 基切 (K'iche') 馬雅神話

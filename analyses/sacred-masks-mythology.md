@@ -1,4 +1,11 @@
+---
+type: analysis
+layer: synthesis
+---
 # 面具神話：跨文化的偽裝、變形與神聖顯現
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
+
 ## Sacred Masks: Disguise, Transformation, and Divine Manifestation in World Mythology
 
 ## 摘要
@@ -116,7 +123,7 @@
 
 面具神話的跨文化比較揭示了人類面對身分不穩定性的永恆著迷與恐懼：我們是誰由我們的臉決定，而面具質疑了這個確定的最小單位。在面具之下，我們可以成為任何東西——也正因為如此，面具需要神話將其納入可控的儀式框架中。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Lévi-Strauss, C. *The Way of the Masks*. University of Washington Press, 1982
 - Eliade, M. *Rites and Symbols of Initiation*. Harper & Row, 1958（面具與成年禮章節）

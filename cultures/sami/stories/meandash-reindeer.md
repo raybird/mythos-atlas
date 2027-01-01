@@ -1,3 +1,9 @@
+---
+type: story
+culture: sami
+layer: sourced
+verification: unverified
+---
 # Meandash（梅安達什）— 神聖馴鹿的生命循環與文化英雄
 
 - **文化：** 薩米神話（Sámi Mythology）

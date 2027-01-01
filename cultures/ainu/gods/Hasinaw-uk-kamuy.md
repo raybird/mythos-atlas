@@ -1,3 +1,10 @@
+---
+type: god
+culture: ainu
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Hasinaw-uk-kamuy（授予山幸的女神）
 
 Hasinaw-uk-kamuy（ハシナウウㇰカムイ）照字面是「接受枝幣的神」。hasinaw 是帶枝葉的一種木幣（inaw）。知里真志保的辭典把她解釋為賜予山中收穫的神，也就是狩獵女神，現實中化身為橿鳥一類的小鳥；同一名稱在部分地區的詞彙中又指貓頭鷹，可見各地所指不盡相同。

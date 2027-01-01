@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 跨文化比較：宇宙犧牲神話 (Cosmic Sacrifice: Sumerian vs. Vedic)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 核心文本對照
 
@@ -104,7 +111,7 @@
 
 這一對比在後世哲學中持續迴響：蘇美的功利性犧牲傳統影響了近東與西方的「以犧牲換取救贖」神學（基督教的十字架犧牲）；吠陀的結構性犧牲傳統影響了東方的「以修行換取解脫」哲學（佛教的捨離、道教的無為）。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Lambert, W. G. & A. R. Millard. *Atra-Ḫasīs: The Babylonian Story of the Flood*. Oxford: Clarendon Press, 1969.
 - 《梨俱吠陀》10.190（Purusha Sukta），中文譯本見黃寶生《梨俱吠陀選譯》。

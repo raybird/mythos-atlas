@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 跨文化比較：英雄雙子與雙生神祇
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -59,7 +66,7 @@
 
 3. **從雙子到單一英雄的演變**：在較晚近的史詩傳統（如《奧德賽》、《貝奧武夫》）中，雙子模式逐漸被「單一英雄+助手／伙伴」的模式取代（奧德修斯+夥伴、貝奧武夫+宿命）。瑪雅英雄雙子代表了此演變之前最成熟的「兩名完全平等主角」的敘事階段。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - *Popol Vuh*, Dennis Tedlock 英譯（1996）與 Allen J. Christenson 英譯（2007）
 - Michael Witzel, *The Origins of the World's Mythologies*, Oxford University Press, 2012（第十二章：雙胞胎英雄的跨文化分佈）

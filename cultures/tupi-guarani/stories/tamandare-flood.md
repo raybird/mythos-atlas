@@ -1,3 +1,9 @@
+---
+type: story
+culture: tupi-guarani
+layer: sourced
+verification: unverified
+---
 # 塔曼達雷與大洪水 (Tamandaré and the Great Flood)
 
 - **文化：** 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology)

@@ -1,3 +1,10 @@
+---
+type: god
+culture: scythian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Ares — 斯基泰的劍神
 
 - **文化：** 斯基泰神話 (Scythian Mythology)

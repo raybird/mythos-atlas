@@ -1,3 +1,9 @@
+---
+type: story
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # 邦伊普之謎 — 沼澤中的水怪傳說
 
 ## 故事背景

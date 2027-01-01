@@ -1,3 +1,9 @@
+---
+type: story
+culture: caucasian
+layer: sourced
+verification: unverified
+---
 # 納爾特的屠蛇之戰 — 高加索的混沌征伐
 
 - **文化：** 高加索神話 — 納爾特史詩（Caucasian Mythology — Nart Sagas）

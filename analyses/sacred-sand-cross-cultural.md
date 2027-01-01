@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖沙粒：跨文化神話中的沙之儀式與宇宙象徵
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 前言
 
@@ -82,7 +88,7 @@
 
 沙與其他「神聖物質」母題形成互補網絡：聖火（🔥）代表轉化與淨化，聖水（💧）代表流動與生命，聖石（🪨）代表永恆與穩定，而聖沙（沙）則代表**無常中的秩序**——它既不如火之猛烈，也不如水之流動，更不如石之永恆，但它具備三者皆不具備的「可塑性」與「可書寫性」。在物質的神聖光譜中，沙佔據了一個獨特的中間位置：它既是毀滅的最終產物（風化、焚化），又是創造的起始材料（沙畫、壇城）。這種「終點即起點」的循環結構，使沙成為表達宇宙輪迴（saṃsāra）概念最直覺的物質媒介。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. 敦珠仁波切（Dudjom Rinpoche），《時輪金剛密續導引》（*The Riwo Sangchö: The Smoke Offering of Mount Wu Tai*），Kailash: A Journal of Himalayan Studies, 1978.
 2. Owen, Roger P., *Navajo Sandpainting: From Religious Act to Commercial Art*, University of New Mexico Press, 1985.

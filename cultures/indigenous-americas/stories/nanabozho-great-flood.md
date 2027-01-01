@@ -1,3 +1,9 @@
+---
+type: story
+culture: indigenous-americas
+layer: sourced
+verification: unverified
+---
 # 納納博佐與大洪水：麝香的犧牲
 
 - **文化：** 美洲原住民神話 — 奧吉布瓦／阿尼希納貝（Ojibwe / Anishinaabe）

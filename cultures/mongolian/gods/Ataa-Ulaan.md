@@ -1,3 +1,10 @@
+---
+type: god
+culture: mongolian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 阿泰·烏蘭 (Atai Ulaan / Ataa Ulaan Tengri)
 
 - **文化：** 蒙古神話 (Mongolian Mythology)，主要見於布里亞特蒙古

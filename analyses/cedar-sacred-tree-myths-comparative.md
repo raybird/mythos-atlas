@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 諸神之木：雪松／香柏作為天界之樹與神聖建材的跨文化神話比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Cedar of the Gods: Cross-Cultural Myths of the Sacred Timber
 
@@ -102,7 +108,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. 《吉爾伽美什史詩》（*Epic of Gilgamesh*）．標準巴比倫版泥板IV–VI．英譯 Andrew George, *The Epic of Gilgamesh*（Penguin Classics, 1999）；Stephen Mitchell（Free Press, 2004）。
 2. 《吉爾伽美什與渾巴瓦》（*Gilgamesh and Huwawa*，烏爾第三王朝，A/B/C版）．ETCSL 1.8.1.5。

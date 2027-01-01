@@ -1,3 +1,9 @@
+---
+type: story
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # 塔瓦基的登天之路 (Tāwhaki's Ascent to the Heavens)
 
 - **文化：** 波利尼西亞／毛利神話 (Polynesian / Māori Mythology) — 跨海域版本：紐西蘭（毛利）、夏威夷（Kaha'i）、大溪地／庫克（Tafa'i）

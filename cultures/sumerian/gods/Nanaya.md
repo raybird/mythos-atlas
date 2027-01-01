@@ -1,3 +1,10 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Nanaya（娜娜雅）— 愛欲女神
 
 - **文化：** 蘇美與阿卡德宗教

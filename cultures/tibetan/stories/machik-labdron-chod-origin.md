@@ -1,3 +1,9 @@
+---
+type: story
+culture: tibetan
+layer: sourced
+verification: unverified
+---
 # 瑪姬·拉準與施身法起源：以身供魔的般若智慧
 
 - **文化：** 西藏神話（Tibetan Mythology）

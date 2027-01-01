@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: caucasian
+layer: synthesis
+---
 # 高加索盜火神話跨文化比較：普羅米修斯的兄弟們
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -40,7 +47,7 @@
 
 印度神話中的摩多利首文（Matarishvan）在《梨俱吠陀》中被描述為從天神因陀羅那裏找回隱藏之火的使者——這不是「盜」而是「取回」，沒有任何懲罰。中國的燧人氏則完全是自力更生的發明——沒有人神衝突、沒有盜取、沒有犧牲。這兩個文明在「取火」敘事中的從容態度，與高加索-希臘的激烈衝突形成了鮮明的反比——暗示「火的來源」神話可能與農業生產型態以及人神關係的遠程假設有關：印歐與高加索傳統傾向於認為文明是從神那裏偷來的（因此需要付出代價），東亞傳統則傾向於認為文明是人類自己發現的（因此無需償還）。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Chikovani, M. (1966). *Amirani: Georgian Epos of the Hero Who Stole Fire*. Tbilisi: Metsniereba.
 - Colarusso, J. (2002). *Nart Sagas from the Caucasus*. Princeton: Princeton University Press.

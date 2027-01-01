@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 查克切爾 (Chac Chel / Goddess O)
 
 - **文化：** 馬雅神話 (Mayan Mythology)

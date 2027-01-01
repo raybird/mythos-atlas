@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: etruscan
+layer: synthesis
+---
 # 聯邦的聖所：沃爾圖姆納、伊特魯里亞十二民族與聖地共同體的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)
 - **主題：** Voltumna／Fanum Voltumnae、十二民族（duodecim populi）的集會、競技與聯邦神學
@@ -66,7 +73,7 @@
 - 斯佩洛詔書（*CIL* XI.5265）
 - 斯托波尼於坎波德拉菲耶拉的發掘報告（2000 年至今）
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Livy, *Ab Urbe Condita*, 4.23.5, 4.25.7, 4.61.2, 5.1, 5.17.6, 6.2.2–3（Loeb Classical Library, B. O. Foster 譯）。
 2. Varro, *De Lingua Latina*, 5.46（「deus Etruriae princeps」）。

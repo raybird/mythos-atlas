@@ -1,3 +1,9 @@
+---
+type: story
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # 厄庇美尼德斯的長眠——克里特洞穴、說謊者悖論與時間的異鄉
 
 - **文化：** 米諾斯／克里特（Minoan Crete）

@@ -1,3 +1,9 @@
+---
+type: god
+culture: dacian
+layer: sourced
+verification: unverified
+---
 # Liber Pater（利貝爾·帕特）
 
 - **文化：** 達基亞/羅馬尼亞神話 (Dacian/Romanian Mythology)

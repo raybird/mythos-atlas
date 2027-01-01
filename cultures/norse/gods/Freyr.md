@@ -1,3 +1,9 @@
+---
+type: god
+culture: norse
+layer: sourced
+verification: unverified
+---
 # 弗雷 (Freyr) — 北歐豐饒與和平之神
 
 - **文化：** 北歐神話 (Norse Mythology)

@@ -1,3 +1,9 @@
+---
+type: story
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # Waung 烏鴉 — 黑暗的盜取與永夜的降臨
 
 - **文化：** 澳洲原住民神話 (Aboriginal Australian Mythology)

@@ -1,3 +1,9 @@
+---
+type: theme
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 混沌之戰：秩序對抗混亂的宇宙鬥爭
 ## Chaoskampf: The Cosmic Battle of Order vs Chaos
 

@@ -1,3 +1,9 @@
+---
+type: god
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # Anu（安努）— 赫梯天界王權中的天空之神
 
 - **文化：** 赫梯／胡里安神話（Hittite/Hurrian Mythology）

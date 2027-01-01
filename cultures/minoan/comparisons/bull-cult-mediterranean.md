@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: minoan
+layer: synthesis
+---
 # 跨文化比較：地中海公牛崇拜——力量、犧牲與神性
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -48,7 +55,7 @@ C. **神靈控制型（Ishtar / 伊施塔爾）**：女神 Ishtar 派出天之�
 
 公牛在同一個地理區域（東地中海）卻被賦予完全相反的宗教價值——此對比證明了宗教象徵的意義不在於象徵本身（公牛），而在於使用象徵的文化系統如何解讀它。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Nilsson, Martin P. *The Minoan-Mycenaean Religion*. 1927（米諾斯公牛崇拜）
 - Burkert, Walter. *Greek Religion*. 1985（公牛獻祭與神話）

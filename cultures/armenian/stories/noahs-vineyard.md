@@ -1,3 +1,9 @@
+---
+type: story
+culture: armenian
+layer: sourced
+verification: unverified
+---
 # 挪亞的葡萄園：亞拉拉特山下的第一杯酒
 
 - **文化：** 亞美尼亞神話 (Armenian Mythology)

@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # The Blood Letter — Xquic 的葫蘆受孕與英雄雙子的誕生
 
 ## 故事背景

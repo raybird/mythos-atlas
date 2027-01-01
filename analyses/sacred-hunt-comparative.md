@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖的狩獵：跨文化神話中的狩獵之神與狩獵儀式
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Sacred Hunt: Hunting Deities and Rituals in World Mythology
 
@@ -108,7 +114,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Burkert, Walter. *Greek Religion*. Harvard University Press, 1985.（Artemis 的狩獵禁忌與儀式純潔分析）
 2. Davidson, H. R. Ellis. *Gods and Myths of Northern Europe*. Penguin Books, 1964.（Ullr 與 Skaði 的神話背景）

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 文字的起源：神聖符碼的跨文化神話
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Origin of Writing: Cross-Cultural Myths of Sacred Scripts
 
@@ -102,7 +108,7 @@
 
 5. **書寫作為命運的載體**：美索不達米亞的命運之板、埃及《亡靈書》中圖特的審判記錄、北歐符文作為命運的刻寫——文字與人類的終極命運緊密連結。書寫不僅記錄歷史，它也決定未來。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - 柏拉圖（Plato）. *Phaedrus* (274c–275b). 圖特與文字發明的對話記錄。
 - 希羅多德（Herodotus）. *Histories* 5.58. 希臘字母的腓尼基起源。

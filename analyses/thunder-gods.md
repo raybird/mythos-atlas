@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 雷神與雷電神話：劈開天穹的宇宙之錘
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Thunder Gods and Storm Myths: The Cosmic Hammer That Splits the Sky
 
@@ -135,7 +141,7 @@
 
 正如比較神話學家喬治·杜梅吉（Georges Dumézil）所論證的——印歐神話中雷神的屠蛇行為不僅是自然現象的解釋，更是三功能社會結構（主權/軍事/生產）中「軍事功能」的宇宙化投射。雷神之所以普遍，並非因為所有文明都偶然想像出同樣的神，而是因為雷電作為一種普遍的自然經驗，在所有文明中都提出了同一個問題：**那道撕開天穹的光是什麼？**——而每一種文明都以自己的文化語言給出了獨特的答案。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Dumézil, G. (1968). *Mythe et épopée*. Gallimard.
 - West, M. L. (2007). *Indo-European Poetry and Myth*. Oxford University Press.

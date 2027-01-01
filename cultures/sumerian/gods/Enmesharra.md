@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # Enmesharra — 冥界之主與原初神
 
 Enmesharra（恩美沙拉）是蘇美神話中最古老的神祇之一，司掌冥界（Kur/Irkalla）與原初黑暗。他的名字意為「四面之王」或「廣闊領地之主」，暗示其統治範圍涵蓋地下世界的四個方位。

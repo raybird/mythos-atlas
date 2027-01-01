@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神兵利器：跨文化神話中的神聖武器比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Divine Weapons and Armaments in Cross-Cultural Perspective
 
@@ -110,7 +116,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Hesiod. *Theogony*. Translated by M. L. West. Oxford University Press, 1988.
 - Olmsted, Garrett S. *The Gods of the Celts and the Indo-Europeans*. Archaeolingua, 1994.

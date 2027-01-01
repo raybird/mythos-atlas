@@ -1,3 +1,9 @@
+---
+type: god
+culture: finno-ugric
+layer: sourced
+verification: unverified
+---
 # Päivätär（派維塔）
 
 - **文化：** 芬蘭-烏戈爾神話 (Finno-Ugric Mythology)

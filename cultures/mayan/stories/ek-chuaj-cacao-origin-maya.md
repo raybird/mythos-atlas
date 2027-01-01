@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 艾克·楚亞與可可在人間的起源 (Ek Chuaj and the Origin of Cacao)
 
 - **文化：** 馬雅神話 (Mayan Mythology)

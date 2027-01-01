@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 阿帕姆·納帕特 (Apām Napāt)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

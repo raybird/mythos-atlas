@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖友誼：跨文化神話與史詩中的英雄同儕母題
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Sacred Friendship: The Heroic Companion Motif in Cross-Cultural Myth and Epic
 
@@ -59,7 +65,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - 《吉爾伽美什史詩》（*The Epic of Gilgamesh*），George, Andrew, trans.．Penguin, 1999（楔形文字泥板之現代譯本，含 Tablet VIII 哀歌）
 - Tigay, Jeffrey H. *The Evolution of the Gilgamesh Epic*. University of Pennsylvania Press, 1982.（恩奇杜之死與史詩結構演變的經典研究）

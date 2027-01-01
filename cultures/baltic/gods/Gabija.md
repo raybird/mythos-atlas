@@ -1,3 +1,9 @@
+---
+type: god
+culture: baltic
+layer: sourced
+verification: unverified
+---
 # Gabija（加比亞）
 
 - **文化：** 波羅的神話 (Baltic (Lithuanian) Mythology)

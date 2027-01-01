@@ -1,3 +1,9 @@
+---
+type: story
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # Tāne 創造第一女子——紅土中的生命
 
 - **文化：** 波利尼西亞神話——毛利傳統 (Polynesian Mythology — Māori Tradition)

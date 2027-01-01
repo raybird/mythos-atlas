@@ -1,3 +1,10 @@
+---
+type: god
+culture: sami
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 尤克薩赫卡 (Juoksáhkká / Juksáhkká)
 
 - **文化：** 薩米傳統（Sámi）

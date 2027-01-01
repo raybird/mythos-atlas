@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 鼾之聲：沉睡者不自知的發聲、睡巨人與被聽見的深淵——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Sound of Snoring: The Sleeper's Unowned Voice, the Sleeping Giant, and the Abyss Heard in Cross-Cultural Myth
 
@@ -119,7 +125,7 @@
 2. **「鼾聲如雷」是修辭而非神話原典**：它在中国、北歐、歐洲反覆出現，但沒有可靠古代文本把雷解釋為某位天神的鼾；「沉睡巨人的鼾即雷聲」是晚期類比，不可回溯為普世母題。
 3. **現代醫學未消滅鼾的神話**：它把無主之聲改成無主之訊號，把祝禱改成指數，把伴侶的耳朵改成記錄器。神話命題仍在，只是被寫成了波形。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Wikipedia, "Snoring"（最後存取 2026-11-20）：*stertor* 詞源、ICSD-3 定義、原發性與呼吸中止性鼾、AHI < 5、40–60 分貝分級、性別與 BMI 差異、阻塞性睡眠呼吸中止之憋氣。
 2. Liddell, H. G. & Scott, R., *A Greek-English Lexicon*, s.v. ῥέγκω, ῥέγκος：打鼾、噴鼻之詞族。

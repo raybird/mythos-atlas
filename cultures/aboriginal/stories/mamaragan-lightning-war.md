@@ -1,3 +1,9 @@
+---
+type: story
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # Mamaragan 與彩虹蛇之戰 — 雨季的起源
 
 - **文化：** 澳洲原住民神話 (Aboriginal Australian Mythology)

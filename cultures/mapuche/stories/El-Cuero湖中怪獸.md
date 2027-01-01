@@ -1,3 +1,9 @@
+---
+type: story
+culture: mapuche
+layer: sourced
+verification: unverified
+---
 # El Cuero 湖中怪獸
 
 - **文化：** 馬普切神話 (Mapuche Mythology)

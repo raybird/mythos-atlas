@@ -1,3 +1,10 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 艾克·楚瓦 (Ek Chuah)
 
 - **文化：** 馬雅神話 (Maya Mythology)／後古典期尤卡坦馬雅

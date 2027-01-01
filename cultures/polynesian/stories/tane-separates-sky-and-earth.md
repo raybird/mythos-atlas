@@ -1,3 +1,9 @@
+---
+type: story
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # Tāne 分離天地 — 從黑暗中引入光明
 
 - **文化：** 毛利神話（Māori Mythology），波利尼西亞

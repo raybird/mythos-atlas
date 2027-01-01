@@ -1,3 +1,9 @@
+---
+type: story
+culture: inuit
+layer: sourced
+verification: unverified
+---
 # Atagutaaluk — 大饑荒的孑遺（Queen of Igloolik）
 
 - **文化：** 因紐特神話（Inuit Mythology）

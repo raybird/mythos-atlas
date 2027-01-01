@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 無形之官：三焦、心包與「有名而無形」的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Formless Officials: The Triple Burner, the Pericardium, and the Body Without Anatomy in Cross-Cultural Myth
 
@@ -84,7 +90,7 @@
 | 現代解剖 | 心包填塞 | 纖維漿膜袋實存；積液壓迫心臟（Beck 三聯徵） | 「代心受邪」的病理寫真 |
 | 現代影像 | interstitium | Benias et al. 2018, *Scientific Reports* 8:1943 全身間質液體空間 | 無形之官的重新顯影 |
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. 《黃帝內經·素問》：靈蘭秘典論（決瀆之官、臣使之官），王冰注本；Unschuld, Paul U. & Tessenow, Hermann (2011), *Huang Di Nei Jing Su Wen: An Annotated Translation*, University of California Press.
 2. 《靈樞經》：邪客（心為大主、邪在包絡），人民衛生出版社影印.

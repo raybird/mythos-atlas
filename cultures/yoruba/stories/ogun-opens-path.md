@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 奧貢開闢人間之路 (Ogun Opens the Path to Humanity)
 
 - **文化：** 約魯巴神話

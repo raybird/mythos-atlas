@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: slavic
+layer: synthesis
+---
 # 斯拉夫–波羅的–北歐神話比較 (Slavic-Baltic-Norse Mythological Comparison)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 斯拉夫神話 (Slavic Mythology) 跨文化比較
 
@@ -51,7 +58,7 @@ Veles 和 Velnias 共享「毛茸茸、多毛、與動物和財富相關」的�
 
 波羅的-斯拉夫-北歐三方比較揭示了印歐語系中「雷神為眾神之首」的共同原型，以及波羅的海區域作為冰河時期後的宗教連續區的特殊性。波羅的神話作為斯拉夫與北歐之間的橋梁——比斯拉夫保留更多原始印歐元素（如雙胞胎神、太陽女神），但與斯拉夫共享更多具體神祇名字（Perun/Perkūnas、Veles/Velnias）。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Mallory, J.P. & Adams, D.Q. *Encyclopedia of Indo-European Culture*, 1997
 - Gimbutas, M. *The Balts*, 1963

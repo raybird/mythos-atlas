@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 玉米造人神話跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -31,7 +38,7 @@
 
 玉米（Zea mays）在中美洲被視為「神的肉體」。瑪雅人將玉米的種植、收成、脫粒、磨粉、食用等每一個步驟都賦予儀式意義。以玉米造人，意味著人類的肉體本質即為獻祭——人類食用玉米的同時，也承載了玉米神犧牲的記憶。這種互為文本（intertextuality）的關係與基督教聖餐中「吃我的肉、喝我的血」有結構性的相似。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Popol Vuh（Dennis Tedlock 英譯本）
 - Sophie Coe《America's First Cuisines》

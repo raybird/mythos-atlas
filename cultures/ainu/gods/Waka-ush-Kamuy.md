@@ -1,3 +1,10 @@
+---
+type: god
+culture: ainu
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Wakka-us-kamuy（水之女神）
 
 Wakka-us-kamuy（ワッカウㇱカムイ，也寫作 Waka-ush Kamuy）是「在水中的神」，掌管河川與泉水。

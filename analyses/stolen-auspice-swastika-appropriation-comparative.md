@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 被盜的吉祥：卍、萬字符與符號意義的挪用——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Stolen Auspice: The Swastika, the Myriad Character, and the Appropriation of Symbolic Meaning in Cross-Cultural Myth
 
@@ -139,7 +145,7 @@ F 是四臂同向折轉的穩定形式，它使得辨識跨越千年仍不失效
 2. **「雅利安起源說」是政治神話而非考古結論。** 穆勒在十九世紀已指出跨文化相似不必然指向共同起源；施里曼的特洛伊陶片被轉譯為血統證據，是學術材料被授權機器徵用的案例。
 3. **禁用與文創不是去神話化。** 前者把符號的魔力改寫為法律的禁忌，後者把祝福改寫為商品標誌；兩者都仍在使用同一台意義授權機器，只是操作者從祭司換成了立法者與品牌經理。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Wikipedia, "Swastika"（最後存取 2026-11-20）：詞源、各地宗教使用、納粹挪用、現代爭議與西方誤讀。
 2. Encyclopædia Britannica, "swastika"：*crux gammata*、兩河錢幣、索爾之錘、耆那教四界、佛教佛足、中日含義。

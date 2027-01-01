@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 基辛的地震傳說 (Kisin the Earthquake God)
 
 - **文化：** 馬雅神話

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sami
+layer: synthesis
+---
 # Sáiva：聖山與鏡像世界 — 山後不可見之境的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 薩米神話 (Sámi Mythology)
 - **跨文化比較：** 西伯利亞—烏戈爾聖地（漢特—曼西）、蒙古不兒罕合勒敦禁山、中國崑崙與桃花源、希臘奧林帕斯雲隱與赫斯珀里得斯隱園、凱爾特 Tír na nÓg、日本龍宮與隱里、印度須彌與香巴拉、猶太—基督教西奈山禁界與伊甸園東門、挪威 huldre 山內之民、現代禁登聖山與保護區
@@ -70,7 +77,7 @@ Sáiva 聖山是一個三合一的制度裝置：鏡像世界為不可觀測的�
 - [Sáivu — 薩米靈魂世界與死者樂園](../stories/saivu-paradise.md)
 - [諾艾迪的冥界旅程](../stories/noaidi-underworld-journey.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Karsten, R. *The Religion of the Samek*, 1955
 - Bäckman, L. & Hultkrantz, Å. (eds.) *Studies in Lapp Shamanism*, 1978

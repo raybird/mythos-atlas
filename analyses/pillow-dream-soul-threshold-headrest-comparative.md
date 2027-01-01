@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 枕上之魂：石枕、翻枕與夢境的往返——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Soul on the Pillow: Stone Headrests, Pillow-Flipping, and the Round Trip of Dreams in Cross-Cultural Myth
 
@@ -127,7 +133,7 @@
 2. **雅各枕石不是斯康命運石。** 「耶利米攜石→塔拉 Lia Fáil→斯康加冕→1296 西敏」是蘇格蘭國族傳說，聖經本文完全無此鏈條；把它寫進《創世記》是又一例圖騰回投。
 3. **枕頭不是單純寢具。** 它同時是墓地設備、祭壇起點、巫術墊、替身、文類之名與頸椎安全裝置；「拿來睡」只是它最晚近、最被誤認的用途。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Wikipedia, "Pillow"（最後存取 2026-11-19）：詞源、史前至美索不達米亞、埃及、希臘羅馬、中國、文化節。
 2. Wikipedia, "Head restraint"（redirect from "Headrest"）：1921 Katz 專利、1969 NHTSA 強制、頸部甩鞭傷害防護。

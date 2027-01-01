@@ -1,3 +1,10 @@
+---
+type: culture
+culture: celtic
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 凱爾特神話 (Celtic Mythology)
 
 - **區域：** 西歐—愛爾蘭/不列顛/高盧

@@ -1,3 +1,9 @@
+---
+type: story
+culture: mongolian
+layer: sourced
+verification: unverified
+---
 # Erlik 的審判 — 靈魂死後的地下之旅
 
 - **文化：** 蒙古神話 (Mongolian Mythology)

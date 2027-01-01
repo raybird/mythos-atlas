@@ -1,3 +1,9 @@
+---
+type: story
+culture: philippine
+layer: sourced
+verification: unverified
+---
 # 藍昂史詩：拿蘭干 (Biag ni Lam-ang)
 
 - **文化：** 菲律賓神話 (Philippine Mythology)

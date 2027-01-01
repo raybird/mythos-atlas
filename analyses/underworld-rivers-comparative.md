@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 冥河與黃泉：跨文化地下河流神話比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 > 在人類最古老的神話想像中，死亡從來不是一扇緊閉的門，而是一條需要渡過的河流——生者與死者之間，永遠橫亙著一道流動的邊界。
 
@@ -65,7 +71,7 @@
 
 從希臘的卡戎到日本的剝衣婆，從美索不達米亞的七道冥門到馬雅的三條毒河，這些渡河者與障礙者共同編織出一幅跨越萬年的死亡地理圖景。它們提醒我們：在人類最早的神話意識中，死亡從來不是句點，而是一條需要勇氣、智慧與善行才能渡過的河流。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Eliade, Mircea. *Patterns in Comparative Religion*. Translated by Rosemary Sheed. Lincoln: University of Nebraska Press, 1958.
 2. Hesiod. *Theogony*. Translated by M.L. West. Oxford: Oxford University Press, 1988.

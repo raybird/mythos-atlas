@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: aboriginal
+layer: synthesis
+---
 # 祖先旅行與地貌創造：跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 澳洲原住民神話 (Aboriginal Mythology)
 
@@ -58,7 +65,7 @@
 
 澳洲夢世紀路徑、希臘得墨忒爾流浪、北美烏鴉神話代表的是「水平」地貌創造——存在在大地上移動，足跡形成地貌。印度恆河、北歐尤彌爾、某些火山神話則代表「垂直」地貌創造——存在從天下降或從地升起，或身體成為世界的層次。此二分法可能對應於不同的宇宙論模型：水平的宇宙是開闊的、可穿越的空間；垂直的宇宙是分層的、等級制的空間。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Berndt, Ronald M. & Berndt, Catherine H. *The World of the First Australians*. Angus & Robertson, 1964.（澳洲夢世紀路徑研究）
 - Chatwin, Bruce. *The Songlines*. Viking, 1987.（夢世紀路徑的文學性與人類學敘述）

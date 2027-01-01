@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 約魯巴奧里沙與豐（Fon）沃敦體系跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 約魯巴神話 (Yoruba Mythology) ↔ 豐/達荷美神話 (Fon/Dahomey Mythology)
 
@@ -68,7 +75,7 @@
 
 最值得關注的是「信使神」（Eṣù/Legba）的跨文化軌跡：從約魯巴的 Eṣù 到豐族的 Legba，再到海地的 Papa Legba，最後在巴西坎東布雷中與 Eleggua 合流——這條演變鏈清晰地展示了非洲宗教在大西洋奴隸貿易中的適應與重生。每一站的轉變都不是簡單的「複製」，而是根據新的社會環境（奴隸制度、殖民壓迫、種族混合）進行的功能性重組。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Verger, Pierre Fatumbi. *Dieux d'Afrique: Culte des Orishas et Voduns*. Paris: Maisonneuve & Larose, 1995.
 - Herskovits, Melville J. *Dahomey: An Ancient West African Kingdom*. New York: J.J. Augustin, 1938.

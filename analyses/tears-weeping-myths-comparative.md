@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 眼淚與哭泣：跨文化的神聖哀悼母題比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **類型：** 跨文化比較神話學分析
 - **主題母題：** 眼淚（Tears）、哭泣（Weeping）、哀悼（Lamentation）
@@ -103,7 +109,7 @@ Bosworth（2020）的語料庫研究揭示了美索不達米亞與希伯來祈�
 
 從蘇美爾的寧迦勒到阿茲特克的 Chalchiuhtlicue，從希臘的尼俄伯到日本的地藏菩薩，眼淚在跨文化神話中始終扮演著一個悖論性的角色：它是最脆弱的人類表達，卻也是最具力量的神聖工具；它標誌著失去與苦難，卻同時孕育著重生與和解。如 Vingerhoets 所言，眼淚「自古典時代以來即令人著迷，被賦予了魔法力量」。在全球化與世俗化的當代，約魯巴新娘哭嫁的消亡提醒我們，這些古老的哭泣儀式所承載的集體情感表達正隨著現代性而逐漸流失——但眼淚作為神話原型的力量，將在文學、藝術和宗教中持續回響。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Abu al-Soof, B. (1983). "The Weeping Goddess: Sumerian Prototypes of the Mater Dolorosa." *Biblical Archaeologist*, Spring 1983.
 2. Baert, B. (2019). "The Weeping Rock: Revisiting Niobe through Paragone, Pathosformel and Petrification." *Annual of Medieval Studies at CEU*, 25.

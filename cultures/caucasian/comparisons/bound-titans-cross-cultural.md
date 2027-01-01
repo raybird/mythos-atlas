@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: caucasian
+layer: synthesis
+---
 # 縛鏈巨神跨文化比較：從阿米拉尼到普羅米修斯
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 高加索 vs 希臘 vs 阿布哈茲 vs 亞美尼亞 vs 波斯 vs 北歐 vs 赫梯-印度
 
@@ -37,7 +44,7 @@
 
 縛鏈巨神母題是歐亞大陸山區文明的共同遺產，其核心特徵「被縛於山頂／山中」正是高加索地景的直接投射——高聳於雲端的冰川山峰天然成為「神界與人界的邊界」，攀至頂者皆觸犯禁忌。阿米拉尼的高加索版本保存了此母題最「原生」的形態：天文神力與人類技術的衝突，被永久凍結在鐵鏈與冰川之中。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 -  Dumézil, G. *Romans de Scythie et d'alentour*. Payot, 1978.
 -  Charachidzé, G. *Le système religieux des Nartes*. Paris, 1968.

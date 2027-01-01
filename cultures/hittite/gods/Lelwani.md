@@ -1,3 +1,9 @@
+---
+type: god
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # 萊爾瓦尼 (Lelwani)
 
 - **文化：** 西臺神話（Hittite）

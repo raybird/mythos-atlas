@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神異誕生：跨文化神話中的處女懷孕與奇蹟受胎母題
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -72,7 +78,7 @@
 
 與此形成對比的是中國神話中的姜嫄與簡狄：她們並非嚴格意義的「處女懷孕」（姜嫄為帝嚳元妃），但感應受孕的機制同樣排除了男性的主動參與，暗示在遠古母系社會的集體記憶中，生殖力本質上是女性與自然力量之間的直接交換。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Hartland, Edwin Sidney. *Primitive Paternity: The Myth of Supernatural Birth in Relation to the History of the Family*. London: David Nutt, 1909.
 2. Rank, Otto. *The Myth of the Birth of the Hero: A Psychological Interpretation of Mythology*. Trans. F. Robbins and S. E. Jelliffe. New York: The Journal of Nervous and Mental Disease Publishing Company, 1914.

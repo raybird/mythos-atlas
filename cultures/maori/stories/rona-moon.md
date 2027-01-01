@@ -1,3 +1,9 @@
+---
+type: story
+culture: maori
+layer: sourced
+verification: unverified
+---
 # Rona 與月亮——被綁架的女人與月蝕的起源
 
 - **文化：** 毛利神話 (Māori Mythology)，泛波利尼西亞傳統

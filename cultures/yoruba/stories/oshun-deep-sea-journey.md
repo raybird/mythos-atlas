@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 奧順的深海之旅 (Oshun's Journey to the Bottom of the Sea)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

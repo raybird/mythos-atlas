@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 提什特里亞戰旱魔：星辰之戰 (Tishtrya's Battle with Apaosha)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

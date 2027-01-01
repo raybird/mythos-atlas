@@ -1,3 +1,9 @@
+---
+type: god
+culture: incan
+layer: sourced
+verification: unverified
+---
 # 瑪瑪·阿爾帕 (Mama Allpa) — 印加大地耕作女神
 
 - **文化：** 印加神話 (Incan Mythology)

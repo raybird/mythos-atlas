@@ -1,3 +1,9 @@
+---
+type: story
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # 王中之王的征戰（šar tamḫāri）：薩爾貢遠征普魯什漢達
 
 - **文化：** 赫梯／美索不達米亞神話（Hittite/Akkadian Epic，CTH 310）

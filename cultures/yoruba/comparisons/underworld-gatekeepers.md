@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 冥界守門人跨文化比較 (Guardians of the Underworld Cross-Cultural)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -52,7 +59,7 @@
 
 奧雅作為冥界守門人的形象在非裔美洲宗教中獲得了新的發展。在巴西康東布雷中，奧雅（Oyá）與死亡和墓地的關聯進一步加強——她的節日在墓地舉行，信徒以 nine colors 的布條包裹墓碑。在古巴聖靈教中，她與聖芭芭拉（Santa Barbara）融合，後者的雷電象徵與奧雅的風暴完美對應。這些離散宗教的發展進一步豐富了奧雅作為「死亡守護者」的文化意涵。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《約魯巴神話與奧里沙崇拜》(J. Omosade Awolalu, 1979)
 - 《冥界的守門人：比較神話學研究》(Mircea Eliade, 1964)

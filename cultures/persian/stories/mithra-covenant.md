@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 密特拉的原初契約 (Mithra's Primordial Covenant)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

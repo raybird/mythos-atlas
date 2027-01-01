@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 牽之翼：風箏、被牽引的飛行與可切斷的上升——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Wing of the Tether: The Kite, Tethered Flight, and Severable Ascent in Cross-Cultural Myth
 
@@ -145,7 +151,7 @@
 
 3. **現代風箏不是去神話化，而是把線工程化。** 風箏衝浪、發電風箏、風箏航拍與 Kevlar 線，把棉線換成高強纖維與控制演算法，但「有待」的結構未變：只是如今握住線的，從父親與孩子變成絞盤與程式。加薩的燃燒箏更提醒我們：**線一旦被判定為危險，神聖的關節立刻被改寫為犯罪工具**。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Wikipedia, "Kite"（英文版，2026 抓取）：定義、詞源、材料、歷史、文化用途、軍事與科學應用。
 2. Wikipedia, "Kite fighting"；"Fighter kite"：印度、巴基斯坦、阿富汗之戰箏與玻璃粉線。

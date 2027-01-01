@@ -1,3 +1,9 @@
+---
+type: god
+culture: incan
+layer: sourced
+verification: unverified
+---
 # 圖納帕 (Tunupa) — 的的喀喀湖、火山與南安地斯的秩序女神
 
 - **文化：** 印加神話 (Incan Mythology)，實際發源於前印加的科拉亞蘇尤 (Qollasuyu)

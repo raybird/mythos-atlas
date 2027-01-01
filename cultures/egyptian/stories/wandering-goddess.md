@@ -1,3 +1,9 @@
+---
+type: story
+culture: egyptian
+layer: sourced
+verification: unverified
+---
 # 流浪的女神：拉之眼的回歸 (The Return of the Distant Goddess)
 
 - **文化：** 埃及神話 (Egyptian Mythology)

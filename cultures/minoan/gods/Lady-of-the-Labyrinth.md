@@ -1,3 +1,9 @@
+---
+type: god
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # Lady of the Labyrinth — 米諾斯的迷宮夫人
 
 ## 神格與屬性

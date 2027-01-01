@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 美索不達米亞冥界地理：結構、通道與跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Mesopotamian Underworld Geography and Cross-Cultural Comparison
 
@@ -37,7 +44,7 @@
 
 美索不達米亞冥界由女王埃列什基伽勒統治（後期加入配偶奈爾伽爾）——值得注意的是，初期冥界是單身女性的王國——這在所有古代宗教中極為罕見。埃列什基伽勒的權威不容挑戰——她威脅要「使死者破門而出、吞噬活人」來強迫眾神屈服。希臘的哈迪斯則是一個男性寡頭——北歐的赫爾同樣是女性的名字與領域——但赫爾的管理是被動的、而非專制的。中國的冥界行政體系在佛教傳入後發展為龐大的官僚系統——十殿閻王、判官、牛頭馬面——是帝國官僚宇宙化的極致。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - ETCSL 1.4.1. "Inanna's Descent to the Netherworld." Oxford.
 - Knudtzon, J. A. (1915). *Die El-Amarna-Tafeln*, EA 357 (Nergal and Ereshkigal).

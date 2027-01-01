@@ -1,3 +1,9 @@
+---
+type: story
+culture: japanese
+layer: sourced
+verification: unverified
+---
 # 浦島太郎——龍宮城與時光膠囊的傳說
 
 - **文化：** 日本神話／民間傳說（Japanese Mythology/Folklore），記紀神話的外部延伸傳說

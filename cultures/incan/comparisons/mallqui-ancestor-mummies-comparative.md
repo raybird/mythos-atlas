@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: incan
+layer: synthesis
+---
 # 馬爾基（Mallqui）：印加祖先木乃伊崇拜跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 印加神話 (Inca Mythology)
 - **主題：** 祖先木乃伊（mallqui）、王朝始祖崇拜、亡者延續統治、祭祖與供養
@@ -58,7 +65,7 @@
 
 馬爾基提醒我們：一個帝國的疆界，不只畫在土地上，也畫在時間裡。當死去的君王仍坐鎮宮殿、仍被餵養、仍須被請示，死亡便成了統治的延伸而非終點。將 mallqui 與埃及的 *ka*、中國的牌位、羅馬的 imagines、托拉查的淨骨並置，我們看見人類共同的努力——用木乃伊、牌位或面具，讓逝者繼續留在人間的秩序之中。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Betanzos, Juan de. *Narrative of the Incas*. Trans. R. Hamilton & D. Buchanan. University of Texas Press, 1996.
 - Cobo, Bernabé. *Inca Religion and Customs*. Trans. R. Hamilton. University of Texas Press, 1990.

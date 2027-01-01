@@ -1,3 +1,9 @@
+---
+type: god
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # 本吉爾 (Bunjil) — 鷹隼造物主與天父
 
 - **文化：** 澳洲原住民神話 (Aboriginal Australian Mythology)

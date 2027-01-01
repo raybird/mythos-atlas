@@ -1,3 +1,9 @@
+---
+type: story
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # 七星姊妹 — 昴宿星團的起源
 
 - **文化：** 澳洲原住民神話 (Aboriginal Australian Mythology)

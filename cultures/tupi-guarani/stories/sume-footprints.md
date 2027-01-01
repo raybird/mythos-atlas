@@ -1,3 +1,9 @@
+---
+type: story
+culture: tupi-guarani
+layer: sourced
+verification: unverified
+---
 # 蘇梅的腳印：海岸上的聖者之謎 (Sumé's Footprints)
 
 - **文化：** 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology)

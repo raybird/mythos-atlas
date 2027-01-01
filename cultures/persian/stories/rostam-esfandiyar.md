@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 羅斯坦姆與埃斯凡迪亞爾——波斯史詩中最壯烈的英雄對決
 
 - **文化：** 波斯神話（伊朗）

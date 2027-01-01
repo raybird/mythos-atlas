@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: inuit
+layer: synthesis
+---
 # 極光跨文化神話比較：北極光下的人類想像
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -39,7 +46,7 @@
 
 極光神話的跨文化比較揭示了一個深層邏輯：**極光總是被解釋為某種動態活動的結果**——不論是遊戲、奔跑、戰鬥還是紡織。人類拒絕將極光視為靜止的光，而是堅持賦予它運動的敘事——這反映了知覺心理學中「動機偵測」（agency detection）的普遍傾向：我們傾向於將不尋常的自然現象解釋為具有意志的存在所做的行為。極光舞動的視覺外觀強化了這一傾向。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Boas, F. (1888). "The Central Eskimo." *Sixth Annual Report of the Bureau of American Ethnology*, 399-669.
 - Bogoraz, W. (1904). *The Chukchee: Material Culture*. New York: AMS Press.

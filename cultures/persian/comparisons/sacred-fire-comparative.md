@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: persian
+layer: synthesis
+---
 # 聖火神跨文化比較——阿塔爾、阿耆尼與世界火神
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 波斯神話（瑣羅亞斯德教）
 
@@ -56,7 +63,7 @@
 - [火神話 (Fire Myths)](../../../themes/sacred-waters.md)
 - [宇宙犧牲 (Cosmic Sacrifice)](../../../themes/cosmic-sacrifice.md)
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Boyce, Mary. *Zoroastrians: Their Religious Beliefs and Practices*. Routledge, 1979.
 - Boyce, Mary. *A History of Zoroastrianism*. Vol. 1–3, Brill, 1975–1991.

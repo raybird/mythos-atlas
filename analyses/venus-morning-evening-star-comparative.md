@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 晨昏之星——金星（Venus）跨文化神話比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -77,7 +83,7 @@
 
 3. **美索不達米亞傳播鏈假說**：從伊南娜→伊絲塔→阿斯塔蒂→阿芙蘿黛蒂→維納斯的序列，是文獻中最清晰可追溯的神祇傳播鏈之一。但西半球（馬雅、祖尼、科拉等）的金星崇拜顯然平行演化，無法用擴散論解釋，這使金星成為天文決定論最強的支持案例。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Bidmead, J., & Love, M. (2018). Ištar's Journey: Above and Below. *CC*, 0122.0203.
 - Cooley, J. (2008). Inanna's Descent and the Venus Cycle. *Journal of Ancient Near Eastern Religion*.

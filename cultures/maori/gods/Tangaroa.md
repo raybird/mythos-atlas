@@ -1,3 +1,10 @@
+---
+type: god
+culture: maori
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Tangaroa — 海洋之神
 
 - **文化：** 毛利神話 (Māori Mythology)

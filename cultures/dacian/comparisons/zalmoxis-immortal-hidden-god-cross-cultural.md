@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: dacian
+layer: synthesis
+---
 # 未死者之屋——Zalmoxis 與跨文化「隱匿的不死神」比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 達基亞—蓋塔（Dacian–Getae，古色雷斯語族）
 - **體裁：** 神格比較研究（comparative theology）
@@ -88,7 +95,7 @@ Zalmoxis 不只是宗教導師，更是達基亞王權的意識形態基礎。�
 
 - [達基亞神話](../index.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Herodotus, *Histories*, Book IV. Loeb Classical Library（Zalmoxis 主要記載）。
 - Strabo, *Geography*, Book VII（蓋塔人與 Zalmoxis 教義）。

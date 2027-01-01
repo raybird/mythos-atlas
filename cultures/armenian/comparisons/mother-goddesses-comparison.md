@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: armenian
+layer: synthesis
+---
 # 戰爭與智慧之母：Nane、Athena、Isis 與 Cybele 比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -29,7 +36,7 @@ Nane 與 Cybele 共用「城牆形冠冕」（mural crown）——此符號在�
 
 四神皆具有智慧面向，但智慧的內涵不同：Athena 的智慧為實用理性與工藝技術（織布、造船、戰術）；Isis 的智慧為秘傳知識與魔法力量（她欺騙 Ra 說出真名）；Nane 的智慧介於兩者之間——她啟發將領的戰術靈感，但不直接干預戰局；Durga 的智慧則體現在對宇宙秩序（Dharma）的深刻理解。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Strabo《地理志》卷十一——亞美尼亞宗教記錄
 - Burkert, W. (1985). *Greek Religion*.

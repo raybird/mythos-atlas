@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 牧羊人神話跨文化比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Shepherd in World Mythology: A Comparative Analysis
 
@@ -77,7 +83,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - ETCSL (Electronic Text Corpus of Sumerian Literature). "Dumuzid and Enkimdu (The Shepherd and the Farmer)" (c.4.08.33); "Dumuzid-Inana songs" (c.4.08).
 - Alster, B. (1972). *Dumuzi's Dream: Aspects of Oral Poetry in a Sumerian Myth*. Copenhagen: Akademisk Forlag.

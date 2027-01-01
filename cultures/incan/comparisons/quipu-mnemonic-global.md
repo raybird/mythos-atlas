@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: incan
+layer: synthesis
+---
 # 結繩與記憶：安地斯 Quipu 與全球知識記錄系統跨文化比較 (Quipu and Global Mnemonic Recording Systems)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -78,7 +85,7 @@ Quipu 的結構允許幾乎無限的擴展——每一根主繩可以懸掛無�
 
 Quipu 的悲劇在於，當西班牙征服者於16世紀抵達安地斯時，他們燒毀了數以萬計的 Quipu——視之為「魔鬼的工具」。如今，僅存約六百條 Quipu 散見於全球博物館。Urton 等學者仍在嘗試破譯其結構，但口述傳統的斷裂使這一努力困難重重。Quipu 的故事因此也是一則關於知識脆弱性的寓言——即使是最精密的記錄系統，也無法在口述傳統消亡後獨自存活。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Urton, G. (2003). *Signs of the Inka Khipu: Binary Coding in the Andean Knotted-String Records*. University of Texas Press.
 - Zuidema, R. T. (1989). "Quipus and IPA's Reconstructions of the Inka Calendar." In *The Inca Calendar*. University of California Press.

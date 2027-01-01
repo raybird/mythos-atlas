@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 瘟疫之神跨文化比較 (Plague Deities in Global Mythology)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 蘇美神話 (Sumerian Mythology)
 
@@ -50,7 +57,7 @@ Nergal 同時跨越懲罰型與混沌型——他在〈涅伽爾與埃雷什基�
 
 蘇美體系最引人注目之處在於「瘟疫治療者」與「瘟疫施予者」的並存——Nininsina（治療女神）與 Namtar（疾病惡靈）在神話中構成對立但互補的宇宙力量。治療女神 Nininsina 的神廟被稱為「狗之神廟」（É-u-gi₇-ra），狗被認為能舔舐傷口促進痊癒——這種以動物輔助治療的觀念在跨文化中極為罕見。此外，蘇美體系中的瘟疫常與「七十種疾病」（七十為神聖數字）相關聯，暗示疾病被理解為一個完整的、可被系統化理解的宇宙力量體系。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - ETCSL t.4.28.1, "Hymn to Nungal"（瘟疫女神的監獄功能）
 - Luigi Cagni, *The Poem of Erra* (Undena Publications, 1974)

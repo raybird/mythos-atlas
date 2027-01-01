@@ -1,3 +1,10 @@
+---
+type: god
+culture: sami
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # 拉娜涅伊達 (Rana-Nieida / Rana Niejta)
 
 - **文化：** 薩米神話 (Sami Mythology)

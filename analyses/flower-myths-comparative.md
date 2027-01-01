@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 花神話跨文化比較：變形、死亡與重生 (Flower Myths: Metamorphosis, Death, and Rebirth Across Cultures)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 摘要
 
@@ -97,7 +103,7 @@
 
 花神話跨文化比較揭示了花卉在人類神話想像中的四個核心角色：作為變形與重生的媒介（希臘）、作為神聖力量與感官愉悅的載體（阿茲特克／羅馬）、作為死亡與記憶的象徵（埃及／墨西哥）、以及作為創造與純淨的象徵（印度教／佛教／基督教）。花的美與短暫——綻放與凋謝的永恆循環——使它們成為人類面對生命與死亡命題時最理想的象徵載體。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Beaulieu, M. (2023). "What ancient Greek stories of humans transformed into plants can teach us about fragility and resilience." *The Conversation*.
 - Barchiesi, A. (2005). *Ovidio: Metamorfosi*. Milan: Mondadori.

@@ -1,3 +1,9 @@
+---
+type: story
+culture: norse
+layer: sourced
+verification: unverified
+---
 # 洛基的懲罰與西格恩的堅守 (Loki's Punishment and Sigyn)
 
 - **文化：** 北歐神話 (Norse Mythology)

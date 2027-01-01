@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 內提 (Neti) — 冥界首席守門人
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: tupi-guarani
+layer: synthesis
+---
 # 豹皮與人性之間——圖皮-瓜拉尼 Yaguareté-Abá 與全球獸化傳說跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 圖皮-瓜拉尼（Tupi-Guarani，巴拉圭、阿根廷東北、巴西中南與玻利維亞東部）
 - **體裁：** 人獸變形跨文化比較（comparative study of therianthropy）
@@ -74,7 +81,7 @@ J. B. Ambrosetti 在 1896 年發表的〈La leyenda del yaguareté-abá〉中，
 - León Cadogan 的瓜拉尼田野筆記與 1966 年動物崇拜研究
 - 巴拉圭、阿根廷東北與巴西查科地區至今流傳的 Yaguareté-Abá 民間傳說
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Ambrosetti, Juan Bautista．"La leyenda del yaguareté-abá: El indio tigre y sus proyecciones entre los guaraníes, quichuas, etc."．*Anales de la Sociedad Científica Argentina*, 41, 1896, pp. 321–333。
 2. Dobrizhoffer, Martin．*An Account of the Abipones, an Equestrian People of Paraguay*，3 卷，Sara Coleridge 英譯，London: John Murray，1822（原著 1784–1785）。

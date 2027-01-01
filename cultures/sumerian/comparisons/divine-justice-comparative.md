@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 跨文化比較：正義之神——社會倫理的神話化
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -48,7 +55,7 @@ Nanshe 的三個職能——社會正義、夢兆解讀、漁業——看似不�
 
 三者服務於同一個目標：**確保個人與社會在神聖秩序中正常運行**。夢兆發現問題，正義解決問題，漁業提供維持生命所需的物質基礎。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Jacobsen, Thorkild. *The Treasures of Darkness: A History of Mesopotamian Religion*. Yale, 1976.
 - Heimpel, Wolfgang. "The Nanše Hymn." *JCS* 33, 1981.

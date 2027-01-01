@@ -1,3 +1,10 @@
+---
+type: god
+culture: armenian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 哈伊克（Hayk／Հայկ）
 
 - **文化：** 亞美尼亞神話（Armenian Mythology）

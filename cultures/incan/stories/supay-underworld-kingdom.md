@@ -1,3 +1,9 @@
+---
+type: story
+culture: incan
+layer: sourced
+verification: unverified
+---
 # Supay 的冥界王國——印加地下世界的黑暗統治者
 
 - **文化：** 印加神話 (Incan Mythology)

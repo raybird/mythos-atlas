@@ -1,3 +1,9 @@
+---
+type: god
+culture: scythian
+layer: sourced
+verification: unverified
+---
 # Anacharsis（阿納卡爾西斯）— 被希臘世界聖化的「野蠻智者」
 
 - **文化：** 斯基泰神話 (Scythian Mythology)／希臘化傳統

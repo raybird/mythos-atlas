@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 海洋母親的跨文化比較 (Comparative Study: Ocean Mother Goddesses)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -44,7 +51,7 @@
 
 葉瑪雅與其他水神的關係構成了一個完整的水系家族：葉瑪雅（海洋）→ Oshun（河流）→ Oya（風暴／尼日河）→ Olokun（深海）。這種水系分工在神話中少見——將不同的水域分配給不同的神祇，形成一個相互關聯而又各自獨立的生態體系。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 口傳 Ifá 系統與 Odù 經文
 - 《非裔美洲宗教》(Albert J. Raboteau, 1978)

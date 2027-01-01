@@ -1,3 +1,10 @@
+---
+type: god
+culture: scythian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Targitaus（塔吉陶斯）— 斯基泰傳說中的第一人
 
 - **文化：** 斯基泰神話 (Scythian Mythology)

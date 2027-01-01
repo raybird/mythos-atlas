@@ -1,3 +1,9 @@
+---
+type: god
+culture: tibetan
+layer: sourced
+verification: unverified
+---
 # 伊喜·措嘉（Yeshe Tsogyal）— 西藏智慧空行母
 
 - **文化：** 西藏神話（Tibetan Mythology）

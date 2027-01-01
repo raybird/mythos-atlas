@@ -1,3 +1,9 @@
+---
+type: story
+culture: ainu
+layer: sourced
+verification: unverified
+---
 # Rep-un-kamuy 拯救飢荒村莊
 
 ## 文化背景

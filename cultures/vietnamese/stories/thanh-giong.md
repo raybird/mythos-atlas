@@ -1,3 +1,9 @@
+---
+type: story
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # 扶董天王的覺醒：少年英雄救國
 
 - **文化：** 越南神話 (Vietnamese Mythology)

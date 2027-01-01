@@ -1,3 +1,9 @@
+---
+type: story
+culture: mapuche
+layer: sourced
+verification: unverified
+---
 # Trauco 森林矮人 (Trauco — El Duende del Bosque)
 
 - **文化：** 馬普切神話 (Mapuche Mythology)

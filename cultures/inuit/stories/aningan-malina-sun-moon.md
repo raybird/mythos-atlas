@@ -1,3 +1,9 @@
+---
+type: story
+culture: inuit
+layer: sourced
+verification: unverified
+---
 # Aningan 追逐 Malina：因紐特的日月傳說
 
 - **文化：** 因紐特神話 (Inuit Mythology)

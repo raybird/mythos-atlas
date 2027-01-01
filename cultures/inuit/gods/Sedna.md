@@ -1,3 +1,10 @@
+---
+type: god
+culture: inuit
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Sedna — 因紐特的海中女主人
 
 - **文化：** 因紐特神話 (Inuit Mythology)

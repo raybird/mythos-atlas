@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 拉塔拉克 (Lulal / Lātarāk)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

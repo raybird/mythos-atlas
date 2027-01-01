@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 伏地之身：跪拜、俯伏與臣服的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Prostrate Body: Kneeling, Bowing, and Submission in Cross-Cultural Mythology
 
@@ -136,7 +142,7 @@
 
 下次看到一個人伏下，不妨多看一秒：他是在祈禱、在請願、在謝罪、在表演，還是在等待被扶起？答案不在他的膝蓋裡，而在他所處的那套姿態制度裡。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 ### 原典與初級文獻
 

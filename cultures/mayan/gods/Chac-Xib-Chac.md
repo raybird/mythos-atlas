@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # Chac Xib Chac (查克·西布·查克) — 東方紅雨神
 
 - **文化：** 馬雅神話 (Mayan Mythology)

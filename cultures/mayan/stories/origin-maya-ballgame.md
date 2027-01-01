@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 球戲之起源：眾神的競技場
 
 - **文化：** 瑪雅神話 (Mayan Mythology)

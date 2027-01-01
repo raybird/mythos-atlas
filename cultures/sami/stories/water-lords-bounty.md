@@ -1,3 +1,9 @@
+---
+type: story
+culture: sami
+layer: sourced
+verification: unverified
+---
 # 水人的報酬：雙底聖湖與漁獲的契約
 
 - **文化：** 薩米神話 (Sámi Mythology)

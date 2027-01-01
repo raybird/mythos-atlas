@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: armenian
+layer: synthesis
+---
 # 屠龍雷神：Vahagn 與 Indra、Thor、Marduk
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 神祇或英雄擊殺巨蛇，是歐亞許多傳統共有的母題。亞美尼亞的代表是瓦哈根（Vahagn），他對付的龍稱為 vishap。
 
@@ -33,7 +40,7 @@
 - [瓦哈根神祇頁](../gods/vahagn.md)
 - [全球龍蛇神話](../../../themes/dragons-and-serpents.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Movses Khorenatsi. *History of the Armenians* I.31（部分線上版編為 I.32）. https://12historians.armeniancathedral.org/book/t06Khor1_32.htm
 - *Rigveda* 1.32.

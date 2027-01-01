@@ -1,3 +1,9 @@
+---
+type: story
+culture: dacian
+layer: sourced
+verification: unverified
+---
 # Iele 的午夜之舞 (The Midnight Dance of the Iele)
 
 - **文化：** 達基亞/羅馬尼亞神話 (Dacian/Romanian Mythology)

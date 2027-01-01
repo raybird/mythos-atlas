@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 造人神話：跨文化視角下的人類起源敘事
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Creation of Humans in World Mythology: A Cross-Cultural Analysis
 
@@ -85,7 +91,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Tedlock, D. (trans.) (1996). *Popol Vuh: The Definitive Edition of the Mayan Book of the Dawn of Life and the Glories of Gods and Kings*. Touchstone.
 - Kramer, S. N. (1944). *Sumerian Mythology: A Study of Spiritual and Literary Achievement in the Third Millennium B.C.* University of Pennsylvania Press.

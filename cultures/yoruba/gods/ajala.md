@@ -1,3 +1,9 @@
+---
+type: god
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 阿加拉 (Àjàlá / Ajala)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

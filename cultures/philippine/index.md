@@ -1,3 +1,10 @@
+---
+type: culture
+culture: philippine
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 菲律賓神話 (Philippine Mythology)
 
 - **區域：** 東南亞—菲律賓群島

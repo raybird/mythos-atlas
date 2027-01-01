@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 款待與神客：跨文化好客神話比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 導言
 
@@ -69,7 +75,7 @@ theoxenia 在希臘也是實際禮儀：人們為神設下臥榻與餐桌，邀�
 
 神客故事的力量在於「不知情」：若主人知道來者是神，款待就成了交易。因此敘事總是延後揭露身分。賞罰多落在整個家戶或城鎮，反映接待陌生人被視為群體責任。同時，待客規範也保護主人：客人不得久佔、不得染指家室；帕里斯與求婚人正是反面教材。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Reece, Steve. *The Stranger's Welcome: Oral Theory and the Aesthetics of the Homeric Hospitality Scene*. University of Michigan Press, 1993.
 - Herman, Gabriel. *Ritualised Friendship and the Greek City*. Cambridge University Press, 1987.

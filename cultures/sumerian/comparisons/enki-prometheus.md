@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 恩奇與普羅米修斯：智慧之神的雙面 (Enki and Prometheus: The Two Faces of the Wisdom God)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 蘇美爾神話 (Sumerian Mythology)
 
@@ -53,7 +60,7 @@ Prometheus 則更為激進——他幫助人類不是因為他參與了人類的
 
 Enki 與 Prometheus 之間的比較揭示了兩個古老文明對智慧本質的不同理解。蘇美爾的 Enki 是狡猾的深度、工程式的解難者——他的智慧表現為如何在服從的表面上違背上級意願。希臘的 Prometheus 則是犧牲的先知——他的智慧不在於如何避免懲罰，而在於知道懲罰的必然性但仍然選擇行動。兩個智慧之神合在一起，構成了人類對「知道太多的人」的永恆焦慮與崇拜。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Kramer, S.N. & Maier, J. *Myths of Enki, the Crafty God*, 1989
 - Jacobsen, T. *The Treasures of Darkness*, 1976（Enki 章節）

@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 瓦卡赫陳——瑪雅世界樹 (Wacah Chan / Yaxche / Maya World Tree)
 
 - **文化：** 馬雅神話 (Mayan Mythology)

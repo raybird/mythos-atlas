@@ -1,3 +1,9 @@
+---
+type: story
+culture: incan
+layer: sourced
+verification: unverified
+---
 # Ayar 兄弟的考驗——印加起源神話
 
 - **文化：** 印加神話 (Incan Mythology)

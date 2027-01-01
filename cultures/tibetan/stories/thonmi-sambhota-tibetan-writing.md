@@ -1,3 +1,9 @@
+---
+type: story
+culture: tibetan
+layer: sourced
+verification: unverified
+---
 # 吞米·桑布札與藏文的創造 (Thonmi Sambhota and the Invention of Tibetan Writing)
 
 - **文化：** 西藏神話 (Tibetan Mythology)

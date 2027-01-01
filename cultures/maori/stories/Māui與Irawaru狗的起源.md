@@ -1,3 +1,9 @@
+---
+type: story
+culture: maori
+layer: sourced
+verification: unverified
+---
 # Māui 與 Irawaru：狗的起源
 
 - **文化：** 毛利神話 (Māori Mythology)

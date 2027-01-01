@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖動物與神使：跨文化比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Sacred Animals as Divine Messengers: A Cross-Cultural Comparative Analysis
 
@@ -75,7 +81,7 @@
 
 神聖動物作為神使的母題，揭示了人類思維中一個深層結構：**語言與文字不足以完全表達神意，因此需要透過「非人」的中介者來傳遞**。鳥類的飛行能力使其成為「越界」的完美象徵，而其高智商則為「智慧」與「預言」提供了自然基礎。從北歐到埃及，從波斯到日本，這一母題的跨文化一致性，暗示著人類在面對「神聖」與「凡俗」之間的鴻溝時，共享著相似的認知策略：借助自然界中最接近「超越界域」的動物，來縮短這一距離。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Sturluson, Snorri. *Prose Edda*, Gylfaginning 38；《詩體埃達》Grímnismál 20。
 2. Lindow, John. *Norse Mythology*. Oxford University Press, 2001.

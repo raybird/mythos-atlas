@@ -1,3 +1,9 @@
+---
+type: god
+culture: sami
+layer: sourced
+verification: unverified
+---
 # Mánnu — 薩米月神
 
 - **文化：** 薩米神話 (Sámi Mythology)

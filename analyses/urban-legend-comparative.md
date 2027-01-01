@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 朋友的朋友說：都市傳說與舊神話之間
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 命題
 
@@ -84,7 +90,7 @@
 
 其中有些故事確實借用了更早的傳統，例如夏威夷佩蕾的老婦形象或安地斯的奪脂者；另一些則主要由學校、電視與網路形成。比較文化時，應先問故事改變了什麼細節、讓誰感到害怕，以及聽者被要求採取什麼行動。只有這樣，「都市傳說是現代神話」才不只是一句方便的標語。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Beardsley, Richard K., and Rosalie Hankey. "A History of the Vanishing Hitchhiker." *California Folklore Quarterly* 2, no. 1 (1943): 13–25.
 - Bennett, Gillian, and Paul Smith, eds. *Contemporary Legend: A Reader*. Garland, 1996.

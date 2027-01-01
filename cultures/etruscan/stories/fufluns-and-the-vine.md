@@ -1,3 +1,9 @@
+---
+type: story
+culture: etruscan
+layer: sourced
+verification: unverified
+---
 # 富夫倫斯與葡萄藤——酒的起源
 
 - **文化：** 伊特魯里亞神話（Etruscan Mythology）

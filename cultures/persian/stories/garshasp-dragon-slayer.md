@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 加爾沙斯普屠龍傳說 (Garshasp the Dragon-Slayer)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

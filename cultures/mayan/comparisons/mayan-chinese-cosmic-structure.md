@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 馬雅與中國宇宙結構的跨文化比較 (Mayan-Chinese Cosmic Structure Comparison)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較概述
 
@@ -55,7 +62,7 @@
 
 跨文化比較必須警惕「影響論」(diffusionism) 的陷阱。部分20世紀學者（如 Harvard 的 Michael Coe 的早期著作）曾推測馬雅文明可能受到中國或亞洲文化的影響，但目前的考古學與語言學證據並不支持直接的跨太平洋傳播。更合理的解釋是：兩大文明在獨立發展中面對相似的人類學問題（農業社會的時間管理、宇宙秩序的維繫、死亡的象徵化），從而發展出結構性相似但細節性不同的解決方案——這正是比較神話學的核心洞見。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Dennis Tedlock, trans. *Popol Vuh: The Definitive Edition of the Mayan Book of the Dawn of Life and the Glories of Gods and Kings*. Simon & Schuster, 1985.
 - Karl Taube. *Aztec and Maya Myths*. University of Texas Press, 1993.

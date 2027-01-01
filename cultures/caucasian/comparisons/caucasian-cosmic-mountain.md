@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: caucasian
+layer: synthesis
+---
 # 高加索宇宙山與世界樹的跨文化比較 (Caucasian Cosmic Mountain and World Tree)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 高加索神話 — 全球比較 (Caucasian & Global Comparative)
 
@@ -46,7 +53,7 @@ Dumézil 指出高加索世界樹的結構對應於印歐社會的三功能體�
 
 高加索的宇宙山與世界樹觀念是理解納爾特世界觀的關鍵——它將宇宙秩序、社會結構與地理景觀融為一體，形成了一個獨特的「具體化宇宙模型」。納爾特人生活在高加索山中，他們的神話世界也建立在同一座山脈之上——這種天地人合一的宇宙觀使高加索神話成為印歐神話傳統中極具地方特色的一個分支。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Dumézil, Georges. *Mythe et épopée I*. Gallimard, 1968.
 - Colarusso, John. *Nart Sagas from the Caucasus*. Princeton University Press, 2002.

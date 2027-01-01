@@ -1,3 +1,10 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Anu（安）— 天空之神
 
 - **文化：** 蘇美與阿卡德神話

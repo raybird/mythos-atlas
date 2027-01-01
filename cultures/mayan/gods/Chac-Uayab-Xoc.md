@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 查克·瓦亞·索克 (Chac Uayab Xoc)
 
 - **文化：** 馬雅神話 (Mayan Mythology) — 尤卡坦半島與沿海地區

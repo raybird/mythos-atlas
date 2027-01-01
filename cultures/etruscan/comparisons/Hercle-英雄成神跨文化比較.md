@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: etruscan
+layer: synthesis
+---
 # Hercle 的成神之路：英雄神化跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)
 
@@ -26,7 +33,7 @@
 
 羅馬皇帝的神化（consecratio）傳統——皇帝死後被元老院封為神（divus）——可能受伊特魯里亞「神格可被授予」觀念的影響。伊特魯里亞的 Hercle 敘事證明「凡人→神」的轉化在地中海世界並非希臘的獨創，伊特魯里亞提供了另一條「制度化神化」的思路，最終在羅馬帝國的政治神學中開花結果。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - De Grummond, N. T. *Etruscan Myth, Sacred History, and Legend*. University of Pennsylvania Museum, 2006
 - Bonfante, L. *Reading the Past: Etruscan*. British Museum Press, 1990

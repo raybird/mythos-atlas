@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 指尖的遺骨：指甲、爪與身體邊界的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## At the Edge of the Fingertip: Nails, Claws, and the Boundaries of the Person in Cross-Cultural Myth
 
@@ -155,7 +161,7 @@
 - [神聖面具](sacred-masks-mythology.md)
 - [神聖血液神話](sacred-blood-mythology.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 ### 原始文本與歷史記載
 

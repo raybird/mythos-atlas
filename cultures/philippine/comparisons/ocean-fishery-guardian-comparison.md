@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: philippine
+layer: synthesis
+---
 # 菲律賓的海神與漁撈信仰：十六、十七世紀文獻比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 菲律賓神話 (Philippine Mythology)
 - **比較範圍：** 比薩亞 (Visayan)、他加祿 (Tagalog) 沿海社會，以及兩者與內陸居民的差別
@@ -66,7 +73,7 @@
 - [天空與海洋原初配偶比較](sky-sea-primordial-couple-comparative.md)
 - [菲律賓文化總覽](../index.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Loarca, Miguel de. *Relación de las Yslas Filipinas* (1582), ch. 7–8. In Emma Helen Blair and James Alexander Robertson, eds., *The Philippine Islands, 1493–1898*, vol. 5. Arthur H. Clark, 1903. https://www.gutenberg.org/ebooks/16501
 - Colín, Francisco. *Labor evangélica* (1663), §§106–110 摘譯。In Blair and Robertson, eds., *The Philippine Islands, 1493–1898*, vol. 40. Arthur H. Clark, 1906. https://www.gutenberg.org/ebooks/30253

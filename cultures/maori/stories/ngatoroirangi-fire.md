@@ -1,3 +1,10 @@
+---
+type: story
+culture: maori
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Ngātoroirangi 與來自 Hawaiki 之火
 
 - **文化：** 毛利神話 (Māori Mythology)，Te Arawa 與 Ngāti Tūwharetoa 傳統

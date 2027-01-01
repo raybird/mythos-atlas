@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 拉比納爾武士 (Rabinal Achí)
 
 - **文化：** 馬雅神話 (Mayan Mythology)

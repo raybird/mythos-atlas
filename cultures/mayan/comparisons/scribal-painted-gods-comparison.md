@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 書寫與繪畫之神的跨文化比較 (Scribal & Painted Gods: A Cross-Cultural Comparison)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 馬雅神話 (Mayan Mythology)
 - **跨文化比較：** 埃及、美索不達米亞、希臘、印度、北歐、中國
@@ -36,7 +43,7 @@
 
 書寫與繪畫之神廣泛存於古文明，且共享「把流動固定為秩序」的核心結構。馬雅以特有的「文字＋色彩」雙軌書寫傳統，在眾神體系中罕見地同時榮崇一位文字之父與一位織繪女神；透過與埃及塞沙特／圖德、美索者納布、以及中國倉頡的比較，我們看到書寫之神既是王權的註冊者、秩序的守護者，也是文明「留下記憶」的集體渴望的化身。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Karl Taube. *The Major Gods of Ancient Yucatan*. Dumbarton Oaks, 1992.
 - Diego de Landa. *Relación de las cosas de Yucatán* (1566). Ed. Alfred M. Tozzer. Peabody Museum, 1941.

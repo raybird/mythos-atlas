@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 兄弟相爭：神話中的手足衝突母題
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、問題
 
@@ -78,7 +84,7 @@ René Girard 在《Violence and the Sacred》中提出，衝突常起於模仿�
 
 兄弟相爭是一個可以承載多種問題的容器。同樣是兩兄弟，一則問神的偏愛是否公平，一則問權力能否分享，一則問勝利能否無罪。把問題分清楚，母題的比較才有內容。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Quinones, Ricardo J. *The Changes of Cain: Violence and the Lost Brother in Cain and Abel Literature*. Princeton University Press, 1991.
 2. Girard, René. *Violence and the Sacred*. Trans. Patrick Gregory. Johns Hopkins University Press, 1977.

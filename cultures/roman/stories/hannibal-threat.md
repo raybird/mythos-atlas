@@ -1,3 +1,9 @@
+---
+type: story
+culture: roman
+layer: sourced
+verification: unverified
+---
 # 漢尼拔威脅與羅馬的堅韌 (Hannibal's Threat and Roman Resilience)
 
 - **文化：** 羅馬神話 (Roman Mythology)

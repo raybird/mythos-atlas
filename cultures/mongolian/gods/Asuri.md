@@ -1,3 +1,9 @@
+---
+type: god
+culture: mongolian
+layer: sourced
+verification: unverified
+---
 # Asuri（阿蘇里）— 蒙古薩滿宇宙中的黑暗巨靈
 
 - **文化：** 蒙古神話 (Mongolian Mythology)

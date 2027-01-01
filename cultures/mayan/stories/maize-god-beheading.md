@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 玉米神的斬首 — 西巴爾巴的六重考驗與枯樹上的葫蘆
 
 - **文化：** 馬雅神話 (Mayan Mythology)

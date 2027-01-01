@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 多層天堂：分層宇宙論的跨文化神話比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Multi-Storied Heavens: The Cross-Cultural Myth of Layered Cosmic Realms
 
@@ -97,7 +103,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Hetherington, Norriss S. *Encyclopedia of Cosmology: Historical, Philosophical, and Scientific Foundations of Modern Cosmology*. Routledge, 2014.（七重天的兩河流域起源與影響）
 2. Collins, Adela Yarbro. *Cosmology and Eschatology in Jewish and Christian Apocalypticism*. Brill, 2000.（猶太—基督教天層宇宙論）

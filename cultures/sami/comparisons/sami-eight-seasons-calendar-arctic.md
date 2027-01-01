@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sami
+layer: synthesis
+---
 # 八季與太陽回歸：極北馴鹿曆法的跨文化比較 (Eight Seasons of the Solar Return)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 薩米神話 (Sámi Mythology)
 
@@ -40,7 +47,7 @@
 - 銀河鳥之階梯與獵人星曆法（見 cultures/siberian/comparisons/siberian-cosmic-hunt-variants.md）
 - 太陽回歸神話與歲首儀式
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Holmberg, U. *Finno-Ugric and Siberian Mythology*, 1927（芬諾—烏戈爾曆法與自然神話）
 - Pentikäinen, J. *Sámi Mythology*, 1989（八季章節）

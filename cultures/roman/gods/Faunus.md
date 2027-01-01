@@ -1,3 +1,10 @@
+---
+type: god
+culture: roman
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Faunus：羅馬的林野與預言之神
 
 Faunus 是古義大利的林野神祇，照看牧群與繁殖，也以聲音和夢境傳達預言。羅馬人後來把他與希臘的潘 (Pan) 相提並論，但他保有自己的拉丁傳說。

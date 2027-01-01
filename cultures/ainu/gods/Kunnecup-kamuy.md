@@ -1,3 +1,9 @@
+---
+type: god
+culture: ainu
+layer: sourced
+verification: suspect
+---
 # Kunnecup-kamuy — 阿伊努月神
 
 Kunnecup-kamuy（昆內楚普·卡穆伊）是阿伊努神話中的月神，名字意為「黑色的光／夜光」。他是太陽女神 Chup Kamuy 的丈夫，共同掌管晝夜交替與時間流轉。阿伊努神話中月亮為男性、太陽為女性，此一性別配置在全球神話中極為罕見，具有重要的比較神話學意義。

@@ -1,3 +1,10 @@
+---
+type: god
+culture: etruscan
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Vanth（帶翼的冥界女靈）
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)

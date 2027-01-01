@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 約魯巴宇宙結構與跨文化宇宙論比較 (Yoruba Cosmological Structure in Cross-Cultural Perspective)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -44,7 +51,7 @@
 
 約魯巴宇宙觀最獨特的維度是「個體宇宙學」——每個人的頭部（Orí）本身就是一個微縮宇宙。Orí 包含了個人的命運、性格與靈魂本質，由天界陶匠 Àjàlá 以泥土塑造，再由 Olodumare 親自賦予生命。這種「頭部 = 個人宇宙」的觀念在其他文明中極為罕見：希臘人將靈魂置於心臟（thymos），中國人將靈魂分為三魂七魄散佈全身，印度教將阿特曼（Ātman）視為遍在的宇宙本質。約魯巴的 Orí 哲學將宏觀宇宙（Olodumare 創造的世界）與微觀宇宙（每個人的頭部）以結構性方式連結——改變你的 Orí，就是改變你的宇宙。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《約魯巴宗教中的宇宙觀》(E. Bolaji Idowu, 1962)
 - 《Ifá：西非約魯巴人的占卜系統》(William R. Bascom, 1969)

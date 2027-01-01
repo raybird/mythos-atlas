@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: philippine
+layer: synthesis
+---
 # Aswang 與全球變形食人怪物跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 菲律賓神話 (Philippine Mythology)
 
@@ -74,7 +81,7 @@ Chupacabra（「吸羊者」）雖為 1990 年代才出現的現代都市傳說�
 2. **女性身體的雙重性**：Penanggalan 與部分 Aswang（Manananggal 版本）以女性形象出現，反映父權社會對女性身體（特別是生育能力）的矛盾態度——養育生命的子宮同時被想像為掠奪胎兒的來源。
 3. **內臟 vs 血液的偏好差異**：東南亞系統的怪物偏好內臟與胎兒（實體器官），歐洲系統的怪物偏好血液（液體生命能量）。此差異可能反映不同文化對生命核心所在的不同認知——東南亞傳統中臟器為靈魂所在，歐洲傳統則將血液視為生命。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Ramos, Maximo D. *Creatures of Philippine Mythology*. University of the Philippines Press, 1990.（Aswang 分類學）
 - Skeat, Walter William. *Malay Magic: An Introduction to the Folklore and Popular Religion of the Malay Peninsula*. Macmillan, 1900.（Penanggalan 的民族誌記錄）

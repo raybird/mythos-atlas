@@ -1,3 +1,9 @@
+---
+type: story
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # 獵人凱西（Kessi）——胡里安—赫梯的悲劇獵人
 
 - **文化：** 赫梯／胡里安神話（Hittite/Hurrian Mythology）

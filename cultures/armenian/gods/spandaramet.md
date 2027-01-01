@@ -1,3 +1,10 @@
+---
+type: god
+culture: armenian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 斯潘達拉梅特／桑達拉梅特（Spandaramet／Սպանդարամետ、Sandaramet／Սանդարամետ）
 
 - **文化：** 亞美尼亞神話（Armenian Mythology）

@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # Nuska — 火焰、光明與神的宰相
 
 Nuska（努斯卡，阿卡德語 Gibil/Nusku）是蘇美神話中恩利爾（Enlil）的宰相、維齊爾（sukkal），同時司掌火焰、光明與驅邪。他是恩利爾神殿中不可或缺的侍從神，承擔傳達神諭、淨化聖所與驅逐黑暗的職責。

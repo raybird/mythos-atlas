@@ -1,3 +1,9 @@
+---
+type: story
+culture: egyptian
+layer: sourced
+verification: unverified
+---
 # 辛努赫的故事——流亡、歸鄉與身分的邊界
 
 - **文化：** 古埃及（Ancient Egypt／中王國時期）

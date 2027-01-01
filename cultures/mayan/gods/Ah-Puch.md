@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 阿赫·普赫 (Ah Puch / Yum Cimil / Kisin)
 
 - **文化：** 馬雅神話 (Mayan Mythology)

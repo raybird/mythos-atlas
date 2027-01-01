@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 丁吉爾（Diĝir/Dingir）— 蘇美個人守護神
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

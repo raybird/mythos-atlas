@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 槳手雙神 (The Paddler Gods / Jun Ajaw & Yax Hal Chaak)
 
 - **文化：** 馬雅神話 (Mayan Mythology)

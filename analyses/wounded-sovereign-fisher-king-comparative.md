@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 受傷的君主：王者之軀與大地命運的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -62,7 +68,7 @@
 
 從蘇美爾到凱爾特，從尼羅河到愛爾蘭海，受傷君主的神話以不同的面孔出現在幾乎所有古代文明中。這些神話不是孤立的文化產物，而是人類對「統治者與土地一體性」這一根本直覺的多樣表達。在全球面臨氣候危機與領導力危機的當代，這一古老母題或許比任何時候都更值得我們深思：當我們的「君主」——無論是政治領袖、精神導師還是內在的自我——受傷時，受苦的不僅是他一人，而是我們所棲居的整個世界。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Weston, Jessie L. *From Ritual to Romance*. Cambridge: Cambridge University Press, 1920.
 2. Leeming, David Adams. *Mythology: The Voyage of the Hero*. 3rd ed. New York: Oxford University Press, 1998.

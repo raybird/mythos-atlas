@@ -1,3 +1,9 @@
+---
+type: story
+culture: celtic
+layer: sourced
+verification: unverified
+---
 # Oisín 與 Tír na nÓg（奧辛與青春之地）
 
 - **文化：** 凱爾特神話 — 芬尼亞故事集 (Fianna Cycle / Fenian Cycle)

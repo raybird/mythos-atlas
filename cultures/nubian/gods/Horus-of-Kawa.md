@@ -1,3 +1,9 @@
+---
+type: god
+culture: nubian
+layer: sourced
+verification: unverified
+---
 # 卡瓦的荷魯斯 (Horus of Kawa)
 
 - **文化：** 努比亞/庫什神話 (Nubian/Kushite Mythology)

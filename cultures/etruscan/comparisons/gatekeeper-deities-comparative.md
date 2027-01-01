@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: etruscan
+layer: synthesis
+---
 # 門扉守護神比較：Culśu、Janus 與 Anubis
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -45,7 +52,7 @@ Culśu 是否具有類似的審判功能？伊特魯里亞的壁畫證據顯示�
 
 Culśu、Janus、Anubis 與 Heimdall 雖然都屬於「門扉守護神」這個類型，但他們的神學功能差異巨大：Culśu 是喪葬的守夜者，Janus 是社會時序的調節者，Anubis 是靈魂法官，Heimdall 是宇宙的哨兵。這個比較提醒我們，比較神話學不能僅因形式相似（「都守著門」）就斷言功能等同——必須回到各自的宗教語境中檢視。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - de Grummond, Nancy Thomson. *Etruscan Myth, Sacred History, and Legend*. 2006.
 - Taylor, Rabun. *The Moral Mirror of Roman Art*. 2008.

@@ -1,3 +1,9 @@
+---
+type: god
+culture: tibetan
+layer: sourced
+verification: unverified
+---
 # 十二丹瑪（Twelve Tenma / bstan-ma bcu-gnyis）— 西藏的地母護法女神
 
 - **文化：** 西藏神話 (Tibetan Mythology)

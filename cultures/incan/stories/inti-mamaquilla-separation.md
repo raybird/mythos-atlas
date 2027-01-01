@@ -1,3 +1,9 @@
+---
+type: story
+culture: incan
+layer: sourced
+verification: unverified
+---
 # Inti 與 Mama Quilla 的離別——日月分離的神話
 
 - **文化：** 印加神話 (Incan Mythology)

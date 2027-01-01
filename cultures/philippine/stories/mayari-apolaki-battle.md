@@ -1,3 +1,9 @@
+---
+type: story
+culture: philippine
+layer: sourced
+verification: unverified
+---
 # 瑪雅利與阿波拉基：日月之戰 (Mayari and Apolaki: The War of Sun and Moon)
 
 - **文化：** 菲律賓神話 (Philippine Mythology)

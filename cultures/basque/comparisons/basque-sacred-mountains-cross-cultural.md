@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: basque
+layer: synthesis
+---
 # 巴斯克聖山跨文化比較：山脈中的女神居所與宇宙秩序
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -39,7 +46,7 @@
 
 巴斯克的聖山體系幾乎完全以 Mari——一位女性神靈——為中心。這在歐洲神話中極為特殊：奧林帕斯山以男性宙斯為首、阿斯嘉特以男性奧丁為首、凱拉什山以男性濕婆為首。Mari 的聖山系統不僅是女性主導的，而且 Mari 本人不是「住在山裡」或「守護山」——**她就是山本身**。當她離開 Anboto 時，山就失去了生氣；當她返回時，山又重新活了起來。這種「女神即山體」的信仰在全世界也不多見，最接近的類比可能是日本富士山被視為淺間大神的御神體，以及波利尼西亞人將山峰視為沉睡的祖先之軀。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Barandiarán, J. M. de (1972). *Obras Completas*, Tomo I: *Mitología Vasca*. Bilbao: La Gran Enciclopedia Vasca.
 - Frank, R. M. (2007). "Tenacity in Religion, Myth, and Folklore: The Basque Goddess Mari." *Journal of Indo-European Studies*, 35(3-4), 339-368.

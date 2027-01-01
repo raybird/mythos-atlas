@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 吻之交換：嘴唇、氣息與關係的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Exchange of Breath: Kissing as Boundary, Blessing, and Betrayal in Cross-Cultural Myth
 
@@ -144,7 +150,7 @@ L 是物理接觸，但單有 L 不構成文化意義上的吻；B 是被交換�
 - [夢境神話跨文化比較](dream-mythology-comparative.md)
 - [咒與誓：跨文化神話中的詛咒、盟誓與破誓](oaths-curses-myths.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 ### 原始文本與歷史記載
 

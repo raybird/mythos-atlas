@@ -1,3 +1,9 @@
+---
+type: story
+culture: nubian
+layer: sourced
+verification: unverified
+---
 # 阿瑪尼雷納斯與羅馬帝國的條約
 
 - **文化：** 努比亞/庫什神話 (Nubian/Kushite Mythology)

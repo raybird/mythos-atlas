@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 韋雷特拉格納 (Verethragna / Wahrām / Bahram)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

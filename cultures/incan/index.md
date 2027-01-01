@@ -1,3 +1,10 @@
+---
+type: culture
+culture: incan
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 印加神話 (Incan Mythology)
 
 - **區域：** 南美洲—安地斯山脈

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 跨文化比較：冥界地理結構 (Underworld Geography Comparison)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 核心文本對照
 
@@ -46,7 +53,7 @@
 
 這種描述比希臘的 Hades 早了至少一千年，比聖經的 Sheol 概念早了至少八百年，顯示蘇美冥界觀對古代近東的深遠影響。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 薩繆爾·諾亞·克萊默《蘇美神話：古代美索不達米亞的神話與歷史》（Sumerian Mythology, 1944）
 - 赫爾曼·貢克爾《古代東方的新光》（The Treasures of Darkness, Thorkild Jacobsen, 1976）

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 龍的新娘：處女獻祭與斬龍英雄的跨文化比較 (The Dragon's Bride: Virgin Sacrifice and the Dragon-Slaying Hero)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 摘要
 
@@ -47,7 +53,7 @@
 
 「龍的新娘」母題以驚人的跨文化一致性，將犧牲、屠龍與婚配三種行為熔鑄於單一敘事中。龍是壟斷資源的異界統治者，少女是社區繳納的定期「租金」，英雄則是以暴力終結舊約、以婚姻開創新約的文化革新者。從安德洛墨達的岩石、奇稻田姬的稻田野象徵，到河伯娶婦中反被投河的巫祝、聖喬治手下馴服的巨龍，每個文化都在此一母題中留下了自己對「犧牲經濟是否應該延續」的答案——而絕大多數答案，都是否定的：犧牲必須被終結，而終結犧牲的英雄，將娶走本該葬身龍腹的少女。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Aarne, Antti & Stith Thompson. *The Types of the Folktale*. FF Communications, 1961.（ATU 300 屠龍者型）
 - Uther, Hans-Jörg. *The Types of International Folktales*. FF Communications, 2004.

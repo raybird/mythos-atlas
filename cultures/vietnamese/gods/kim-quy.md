@@ -1,3 +1,9 @@
+---
+type: god
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # 金龜 (Kim Quy / Thần Rùa Vàng)：締造王權與收回神劍的水族智者
 
 - **文化：** 越南神話 (Vietnamese Mythology)

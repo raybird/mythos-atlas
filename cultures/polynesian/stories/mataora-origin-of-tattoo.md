@@ -1,3 +1,9 @@
+---
+type: story
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # 馬塔歐拉與刺青的起源 (Mataora and the Origin of Tattoo)
 
 - **文化：** 波利尼西亞神話（毛利）

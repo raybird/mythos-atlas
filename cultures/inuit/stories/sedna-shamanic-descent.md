@@ -1,3 +1,9 @@
+---
+type: story
+culture: inuit
+layer: sourced
+verification: unverified
+---
 # 薩滿降入海底：梳髮 Sedna 的儀式旅程
 
 - **文化：** 因紐特神話 (Inuit Mythology)

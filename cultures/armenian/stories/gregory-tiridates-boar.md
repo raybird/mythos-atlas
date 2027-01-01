@@ -1,3 +1,9 @@
+---
+type: story
+culture: armenian
+layer: sourced
+verification: unverified
+---
 # 國王化作野豬：格雷戈里治癒特里達特
 
 - **文化：** 亞美尼亞神話 (Armenian Mythology)

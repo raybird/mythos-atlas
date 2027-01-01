@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 香料與神聖煙霧：跨文化比較神話學分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 導言
 
@@ -63,7 +69,7 @@
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Fricke, Beate (ed.). *Holy Smoke: Censers Across Cultures*. Munich: Hirmer, 2023.
 2. Dannaway, Frederick R. "Strange Fires, Weird Smokes and Psychoactive Combustibles: Entheogens and Incense in Ancient Traditions." *Journal of Psychoactive Drugs* 42, no. 4 (2010): 477-484.

@@ -1,3 +1,9 @@
+---
+type: story
+culture: incan
+layer: sourced
+verification: unverified
+---
 # 結繩記事的起源：Quipu 與知識的織造 (The Origin of Quipu)
 
 - **文化：** 印加神話 (Incan Mythology)

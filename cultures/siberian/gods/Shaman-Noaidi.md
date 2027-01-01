@@ -1,3 +1,9 @@
+---
+type: god
+culture: siberian
+layer: sourced
+verification: unverified
+---
 # 薩滿／諾伊迪 (Shaman / Noaidi)
 
 - **文化：** 西伯利亞神話 (Siberian Mythology)

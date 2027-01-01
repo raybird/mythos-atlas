@@ -1,3 +1,9 @@
+---
+type: story
+culture: caucasian
+layer: sourced
+verification: unverified
+---
 # 索斯蘭下冥界：阿扎樹葉與死者之國的歸返 (Soslan's Descent to the Land of the Dead)
 
 - **文化：** 高加索神話 — 納爾特史詩（奧塞梯／切爾克斯版本，Nart Sagas）

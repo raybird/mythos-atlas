@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 旋風與龍捲風：跨文化神話母題比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -96,7 +102,7 @@
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Edgell, D. J. (2019). *Meteorology and Myth: The Thunderstorm and Tornado Deities of Japan*. University of North Carolina at Pembroke.
 - Tanabe, K. (2003). "Alexander the Great: East-West Cultural Contacts from Greece to Japan." NHK Productions, p. 21.

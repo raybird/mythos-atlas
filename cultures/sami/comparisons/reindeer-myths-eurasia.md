@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sami
+layer: synthesis
+---
 # 馴鹿神話跨文化比較：歐亞大陸極地圈的聖獸崇拜
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 薩米神話 vs 西伯利亞諸神話 vs 斯堪的納維亞神話
 - **主題：** 馴鹿、動物崇拜、薩滿、犧牲祭祀
@@ -42,7 +49,7 @@
 | 馴鹿骨髓造人 | 中國女媧以黃土造人 | 中國神話 |
 | Sieidi 聖石鹿角堆 | 阿爾泰聖石 ovaa 祭祀（石堆上的鹿角） | 西伯利亞 |
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Mebius, H. *Bissie: Studier i samisk religionshistoria*, 2003
 - Pentikäinen, J. *Sami Mythology*, 1989

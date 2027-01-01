@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: egyptian
+layer: synthesis
+---
 # 埃及靈魂觀跨文化比較：Ba、Ka、Akh 與全球心靈圖譜
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -49,7 +56,7 @@ Akh（阿克）是埃及葬儀的最終目標——將死者轉化為不朽的�
 
 埃及的「不朽需要被創造」這一思想，特別接近藏傳佛教的中陰（Bardo）救度傳統：西藏的《中陰聞教得度》同樣提供了具體的咒語與儀式，幫助靈魂在中陰階段從輪迴中解脫。兩者都將死後視為一個需要「正確知識與步驟」才能通過的技術性關卡。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Allen, J. P. (2000). *Middle Egyptian: An Introduction to the Language and Culture of Hieroglyphs*. Cambridge: Cambridge University Press.
 - Assmann, J. (2005). *Death and Salvation in Ancient Egypt*. Ithaca: Cornell University Press.

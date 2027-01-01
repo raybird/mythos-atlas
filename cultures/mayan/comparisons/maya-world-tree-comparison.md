@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 馬雅世界樹 (Wacah Chan / Yaxche) 與跨文化宇宙軸比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Comparative Analysis of the Maya World Tree as Axis Mundi
 
@@ -35,7 +42,7 @@
 
 馬雅世界樹最獨特的特徵是其建築對應——階梯金字塔（如提卡爾 Tikal 的 2 號神廟、帕倫克的碑銘神廟）本身就是一座石化的世界樹。金字塔的九層台階對應九層冥界，頂端的神廟是樹冠——國王從頂端神廟中現身，象徵他從世界樹頂端降臨人間。此建築理念在奇琴伊察（Chichén Itzá）達到極致——卡斯蒂略金字塔（El Castillo）在春分時投影出羽蛇神庫庫爾坎（Kukulkan）沿階梯滑下的蛇形光影，是建築、天文與世界樹神話的終極一體化：不是「像」世界樹，而是「是」世界樹。北歐與中國的神話中沒有此類建築實踐——馬雅人將他們的整個城市視為宇宙圖像，世界樹在每一座金字塔中重新豎立。此觀念也影響了阿茲特克人的特奧蒂瓦坎與圖拉的建築傳統，可視為中美洲世界樹概念最極致的表現。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Eliade, M. *The Sacred and the Profane: The Nature of Religion*, 1957（宇宙軸心理論的經典分析）
 - Freidel, D., Schele, L. & Parker, J. *Maya Cosmos: Three Thousand Years on the Shaman's Path*, 1993（馬雅宇宙論最全面的研究）

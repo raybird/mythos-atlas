@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 馬雅與埃及的宇宙支柱比較 (Maya and Egyptian Cosmic Pillars)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較概述
 
@@ -58,7 +65,7 @@
 - [世界樹](../../../themes/world-tree.md)
 - [創世神話](../../../themes/creation-myths.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Budge, E. A. Wallis. *The Gods of the Egyptians*. Vol. 1. Methuen, 1904. pp. 156–158（四根天柱與荷魯斯四子）。
 - Allen, James P. *Genesis in Egypt: The Philosophy of Ancient Egyptian Creation Accounts*. Yale Egyptological Seminar, 1988. 舒與天地分離。

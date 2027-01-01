@@ -1,3 +1,9 @@
+---
+type: god
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # 厄勒提亞 (Eileithyia / Ἐλείθυια) — 米諾斯生育女神
 
 - **文化：** 米諾斯神話 (Minoan Mythology)

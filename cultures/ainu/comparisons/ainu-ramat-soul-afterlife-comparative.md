@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: ainu
+layer: synthesis
+---
 # 阿伊努靈魂觀（Ramat）與跨文化來世概念比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較前言
 
@@ -38,7 +45,7 @@
 
 阿伊努的 ramat 系統填補了北亞薩滿靈魂觀譜系中最南端的一環。其核心特徵——多重靈魂、道德審判、動物靈魂的循環饋贈——使其在與西伯利亞傳統共性的同時，也發展出獨特的審判機制。其中 Pokna-moshiri-kamuy 作為一個功能上近似 Hades／Yama 的角色，在非文明宗教中的審判神案例中極為少見，為比較宗教學中的「來世責任」觀念如何在歐洲—亞洲之間獨立發生的問題提供了關鍵線索。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Batchelor, John. *The Ainu and Their Folk-Lore* (1901)，靈魂觀章節
 - Ohnuki-Tierney, Emiko. *Illness and Healing among the Sakhalin Ainu* (1981)

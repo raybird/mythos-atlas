@@ -1,3 +1,9 @@
+---
+type: story
+culture: finno-ugric
+layer: sourced
+verification: unverified
+---
 # Antero Vipunen 的咒語 (Antero Vipusen loitsu)
 
 - **文化：** 芬蘭-烏戈爾神話 (Finno-Ugric Mythology)

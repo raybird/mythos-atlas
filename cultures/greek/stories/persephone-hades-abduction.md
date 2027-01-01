@@ -1,3 +1,9 @@
+---
+type: story
+culture: greek
+layer: sourced
+verification: unverified
+---
 # 珀瑟芬被擄——冥界新娘與四季的誕生
 
 - **文化：** 希臘神話 (Greek Mythology)

@@ -1,3 +1,9 @@
+---
+type: story
+culture: caucasian
+layer: sourced
+verification: unverified
+---
 # 拿特人的金蘋果樹——青春之果與孤獨的守望者
 
 ## 故事背景

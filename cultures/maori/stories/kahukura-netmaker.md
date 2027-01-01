@@ -1,3 +1,9 @@
+---
+type: story
+culture: maori
+layer: sourced
+verification: unverified
+---
 # Kahukura 與仙織網——被日光拆穿的凡人
 
 - **文化：** 毛利神話 (Māori Mythology)，北島中西部 Tainui／Waikato 與 Tūhoe 部族傳說

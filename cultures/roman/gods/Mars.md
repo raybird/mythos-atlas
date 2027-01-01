@@ -1,3 +1,10 @@
+---
+type: god
+culture: roman
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Mars：戰爭與田野的守護者
 
 Mars 是羅馬僅次於朱庇特的重要男神，掌管戰爭，也受農人呼請保護田地與牲畜。早期的三大祭司 (flamines maiores) 分屬朱庇特、Mars 與奎里努斯。

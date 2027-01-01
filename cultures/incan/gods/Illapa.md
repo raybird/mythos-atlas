@@ -1,3 +1,9 @@
+---
+type: god
+culture: incan
+layer: sourced
+verification: unverified
+---
 # 伊利亞帕 (Illapa) — 印加雷電與降雨之神
 
 - **文化：** 印加神話 (Incan Mythology)

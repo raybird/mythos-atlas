@@ -10,6 +10,9 @@ README, and never be parked in scripts/citation_baseline.txt.
 import re
 import sys
 from pathlib import Path
+from urllib.parse import unquote
+
+import page_meta
 
 ROOT = Path(__file__).resolve().parent.parent
 CULTURE = "slavic"
@@ -28,10 +31,7 @@ NEW_PAGES = {
     ],
 }
 
-REF_PATTERN = re.compile(
-    r"^#{2,4}\s*(參考文獻|參考來源|參考資料|References|Sources|Bibliography)\s*$",
-    re.MULTILINE,
-)
+REF_PATTERN = page_meta.REF_HEADING
 
 CROSS_CULTURAL_PATTERN = re.compile(r"^#{2,4}\s*跨文化", re.MULTILINE)
 
@@ -41,7 +41,7 @@ CITATION_BASELINE = ROOT / "scripts" / "citation_baseline.txt"
 
 
 def count_body_chars(text: str) -> int:
-    lines = text.split("\n")
+    lines = page_meta.plain_body(text).split("\n")
     body_lines = []
     for line in lines:
         stripped = line.strip()
@@ -104,7 +104,7 @@ def test_indexed_in_readme(category: str, filename: str) -> bool:
     index = ROOT / "cultures" / CULTURE / category / "README.md"
     if not index.exists():
         return False
-    return filename in index.read_text(encoding="utf-8")
+    return filename in unquote(index.read_text(encoding="utf-8"))
 
 
 def test_not_baselined(path: Path) -> bool:
@@ -123,7 +123,7 @@ def find_duplicate_english_titles(category: str):
     for path in sorted((ROOT / "cultures" / CULTURE / category).glob("*.md")):
         if path.name == "README.md":
             continue
-        h1 = path.read_text(encoding="utf-8").split("\n")[0]
+        h1 = page_meta.h1(path.read_text(encoding="utf-8"))
         match = ENGLISH_TITLE_PATTERN.search(h1)
         if not match:
             continue

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 亡者之舟：渡魂船的跨文化比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -120,7 +126,7 @@ Vaitarani 的深層含義是：**渡河的船不是物理的船，而是道德�
 
 渡魂船的跨文化普遍存在，暗示了一個深層的心理需求：人類需要將死亡「空間化」。死亡不是一個抽象的概念，而是一個可以航行的旅程——有起點（此岸）、有河流（過渡空間）、有目的地（彼岸）、有交通工具（船）、有駕駛者（渡夫或神靈）。將死亡轉化為航行，使人類得以用已知的經驗（航海）來理解未知的恐懼（死亡）。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Hornung, Erik. *The Ancient Egyptian Books of the Afterlife*. Cornell University Press, 1999.
 2. Assmann, Jan. *Death and Salvation in Ancient Egypt*. Cornell University Press, 2005.

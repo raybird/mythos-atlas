@@ -1,3 +1,9 @@
+---
+type: god
+culture: ainu
+layer: sourced
+verification: unverified
+---
 # 奧基庫爾米 (Okikurmi)
 
 - **文化：** 愛努神話 (Ainu Mythology)

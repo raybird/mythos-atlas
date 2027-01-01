@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 宇宙天秤——跨文化宇宙平衡神話的比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Cosmic Scales: A Comparative Analysis of Cross-Cultural Cosmic Balance Myths
 
@@ -149,7 +155,7 @@ Ebrahim（2024）的分析指出，ME 的概念「在美索不達米亞文明及
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Bloomfield, M. (1916). "On the Position of the Veda in Vedic Religion." *Journal of the American Oriental Society*, 36, 77-88.
 2. Carrasco, D. (1990). *Religions of Mesoamerica*. Waveland Press.

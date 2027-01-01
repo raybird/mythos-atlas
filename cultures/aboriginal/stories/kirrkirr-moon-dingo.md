@@ -1,3 +1,9 @@
+---
+type: story
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # Kirrkirr 與月亮——丁狗與天體之爭
 
 - **文化：** 澳洲原住民神話 (Aboriginal Australian Mythology)

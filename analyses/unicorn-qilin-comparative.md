@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 獨角獸與麒麟：東西方單角神獸的跨文化比較神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、緒論
 
@@ -81,7 +87,7 @@
 
 獨角獸與麒麟的跨文化比較揭示了一個深層規律：當不同的文明遭遇「具有獨角的稀有遠方動物」時，他們不約而同地將其與純潔、正義、醫治、王權與神聖秩序這五大象徵範疇連結。從印度河印章上的公牛到蘇格蘭王室的紋章，從孔子筆下的仁獸到中世紀修道院的手稿，獨角獸—麒麟母題的跨文化流變，本質上是人類對於「單一性」（unity）、「純粹性」（purity）與「超越性」（transcendence）的永恆追求在不同象徵語言中的表達。這隻獨角的神獸，永遠是文明之間對話的沉默見證者。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Ctesias. *Indika* (c. 398 BCE). Fragments preserved in Photius, *Bibliotheca* (9th century).
 2. Pliny the Elder. *Natural History* (c. 77 CE). Book VIII, Chapter 30.

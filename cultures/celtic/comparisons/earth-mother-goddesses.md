@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: celtic
+layer: synthesis
+---
 # 跨文化比較：大地母神——農耕、犧牲與養育
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -51,7 +58,7 @@ Tailteann Games 是古代凱爾特最重要的運動節日之一，每年八月 
 
 但兩者也有本質差異：奧林匹克是祭祀宙斯的宗教競技，Tailteann 更具有社會功能——婚配是 Lugnasad 的核心儀式，年輕男女在節日期間締結婚約。每年的 Tailteann 以婚姻集市（Tailteann Marriages）聞名，為期一年後可無條件廢除。此習俗可能反映了凱爾特社會對婚姻的務實態度。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - MacCulloch, J. A. *The Religion of the Ancient Celts*. T. & T. Clark, 1911.
 - Ó hÓgáin, Dáithí. *The Lore of Ireland: An Encyclopaedia of Myth, Legend and Romance*. 2006.

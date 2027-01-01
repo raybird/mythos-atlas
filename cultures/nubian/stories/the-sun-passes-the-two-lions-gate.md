@@ -1,3 +1,9 @@
+---
+type: story
+culture: nubian
+layer: sourced
+verification: unverified
+---
 # 太陽穿過雙獅之門
 
 - **文化：** 努比亞／埃及神話 (Nubian / Egyptian Mythology)

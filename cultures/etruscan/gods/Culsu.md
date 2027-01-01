@@ -1,3 +1,9 @@
+---
+type: god
+culture: etruscan
+layer: sourced
+verification: unverified
+---
 # Culśu — 地獄之門的守護女神
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)

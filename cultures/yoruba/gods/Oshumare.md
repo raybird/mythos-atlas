@@ -1,3 +1,9 @@
+---
+type: god
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 奧順馬雷 (Oshumare / Òṣùmàrè)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

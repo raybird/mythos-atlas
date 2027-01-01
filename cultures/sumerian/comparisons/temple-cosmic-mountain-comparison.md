@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 神廟作為宇宙山：美索不達米亞廟塔與跨文化聖山比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Temple as Cosmic Mountain: Ziggurats in Cross-Cultural Perspective
 
@@ -41,7 +48,7 @@
 
 從烏爾廟塔到吉薩金字塔、從吳哥窟到天壇——人類以石頭、磚塊與階梯建造了從地面走向天堂的道路。這些建築不僅是工程成就——它們是宇宙觀的化石——是「人類在宇宙中的位置」這個永恆問題的空間解答。美索不達米亞的廟塔貢獻了其中最早的版本：層層疊疊——三界貫穿——以階梯為祭——以頂點為天。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - George, A. R. (1993). *House Most High: The Temples of Ancient Mesopotamia*. Eisenbrauns, pp. 25–48.
 - Heinrich, E. (1982). *Die Tempel und Heiligtümer im alten Mesopotamien*. De Gruyter.

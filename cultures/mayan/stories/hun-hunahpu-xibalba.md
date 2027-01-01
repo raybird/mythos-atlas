@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 渾渾阿普與烏庫布阿普下冥界
 
 - **文化：** 瑪雅神話（基切瑪雅）

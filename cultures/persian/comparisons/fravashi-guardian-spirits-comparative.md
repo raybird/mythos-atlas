@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: persian
+layer: synthesis
+---
 # 弗拉瓦西（Fravashi）— 守護靈的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 波斯祆教 vs 跨文化守護靈傳統
 
@@ -58,7 +65,7 @@
 
 這種三重時間結構——過去、現在、未來同時存在——使弗拉瓦西成為一種極為罕見的「超時間」神聖存在，與祆教的線性終末論（最終善惡審判）形成巧妙的哲學張力。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - *Farvardin Yasht* (Yasht 13), Avestan hymn.
 - Boyce, Mary. *A History of Zoroastrianism*, Vol. I. Brill, 1975.

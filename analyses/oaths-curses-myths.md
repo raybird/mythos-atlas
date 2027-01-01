@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 誓言與詛咒：言語如何約束人
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 導言
 
@@ -70,7 +76,7 @@
 
 誓言與詛咒的區別在條件與主動方：誓言自願而附條件，詛咒多由受害者發出。兩者都依賴同一信念：話一出口即生效力，不因說話人反悔而撤回。格勞科斯的故事把界線推到意念；春秋盟辭把後果延到玄孫；近東條約把它寫成條目。神話中的報應可以延遲，但敘事通常讓它最終到來，這正是誓言在缺乏強制力時仍能使人忌憚的原因。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Sommerstein, Alan H., and Judith Fletcher, eds. *Horkos: The Oath in Greek Society*. Bristol Phoenix Press, 2007.
 - Faraone, Christopher A. "Molten Wax, Spilt Wine and Mutilated Animals." *Journal of Hellenic Studies* 113, 1993.

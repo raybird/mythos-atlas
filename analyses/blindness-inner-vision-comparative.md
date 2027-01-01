@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 盲目的洞見：神話中的失明與內在視覺跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 核心命題
 
@@ -103,7 +109,7 @@
 
 從這個角度看，「盲人先知」不是矛盾的修辭，而是一種精確的神學陳述：**最深的觀看開始於肉眼的失敗**。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Brisson, L. (2002). *Sexual Ambivalence: Androgyny and Hermaphroditism in Graeco-Roman Antiquity.*（忒瑞西阿斯的全面研究）
 - Sophocles. *Oedipus Rex* & *Antigone*.（忒瑞西阿斯在悲劇中的角色）

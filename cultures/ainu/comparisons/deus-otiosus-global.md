@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: ainu
+layer: synthesis
+---
 # 跨文化比較：退隱的至高天神（Deus Otiosus）——阿伊努天空之神與全球天神
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -31,7 +38,7 @@
 
 此結構反映一個普世的心理需求：人需要一個「最終的依歸」來安放世界的起源，同時又需要「貼近的神明」來應付日常的苦難與生存——退隱的至高天神與活躍的中介神，正是這兩個需求在同一信仰體系內的完美分工。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Eliade, Mircea. *Patterns in Comparative Religion*. Sheed & Ward, 1958
 - Ashkenazy, Michael. *Handbook of Japanese Mythology*. ABC-Clio, 2003

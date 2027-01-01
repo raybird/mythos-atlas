@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: siberian
+layer: synthesis
+---
 # 西伯利亞天神跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -39,7 +46,7 @@
 
 西伯利亞的天神體系——從突厥的 Kök Tengri 到布里亞特的 Qormusta，從曼西的 Numi-Torum 到雅庫特的 Yryn-Ajy——共享一個深層結構：一位位居最高天的男性天神，與人間保持距離、透過中介者（英雄、薩滿、可汗）溝通、具有天命授予的功能。這套體系在與佛教接觸後發生了一定的「人格化」轉變（如 Qormusta 與 Śakra 的對應），但其「疏離的至高者」核心特質在薩滿教的宇宙三界結構中始終保持穩定。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Eliade, Mircea. *Shamanism: Archaic Techniques of Ecstasy.* Princeton University Press, 1964.
 2. Heissig, Walther. *The Religions of Mongolia.* University of California Press, 1980.

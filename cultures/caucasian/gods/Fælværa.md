@@ -1,3 +1,10 @@
+---
+type: god
+culture: caucasian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 法爾瓦拉（Fælværa）— 奧塞提亞的羊群守護者
 
 - **文化：** 高加索神話 — 奧塞提亞傳統信仰 (Caucasian, Ossetian Mythology)

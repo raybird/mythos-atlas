@@ -1,3 +1,9 @@
+---
+type: god
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # 布拉 (Bula)
 
 - **文化：** 澳洲原住民神話 (Aboriginal Mythology)

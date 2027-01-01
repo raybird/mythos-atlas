@@ -1,3 +1,10 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Wakah Chan — 世界樹的升起 (The Raising of the World Tree)
 
 - **文化：** 馬雅神話 (Maya Mythology)

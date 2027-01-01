@@ -1,3 +1,9 @@
+---
+type: story
+culture: incan
+layer: sourced
+verification: unverified
+---
 # 瓦提亞庫里的考驗 (Huatyacuri's Trials)
 
 - **文化：** 印加神話 (Incan Mythology) — 瓦羅奇里（Huarochirí）傳統

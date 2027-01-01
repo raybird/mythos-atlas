@@ -1,3 +1,10 @@
+---
+type: god
+culture: siberian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 渡鴉 (Quikinnaqu / Kurkil)
 
 - **文化：** 科里亞克、楚科奇與伊捷爾緬（堪察加）神話

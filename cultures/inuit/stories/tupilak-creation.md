@@ -1,3 +1,9 @@
+---
+type: story
+culture: inuit
+layer: sourced
+verification: unverified
+---
 # Tupilak 的創造：薩滿的魔法造物
 
 - **文化：** 因紐特神話 (Inuit Mythology)

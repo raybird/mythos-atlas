@@ -1,3 +1,10 @@
+---
+type: god
+culture: ainu
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Chup Kamuy（日神與月神）
 
 chup 是阿伊努語裡太陽、月亮這類發光天體的稱呼，Chup Kamuy 即天體之神。太陽的性別並非各地一致：傳教士巴徹勒（John Batchelor）記載，有些阿伊努人認為月是女性、日是男性，另一些人則相反。他同時把日神列為僅次於造物者的重要神祇，稱她專司世上美好的事物。下面的故事出自十九世紀末的採錄，只能代表講述者所在的傳承。

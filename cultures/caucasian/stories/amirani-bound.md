@@ -1,3 +1,9 @@
+---
+type: story
+culture: caucasian
+layer: sourced
+verification: unverified
+---
 # 阿米拉尼被縛：卡特維利的縛鏈巨神 (Amirani Bound on Kazbek)
 
 - **文化：** 高加索神話 — 卡特維利（Kartvelian folklore; Svaneti/Khevsureti/Pshavi）

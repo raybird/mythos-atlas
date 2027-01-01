@@ -1,3 +1,9 @@
+---
+type: god
+culture: mongolian
+layer: sourced
+verification: unverified
+---
 # Gazar Eej（嘎扎爾額額）— 蒙古大地之母
 
 - **文化：** 蒙古神話 (Mongolian Mythology)

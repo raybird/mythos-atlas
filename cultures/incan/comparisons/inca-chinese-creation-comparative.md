@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: incan
+layer: synthesis
+---
 # 跨文化比較：印加 Viracocha 與中國盤古創世神話
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 核心比較：從混沌中誕生的創世神話
 
@@ -42,7 +49,7 @@
 
 3. **洪水作為文明的轉折點**：雖然機制不同，但洪水在兩個神話中都扮演了舊世界終結、新文明開啟的閾限功能——中國的洪水催生了夏朝與大禹的治水文明，印加的洪水催生了 Viracocha 親自教導的安地斯文明。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - De la Vega, G. (1609). *Comentarios Reales de los Incas*.
 - Urton, G. (1999). *Inca Myths*. University of Texas Press.

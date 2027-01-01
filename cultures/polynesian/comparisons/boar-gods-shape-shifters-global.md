@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: polynesian
+layer: synthesis
+---
 # 跨文化比較：豬形神與變形神——以夏威夷 Kamapuaʻa 為中心
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -48,7 +55,7 @@ Kamapuaʻa 的另一獨特處在於他的**變形網絡**：不只是一豬一�
 
 豬形神在全球的分布揭示一條有趣的規律：**豬的宗教價值與其經濟價值成正比，卻與其文明地位成反比**。在豬為主要家畜與蛋白質來源的社會（夏威夷、凱爾特、印度吠陀時期），豬被抬升為豐產乃至宇宙秩序的神聖象徵；而在畜牧─農業分工發達、豬地位低落之後的社會（中世紀印度受伊斯蘭影響後、中國），豬則轉為禁忌物或喜劇角色。Kamapuaʻa 的獨特貢獻在於：他保留了豬的「正面生產力」與「負面失序力」雙重面向而不加調和，以一名平民愛戴的變形神，同時承載了豐產崇拜與反抗權威的庶民幻想。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Beckwith, M. (1940). *Hawaiian Mythology*. Yale University Press.
 - Kirtley, B. F. (1971). *A Motif-Index of Traditional Polynesian Narratives*. University of Hawaii Press.

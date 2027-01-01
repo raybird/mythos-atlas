@@ -1,3 +1,9 @@
+---
+type: story
+culture: roman
+layer: sourced
+verification: unverified
+---
 # 花神降臨：芙洛拉、克洛里斯與花神節的誕生
 
 ## 背景

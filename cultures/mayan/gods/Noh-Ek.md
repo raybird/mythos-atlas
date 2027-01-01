@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # Noh Ek (諾埃克) — 金星神、戰爭與時間的天體主宰
 
 - **文化：** 馬雅神話 (Mayan Mythology)

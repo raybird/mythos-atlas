@@ -1,3 +1,10 @@
+---
+type: story
+culture: african
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 加西爾的魯特琴與瓦加杜的失落（Gassire's Lute）
 
 - **文化：** 西非索寧克（Soninke）傳統，屬於瓦加杜（Wagadu）傳說群

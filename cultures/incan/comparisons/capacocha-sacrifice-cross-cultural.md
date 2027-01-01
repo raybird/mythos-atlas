@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: incan
+layer: synthesis
+---
 # 獻祭傳統跨文化比較——以印加 Capacocha 為中心
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較對象
 
@@ -83,7 +90,7 @@ Aśvamedha 雖然不直接涉及人類獻祭——但其象徵結構與 Capacoch
 | 印度 | 馬祭（Aśvamedha） | 馬（象徵人類） | 王權正當化 | 分食 | 宇宙人犧牲 |
 | 日本 | 人柱 | 任意人 | 建築穩定 | 活埋 | 靈魂轉化 |
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Reinhard, J. & Ceruti, C. (2010). *Inca Rituals and Sacred Mountains: A Study of the World's Highest Archaeological Sites*. Los Angeles: Cotsen Institute of Archaeology Press.
 - Salomon, F. (1991). "The Capacocha: Central Andean Human Sacrifice." In E. Benson & A. Cook (eds.), *Ritual Sacrifice in Ancient Peru*. Austin: University of Texas Press.

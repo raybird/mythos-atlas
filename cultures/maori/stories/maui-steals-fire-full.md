@@ -1,3 +1,9 @@
+---
+type: story
+culture: maori
+layer: sourced
+verification: unverified
+---
 # 火的起源——Māui 從 Mahuika 處騙取火焰
 
 - **文化：** 毛利神話 (Māori Mythology)，波利尼西亞傳統

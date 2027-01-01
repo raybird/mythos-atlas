@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 犁與劍：蘇美農戰雙性神沙拉的世界比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -39,7 +46,7 @@
 
 沙拉在跨文化比較中的價值不在於他有多獨特——恰恰相反，他的「農戰雙性」是一個跨越印度—歐洲、閃族與東亞文明的普世原型。從蘇美烏瑪到羅馬台伯河畔，從迦南到東亞，人類反覆將犁與劍歸於同一位神祇——因為在農業文明的時間觀中，播種與戰鬥都是生存的前提。沙拉提醒我們：在人類文明的深層結構中，農夫與士兵從來不是對立的——他們是同一雙手在不同季節的兩種姿勢。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Cooper, Jerrold S. *Reconstructing History from Ancient Inscriptions*. Undena, 1983.
 - Frayne, Douglas. *Presargonic Period (2700–2350 BC)*. RIME 1. 2008.

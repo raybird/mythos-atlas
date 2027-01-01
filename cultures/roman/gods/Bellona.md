@@ -1,3 +1,9 @@
+---
+type: god
+culture: roman
+layer: sourced
+verification: unverified
+---
 # Bellona — 羅馬戰爭女神
 
 Bellona（貝婁娜）是羅馬神話中掌管戰爭、戰鬥狂熱與軍事荣耀的女神。她常被誤認為 Mars 的希臘對應 Ares 的女性版本，但實際上 Bellona 在羅馬宗教中有其獨立且更為具體的神格——她是戰爭本身的人格化，代表戰場上的血腥、混亂與恐懼，而 Mars 則偏向戰爭的秩序面與國家防衛。

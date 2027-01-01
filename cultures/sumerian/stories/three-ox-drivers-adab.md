@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 阿達布的三個牛車夫 (The Three Ox-Drivers from Adab)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

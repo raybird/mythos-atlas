@@ -1,3 +1,9 @@
+---
+type: god
+culture: incan
+layer: sourced
+verification: unverified
+---
 # 維查馬 (Vichama)
 
 - **文化：** 印加神話 (Incan Mythology) / 瓦羅奇里沿海傳統

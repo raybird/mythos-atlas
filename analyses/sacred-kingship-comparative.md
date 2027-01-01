@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖王權：跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -61,7 +67,7 @@
 
 三者都承認王的身體會死，差別在用什麼補上空缺：神名的輪替、祖先序列，或重新取得的支持。神聖王權的敘事越強調職位長存，越需要清楚的儀式指出下一位持有者；儀式無法平息爭議時，不同集團便會援引各自的神意。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Frankfort, Henri. *Kingship and the Gods*. University of Chicago Press, 1948.
 2. Evans-Pritchard, E. E. *The Divine Kingship of the Shilluk of the Nilotic Sudan*. Cambridge University Press, 1948.

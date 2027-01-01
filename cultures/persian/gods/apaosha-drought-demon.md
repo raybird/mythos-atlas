@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 阿帕奧沙 (Apaosha)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

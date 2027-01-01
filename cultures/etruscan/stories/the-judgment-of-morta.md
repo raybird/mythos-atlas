@@ -1,3 +1,9 @@
+---
+type: story
+culture: etruscan
+layer: sourced
+verification: unverified
+---
 # 莫爾塔的審判——伊特魯里亞的死後世界 (The Judgment of Morta)
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)

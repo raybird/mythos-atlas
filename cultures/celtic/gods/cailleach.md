@@ -1,3 +1,9 @@
+---
+type: god
+culture: celtic
+layer: sourced
+verification: unverified
+---
 # 凱莉赫 Cailleach（冬之女神／神聖老嫗）
 
 ## 基本資料

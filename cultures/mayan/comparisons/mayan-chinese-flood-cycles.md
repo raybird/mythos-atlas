@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 馬雅與中國洪水神話比較 (Maya and Chinese Flood Myths)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較概述
 
@@ -52,7 +59,7 @@
 - [大洪水](../../../themes/great-flood.md)
 - [女媧](../../chinese/gods/女媧.md)、[共工](../../chinese/gods/共工.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Christenson, Allen J., trans. *Popol Vuh: The Sacred Book of the Maya*. University of Oklahoma Press, 2007.
 - Roys, Ralph L. *The Book of Chilam Balam of Chumayel*. Carnegie Institution of Washington, 1933. pp. 98–107。

@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 哈普托·伊林加 (Haptoringa)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

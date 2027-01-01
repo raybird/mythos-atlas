@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: tibetan
+layer: synthesis
+---
 # 地母護法女神：十二丹瑪與全球地母神比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Comparative Analysis of Earth Mother Protectresses
 
@@ -45,7 +52,7 @@
 
 十二丹瑪在比較神話學上的關鍵意義在於：她代表了「區域性地母神如何在文明宗教轉型中存活」的最成功案例。希臘地母靜態無涉、北歐地靈被壓抑、日本權現化身化、中國地祇官僚化——唯有西藏的十二丹瑪透過「降伏—立誓—納編」完成了系統性的宗教升級，卻完整保留了地方主權與祭祀傳統。這使十二丹瑪成為研究「宗教融合中的性別與地域」的重要個案：地母神的韌性，正是宗教可以彼此吸收而不消滅的證明。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - 《蓮花生大士遺教》（Padma Kathang）
 - de Nebesky-Wojkowitz, R. *Oracles and Demons of Tibet*. Mouton, 1956

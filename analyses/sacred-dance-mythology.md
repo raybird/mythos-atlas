@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖之舞：跨文化神話中的舞蹈
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 摘要
 
@@ -134,7 +140,7 @@
 - [靈媒與附身](spirit-medium-comparative.md)
 - [天體音樂與宇宙和諧](cosmic-harmony-music-of-spheres-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - *Ṛgveda* 10.72.6–7. Trans. Ralph T. H. Griffith, *The Hymns of the Rigveda*.
 - 《古事記》上卷，天岩戶段。

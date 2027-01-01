@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: african
+layer: synthesis
+---
 # 非洲騙子神跨文化比較——Anansi、Eshu、Legba 與 Coyote
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 | 面向 | Anansi（阿散蒂） | Eshu（約魯巴） | Legba（豐族） | Coyote（北美原住民） | Loki（北歐） |
 |------|------------------|----------------|--------------|---------------------|-------------|
@@ -29,7 +36,7 @@ Anansi 以蜘蛛形態出現並非偶然——蜘蛛在非洲文化中普遍象�
 
 非洲騙子神在美洲的傳播是文化韌性的有力證據。Anansi 故事在牙買加、千里達、加納殖民地被完整保留——奴隸們在種植園中仍然講述 Anansi 的故事，以此維持文化認同。Legba/Vodou 儀式在海地革命（1804）中扮演了核心角色——Vodou 成為奴隸們組織反抗的精神工具。這說明騙子神所代表的「以智慧對抗強權」的敘事，在被壓迫情境中具有特殊的文化功能。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Harold Courander,《A Treasury of African Folklore》(1975)
 - Roger D. Abrahams,《Afro-American Folktales》(1985)

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖淨化：跨文化淨化儀式神話比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Purification and Sacred Bathing: A Cross-Cultural Comparative Analysis
 
@@ -67,7 +73,7 @@
 
 跨文化比較顯示，淨化並非只是衛生或倫理概念，而是人作為有限存在者處理死亡、罪惡與時間刻痕的字宙性技術。從伊邪那岐在橘川中誕出的三位大神，到耶穌自約旦河水面升起時天上降下的聲音，水始終是連接人界與神界、死亡與新生、污染與純淨的媒介。這八個傳統雖然各有其獨特的宇宙論框架，卻共享一個深層信念：**純潔並非固有不變的狀態，而是必須反覆以活水重新建立的秩序**。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Eliade, Mircea. *Patterns in Comparative Religion*. Sheed & Ward, 1958.
 2. 《古事記》（Kojiki），太安萬侶編撰，712 年。Philippi, Donald L. 英譯本，Princeton University Press, 1969。

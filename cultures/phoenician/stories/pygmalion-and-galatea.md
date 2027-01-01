@@ -1,3 +1,9 @@
+---
+type: story
+culture: phoenician
+layer: sourced
+verification: unverified
+---
 # 皮格馬利翁與伽拉忒亞 (Pygmalion and Galatea)
 
 - **文化：** 腓尼基/希臘神話 (Phoenician / Greek Mythology)

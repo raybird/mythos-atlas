@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 王權神化跨文化比較 (Divine Kingship: A Cross-Cultural Comparison)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **主題：** 君王被視為神靈化身或神聖統治者的神話基礎
 - **比較對象：** 馬雅、埃及、中國、美索不達米亞、日本、印加
@@ -91,7 +98,7 @@
 
 王權神化的跨文化共識在於：統治者必須在神與人之間擔任橋樑。馬雅版本的獨特性在於其「以血維持宇宙運行」的極端物理主義——國王的身體痛苦直接轉化為宇宙能量；而埃及與日本則更傾向於統治者本身的永恆神性。在所有的王權神化系統中，馬雅最強調的不是統治者的權力而是其責任——國王是時間的看守者而非時間的主人，他的首要義務是確保宇宙的節奏不被中斷。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Schele, L. & Miller, M. E. *The Blood of Kings: Dynasty and Ritual in Maya Art*, Kimbell Art Museum (1986)
 - Freidel, D., Schele, L. & Parker, J. *Maya Cosmos: Three Thousand Years on the Shaman's Path*, William Morrow (1993)

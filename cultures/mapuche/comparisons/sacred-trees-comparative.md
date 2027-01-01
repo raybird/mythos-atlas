@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mapuche
+layer: synthesis
+---
 # 聖樹跨文化比較：從馬普切佩維恩到世界樹
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較基準
 
@@ -59,7 +66,7 @@
 
 馬普切的佩維恩在全球聖樹傳統中佔有一個特殊位置：它不是宇宙軸心（如 Yggdrasil），不是覺悟之樹（如菩提樹），不是知識犯罪的根源（如善惡樹）——它是一棵「被解除禁忌後成為生命之源」的樹。佩維恩的聖樹故事的本質不是關於樹如何神聖，而是關於人類如何在神的指引下學會與神聖共存——並且將其化為日常生活的養分。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Grebe, M. E. (1972). "Cosmovisión Mapuche." *Cuadernos de la Realidad Nacional*, 14, 46-73.
 - Moulian, R. (2012). "Pehuén: Árbol Sagrado Mapuche." *Revista Chilena de Antropología*, 26, 89-108.

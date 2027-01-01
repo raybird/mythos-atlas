@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 豬與野豬神話：跨文化比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 緒論
 
@@ -118,7 +124,7 @@ Gullinbursti（古北歐語「金毛」）是北歐神話中最華麗的造物�
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. O'Flaherty, Wendy Doniger. *Hindu Myths: A Sourcebook Translated from the Sanskrit*. Penguin, 1975.
 2. Sturluson, Snorri. *Edda*. Translated by Anthony Faulkes. Everyman, 1995.

@@ -8,9 +8,13 @@ exist, keep heading hierarchy, stay >= 300 body chars, carry a non-empty citatio
 section, include a cross-cultural section, be indexed in its own directory
 README, reach _catalog.json, and never be parked in scripts/citation_baseline.txt.
 """
+import json
 import re
 import sys
 from pathlib import Path
+from urllib.parse import unquote
+
+import page_meta
 
 ROOT = Path(__file__).resolve().parent.parent
 CULTURE = "hindu"
@@ -21,10 +25,7 @@ NEW_PAGES = {
     "comparisons": ["毀滅與醫治雙面神樓陀羅與全球狂暴神比較.md"],
 }
 
-REF_PATTERN = re.compile(
-    r"^#{2,4}\s*(參考文獻|參考來源|參考資料|References|Sources|Bibliography)\s*$",
-    re.MULTILINE,
-)
+REF_PATTERN = page_meta.REF_HEADING
 
 CROSS_CULTURAL_PATTERN = re.compile(r"^#{2,4}\s*跨文化", re.MULTILINE)
 
@@ -34,7 +35,7 @@ CITATION_BASELINE = ROOT / "scripts" / "citation_baseline.txt"
 
 
 def count_body_chars(text: str) -> int:
-    lines = text.split("\n")
+    lines = page_meta.plain_body(text).split("\n")
     body_lines = []
     for line in lines:
         stripped = line.strip()
@@ -97,16 +98,14 @@ def test_indexed_in_readme(category: str, filename: str) -> bool:
     index = ROOT / "cultures" / CULTURE / category / "README.md"
     if not index.exists():
         return False
-    return filename in index.read_text(encoding="utf-8")
+    return filename in unquote(index.read_text(encoding="utf-8"))
 
 
 def test_linked_from_catalog(category: str) -> bool:
-    catalog = (ROOT / "_catalog.json").read_text(encoding="utf-8")
-    for filename in NEW_PAGES.get(category, []):
-        key = filename[:-3]
-        if key not in catalog:
-            return False
-    return True
+    rows = json.loads((ROOT / "metadata.json").read_text(encoding="utf-8"))
+    paths = {row["path"] for row in rows}
+    return all(f"cultures/{CULTURE}/{category}/{name}" in paths
+               for name in NEW_PAGES.get(category, []))
 
 
 def test_not_baselined(path: Path) -> bool:
@@ -125,7 +124,7 @@ def find_duplicate_english_titles(category: str):
     for path in sorted((ROOT / "cultures" / CULTURE / category).glob("*.md")):
         if path.name == "README.md":
             continue
-        h1 = path.read_text(encoding="utf-8").split("\n")[0]
+        h1 = page_meta.h1(path.read_text(encoding="utf-8"))
         match = ENGLISH_TITLE_PATTERN.search(h1)
         if not match:
             continue
@@ -154,7 +153,7 @@ def main():
                 (test_has_citation(text), "missing or empty citation section"),
                 (test_has_cross_cultural(text), "no cross-cultural section"),
                 (test_indexed_in_readme(category, filename), "not listed in directory README.md"),
-                (test_linked_from_catalog(category), "title missing from _catalog.json"),
+                (test_linked_from_catalog(category), "page missing from metadata.json"),
                 (test_not_baselined(path), "page parked in citation_baseline.txt"),
             ]
             failed = False

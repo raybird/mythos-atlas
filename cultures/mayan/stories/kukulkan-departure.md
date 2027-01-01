@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 庫庫爾坎的東去與歸來的承諾 (Kukulkan's Departure and the Promise of Return)
 
 - **文化：** 馬雅神話 (Mayan Mythology)

@@ -1,3 +1,9 @@
+---
+type: god
+culture: basque
+layer: sourced
+verification: unverified
+---
 # 豪恩·蘇里亞 (Jaun Zuria)
 
 - **文化：** 巴斯克神話 (Basque Mythology)

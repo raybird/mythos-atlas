@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 費雷敦三分天下（Fereydun's Division of the World）—— 伊朗與圖蘭的起源神話
 
 - **文化：** 波斯神話／《王書》（Shahnameh）

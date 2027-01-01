@@ -1,3 +1,9 @@
+---
+type: story
+culture: basque
+layer: sourced
+verification: unverified
+---
 # 奧倫澤羅：最後的巨人與聖誕送禮者
 
 - **文化：** 巴斯克神話 (Basque Mythology)

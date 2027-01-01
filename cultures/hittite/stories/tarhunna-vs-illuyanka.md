@@ -1,3 +1,10 @@
+---
+type: story
+culture: hittite
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Tarḫunna 與 Illuyanka 之戰
 
 - **文化：** 西臺（赫梯）神話 (Hittite Mythology)

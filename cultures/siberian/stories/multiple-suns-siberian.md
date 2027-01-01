@@ -1,3 +1,9 @@
+---
+type: story
+culture: siberian
+layer: sourced
+verification: unverified
+---
 # 七太陽神話——西伯利亞射日傳說
 
 - **文化：** 西伯利亞神話（通古斯－滿洲語族／埃文基、納奈、烏德蓋等）

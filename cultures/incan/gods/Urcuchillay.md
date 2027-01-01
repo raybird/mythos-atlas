@@ -1,3 +1,9 @@
+---
+type: god
+culture: incan
+layer: sourced
+verification: unverified
+---
 # Urcuchillay（烏爾庫奇拉亞）
 
 - **文化：** 印加神話 (Incan Mythology)

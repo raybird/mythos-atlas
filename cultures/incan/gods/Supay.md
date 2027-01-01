@@ -1,3 +1,10 @@
+---
+type: god
+culture: incan
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # 蘇帕伊 (Supay)
 
 - **文化：** 印加神話 (Incan Mythology)／安地斯民間信仰

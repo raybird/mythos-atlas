@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖之首：頭顱與首級的神話比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 導言
 
@@ -71,7 +77,7 @@
 
 必須分清的是，文本中的「活頭」不代表該社會實際保存首級求問；考古的頭骨也不會自己說明信仰。比較研究能指出形式上的相似，要解釋原因則需回到各自脈絡。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Armit, Ian. *Headhunting and the Body in Iron Age Europe*. Cambridge University Press, 2012.
 - Bonogofsky, Michelle, ed. *The Bioarchaeology of the Human Head*. University Press of Florida, 2011.

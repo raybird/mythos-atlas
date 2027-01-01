@@ -1,3 +1,9 @@
+---
+type: god
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # 柳杏公主 (Liễu Hạnh Công Chúa)：越南母神信仰的核心
 
 - **文化：** 越南神話 (Vietnamese Mythology)

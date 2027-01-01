@@ -1,3 +1,9 @@
+---
+type: story
+culture: armenian
+layer: sourced
+verification: unverified
+---
 # 薩納薩與巴格達薩：薩松孿生建國英雄 (Sanasar and Baghdasar / Սանասար և Բաղդասար)
 
 - **文化：** 亞美尼亞神話 (Armenian Mythology)

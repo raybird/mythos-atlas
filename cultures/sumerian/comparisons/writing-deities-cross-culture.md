@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 跨文化比較：書寫與智慧之神 (Deities of Writing and Wisdom Across Cultures)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 核心文本對照
 
@@ -35,7 +42,7 @@
 
 蘇美的 Me（文明法則）與埃及的 Ma'at（宇宙秩序/正義）、印度的 Dharma（法/責任）、中國的「道」構成了一個有趣的平行系列。這些概念都介於神話與哲學之間——它們既是神靈創造的規範，又超越個別神祇成為宇宙運行法則。書寫神的任務就是記錄、保存與傳遞這些法則。在這個意義上，Nisaba、Thoth 與倉頡共享的是文明記憶者的角色。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Samuel Noah Kramer, *The Sumerians: Their History, Culture, and Character* (1963)
 - Richard L. Zettler, "Nisaba, Goddess of Writing and Grain" in *The Tablet and the Pen* (1998)

@@ -1,3 +1,10 @@
+---
+type: god
+culture: tibetan
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 蓮花生大士（Padmasambhava）
 
 - **文化：** 藏傳佛教

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 蜥蜴與壁虎：生死信使、日光聖物與斷尾之謎的跨文化神話比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 摘要
 
@@ -97,7 +103,7 @@
 | 中國 | 守宮／守宮砂；端午五毒 | 忠貞、家宅守衛、續斷之藥 | 張華《博物志》 |
 | 歐洲 | 蠑螈火之生物 | 火中而生、元素之屬 | Pliny, Nat. Hist. X |
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Antoninus Liberalis, *Metamorphoses* 24（Askalabos），收入 F. Celoria 英譯本 (1992), *The Metamorphoses of Antoninus Liberalis*, Routledge.
 2. Ovid, *Metamorphoses* V.438–462（少年變星蜥 stellio），Loeb Classical Library.

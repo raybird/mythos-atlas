@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: tupi-guarani
+layer: synthesis
+---
 # 南美洲創世神話類型比較 (South American Creation Myths: A Typological Study)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology)
 
@@ -55,7 +62,7 @@
 
 南美洲的創世神話類型在比較神話學中佔有不可取代的地位——它們提供了全球創世神話多樣性的重要邊界案例。特別是圖皮-瓜拉尼的 Nhanderuvucu 創世（大地潛水者 + 孿生兄弟 + 犧牲轉化）整合了三種創世類型，是目前全球神話記錄中最複雜的創世敘事複合體之一。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Lévi-Strauss, C. *Mythologiques* I–IV, 1964–1971（南美神話結構分析的里程碑）
 - Métraux, A. *The Tupi-Guarani*, 1948

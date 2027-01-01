@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: etruscan
+layer: synthesis
+---
 # 伊特魯里亞占卜系統跨文化比較 (Etruscan Haruspicy and Global Divination Systems)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)
 
@@ -58,7 +65,7 @@
 
 伊特魯里亞占卜是人類歷史上最系統化的神聖解讀技術之一。它與美索不達米亞的肝臟占卜、中國的甲骨占卜、西非的 Ifá 占卜並列為四大獨立發展的神聖解讀系統。伊特魯里亞系統的獨特貢獻在於它將占卜、宇宙劃分與城市規劃綁定為一個整合的神話-實踐體系——此體系經由羅馬的中介，影響了西方建築與法律的空間觀念數千年。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - van der Meer, L.B. *The Bronze Liver of Piacenza*, 1987
 - de Grummond, N.T. *Etruscan Myth, Sacred History, and Legend*, 2006

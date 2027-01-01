@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 盤繞之河：腸、內臟與斷裂之情的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Coiled River: Intestines, Entrails, and the Breakable Depth in Cross-Cultural Myth
 
@@ -99,7 +105,7 @@
 - [骨的神話：跨文化骨骼神話比較分析](bones-mythology-comparative.md)
 - [被縛的神：跨文化神祇囚禁比較分析](bound-gods-divine-imprisonment-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 ### 原始文本與歷史記載
 

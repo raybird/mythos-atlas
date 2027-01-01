@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mapuche
+layer: synthesis
+---
 # 跨文化比較：日月追逐——太陽與月亮的神話關係
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -57,7 +64,7 @@
 
 日本和因紐特（以及部分西伯利亞）的日月性別反轉非常引人注目。日本學者認為天照大神作為太陽女神可能反映了早期日本社會中女性統治者的存在（如卑彌呼）；因紐特版本則與嚴酷北極環境中女性的社會地位有關。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Grebe Vicuña, María Ester. "Cosmovisión mapuche." *Revista Chungara*, 1975.
 - Lévi-Strauss, Claude. *The Raw and the Cooked*. 1964（日月神話的結構分析）

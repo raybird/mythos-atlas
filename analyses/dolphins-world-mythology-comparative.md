@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 海豚的跨文化神話比較：救主、幽冥嚮導與變形者
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -64,7 +70,7 @@ Apollo Delphinios 的傳說則將海豚與神諭聖地直接連結：Apollo 化�
 
 海豚在神話中的獨特性來自一個核心張力：牠們是野生動物，卻主動尋求與人類的互動。這種行為特質使海豚在各文化中被賦予了「橋樑」的象徵地位——連接海洋與陸地、生者與亡者、人類與神靈。從 Arion 騎乘海豚逃離死亡，到 Nereids 以海豚運送靈魂至福島，從 Apollo 化身為海豚引領文明之路，到 boto 在夜間變形跨越人獸邊界——海豚的神話功能始終圍繞著「靈界跨越」與「生命轉化」展開。牠們不是人類征服的對象，而是人類與奧秘之間的盟友。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Ridgway, B. S. (1970). "Dolphins and Dolphin-Riders." *Archaeology*, 23(2), 86-95.
 2. Burkert, W. (1985). *Greek Religion*. Harvard University Press.（Apollo Delphinios 章節）

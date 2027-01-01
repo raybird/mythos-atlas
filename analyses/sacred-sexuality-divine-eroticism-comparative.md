@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖性愛：跨文化神話中的神聖性實踐與宇宙創造
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 摘要
 
@@ -114,7 +120,7 @@ Feuerstein 指出：「在基督教時代，性與罪與魔鬼的聯繫變得更
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Feuerstein, Georg. *Sacred Sexuality: The Erotic Spirit in the World's Great Religions*. Inner Traditions, 1992.
 - Kramer, Samuel N. *The Sacred Marriage: Aspects of Faith, Myth and Ritual in Ancient Sumer*. Bloomington: Indiana University Press, 1969.

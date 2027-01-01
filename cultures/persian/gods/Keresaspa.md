@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 克雷薩斯帕 (Keresaspa)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

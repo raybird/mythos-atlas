@@ -1,3 +1,10 @@
+---
+type: god
+culture: armenian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 瓦哈格恩（Vahagn／Վահագն）
 
 - **文化：** 亞美尼亞神話（Armenian Mythology）

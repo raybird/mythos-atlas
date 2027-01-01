@@ -1,3 +1,9 @@
+---
+type: god
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # 米諾斯聖樹女神——植物與重生
 
 - **文化：** 米諾斯文明（Minoan Civilization）

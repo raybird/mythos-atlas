@@ -1,3 +1,9 @@
+---
+type: god
+culture: ainu
+layer: sourced
+verification: unverified
+---
 # Pokna-moshiri-kamuy（地下世界之神）
 
 - **文化：** 阿伊努神話（Ainu Mythology）

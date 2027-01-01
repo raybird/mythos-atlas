@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: slavic
+layer: synthesis
+---
 # 冬季死亡女神跨文化比較：從 Morana 到全球的季節輪迴
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較前言
 
@@ -88,7 +95,7 @@ Morana 的死亡是真實的——社群用火焚燒她的形象，用水沖走�
 **模型三：哀悼者與復活者（Isis 型）**
 女神自身不死，但她哀悼死去的丈夫/兒子，其悲慟觸發大地的荒蕪與重生。社群的儀式行為是「協助復活」（收集 Osiris 碎片、製作雕像）。此模型最強調女性的哀悼力量與復活能力。代表：Isis、Demeter。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Łuczyński, M. (2006). "Semantics of the Spring Rites Related to Marzanna and Jarilo." *Respectus Philologicus*, 10(15), 165–176.
 2. Frazer, J.G. (1890). *The Golden Bough: A Study in Comparative Religion*. London: Macmillan. Chapter on "The Death and Resurrection of Attis."

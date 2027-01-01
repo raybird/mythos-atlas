@@ -1,3 +1,9 @@
+---
+type: story
+culture: dacian
+layer: sourced
+verification: unverified
+---
 # 老奶奶多希亞（Baba Dochia）的春季變形：達基亞季節神話
 
 ## 文化背景

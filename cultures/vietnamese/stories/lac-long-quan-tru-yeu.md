@@ -1,3 +1,9 @@
+---
+type: story
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # 雒龍君斬妖：開闢文明的三場戰役
 
 - **文化：** 越南神話 (Vietnamese Mythology)

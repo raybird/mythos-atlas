@@ -1,3 +1,10 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 恩基與寧胡爾薩格 (Enki and Ninḫursaĝa)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

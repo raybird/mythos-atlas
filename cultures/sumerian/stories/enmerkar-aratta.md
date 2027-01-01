@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 恩麥卡爾與阿拉塔之王 (Enmerkar and the Lord of Aratta)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

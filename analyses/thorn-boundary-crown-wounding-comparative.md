@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 棘之界：荊棘、刺痛的邊界與被戴上頭的荊冠——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Boundary of Thorns: Wounding, Enclosure, and the Crown of Thorns in Cross-Cultural Myth
 
@@ -138,7 +144,7 @@
 | 24 | 瑪雅西巴爾巴棘屋 | 棘地與落葉偽裝 | 冥界辨識關卡 | 知陷阱者方得通過 |
 | 25 | 佛教 *kaṇṭaka* | 刺喻煩惱、拔刺即解脫 | 痛由外物轉為內心 | 地理的界變成心的界 |
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. 《聖經·創世記》3:17–18：「地必因你的緣故受咒詛……地必給你長出荊棘和蒺藜。」
 2. 《聖經·出埃及記》3:1–4:17，特別是 3:2「耶和華的使者從荊棘裡火焰中顯現……荊棘被火燒著，卻沒有燒燬」；參 BiblicalTraining, "Burning Bush", https://www.biblicaltraining.org/library/burning-bush 。

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mapuche
+layer: synthesis
+---
 # 跨文化比較：馬普切宇宙地理學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -64,7 +71,7 @@ Machi（馬普切薩滿）是唯一能夠穿越這四個層次的人。她的 Ku
 
 馬普切宇宙地理學結合了「垂直四層」與「水平五向」的雙重結構，形成一個立體的十字宇宙。與印加的三界模型（恰卡納）和北歐的三界（世界樹）相比，馬普切的四層結構更接近西伯利亞薩滿的多層宇宙（通常為七層或九層），但馬普切強調的「東西對立」軸線賦予了這個模型強烈的倫理色彩——東方永遠是善的源頭，西方永遠是混亂與死亡的通道。在世界神話的比較視野中，馬普切的宇宙地圖屬於「十字型宇宙」（quadripartite cosmos）的類型——與中國的四方中央、印加的四行政區、北歐的四侏儒共同展示了人類以十字結構理解世界的深層認知傾向。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Grebe, María Ester. "Cosmología mapuche." *Cuadernos del Centro de Estudios Antropológicos* 10, 1970.
 - Faron, Louis C. *The Mapuche Indians of Chile*. Holt, Rinehart and Winston, 1968.

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 轉之立：陀螺、鞭之促與不穩定的秩序——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Upright in Rotation: The Spinning Top, the Lash, and Unstable Order in Cross-Cultural Myth
 
@@ -125,7 +131,7 @@ Bullroarer（牛吼器）是一片木條繫單繩，甩成圓圈後靠氣動與�
 2. **rhombos 不等於陀螺。** 牛吼器、嗡鳴盤與落地陀螺共享「旋轉」卻不同機構；把 Gurob 紙草或 Rhea 儀式直接寫成「陀螺崇拜」，是把吼聲誤讀成軸心。
 3. **陀螺不是純玩具，也不是純聖物。** 它的神聖性是關係性的：出現在鞭、咒、鼓、舞、禁忌與節慶之中才被點燃；離開這些脈絡，它就只是孩子手中的木頭。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Wikipedia, "Spinning top"（最後存取 2026-11-19）：考古、物理、全球變體與 teetotum 等條目。
 2. Gould, Douglas W., "The Top," *The Strong National Museum of Play* 收藏研究（cited in Wikipedia, "Spinning top", notes 4.1–5）。

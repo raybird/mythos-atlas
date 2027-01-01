@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 四百少年與昴宿星 (The Four Hundred Boys and the Pleiades)
 
 - **文化：** 馬雅神話 (Mayan Mythology)

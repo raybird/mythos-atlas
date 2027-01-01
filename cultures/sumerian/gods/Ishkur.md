@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 伊什庫爾（Ishkur / 阿達德 Adad）
 
 - **文化：** 蘇美爾神話 (Sumerian Mythology)

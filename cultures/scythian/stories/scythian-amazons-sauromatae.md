@@ -1,3 +1,9 @@
+---
+type: story
+culture: scythian
+layer: sourced
+verification: unverified
+---
 # 亞馬遜與斯基泰青年：薩洛馬泰人的誕生
 
 - **文化：** 斯基泰神話（Scythian Mythology）

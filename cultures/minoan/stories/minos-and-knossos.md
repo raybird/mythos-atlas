@@ -1,3 +1,9 @@
+---
+type: story
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # 米諾斯的宮殿——神話中的克諾索斯文明
 
 - **文化：** 米諾斯文明（Minoan Civilization）

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: armenian
+layer: synthesis
+---
 # 書寫與預言之神：Tir、Nabu、Thoth 與世界書記之神比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -29,7 +36,7 @@
 
 「書記之神」並非偶然的相似，而是書寫文明共同的宇宙觀產物：當人類學會以文字記錄世界，便想像神明也以同樣方式記錄人類。Tir、Nabu、Thoth、Hermes 各自的差異，恰好反映亞美尼亞、兩河、埃及與希臘四個文明不同的宗教制度與歷史處境；而它們共享的「書寫—審判—引魂」結構，則證明在神的形象背後，是同一種對記憶、秩序與死亡之恐懼的深沉回應。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Ananikian, M. H. "Armenian Mythology". In *The Mythology of All Races*, vol. 7. Marshall Jones, 1925.
 - Russell, J. R. *Zoroastrianism in Armenia*. Harvard University Press, 1987.

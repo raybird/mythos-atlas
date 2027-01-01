@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: persian
+layer: synthesis
+---
 # 馬祭司與婆羅門：瑣羅亞斯德教與吠陀宗教的祭司傳統比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology) 與印度神話 (Hindu Mythology)
 
@@ -68,7 +75,7 @@
 
 兩個祭司傳統的歷史命運——一個幾近消亡，一個持續繁榮——為我們理解宗教的長期存續提供了深刻的教訓。波斯 Magi 的衰落並非因為瑣羅亞斯德教的教義失去了吸引力，而是因為它與一個強大的政治體制（波斯帝國）過度融合——當帝國崩潰、伊斯蘭征服到來時，祭司制度隨之瓦解。印度 Brahmin 的存續則得益於印度教的「去中心化」結構——沒有統一的教會或祭司組織，每個家庭、每個村莊都可以獨立維持自己的祭祀傳統，使宗教不易受到外部政治力量的全面摧毁。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Boyce, Mary. *A History of Zoroastrianism*, Vol. 1–3 (1975–1982)
 - Witzel, Michael. "The Indo-Aryan Diaspora and the Proto-History of the Rigveda" in *Indo-Aryan Languages and Society* (2005)

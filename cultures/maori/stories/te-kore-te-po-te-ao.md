@@ -1,3 +1,9 @@
+---
+type: story
+culture: maori
+layer: sourced
+verification: unverified
+---
 # 從虛空到光明——Te Kore、Te Pō 與 Te Ao Mārama 的宇宙演化
 
 - **文化：** 毛利神話 (Māori Mythology)

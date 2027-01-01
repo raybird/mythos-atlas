@@ -1,3 +1,9 @@
+---
+type: god
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # Haumea — 大地之母與生育女神
 
 - **文化：** 波利尼西亞神話——夏威夷傳統 (Polynesian Mythology — Hawaiian Tradition)

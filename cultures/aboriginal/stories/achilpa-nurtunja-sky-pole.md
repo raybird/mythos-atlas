@@ -1,3 +1,9 @@
+---
+type: story
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # 阿奇爾帕與連天聖柱：斷裂的天軸 (The Achilpa and the Nurtunja: The Broken Sky-Pole)
 
 - **文化：** 澳洲原住民神話 (Aboriginal Mythology)

@@ -1,3 +1,9 @@
+---
+type: god
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # Kušuḫ（庫舒赫）— 胡里安月神與誓約守護神
 
 - **文化：** 赫梯／胡里安神話（Hittite/Hurrian Mythology）

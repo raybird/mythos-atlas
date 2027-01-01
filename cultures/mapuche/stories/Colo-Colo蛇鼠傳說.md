@@ -1,3 +1,9 @@
+---
+type: story
+culture: mapuche
+layer: sourced
+verification: unverified
+---
 # Colo-Colo 蛇鼠傳說
 
 - **文化：** 馬普切神話 (Mapuche Mythology)

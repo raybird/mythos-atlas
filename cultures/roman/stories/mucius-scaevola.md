@@ -1,3 +1,9 @@
+---
+type: story
+culture: roman
+layer: sourced
+verification: unverified
+---
 # 穆奇烏斯·斯凱沃拉：燃手之誓
 
 - **文化：** 羅馬神話 — 共和時期傳奇

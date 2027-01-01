@@ -1,3 +1,10 @@
+---
+type: god
+culture: etruscan
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # Culsans（庫爾桑斯）— 雙面門神
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)

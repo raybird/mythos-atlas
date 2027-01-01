@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: basque
+layer: synthesis
+---
 # 巴斯克神話中的二元結構與跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -57,7 +64,7 @@ Atarrabi-Mikelats 的兄弟對決在基底結構上與伊朗／摩尼教的二�
 
 巴斯克神話的二元論因此可以被視為**歐洲最古老的雙元宇宙觀遺存**——在基督教化之前，巴斯克人已經以 Mari 與 Sugaar 的永恆配偶關係、Atarrabi 與 Mikelats 的兄弟競爭來解釋宇宙的運作方式。它不是從高度哲學化的神學體系（如伊朗或中國）演變而來，而是從山地農牧生活的直接觀察中提煉而成：山區天氣的反覆無常、山頂與谷底的強烈對比、光明與黑暗的迅速交替——這些環境特徵塑造了一種二元共存而非二元鬥爭的世界觀。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Barandiarán, José Miguel de. *Mitología vasca* (1960)
 - Eliade, Mircea. *The Sacred and the Profane*——二元宇宙觀的通論框架

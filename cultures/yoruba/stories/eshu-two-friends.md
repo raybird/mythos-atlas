@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 艾舒與兩位好友的考驗 (Eshu Tests the Two Friends)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

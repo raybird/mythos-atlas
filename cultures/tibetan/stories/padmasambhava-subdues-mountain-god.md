@@ -1,3 +1,10 @@
+---
+type: story
+culture: tibetan
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 蓮花生降伏念青唐古拉
 
 ## 背景

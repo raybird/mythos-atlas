@@ -1,3 +1,9 @@
+---
+type: god
+culture: etruscan
+layer: sourced
+verification: unverified
+---
 # 諾爾提亞 (Nortia) — 伊特魯里亞命運女神
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mapuche
+layer: synthesis
+---
 # 南美惡靈與邪惡力量——跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -56,7 +63,7 @@ Anhanga 守護叢林中的動物——他引誘過度狩獵的獵人在森林中
 
 南美原住民的邪惡概念是全球神話中最不被理解但也最重要的比較材料之一。Gualicho 的破壞性、Supay 的引誘性、Anhanga 的保護性與 Curupira 的懲罰性——四種不同的邪惡模式——說明了「邪惡」在神話中從不是一個穩定的範疇。每個文明都根據自己的生態環境與社會結構來定義「什麼是邪惡」。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Métraux, Alfred. *The Native Tribes of Eastern Bolivia and Western Matto Grosso*. 1942.
 - Faron, Louis C. *The Mapuche Indians of Chile*. 1968.

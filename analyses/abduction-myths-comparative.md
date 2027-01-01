@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 跨文化比較：神話中的擄掠母題——被奪走的女性
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -96,7 +102,7 @@
 
 擄掠母題是全球神話中最持久且分布最廣的敘事模式之一。從海倫到悉多，從珀瑟芬到薩賓婦女，被擄的女性在不同神話系統中扮演了差異極大的角色——她們可以是戰爭的起因、宇宙秩序的實現者、國家建立的催化劑，或是史詩行動的驅動力。洛威爾·埃德蒙茲的研究揭示了這個故事模式的印歐深層結構；而美索不達米亞與波利尼西亞的案例則顯示，這個母題的分布遠遠超出了印歐範圍，是人類敘事想像的一個基本單元。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Edmunds, Lowell. *Stealing Helen: The Myth of the Abducted Wife in Comparative Perspective*. Princeton University Press, 2016.
 - Homer. *Iliad*. Trans. Richmond Lattimore. University of Chicago Press, 1951.

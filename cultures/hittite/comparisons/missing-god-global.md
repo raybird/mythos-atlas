@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: hittite
+layer: synthesis
+---
 # 跨文化比較：消失之神母題——以 Telipinu 為中心
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -35,7 +42,7 @@
 
 西臺泥板提供了 Telipinu 被尋回後 **仍繼續憤怒**（狂暴化）的獨特版本。這個「二度失控」的情節在其他版本中少見，使西臺神話得以探討更深層的主題：被安撫不等於被療癒——需要專門的巫術儀式來徹底驅散怒氣。這也讓西臺神話成為研究古代心理治療概念的重要文獻來源。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Gary Beckman, *Hittite Myths*, 1991.
 - Volkert Haas, *Geschichte der hethitischen Religion*, Brill, 1994.

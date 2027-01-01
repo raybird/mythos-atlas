@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: slavic
+layer: synthesis
+---
 # 斯拉夫白神與黑神：Belobog-Chernobog 二元論的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Comparative Analysis of Slavic Light-Dark Dualism
 
@@ -55,7 +62,7 @@ Ma'at（埃及秩序女神）與 Isfet（混沌）的對應提供了另一個視
 
 ibn Fadlan（10 世紀）的記述是 Belobog/Chernobog 最早的外部證據。他在《河上旅人記》中寫道：「他們（斯拉夫人）在地上立兩根木柱，一根頂端有一個頭像（belo，白的），另一根有一個頭像（cherno，黑的）。白的代表他們的幸福之神，黑的代表他們的不幸之神。」然而，這一證據的可靠性存在爭議——有學者認為 ibn Fadlan 可能將斯拉夫的 Perun/Veles 二元對立誤讀為 Belobog/Chernobog。目前考古學尚未發現明確的 Belobog 或 Chernobog 神像，這使得兩位神祇的歷史真實性成為斯拉夫宗教研究中最爭議的問題之一。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - ibn Fadlan《河上旅人記》（Risāla）——10 世紀斯拉夫宗教記述
 - Gimbutas, M.《古代斯拉夫的宗教》——Belobog/Chernobog 章節

@@ -1,3 +1,9 @@
+---
+type: god
+culture: siberian
+layer: sourced
+verification: unverified
+---
 # Kaltes（卡爾塔絲）
 
 - **文化：** 西伯利亞神話（漢特－曼西／奧布烏戈爾）

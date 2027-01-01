@@ -1,3 +1,9 @@
+---
+type: story
+culture: hindu
+layer: sourced
+verification: unverified
+---
 # 象神Ganesh由來：斬首與智慧之神的誕生
 
 - **文化：** 印度神話 (Hindu Mythology)

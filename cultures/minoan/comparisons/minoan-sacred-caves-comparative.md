@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: minoan
+layer: synthesis
+---
 # 聖窟——米諾斯神聖洞穴與跨文化洞穴崇拜比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、導論
 
@@ -54,7 +61,7 @@
 
 從克里特島的聖洞到瑪雅的冥界通道，從印加的大地子宮到中國的洞窟佛寺，洞穴的跨文化神話學揭示了人類對「地下空間」一致而深層的宗教想像。洞穴是大地開口的起點，是秘密的守護者，是出生與死亡的並存空間。米諾斯人對洞穴的獨特態度——不接受改造、不建造圍牆、不將神聖物與自然岩層分離——使他們的聖洞成為古代洞穴崇拜中最接近「大地作為神」的原始形態。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Faure, P. (1964). *Fonctions des cavernes crétoises*. Paris: de Boccard.（米諾斯洞穴的功能分類經典）
 - Rutkowski, B. (1972). *Cult Places in the Aegean World*. Warsaw: Polish Academy of Sciences.

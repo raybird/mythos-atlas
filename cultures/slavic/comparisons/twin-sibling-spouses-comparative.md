@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: slavic
+layer: synthesis
+---
 # 孿生兄妹神婚：禁忌之愛與宇宙秩序的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Comparative Analysis of Divine Twin-Sibling Marriages
 
@@ -31,7 +38,7 @@
 
 孿生兄妹神婚的跨文化比較顯示，亂倫母題在神話中具有明確的雙重性：它在創世敘事中是神聖的繁衍技術，在世界秩序確立後則成為必須制裁的禁忌。斯拉夫庫帕拉與科斯特羅馬的溺亡，正處於這兩種邏輯的轉折點，因而同時具備創世神話的宇宙規模與悲劇神話的倫理張力。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Eliade, M. *A History of Religious Ideas*, Vol. 1. University of Chicago Press, 1978（聖婚與季節神學）
 - Puhvel, J. *Comparative Mythology*. Johns Hopkins University Press, 1987（雅瑪／雅米與伊瑪／伊梅的比較）

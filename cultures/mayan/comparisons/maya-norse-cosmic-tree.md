@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 馬雅世界樹與北歐世界樹：跨文化宇宙樹比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較概述
 
@@ -60,7 +67,7 @@
 
 最保守的解釋認為，兩棵世界樹是獨立發展的——它們的相似性來自功能需求（連結三界）與自然環境的共同啟發（大型樹木在兩種環境中都很常見）。馬雅的 Ceiba 是真實存在的樹種，北歐的 Yggdrasil 也有其自然原型。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Eliade, Mircea. *The Sacred and the Profane: The Nature of Religion*. Harcourt, 1959.
 - Freidel, David, Linda Schele, and Joy Parker. *Maya Cosmos: Three Thousand Years on the Shaman's Path*. William Morrow, 1993.

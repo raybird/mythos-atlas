@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: aboriginal
+layer: synthesis
+---
 # 月之死與再生：澳洲月亮神話的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 澳洲原住民神話 (Aboriginal Australian Mythology)
 
@@ -57,7 +64,7 @@
 - [星空與天文跨文化比較](aboriginal-astronomy-cross-cultural.md)
 - [月神與月亮神話](../../../themes/lunar-deities.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Spencer, Baldwin & Gillen, Francis J. *The Native Tribes of Central Australia*. London: Macmillan, 1899.
 2. Strehlow, Carl. *Die Aranda- und Loritja-Stämme in Zentral-Australien*. Frankfurt: Städtisches Völker-Museum, 1907.

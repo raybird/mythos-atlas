@@ -1,3 +1,9 @@
+---
+type: god
+culture: ainu
+layer: sourced
+verification: unverified
+---
 # 努薩科爾卡穆伊 (Nusa-kor-kamuy) — 愛努祭棒之神
 
 - **文化：** 愛努神話 (Ainu Mythology)

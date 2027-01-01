@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 泥土造人神話的跨文化比較 (Comparative Study: Creation of Humans from Clay)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -46,7 +53,7 @@ Obatala 因自己的失誤而成為殘疾者的守護神——這是一種深刻
 
 約魯巴神話中造人任務最終由 Obatala 轉移給 Oduduwa——這與其他文化中「單一創造者」的模式不同，反映了約魯巴社會的雙重權力結構（宗教權威與世俗王權的分立）。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《約魯巴創世神話》(J. Omosade Awolalu, 1979)
 - 《中國古代神話》(袁珂, 1985)

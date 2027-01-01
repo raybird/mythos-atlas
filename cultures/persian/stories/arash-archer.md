@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 阿拉什的弓箭——波斯國界的傳奇
 
 - **文化：** 波斯神話（伊朗）

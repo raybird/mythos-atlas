@@ -1,3 +1,9 @@
+---
+type: god
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # Oro — 正義、森林與天譴之神
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

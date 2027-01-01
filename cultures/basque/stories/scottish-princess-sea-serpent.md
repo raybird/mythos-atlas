@@ -1,3 +1,9 @@
+---
+type: story
+culture: basque
+layer: sourced
+verification: unverified
+---
 # 蘇格蘭公主與海蛇：白色領主的誕生 (The Scottish Princess and the Sea Serpent)
 
 - **文化：** 巴斯克神話 (Basque Mythology)

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 飲食禁忌的宇宙觀：跨文化神話中的食物禁令比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Food Taboos: Dietary Prohibitions and Cosmic Order in World Mythology
 
@@ -94,7 +100,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Douglas, Mary. *Purity and Danger: An Analysis of Concepts of Pollution and Taboo*. London: Routledge & Kegan Paul, 1966.（尤其第3章 "The Abominations of Leviticus"）
 - Douglas, Mary. *Leviticus as Literature*. Oxford: Oxford University Press, 1999.

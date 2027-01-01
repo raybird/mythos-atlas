@@ -1,3 +1,9 @@
+---
+type: god
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # 塔洛斯 (Talos) — 克里特的青銅守護巨人
 
 - **文化：** 米諾斯／希臘神話 (Minoan / Greek Mythology)

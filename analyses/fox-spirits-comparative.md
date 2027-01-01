@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 狐神話跨文化比較分析：變形、媚惑與靈性中介
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Fox Spirits Across Cultures: Shapeshifting, Seduction, and Spiritual Mediation
 
@@ -93,7 +99,7 @@
 | 狐的語言禁忌 | 不直呼狐仙名 | 少數區域禁忌 | 無 | 列那狐稱「師父」 | 無 |
 | 狐與火關聯 | 狐火（鬼火傳說） | 狐火（kitsunebi） | 火狐（bul-yeowoo） | 狐尾觸火傳說 | 狐贈火神話 |
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - 大江匡房（1107/1998）。《狐媚記》。東京：勉誠出版。
 - 白居易（9世紀）。〈古冢狐〉。《白氏長慶集》。

@@ -1,3 +1,9 @@
+---
+type: story
+culture: etruscan
+layer: sourced
+verification: unverified
+---
 # 希爾皮·索拉尼的狼祭火行 (The Fire-Walk of the Hirpi Sorani)
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)

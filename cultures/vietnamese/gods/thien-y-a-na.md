@@ -1,3 +1,9 @@
+---
+type: god
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # 天依阿那（Thiên Y A Na）— 占婆母神波·那加的越化形象
 
 - **文化：** 越南神話 (Vietnamese Mythology)

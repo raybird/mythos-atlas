@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 罌粟之眠：罌粟、睡眠與遺忘的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Sleep of the Poppy: Poppy, Sleep, and Oblivion in Cross-Cultural Myth
 
@@ -81,7 +87,7 @@
 
 三條否定性結論：**其一，罌粟不是「毒品」的原始符號**——在克里特、希臘、中國本草與斯拉夫葬俗中，它首先是療癒、安眠、食療與邊界管理的技術；把罌粟等同於毒品，是十九世紀殖民貿易與二十世紀國際管制共同製造的近代壓縮，而不是它的原義。**其二，「虞美人＝罌粟」的混淆不是無知，而是命名學的歷史分層**——P. rhoeas 與 P. somniferum 同屬不同種，中文用「虞美人」承接血的故事、用「罌粟」承接毒的風險；李時珍的「當俟博訪」是分類學的誠實，後世的混用則是名字先於植物抵達的必然結果。**其三，現代的止痛革命與禁毒體制重分配了歸因，卻沒有取消意義負荷**——嗎啡把「眠」從神的手裡移到分子的手裡，公約把「毒」從植物的手裡移到國家的手裡；但十一月的紅花仍然要求我們記住死者，醫院的泵仍然替我們刪除痛感——**神話檔案沒有關閉，它只是換了兩個部門繼續營業**。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Heraklion Archaeological Museum, "Figurine of goddess with upraised arms (the 'Poppy Goddess')", Gazi, 1300–1200 BC, Heraklion, Crete。
 2. H. Askitopoulou, I. A. Ramoutsaki & E. Konsolaki, "Archaeological Evidence on the Use of Opium in the Minoan World", *International Congress Series* 1242 (2002): 23–29。

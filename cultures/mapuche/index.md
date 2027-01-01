@@ -1,3 +1,10 @@
+---
+type: culture
+culture: mapuche
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 馬普切神話 (Mapuche (Araucanian) Mythology)
 
 - **區域：** 南美洲—智利/阿根廷

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: baltic
+layer: synthesis
+---
 # Saulė太陽船：跨文化太陽運具比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 波羅的神話 (Baltic Mythology)
 - **比較對象：** 希臘、埃及、印度、北歐、斯拉夫、中國神話
@@ -27,7 +34,7 @@
 
 Saulė 的節日——Rasa 或 Joninės（夏至）——是波羅的海民族最盛大的節日之一，人們點燃篝火、舉行婚禮、採集藥草、跳過營火以祈求健康與豐收。此傳統與世界各地的夏至節慶（如北歐 Midsummer、中國端午？）形成跨文化對應。冬至（Kūčios）時 Saulė 被認為「重生」——家庭以十二道菜（象徵十二個月）進行聖餐，等待光明的回歸。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 拉脫維亞 Dainas（Saulė 主題民謠）
 - Marija Gimbutas《The Language of the Goddess》

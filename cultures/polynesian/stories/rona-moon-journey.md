@@ -1,3 +1,9 @@
+---
+type: story
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # 羅娜的月亮旅程 (Rona's Journey to the Moon)
 
 - **文化：** 波利尼西亞神話——毛利傳統 (Polynesian Mythology — Māori Tradition)

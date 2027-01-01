@@ -1,3 +1,9 @@
+---
+type: story
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # 宙斯誕生於克里特——聖洞中的雷神嬰兒
 
 - **文化：** 米諾斯／希臘神話 (Minoan / Greek Mythology)

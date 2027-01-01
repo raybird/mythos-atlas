@@ -1,3 +1,9 @@
+---
+type: story
+culture: sami
+layer: sourced
+verification: unverified
+---
 # 天釘與寰柱：薩米北極星、世界支柱與帳篷形天空的樞軸
 
 - **文化：** 薩米神話 (Sámi Mythology)

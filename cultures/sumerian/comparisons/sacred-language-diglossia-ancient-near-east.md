@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 神聖語言的雙層結構：蘇美語在古美索不達米亞的祭儀存活比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 摘要
 
@@ -35,7 +42,7 @@
 
 蘇美語、拉丁語、梵語、古教會斯拉夫語、聖經希伯來語與埃及語的共同點在於：它們都經歷了口語滅絕但持續使用的階段。它們的「死亡」永遠不是徹底的消滅——而是轉變為專屬於書寫與神聖的聽覺記憶。對這些語言的掌握成為進入知識權力階層的唯一途徑，因此掌握語言本身即是權力的展現。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Cooper, J. S. (1973). "Sumerian and Akkadian in Royal Inscriptions." *Assyriological Studies*, 20, 3–19.
 2. Michalowski, P. (2006). "The Lives of the Sumerian Language." In S. L. Sanders (Ed.), *Margins of Writing, Origins of Cultures* (pp. 159–186). University of Chicago Press.

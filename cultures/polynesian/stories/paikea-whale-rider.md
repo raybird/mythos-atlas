@@ -1,3 +1,9 @@
+---
+type: story
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # Paikea 鯨騎：從海浪到祖先的遷徙
 
 - **文化：** 毛利（Māori，Aotearoa／紐西蘭）波利尼西亞傳統

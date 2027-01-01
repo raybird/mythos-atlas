@@ -1,3 +1,9 @@
+---
+type: story
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # 釋放之歌（The Song of Release）
 
 - **文化：** 赫梯／胡里安神話（Hittite/Hurrian Mythology）

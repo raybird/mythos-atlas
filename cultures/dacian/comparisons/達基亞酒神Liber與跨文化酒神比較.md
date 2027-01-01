@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: dacian
+layer: synthesis
+---
 # 達基亞酒神 Liber Pater 與跨文化酒神比較 (Liber Pater of Dacia in Cross-Cultural Perspective)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 達基亞/羅馬尼亞神話 (Dacian/Romanian Mythology)
 
@@ -44,7 +51,7 @@ Liber Pater 是達基亞酒神信仰的羅馬化形式，與希臘狄奧尼索�
 
 達基亞酒神 Liber Pater 的核心特殊性在於三重融合：義大利 Liber 的解放與平民性格、希臘狄奧尼索斯的祕儀與狂喜、以及本土 Zalmoxis 不死教義的冥界與王權。它證明羅馬化絕非單向的文化輸入——羅馬神名之下，可能包裹著根植更深的本土神聖傳統，而酒神正是觀察此雙向融合的最佳稜鏡。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Călărăşanu, Valeriu D.「Însemnări privind relaţia regalităţii geto-dacice cu sacerdoţiul dionisiac」, Acta Centri Lucusiensis
 - Popescu, C. & Popescu, M. "Le culte de Liber Pater en Dacie romaine", TD XVI (1995)

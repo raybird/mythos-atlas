@@ -1,3 +1,9 @@
+---
+type: story
+culture: philippine
+layer: sourced
+verification: unverified
+---
 # 馬容火山傳說——達拉岡·馬加永與潘加諾龍的悲戀
 
 - **文化：** 菲律賓神話（比科爾地區）

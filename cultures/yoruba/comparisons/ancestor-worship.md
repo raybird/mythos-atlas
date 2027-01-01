@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 跨文化祖先崇拜比較 (Ancestor Worship Across Cultures)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -40,7 +47,7 @@
 
 如同奧里沙崇拜，Egungun 也在跨大西洋奴隸貿易中被帶至美洲。在古巴、巴西與千里達的非洲裔社區中，Egungun 面具舞會仍然上演——然而由於奴隸制度的文化斷裂，部分細節與西非原鄉版本已有差異。這種「有延續的斷裂」使 Egungun 成為研究跨文化文化適應 (Acculturation) 的絕佳案例。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《約魯巴的祖先崇拜：Egungun 傳統》(John Pemberton III, 1995)
 - 《中國的祖先崇拜》(Emily M. Ahern, 1973)

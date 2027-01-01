@@ -1,3 +1,9 @@
+---
+type: story
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # 哈圖西里三世自辯書：伊什塔爾的夢與王權的神聖裁決（The Apology of Ḫattušili III）
 
 - **文化：** 赫梯神話（Hittite/Hurrian Mythology）

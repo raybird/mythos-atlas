@@ -1,3 +1,9 @@
+---
+type: god
+culture: pre-islamic-arabian
+layer: sourced
+verification: unverified
+---
 # Allah（前伊斯蘭時期的至高造物主）
 
 - **文化：** 前伊斯蘭阿拉伯神話 (Pre-Islamic Arabian Mythology)

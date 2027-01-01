@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 山羊與公羊：跨文化神話中羊類象徵的比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Goat and Ram in World Mythology: A Cross-Cultural Symbolic Analysis
 
@@ -148,7 +154,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. **Bremmer, Jan N.** (2006). "The Myth of the Golden Fleece." *Journal of Ancient Near Eastern Religions*, Vol. 6, pp. 9-27. ——對金羊毛神話的希臘與赫梯源頭之權威分析。
 

@@ -1,3 +1,9 @@
+---
+type: god
+culture: inuit
+layer: sourced
+verification: unverified
+---
 # Ataksak — 格陵蘭天空創造女神
 
 Ataksak（阿塔克薩克）是格陵蘭因紐特神話中的天空女神，屬「上方世界」的創造性力量。她的形象幽微而莊嚴——她不似海洋之母 Sedna 那般有人格的悲劇敘事，而是作為蒼穹、星辰與原初秩序的化身被銘記。在格陵蘭口傳中，Ataksak 與天穹的張開、季節的節律以及「高處之物」的神聖性相關，是極地宇宙觀中「上層三界」的女性主宰。

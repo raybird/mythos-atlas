@@ -1,3 +1,9 @@
+---
+type: god
+culture: baltic
+layer: sourced
+verification: unverified
+---
 # Teliavelis (特勒雅韋利斯)
 
 - **文化：** 波羅的神話 (Baltic (Lithuanian) Mythology)

@@ -1,3 +1,9 @@
+---
+type: god
+culture: scythian
+layer: sourced
+verification: unverified
+---
 # Aspandios — 雷電戰神
 
 - **文化：** 斯基泰神話 (Scythian Mythology)

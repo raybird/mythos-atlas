@@ -1,3 +1,9 @@
+---
+type: story
+culture: tibetan
+layer: sourced
+verification: unverified
+---
 # 四和合友（Four Harmonious Friends）— 以年資為序的互助寓言
 
 - **文化：** 西藏神話 (Tibetan Mythology)

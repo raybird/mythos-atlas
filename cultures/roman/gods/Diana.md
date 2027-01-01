@@ -1,3 +1,9 @@
+---
+type: god
+culture: roman
+layer: sourced
+verification: unverified
+---
 # Diana — 羅馬狩獵與月亮女神
 
 Diana（黛安娜）是羅馬神話中的狩獵女神、月亮女神與自然守護者，對應希臘 Artemis。她在羅馬具有比希臘版本更鮮明的平民色彩——Diana 被視為奴隸、平民與下層階級的保護神，其聖所阿里西亞（Aricia）的內米湖畔（Lake Nemi）祭司制度（Rex Nemorensis，林中王）是羅馬宗教中最獨特的制度之一。

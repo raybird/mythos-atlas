@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 兔與野兔神話：月影、騙子與自我奉獻
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、一種動物，三類故事
 
@@ -90,7 +96,7 @@ George Ewart Evans 與 David Thomson 的《The Leaping Hare》從博物學、獵
 
 兔的神話沒有單一核心。月兔表彰或記錄一件往事，騙子兔讓弱者發聲，靈異的野兔標記日常生活中的禁忌。分類之後，比較才不致把一切歸為「月亮與豐產」。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Layard, John. *The Lady of the Hare*. Faber and Faber, 1944.
 2. Evans, George Ewart, and David Thomson. *The Leaping Hare*. Faber, 1972.

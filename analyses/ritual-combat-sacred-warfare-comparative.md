@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖格鬥——儀式性戰鬥的跨文化比較神話學分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Ritual Combat and Sacred Warfare: A Cross-Cultural Comparative Analysis
 
@@ -116,7 +122,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Schele, L. & Freidel, D. (1990). *A Forest of Kings: The Untold Story of the Ancient Maya*. William Morrow.
 2. Scarborough, V.L. & Wilcox, D.R. (Eds.). (1991). *The Mesoamerican Ballgame*. University of Arizona Press.

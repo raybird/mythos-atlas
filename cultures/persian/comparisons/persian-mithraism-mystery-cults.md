@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: persian
+layer: synthesis
+---
 # 波斯密特拉與羅馬神秘宗教 (Persian Mithraism and Roman Mystery Cults)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **比較文化：** 波斯神話 (Persian / Zoroastrian Mythology) ↔ 羅馬帝國密特拉教 (Roman Mithraism)
 
@@ -78,7 +85,7 @@
 - 克萊門特（Clement of Alexandria）《雜記》(Stromata) ——早期基督教對密特拉教的批評
 - 奧利金（Origen）《反克爾塞斯》(Contra Celsum) ——記錄密特拉教的儀式
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - 《阿維斯塔》〈密特拉·耶什特〉(Mithra Yasht, Yasht 10)
 - Beck, Roger. *The Religion of the Mithras Liturgy*. Oxford: Oxford University Press, 2011

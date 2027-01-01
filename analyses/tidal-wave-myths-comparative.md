@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 潮汐與波濤：海之呼吸的跨文化神話比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Tidal and Wave Myths: The Breathing of the Sea Across Cultures
 
@@ -89,7 +95,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Snorri Sturluson. *Prose Edda* (c. 1220). Skáldskaparmál.（Ægir 與 Rán 的九位浪女之名與象徵）
 2. *Poetic Edda*. Lokasenna.（Ægir 宴會與諸神的對話場景）

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 月經禁忌與月經起源神話跨文化比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Menstrual Taboos and Origin Myths in World Mythology: A Comparative Analysis
 
@@ -66,7 +72,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Buckley, T. & Gottlieb, A. (eds.). (1988). *Blood Magic: The Anthropology of Menstruation*. Berkeley: University of California Press.
 - Knight, C. (1988). "Menstrual Synchrony and the Australian Rainbow Snake." In Buckley & Gottlieb (eds.), *Blood Magic*, pp. 232–255.

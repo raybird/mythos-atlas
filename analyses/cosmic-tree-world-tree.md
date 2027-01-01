@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 宇宙樹：三界垂直軸心的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Cosmic Tree: A Cross-Cultural Study of the World Tree as Axis Mundi
 
@@ -134,7 +140,7 @@ Yggdrasil 亦與奧丁的啟蒙儀式直接相關：奧丁「掛在風吹動的�
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Campbell, J. (1949). *The Hero with a Thousand Faces*. New York: Pantheon Books.
 2. Eliade, M. (1951). *Le Chamanisme et les techniques archaïques de l'extase*. Paris: Payot.

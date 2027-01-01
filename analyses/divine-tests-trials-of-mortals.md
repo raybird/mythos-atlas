@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖試煉：諸神對凡人的跨文化考驗母題
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **主題：** 諸神以苦難、誘惑與不可能的任務考驗凡人的跨文化神話母題（Divine Tests and Trials of Mortals: A Cross-Cultural Analysis）
 - **分析範圍：** 希伯來、希臘、美索不達米亞、印度（印度教／佛教）、北歐、埃及、中國，共七大文化傳統
@@ -76,7 +82,7 @@
 
 **（四）復原與超越的分野。** 復原型試煉（約伯、奧德修斯）維持了現存秩序：義人恢復原狀，宇宙結構未變。超越型試煉（施毘王、孫悟空）則改變了受試者的存在狀態本身——從凡人到菩薩、從妖猴到佛。這兩種模式反映了不同文明對「苦難的意義」的根本分歧：苦難是需要被「恢復」的異常，還是需要被「超越」的必經之路？
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Clarke, Benjamin. "Misery Loves Company: A Comparative Analysis of Theodicy Literature in Ancient Mesopotamia and Israel." *Intermountain West Journal of Religious Studies* 2 (2018): 80-97.
 2. Pope, Marvin H. *Job: Introduction, Translation, and Notes*. Anchor Bible 15. Garden City, NY: Doubleday, 1965.

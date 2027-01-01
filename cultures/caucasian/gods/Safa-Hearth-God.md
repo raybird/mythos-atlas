@@ -1,3 +1,9 @@
+---
+type: god
+culture: caucasian
+layer: sourced
+verification: unverified
+---
 # Safa（薩法）— 爐灶與誓言之神
 
 - **文化：** 高加索神話 — 納爾特史詩（Caucasian, Ossetian/Circassian Mythology）

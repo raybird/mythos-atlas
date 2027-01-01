@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: phoenician
+layer: synthesis
+---
 # 腓尼基海神亞姆與日本海神綿津見的跨文化比較：海洋混沌與秩序邊界
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較：迦南 Yam（亞姆）vs 日本 Watatsumi（綿津見）
 
@@ -41,7 +48,7 @@ Yam 是「世界邊界的海洋」——祂的力量在於吞噬陸地與拆除�
 
 Watatsumi 的海洋則是「通往異界的通道」——浦島太郎訪問 Watatsumi 的龍宮，象徵海洋是另一個世界的入口而非威脅。日本神話中的海洋不吞噬陸地，而是連結列島與不可見的彼方。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Smith, Mark S. *The Ugaritic Baal Cycle*. Brill, 1994.
 - Mark, Joshua J. "Yam: The Canaanite Sea God." *World History Encyclopedia*, 2021.

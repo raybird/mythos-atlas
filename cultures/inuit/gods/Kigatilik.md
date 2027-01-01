@@ -1,3 +1,9 @@
+---
+type: god
+culture: inuit
+layer: sourced
+verification: unverified
+---
 # Kigatilik — 噬薩滿者（the Shaman-Slayer）
 
 - **文化：** 因紐特神話（Inuit Mythology）

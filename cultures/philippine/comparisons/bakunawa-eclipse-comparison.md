@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: philippine
+layer: synthesis
+---
 # 巴庫納瓦與吞月神話的全球比較 (Bakunawa and Global Eclipse Serpent Myths)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 菲律賓神話 (Philippine Mythology)
 
@@ -42,7 +49,7 @@ Bakunawa 在吞月怪物中的獨特處在於牠的主要目標是月亮而非�
 
 Bakunawa 不是菲律賓獨有的神話——牠屬於全球廣泛分布的「天蝕怪物」類型，與中國的天狗、印度的羅睺、馬雅的月蝕美洲豹共享「怪物吞噬天體—人類以噪音干預」的核心結構。但 Bakunawa 作為海蛇吞月的形象，賦予了菲律賓版本獨特的海洋文化色彩。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Jocano, F.L. *Philippine Mythology*, 1969
 - Demetrio, F.R. *Encyclopedia of Philippine Folk Beliefs and Customs*, 1990（月蝕條目）

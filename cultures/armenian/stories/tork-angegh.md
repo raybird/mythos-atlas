@@ -1,3 +1,10 @@
+---
+type: story
+culture: armenian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 巨力的托爾克·安格（Տորք Անգեղ）
 
 - **文化：** 亞美尼亞神話（Armenian Mythology）

@@ -1,3 +1,9 @@
+---
+type: story
+culture: dacian
+layer: sourced
+verification: unverified
+---
 # Kogaionon 聖山的奧秘 (The Mystery of Mount Kogaionon)
 
 - **文化：** 達基亞/羅馬尼亞神話 (Dacian/Romanian Mythology)

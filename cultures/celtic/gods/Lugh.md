@@ -1,3 +1,10 @@
+---
+type: god
+culture: celtic
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 盧格 (Lugh)
 
 - **文化：** 愛爾蘭神話

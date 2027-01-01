@@ -1,3 +1,9 @@
+---
+type: story
+culture: philippine
+layer: sourced
+verification: unverified
+---
 # 坎拉翁的傳說：火山女神與霧中的王國 (The Legend of Kanlaon: The Volcano Goddess and the Kingdom in the Mist)
 
 - **文化：** 菲律賓神話——米沙鄢 (Visayan Mythology)

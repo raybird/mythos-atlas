@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 跨文化比較：宇宙層級——世界的垂直結構
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -63,7 +70,7 @@
 
 瑪雅體系與北歐最接近（世界樹、關卡冥界），與印度—佛教體系差異最大（輪迴 vs 線性消散）。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Freidel, David, Linda Schele & Joy Parker. *Maya Cosmos: Three Thousand Years on the Shaman's Path*. William Morrow, 1993.
 - Tedlock, Dennis. *Popol Vuh: The Mayan Book of the Dawn of Life*. Simon & Schuster, 1996.

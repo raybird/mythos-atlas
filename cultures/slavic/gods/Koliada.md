@@ -1,3 +1,9 @@
+---
+type: god
+culture: slavic
+layer: sourced
+verification: unverified
+---
 # 科利亞達 (Koliada / Коляда)
 
 - **文化：** 斯拉夫神話 (Slavic Mythology)

@@ -1,3 +1,9 @@
+---
+type: god
+culture: indigenous-americas
+layer: sourced
+verification: unverified
+---
 # Glooscap — 華巴納基的文化英雄與變形者
 
 - **文化：** 美洲原住民神話 (Indigenous Americas Mythology) — 華巴納基聯盟（Wabanaki Confederacy）

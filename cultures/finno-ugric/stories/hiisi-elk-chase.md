@@ -1,3 +1,9 @@
+---
+type: story
+culture: finno-ugric
+layer: sourced
+verification: unverified
+---
 # 希伊西的麋鹿：無法被捕捉的森林幻影
 
 - **文化：** 芬蘭—烏戈爾神話（Finno-Ugric / Finnish Mythology）

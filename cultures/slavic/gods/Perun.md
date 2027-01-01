@@ -1,3 +1,10 @@
+---
+type: god
+culture: slavic
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Perun（佩倫）— 東斯拉夫的雷神
 
 - **文化：** 斯拉夫神話 (Slavic Mythology)

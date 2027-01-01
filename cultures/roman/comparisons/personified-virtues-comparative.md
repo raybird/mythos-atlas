@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: roman
+layer: synthesis
+---
 # 德行神格化跨文化比較：把「應然」變成神
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 羅馬宗教最鮮明的特色之一，是把抽象的倫理德性轉化為可祭祀、可發願、可鑄幣的神祇——Pietas（虔敬）、Fides（信義）、Virtus（勇武）、Concordia（和睦）、Salus（安康）、Spes（希望）、Victoria（勝利）皆有神廟與節日。這種「德行神格化」並非羅馬獨創，但羅馬將其推展到制度化、政治化的極致。本篇比較六種文明如何把「人應如何生活」的應然命題，轉化為可以崇拜的實然對象。
 
@@ -28,7 +35,7 @@
 
 德行神格化是各文明回應同一問題的不同方案：「規範如何獲得超越人類意志的效力？」羅馬以具象神祇與國家祀典作答，埃及、波斯以宇宙原則作答，中國以「天命—德」的政治哲學作答。比較之下，羅馬方案的獨特處在於把倫理、政治與宗教完全縫合——德行不是神的性格，而是神本身。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Clark, A.J. *Divine Qualities: Cult and Community in Republican Rome*. Oxford University Press, 2007
 - Fears, J.R. "The Cult of Virtues and Roman Imperial Ideology". *Aufstieg und Niedergang der römischen Welt* II.17.2, pp 827-948, 1981

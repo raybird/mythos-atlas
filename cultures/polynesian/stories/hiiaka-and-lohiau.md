@@ -1,3 +1,9 @@
+---
+type: story
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # 希伊阿卡與洛希奧 — 越過生死與嫉妒的旅程
 
 - **文化：** 波利尼西亞神話 (Polynesian Mythology) — 夏威夷傳統

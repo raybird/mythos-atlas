@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: siberian
+layer: synthesis
+---
 # 薩滿入門疾病跨文化比較：靈性召喚的身體劇場
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -38,7 +45,7 @@
 
 薩滿入門疾病的跨文化比較顯示：無論是西伯利亞的骨肉更換、韓國的降神、琉球的祖先呼喚還是美亞的自願追尋，其核心敘事結構共享一個邏輯——**薩滿的力量來自死亡與重生的門檻經驗**。入門疾病是一種象徵性的死亡，經歷之後的恢復則是重生。不同的文化只是選擇了不同的「如何死而復生」的方式：被神靈殺死（西伯利亞）、被祖先佔據（韓國、琉球）、或通過植物迷幻自行跨越門檻（亞馬遜）。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Benedict, R. F. (1923). *The Concept of the Guardian Spirit in North America*. Menasha: American Anthropological Association.
 - Blacker, C. (1975). *The Catalpa Bow: A Study of Shamanistic Practices in Japan*. London: Allen & Unwin.

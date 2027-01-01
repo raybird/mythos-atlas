@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: maori
+layer: synthesis
+---
 # 跨文化比較：Hine-nui-te-pō 死亡女神與全球冥界神話
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -40,7 +47,7 @@ Hine-nui-te-pō、Persephone、Hel、伊邪那美、Yami（印度）皆為女性
 
 Hine-nui-te-pō 的神話特別強調死亡是不可逆的——Māui 的嘗試以死亡告終，Tāne 的呼喚沒有得到回應。在這一點上，毛利神話與北歐（Baldr 無法返回）、日本（伊邪那岐被石頭阻隔）站在一起，而與埃及（Osiris 每年重生、復活的期待）、希臘（Persephone 半年回歸）、印度（輪迴）形成鮮明對比。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Joseph Campbell《神話的意象》
 - Mircea Eliade《比較宗教的模式》

@@ -1,3 +1,9 @@
+---
+type: story
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # 椰子的起源 (The Origin of the Coconut — Polynesian Saga)
 
 - **文化：** 波利尼西亞神話——薩摩亞與太平洋傳統 (Samoan / Pan-Pacific Tradition)

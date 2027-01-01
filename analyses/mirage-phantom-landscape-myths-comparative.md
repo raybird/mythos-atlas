@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 海市蜃樓的神話學：跨文化幻景敘事比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Mirage Mythology: Phantom Landscapes in World Mythology
 
@@ -75,7 +81,7 @@ Helmut Tributsch 在其研究中更進一步提出：古代文明的大型地景
 
 5. **雙重歸因**：所有文明在解釋海市蜃樓時都經歷了從「神話歸因」到「理性歸因」的漸進轉變——但「神話歸因」從未被完全拋棄。中國自沈括開始懷疑「蛟蜃之氣」，歐洲自培根以來以光學解釋，伊斯蘭自伊本·海賽姆（Alhazen）開創實驗光學——然而 Fata Morgana 至今仍被稱為「仙境」，海市蜃樓仍保留著「蜃」的名字。神話和科學在此共存於語言的化石層中。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Pinney, C. (2024). *The Waterless Sea: A Curious History of Mirages*. University of Chicago Press.
 2. Tributsch, H. (2023). "Mirages: Prototypes for Religion and Mythology." *Journal of Anthropological Research*, 79(3), 312-335.

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 穀物與麵包——跨文化神話中小麥、大麥與烘培的神聖起源
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Sacred Grain and Bread in World Mythology: Wheat, Barley and the Divine Gift of Agriculture
 
@@ -79,7 +85,7 @@
 
 在跨文化比較視野下，所有穀物神話共享一個核心命題：**人類不能憑自己的力量取得穀物——它必須由神靈或文化英雄賜予，而且這份禮物總是帶著條件。** 這個條件可能是道德要求（希臘的熱情待客、以色列的安息日休息）、季節法則（埃及的尼羅河節律）或政治秩序（中國的敬天法祖、周人的世襲農政）。穀物神話說到底，是一部關於人類與土地、人類與神靈之間契約的敘事。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Homeric *Hymn to Demeter*. Trans. Diane Rayor. University of California Press, 2004.
 - Frazer, James George. *The Golden Bough: Adonis, Attis, Osiris*. Macmillan, 1906.

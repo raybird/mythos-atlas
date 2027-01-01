@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: basque
+layer: synthesis
+---
 # 夜襲者：跨文化睡眠癱瘓與噩夢之靈比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Comparative Analysis of Nightmare and Sleep Paralysis Spirits
 
@@ -70,7 +77,7 @@
 
 睡眠癱瘓之靈是人類神話中最「身體化」的跨文化母題之一。從巴斯克的英古馬、日耳曼的馬爾、拉丁的因庫布斯、中國的鬼壓床、日本的金縛、紐芬蘭的老巫婆到泰國的昏睡鬼，七個傳統以驚人的一致性，將同一生理現象詮釋為「夜間襲擊」。此案例證明：神話並非純粹的文化建構，而是人類大腦面對真實身體經驗時，以文化語言做出的集體詮釋。當我們在午夜驚醒而無法動彈時，我們並不孤單——數千年來，人類都曾以各自的神話，與那個「壓在胸口的夜襲者」搏鬥。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Hufford, D. (1982). *The Terror That Comes in the Night: An Experience-Centered Study of Supernatural Assault Traditions*. Philadelphia: University of Pennsylvania Press.（紐芬蘭老巫婆與跨文化夜襲研究的經典）
 - Barandiarán, J.M. de (1973). *Mitología Vasca*. Madrid: Editorial Txertoa.（英古馬）

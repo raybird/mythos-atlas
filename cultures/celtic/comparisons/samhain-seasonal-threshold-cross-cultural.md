@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: celtic
+layer: synthesis
+---
 # 歲末之門——Samhain 與凱爾特季節門檻的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 凱爾特（Celtic／Goidelic & Brythonic）
 - **體裁：** 季節祭儀跨文化比較（comparative ritual calendar）
@@ -67,7 +74,7 @@ Samhain 在歷史上經歷了兩次意義轉化。第一次是基督教的吸納
 
 - [凱爾特神話](../index.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Frazer, James George. *The Golden Bough*. Macmillan, 1890（季節門檻與死亡—再生儀式）。
 - Eliade, Mircea. *The Myth of the Eternal Return*. Princeton University Press, 1954（歲末儀式與宇宙更新）。

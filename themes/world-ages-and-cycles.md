@@ -1,3 +1,9 @@
+---
+type: theme
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 宇宙紀元與世界循環
 ## World Ages and Cosmic Cycles
 

@@ -1,3 +1,10 @@
+---
+type: god
+culture: sami
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Madderakka（Máttaráhkká）— 薩米的生育女神與三個女兒
 
 - **文化：** 薩米神話 (Sámi Mythology)

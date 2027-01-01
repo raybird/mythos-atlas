@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神話中的正義與律法：跨文化比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -105,7 +111,7 @@
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Assmann, Jan. *Ma'at: Gerechtigkeit und Unsterblichkeit im Alten Ägypten*. München: Beck, 1990.
 - Black, Jeremy, and Anthony Green. *Gods, Demons and Symbols of Ancient Mesopotamia*. London: British Museum Press, 1998.

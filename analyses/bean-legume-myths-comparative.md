@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 來自幽冥的豆粒：豆類的生死象徵與跨文化神話比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Beans from the Underworld: A Cross-Cultural Study of Legume Symbolism
 
@@ -115,7 +121,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. 奧維德（Ovid）. 《歲時記》（*Fasti*）V.419–443（勒姆利亞節）。Boyle, A. J. & Woodard, R. D. 英譯本，Penguin Classics。
 2. 希羅多德（Herodotus）. 《歷史》（*Histories*）II.37。Godley, A. D. 英譯，Loeb Classical Library。

@@ -1,3 +1,9 @@
+---
+type: story
+culture: incan
+layer: sourced
+verification: unverified
+---
 # 卡特基爾神諭與阿塔瓦爾帕的怒火
 
 - **文化：** 印加神話（Incan Mythology）— 內戰末年（約 1532 年）

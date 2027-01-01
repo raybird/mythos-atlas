@@ -1,3 +1,9 @@
+---
+type: story
+culture: slavic
+layer: sourced
+verification: unverified
+---
 # 基捷日湖畔的隱形城市 — 斯拉夫末世傳說
 
 ## 故事背景

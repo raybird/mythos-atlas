@@ -1,3 +1,9 @@
+---
+type: story
+culture: sami
+layer: sourced
+verification: unverified
+---
 # 薩米盜火傳說 — 弱小少年與巨人的火種
 
 - **文化：** 薩米神話（Sámi Mythology）

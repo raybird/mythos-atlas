@@ -1,3 +1,9 @@
+---
+type: story
+culture: roman
+layer: sourced
+verification: unverified
+---
 # Aeneas 的冥界之旅
 
 Aeneas 的冥界之旅（katabasis）是維吉爾《埃涅阿斯紀》第六卷的核心敘事，也是羅馬文學中最深刻的冥界描寫。此故事將特洛伊英雄 Aeneas 從庫麥（Cumae）的希臘巫女 Sibyl 引導，穿越地下世界，最終到達極樂原野（Elysium），在此遇見其父 Anchises，聆聽羅馬未來命運的預言。這段旅程不僅是個人尋根之旅，更是羅馬民族命運的神聖昭示。

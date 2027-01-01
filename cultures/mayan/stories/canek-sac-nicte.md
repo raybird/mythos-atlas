@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 卡內克與薩克·尼克特：白花與黑蛇的私奔 (Canek and Sac-Nicté: The Elopement of the White Flower)
 
 - **文化：** 馬雅神話 (Mayan Mythology) — 尤卡坦後古典期傳說（馬雅潘聯盟）

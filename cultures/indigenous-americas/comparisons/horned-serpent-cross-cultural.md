@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: indigenous-americas
+layer: synthesis
+---
 # 有角蛇神跨文化比較——水界巨蛇在各大文明中的象徵
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 美洲原住民神話 (Indigenous American Mythologies) 之跨文化比較
 
@@ -40,7 +47,7 @@
 
 有角蛇神不是北美獨有的奇觀，而是「水界巨蛇」這一世界性母題在北美的具體表現。透過與那伽、耶夢加得、提亞瑪特、龍王與堤豐的比較，我們看到蛇作為混沌象徵的恆常性，也看到北美版本特有的「寶石額飾」與「與雷鳥共存」的在地特徵。神話比較的價值正在於此：既發現人類想像力的共通結構，也辨識每個文明賦予同一象徵的獨特詮釋。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Bierhorst, John. *The Mythology of North America*. William Morrow, 1985.
 - Lévi-Strauss, Claude. *The Raw and the Cooked*（神話學卷一）. Harper & Row, 1969.

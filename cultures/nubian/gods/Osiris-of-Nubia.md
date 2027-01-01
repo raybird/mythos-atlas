@@ -1,3 +1,9 @@
+---
+type: god
+culture: nubian
+layer: sourced
+verification: unverified
+---
 # Osiris in Nubia — 努比亞語境下的歐西里斯
 
 - **文化：** 努比亞／庫什神話 (Nubian/Kushite Mythology)

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: roman
+layer: synthesis
+---
 # 跨文化比較：羅馬與希臘諸神的對應
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 羅馬人很早接觸義大利南部的希臘城市，逐步把自己的神與希臘神相配。對應表方便閱讀文學作品，卻不表示兩邊的神原本相同。
 
@@ -47,7 +54,7 @@ Apollo 在西元前五世紀因瘟疫而獲得神廟，一開始就以治病者�
 - [Apollo 比較](Apollo-greek-roman-comparative.md)
 - [伊特魯里亞影響](etruscan-influence.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Tacitus. *Germania* 43.
 - Caesar. *Gallic War* 6.17.

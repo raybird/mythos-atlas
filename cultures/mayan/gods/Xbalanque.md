@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # Xbalanque — 斯巴蘭克，英雄雙子之二
 
 Xbalanque（斯巴蘭克，意為「美洲虎太陽」或「暗處的美洲虎」）是瑪雅神話英雄雙子中的弟弟，以智慧、變形與魔術聞名。他與兄長烏納普（Hunahpu）共同擊敗冥界諸神，為父親渾渾阿普報仇，最終升天化為月亮。

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: maori
+layer: synthesis
+---
 # 跨文化比較：Māui 騙子英雄與全球 Trickster 神話
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -37,7 +44,7 @@ Māui 在所有全球 trickster 中最獨特的一點在於他的動機——他
 
 Māui 挑戰死亡失敗是 trickster 敘事中一個極其罕見的轉折——大多數 trickster 是不死的（Anansi 永遠活在故事中，Hermes 是永恆的神，Coyote 可以無限重生）。Māui 的死亡標誌著他的欺騙最終觸及了宇宙秩序不可逾越的邊界——死亡的必然性。這個結局賦予毛利神話一層深刻的現實主義：無論多麼聰明與勇敢，人類終有一死。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Joseph Campbell《千面英雄》與《神話的意象》
 - Paul Radin《騙子：北美印第安人神話研究》

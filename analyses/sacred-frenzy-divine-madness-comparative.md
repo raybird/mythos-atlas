@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖瘋狂與迷狂：跨文化比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Sacred Frenzy and Divine Madness: A Cross-Cultural Comparative Study
 
@@ -132,7 +138,7 @@
 | 與理性關係 | 被理論化為「神聖」 | 被基督教化後妖魔化 | 被視為證悟表現 | 被記錄為異行 | 與知識(jñāna)並行 | 與教法(Sharī'a)張力 |
 | 代表人物 | 歐里庇得斯《酒神》中的底比斯婦女 | Egil Skalla-Grímsson | 竹巴昆列、藏寧赫魯卡 | 寶誌、普化、濟公 | Chaitanya Mahaprabhu | Rumi、Mansur al-Hallaj |
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Dodds, E. R. (1951). *The Greeks and the Irrational*. University of California Press.
 - Eliade, M. (1964). *Shamanism: Archaic Techniques of Ecstasy*. Princeton University Press. (原著1951年法文版)

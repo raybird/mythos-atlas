@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 井畔之約：水源邊相遇與婚約的跨文化神話
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 前言
 
@@ -57,7 +63,7 @@
 
 從迦南的井欄、法伊阿基亞的河灘，到亞穆納的渡船、涇水的荒岸、麥加的山谷與比布魯斯的井口，人類反覆把最重要的一次「相認」放在水邊完成。這絕非巧合：文明沿水面聚落成形，婚姻必須跨越血族才能建構社會，而水是那個讓「跨越」合法發生的縫隙。「井畔之約」因此是比任何聖山更普遍的宇宙軸心——它不是關於水，而是關於那些鎮日守著水的人：外來者、落難者、尋水者與受苦者。在水源之畔，神話讓陌生人走到彼此面前，遞出第一瓢水，然後改寫整個王國的命運。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Alter, Robert. *The Art of Biblical Narrative*. Basic Books, 1981.（第三章 "Biblical Type-Scenes and the Uses of Convention"；亦參其 *Commentary*, March 1990, "Interpreting the Bible"）
 2. Ziegler, Yael. "Type-Scenes" ／ "The Well Scene: A Betrothal." *Yeshivat Har Etzion*（etzion.org.il）。引《出埃及記拉巴》（*Shemot Rabbah*）1:33：「三個人都在井邊找到了配偶」。

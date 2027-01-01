@@ -1,3 +1,10 @@
+---
+type: story
+culture: incan
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # Viracocha 的流浪——創世神的旅程
 
 - **文化：** 印加神話 (Incan Mythology)

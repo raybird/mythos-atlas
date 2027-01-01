@@ -1,3 +1,9 @@
+---
+type: story
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # 安尼塔與哈圖沙的詛咒：毀城者的誓言與城市的復活
 
 - **文化：** 赫梯神話 (Hittite Mythology)

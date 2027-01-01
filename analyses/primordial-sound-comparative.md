@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 原初之聲：跨文化宇宙震動母題比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **主題：** 原初之聲與神聖震動（Primordial Sound and Sacred Vibration）
 - **範疇：** 比較神話學、宇宙生成論、聲音象徵
@@ -108,7 +114,7 @@
 
 這一觀念對當代思想也有啟發：如果宇宙的本質是震動，那麼「存在」就不是一個靜態的狀態，而是一個**不斷被吟唱、被說出、被震動著的過程**。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Gerety, F.M.M. (2017). "Melody, Mantra, and Meaninglessness: Towards a History of OM." In *Beyond Meaning: Essays Honoring the Life and Work of Frits Staal*, ed. G. Thompson & R. Payne. University of Hawai'i Press.
 2. Hornung, E. (1999). *The Ancient Egyptian Books of the Afterlife*. Trans. D. Lorton. Cornell University Press.

@@ -1,3 +1,9 @@
+---
+type: story
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # 白銀之船 (The Ship of Silver) — 西臺文學與冥界意象
 
 - **文化：** 西臺神話（Hittite Mythology）

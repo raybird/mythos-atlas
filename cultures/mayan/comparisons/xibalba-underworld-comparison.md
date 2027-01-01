@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 冥界 Xibalba 的跨文化比較 (Xibalba: Cross-Cultural Underworld Comparison)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 馬雅神話 (Mayan Mythology)
 - **跨文化比較：** 希臘、埃及、蘇美、北歐、基督教
@@ -42,7 +49,7 @@ Xibalba 是唯一被英雄徹底「擊敗」而非僅僅「穿越」的冥界系
 
 Xibalba 的疾病本質、集體領導結構、以及被英雄徹底擊敗的神話結局，使它在世界冥界神話中成為獨一無二的案例，展現了馬雅文明對疾病本質、死亡的多樣性以及英雄主義的獨特理解。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Tedlock, D. *Popol Vuh*, 1996
 - Christenson, A.J. *Popol Vuh: The Sacred Book of the Maya*, 2007

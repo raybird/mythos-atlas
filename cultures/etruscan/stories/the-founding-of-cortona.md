@@ -1,3 +1,9 @@
+---
+type: story
+culture: etruscan
+layer: sourced
+verification: unverified
+---
 # 科爾托納的建城神話 (The Founding of Cortona)
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)

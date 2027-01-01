@@ -1,3 +1,10 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Ningishzida（寧吉什齊達）— 冥界與蛇之神
 
 - **文化：** 蘇美神話

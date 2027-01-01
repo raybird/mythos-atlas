@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: persian
+layer: synthesis
+---
 # 瑣羅亞斯德教 Zurvanism 與永恆時間觀——跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)
 - **類型：** 跨文化比較 (Cross-Cultural Comparison)
@@ -34,7 +41,7 @@
 
 祖爾萬主義對伊斯蘭教的影響值得特別關注。早期伊斯蘭教的卡達里亞派（強調自由意志）與賈卜里派（強調宿命）之爭，部分根源於波斯祖爾萬主義的時間宿命論。阿拉伯歷史學者 al-Tabarī 在其《先知與國王的歷史》中記載了波斯伊斯蘭化後這些觀念的融合過程。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《班達希申》（Bundahishn），第1章（Zurvan 創世神話）
 - 《阿維斯塔》，〈扎姆亞德·亞什特〉（Zamyād Yasht, Yasht 19）

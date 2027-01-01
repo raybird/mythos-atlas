@@ -1,3 +1,9 @@
+---
+type: god
+culture: incan
+layer: sourced
+verification: unverified
+---
 # Pachacámac（帕查卡馬克）— 安地斯地震與創造之神
 
 - **文化：** 印加神話 (Incan Mythology) / 前印加沿海神話

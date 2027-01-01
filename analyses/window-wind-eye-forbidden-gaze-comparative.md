@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 風之眼：窗、被禁止的凝視與被計數的光——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Wind-Eye: The Window, the Forbidden Gaze, and Counted Light in Cross-Cultural Myth
 
@@ -100,7 +106,7 @@
 | 24 | 封窗與 1766 門檻 | 七窗戶數減三分之二 | 稅則改寫城市立面 | 行政便利決定稅基 |
 | 25 | 當代介面 | 桌面視窗、*window of vulnerability* | 可開關單元與受攻擊時段 | 數與禁以演算法延續 |
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Ueda, Yasunari. 2018. “Vol. 0: Windows from the Perspective of Contrastive Etymology.” Window Research Institute. https://madoken.jp/en/series/3144
 2. Ueda, Yasunari. 2018. “Vol. 3: Windows in English.” Window Research Institute. https://madoken.jp/en/series/3263

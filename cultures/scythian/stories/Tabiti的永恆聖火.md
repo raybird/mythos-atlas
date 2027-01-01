@@ -1,3 +1,9 @@
+---
+type: story
+culture: scythian
+layer: sourced
+verification: unverified
+---
 # Tabiti 的永恆聖火
 
 - **文化：** 斯基泰神話 (Scythian Mythology)

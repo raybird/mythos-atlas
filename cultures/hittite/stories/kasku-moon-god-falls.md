@@ -1,3 +1,9 @@
+---
+type: story
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # 月神墜落——卡什庫的隕落神話
 
 - **文化：** 西臺神話（Hittite Mythology）

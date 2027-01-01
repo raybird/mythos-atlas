@@ -1,3 +1,9 @@
+---
+type: god
+culture: basque
+layer: sourced
+verification: unverified
+---
 # 阿科貝爾茨 (Akerbeltz / Akerbeltz)
 
 - **文化：** 巴斯克神話 (Basque Mythology)

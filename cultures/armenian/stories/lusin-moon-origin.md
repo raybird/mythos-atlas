@@ -1,3 +1,9 @@
+---
+type: story
+culture: armenian
+layer: sourced
+verification: unverified
+---
 # 露辛與太陽：月亮的誕生與月相傳說 (Lusin and the Sun)
 
 - **文化：** 亞美尼亞神話 (Armenian Mythology)

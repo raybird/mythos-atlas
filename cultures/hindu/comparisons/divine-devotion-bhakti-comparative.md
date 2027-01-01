@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: hindu
+layer: synthesis
+---
 # 神聖奉愛跨文化比較：從印度巴克提到全球奉愛傳統
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較基準
 
@@ -77,7 +84,7 @@
 
 哈努曼在印度萬神殿中的獨特地位不僅來自他的神話事蹟（跨越海洋、搬運大山、火燒楞伽），更來自他所模型的奉愛範式——以最卑微的工具（猴子、僕人）做出最偉大的自我奉獻。巴克提傳統將此模式系統化為一條解脫道路，與全球奉愛傳統共同指向一個普世的宗教命題：當人類與神聖之間的距離跨越後，剩下的唯一問題不是「神是否存在」，而是「我願不願意將自己完全獻出」。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Ramanujan, A. K. (1993). "Bhakti." In *The Collected Essays of A. K. Ramanujan*, ed. V. Dharwadker. Oxford University Press.
 - Hardy, F. (1983). *Viraha-Bhakti: The Early History of Kṛṣṇa Devotion in South India*. Oxford University Press.

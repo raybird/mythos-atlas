@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖之傷：世界神話中的宇宙創傷與轉化性苦難
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Sacred Wounds: Cosmic Injuries and Transformative Suffering in World Mythology
 
@@ -113,7 +119,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Frazer, James George. *The Golden Bough: A Study in Magic and Religion*. 3rd ed. London: Macmillan, 1922. Chapters 29-32 (Adonis).
 2. Gulik, Thomas, Julia Rosmalen, Merel Gulik, and Belle Rosmalen. "The Wounds of Christ and Prometheus – Two of a Kind?" In *Prometheus and the Liver through Art and Medicine*. Leiden: De Gruyter Brill, 2022.

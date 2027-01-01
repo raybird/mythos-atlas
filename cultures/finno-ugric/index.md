@@ -1,3 +1,10 @@
+---
+type: culture
+culture: finno-ugric
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 芬蘭-烏戈爾神話 (Finno-Ugric Mythology)
 
 - **區域：** 北歐—烏拉爾地區

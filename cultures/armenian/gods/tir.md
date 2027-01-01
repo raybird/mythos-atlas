@@ -1,3 +1,10 @@
+---
+type: god
+culture: armenian
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # Tir (Տիր)
 
 - **文化：** 亞美尼亞神話 (Armenian Mythology)

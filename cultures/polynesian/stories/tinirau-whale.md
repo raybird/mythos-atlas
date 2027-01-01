@@ -1,3 +1,9 @@
+---
+type: story
+culture: polynesian
+layer: sourced
+verification: suspect
+---
 # 提尼勞與鯨魚凱 (Tinirau me Te Tohorā)
 
 - **文化：** 波利尼西亞神話 (Polynesian Mythology)

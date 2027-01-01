@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 夏日與冬日之辯 (The Debate between Winter and Summer)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

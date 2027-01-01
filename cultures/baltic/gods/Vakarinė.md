@@ -1,3 +1,9 @@
+---
+type: god
+culture: baltic
+layer: sourced
+verification: unverified
+---
 # 瓦卡琳涅 (Vakarinė)
 
 - **文化：** 波羅的神話 (Baltic (Lithuanian/Latvian) Mythology)

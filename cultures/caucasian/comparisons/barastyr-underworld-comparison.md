@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: caucasian
+layer: synthesis
+---
 # Barastyr 冥界的跨文化比較 (Barastyr Underworld Comparative Study)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 高加索神話 (Caucasian Mythology)
 
@@ -34,7 +41,7 @@
 
 這幾則故事都承認冥界有主、有門，活著往返是例外。奧塞提亞故事的特點，在於亡妻同時擔任說情者、解說者和脫身的策劃者，而冥界之主本人並未直接與來訪的英雄對話。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - *Сказания о нартах. Осетинский эпос*, перевод Ю. Либединского. Советская Россия, 1978，〈Сослан в стране мёртвых〉. <https://ironau.ru/narty78-s-strana.html>
 - Snorri Sturluson. *Edda*, Gylfaginning 49.

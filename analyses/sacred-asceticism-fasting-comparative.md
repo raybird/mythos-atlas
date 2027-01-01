@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 苦行與神聖饑餓：跨文化神話中的禁食與修行
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 摘要
 
@@ -81,7 +87,7 @@
 
 **美洲原住民的社群主義**：多數傳統的苦行是個人走向終極解脫的路徑，但在 Hanblecheya 中，苦行的成果（異象、力量、知識）必須回饋部落。個人的饑餓轉化為集體的靈性資本。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. *Rig Veda* 10.129 (Nasadiya Sukta), 10.136 (Keshin Sukta).
 2. *Majjhima Nikaya* 36 (Mahasaccaka Sutta). 佛陀的六年苦行敘述.

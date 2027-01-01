@@ -1,3 +1,9 @@
+---
+type: story
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # Maui 阻擋太陽 — 時間的征服
 
 - **文化：** 波利尼西亞神話 (Polynesian Mythology)

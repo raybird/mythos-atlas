@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 天車馭日：太陽戰車與神聖座駕的跨文化神話比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -87,7 +93,7 @@
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Wikipedia contributors. "Solar deity." *Wikipedia, The Free Encyclopedia*. Accessed 2026-07-07. https://en.wikipedia.org/wiki/Solar_deity
 2. Mythlok Editorial. "Sun Chariots and Solar Gods Across Ancient Civilizations." *Mythlok.net*. Accessed 2026-07-07. https://mythlok.com/blogs/the-many-sun-chariots-that-carried-the-sun-across-the-heavens/

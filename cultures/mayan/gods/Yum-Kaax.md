@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 玉米神——尤姆·卡克斯 (Yum Kaax / God E / Tonsured Maize God)
 
 - **文化：** 馬雅神話 (Mayan Mythology)

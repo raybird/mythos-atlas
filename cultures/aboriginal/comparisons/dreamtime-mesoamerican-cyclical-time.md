@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: aboriginal
+layer: synthesis
+---
 # 夢世紀與中美洲循環時間：非線性宇宙觀的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -77,7 +84,7 @@
 
 這兩種方式在現代世界中仍然有意義——原住民的土地權利主張依賴於歌徑所記錄的神聖地理，而馬雅曆法的 2012 年末日預言（第五太陽紀的終結）則引發了全球性的文化恐慌。兩者都提醒我們：時間不只是時鐘上的數字——它是人類理解自身在宇宙中位置的核心框架。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Eliade, M. *The Myth of the Eternal Return* (*Cosmos and History*)，Princeton University Press，1954
 - Munn, N. D. *Walbiri Iconography: Graphic Representation and Cultural Symbolism in a Central Australian Society*，Cornell University Press，1973

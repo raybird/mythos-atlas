@@ -1,3 +1,9 @@
+---
+type: god
+culture: scythian
+layer: sourced
+verification: unverified
+---
 # Borysthenes（鮑里斯提涅斯）— 第聶伯河神與王族外祖
 
 - **文化：** 斯基泰神話 (Scythian Mythology)

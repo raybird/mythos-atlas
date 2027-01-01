@@ -1,3 +1,9 @@
+---
+type: story
+culture: nubian
+layer: sourced
+verification: unverified
+---
 # 努比亞法老 Piye 征服埃及
 
 - **文化：** 努比亞／庫什神話（Nubian/Kushite Mythology）

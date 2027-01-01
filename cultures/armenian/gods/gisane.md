@@ -1,3 +1,10 @@
+---
+type: god
+culture: armenian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 吉薩涅與德墨特爾（Gisane／Գիսանե、Demetr）
 
 - **文化：** 亞美尼亞神話（Armenian Mythology），塔隆地區傳說

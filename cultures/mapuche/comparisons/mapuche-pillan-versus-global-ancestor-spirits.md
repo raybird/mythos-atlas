@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mapuche
+layer: synthesis
+---
 # 跨文化比較：馬普切 Pillán 祖靈信仰與全球祖靈崇拜
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -74,7 +81,7 @@ Pillán 既能保護也能毀滅——這一雙重性是全球祖靈信仰中最
 
 馬普切 Pillán 信仰在結構上與全球祖靈崇拜體系高度同構——祖靈棲居於特定空間、通過中介者溝通、具有保護與懲罰的雙重性、維持社會秩序。Pillán 的獨特之處在於其與火山地貌的深度綁定，以及 Machi 以 Kultrun 鼓通靈的具體儀式技術。這一比較揭示了一個跨文化的人類普遍需求：將死去的親人與腳下的土地連結，使地理景觀成為活的記憶載體。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Dillehay, Tom D., *Monuments, Empires, and Resistance: The Araucanian Polity and Ritual Narratives* (2007) — 馬普切 Pillán 信仰與社會結構
 - Faron, Louis C., *Hawks of the Sun: Mapuche Morality and Its Ritual Attributes* (1964) — 馬普切道德體系與祖靈觀

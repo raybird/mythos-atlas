@@ -1,3 +1,10 @@
+---
+type: god
+culture: etruscan
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # Selvans（塞爾凡斯）— 林野與邊界之神
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)

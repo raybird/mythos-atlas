@@ -1,3 +1,9 @@
+---
+type: story
+culture: tibetan
+layer: sourced
+verification: unverified
+---
 # 格薩爾王：天降神子與賽馬登位
 
 ## 背景

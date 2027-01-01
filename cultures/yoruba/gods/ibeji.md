@@ -1,3 +1,9 @@
+---
+type: god
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 伊貝吉 (Ibeji / Ère Ìbejì)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

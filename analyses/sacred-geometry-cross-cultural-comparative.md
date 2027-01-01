@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖幾何學跨文化比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -79,7 +85,7 @@ Vastu Shastra 的 Sukha Darshan 原則要求寺廟的局部應是整體的自相
 
 如 Culajay（2026）所論證，這些跨文化的幾何共鳴並非「傳播」或「認知」的結果，而是「觀察」的結果——各文明獨立地以各自的文化符號系統編碼了相同的穩定性幾何（stability geometry）。神話、儀式與神聖幾何學作為持久的資訊儲存機制，在形式數學誕生之前保存了宇宙的秩序法則。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Culajay, J. F. (2026). *Fractal Series — Paper 13: Fractal Mythology: The Geometry of Balance in Ancient Cosmologies*. Zenodo. https://doi.org/10.5281/zenodo.18451062
 - Gimbutas, M. (1989). *The Language of the Goddess*. Harper & Row.

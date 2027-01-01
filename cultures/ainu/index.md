@@ -1,3 +1,10 @@
+---
+type: culture
+culture: ainu
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 愛努神話 (Ainu Mythology)
 
 - **區域：** 北海道—庫頁島—千島群島

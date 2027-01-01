@@ -1,3 +1,9 @@
+---
+type: story
+culture: caucasian
+layer: sourced
+verification: unverified
+---
 # 索斯魯科之死 — 納爾特最大英雄的隕落
 
 - **文化：** 高加索神話 — 納爾特史詩（Nart Sagas, Ossetian Tradition）

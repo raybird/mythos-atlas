@@ -96,7 +96,7 @@ mythos-atlas/
 
 ## 📊 當前狀態
 
-> 自動更新於 2027-01-01 03:03 UTC
+> 自動更新於 2027-01-01 04:04 UTC
 
 | 類別 | 進度 |
 |------|------|
@@ -167,7 +167,7 @@ mythos-atlas/
 <!-- ANALYSES_START -->
 
 ## 📝 分析文章
-> 跨文化比較神話學分析文章。共 667 篇。
+> 跨文化比較神話學分析文章。共 656 篇。
 
 - [穿透之桿：神聖長槍、槍矛與被刺開的世界——跨文化神話學](analyses/sacred-spear-lance-piercing-comparative.md)
 - [哭之聲：職業哭喪者、儀式哀歌與被管理的死亡——跨文化神話學](analyses/ritual-lament-keening-professional-mourners-comparative.md)

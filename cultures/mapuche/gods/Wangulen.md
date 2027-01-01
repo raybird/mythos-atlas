@@ -1,3 +1,10 @@
+---
+type: god
+culture: mapuche
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # 旺古倫（Wangulén）— 馬普切的星辰精靈
 
 - **文化：** 馬普切神話（Mapuche Mythology）

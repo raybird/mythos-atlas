@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: basque
+layer: synthesis
+---
 # 巴斯克母神崇拜與跨文化地母神比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 巴斯克神話 vs 世界各神話體系
 
@@ -56,7 +63,7 @@
 
 巴斯克神話將大地母神拆分為兩個不同的存在——阿瑪盧爾（原初大地）與瑪麗（人格地母神）——這在多數神話體系中是罕見的。在希臘神話中，蓋亞同時承擔了原初宇宙力量與人格化地母神的雙重角色，並在後續神話中以人格神的身份積極介入（協助克羅諾斯推翻烏拉諾斯）。在巴斯克體系中，這種拆分可能暗示了一種對「神性」的更精細分類：阿瑪盧爾是「存有本身」（Being-itself），瑪麗則是「具體的神聖臨在」（Concrete Sacred Presence）。這種分類更接近哲學神學的討論（如保羅·田立克 Paul Tillich 的「存有本身」概念），而非典型的民間宗教。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Barandiarán, José Miguel de. *Mitología Vasca*. Bilbao: La Gran Enciclopedia Vasca, 1972.
 - Gimbutas, Marija. *The Language of the Goddess*. San Francisco: Harper & Row, 1989.

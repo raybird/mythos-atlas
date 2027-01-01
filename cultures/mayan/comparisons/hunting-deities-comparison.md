@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 狩獵之神的跨文化比較 (Hunting Deities: A Cross-Cultural Comparison)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 馬雅神話 (Mayan Mythology)
 - **跨文化比較：** 希臘、羅馬、美索不達米亞、北歐、凱爾特、約魯巴、日本、中國、印度、薩米、阿伊努、台灣原住民
@@ -37,7 +44,7 @@
 
 狩獵之神跨文化的比較顯示：儘管十二個傳統在神祇性別、動物化身與儀式細節上差異極大，其深層結構驚人地一致——獵神必然是「動物之主」與「獵人保護者」的雙重化身，狩獵必定伴隨「借取生命」的禁忌與償還儀式，而獵人與獵物之間始終存在一條互相滲透的化身之線。馬雅 Ah Tabai/Sip 的特殊性，在於它把這套結構保存得最為完整：從古典期的鹿神圖像、殖民期的染青祭禮，到當代的西普湯與顎骨歸還，同一套契約延續了近兩千年。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Diego de Landa. *Relación de las cosas de Yucatán* (1566). Ed. Alfred M. Tozzer. Cambridge: Peabody Museum, 1941.
 2. Taube, K. *The Major Gods of Ancient Yucatan*. Washington, D.C.: Dumbarton Oaks, 1992.

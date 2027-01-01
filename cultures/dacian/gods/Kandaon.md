@@ -1,3 +1,9 @@
+---
+type: god
+culture: dacian
+layer: sourced
+verification: suspect
+---
 # 坎達翁 (Kandaon / Κανδαύων)
 
 - **文化：** 達基亞神話 (Dacian Mythology)／色雷斯神話 (Thracian Mythology)

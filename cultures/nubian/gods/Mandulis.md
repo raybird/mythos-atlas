@@ -1,3 +1,10 @@
+---
+type: god
+culture: nubian
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # 曼杜里斯（Mandulis）— 下努比亞的太陽神
 
 - **文化：** 努比亞神話（Nubian Mythology）

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: incan
+layer: synthesis
+---
 # 跨文化比較：騙子創世神——從庫尼拉亞·維拉科查看創世與破壞的雙重本質
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -53,7 +60,7 @@
 
 庫尼拉亞·維拉科查作為「創世神＝騙子」的獨特身分，挑戰了比較神話學對騙子的既有分類。他提醒我們：在某些宇宙觀中，創造世界的力量與破壞規則的衝動並非分屬兩個對立的神靈，而是同一位神靈的雙重面向。安第斯宗教中沒有「善神 vs 惡神」的二元框架——世界是由同一位既慷慨又任性的流浪創世神所塑造，他的祝福與詛咒之間的界線，就像他所跨越的安第斯山谷一樣，從來就不是筆直的。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Salomon, F. & Urioste, G. L. (1991). *The Huarochirí Manuscript*. University of Texas Press.
 2. Radin, P. (1956). *The Trickster: A Study in American Indian Mythology*. Routledge.（騙子原型的比較研究先驅）

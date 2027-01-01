@@ -1,3 +1,9 @@
+---
+type: story
+culture: nubian
+layer: sourced
+verification: unverified
+---
 # Kashta：庫什國王與阿蒙神之妻的神聖結盟
 
 - **文化：** 努比亞／庫什神話（Nubian/Kushite Mythology）

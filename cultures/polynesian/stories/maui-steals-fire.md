@@ -1,3 +1,9 @@
+---
+type: story
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # Māui 盜火 — 人類火焰的起源
 
 - **文化：** 毛利神話（Māori Mythology），波利尼西亞

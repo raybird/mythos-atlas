@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 可搬遷的聖所：帳幕、會幕與被摺疊的主權——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 神廟通常被想像成固定在地上的中心：城牆之內、山巔之上、軸線交會之處。然而跨文化材料反覆出現另一種中心，它沒有永久地基，卻能隨人遷移；它可以被拆卸、打包、馱運，到了新地點再被重新架起並生效。以色列曠野的會幕、蒙古的可移動寺院、薩米帳篷內的火塘與女神位、伊勢神宮每二十年於相鄰用地重建的神殿，都在處理同一個問題：神聖性究竟附著在材料、地點，還是附著在可被重複執行的程序？
 
@@ -83,7 +89,7 @@ F 要求材料或構件承認自己會被拆；S 要求新址能被校準為中�
 
 第三，**現代沒有告別可搬遷聖所，只是把「遷宮」改名為遺產管理、巡迴展與異地重建**。當木料、模板、職人與觀眾被制度化調度時，被保存的仍不是石頭，而是一次次重新生效的技術。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Ralph E. Hendrix. “Miskan and ʾOhel Moʿed: Etymology, Lexical Definitions, and Extra-Biblical Usage.” Andrews University Seminary Studies 29(3), 1991. https://biblicalelearning.org/wp-content/uploads/2022/01/Hendrix-MiskanEtymology-AUSS.pdf
 2. “Tabernacle, A.” International Standard Bible Encyclopedia. https://www.internationalstandardbible.com/T/tabernacle-a.html

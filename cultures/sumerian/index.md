@@ -1,3 +1,10 @@
+---
+type: culture
+culture: sumerian
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 蘇美神話 (Sumerian Mythology)
 
 - **區域：** 美索不達米亞南部

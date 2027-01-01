@@ -1,3 +1,9 @@
+---
+type: story
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # Hina — 月亮女神與女性的保護者
 
 - **文化：** 波利尼西亞神話（Polynesian Mythology），夏威夷與毛利傳統

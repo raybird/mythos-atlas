@@ -1,3 +1,9 @@
+---
+type: story
+culture: ainu
+layer: sourced
+verification: unverified
+---
 # 杜鵑與火的起源
 
 ## How the Cuckoo Brought Fire to Humans

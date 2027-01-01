@@ -1,3 +1,9 @@
+---
+type: god
+culture: basque
+layer: sourced
+verification: unverified
+---
 # Etsai — 巴斯克的洞穴惡魔與教師
 
 - **文化：** 巴斯克神話 (Basque Mythology)

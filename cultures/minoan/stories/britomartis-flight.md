@@ -1,3 +1,9 @@
+---
+type: story
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # 布麗托瑪堤絲的出逃：落入漁網的處子獵神
 
 - **文化：** 米諾斯／希臘神話（Minoan/Greek Mythology）

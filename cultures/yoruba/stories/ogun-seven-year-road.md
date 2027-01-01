@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 奧貢的七年之路 (Ogun's Seven-Year Road)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

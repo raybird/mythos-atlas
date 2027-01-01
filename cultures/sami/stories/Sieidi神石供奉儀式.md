@@ -1,3 +1,9 @@
+---
+type: story
+culture: sami
+layer: sourced
+verification: unverified
+---
 # Sieidi 神石供奉儀式
 
 - **文化：** 薩米神話 (Sámi Mythology)

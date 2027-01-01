@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: hittite
+layer: synthesis
+---
 # 跨文化比較：雙語文學與神話傳播——從釋放之歌到吉爾伽美什
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -31,7 +38,7 @@
 
 赫梯文庫是古代近東唯一系統保存「原文＋譯文」雙語泥板的國家，為後世留下數千片蘇美爾語、阿卡德語、胡里安語、赫梯語與哈梯語的對照文獻。這使赫梯成為古代世界的神話翻譯樞紐——學者甚至能在赫梯文庫中重建蘇美爾文的某些失落文本。雙語文學因而成為理解古代神話傳播機制的關鍵鑰匙。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Erich Neu, *Das hurritische Epos der Freilassung I*, Harrassowitz, 1996.
 - Mary R. Bachvarova, *From Hittite to Homer: The Anatolian Background of Ancient Greek Epic*, Cambridge University Press, 2016.

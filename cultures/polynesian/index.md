@@ -1,3 +1,10 @@
+---
+type: culture
+culture: polynesian
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 波利尼西亞神話 (Polynesian Mythology)
 
 - **區域：** 太平洋島嶼

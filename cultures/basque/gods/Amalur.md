@@ -1,3 +1,10 @@
+---
+type: god
+culture: basque
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # Amalur — 巴斯克傳統中的大地母親
 
 - **文化：** 巴斯克神話 (Basque Mythology)

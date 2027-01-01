@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 尤帕特 (Yopaat)
 
 - **文化：** 馬雅神話 (Mayan Mythology) — 古典期南方低地（Motagua 谷地）

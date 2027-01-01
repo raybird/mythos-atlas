@@ -1,3 +1,9 @@
+---
+type: story
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # 迴旋鏢的起源 (Origin of the Boomerang / Kylie)
 
 - **文化：** 澳洲原住民神話 (Aboriginal Australian Mythology)

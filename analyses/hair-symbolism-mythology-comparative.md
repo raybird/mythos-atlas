@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 青絲如縷：頭髮的跨文化神話象徵
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 導言
 
@@ -71,7 +77,7 @@
 
 以本文例子來看，沒有單一公式：參孫長髮代表受約束（守誓），苦行者亂髮代表脫離常規，清初剃髮代表服從。比較可靠的說法是，頭髮的意義來自「改變它」這個可見行動，至於改成什麼代表什麼，由各社群規定。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Leach, Edmund. "Magical Hair." *Journal of the Royal Anthropological Institute* 88, 1958.
 - Hallpike, C. R. "Social Hair." *Man* n.s. 4, 1969.

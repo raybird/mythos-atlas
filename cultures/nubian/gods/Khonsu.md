@@ -1,3 +1,9 @@
+---
+type: god
+culture: nubian
+layer: sourced
+verification: unverified
+---
 # 孔蘇 (Khonsu)
 
 - **文化：** 努比亞/庫什神話 (Nubian/Kushite Mythology)

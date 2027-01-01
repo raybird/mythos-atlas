@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: persian
+layer: synthesis
+---
 # 欽瓦特橋與跨文化靈魂審判比較 (The Chinvat Bridge and Comparative Judgment of the Dead)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)
 
@@ -46,7 +53,7 @@
 
 波斯審判中特設了一位引導者 Sraosha——他陪伴靈魂過橋，在審判前對靈魂進行安慰與教導。這種「慈悲引導者」的角色在跨文化中較罕見。埃及雖有阿努比斯引導心臟秤量，但阿努比斯是儀式執行者而非安慰者。Sraosha 的存在為波斯審判增添了溫暖的人情味。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《阿維斯塔》，〈萬迪達德〉（Vendidad）第 19 章（靈魂死後三天的旅程與欽瓦特橋的詳細描述）
 - 《阿維斯塔》，〈耶斯納〉（Yasna）中 Rashnu 與 Sraosha 的讚頌

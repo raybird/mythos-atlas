@@ -1,3 +1,9 @@
+---
+type: story
+culture: celtic
+layer: sourced
+verification: unverified
+---
 # 布蘭的航海 (The Voyage of Bran mac Febail)
 
 - **文化：** 凱爾特神話 (Celtic Mythology) — 愛爾蘭

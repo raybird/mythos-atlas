@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 莫雷米傳奇 (The Legend of Moremi)
 
 - **文化：** 約魯巴神話

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖地理學：跨文化神話景觀比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 摘要
 
@@ -103,7 +109,7 @@
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Eliade, Mircea. *Das Heilige und das Profane: Vom Wesen des Religiösen*. Hamburg: Rowohlt, 1957. 中譯：伊利亞德，《聖與俗：宗教的本質》，風間敏夫譯，法政大學出版局，1969。
 2. Eliade, Mircea. *Shamanism: Archaic Techniques of Ecstasy*. Princeton: Princeton University Press, 1964.

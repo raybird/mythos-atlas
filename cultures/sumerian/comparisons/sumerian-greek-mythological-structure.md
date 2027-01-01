@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 蘇美與希臘神話結構比較 (Sumerian and Greek Mythology: A Structural Comparison)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 蘇美神話 (Sumerian Mythology) / 希臘神話 (Greek Mythology)
 
@@ -110,7 +117,7 @@
 
 蘇美與希臘神話之間的結構平行性揭示了古代近東文明與地中海文明之間的深層文化連結。從創世的「混沌→秩序」模式、萬神殿的等級結構、英雄的原型特徵、死後世界的組織方式到命運觀的哲學內涵，兩者在保持各自文化特色的同時，展現了驚人的共同主題。這些平行性既可能源於直接的文化傳播（希臘化時期希臘人對美索不達米亞文獻的接觸），也可能反映了人類集體無意識在面對宇宙基本問題時的共同回應。無論其成因為何，這種比較研究為我們理解古代文明之間的思想交流提供了珍貴的視窗。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Kramer, S.N. *History Begins at Sumer*, 1956（蘇美與近東文明比較）
 - George, A.R. *The Babylonian Gilgamesh Epic*, 2003（吉爾伽美什史詩與希臘史詩比較）

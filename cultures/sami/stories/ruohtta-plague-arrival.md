@@ -1,3 +1,9 @@
+---
+type: story
+culture: sami
+layer: sourced
+verification: unverified
+---
 # 魯奧塔的馬蹄聲 — 薩米瘟疫傳說
 
 - **文化：** 薩米神話 (Sámi Mythology)

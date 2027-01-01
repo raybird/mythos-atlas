@@ -1,3 +1,10 @@
+---
+type: god
+culture: siberian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 拜·巴亞奈 (Bai-Bayanai)
 
 - **文化：** 薩哈（雅庫特）神話；通古斯語族有相近名稱

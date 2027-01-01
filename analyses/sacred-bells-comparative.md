@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 聖鈴與天界之音——跨文化神話中的鈴鐺與鐘
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -96,7 +102,7 @@ Agogo 是 Ifá 占卜儀式與 Ìpèsè 鼓樂合奏不可或缺的成員。在�
 
 正如一句鐫刻於中世紀教堂鐘上的拉丁文所說：**"Laudo Deum verum, plebem voco, congrego clerum, defunctos ploro, pestem fugo, festa decoro."**（我讚美真神，召喚會眾，聚集聖職，哀悼亡者，驅逐瘟疫，裝點節慶。）——這句話濃縮了鈴鐺神話的普世功能：它既是人對神說的話，也是神對人說的話；它是宇宙秩序的聲音，是集體記憶的聲音，也是人類對神聖的永恆呼喚。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Hosler, Dorothy. *The Sounds and Colors of Power: The Sacred Metallurgical Technology of Ancient West Mexico.* MIT Press, 1994.
 2. Hosler, Dorothy. "Sound, Color and Meaning in the Metallurgy of Ancient West Mexico." *World Archaeology*, vol. 27, no. 1, 1995, pp. 100–115.

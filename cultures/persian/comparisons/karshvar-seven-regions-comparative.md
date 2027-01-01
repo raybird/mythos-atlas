@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: persian
+layer: synthesis
+---
 # 大地七區：祆教 Karshvar 分區宇宙論與不可達邊緣的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -75,7 +82,7 @@
 - [三界宇宙結構比較（分析）](../../../analyses/three-tiered-cosmos-comparative.md)
 - [神聖地理學比較（分析）](../../../analyses/sacred-geography-cross-cultural-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. B. T. Anklesaria (trans.), *Zand-Ākāsīh: Iranian or Greater Bundahišn* (Bombay: Rahat, 1956)——第 11 章七 karshvar 分區；第 30 章終末山嶺夷平、大地成為平原。
 2. *Vendidad* Fargard 1（十六善土清單），in J. Darmesteter (trans.), *The Zend-Avesta, Part I* (Oxford: Clarendon, 1880; SBE 4)。

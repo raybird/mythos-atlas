@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 伊南娜與比盧盧 (Inanna and Bilulu)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

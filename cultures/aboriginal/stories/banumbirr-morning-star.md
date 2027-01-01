@@ -1,3 +1,9 @@
+---
+type: story
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # 晨星巴南比爾（Banumbirr）— 引路的光
 
 - **文化：** 澳洲原住民神話 (Aboriginal Australian Mythology) — 雍古族（Yolngu），東北阿納姆地

@@ -1,3 +1,9 @@
+---
+type: story
+culture: japanese
+layer: sourced
+verification: unverified
+---
 # 豐玉姬的禁忌：海宮公主的出產與別離
 
 - **文化：** 日本神話 — 神道（Shinto）

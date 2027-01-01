@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: basque
+layer: synthesis
+---
 # 太陽與月亮的性別反轉：巴斯克的太陽女神與月亮神
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -51,7 +58,7 @@ Ilargi（伊拉爾吉）是巴斯克的月亮神——「ilargi」在巴斯克�
 
 Eguzki 與 Ilargi 的性別配置不是孤立的奇特現象，而是歐洲前印歐宗教基質的珍貴化石。透過跨文化比較可以看出，太陽—月亮的性別分配雖然在單一文化內常被視為「自然」的，實際上卻是人類賦予天體的任意文化建構——反映了更深層的語言、歷史與世界觀差異。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Gimbutas, Marija. *The Language of the Goddess*. Harper & Row, 1989.
 - Barandiarán, José Miguel de. *Mitología Vasca*. Txertoa, 1972.

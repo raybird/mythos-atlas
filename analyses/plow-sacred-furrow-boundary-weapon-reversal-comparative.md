@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 犁之刃：翻土、邊界與武器的反轉——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Plough as Sacred Instrument: Furrow, Boundary, Fertility, and the Reversal of Weapons in Cross-Cultural Mythology
 
@@ -127,7 +133,7 @@ Balarāma 把犁的四種運算一次集齊：**器之刃**（犁可為武器）
 | 中美洲 coa | 掘棒點播 | 地景由夢境／天象標定 | 無犁耦合 | 無此母題 |
 | 安第斯 chaquitaclla | 腳犁翻土 | 梯田為權力地形 | 性別分工另一型 | 非同一線上邏輯 |
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. 《周易·正義》，〈繫辭下〉：「神農氏作，斲木為耜，揉木為耒，耒耜之利，以教天下，蓋取諸益。」
 2. 《白虎通義》，〈農桑〉：「古之人民皆食禽獸肉……神農因天之時，分地之利，製耒耜，教民農作，神而化之，使民宜之，故謂之神農。」

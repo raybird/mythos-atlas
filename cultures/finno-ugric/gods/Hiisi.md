@@ -1,3 +1,10 @@
+---
+type: god
+culture: finno-ugric
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Hiisi（希息）
 
 - **文化：** 芬蘭與卡累利阿民間信仰 (Finnish–Karelian tradition)

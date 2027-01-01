@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 奧順拯救世界 (Oshun Saves the World)
 
 - **文化：** 約魯巴神話

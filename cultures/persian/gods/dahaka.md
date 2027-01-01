@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 阿日·達哈卡 (Aži Dahāka / Zahhak)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

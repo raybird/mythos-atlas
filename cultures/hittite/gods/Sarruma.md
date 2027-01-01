@@ -1,3 +1,10 @@
+---
+type: god
+culture: hittite
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Šarruma — 西臺—胡里安的山神
 
 - **文化：** 西臺（赫梯）神話 (Hittite Mythology)

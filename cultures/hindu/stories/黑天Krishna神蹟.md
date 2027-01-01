@@ -1,3 +1,9 @@
+---
+type: story
+culture: hindu
+layer: sourced
+verification: unverified
+---
 # 黑天 Krishna 的神蹟：從牧童到宇宙之神
 
 - **文化：** 印度神話（Hindu Mythology）

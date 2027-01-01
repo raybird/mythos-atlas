@@ -1,3 +1,9 @@
+---
+type: story
+culture: tibetan
+layer: sourced
+verification: unverified
+---
 # 獼猴與羅剎女 — 西藏人的起源神話
 
 - **文化：** 西藏神話 (Tibetan Mythology)

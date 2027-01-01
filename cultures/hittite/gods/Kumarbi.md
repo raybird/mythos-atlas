@@ -1,3 +1,9 @@
+---
+type: god
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # 庫馬爾比 (Kumarbi) — 西臺眾神之父與穀神
 
 - **文化：** 赫梯／西臺神話（Hittite/Hurrian Mythology）

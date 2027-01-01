@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: indigenous-americas
+layer: synthesis
+---
 # 以土造人跨文化比較——黏土、泥土與生命的原質
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 美洲原住民神話 (Indigenous American Mythologies) 之跨文化比較
 
@@ -40,7 +47,7 @@
 
 「以土造人」絕非單一文化的偶然想像，而是人類面對自身與大地關係時最直接的思想成果。七個傳統共享四重結構——泥土為生命原質、吹氣或言語賦靈、陶匠式的可錯工藝、造人與造糧的同源——但各自以獨特的細節標示差異：埃及的河汛、中國的階序、約魯巴的酒戒、黑腳族的四日甦醒與熊爪初民。比較的目的正在於此：在「人出於土」的共同根莖上，看見每個文明為這根莖嫁接的枝葉——以及每個枝葉所映照的、對人類自身處境的不同回答。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Thompson, Stith. *Motif-Index of Folk-Literature*. Indiana University Press, 1955.（Motif A1241）
 - Grinnell, George Bird. *Blackfoot Lodge Tales*. Charles Scribner's Sons, 1892.（〈The Blackfoot Genesis〉）

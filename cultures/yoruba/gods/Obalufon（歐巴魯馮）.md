@@ -1,3 +1,10 @@
+---
+type: god
+culture: yoruba
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Obalufon（歐巴魯馮）— Ife 的早期君王與神化祖先
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

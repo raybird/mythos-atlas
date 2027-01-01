@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 錨之定：錨、繫泊與不被漂走的承諾——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、論題與三條否定性起點
 
@@ -81,7 +87,7 @@ Fulcrum 收錄的東方正教海洋物質文化研究也指出，錨在早期基
 
 錨也提醒我們，固定不是絕對狀態。纜繩會斷，海底會鬆，象徵會被挪用，停泊終將結束。錨的誠實正在於此：它不承諾永遠不動，只承諾在風浪之中，曾經有人試圖把自己繫住。跨文化神話中的錨，因此不是「穩定」的裝飾品，而是一種面對漂移的倫理技術——承認流動，仍然選擇停泊。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. von Rüden, Constance. “Anchoring in the Temple: Tracing the Nexus of Eastern Mediterranean Seafaring Rituals.” *Journal of Mediterranean Archaeology* 38, no. 1 (2025/2026). https://journal.equinoxpub.com/JMA/article/view/34456
 2. Brody, Aaron. “Sail, Pray, Steer: Aspects of the Sacred Beliefs and Ritual Practices of Phoenician Seafarers.” *AABNER* 1, no. 2 (2021). https://ojs3.uni-tuebingen.de/ojs/index.php/beabs/article/view/824

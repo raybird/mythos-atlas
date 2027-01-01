@@ -1,3 +1,10 @@
+---
+type: god
+culture: mongolian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 額爾利克汗 (Erlik Khan)
 
 - **文化：** 蒙古與阿爾泰突厥語民族神話

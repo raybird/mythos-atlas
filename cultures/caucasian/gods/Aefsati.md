@@ -1,3 +1,9 @@
+---
+type: god
+culture: caucasian
+layer: sourced
+verification: unverified
+---
 # 阿普薩蒂 (Æfsati / Apsat / Avsati)
 
 - **文化：** 高加索神話—納爾特史詩 (Caucasian Mythology — Nart Sagas)

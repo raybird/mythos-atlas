@@ -1,3 +1,10 @@
+---
+type: god
+culture: polynesian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 波利尼西亞諸神
 
 波利尼西亞散布在夏威夷、紐西蘭與復活節島圍成的廣大海域，各島群語言相近，神名常彼此同源，神的職能與地位卻差異很大，並不存在一套全區通用的萬神殿。

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 禁忌容器與好奇心的懲罰：跨文化比較神話學分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **主題：** 禁忌容器與好奇心懲罰母題（Forbidden Container / Curiosity Taboo）
 - **分析方法：** 跨文化結構比較、母題索引分析、文本細讀
@@ -119,7 +125,7 @@ Sidney Hartland 在 1885 年的經典論文〈禁忌之室〉（"The Forbidden C
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Hesiod. *Works and Days*. 赫西俄德，《工作與時日》。約公元前 700 年。
 2. *Theogony*. 赫西俄德，《神譜》。約公元前 700 年。

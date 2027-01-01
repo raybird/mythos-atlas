@@ -1,3 +1,9 @@
+---
+type: story
+culture: incan
+layer: sourced
+verification: unverified
+---
 # 瑪瑪·瓦科與庫斯科的建立 (Mama Huaco)
 
 - **文化：** 印加神話 (Incan Mythology)

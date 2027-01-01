@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖力量的跨文化比較：Mana 與其世界範圍內的平行概念
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Mana and the Cross-Cultural Concept of Supernatural Power
 
@@ -131,7 +137,7 @@ mana 及其跨文化平行概念揭示了一個深刻的人類經驗：無論是
 
 然而，這種共性並不意味著同源性。更可能的解釋是：人類面對自然界的不可預測力量時，發展出了相似的概念工具來理解、解釋與與之互動。mana 的比較研究提醒我們，跨文化類比必須建立在對每個文化概念的精確理解之上，而非簡化為一種「普遍原始信仰」。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Codrington, R.H. (1891). *The Melanesians: Studies in their Anthropology and Folk-Lore*. London: Oxford University Press.
 2. Mauss, Marcel (1925/2000). "A Category of the Human Mind: The Notion of Person; The Notion of Self." In *The Gift*. New York: W.W. Norton.

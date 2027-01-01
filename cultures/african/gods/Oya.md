@@ -1,3 +1,10 @@
+---
+type: god
+culture: african
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 歐雅 (Oya)
 
 - **文化：** 非洲諸神話 (African Mythologies) — 約魯巴 (Yoruba)

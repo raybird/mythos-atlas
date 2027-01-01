@@ -1,3 +1,9 @@
+---
+type: god
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # Hina — 月亮、潮汐與女性之神
 
 - **文化：** 波利尼西亞神話（Polynesian Mythology，含夏威夷、毛利、大溪地、薩摩亞等）

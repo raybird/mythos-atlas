@@ -1,3 +1,9 @@
+---
+type: god
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 埃林萊 (Erinlẹ) — 約魯巴自然與狩獵之神
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

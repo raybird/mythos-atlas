@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 人神對話：受苦者的哀歌（A Dialogue between a Man and His God）
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

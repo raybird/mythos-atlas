@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: dacian
+layer: synthesis
+---
 # 達基亞 Căluşari 儀式與跨文化治療舞蹈比較 (The Căluşari Ritual: A Cross-Cultural Analysis of Healing Dances)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 達基亞/羅馬尼亞神話 (Dacian/Romanian Mythology)
 
@@ -69,7 +76,7 @@ Căluşari 的生存至今超過兩千年——它跨越了達基亞王國、羅
 
 Căluşari 達基亞治療舞蹈是歐洲本土宗教傳統中「活的化石」。它不僅保存了達基亞戰士文化的動作語彙——它以舞蹈為媒介，將達基亞的宇宙觀（秩序 vs 混沌、集體 vs 個人、信仰 vs 治療）在每一次表演中重新激活。透過與西伯利亞薩滿、韓國巫堂與希臘 Dionysus 祭典的比較，我們可以看到 Căluşari 屬於一個更廣泛的「節奏性治療舞蹈」家族——它們共享透過身體運動改變意識狀態以對抗疾病的核心機制，而 Căluşari 以長達兩千年的連續傳承，成為這個家族中最古老的活躍成員之一。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Mircea Eliade《Zalmoxis, the Vanishing God》（Căluşari 專章）
 - 羅馬尼亞民俗學：Romulus Vulcănescu《Mitologia Română》

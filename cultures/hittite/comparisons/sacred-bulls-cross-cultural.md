@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: hittite
+layer: synthesis
+---
 # 跨文化比較：神聖公牛——從舍里、胡里到南迪與阿匹斯
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -34,7 +41,7 @@
 
 赫梯—胡里安神聖公牛最獨特之處在於其「成對」與「晝夜」的結構：舍里＝日、胡里＝夜，兩頭神牛合起來涵蓋了時間的循環。這種「以動物象徵宇宙律動」的思路，在印歐與近東神話中極為罕見，為比較神話學提供了「動物作為時間象徵」的珍貴案例。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Piotr Taracha, *Religions of Second Millennium Anatolia*, Harrassowitz, 2009.
 - Volkert Haas, *Geschichte der hethitischen Religion*, Brill, 1994.

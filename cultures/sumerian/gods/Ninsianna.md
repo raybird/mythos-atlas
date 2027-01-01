@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 寧西安娜 (Ninsianna) — 金星之神、晨星與暮星
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 馬雅與澳洲原住民「創始時間」的平行比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Maya and Aboriginal Australian Dreamtime: Parallels in First-Time Creation
 
@@ -40,7 +47,7 @@
 
 馬雅與澳洲原住民雖然地理隔絕、無歷史接觸——但他們對時間、創世與儀式的深層假設表現出顯著的結構平行。兩者都拒絕線性歷史的獨佔真實性——主張一個可以被儀式重新進入的創始時間——在其中人類不是時間的僕人——而是時間秩序的維持者。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Tedlock, D. (1996). *Popol Vuh: The Definitive Edition*. Touchstone, pp. 63–84.
 - Chatwin, B. (1987). *The Songlines*. Viking, pp. 55–80.

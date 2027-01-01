@@ -1,3 +1,9 @@
+---
+type: story
+culture: ainu
+layer: sourced
+verification: unverified
+---
 # 烏巴百合女神與白色粥 (Turep-kamuy and the White Porridge)
 
 - **文化：** 愛努神話（Ainu Mythology）

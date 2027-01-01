@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: minoan
+layer: synthesis
+---
 # 弒親預言跨文化比較——神諭、流亡與命運的逃逸
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -37,7 +44,7 @@
 
 弒親預言母題（Thompson Motif Index M343「弒親之預言」、S11）跨越地中海與亞洲文明，結構恆定而細節多變。卡特柔斯的克里特版本提供了一個重要參照：在俄狄浦斯式的無知弒父與堪薩式的暴虐鎮壓之間，存在著一條以「父愛」為動機的第三路線——即便出發點是善意與思念，仍無法使人物逃脫神諭的收束。這正是神話對人類宿命感最精練的表達。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Thompson, Stith. *Motif-Index of Folk-Literature*. 6 vols. Indiana University Press, 1955–1958.（M343, S11）
 - Apollodorus. *Bibliotheca*（Catreus, Acrisius, Laius 諸譜系）。

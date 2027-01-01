@@ -1,3 +1,10 @@
+---
+type: god
+culture: finno-ugric
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Tuoni（圖奧尼）與 Tuonetar（圖奧內塔爾）
 
 - **文化：** 芬蘭與卡累利阿傳統

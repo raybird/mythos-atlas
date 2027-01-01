@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: incan
+layer: synthesis
+---
 # 查斯基（Chasqui）：印加接力跑者與帝國訊息速度跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 印加神話 (Inca Mythology)
 - **主題：** 查斯基（chasqui）接力跑者、皇家大道 Qhapaq Ñan、驛站（tambo）制度、結繩訊息（quipu）與帝國通訊
@@ -77,7 +84,7 @@
 
 查斯基是安地斯山最接近神話的職業：他們無名、短暫、以 mit'a 輪替，卻讓太陽之子的意志以奔跑的速度覆蓋帝國。把查斯基與波斯的 angareion、蒙古的站赤、中國的驛站、阿茲特克的 painani、斐迪庇第斯的長跑並置，我們看見一條貫穿人類史的定律：**誰能讓訊息跑得比距離快，誰就統治距離**。印加人用雙腿、繩結與記憶，在沒有馬、輪與文字的世界裡，跑出了與所有馬上帝國等速的回答。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Hyslop, John. *The Inka Road System*. Academic Press, 1984.
 - D'Altroy, Terence N. *The Incas*. Blackwell, 2002.

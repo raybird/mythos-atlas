@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 扎姆亞德 (Zamyad)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

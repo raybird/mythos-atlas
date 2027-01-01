@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 脈之律：脈搏、心跳與生命計數的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Rhythm of the Pulse: Heartbeat, Life-Counting, and the Body as Clock in Cross-Cultural Myth
 
@@ -99,7 +105,7 @@
 - [腦與髓海：心與腦的主權之爭](brain-mind-sea-of-marrow-comparative.md)
 - [不寐之夜：失眠、守夜與夜間意識的跨文化神話學](insomnia-sleepless-vigil-night-watch-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 ### 原始文本與歷史記載
 

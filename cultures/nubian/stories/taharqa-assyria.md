@@ -1,3 +1,9 @@
+---
+type: story
+culture: nubian
+layer: sourced
+verification: unverified
+---
 # 塔哈爾卡（Taharqa）與亞述帝國的對抗
 
 - **文化：** 努比亞／庫什神話（Nubian/Kushite Mythology）

@@ -1,3 +1,9 @@
+---
+type: story
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # 褚童子與仙容公主（Chử Đồng Tử và Tiên Dung）
 
 - **文化：** 越南神話 (Vietnamese Mythology)

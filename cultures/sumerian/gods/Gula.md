@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # Gula（古拉）——治癒與醫藥女神
 
 - **文化：** 蘇美神話（Sumerian Mythology）

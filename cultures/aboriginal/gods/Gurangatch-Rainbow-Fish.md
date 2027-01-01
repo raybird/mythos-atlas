@@ -1,3 +1,9 @@
+---
+type: god
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # Gurangatch — 彩虹魚與水界祖先
 
 - **文化：** 澳洲原住民神話 (Aboriginal Australian Mythology)

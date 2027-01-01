@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: nubian
+layer: synthesis
+---
 # 雙面守門神與門檻守護 跨文化比較 (Two-Faced Gatekeepers & Threshold Guardians: Cross-Cultural Comparison)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 跨文化比較 (Cross-Cultural Comparison)
 
@@ -33,7 +40,7 @@
 
 雙面守門神的跨文化比較顯示：**門檻是神話中唯一同時具有「危險」與「救贖」雙重本質的空間**。任何文化都需要一個能同時看見兩端的存在，來仲裁生與死、光與暗、昨日與明日的日夜過渡。無論是努比亞雙獅阿克、羅馬雙面雅努斯，還是日本張口閉口的金剛力士，守門神的真正神秘之處不在祂們長了兩顆頭，而在祂們代表著人類對「安全過渡」的深刻需求：穿越必然發生，而我們所需要的，只是一個保證我們能平安抵達另一端的注視。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Pyramid Texts／Coffin Texts／《亡者之書》阿克相關段落（De Wit 1951 彙整）
 - Wikipedia 條目：Aker (deity)、Janus、Culśanś、Heimdallr

@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 埃貢貢的起源：亡者歸返的面具 (Ìtàn Ìbẹ̀rẹ̀ Ẹgúngún / The Origin of the Egungun Masquerade)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

@@ -1,3 +1,10 @@
+---
+type: god
+culture: polynesian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Tangaroa：海洋之神與造物者
 
 Tangaroa 是波利尼西亞各地共有的神名，各島賦予他的地位差別很大：有的地方是唯一的造物者，有的地方是眾兄弟之一的海神。大溪地稱 Taʻaroa，薩摩亞稱 Tagaloa，夏威夷的同源神是 Kanaloa。

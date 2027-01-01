@@ -1,3 +1,9 @@
+---
+type: god
+culture: etruscan
+layer: sourced
+verification: unverified
+---
 # 阿尼 (Ani) — 伊特魯里亞風神
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)

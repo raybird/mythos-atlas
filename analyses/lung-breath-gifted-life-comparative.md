@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 肺之風箱：肺臟、氣息與授予之生的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Bellows of Life: Lungs, Breath, and the Gifted Breath in Cross-Cultural Myth
 
@@ -98,7 +104,7 @@
 | 中美洲 | 反例：氣居於肝 | 納瓦 ihiyotl（氣息之力）座在肝（López Austin 1988） | 氣息屬宇宙論，不屬解剖學 |
 | 現代呼吸科學 | 節律器搬家與外包 | 前博茲因格複合體（Ganong 2019）；1928 鐵肺；1963 首例肺移植（Hardy）；新冠呼吸機 | 治節可外包，最後一呼不可代呼 |
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Faulkner, Raymond O. (trans.) (1985), *The Ancient Egyptian Book of the Dead*, British Museum Publications（第 54–56 咒文：陰間獲得空氣與呼吸）.
 2. Herodotus, *The Histories* II.86–88（防腐工序與四罐內臟），A. D. Godley 英譯，Loeb Classical Library, 1920.

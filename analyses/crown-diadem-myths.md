@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 冠冕神話跨文化比較分析：權力在頭頂的象徵
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 緒論
 
@@ -85,7 +91,7 @@ Diadema 從亞歷山大傳至他的繼業者（Diadochi）王朝，並從希臘�
 
 冠冕的神話功能不僅是裝飾或權力的展示，而是人類處理「不可見權威如何被看見」的根本困境的技術解決方案。從角冠到頂髻、從 diadema 到冕冠，冠冕回答了同一個問題：誰有權力？回答的方式是：看得見的頭頂上的東西，證明看不見的授權。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Calmeyer, P. (1976). "Zur Genese altiranischer Motive." *Archäologische Mitteilungen aus Iran*, 9, 45-78.
 - L'Orange, H. P. (1953). *Studies on the Iconography of Cosmic Kingship in the Ancient World*. H. Aschehoug.

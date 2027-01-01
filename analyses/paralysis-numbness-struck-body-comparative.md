@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 僵之側：麻木、癱瘓與被擊中之身的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Struck Body: Numbness, Paralysis, and the Mythology of Lost Motion in Cross-Cultural Myth
 
@@ -92,7 +98,7 @@
 
 三條否定性結論：**其一，癱瘓不是懲罰的專用符碼**——同一檔案裡有刑罰（仙擊、晨星之鏢）、有意外（Edwin Smith 的墜落傷）、有立約（雅各的跤）、有誓願（毗濕摩的箭床）、有神聖之相（《舞論》stambha）；把它一律讀成「報應」是現代讀者的窄化。**其二，「中風」式命名不是普世**——擊（希臘）、風（中國）、毒（印度）、鏢（中美）四種箭各屬各的宇宙論，把病名語法當作「古人觀察錯誤」是時代倒錯：病名記錄的是歸因制度，不是氣象觀測。**其三，現代醫學重分配了歸因，卻沒有取消「擊」的敘事**——stroke 仍是擊、中風仍是中風、漸凍仍是凍；FAST 口訣教全球路人識別的，仍是一場以突襲開場、以「起來行走」驗收的事件。神話檔案從未關閉，它只是換了射手名單。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. James Henry Breasted (ed. & trans.), *The Edwin Smith Surgical Papyrus*, 2 vols, Chicago: University of Chicago Press, 1930（頸椎損傷病例「四肢不應、不知排尿」與「不可治」判語）。
 2. Nils P. Heeßel, *Babylonisch-assyrische Diagnostik*, Münster: Ugarit-Verlag, 2000（SA.GIG 診斷系列之編排與「神之手／鬼之手」歸因條目）。

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: tupi-guarani
+layer: synthesis
+---
 # 死亡的起源——全球神話中的「人類為何會死」 (Why Do Humans Die? Origin-of-Death Myths Across Cultures)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology)
 
@@ -71,7 +78,7 @@
 
 全球的「死亡起源」神話揭示了一個普遍的人類焦慮：我們為什麼會死？不同文化給出了不同答案，但圖皮-瓜拉尼的版本提供了一個特別發人深省的視角——死亡不是因為人類的原罪，不是因為蛇的誘惑，也不是因為混沌的入侵，而僅僅是因為一個信使睡過了頭。在這個敘事中，永生與死亡之間的距離不是一條道德的鴻溝，而是一次打盹的長度。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Nimuendajú, C. *Die Sagen von der Erschaffung und Vernichtung der Welt als Grundlagen der Religion der Tupi*. Leipzig: Koehler & Amelang, 1916
 - Lévi-Strauss, C. *Le Cru et le Cuit* (The Raw and the Cooked). Paris: Plon, 1964

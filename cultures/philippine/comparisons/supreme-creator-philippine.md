@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: philippine
+layer: synthesis
+---
 # 至高創世神跨文化比較——巴塔拉與全球最高神
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 菲律賓神話（他加祿 Tagalog）
 
@@ -49,7 +56,7 @@
 - [文化英雄 (Culture Hero)](../../../themes/culture-hero.md)
 - [世界秩序奠定 (Chaoskampf)](../../../themes/chaoskampf.md)
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Scott, William Henry. *Barangay: Sixteenth-Century Philippine Culture and Society*. Ateneo de Manila University Press, 1994.
 - Jocano, F. Landa. *Outline of Philippine Mythology*. Centro Escolar University, 1969.

@@ -1,3 +1,9 @@
+---
+type: god
+culture: scythian
+layer: sourced
+verification: unverified
+---
 # Lipoxais — 斯基泰長兄始祖
 
 - **文化：** 斯基泰神話 (Scythian Mythology)

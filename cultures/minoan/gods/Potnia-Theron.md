@@ -1,3 +1,9 @@
+---
+type: god
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # Potnia Theron — 米諾斯的動物之母
 
 - **文化：** 米諾斯文明（Minoan Civilization）

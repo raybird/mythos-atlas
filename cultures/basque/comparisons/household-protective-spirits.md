@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: basque
+layer: synthesis
+---
 # 家畜守護靈與 household spirits 跨文化比較——從巴斯克 Akerbeltz 出發
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -57,7 +64,7 @@ Akerbeltz 的故事最終是一個關於文化抵抗的寓言。學者指出，�
 
 Akerbeltz 作為家畜守護靈的比較研究揭示了一個普遍模式：在全球各地，人類在最脆弱的生存邊界——家宅與牧場——設置了守護性的超自然存在。這些存在的共同特徵是：棲居於邊界空間（穀倉入口、爐灶下方、家宅方位）、要求道德秩序的遵守、以物質供奉換取庇佑。當外來宗教體系到來時，這些守護靈面臨三種命運：被妖魔化（巴斯克 Akerbeltz）、被吸收（日本稻荷神）、或在地下頑強存續（斯拉夫 Domovoi）。Akerbeltz 的故事是第一種命運的典型案例，但巴斯克人通過「雙面態度」的文化抵抗策略，使這位古老的守護者在基督教化的暴力中存活下來。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Barandiarán, J. M. de. *Mitología Vasca*. San Sebastián: Editorial Txertoa, 1972
 2. Henningsen, G. *The Witches' Advocate: Basque Witchcraft and the Spanish Inquisition*. Reno: University of Nevada Press, 1980

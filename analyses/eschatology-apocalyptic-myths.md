@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 末世神話：世界末日的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Eschatology: A Cross-Cultural Comparison of Apocalyptic Myths
 
@@ -149,7 +155,7 @@ Ragnarök的獨特之處：它是「諸神的黃昏」，神明本身也會死�
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Völuspá（《老艾達·女巫的預言》），13世紀冰島手稿
 - Snorri Sturluson, *Prose Edda* (Gylfaginning ch. 51-53), c. 1220

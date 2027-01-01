@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 南娜與跨文化月神比較：月神信仰的跨文化神話學 (Nanna/Sîn and Moon Gods Across Cultures)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 蘇美神話 (Sumerian Mythology)
 
@@ -34,7 +41,7 @@
 
 南娜—辛在新巴比倫與哈蘭（Harran）時期成為重要的占卜神——月蝕與月相被系統地記錄於《恩努瑪·安努·恩利爾》（Enūma Anu Enlil）占卜系列，成為世上最早的天文—占星文獻。這使美索不達米亞的月神具有「知識之神」的面向，與埃及孔蘇的醫療占卜、印度的旃陀羅—蘇摩連結、以及中國太陰星君在擇日術中的角色遙相呼應。月的盈虧因此既是神話敘事，也是最早的「科學觀測」——神話與天文在同一個月相中交織。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Hall, M. G. (1985). *A Study of the Sumerian Moon-God Nanna/Suen.* PhD dissertation, University of Pennsylvania.
 - Brisch, N. (2008). "Nanna/Suen (god)." *Ancient Mesopotamian Gods and Goddesses* (ORA & Archéologie et Orient Ancien).

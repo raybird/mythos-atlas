@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 天界戰爭：諸神之戰的跨文化比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Celestial War: A Comparative Study of Divine Conflict Across Cultures
 
@@ -97,7 +103,7 @@
 2. **地中海-近東模式**：世代神權更替，以暴力推翻父輩建立新秩序（希臘、赫梯、迦南），或以王權仲裁收場（埃及）
 3. **東亞模式**：天界戰爭作為天命轉移的戲劇化呈現（中國黃帝、日本國讓），最終為現世統治者賦予神聖起源
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Hesiod. *Theogony*. Translated by M. L. West. Oxford University Press, 1988.
 2. Sturluson, Snorri. *The Prose Edda*. Translated by Jesse Byock. Penguin Classics, 2005.

@@ -1,3 +1,10 @@
+---
+type: god
+culture: siberian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 埃爾利克 (Erlik)
 
 - **文化：** 阿爾泰突厥諸族神話；蒙古、布里亞特亦有相近的冥王

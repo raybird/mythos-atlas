@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: aboriginal
+layer: synthesis
+---
 # 跨文化比較：立法祖靈與神聖律法的起源
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較概述
 
@@ -39,7 +46,7 @@ Yolngu 律法的核心追求是 magaya（和平、安寧），Ngarra 大會以�
 
 立法祖靈的跨文化一致，說明了所有文明都面對同一個政治哲學難題：**規範必須高於人，否則規範只是強者的意志**。把律法繫於神聖來源，正是為了賦予規範超越個人的權威。而雍古人的繪畫律法提醒我們，法律文件不必是文字——任何能「確保正確形式」並跨代傳遞的載體，都可以成為律法的家。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Gaykamangu, J. G. 等。〈Foundational Sources and Purposes of Authority in Madayin〉。*Victoria University Law and Justice Journal*, Vol. 4, No. 1, 2014。
 - 柏井園（Berndt, R. M.）。*Djanggawul: An Aboriginal Religious Cult of North-Eastern Arnhem Land*. Routledge & Kegan Paul, 1952.

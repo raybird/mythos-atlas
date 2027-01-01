@@ -1,3 +1,9 @@
+---
+type: story
+culture: slavic
+layer: sourced
+verification: unverified
+---
 # 庫帕拉之夜 (Kupala Night)
 
 - **文化：** 斯拉夫神話（Slavic Mythology）

@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 阿卡·瑪納 (Aka Manah / Aka Manah)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

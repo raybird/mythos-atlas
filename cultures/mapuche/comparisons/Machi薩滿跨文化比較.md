@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mapuche
+layer: synthesis
+---
 # Machi 薩滿跨文化比較：馬普切、韓國、西伯利亞、亞馬遜
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較：馬普切 Machi vs 其他薩滿傳統
 
@@ -35,7 +42,7 @@ Machi（馬普切薩滿）是世界上結構最完整的薩滿體系之一，其
 
 馬普切 Machi 與韓國 Mudang 都是以女性為主體的薩滿制度，但社會權威差異巨大：Machi 是馬普切社群的實際領袖，在戰爭、資源分配與政治協商中扮演關鍵角色；韓國 Mudang 雖受個人客戶尊敬，但在歷史上的儒教社會結構中被邊緣化，社會地位遠低於 Machi。此差異反映了狩獵採集／半遊牧社會對女性靈性權威的較高接納度，與東亞農業社會的父權等級結構之間的對比。
 
-### 參考來源
+### 延伸閱讀（AI 列出，未查證）
 
 - Eliade, Mircea, *Shamanism: Archaic Techniques of Ecstasy* (1951) — 薩滿研究的經典比較文本
 - Faron, Louis C., *The Mapuche Indians of Chile* (1968) — Machi 制度的民族誌詳細記錄

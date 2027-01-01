@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: nubian
+layer: synthesis
+---
 # 跨文化比較：獅神崇拜的全球視野
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -40,7 +47,7 @@
 3. **王權的直接綁定**：Apedemak與庫什國王的關係不僅是戰神保護者——國王本身被視為Apedemak的化身。此直接綁定在獅神信仰中獨一無二──印歐文明的王權獅象徵多為世俗層面，非洲的獅神經常直接等同於統治者。
 4. **三頭象徵**：Apedemak在Naqa的三頭形象罕見於獅神信仰——僅希臘的赫卡忒（Hecate Triformis）和印度教的梵天三面有此特徵，但二者與獅子無關。此融合可能反映庫什的多神論神學已發展出時間哲學的抽象思考。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - C. De Wit, *The Lion in Ancient Egyptian and Nubian Art*
 - T. Kendall, *The Origin of the Napatan State*

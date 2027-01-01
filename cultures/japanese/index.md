@@ -1,3 +1,10 @@
+---
+type: culture
+culture: japanese
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 日本神話 (Japanese Mythology)
 
 - **區域：** 東亞—日本列島

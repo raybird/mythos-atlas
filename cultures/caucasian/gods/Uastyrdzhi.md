@@ -1,3 +1,10 @@
+---
+type: god
+culture: caucasian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 瓦斯提爾吉 (Uastyrdzhi / Wastyrdžy)
 
 - **文化：** 高加索神話 — 奧塞提亞傳統 (Ossetian Mythology)

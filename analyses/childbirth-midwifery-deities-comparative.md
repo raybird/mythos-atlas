@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 助產與生育女神跨文化比較分析：接生、定命與危殆的閾限
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Childbirth and Midwifery Deities: Delivery, Destiny, and the Threshold of Peril
 
@@ -59,7 +65,7 @@
 
 今日的產房雖已現代化，民俗的記憶卻未斷裂：日本仍於「戌之日」繫岩田帶、孟加拉仍慶「第六日」、閩臺產婦仍向註生娘娘求保胎。理解助產女神，即是理解「誕生」如何在每個文明中，都曾被視為一場需要神祇親臨的、最偉大的過渡儀式。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 ### 原始文獻（Primary Sources）
 

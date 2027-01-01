@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 金星、王權與天文預兆：跨文化比較 (Venus, Kingship and Celestial Omens)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 蘇美—巴比倫／馬雅／中國
 - **主題：** 行星金星與王權合法性的天文占星關聯
@@ -42,7 +49,7 @@
 | 王權預兆文本 | 戰爭曆法 | 天人感應星占 | 天文信號皆被政治化，但詮釋權歸屬不同 |
 | 隱沒＝危兆 | 隱沒＝戰事凶兆 | 晝見逆行＝兵災 | 金星消失—重現的週期被普遍讀為動盪信號 |
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Reiner, E. & Pingree, D. *Babylonian Planetary Omens: The Venus Tablet of Ammisaduqa*. Undena, 1975
 - Milbrath, S. *Star Gods of the Maya: Astronomy in Art, Folklore, and Calendars*. University of Texas Press, 1999

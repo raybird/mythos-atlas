@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: philippine
+layer: synthesis
+---
 # 東南亞英雄史詩比較：Lam-ang、Thạch Sanh 與 Hang Tuah
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Comparative Analysis of Southeast Asian Heroic Epics
 
@@ -49,7 +56,7 @@
 
 Lam-ang、Thạch Sanh 與 Hang Tuah 三篇史詩，勾勒出東南亞英雄的不同面貌：部落的血仇英雄、儒家化的道德英雄、與蘇丹宮廷的忠君英雄。它們共享「神物輔佐、超自然歷險、以英雄之死／復活完成人格轉變」的深層結構，卻因各自的政治與宗教背景而分化為三種倫理原型。透過比較，可以看見東南亞不是單一神話體系，而是一張由南島、孟—高棉與伊斯蘭文化交織的英雄敘事網絡。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Eugenio, D. (ed.) (1987). *Philippine Folk Literature: The Epics*. Quezon City: University of the Philippines Press.（Biag ni Lam-ang）
 - Yabes, L.Y. (1958). *The Ilocano Epic*. Manila: University of the Philippines.

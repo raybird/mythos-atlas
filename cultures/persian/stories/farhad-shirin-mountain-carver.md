@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 法爾哈德與希琳：鑿山者的絕唱 (Farhād and Shīrīn / The Mountain-Carver's Requiem)
 
 - **文化：** 波斯神話 (Persian Mythology)

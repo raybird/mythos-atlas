@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 被縛之神：跨文化神聖囚禁原型的比較神話學分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Bound Gods: A Comparative Analysis of the Divine Imprisonment Archetype
 
@@ -136,7 +142,7 @@ M. L. West（2007: 148-155）指出，高加索地區尤其密集地呈現了被
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Aeschylus. *Prometheus Bound*. Translated by Alan H. Sommerstein. Loeb Classical Library, 2008.
 - Dumézil, Georges. *Mythe et épopée*. Gallimard, 1968.

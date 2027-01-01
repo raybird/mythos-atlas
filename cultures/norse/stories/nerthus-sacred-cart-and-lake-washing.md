@@ -1,3 +1,9 @@
+---
+type: story
+culture: norse
+layer: sourced
+verification: unverified
+---
 # 涅爾圖絲的聖車巡行與湖中清洗 (Nerthus's Sacred Cart Procession and the Lake Washing)
 
 - **文化：** 北歐／日耳曼神話 (Norse/Germanic Mythology)

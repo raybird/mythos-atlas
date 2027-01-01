@@ -1,3 +1,9 @@
+---
+type: story
+culture: phoenician
+layer: sourced
+verification: unverified
+---
 # 狄多與迦太基的建立：牛皮之計與女王之心
 
 - **文化：** 腓尼基／迦太基神話（Phoenician/Punic Mythology）

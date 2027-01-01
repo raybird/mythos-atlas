@@ -1,3 +1,9 @@
+---
+type: story
+culture: inuit
+layer: sourced
+verification: unverified
+---
 # 丈夫與星辰 — 因紐特的星婚神話
 
 - **文化：** 因紐特神話 (Inuit Mythology)

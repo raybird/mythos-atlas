@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: caucasian
+layer: synthesis
+---
 # 誓火與背誓之罰：高加索 Safa 與全球誓言神跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 高加索神話 — 納爾特史詩（Caucasian Mythology — Nart Sagas）
 
@@ -58,7 +65,7 @@ Safa 似乎同時具備兩型。一方面，他是人格神，納爾特史詩中
 
 Safa 的比較價值，在於他讓我們看見「誓言」如何從一個抽象的道德概念，變成一個有火、有鍋、有祖先、有家屋的物質制度。與希臘 Horkos、北歐 Var 相比，Safa 較少人格戲劇性；與印度 Varuna、埃及 Maat 相比，Safa 較少宇宙論規模；但正因為他緊貼著爐火與共食，他保存了誓言最原初的社會功能——**讓陌生人之間可以合作，讓敵對氏族之間可以停戰，讓後代可以繼承前人的承諾**。在這個意義上，Safa 不是一位「小神」，而是納爾特文明得以運轉的底層語法。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Colarusso, John. *Nart Sagas from the Caucasus: Myths and Legends from the Circassians, Abazas, Abkhaz, and Ubykhs*. Princeton University Press, 2002.
 - Dumézil, Georges. *Mythe et épopée I: L'idéologie des trois fonctions dans les épopées des peuples indo-européens*. Gallimard, 1968.

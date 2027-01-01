@@ -1,3 +1,9 @@
+---
+type: god
+culture: ainu
+layer: sourced
+verification: unverified
+---
 # Inau-Kamuy — 神聖祈禱杖之靈
 
 Inau-Kamuy（伊瑙·卡穆伊）並非單一神祇，而是寄宿於阿伊努神聖祈禱杖「inau」（伊瑙）中的無數精靈的總稱。Inau 是阿伊努宗教實踐中最核心的物質媒介——每一根 inau 都是人與 Kamuy 之間的通道，其製作、使用與安置構成阿伊努信仰生活的骨架。

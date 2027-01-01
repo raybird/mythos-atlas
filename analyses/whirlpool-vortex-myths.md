@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 漩渦與漩流：深淵之口的跨文化神話比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Whirlpool and Vortex Myths: The Maw of the Abyss Across Cultures
 
@@ -98,7 +104,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Homer. *Odyssey* XII.73-120.（希臘史詩中卡律布狄斯與斯庫拉的核心敘事）
 2. Apollodorus. *Bibliotheca* I.25.（卡律布狄斯的身世與懲罰）

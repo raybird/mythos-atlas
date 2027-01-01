@@ -1,3 +1,10 @@
+---
+type: god
+culture: incan
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Pachamama — 安地斯的大地之母
 
 - **文化：** 安地斯傳統（印加及其前後）

@@ -1,3 +1,9 @@
+---
+type: story
+culture: basque
+layer: sourced
+verification: unverified
+---
 # 奧倫澤羅與阿凱拉雷：聖誕與女巫集會的巴斯克面相
 
 - **文化：** 巴斯克神話 (Basque Mythology)

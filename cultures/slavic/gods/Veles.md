@@ -1,3 +1,10 @@
+---
+type: god
+culture: slavic
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Veles / Volos（韋萊斯／沃洛斯）— 牲畜之神
 
 - **文化：** 斯拉夫神話 (Slavic Mythology)

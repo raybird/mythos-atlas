@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 跨文化比較：神靈附身與狂喜——約魯巴、海外非裔與全球薩滿傳統
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 約魯巴神話／全球比較
 
@@ -50,7 +57,7 @@
 
 約魯巴的神靈附身（Gun）是全球附身傳統中最具體系性的一支——它擁有明確的神靈專屬節奏、專業化的祭司訓練制度、可驗證的神諭標準以及橫跨大西洋的傳播網絡。然而，韓國巫堂的降神、中國乩童的起乩、古希臘的神諭與海地巫毒的 Lwa 附身共享了相同的核心信念：人類的身體可以成為神靈與人類社會之間的通訊工具。不同的文化以不同的節奏、儀式與隱喻表達了相同的宗教渴望——讓不可見的世界在可見的肉體中顯現。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Thompson, Robert Farris. *Flash of the Spirit*. Vintage, 1984.
 - Matory, J. Lorand. *Black Atlantic Religion: Tradition, Transnationalism, and Matriarchy*. Princeton University Press, 2005.

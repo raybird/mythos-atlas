@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 宇宙哺乳：跨文化神話中的原初乳海與天乳母題
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 > 當宇宙尚未凝結成形，在混沌的最初時刻，一口乳汁便足以孕育萬物——這是人類最古老的宇宙想像之一。
 
@@ -124,7 +130,7 @@
 
 這一母題不僅影響了古代的宇宙論想像，也在語言中留下了深刻的印記：梵語 kṣīra（乳）、拉丁語 lac（乳）、希臘語 γάλα（乳）與英語 milk 均源自原始印歐語 \*h₂melǵ-（擠奶），而銀河的拉丁名 Via Lactea（乳路）正是這一古老宇宙觀的語言化石。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Snorri Sturluson. *Prose Edda* (Gylfaginning 5-6), trans. A. Faulkes (1987). Everyman.
 2. *Mahābhārata*, Ādi Parva 1.18, trans. J. A. B. van Buitenen (1973). University of Chicago Press.

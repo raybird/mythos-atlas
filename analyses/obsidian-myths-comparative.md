@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 黑暗之光：黑曜石神話跨文化比較 (Obsidian in Cross-Cultural Mythology)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 摘要
 
@@ -58,7 +64,7 @@
 
 正因為它是「這種「須―石的火山之岡pow之裡層已矣」之夢之 / two月之曜——所以在漆黑的內而。黑曜的「火元」之刃與蟄之光，才是「「瞳之色。」嚙。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Saunders, Nicholas J. "A Dark Light: Reflections on Obsidian in Mesoamerica." *World Archaeology*, 33(2), 2001.（黑曜石在無金屬美洲的象徵中心地位，特的程度特質與增援）
 - Saunders, Nicholas J. "Smoke and Mirrors: Tezcatlipoca, The Nature of an Aztec Deity." *FAMSI Report*, 1997–2000.（特斯卡特波卡與黑曜石鏡：占卜、犧牲與「黑暗之光」的形上學）

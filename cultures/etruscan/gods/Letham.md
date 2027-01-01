@@ -1,3 +1,9 @@
+---
+type: god
+culture: etruscan
+layer: sourced
+verification: unverified
+---
 # Letham（Lethn／Letha／Lethams，冥界與護佑之神）
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)

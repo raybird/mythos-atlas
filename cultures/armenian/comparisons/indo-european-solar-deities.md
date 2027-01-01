@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: armenian
+layer: synthesis
+---
 # 印歐語系太陽神的跨文化比較——從亞美尼亞 Areg 出發
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -67,7 +74,7 @@
 
 亞美尼亞的 Areg 在印歐太陽神譜系中佔據一個微妙的位置：它有足夠古老的印歐語源證明其原始身份，卻又在伊朗文化圈的影響下發展出異常抽象的太陽觀；它保留了印歐太陽回歸母親的原始敘事模板，卻又以獅子象徵而非戰車作為太陽的交通工具；它不是王權的正式神學工具，卻以「太陽之子」的民族稱呼將太陽崇拜深入每一個亞美尼亞人的自我認同之中。這種特殊性使 Areg 成為理解印歐太陽崇拜從具體到抽象、從自然到政治的多維度演變的關鍵節點。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Mallory, J. P. & Adams, D. Q. (2006). *The Oxford Introduction to Proto-Indo-European and the Proto-Indo-European World*. Oxford University Press.
 2. West, M. L. (2007). *Indo-European Poetry and Myth*. Oxford University Press.

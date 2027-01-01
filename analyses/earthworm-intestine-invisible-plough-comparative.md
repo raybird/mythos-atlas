@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 土之腸：蚯蚓、地下之犁與被看不見的生——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Intestine of the Soil: Earthworms, the Subterranean Plough, and Invisible Life in Cross-Cultural Myth
 
@@ -141,7 +147,7 @@
 
 本文的三條否定性結論如下。一、**不存在蚯蚓之神**；連支持蚯蚓重要性的兩條最著名故事——亞里斯多德的「大地之腸」與克婁巴特拉的禁用令——都是近代誤讀或無出處的追認，前者是形態比附被事後生態化，後者混淆了尼羅河的鰻魚。二、**沒有普世的蚯蚓象徵**：荀子讀出專心，郭璞讀出無心，慎子讀出失勢，《聖經》讀出腐爛，耆那教讀出靈魂的空間點，毛利人讀出最後一份供物；這些語法互不統屬，把它們合成「勤勉的復活象徵」只是現代的再神話化。三、**達爾文的翻案不是去神話化，而是記帳制度的替換**：他取消了氣與神的因果作用，卻保留了「微小者默默承擔世界」的結構；當蚯蚓被稱作「生態工程師」、被標準篩與碳帳計量時，讀者只是從儒者、僧侶與醫家換成了農學家。**蚯蚓依舊不看自己，依舊只能在雨後被看見；問題從來不是它有沒有靈魂，而是誰有權替土壤填寫作者欄。**
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Charles Darwin, *The Formation of Vegetable Mould through the Action of Worms, with Observations on their Habits*, John Murray, 1881（Darwin Online F1362）：〈導論〉「all the vegetable mould ... passed many times through ... the intestinal canals of worms」、「animal mould」、*de minimis lex non curat*、犁與蚯蚓的比較。
 2. The Darwin Correspondence Project, 〈Casting about: Darwin on worms〉（2016）：1837 地質學會論文、Wedgwood、161 噸／英畝、Stonehenge、Chedworth、Cirencester、印度與澳大利亚蚓糞、1880–81 書信。

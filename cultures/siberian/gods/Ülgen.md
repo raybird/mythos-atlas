@@ -1,3 +1,9 @@
+---
+type: god
+culture: siberian
+layer: sourced
+verification: unverified
+---
 # Ülgen（烏爾根／拜·烏爾根）
 
 - **文化：** 西伯利亞神話（阿爾泰突厥／哈卡斯／圖瓦，騰格里信仰）

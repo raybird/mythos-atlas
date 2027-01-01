@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # Alux 精靈傳說
 
 - **文化：** 馬雅神話 (Mayan Mythology)

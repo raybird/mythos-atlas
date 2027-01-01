@@ -1,3 +1,9 @@
+---
+type: story
+culture: nubian
+layer: sourced
+verification: unverified
+---
 # 納帕塔的誕生——庫什王國的建城神話
 
 - **文化：** 努比亞／庫什神話（Nubian/Kushite Mythology）

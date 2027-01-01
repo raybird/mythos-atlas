@@ -1,3 +1,9 @@
+---
+type: god
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # Mamaragan — 雷電精靈與暴風之主
 
 - **文化：** 澳洲原住民神話 (Aboriginal Australian Mythology)

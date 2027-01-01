@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 西特·博隆·圖姆 (Cit Bolon Tum)：馬雅醫藥之神
 
 - **文化：** 馬雅神話 (Mayan Mythology)

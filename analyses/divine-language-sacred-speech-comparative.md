@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖話語：跨文化神話中的神性語言與祭儀語言比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 摘要
 
@@ -117,7 +123,7 @@
 
 從尼羅河畔的象形文字到恆河流域的吠陀真言，從西奈的希伯來字母到波斯的阿維斯塔經文，從北歐的盧恩符文到道教的雲篆符籙——人類各文明不約而同地發展出「神聖語言」這一概念。其所共享的核心直覺是：語言不僅是溝通的工具，更是存在的方式；某些話語不僅描述世界，更是創造、維持與變革世界的力量。每一個文化都在其神聖語言傳統中表達了對語言本質的深層思考——這些思考在語源學、語用學與象徵系統上各有不同，但其「語言即存有」的根本命題卻驚人地一致。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Allen, J. P. (2020). *Middle Egyptian: An Introduction to the Language and Culture of Hieroglyphs* (3rd ed.). Cambridge University Press.
 2. Anthonioz, S., Mouton, A., & Petit, D. (Eds.). (2019). *When Gods Speak to Men: Divine Speech According to Textual Sources in the Ancient Mediterranean Basin*. Peeters.

@@ -1,3 +1,9 @@
+---
+type: god
+culture: celtic
+layer: sourced
+verification: unverified
+---
 # Donn（唐恩）
 
 - **文化：** 凱爾特神話（愛爾蘭分支）

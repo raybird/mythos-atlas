@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: etruscan
+layer: synthesis
+---
 # 火行祭司與狼神崇拜：索拉努斯的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)
 
@@ -41,7 +48,7 @@
 
 希爾皮·索拉尼提醒我們：伊特魯里亞宗教並非僅有占卜與死亡圖像，它同時擁有一套**以肉身驗證神力的極限儀式傳統**。火行把「信仰」從內在的虔誠轉化為公開的肉體表演，讓社群得以親眼見證神明與其僕人之間的契約——此觀念深刻影響了羅馬的競技與淨化傳統，並在世界各地的火祭中留下迴響。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - De Grummond, N. T. *Etruscan Myth, Sacred History, and Legend*. University of Pennsylvania Museum, 2006
 - Franklin, A. M. *The Lupercalia*. Columbia University, 1921

@@ -1,3 +1,10 @@
+---
+type: god
+culture: sami
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Bieggagallis：薩米的風之男子
 
 薩米人分布在挪威、瑞典、芬蘭與俄羅斯科拉半島，各地語言與信仰詞彙不同，風神的名稱也有多種寫法：Bieggaolmmái（風人）、Biegga-galles（風老人）、南薩米語的 Biegkegaellies 等。這些名稱多見於十七、十八世紀傳教士記錄和後來的詞典，彼此能否完全視為同一位神，要看地區與資料。南薩米詞典就把冬季的 Biegkegaellies 與夏季的 Biegkålmaj 分列。

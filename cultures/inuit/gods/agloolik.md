@@ -1,3 +1,9 @@
+---
+type: god
+culture: inuit
+layer: sourced
+verification: unverified
+---
 # 阿格盧利克 (Agloolik / Agloolik)
 
 - **文化：** 因紐特神話 (Inuit Mythology)

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 有價的願望——跨文化神話與民間故事中的有限祈願母題
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -66,7 +72,7 @@
 
 因此，「有價的願望」這一母題，說的從來不是神靈的慷慨或吝嗇，而是人類對自身慾望的警告式的自我話語。當所羅門的智慧與漁夫之妻的貪婪被並置在同一張神話地圖上，我們看到的是跨文明共享的道德總賬：**願望的價值，不在於它被授予的瞬間，而在於它被使用的方式。**
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Ashliman, D. L. *Foolish Wishes and the Wages of Greed*（ATU 750A 類型索引與歐洲民間文本）. sites.pitt.edu/~dash/type0750a.html
 - Grimm, Jacob & Wilhelm. *Kinder- und Hausmärchen* KHM 19〈Von dem Fischer un syner Fru〉（漁夫與他的妻子）.

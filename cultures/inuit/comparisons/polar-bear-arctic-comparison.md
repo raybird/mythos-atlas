@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: inuit
+layer: synthesis
+---
 # 北極熊在環北極原住民神話中的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -72,7 +79,7 @@
 
 環北極地區的北極熊神話展現了驚人的多樣性與深層的結構共通性。從因紐特的薩滿飛天熊到楚科奇的島國熊社會，從尤皮克的民族之父到涅涅茨的天上火使者——北極熊在不同的北極文化中既是具象的動物，也是宇宙論的關鍵齒輪。所有這些文化都同意一件事：北極熊不僅僅是動物，牠們是擁有靈魂、社會與超自然知識的平等存在，而人類與北極熊的關係——無論是狩獵、崇拜還是靈魂共享——是環北極人類生存的核心靈性支柱。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Bogoraz, W. (1907). *The Chukchee: Material Culture*. Memoirs of the American Museum of Natural History.
 2. Gondatti, N.L. (1888). "The Cult of the Bear among the Foreigners of Northwestern Siberia." *Proceedings of the Imperial Society of Friends of Natural History*.

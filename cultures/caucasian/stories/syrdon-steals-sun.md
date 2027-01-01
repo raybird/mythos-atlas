@@ -1,3 +1,9 @@
+---
+type: story
+culture: caucasian
+layer: sourced
+verification: unverified
+---
 # 敘爾東偷太陽：光明為質的詭計
 
 - **文化：** 高加索神話 — 納爾特史詩（Caucasian Mythology — Nart Sagas）

@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # Šul-pa-è — 木星與光明之神
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

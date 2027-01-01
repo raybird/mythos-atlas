@@ -1,3 +1,9 @@
+---
+type: god
+culture: incan
+layer: sourced
+verification: unverified
+---
 # 帕里亞卡卡 (Pariacaca) — 印加創世洪水與水源之神
 
 - **文化：** 印加神話 (Incan Mythology) — 尤約（Yauyos）與瓦羅奇里（Huarochirí）傳統

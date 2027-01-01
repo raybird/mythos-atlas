@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # Chaac 與玉米之神：雨與農業的結盟
 
 - **文化：** 馬雅神話 (Mayan Mythology)

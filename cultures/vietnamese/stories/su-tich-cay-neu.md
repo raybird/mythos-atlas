@@ -1,3 +1,9 @@
+---
+type: story
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # Sự Tích Cây Nêu（神竹竿的傳說）
 
 - **文化：** 越南神話 (Vietnamese Mythology)

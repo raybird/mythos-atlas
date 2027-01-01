@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: siberian
+layer: synthesis
+---
 # 宇宙獵的西伯利亞變體：通古斯、雅庫特、楚科奇與薩米的天獵比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 摘要
 
@@ -43,7 +50,7 @@
 
 本比較的意義在於顯示：西伯利亞並非宇宙獵母題的「單一來源」，而是一個**變體生成的熔爐**——它同時涵蓋了被比較神話學家視為「原型」的北斗獵熊結構（與美洲共享）與更區域性的獵戶追鹿結構。這支持別列茲金與 d'Huy 的假設：宇宙獵在舊石器時代即已存在於亞洲東北部，並在白令海峽遷徙中被帶入美洲；而西伯利亞內部的多樣性，正是萬年口傳積累的自然結果。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Berezkin, Yu. E. (2005). "The Cosmic Hunt: Variants of a Siberian–North American Myth." *Folklore*, 31, 79–100.
 2. Anisimov, A. F. (1963). *Cosmic concepts of the Evenki (Tungus).* Nauka, Moscow–Leningrad.

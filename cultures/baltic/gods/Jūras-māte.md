@@ -1,3 +1,9 @@
+---
+type: god
+culture: baltic
+layer: sourced
+verification: unverified
+---
 # 尤拉斯．馬特（Jūras māte）
 
 - **文化：** 波羅的神話（拉脫維亞／立陶宛）

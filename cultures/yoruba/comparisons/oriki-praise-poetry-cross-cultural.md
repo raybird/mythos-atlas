@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 奧里基（Oríkì）：以讚美召喚在場的詩——約魯巴讚美詩的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較緣起
 
@@ -43,7 +50,7 @@ Oríkì 的跨文化閱讀揭示：讚美詩在人類傳統中至少做過三種
 - [Okanran：第一卦的傳令神](../gods/okanran.md) — 以「唱」為職的神格
 - [Àṣẹ 神格化](../gods/ase.md) — 言詞靈力本身的神化
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Barber, Karin. *I Could Speak Until Tomorrow: Oríkì, Women, and the Past in a Yoruba Town*. Edinburgh University Press, 1991.
 - Barber, Karin. "How Man Makes God in West Africa: Yoruba Attitudes towards the Orisha." *Africa* 51.3 (1981): 724–745.

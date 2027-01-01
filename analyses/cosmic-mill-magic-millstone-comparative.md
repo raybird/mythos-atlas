@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 宇宙之磨：跨文化神話中的魔法磨坊與世界磨石母題比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -61,7 +67,7 @@
 
 「宇宙之磨」作為一種跨文化神話母題，展示了人類先民如何將日常生活中最熟悉的技術——研磨——轉化為理解宇宙運行與自然現象的隱喻。從北歐的格羅蒂到芬蘭的三寶磨，從波羅的雷聲到印度的乳海，旋轉、研磨、創造與毀滅交織成一個龐大的神話網絡。這些故事不僅解釋了「海水為何是鹹的」、「雷聲從何而來」等自然之謎，更深層地反映了古代文化對秩序與混沌、豐饒與災難之間辯證關係的哲學思考。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Rydberg, Viktor (1886). *Undersökningar i germanisk mythologi* (Investigations into Germanic Mythology). Stockholm.
 2. Tolley, Clive (1995). "The Mill in Norse and Finnish Mythology." *Saga-Book* 24: 63-82.

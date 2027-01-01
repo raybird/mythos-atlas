@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # Uayeb（瓦耶布）——瑪雅不祥之五日 vs. 跨文化的邊境時間比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 馬雅神話 (Mayan Mythology)
 - **類型：** 曆法比較 (Calendar Comparison)
@@ -41,7 +48,7 @@ Uayeb 並非孤例。幾乎所有人類文明在曆法中都為「年與年之�
 - 瓜地馬拉高地的某些村莊仍在新年前進行齋戒類似的淨化儀式
 - 跨年夜的「反思與新希望」的本質在全球化時代成為全世界共享的 Uayeb 模式
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Tedlock, B. (1992). *Time and the Highland Maya*. University of New Mexico Press.
 2. Milbrath, S. (1999). *Star Gods of the Maya: Astronomy in Art, Folklore, and Calendars*. University of Texas Press.

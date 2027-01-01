@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 吉爾伽美什與胡瓦瓦 (Gilgamesh and Huwawa) — 雪松森林的征途
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

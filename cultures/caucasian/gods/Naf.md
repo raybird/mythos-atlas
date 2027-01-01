@@ -1,3 +1,9 @@
+---
+type: god
+culture: caucasian
+layer: sourced
+verification: unverified
+---
 # 納夫 (Naf / Næf) — 祖先靈魂之神
 
 - **文化：** 高加索神話—奧塞提亞 (Caucasian / Ossetian Mythology)

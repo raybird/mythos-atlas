@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: norse
+layer: synthesis
+---
 # 跨文化比較：北歐靈魂概念的多元體系
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -49,7 +56,7 @@ Hamingja 與印度的業力（karma）之間存在有趣的差異：業力是道
 
 北歐靈魂體系的獨特之處在於它拒絕將人簡化為一個單一的靈魂概念。相反，它構建了一個多維度的靈魂地圖：在空間中變換的 hamr、在意識中遊走的 hugr、在生命中跟隨的 fylgja、在世代中傳承的 hamingja——每一層都對應著人的一種存在方式。透過跨文化比較可以發現，北歐的靈魂概念並非孤立，而是屬於一個橫跨北歐、凱爾特與西伯利亞的「多層靈魂圈」——在這個圈中，人不是一個擁有靈魂的存在，而是由多個靈魂組成的複合體。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Turville-Petre, E. O. G. *Myth and Religion of the North*. Weidenfeld & Nicolson, 1964.
 - Ellis Davidson, H. R. *Gods and Myths of Northern Europe*. Penguin, 1964.

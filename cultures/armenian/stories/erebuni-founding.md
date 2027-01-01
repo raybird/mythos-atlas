@@ -1,3 +1,9 @@
+---
+type: story
+culture: armenian
+layer: sourced
+verification: unverified
+---
 # 埃瑞布尼的建立：凡湖之王的沙漠誓言（Erebuni，Էրեբունի）
 
 - **文化：** 亞美尼亞神話 (Armenian Mythology)

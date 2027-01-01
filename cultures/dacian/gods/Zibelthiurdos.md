@@ -1,3 +1,9 @@
+---
+type: god
+culture: dacian
+layer: sourced
+verification: unverified
+---
 # Zibelthiurdos（齊貝爾蒂烏爾多斯）
 
 - **文化：** 達基亞/羅馬尼亞神話 (Dacian/Romanian Mythology)

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖膏油：跨文化的塗油儀式、王權神授與神聖治療
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Sacred Anointing Oil: Cross-Cultural Anointing Rituals, Divine Kingship, and Sacred Healing
 
@@ -123,7 +129,7 @@
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Hestroffer, D. (2014). *L'Onction des rois dans l'Ancien Testament et dans le Proche-Orient ancien*. Paris: Cerf.
 2. Goff, B. L. (1962). "The Funerary significance of Oil in the Ancient Near East." *Journal of Near Eastern Studies*, 21(3), 208-223.

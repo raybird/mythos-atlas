@@ -1,3 +1,9 @@
+---
+type: story
+culture: mapuche
+layer: sourced
+verification: unverified
+---
 # Ngillatun 的起源：自天而降的大祈願祭
 
 - **文化：** 馬普切神話 (Mapuche Mythology)

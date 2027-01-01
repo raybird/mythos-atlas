@@ -1,3 +1,10 @@
+---
+type: story
+culture: inuit
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # 衣物化獸：女子以靴與褲造出海象和馴鹿
 
 - **文化：** 因紐特神話 (Inuit Mythology)

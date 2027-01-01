@@ -1,3 +1,10 @@
+---
+type: story
+culture: maori
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # Hatupatu 與鳥女 — 毛利英雄冒險傳說
 
 - **文化：** 毛利神話 (Māori Mythology)

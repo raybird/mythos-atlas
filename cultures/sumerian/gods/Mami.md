@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 瑪米 (Mami / Bēlet-ili)
 
 - **文化：** 蘇美與阿卡德神話 (Sumerian / Akkadian Mythology)

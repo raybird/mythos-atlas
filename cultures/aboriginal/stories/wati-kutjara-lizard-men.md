@@ -1,3 +1,10 @@
+---
+type: story
+culture: aboriginal
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # 瓦提・庫佳拉：西部沙漠的兩位蜥蜴人
 
 - **文化：** 澳洲原住民神話 (Aboriginal Australian Mythology) — 西部沙漠多個族群

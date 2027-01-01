@@ -1,3 +1,9 @@
+---
+type: story
+culture: celtic
+layer: sourced
+verification: unverified
+---
 # 恩格斯的夢——榛林少女 Caer Ibormeith 與天鵝之約 (Aislinge Óengusso)
 
 - **文化：** 凱爾特神話 (Celtic Mythology) — 愛爾蘭蓋爾語傳統

@@ -1,3 +1,9 @@
+---
+type: god
+culture: hindu
+layer: sourced
+verification: unverified
+---
 # 哈努曼（Hanuman）— 風神之子、羅摩的忠誠化身
 
 - **文化：** 印度神話（Hindu Mythology）

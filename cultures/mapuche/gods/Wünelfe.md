@@ -1,3 +1,9 @@
+---
+type: god
+culture: mapuche
+layer: sourced
+verification: unverified
+---
 # Wünelfe（溫內爾菲）
 
 - **文化：** 馬普切神話 (Mapuche Mythology)

@@ -1,3 +1,10 @@
+---
+type: god
+culture: african
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 列格巴 (Legba)
 
 - **文化：** 非洲諸神話 (African Mythologies) — 豐族 (Fon) / 達荷美 (Dahomey)

@@ -1,3 +1,9 @@
+---
+type: story
+culture: slavic
+layer: sourced
+verification: unverified
+---
 # 磨坊主與水靈的契約：黑公雞的價碼
 
 ## 故事背景

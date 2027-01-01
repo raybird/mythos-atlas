@@ -1,3 +1,9 @@
+---
+type: god
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # 雷公 (Thần Sét)：越南雷神與天罰執行者
 
 - **文化：** 越南神話 (Vietnamese Mythology)

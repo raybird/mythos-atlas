@@ -1,3 +1,10 @@
+---
+type: god
+culture: nubian
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # 阿蒙·納帕塔（Amun of Napata）— 庫什的至高神
 
 - **文化：** 努比亞／庫什神話（Nubian/Kushite Mythology）

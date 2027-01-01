@@ -1,3 +1,10 @@
+---
+type: god
+culture: slavic
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Dazhbog（達日博格）— 東斯拉夫的太陽神
 
 - **文化：** 斯拉夫神話 (Slavic Mythology)

@@ -1,3 +1,9 @@
+---
+type: god
+culture: baltic
+layer: sourced
+verification: unverified
+---
 # Medeina（梅黛娜）／Žvėrinė（日維林涅）
 
 - **文化：** 波羅的海神話（立陶宛／拉脫維亞）

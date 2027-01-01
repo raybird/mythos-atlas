@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 阿胡拉尼 (Ahurani)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

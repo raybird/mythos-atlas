@@ -1,3 +1,10 @@
+---
+type: story
+culture: caucasian
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # 巴特拉德之死：鋼鐵英雄的最後一戰
 
 ## 文化背景

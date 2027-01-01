@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 命運石板之戰——尼努爾塔與安祖鳥
 
 - **文化：** 蘇美—阿卡德（Sumerian–Akkadian）

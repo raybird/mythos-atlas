@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 奧倫米拉的流放 (Orunmila's Exile)
 
 - **文化：** 約魯巴神話

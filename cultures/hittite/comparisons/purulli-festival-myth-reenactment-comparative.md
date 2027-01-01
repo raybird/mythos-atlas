@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: hittite
+layer: synthesis
+---
 # 跨文化比較：一年一度的世界重啟——普魯里節與神話年度重演
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -55,7 +62,7 @@
 - [亡者節慶跨文化全域分析](../../../analyses/festivals-of-the-dead-comparative.md)
 - [神聖王權主題](../../../themes/sacred-kingship.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Harry A. Hoffner Jr., *Hittite Myths*, Second Edition, Society of Biblical Literature, 1998（含風暴神與伊盧揚卡神話英譯）。
 - Volkert Haas, *Geschichte der hethitischen Religion*, Brill, 1994.

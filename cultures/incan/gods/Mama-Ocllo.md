@@ -1,3 +1,9 @@
+---
+type: god
+culture: incan
+layer: sourced
+verification: unverified
+---
 # Mama Ocllo (瑪瑪奧克約)
 
 - **文化：** 印加神話 (Incan Mythology)

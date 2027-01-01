@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神的化身：跨文化神話中的降世、應化與神體顯現比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言：神如何「成為」可見？
 
@@ -60,7 +66,7 @@
 
 「神的化身」是神話試圖把「絕對者」翻譯進「相對世界」的極致工程。印度教的劫世循環、藏傳的轉世鏈、觀音的三十三應身、日本的本地垂迹、埃及的聖牛與活荷魯斯、希臘的接客考驗、阿茲特克的活替身與印加的太陽之子——每一種化身都在回答同一個兩難：神必須降臨才能救贖，但降臨又不應貶損其神聖。於是各文明發展出各自的「節制策略」：部分顯現、虛己降卑、對機示現、垂迹翻譯、制度重演。而當代比較宗教學（Parrinder、Gonda、Teeuwen 與 Rambelli）的貢獻，正在於揭穿「化身＝東方、道成肉身＝西方」的舊框架，還原這套神學工程在歐亞大陸兩端的共通邏輯。正如《薄伽梵歌》所言「我創造我自己」，也正如《腓立比書》所言「虛己取了奴僕的形像」——神的偉大，在神話中最終被證明為一種「願意縮小的能力」。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Bhagavad Gītā（《薄伽梵歌》）4.7–8, trans. Winthrop Sargeant. Albany: SUNY Press, 1984.
 2. Parrinder, Geoffrey. *Avatar and Incarnation: The Wilde Lectures in Natural and Comparative Religion*. London: Faber & Faber, 1970; Oxford: Oxford University Press, 1982.

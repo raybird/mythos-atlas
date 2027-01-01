@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖之蜂：蜜蜂與蜂蜜神話的跨文化比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Sacred Bee: A Comparative Analysis of Bee and Honey Myths Across Cultures
 
@@ -101,7 +107,7 @@
 
 從地中海到中美洲，從北極圈到印度次大陸，蜜蜂以其渺小之軀承載了人類對生命、死亡、靈感與永恆的終極關懷。牠們的產品——蜂蜜——被稱為「眾神之食」、「不朽之甘露」、「詩人之血」。蜜蜂的神話學意義遠遠超越了昆蟲學的事實：牠們是人類用來思考宇宙秩序的符號，是微小生物身上投射出的宏大宇宙觀。正如畢達哥拉斯學派所倡導的格言：「Si sapis, sis apis!」（若要明智，做一隻蜜蜂吧！）——蜜蜂不僅創造了蜜，更創造了人與神之間的對話。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Ransome, Hilda M. *The Sacred Bee in Ancient Times and Folklore*. Dover Publications, 1937/2004.
 2. Gimbutas, Marija. *The Living Goddesses*. University of California Press, 1999.

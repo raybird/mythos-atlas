@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: armenian
+layer: synthesis
+---
 # 亞美尼亞萬神殿的層累結構：跨文化融合比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -38,7 +45,7 @@
 
 公元301年，亞美尼亞成為世界上第一個將基督教定為國教的國家。異教神廟被摧毀，祭司被驅散，多數神話文本在系統性的基督教化過程中被銷毀。保存至今的亞美尼亞神話片段主要依賴兩個渠道：(1) Movses Khorenatsi 的《亞美尼亞史》出於歷史記錄的目的引用了異教頌歌；(2) 民間傳說在口傳傳統中存活下來，被19世紀的民族誌學者記錄。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 - Russell, J.R. *Zoroastrianism in Armenia* (Harvard Iranian Series, 1987)
 - Petrosyan, A. *The Indo-European and Ancient Near Eastern Sources of the Armenian Epic* (Institute for the Study of Man, 2002)
 - Movses Khorenatsi, *History of Armenia* (5世紀)

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 排氣之聲：屁、體內之風與神聖喜劇的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Sound of Wind: Flatus, Inner Wind, and Sacred Comedy in Cross-Cultural Myth
 
@@ -142,7 +148,7 @@ I 是被文化認領的「風」的宇宙論身分；S 是不由意志精確控�
 - [風神神話：跨文化大氣神靈的比較研究](wind-deities-comparative.md)
 - [神聖之笛：跨文化神話中的管樂禁忌、誘惑與吹禪](sacred-flutes-wind-instruments-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 ### 原始文本與歷史記載
 

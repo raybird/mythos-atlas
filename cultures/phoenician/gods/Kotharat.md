@@ -1,3 +1,9 @@
+---
+type: god
+culture: phoenician
+layer: sourced
+verification: unverified
+---
 # 科塔拉特 (Kotharat)
 
 - **文化：** 腓尼基/迦南神話 (Phoenician/Canaanite Mythology)

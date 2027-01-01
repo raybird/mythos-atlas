@@ -1,3 +1,10 @@
+---
+type: story
+culture: etruscan
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Tages 從犁溝中現身：占卜的起源
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 獅鷲格里芬：從黃金守護者到神性象徵的跨文化旅程
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Griffin (Gryps / Gryphon): A Cross-Cultural Journey from Gold-Guardian to Divine Symbol
 
@@ -83,7 +89,7 @@ Adrienne Mayor（1993）提出了著名的「古生物起源假說」：阿爾�
 
 3. **雙重性（Duality）**：獅（大地之王）＋鷹（天空之王）的複合構成使格里芬天然地成為「中介者」（mediator）——跨越天地、人獸、文明與野蠻的邊界。中世紀神學家據此讀出基督神人二性的神學意義。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Aristeas. *Arimaspea*（約前 675 年，已佚，經希羅多德轉述）
 - Aeschylus. *Prometheus Bound*（約前 460 年）line 802

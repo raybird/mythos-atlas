@@ -1,3 +1,9 @@
+---
+type: story
+culture: etruscan
+layer: sourced
+verification: unverified
+---
 # Aita 與 Phersipnai 的冥界婚宴
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 陰陽同體原人神話的跨文化比較：神聖雙性作為宇宙創生的原初模式
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Primordial Androgyne: Divine Androgyny as the Cosmic Creative Principle in World Mythology
 
@@ -97,7 +103,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Assmann, Jan. *The Search for God in Ancient Egypt*. Ithaca: Cornell University Press, 2001.
 2. Boyce, Mary. *Zoroastrians: Their Religious Beliefs and Practices*. London: Routledge, 1979.

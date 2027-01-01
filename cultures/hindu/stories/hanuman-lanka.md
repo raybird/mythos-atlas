@@ -1,3 +1,9 @@
+---
+type: story
+culture: hindu
+layer: sourced
+verification: unverified
+---
 # 哈努曼跨越海洋與火燒楞伽：無邊力量的泉源
 
 - **文化：** 印度神話（Hindu Mythology）

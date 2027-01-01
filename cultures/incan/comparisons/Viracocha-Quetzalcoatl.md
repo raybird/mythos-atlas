@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: incan
+layer: synthesis
+---
 # Viracocha 與 Quetzalcoatl：美洲兩大文明導師的比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -79,7 +86,7 @@ Viracocha 與 Quetzalcoatl 的敘述高度相似，引發了一個重要的比�
 
 最可能的解釋是：兩個神話在征服前的不同軌跡各自發展，但在西班牙征服時期被歐洲編年史家以同一聖經化的敘事框架書寫，導致了進一步的同形化。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - De la Vega, G. (1609). *Comentarios Reales de los Incas*.
 - Urton, G. (1999). *Inca Myths*. University of Texas Press.

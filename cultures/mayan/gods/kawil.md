@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # K'awil（卡維爾／Bolon Dz'acab）
 
 - **文化：** 馬雅神話 (Mayan Mythology)

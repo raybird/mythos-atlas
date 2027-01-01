@@ -1,3 +1,9 @@
+---
+type: story
+culture: nubian
+layer: sourced
+verification: unverified
+---
 # 科爾馬王國的繁榮與衰落——尼羅河上流的黃金之城
 
 - **文化：** 努比亞／庫什神話（Nubian/Kushite Mythology）

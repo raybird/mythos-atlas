@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: aboriginal
+layer: synthesis
+---
 # 孤獨的創世：無伴侶祖先與單一存在者的開天闢地跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 跨文化比較（澳洲／中國／日本／芬蘭／希臘）
 - **母題：** 孤獨創世、無配偶創世、單一神靈、混沌自我分化
@@ -50,7 +57,7 @@
 
 孤獨創世證明了神話學的一個重要洞察：**「世界從兩人開始」只是創世敘事家族的一半**。另一半世界由孤獨者開闢——他們不等待配偶、不尋求結合，僅以行走、漂浮、淨化或自我分化的單一力量，就足以讓宇宙成立。澳洲武拉迪拉古作為其中最有張力的個案，提醒我們：孤獨可以是創造力的原初狀態，而並非慾望的挫敗。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Berndt, R. M. (1951). *Kunapipi: A Study of an Australian Aboriginal Religious Cult*. F. W. Cheshire.
 2. Berndt, R. M. & Berndt, C. H. (1988). *The World of the First Australians*. Aboriginal Studies Press.

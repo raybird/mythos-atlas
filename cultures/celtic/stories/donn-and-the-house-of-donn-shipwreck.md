@@ -1,3 +1,9 @@
+---
+type: story
+culture: celtic
+layer: sourced
+verification: unverified
+---
 # 唐恩之家——黑暗者沉船與亡者的歸宿
 
 ## 背景

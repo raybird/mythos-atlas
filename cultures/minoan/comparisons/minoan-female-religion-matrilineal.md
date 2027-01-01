@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: minoan
+layer: synthesis
+---
 # 米諾斯女性中心宗教與全球母系傳統比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -51,7 +58,7 @@
 
 這一「從女神到男神」的轉變不是一個全球同步事件，而是持續了數千年的文化過程。米諾斯可能是這一過程中最古老的案例之一——約公元前1450年邁錫尼人入侵克里特後，女神宗教的黃金時代開始消退。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Gimbutas, Marija. *The Language of the Goddess*. Harper & Row, 1989.
 - Gimbutas, Marija. *The Civilization of the Goddess*. HarperOne, 1991.

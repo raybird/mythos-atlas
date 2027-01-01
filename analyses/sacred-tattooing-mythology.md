@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖紋身跨文化比較神話學分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **主題：** 神聖紋身的神話起源與跨文化功能（Sacred Tattooing: Mythological Origins and Cross-Cultural Functions）
 - **分析範圍：** 太平洋波利尼西亞、東北亞阿伊努、東南亞菲律賓、北非埃及、歐洲冰人奧茲、西伯利亞通古斯、中南美洲
@@ -80,7 +86,7 @@
 
 在波利尼西亞宇宙觀中，人體是天地之間的連結：上半身對應靈界，下半身對應大地；背部對應過去，胸前對應未來；左側屬女性，右側屬男性。紋身的圖案位置因此具有宇宙學的坐標意義。同樣，在阿伊努與西伯利亞傳統中，身體不同部位的紋身對應著不同的靈性力量與宇宙層次。**身體不是被動的載體，而是一個活的宇宙模型。**
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Krutak, L. & Piombino-Mascali, D. (2020). "Therapeutic Tattoos and Ancient Mummies: The Case of the Iceman." In *Purposeful Pain*, pp.119-136. Springer. DOI: 10.1007/978-3-030-32181-9_6.
 2. Deter-Wolf, A. et al. (2024). "Chalcolithic Tattooing Revisited: Single-Point Puncture and the Iceman's Body Markings." *European Journal of Archaeology*. DOI: 10.1017/eaa.2024.5.

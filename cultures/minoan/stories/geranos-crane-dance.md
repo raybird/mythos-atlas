@@ -1,3 +1,9 @@
+---
+type: story
+culture: minoan
+layer: sourced
+verification: unverified
+---
 # 起鶴之舞：忒修斯在提洛島重演迷宮 (The Geranos: The Crane Dance at Delos)
 
 - **文化：** 米諾斯—希臘神話 (Minoan-Greek Mythology)

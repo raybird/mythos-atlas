@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 豐盛之山 — 波波爾·烏中食物的發現 (The Mountain of Sustenance)
 
 - **文化：** 馬雅神話（Mayan Mythology）

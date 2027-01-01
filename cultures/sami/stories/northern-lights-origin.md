@@ -1,3 +1,10 @@
+---
+type: story
+culture: sami
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # 北極光的傳說 — 亡靈之光與禁忌
 
 ## 故事背景

@@ -1,3 +1,9 @@
+---
+type: story
+culture: polynesian
+layer: sourced
+verification: unverified
+---
 # 卡馬普阿與佩雷之戰 (Kamapuaʻa me Pele)
 
 - **文化：** 波利尼西亞神話——夏威夷傳統 (Polynesian Mythology — Hawaiian Tradition)

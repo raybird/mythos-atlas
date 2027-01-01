@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 建國英雄跨文化比較：奧朗米揚與世界神話中的開國者
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -45,7 +52,7 @@
 
 相較之下，羅慕路斯的升天成神發生在他本人的死亡之後，而黃帝的神性始終停留在傳說時代，未能像尚戈那樣與具體的歷史王朝明確連結。奧朗米揚的定位可以被理解為「神話的王權祖先」與「歷史王朝的橋樑」——他的故事既是神話，也是約魯巴人自我認同的核心史詩。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Samuel Johnson, *The History of the Yorubas* (1921)
 - Joseph Campbell, *The Hero with a Thousand Faces* (1949) — 英雄之旅原型理論

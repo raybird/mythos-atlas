@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 打嗝與噯氣：氣之逆行、言說中斷與餐桌邊界的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Reversed Breath: Hiccup, Eructation, and the Interrupted Body in Cross-Cultural Myth
 
@@ -136,7 +142,7 @@ R 是逆行本身（生理事實），I 是它對言說與秩序的打斷（柏�
 - [黃金之水：尿液、潔淨與再生的跨文化神話學](urine-urination-purification-regeneration-comparative.md)
 - [不寐之夜：失眠、守夜與夜間清醒的跨文化神話學](insomnia-sleepless-vigil-night-watch-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 ### 原始文本與歷史記載
 

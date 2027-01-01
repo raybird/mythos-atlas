@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 提什特里亞 (Tishtrya)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

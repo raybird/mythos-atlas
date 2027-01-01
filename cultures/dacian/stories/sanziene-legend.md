@@ -1,3 +1,9 @@
+---
+type: story
+culture: dacian
+layer: sourced
+verification: unverified
+---
 # 聖茲亞娜的禮物：仲夏夜之花的傳說 (The Gift of Sânziana)
 
 - **文化：** 達基亞／羅馬尼亞神話 (Dacian/Romanian Mythology)

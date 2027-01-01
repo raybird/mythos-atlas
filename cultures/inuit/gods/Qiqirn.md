@@ -1,3 +1,9 @@
+---
+type: god
+culture: inuit
+layer: sourced
+verification: unverified
+---
 # Qiqirn — 奇克恩：禿毛巨犬靈與痙攣的散播者
 
 - **文化：** 因紐特神話（Inuit Mythology）

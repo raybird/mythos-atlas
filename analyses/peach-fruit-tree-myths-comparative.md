@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 蟠桃與桃木：長生之果與驅邪之木的跨文化神話比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Peach: Cross-Cultural Myths of the Fruit of Immortality and the Wood of Exorcism
 
@@ -92,7 +98,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. 《山海經》（戰國—漢）．海外北經（夸父棄杖化鄧林）；《論衡·訂鬼》引《山海經》（度朔山大桃木、神荼鬱壘、鬼門）。
 2. 王充（東漢）．《論衡》．訂鬼篇。

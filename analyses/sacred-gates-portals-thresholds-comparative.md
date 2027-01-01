@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖門戶：跨文化的門、閘與通道神話比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Sacred Gates, Portals, and Thresholds: A Cross-Cultural Comparative Analysis
 
@@ -172,7 +178,7 @@ Bifröst 的「顫動」與鬼門關的「年度開闔」都暗示著門戶不�
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Ovid. *Metamorphoses*. Trans. A.D. Melville. Oxford: Oxford University Press, 1986. Book I, lines 178-180.
 2. Sturluson, Snorri. *Prose Edda*. Trans. Jesse Byock. London: Penguin Classics, 2005. Gylfaginning, chapters 13, 51.

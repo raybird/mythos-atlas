@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 奧博尼社的起源 (The Origin of the Ogboni Society)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

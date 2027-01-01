@@ -1,3 +1,10 @@
+---
+type: story
+culture: minoan
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 躍牛：米諾斯的公牛場面
 
 躍牛是米諾斯藝術最著名的題材之一：人在奔牛身上翻越。米諾斯人沒有留下可讀的敘述，以下是圖像呈現的內容與學者的推論，不是一則古代神話。

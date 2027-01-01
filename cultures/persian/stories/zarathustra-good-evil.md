@@ -1,3 +1,9 @@
+---
+type: story
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 瑣羅亞斯德的啟示：善惡的原始抉擇 (Zarathustra's Revelation and the Choice Between Good and Evil)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

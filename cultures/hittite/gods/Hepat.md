@@ -1,3 +1,10 @@
+---
+type: god
+culture: hittite
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # 赫帕特 (Ḫepat) — 胡里安的天后
 
 - **文化：** 赫梯／胡里安神話（Hittite/Hurrian Mythology）

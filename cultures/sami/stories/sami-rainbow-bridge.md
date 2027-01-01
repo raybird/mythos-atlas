@@ -1,3 +1,9 @@
+---
+type: story
+culture: sami
+layer: sourced
+verification: unverified
+---
 # 薩米彩虹橋傳說：連結世界的光之路
 
 - **文化：** 薩米神話 (Sámi Mythology)

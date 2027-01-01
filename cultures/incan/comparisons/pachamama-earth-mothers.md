@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: incan
+layer: synthesis
+---
 # Pachamama 與跨文化大地母神比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -62,7 +69,7 @@ Pachamama 的祭祀體系在跨文化大地母神中最為獨特的一點是它�
 
 這種文化融合使 Pachamama 成為全球少數經過五百年基督教殖民後仍然大規模活躍的「異教」大地母神崇拜之一——而希臘的蓋亞崇拜早已消失在歷史中、中東的迦南大地女神阿斯塔蒂（Astarte）僅在考古遺址中存在。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Urton, G. (1999). *Inca Myths*. University of Texas Press.
 - Allen, C. J. (2002). *The Hold Life Has: Coca and Cultural Identity in an Andean Community*. Smithsonian Institution Press.

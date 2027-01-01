@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 臍帶神話：跨文化的宇宙連接與生命紐帶
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Umbilical Cord Mythology: Cross-Cultural Cosmic Connections and the Bonds of Life
 
@@ -115,7 +121,7 @@ Mary Douglas 在《Purity and Danger》（1966）中的理論為臍帶母題提�
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Aly, M. (2025). "He comes out from her vagina, to rise from the gate of the horizon: Women's Womb as the Gate of Life and the Door of Heaven." In *Women's Perspectives in the Nile Valley*. Helwan University.
 2. Abd el Halim, N.M. (1968). "The Problem of the Royal Placenta in Ancient Egypt." In *Book of the 50th Anniversary of Archaeological Studies in Cairo University*.

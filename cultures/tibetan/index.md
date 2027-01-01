@@ -1,3 +1,10 @@
+---
+type: culture
+culture: tibetan
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 西藏神話 (Tibetan Mythology)
 
 - **區域：** 青藏高原

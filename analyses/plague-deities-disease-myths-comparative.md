@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 瘟疫之神與疫病神話
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 導言
 
@@ -71,7 +77,7 @@
 
 瘟神多具雙面性：降病者即是能撤病者。解除方式分三類，追究過失（希臘、赫梯、以色列）、安撫供奉（埃及、北印度）、驅趕送走（儺、送船），實際常混用。這些儀式也有社會作用：集合社群、清潔環境、為無能為力之事提供行動。把各地「以箭致病」的形象直接歸為同一原始印歐神話，是有人提出的假說（例如比較阿波羅與吠陀的樓陀羅），證據仍不足以定論。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Parker, Robert. *Miasma: Pollution and Purification in Early Greek Religion*. Clarendon Press, 1983.
 - Cagni, Luigi. *The Poem of Erra*. Undena, 1977.

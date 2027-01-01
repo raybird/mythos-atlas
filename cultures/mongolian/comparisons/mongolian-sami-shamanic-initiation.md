@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mongolian
+layer: synthesis
+---
 # 蒙古與薩米薩滿入門儀式比較：草原鼔聲與極地吟唱的靈魂之路
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較：蒙古 Böö 薩滿 vs 薩米 Noaidi 薩滿的入門與傳承
 
@@ -45,7 +52,7 @@
 
 薩米 Noaidi 的角色更集中於診斷與占卜——Noaidi 的儀式通常是私密的，因為 17-18 世紀的基督教傳教士將 Noaidi 定為「魔鬼崇拜」，Noaidi 被迫在隱蔽中進行實踐。Noaidi 的 Yoik（吟唱）本身即是靈性工具與歷史記錄——一首 Yoik 可以包含一部家族史，而 Noaidi 的靈魂旅程本質上是沿著 Yoik 所描述的祖先路線進行的。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Heissig, Walther. *The Religions of Mongolia*. Kegan Paul, 1980.
 - 巴圖吉日嘎拉．《蒙古薩滿教研究》．內蒙古文化出版社，1998．

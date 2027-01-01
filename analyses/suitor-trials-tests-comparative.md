@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 求婚考驗：跨文化神話中的難題求婚與婚姻試煉
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Suitor Trials: Impossible Tasks and Marriage Ordeals in World Mythology
 
@@ -77,7 +83,7 @@
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - 百田彌榮子（1971）：〈竹取物語の成立に関する一考察〉，《アジア・アフリカ語学院紀要》第3號。
 - 伊藤清司（1973）：《かぐや姫の誕生——古代説話の起源》，講談社。

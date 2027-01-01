@@ -1,3 +1,9 @@
+---
+type: story
+culture: tupi-guarani
+layer: sourced
+verification: unverified
+---
 # 維多利亞王蓮：追月的少女（A Lenda da Vitória-Régia）
 
 - **文化：** 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology)

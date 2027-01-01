@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 天父神跨文化比較 (Sky Father Gods Across Cultures)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -49,7 +56,7 @@ Olorun 是少數高度道德化的天父神。祂禁止 Obatala 飲酒，並以 
 
 Olorun 的「委託型天父」模式在跨大西洋奴隸貿易中傳入美洲。在巴西康東布雷 (Candomblé) 中，Olodumare 的地位不可動搖，所有奧里沙都是祂的僕從。在古巴薩泰里阿 (Santería) 中，Olodumare 被稱為 Olodumare 或 Olorun，是最高不可觸及的神。這種信仰結構在美洲土壤中保持了驚人的穩定性——不同於希臘神話在羅馬化後的大幅改編，約魯巴天父信仰在跨大西洋傳播中幾乎未變。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《約魯巴宗教》(E. Bolaji Idowu, 1973)
 - 《Deus Otiosus：原始宗教中的至高神》(E. B. Tylor, 1871; S. H. Hooke, 1958)

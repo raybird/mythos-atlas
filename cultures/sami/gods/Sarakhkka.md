@@ -1,3 +1,10 @@
+---
+type: god
+culture: sami
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Sáráhkká：薩米的生育與爐火女神
 
 - **文化：** 薩米神話 (Sámi Mythology)

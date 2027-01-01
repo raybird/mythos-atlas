@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 赤之質：赭石、朱砂與被塗抹的生命——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、論題與三條否定性起點
 
@@ -104,7 +110,7 @@ Young 的 Aṉangu 研究把這個邏輯推向更細的層次：當地人把赭�
 
 第三，**紅料是權力技術，不只是信仰表達**。誰能進入礦場、誰有權把紅塗在別人皮膚上、誰能宣稱丹砂已還、誰的墓被撒朱，都是社會關係的具體裁定。赭石讓土地成為親屬，朱砂讓屍體成為宇宙模型；兩者都把易腐的人類身體接到較耐久的礦物上。紅色之所以神聖，不是因為它天生神聖，而是因為它被反覆用來讓不可見的秩序變得看得見、摸得到、也管得住。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Rimtautas Dapschauskas, Matthias B. Göden, Christian Sommer et al., “The Emergence of Habitual Ochre Use in Africa and its Significance for The Development of Ritual Behavior During The Middle Stone Age,” *Journal of World Prehistory* 35 (2022): 233–319. https://link.springer.com/article/10.1007/s10963-022-09170-2
 2. Erella Hovers, Warren W. Kimbel, Donald Johanson, “An Early Case of Color Symbolism: Ochre Use by Modern Humans in Qafzeh Cave,” *Current Anthropology* 44(4) (2003). https://www.journals.uchicago.edu/doi/10.1086/375869

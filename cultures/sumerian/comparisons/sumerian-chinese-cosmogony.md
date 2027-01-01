@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 蘇美與中國上古神話的創世宇宙觀比較 (Sumerian and Chinese Cosmogonic Parallels)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 蘇美神話 (Sumerian Mythology) × 中國上古神話 (Chinese Mythology)
 
@@ -57,7 +64,7 @@
 
 但差異同樣深刻：蘇美的 Me 是「可分配的物件」，文明是被動接受的；中國的「道」是「不可言說的規律」，文明是主動體悟的。蘇美的宇宙由神的暴力建立（斬殺提亞瑪特），中國的宇宙由英雄的勤勞建立（禹疏九河）。這些差異預示了兩大文明後續數千年不同的政治與哲學發展路徑。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Samuel Noah Kramer, *Sumerian Mythology*, American Philosophical Society, 1944
 - 袁珂,《中國古代神話》, 中華書局, 1957（2009 年再版）

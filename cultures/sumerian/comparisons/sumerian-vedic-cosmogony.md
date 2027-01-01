@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 蘇美與吠陀創世神話比較 (Sumerian-Vedic Cosmogony Comparison)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -64,7 +71,7 @@
 - 蘇美《恩基與寧瑪赫》（Enki and Ninmah）
 - 蘇美《恩基與寧胡爾薩格》（Enki and Ninhursag）
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Kramer, Samuel Noah. *The Sumerians: Their History, Culture, and Character*. University of Chicago Press, 1963.
 - Eliade, Mircea. *The Myth of the Eternal Return: Cosmos and History*. Princeton University Press, 1954.

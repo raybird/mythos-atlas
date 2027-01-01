@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 蛇神作為正義與邊界守護者：跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -34,7 +41,7 @@
 
 將七個文化並置後可歸納出蛇意象的雙軸結構。**橫軸**是「蛇與邊界」：蛇的蜷曲盤繞使其天然成為「圈」與「界」的化身（蘇美庫杜魯、埃及烏拉埃烏斯、中國蛇形山神）。**縱軸**是「蛇與秩序之根源」：蛇的蛻皮象徵更新、蛇的凝視象徵考察，故蛇能作為契約、判決與療癒的執行者（希臘醫蛇、印度攪乳海、阿茲特克羽蛇）。與混沌巨蛇（提亞瑪特、耶夢加得）相反，這些「秩序之蛇」不象徵需要征服的混沌，而象徵必須遵守的規則本身——它們是古人把「法律」這個抽象之物，安放在一條看得見的、流動的、有生命的形式之上。蘇美伊什塔蘭作為此一傳統最早且最完整的文獻證據，其獨特地位由此可見。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Black, J. & Green, A. *Gods, Demons and Symbols of Ancient Mesopotamia*. British Museum Press, 1992.（Ištaran／Nirah 詞條）
 - Wiggermann, F.A.M. "Transtigridian Snake Gods." In *Sumerian Gods and Their Representations*, Brill, 1997.（蛇神群總論）

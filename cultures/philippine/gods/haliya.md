@@ -1,3 +1,10 @@
+---
+type: god
+culture: philippine
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 哈莉亞 (Haliya)
 
 - **文化：** 菲律賓神話——比科爾 (Bicolano Mythology)

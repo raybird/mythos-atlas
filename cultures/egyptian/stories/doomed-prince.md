@@ -1,3 +1,9 @@
+---
+type: story
+culture: egyptian
+layer: sourced
+verification: unverified
+---
 # 受詛咒的王子——命運的預言與逃脫
 
 ## 故事背景

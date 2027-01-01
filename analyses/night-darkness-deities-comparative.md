@@ -1,4 +1,11 @@
+---
+type: analysis
+layer: synthesis
+---
 # 夜與暗：黑夜女神與黑暗神話跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
+
 ## Night and Darkness: Goddesses of Night and the Mythology of Darkness
 
 ## 摘要
@@ -103,7 +110,7 @@ Nótt 的巨人出身在比較神話學上具有深層意義：北歐神話將�
 
 4. **黑夜作為重生序幕**（night as rebirth）：埃及的 Nut、印度的 Ratri 的保護面向、希臘的 Nyx 的避難所功能——黑夜不是終點而是重生前的必要浸潤。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Hesiod, *Theogony* (c. 700 BCE) — Nyx 的系譜描述（116-138, 211-225）
 - Homer, *Iliad* 14.231-261 — Hypnos 逃入 Nyx 懷抱的情節

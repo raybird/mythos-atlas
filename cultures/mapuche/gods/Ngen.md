@@ -1,3 +1,10 @@
+---
+type: god
+culture: mapuche
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Ngen（自然守護靈）
 
 - **文化：** 馬普切神話 (Mapuche Mythology)

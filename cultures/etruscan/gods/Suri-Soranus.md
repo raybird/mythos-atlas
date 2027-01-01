@@ -1,3 +1,9 @@
+---
+type: god
+culture: etruscan
+layer: sourced
+verification: unverified
+---
 # Śuri / Soranus（蘇里／索拉努斯）— 冥界火狼神
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)

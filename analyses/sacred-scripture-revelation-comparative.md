@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 天啟聖典：跨文化神話中的聖書降臨與神聖話語
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 > 摩西在西奈山頂接過石板，穆罕默德在希拉山洞口聆聽召喚，仙人於冥思中「聽聞」吠陀——在每一個文明的神話中，神聖經典總是以戲劇性的方式從天而降，或是經由使者、或是藉由聆聽、或是由大地自行湧出。
 
@@ -108,7 +114,7 @@
 
 這些神話至今仍塑造著數十億人的信仰生活——誦讀古蘭經、研讀妥拉、吟唱吠陀，每一次的宗教實踐都是對「經書降臨」那神話瞬間的重演。史密斯與格雷厄姆所倡議的「以社群關係理解經書」，正是要我們看見：聖書之所以神聖，不在於它的紙頁與墨跡，而在於它所承載的、來自神話時代的那一次「下降」。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Smith, Wilfred Cantwell. *What Is Scripture? A Comparative Approach*. Fortress Press, 1993.
 2. Graham, William A. *Beyond the Written Word: Oral Aspects of Scripture in the History of Religion*. Cambridge University Press, 1987.

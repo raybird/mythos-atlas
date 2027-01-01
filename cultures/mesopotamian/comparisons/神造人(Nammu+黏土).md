@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mesopotamian
+layer: synthesis
+---
 # 神造人——Nammu 與黏土，跨文化創造人類神話比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 美索不達米亞神話與跨文化比較
 
@@ -38,7 +45,7 @@
 - **神血造人 ↔ 普羅米修斯神火：** 神性以「注入」方式進入人類
 - **黏土＋氣 ↔ 聖經塵土＋氣：** 肉體與靈魂的雙元結構
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - 蘇美文本〈Enki and Ninmah〉（約公元前1800年），見 Samuel Noah Kramer 的翻譯
 - W.G. Lambert & A.R. Millard, *Atra-ḫasīs* (Oxford, 1969)

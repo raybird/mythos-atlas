@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 尚戈登天成神 (The Deification of Ṣango)
 
 - **文化：** 約魯巴神話

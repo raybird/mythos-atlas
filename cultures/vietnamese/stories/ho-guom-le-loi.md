@@ -1,3 +1,9 @@
+---
+type: story
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # 還劍湖傳說：神龜、寶劍與國家的獨立
 
 - **文化：** 越南神話 (Vietnamese Mythology)

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 跨文化比較：奧里沙——約魯巴眾神體系與全球萬神殿的結構比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -59,7 +66,7 @@
 
 約魯巴的奧里沙系統在比較神話學中佔有獨特的地位：它是一個**扁平化、專業化、開放式**的萬神殿。它不是帝王統治式的天庭，不是家族式奧林帕斯，不是種族混戰的北歐——它是一套各司其職的專業合作系統。每一個奧里沙擁有不可替換的領域知識，人類可以在不同的生命階段向不同的奧里沙求助。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Bascom, William. *The Yoruba of Southwestern Nigeria*. Waveland Press, 1984.
 - Awolalu, J. Omosade. *Yoruba Beliefs and Sacrificial Rites*. Longman, 1979.

@@ -1,3 +1,9 @@
+---
+type: god
+culture: inuit
+layer: sourced
+verification: unverified
+---
 # Kadlu — 雷霆女神與暴風雪巨靈
 
 - **文化：** 因紐特神話 (Inuit Mythology)

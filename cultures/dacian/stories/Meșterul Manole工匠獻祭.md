@@ -1,3 +1,9 @@
+---
+type: story
+culture: dacian
+layer: sourced
+verification: unverified
+---
 # Meșterul Manole 工匠獻祭 (Meșterul Manole: The Master Builder's Sacrifice)
 
 - **文化：** 達基亞/羅馬尼亞神話 (Dacian/Romanian Mythology)

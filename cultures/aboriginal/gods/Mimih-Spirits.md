@@ -1,3 +1,9 @@
+---
+type: god
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # 米米精靈 (Mimih) — 峭壁中的藝術導師
 
 - **文化：** 澳洲原住民神話 (Aboriginal Australian Mythology)

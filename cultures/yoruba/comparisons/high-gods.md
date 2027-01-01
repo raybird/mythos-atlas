@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 至高神比較：Olodumare 與跨文化的 Deus Otiosus 傳統
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -51,7 +58,7 @@ Olodumare 與 Orisha 之間的關係是一種「禮物經濟」(Gift Economy)—
 
 在非裔美洲宗教中，Olodumare 的角色進一步發生了變化。在古巴薩泰里阿（Santería）中，Olodumare（Olofi）被等同於基督教上帝；但在巴西康東布雷（Candomblé）中，Olodumare 被保留為更高的抽象存在，與 Orisha 崇拜保持距離。海地巫毒（Vodou）則發展出 Bondye 的概念——同時融合了 Olodumare 與基督教上帝的雙重遺產。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《約魯巴神學中的至高神》（E. Bolaji Idowu, 1962）
 - 《比較宗教中的 Deus Otiosus》（E. E. Evans-Pritchard, 1956）

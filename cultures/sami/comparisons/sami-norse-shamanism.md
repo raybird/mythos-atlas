@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sami
+layer: synthesis
+---
 # 薩米與北歐薩滿傳統比較 (Sami vs Norse Shamanic Traditions)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 薩米神話 (Sami Mythology)
 - **跨文化比較：** 北歐神話 (Norse Mythology)、芬蘭神話 (Finnish Mythology)
@@ -38,7 +45,7 @@
 
 薩米與北歐薩滿傳統雖然在工具（鼓的核心性）與神祇體系上顯著不同，但在死後世界觀（非懲罰性）、靈魂旅行技術（出神狀態）、以及生態嵌入（動物助手反映地理環境）三方面具有共同的北極圈宗教基礎。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Pentikäinen, J. *Sami Mythology*, 1989
 - Price, N. *The Viking Way: Magic and Mind in Late Iron Age Scandinavia*, 2019（北歐 seðr 標準參考書）

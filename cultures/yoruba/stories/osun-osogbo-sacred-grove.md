@@ -1,3 +1,9 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # 奧索博聖林的起源 (Itàn Igbo Ọ̀ṣun Ọ̀ṣọ̀bò)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

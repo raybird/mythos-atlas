@@ -1,3 +1,10 @@
+---
+type: god
+culture: slavic
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Svarog（斯瓦羅格）— 與火和鍛造相關的神
 
 - **文化：** 斯拉夫神話 (Slavic Mythology)

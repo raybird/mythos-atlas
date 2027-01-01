@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: tibetan
+layer: synthesis
+---
 # 轉山繞湖：轉經與環繞聖地的跨文化比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 西藏神話 (Tibetan Mythology)
 
@@ -62,7 +69,7 @@
 
 安地斯的行走是社群的「宇宙義務」（不走則宇宙失衡），伊斯蘭的塔瓦夫是「信仰義務」（五功之一），而西藏的叩頭已從義務轉化為「個人修行選擇」——不是所有藏人都必須叩頭，但叩頭被認為是最高級別的修行。此轉變反映了宗教實踐從「集體義務」向「個人靈修」的歷史演進——越晚近的宗教傳統，越傾向於將環繞從義務轉化為志願。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Xie Jisheng. "The Mythology of Tibetan Mountain Gods: An Overview." *Oral Tradition* 16(2), 2001, pp. 343–363.
 - Eisenlohr, Porus. *Suffled Passages: Dialectical Representations of Pilgrimage in a Bengali Muslim Community*. University of Chicago Press, 2006.（塔瓦夫的神學分析）

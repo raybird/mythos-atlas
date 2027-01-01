@@ -1,3 +1,9 @@
+---
+type: god
+culture: philippine
+layer: sourced
+verification: unverified
+---
 # 拉坎比尼 (Lakambini)
 
 - **文化：** 菲律賓神話（他加祿 Tagalog）

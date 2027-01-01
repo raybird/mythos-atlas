@@ -1,3 +1,9 @@
+---
+type: god
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # Baiame — 天父與造物主
 
 - **文化：** 澳洲原住民神話 (Aboriginal Australian Mythology)

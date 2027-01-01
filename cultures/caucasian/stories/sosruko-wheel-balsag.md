@@ -1,3 +1,9 @@
+---
+type: story
+culture: caucasian
+layer: sourced
+verification: unverified
+---
 # 巴爾薩格之輪——索斯魯科之死
 
 - **文化：** 高加索神話—納爾特史詩（Caucasian (Ossetian / Circassian) Mythology）

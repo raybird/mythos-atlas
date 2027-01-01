@@ -1,3 +1,9 @@
+---
+type: story
+culture: indigenous-americas
+layer: sourced
+verification: unverified
+---
 # 霍皮四個世界的湧現 — 從黑暗到多彩世界
 
 - **文化：** 美洲原住民神話 (Indigenous American Mythologies)

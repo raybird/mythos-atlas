@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 施穆卡內 (Xmucane / Xmucané) — 創世祖母
 
 - **文化：** 馬雅神話 (Mayan Mythology)

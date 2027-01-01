@@ -1,3 +1,9 @@
+---
+type: theme
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 騙子神話比較研究
 ## Comparative Trickster Myths
 

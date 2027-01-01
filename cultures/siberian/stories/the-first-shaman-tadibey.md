@@ -1,3 +1,10 @@
+---
+type: story
+culture: siberian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 第一位薩滿：鷹與沉睡的女子
 
 - **文化：** 布里亞特神話，附凱特、涅涅茨資料對照

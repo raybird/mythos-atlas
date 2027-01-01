@@ -1,3 +1,9 @@
+---
+type: god
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # 褚童子 (Chử Đồng Tử)：貧窮少年成神的傳奇
 
 - **文化：** 越南神話 (Vietnamese Mythology)

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 銜尾蛇與永恆循環：跨文化神話中的 Ouroboros 與迴歸時間觀
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Ouroboros & the Eternal Return in World Mythology
 
@@ -76,7 +82,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Eliade, Mircea. _The Myth of the Eternal Return: Cosmos and History_. Translated by Willard R. Trask. Princeton University Press, 1954 (reissued 2018).
 2. Hornung, Erik. _The Ancient Egyptian Books of the Afterlife_. Cornell University Press, 1999.

@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 宁加爾與監獄的起源 (Nungal and the Origin of the Prison)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

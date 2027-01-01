@@ -1,3 +1,9 @@
+---
+type: story
+culture: tibetan
+layer: sourced
+verification: unverified
+---
 # 三十三天聚會與帝釋天的考驗
 
 - **文化：** 西藏神話 (Tibetan Mythology)

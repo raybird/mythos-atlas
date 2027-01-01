@@ -1,3 +1,9 @@
+---
+type: god
+culture: incan
+layer: sourced
+verification: unverified
+---
 # 因蒂 (Inti) — 印加太陽神
 
 - **文化：** 印加神話 (Incan Mythology)

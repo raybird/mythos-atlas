@@ -1,3 +1,9 @@
+---
+type: theme
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 失落的陸塊：亞特蘭提斯與神話地
 ## Lost Continents: Atlantis, Lemuria, Mu
 

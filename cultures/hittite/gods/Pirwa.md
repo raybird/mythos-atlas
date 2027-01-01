@@ -1,3 +1,9 @@
+---
+type: god
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # Pirwa (皮爾瓦) — 胡里安戰神與西臺軍事守護神
 
 - **文化：** 西臺神話／胡里安神話（Hittite/Hurrian Mythology）

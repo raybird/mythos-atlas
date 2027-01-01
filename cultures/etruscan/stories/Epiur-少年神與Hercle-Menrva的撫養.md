@@ -1,3 +1,9 @@
+---
+type: story
+culture: etruscan
+layer: sourced
+verification: unverified
+---
 # Epiur：少年神與 Hercle—Menrva 的撫養
 
 - **文化：** 伊特魯里亞神話 (Etruscan Mythology)

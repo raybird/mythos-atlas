@@ -1,3 +1,9 @@
+---
+type: god
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # Djanggawul（雙嘎兀）— 雍古族創世祖先兄妹
 
 - **文化：** 澳洲原住民神話 (Aboriginal Australian Mythology) — 雍古族（Yolngu），東北阿納姆地

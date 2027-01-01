@@ -1,3 +1,9 @@
+---
+type: god
+culture: japanese
+layer: sourced
+verification: unverified
+---
 # 木花開耶姫 (Konohanasakuya-hime) — 日本櫻花與富士山女神
 
 - **文化：** 日本神話 (Japanese Mythology)，記紀神話（《古事記》《日本書紀》）傳統

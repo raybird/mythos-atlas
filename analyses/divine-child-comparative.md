@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神聖嬰孩：跨文化神話中的聖嬰與神童年華
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Divine Child: Miraculous Infancy in World Mythology
 
@@ -59,7 +65,7 @@
 2. **心理功能**：表達人類對「嶄新開始」的普遍渴望——嬰兒象徵純潔、潛能與未受腐化的力量。
 3. **宇宙論功能**：展現宇宙秩序中「光明與黑暗的鬥爭始於生命之初」——最弱小的存在（嬰兒）對抗最強大的邪惡力量，其勝利證明了正義的最終優勢。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Rank, Otto. *The Myth of the Birth of the Hero: A Psychological Exploration of Myth*. 1914. (Johns Hopkins University Press, 2004.)
 2. Jung, Carl G. & Kerenyi, Karl. *Essays on a Science of Mythology: The Myth of the Divine Child and the Mysteries of Eleusis*. Princeton University Press, 1963.

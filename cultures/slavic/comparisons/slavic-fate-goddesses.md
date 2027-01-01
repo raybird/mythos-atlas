@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: slavic
+layer: synthesis
+---
 # 斯拉夫命運女神與印歐命運三女神比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Comparative Analysis of Slavic Fate Deities and Indo-European Fate Triads
 
@@ -28,7 +35,7 @@
 
 斯拉夫命運女神與其他文化的關鍵差異在於：她們同時被視為生育守護者（Rozhanitsy的原義）與命運決定者——此雙重功能將「出生」與「註定」直接連結。基督教化後，東正教試圖將Rozhanitsy轉化為聖安娜或聖母瑪利亞的助手，但民間信仰中她們始終以「白色女性」（bele žene / white ladies）的形象存活至20世紀——婦女在分娩時仍會在家中留下麵包、蜂蜜與牛奶作為獻祭。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Ivanov, V. V. & Toporov, V. N. 《斯拉夫神話研究》
 - Gimbutas, M. 《古代斯拉夫人的宗教》

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: hittite
+layer: synthesis
+---
 # 胡里安—赫梯與希臘的神王更替傳統：從天廷王權到神譜
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 赫梯／胡里安神話 vs 希臘神話
 
@@ -79,7 +86,7 @@
 
 赫梯—胡里安的天廷王權神話處於「近東—印歐」文化交匯的核心位置。它既是蘇美—巴比倫神王傳統（恩利爾取代阿努）的繼承者，也是希臘《神譜》可能的近東源頭。這一傳承鏈揭示了古代地中海世界的宗教思想並非孤立發展，而是在數千年的貿易、戰爭與文化交流中相互滲透、彼此塑造。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - rel="nofollow">West, Martin L. _The East Face of Helicon: West Asiatic Elements in Greek Poetry and Myth_. Oxford: Clarendon Press, 1997.
 - Burkert, Walter. _The Oriental Revolution: The Meeting of Near Eastern and Greek Thought in the Eighth Century B.C._. Translated by Marco Fraitures. Chicago: University of Chicago Press, 1992.

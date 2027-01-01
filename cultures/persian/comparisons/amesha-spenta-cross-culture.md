@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: persian
+layer: synthesis
+---
 # 七聖神與跨文化神聖集團之比較：阿梅沙·斯彭塔 (Amesha Spentas)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 波斯（瑣羅亞斯德教）
 - **比較對象：** 印度阿迭底亞、希臘奧林帕斯、基督教天使階層、佛教波羅蜜多、埃及赫爾莫波利斯八神會
@@ -54,7 +61,7 @@
 - **諾斯底主義的流溢譜系（Aeons）**
 - **伊斯蘭教的七重天與伊斯瑪儀派的宇宙理智說**
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Boyce, M. *A History of Zoroastrianism*, Vol. I (Leiden: Brill, 1975)
 - 阿維斯塔《亞斯納》38-42章（Yasna Haptanghaiti）

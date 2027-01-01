@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: inuit
+layer: synthesis
+---
 # 海洋女神跨文化比較：因紐特 Sedna、約魯巴 Yemaya、希臘 Amphitrite、波里尼西亞 Hinemoana
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較：四大傳統中的海洋女神
 
@@ -34,7 +41,7 @@ Sedna 與其他三位海洋女神的根本差異在於她的起源故事：Sedna
 
 在其他三個傳統中，人類與女神之間存在直接的祈禱關係——任何人可以向 Yemaya 祈禱、向 Amphitrite 獻祭、向 Hinemoana 唱頌。但在因紐特傳統中，普通人不可以直接向 Sedna 祈禱——人類必須透過 Angakkuq（薩滿）這個專職中介才能與 Sedna 溝通。此差異反映了因紐特薩滿制度相比於約魯巴、希臘與毛利傳統中祭司制度的更強中介角色。因紐特的 Angakkuq 不僅是一個祈禱者，而是一個 Soul-journeyer——他必須親自前往海底與 Sedna 面對面談判。這種「薩滿必須親赴險境」的要求遠遠超過了 Yemaya 或 Amphitrite 祭司的儀式性工作。
 
-### 參考來源
+### 延伸閱讀（AI 列出，未查證）
 
 - Laugrand, Frédéric & Oosten, Jarich, *The Sea Woman: Sedna in Inuit Shamanism and Art in the Eastern Arctic* (2008)
 - Verger, Pierre, *Orixás: Deuses Iorubás na África e no Novo Mundo* (1981) — Yemaya 的約魯巴與非裔巴西傳統

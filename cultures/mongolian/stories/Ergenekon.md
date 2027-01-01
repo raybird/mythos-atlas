@@ -1,3 +1,9 @@
+---
+type: story
+culture: mongolian
+layer: sourced
+verification: unverified
+---
 # 蒙古鐵山重生（Ergenekon 神話）
 
 - **文化：** 蒙古神話 (Mongolian Mythology)

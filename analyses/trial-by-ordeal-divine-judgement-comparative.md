@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 神明裁判：以火、水與毒驗證真理的跨文化神判神話
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Trial by Ordeal: Divine Verdicts of Fire, Water and Poison in Cross-Cultural Perspective
 
@@ -93,7 +99,7 @@
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Bartlett, Robert. *Trial by Fire and Water: The Medieval Judicial Ordeal*. Oxford: Clarendon Press, 1986.
 - Leeson, Peter T. "Ordeals." *The Journal of Law and Economics* 55.3 (2012): 691–714.

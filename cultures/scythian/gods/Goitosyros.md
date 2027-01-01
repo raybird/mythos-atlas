@@ -1,3 +1,10 @@
+---
+type: god
+culture: scythian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 戈伊托敘羅斯 (Goitosyros / Oitosyros)
 
 - **文化：** 斯基泰神話 (Scythian Mythology)

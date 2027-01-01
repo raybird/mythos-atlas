@@ -1,3 +1,10 @@
+---
+type: story
+culture: caucasian
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 德澤拉莎與納爾特名門的誕生 (Dzerassa and the Birth of the Akhsartagkata)
 
 - **文化：** 高加索神話——奧塞提亞納爾特史詩 (Ossetian Nart Epic)

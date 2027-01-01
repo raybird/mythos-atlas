@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: persian
+layer: synthesis
+---
 # 屠龍神話的印歐比較：Aži Dahāka、Vṛtra、Illuyanka、Python 與 Jǫrmungandr
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Indo-European Dragon-Slaying Myths: Aži Dahāka, Vṛtra, Illuyanka, Python, and Jǫrmungandr
 
@@ -106,7 +113,7 @@
 2. **封印等待末日**：他不被殺死，而被封印，將在 Frashokereti（世界更新）時被釋放後再次被 Saoshyant 擊敗。此結構使屠龍從「已完成的事件」變成「仍在展開的歷史」，與北歐的耶夢加得結構最為接近。
 3. **三頭對應三重邪惡**：阿維斯陀文獻中他的三頭分別對應三種邪惡——Aži Dahāka（貪婪的蛇）、Aži Zairita（黃色的蛇／疾病）、Aži Raoiδita（紅色的蛇／暴怒）——形成一個三位一體式的邪惡結構。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Watkins, Calvert. *How to Kill a Dragon: Aspects of Indo-European Poetics*. Oxford University Press, 1995.（印歐屠龍神話語言學證據的終極著作）
 - West, Martin L. *Indo-European Poetry and Myth*. Oxford University Press, 2007.（印歐詩歌與神話體系全面比較）

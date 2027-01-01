@@ -1,3 +1,9 @@
+---
+type: story
+culture: ainu
+layer: sourced
+verification: unverified
+---
 # 熊的歸途——Iyomante 送靈祭
 
 ## 背景

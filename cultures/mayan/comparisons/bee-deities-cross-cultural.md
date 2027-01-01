@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 蜜蜂神祇與神聖養蜂術跨文化比較 (Bee Deities and Sacred Apiculture: A Cross-Cultural Comparison)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 馬雅神話為核心，延伸希臘、印度、希伯來、埃及、北歐諸傳統
 - **母題：** 蜜蜂之神、神聖蜂蜜、神聖養蜂儀式、死而有生的蜂群
@@ -41,7 +48,7 @@
 - [恰克](../gods/Chaac.md)（馬雅雨神，蜂蜜祭品的受祭對象）
 - 希臘養蜂文化英雄阿里斯泰俄斯、女神德波拉之故事可參閱對應文化目錄
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Miller, Mary & Taube, Karl. *An Illustrated Dictionary of the Gods and Symbols of Ancient Mexico and the Maya*. Thames & Hudson, 1993（阿·穆森·卡布與賢婦蜂條目）
 - Tozzer, Alfred M. *Landa's Relación de las Cosas de Yucatán*. Peabody Museum, 1941（尤卡坦養蜂與蜜祭記述）

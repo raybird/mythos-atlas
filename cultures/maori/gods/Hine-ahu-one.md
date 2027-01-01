@@ -1,3 +1,10 @@
+---
+type: god
+culture: maori
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # Hine-ahu-one — 毛利第一位人類女性
 
 - **文化：** 毛利神話 (Māori Mythology)

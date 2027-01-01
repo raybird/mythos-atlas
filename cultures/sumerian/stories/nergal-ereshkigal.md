@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 奈爾伽爾與埃列什基伽勒 (Nergal and Ereshkigal)
 
 - **文化：** 美索不達米亞神話——阿卡德版本（Akkadian adaptation，承襲蘇美冥界觀念）

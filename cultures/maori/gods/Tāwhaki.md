@@ -1,3 +1,9 @@
+---
+type: god
+culture: maori
+layer: sourced
+verification: unverified
+---
 # Tāwhaki — 毛利雷電與天梯英雄
 
 - **文化：** 毛利神話 (Māori Mythology)

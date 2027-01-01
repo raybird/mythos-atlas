@@ -1,3 +1,10 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Popol Vuh — 基切馬雅的創世敘事
 
 - **文化：** 基切 (K'iche') 馬雅神話

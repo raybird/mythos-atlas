@@ -1,3 +1,9 @@
+---
+type: story
+culture: slavic
+layer: sourced
+verification: unverified
+---
 # 斯維托維特與阿科納神廟的陷落 (Svantovít and the Fall of Arkona Temple)
 
 - **文化：** 斯拉夫神話 (Slavic Mythology)

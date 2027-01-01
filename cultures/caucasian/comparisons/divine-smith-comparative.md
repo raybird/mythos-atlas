@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: caucasian
+layer: synthesis
+---
 # 天界鐵匠跨文化比較：地上的神匠與天上的鐵砧
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -33,7 +40,7 @@
 
 庫達拉貢的特殊，在於他不僅打造刀甲，更將英雄本人放入熔爐淬煉——使「造物」與「造人」合而為一。凡人鐵匠鍛造兵刃，高加索天匠則將平凡的勇士鍛冶成不壞的英雄，其意象較其他文明更為徹底：英雄身體本身即為神的作品。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Colarusso, John：《Nart Sagas from the Caucasus》，Princeton，2002
 - Dumézil, Georges：《Légendes sur les Nartes》，Bibliothèque de l'Institut Français de Léningrad, 1930

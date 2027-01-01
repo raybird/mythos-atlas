@@ -1,3 +1,9 @@
+---
+type: story
+culture: inuit
+layer: sourced
+verification: unverified
+---
 # Qivittoq — 走入荒野的棄土流浪者
 
 - **文化：** 因紐特神話（格陵蘭與加拿大）(Inuit Mythology)

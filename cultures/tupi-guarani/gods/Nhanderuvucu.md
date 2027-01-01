@@ -1,3 +1,10 @@
+---
+type: god
+culture: tupi-guarani
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 尼安德魯武蘇 (Nhanderuvuçú)
 
 - **文化：** 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology)，主要見於阿帕波庫瓦瓜拉尼人（Apapocúva-Guarani）

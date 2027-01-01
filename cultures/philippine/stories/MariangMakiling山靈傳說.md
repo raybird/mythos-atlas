@@ -1,3 +1,10 @@
+---
+type: story
+culture: philippine
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # Mariang Makiling：山靈的守護傳說
 
 - **文化：** 菲律賓神話 (Philippine Mythology)

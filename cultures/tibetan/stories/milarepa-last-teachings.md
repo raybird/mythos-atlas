@@ -1,3 +1,9 @@
+---
+type: story
+culture: tibetan
+layer: sourced
+verification: unverified
+---
 # 十三法神與白山羊之歌 — 密勒日巴最後的教法
 
 - **文化：** 西藏神話 (Tibetan Mythology)

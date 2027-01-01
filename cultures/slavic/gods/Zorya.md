@@ -1,3 +1,9 @@
+---
+type: god
+culture: slavic
+layer: sourced
+verification: unverified
+---
 # Zorya — 斯拉夫黎明女神
 
 Zorya（Зоря，復數 Zoryi）是斯拉夫神話中的黎明女神與天空守護者，通常以一對或三姐妹的形象出現。她們是太陽神 Dažbog（或 Dazhbog）的女兒，每日清晨為父親開啓天門，黃昏時則關閉。Zorya 在斯拉夫宗教中佔據獨特地位——她們既是時間的守門人，也是宇宙秩序的維護者。

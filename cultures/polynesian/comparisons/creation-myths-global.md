@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: polynesian
+layer: synthesis
+---
 # 跨文化比較：波利尼西亞創世神話與全球創世類型
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -63,7 +70,7 @@ Tangaroa 雖然是創世主，但各島嶼對其角色認知不一致——夏�
 
 波利尼西亞獨特之處在於它同時包含了多種類型：大溪地版本屬於「宇宙卵型」，毛利版本屬於「天地分離型」，薩摩亞版本屬於「泥土造人型」。這種多類型共存的現象反映了波利尼西亞作為海洋遷徙文明的特點——不同島嶼在數千年的分化中發展出各自的創世敘事變體。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - 米爾恰·伊利亞德（Mircea Eliade），《永恆回歸的神話》（*The Myth of the Eternal Return*），1954.
 - Martha Beckwith, *Hawaiian Mythology*, Yale University Press, 1940.

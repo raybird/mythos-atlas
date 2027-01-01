@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 御物而行：跨文化神話中的魔法飛行載具比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Riding Sacred Things Through the Air: A Cross-Cultural Comparison of Magic Flying Conveyances
 
@@ -100,7 +106,7 @@ Pushpaka Vimāna 代表第二種類型：**思想驅動的飛行器**。《羅�
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. 《古蘭經》21:81；34:12；38:36（所羅門制服風之記載）。
 2. al-Thaʿlabī, Aḥmad. *ʿArāʾis al-Majālis fī Qiṣaṣ al-Anbiyā*（《先知講座的寶座》）, trans. W. M. Brinner. Leiden: Brill, 2002.

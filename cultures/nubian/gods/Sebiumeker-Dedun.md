@@ -1,3 +1,10 @@
+---
+type: god
+culture: nubian
+layer: sourced
+verification: reviewed
+verified_on: 2027-01-01
+---
 # 塞比烏梅克（Sebiumeker）與德敦（Dedun）— 兩位努比亞男神
 
 - **文化：** 努比亞／庫什神話（Nubian/Kushite Mythology）

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: aboriginal
+layer: synthesis
+---
 # 跨文化比較：太陽女神的全球圖譜
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -35,7 +42,7 @@
 
 澳洲太陽女神最獨特之處，在於「太陽是女性」幾乎是全國性的一致傳統，而非特例——這使澳洲成為全球太陽女神密度最高的文化區。諾威的「尋子之旅」更提供了全球罕見的「太陽神話源於家庭悲劇」的案例，與日本天照大神（源於手足衝突）遙相呼應，同為女性太陽神話中「以家庭情感解釋天文現象」的典範。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Mountford, Charles P. "The Sun in Aboriginal Mythology." *Oceania* 36.1 (1965): 1–12.
 - Haynes, Raymond, Malin, David & McGee, Richard. *Explorers of the Southern Sky: A History of Australian Astronomy*. Cambridge University Press, 1996.

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: sumerian
+layer: synthesis
+---
 # 古代近東聖婚儀式比較 (Sacred Marriage in the Ancient Near East)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 蘇美神話 (Sumerian Mythology)
 
@@ -36,7 +43,7 @@
 
 聖婚儀式的衰落與帝國政治結構的變遷緊密相關。波斯帝國征服巴比倫後，Akitu 節仍被保留但聖婚成分大為下降——波斯統治者無意以當地女神的名義鞏固王權。希臘化時期，塞琉古王朝曾短暫復興但已無實際內容。最終在基督教化過程中，聖婚被完全視為異教淫穢儀式而遭銷毀——令人遺憾的是，大量的聖婚文獻正是在這一時期被刻意破壞。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - *Dumuzi-Inanna Love Songs*，ETCSL t.4.08.09–4.08.24
 - 《舒爾吉讚美詩》，ETCSL t.2.4.2

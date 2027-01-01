@@ -1,3 +1,9 @@
+---
+type: god
+culture: ainu
+layer: sourced
+verification: unverified
+---
 # Shiramba Kamuy — 阿伊努植被與穀物之神
 
 Shiramba Kamuy（席蘭帕·卡穆伊，亦作 Sirampa Kamuy、シラㇺパ カムィ）是阿伊努神話中掌管樹木、穀物與其他植物的男性神格。在阿伊努的萬物有靈觀（Kamuy 信仰）中，祂是「木頭之神」的最高位：一切由木材製成的家居器具——屋樑、柱子、臼、杵、舟、杓——都歸祂管轄，因此祂又被尊為所有家屋的守護者與擁有者。日本學者與宣教師 John Batchelor 的民族誌中將祂稱為「世界的支撐者」（The Upholder of the World），並記錄祂與火竈女神 Kamuy-huci 共享「世界之主人」的尊號。

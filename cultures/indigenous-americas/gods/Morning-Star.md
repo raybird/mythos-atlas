@@ -1,3 +1,9 @@
+---
+type: god
+culture: indigenous-americas
+layer: sourced
+verification: unverified
+---
 # Morning Star（晨星神）— 黎明使者與戰士之星
 
 - **文化：** 美洲原住民神話 (Indigenous American Mythologies)，廣泛分布於平原區、西南部與東部林地部落

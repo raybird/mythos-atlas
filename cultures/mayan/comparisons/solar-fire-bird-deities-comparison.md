@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 太陽火鳥神祇的跨文化比較 (Solar Fire-Bird Deities: A Cross-Cultural Comparison)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 馬雅神話 (Mayan Mythology)
 - **跨文化比較：** 埃及、中國、阿茲特克、印度、希臘、北歐
@@ -38,7 +45,7 @@
 
 太陽火鳥母題的跨文化比較顯示：無論是尤卡坦的火鸚鵡、尼羅河谷的隼、華夏的金烏、特諾奇提特蘭的蜂鳥或南亞的迦樓羅，人類都以「生態可見的鳥類」承載「宇宙不可見的太陽」，並在此基礎上構築出獻祭、曆法與王權三大制度。Kinich Kak Mo 的獨特貢獻，在於它將「神降臨並啄食供品」的戲劇化情節推到極致，使神靈的臨在成為每日正午可以重演的宇宙事件。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Diego de Landa. *Relación de las cosas de Yucatán* (1566). Ed. Alfred M. Tozzer. Peabody Museum, 1941.
 - Karl Taube. *The Major Gods of Ancient Yucatan*. Dumbarton Oaks, 1992.

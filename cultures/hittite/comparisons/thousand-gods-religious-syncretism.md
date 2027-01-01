@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: hittite
+layer: synthesis
+---
 # 千神之邦：赫梯神系吸納與跨文化宗教整合比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 赫梯神話 (Hittite Mythology)
 - **主題：** 多神包容、神格對譯（interpretatio）、外來神的本土化
@@ -55,7 +62,7 @@
 
 「千神之邦」不只是一句自誇，而是一套成熟的宗教治理技術：以對譯、名冊與並列，讓百族之神在同一帝國內共存。把它與羅馬、埃及、印度、中國的整合策略並置，可以看到人類處理「他者信仰」的幾種根本姿態——合體、對譯、包容、收編。赫梯選擇了最務實的一種：不追問誰是真神，只記錄誰該受祭。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Beckman, Gary. "The Hittite Assembly." *Journal of the American Oriental Society* 102 (1982).
 - Bryce, Trevor. *The Kingdom of the Hittites*. Oxford University Press, 2005.

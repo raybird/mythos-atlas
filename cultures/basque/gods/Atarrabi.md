@@ -1,3 +1,9 @@
+---
+type: god
+culture: basque
+layer: sourced
+verification: unverified
+---
 # 阿塔拉比 (Atarrabi) — 光明祭司
 
 - **文化：** 巴斯克神話 (Basque Mythology)

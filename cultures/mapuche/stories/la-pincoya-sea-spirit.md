@@ -1,3 +1,9 @@
+---
+type: story
+culture: mapuche
+layer: sourced
+verification: unverified
+---
 # 平科亞——智洛埃海域的海洋精靈
 
 - **文化：** 馬普切神話 (Mapuche Mythology)／智洛埃群島傳統

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: armenian
+layer: synthesis
+---
 # 王者歸來：被囚／入山等待復歸之王的跨文化比較（The Returning King: Imprisoned and Mountain-Sealed Rulers across Cultures）
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -32,7 +39,7 @@
 
 本頁聚焦「王者被囚／入山等待復歸」的母題本身及其兩極結構，探討的是「時間如何被神聖化」；與既有的 [national-epics-comparison.md](national-epics-comparison.md)（史詩四代英雄的世代結構與歷史記憶）以及 [armenian-underworld-comparative.md](armenian-underworld-comparative.md)（冥界地理）分工——前者看家系，後者看空間，本頁看「等待」。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - 《薩遜的勇士》（Sasna Tsrer）第四支；聯合國教科文組織非物質文化遺產名錄「David of Sasun」
 - Harutyunyan, M. *The Image of the Cosmogonic Sacrifice in the Armenian Heroic Epic 'Sasna Tsrer'*（小梅爾的封印、升天節之夜出巡、作物預言）

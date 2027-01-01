@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: maori
+layer: synthesis
+---
 # 羅娜與月亮：毛利月中人與月曆的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 毛利神話（Māori Mythology）
 - **母題：** 月中人影、冒犯天體、取水者、月相計時
@@ -67,7 +74,7 @@
 - [月中人形比較分析](../../../analyses/man-in-the-moon-comparative.md)
 - [月神主題](../../../themes/lunar-deities.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Reeves, William Pember. *The Long White Cloud: Ao Tea Roa*. Horace Marshall & Son, 1898.（羅娜故事；Project Gutenberg 電子書第 12411 號）
 - Best, Elsdon. *The Astronomical Knowledge of the Maori, Genuine and Empirical*. Dominion Museum Monograph 3. Government Printer, 1922.

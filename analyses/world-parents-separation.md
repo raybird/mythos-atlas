@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 天地分離神話：世界父母型創世的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Separation of Heaven and Earth: A Cross-Cultural Study of the World Parent Myth
 
@@ -167,7 +173,7 @@ Dyaus 與 Prithvi 在吠陀時代已逐漸退居背景。學者 （Max Müller�
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Hesiod. *Theogony*. Trans. M. L. West. Oxford: Oxford University Press, 1988.
 2. Kramer, S. N. (1961). *Sumerian Mythology: A Study of Spiritual and Literary Achievement in the Third Millennium B.C.* Philadelphia: University of Pennsylvania Press.

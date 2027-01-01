@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 阿達帕——失落永生的一日之隔
 
 ## 故事背景

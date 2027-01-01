@@ -1,3 +1,9 @@
+---
+type: god
+culture: hittite
+layer: sourced
+verification: unverified
+---
 # Telipinu（特利皮努）— 赫梯穀物與豐收之神
 
 - **文化：** 赫梯／胡里安神話（Hittite/Hurrian Mythology）

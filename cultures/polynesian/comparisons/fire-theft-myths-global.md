@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: polynesian
+layer: synthesis
+---
 # 跨文化比較：盜火神話——從神界竊取文明之火
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -54,7 +61,7 @@
 
 波利尼西亞的 Māui 盜火神話屬於全球 Trickster 盜火傳統的一支——與 Coyote 和 Anansi 更接近，而與普羅米修斯的犧牲型盜火截然不同。Māui 說明了 Trickster 的核心悖論：他的欺騙行為表面上是自私或頑皮的，但最終帶來了人類文明的進步。波利尼西亞版本獨特的「火在樹木中」主題與毛利人的實際生火實踐相呼應，顯示神話不僅是抽象的世界觀，更是具體技術知識的傳承載體。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Frazer, J. G. (1930). *Myths of the Origin of Fire*. Macmillan.
 - Hynes, W. J. & Doty, W. G. (1993). *Mythical Trickster Figures*. University of Alabama Press.

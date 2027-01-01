@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 太古造物母神跨文化比較 (Comparative Study: Ancient Primordial Mother Goddesses)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -48,7 +55,7 @@
 
 在所有比較的太古母神中，娜娜是最徹底的「母親」——她不僅生育雙子，她的本質被理解為子宮（Àgbọ̀n）。相比之下，卡俄斯的生育是一個裂口（裂隙中出現蓋亞），無極是邏輯上的前提而非生理上的母親。娜娜的「子宮宇宙論」（womb cosmology）在芳族神話中達到了頂峰：Mawu 與 Lisa 從子宮中誕生時，宇宙的時間與空間同時開始。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《達荷美神話與儀式》(Melville Herskovits, 1938)
 - 《非洲宗教中的至高神》(E. Bolaji Idowu, 1962)

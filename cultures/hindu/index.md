@@ -1,3 +1,10 @@
+---
+type: culture
+culture: hindu
+layer: sourced
+verification: partial
+verified_on: 2027-01-01
+---
 # 印度神話 (Hindu Mythology)
 
 - **區域：** 南亞—印度河流域

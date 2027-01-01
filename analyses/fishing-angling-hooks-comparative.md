@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 鉤與線：跨文化神話中的釣魚母題——從毛伊釣島到索爾釣蛇
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Hook and the Line: Fishing as a Cross-Cultural Mythologem
 
@@ -99,7 +105,7 @@
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Grey, Sir George. *Polynesian Mythology and Ancient Traditional History of the New Zealand Race*. London: John Murray, 1855（毛伊釣島諸說）。
 2. Te Rangi Hiroa（Sir Peter Buck）. *Vikings of the Sunrise*. New York: Stokes, 1938（波里尼西亞—夏威夷航海與毛伊鉤之天文化）。

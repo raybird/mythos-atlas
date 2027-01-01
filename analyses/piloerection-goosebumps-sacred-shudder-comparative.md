@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 悚毛之立：雞皮疙瘩、毛髮豎立與靈性戰慄的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Hair on End: Goosebumps, Piloerection, and the Sacred Shudder in Cross-Cultural Myth
 
@@ -92,7 +98,7 @@
 
 三條否定性結論：**其一，雞皮疙瘩不是恐懼專用符**——同一肌肉承載冷、愛、敬、怒與美，把立毛還給「嚇」等於把整份檔案讀成單頁；**其二，「起雞皮疙瘩」不是迷信與科學可以二分的事件**——現代 frisson 研究延續而非取代神話檔案，生理學解釋機制卻不解釋歸因，而歸因才是檔案的主體；**其三，人體立毛不是單純的退化殘餘**——它仍是活的溫度與情緒儀表，而人類持續為它命名（雁皮、鳥肌、毛骨悚然）的行為本身證明：這份檔案從未停寫，只是書寫者從巫師換成了音樂廳裡的每一雙耳朵。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Bharata, *Nāṭyaśāstra*, trans. Manomohan Ghosh, 2 vols, Varanasi: Chowkhamba Sanskrit Series Office, 1967（第七章八種 sāttvika-bhāva，含 romāñca）。
 2. Abhinavagupta, *Abhinavabhāratī*（《舞論》註疏），Gaekwad's Oriental Series, Baroda: Oriental Institute。

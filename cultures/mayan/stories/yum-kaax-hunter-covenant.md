@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 尤姆·卡克斯與獵人的契約 (Yum Kaax and the Hunter's Covenant)
 
 - **文化：** 馬雅神話 (Mayan Mythology)

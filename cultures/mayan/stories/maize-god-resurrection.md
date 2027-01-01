@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 玉米神的復活
 
 - **文化：** 瑪雅神話

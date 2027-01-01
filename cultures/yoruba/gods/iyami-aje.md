@@ -1,3 +1,9 @@
+---
+type: god
+culture: yoruba
+layer: sourced
+verification: unverified
+---
 # Ìyámi Aje — 眾母之巫 (The Mothers of Wealth)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

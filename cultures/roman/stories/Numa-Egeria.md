@@ -1,3 +1,9 @@
+---
+type: story
+culture: roman
+layer: sourced
+verification: unverified
+---
 # 努馬·龐皮利烏斯與艾格莉亞——羅馬宗教制度的建立
 
 - **文化：** 羅馬神話 (Roman Mythology)

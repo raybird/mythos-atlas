@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: persian
+layer: synthesis
+---
 # 神聖榮光：法爾（Xvarenah）的跨文化比較 (Xvarenah / Divine Glory in Cross-Cultural Perspective)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -45,7 +52,7 @@ Xvarenah 在波斯神話中具有一個獨特的特徵：它可以在動物之�
 
 Xvarenah 的第三個獨特面向是其高度的美學化特質。在波斯藝術中，Xvarenah 被具象化為燃燒的光環（Farohar / Fravashi 形象），出現在所有薩珊國王的浮雕中——國王頭戴城齒冠（Korymbos），周圍環繞著飄帶與光環，代表 Xvarenah 的臨在。這種將王權直接視覺化的美學傳統在中國較為少見（十二章服中的「日、月、星辰」具有類似功能但較為抽象），在美索不達米亞則以公牛角冠為王權象徵——不同的視覺表現反映了每種文明對「不可見的神聖」的不同理解。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 《阿維斯塔》（Avesta）：《扎姆亞德·雅什特》（Zamyad Yasht，第19章）
 - 《王書中的 Xvarenah 意象》(Dick Davis, 2000)

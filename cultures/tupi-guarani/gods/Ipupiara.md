@@ -1,3 +1,9 @@
+---
+type: god
+culture: tupi-guarani
+layer: sourced
+verification: unverified
+---
 # 伊普皮亞拉 (Ipupiara) — 水域掠食者與洪水前的恐怖
 
 - **文化：** 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology)

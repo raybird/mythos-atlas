@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 舒爾吉 (Shulgi) — 神王與書吏的守護者
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

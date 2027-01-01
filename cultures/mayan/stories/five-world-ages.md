@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 五個世界紀元 (Five World Ages / Five Suns)
 
 - **文化：** 馬雅神話 (Mayan Mythology)

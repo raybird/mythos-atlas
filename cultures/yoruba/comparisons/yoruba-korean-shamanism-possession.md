@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 約魯巴神靈附體與韓國薩滿教：跨文化的附體傳統比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 約魯巴神話 (Yoruba Mythology) ↔ 韓國神話 (Korean Mythology)
 - **主題：** 神靈附體（Spirit Possession）作為宗教實踐的跨文化平行
@@ -46,7 +53,7 @@
 - 海地 Vodou 的 Fet（神靈祭典）
 - 日本伊勢神宮的御鹽湯神事（附體元素）
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Drewal, Henry John, and Margaret Thompson Drewal. *Gẹ́lẹ́dẹ́: Art and Female Power among the Yoruba*. Bloomington: Indiana University Press, 1983.
 - Kim, Tae-gon. "Korean Shamanism: The Ritual Context." In *Shamanism: An Encyclopedia of World Beliefs, Practices, and Culture*, edited by Mariko Namba Walter and Eva Jane Neumann Fridman, vol. 1, 297–307. Santa Barbara: ABC-CLIO, 2004.

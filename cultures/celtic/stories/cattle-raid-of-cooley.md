@@ -1,3 +1,9 @@
+---
+type: story
+culture: celtic
+layer: sourced
+verification: unverified
+---
 # 庫利牛爭戰記——Táin Bó Cúailnge
 
 ## 背景

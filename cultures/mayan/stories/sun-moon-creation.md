@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 日月昇空：英雄雙子的最終變身
 
 - **文化：** 瑪雅神話

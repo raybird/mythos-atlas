@@ -1,3 +1,9 @@
+---
+type: story
+culture: roman
+layer: sourced
+verification: unverified
+---
 # 奇普斯：角上之王冠與拒絕王座
 
 ## 背景

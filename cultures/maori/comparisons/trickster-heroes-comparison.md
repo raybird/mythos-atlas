@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: maori
+layer: synthesis
+---
 # Māui 與全球騙子英雄——文化英雄原型的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 毛利神話／比較神話學
 - **比較對象：** 北歐（洛基）、希臘（普羅米修斯）、非洲（蜘蛛精 Anansi）、日本（天鈿女）、印度（那羅陀）、北美洲（郊狼 Coyote）、斯拉夫（蛇王）
@@ -67,7 +74,7 @@ Māui 是唯一一位同時具備所有四種類型特徵的騙子英雄——�
 
 這種「崇高的失敗」使 Māui 在全球騙子英雄中獨樹一幟——他不是一個「失敗的騙子」，而是一個「因愛而失敗的英雄」。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Grey, George. *Polynesian Mythology*. London: John Murray, 1855.
 - Luomala, Katharine. *Maui-of-a-Thousand-Tricks: His Oceanic and European Biographers*. Honolulu: Bernice P. Bishop Museum, 1949.

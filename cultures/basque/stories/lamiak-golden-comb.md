@@ -1,3 +1,9 @@
+---
+type: story
+culture: basque
+layer: sourced
+verification: unverified
+---
 # 拉米亞克的黃金梳子：水精靈的誘惑與懲戒
 
 - **文化：** 巴斯克神話 (Basque Mythology)

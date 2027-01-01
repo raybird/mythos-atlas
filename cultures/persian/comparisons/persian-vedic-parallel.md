@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: persian
+layer: synthesis
+---
 # 波斯—吠陀神話平行研究 (Persian-Vedic Mythological Parallels)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **比較文化：** 波斯神話 (Persian / Zoroastrian Mythology) ↔ 印度吠陀神話 (Vedic Hindu Mythology)
 
@@ -76,7 +83,7 @@
 
 波斯與吠陀神話的平行關係是比較神話學中最完整、最有說服力的案例之一。這些平行不僅僅是表面的故事相似，而是深層結構（宇宙觀、道德觀、儀式結構）的系統性對應。兩個傳統的分裂過程——大約發生在公元前2000年至前1500年之間——為我們理解人類宗教思想的演化提供了無可替代的實驗室。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - 比較語言學：Kuiper, F. B. J. *Aryans in the Rigveda* (1991)
 - 宗教比較：Duchesne-Guillemin, Jacques. *The Hymns of the Avesta* (1963)

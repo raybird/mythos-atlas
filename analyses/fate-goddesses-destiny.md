@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 命運女神與宿命觀：跨文化命運神話比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Fate Goddesses: A Comparative Study of Destiny in World Mythology
 
@@ -130,7 +136,7 @@
 | 印度 | Ṛta/業力/維達塔 | 因果律 | 個人行為 | 可（透過業力） |
 | 中美洲 | 托納爾波瓦利 | 曆法 | 出生時間 | 儀式調和 |
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Hesiod. *Theogony*. Translated by Glenn W. Most. Cambridge: Harvard University Press, 2018.
 - Snorri Sturluson. *The Prose Edda*. Translated by Jesse Byock. London: Penguin Classics, 2005.

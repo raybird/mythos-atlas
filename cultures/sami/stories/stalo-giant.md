@@ -1,3 +1,9 @@
+---
+type: story
+culture: sami
+layer: sourced
+verification: unverified
+---
 # 斯塔洛巨人之禍 (The Stalo Giant)
 
 - **文化：** 薩米神話 (Sami Mythology)

@@ -1,3 +1,9 @@
+---
+type: theme
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 聖王：神聖王權與天命的跨文化比較
 ## Sacred Kingship: Divine Rule Across Cultures
 

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # Xibalba 冥界跨文化比較：馬雅、希臘、埃及、北歐、美索不達米亞
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較：馬雅 Xibalba vs 其他五大文明的冥界體系
 
@@ -36,7 +43,7 @@ Xibalba 的六個致命房間（Houses）各自對應不同類型的折磨：寒
 
 Xibalba 缺乏個人審判制度是它與希臘 Hades 和埃及 Duat 最根本的差異。對馬雅人而言，進入 Xibalba 是所有人的共同命運，無論你是國王還是農民。區別不在於你能否進入更好的區域，而在於你是否能像英雄雙子一樣在球賽中智勝死神——但此路徑僅保留給神話英雄。普通死者的靈魂停留在 Xibalba 中，被各種瘟疫與折磨削弱，最終化為虛無。此「虛無化」的終局概念在神話中相對罕見，與希臘的 Asphodel 平原（灰暗但平靜）和美索不達米亞的 Kur（灰塵與泥土為食）接近，但與埃及的田野天堂與北歐的 Valhalla 榮耀形成對比。
 
-### 參考來源
+### 延伸閱讀（AI 列出，未查證）
 
 - *Popol Vuh*, translated by Dennis Tedlock (1985) — 英雄雙子下 Xibalba 原文
 - Coe, Michael D., *The Maya* (8th ed., 2015) — 馬雅宇宙通論

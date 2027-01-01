@@ -1,3 +1,9 @@
+---
+type: story
+culture: philippine
+layer: sourced
+verification: unverified
+---
 # 鳳梨的由來——懶惰少女的故事
 
 - **文化：** 菲律賓神話 (Philippine Mythology)

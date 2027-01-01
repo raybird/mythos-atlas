@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # Nungal 的監獄（Hymn to Nungal）
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

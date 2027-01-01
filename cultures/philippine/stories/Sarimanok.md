@@ -1,3 +1,9 @@
+---
+type: story
+culture: philippine
+layer: sourced
+verification: unverified
+---
 # Sarimanok——_maranao 神鳥傳說
 
 - **文化：** 菲律賓神話 (Philippine Mythology)

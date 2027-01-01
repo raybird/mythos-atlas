@@ -1,3 +1,9 @@
+---
+type: god
+culture: indigenous-americas
+layer: sourced
+verification: unverified
+---
 # Wendigo（溫迪戈）
 
 - **文化：** 美洲原住民 — 阿爾岡昆語族（Algonquian：Ojibwe 奧吉布瓦、Cree 克里、Innu 伊努、Naskapi 納斯卡皮）

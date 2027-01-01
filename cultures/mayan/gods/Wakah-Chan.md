@@ -1,3 +1,9 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # Wakah Chan（世界樹）— 馬雅宇宙之軸
 
 - **文化：** 馬雅神話 (Mayan Mythology)

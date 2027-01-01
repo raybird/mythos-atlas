@@ -1,3 +1,10 @@
+---
+type: god
+culture: mayan
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 胡納布·庫 (Hunab Ku)
 
 - **文化：** 馬雅神話 (Maya Mythology)／殖民時期尤卡坦

@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: inuit
+layer: synthesis
+---
 # 禁忌守護神跨文化比較：因紐特 Issitoq 與道德秩序之神
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -49,7 +56,7 @@
 - **禁忌體系（Taboo）**：不成文法的神聖背書
 - **天罰與報應（Divine Retribution）**：違規者的宇宙懲罰
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Rasmussen, Knud. *Myths and Legends from Greenland*. Copenhagen: Gyldendalske Boghandel, 1921.
 - Thalbitzer, William. *The Ammassalik Eskimo*. Copenhagen: Reitzel, 1914.

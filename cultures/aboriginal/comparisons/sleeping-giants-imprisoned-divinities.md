@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: aboriginal
+layer: synthesis
+---
 # 沉睡巨神與受禁之神 (Sleeping Giants and Imprisoned Divinities)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 全球比較（澳洲／希臘／北歐／中美洲／中國／日本）
 - **主題：** 「沈睡或受禁於地下的巨神」母題──神力被封印，但隨時會因人類冒犯而醒
@@ -46,7 +53,7 @@
 - [Bula](../gods/Bula.md)：本文之錨點
 - [flood-myths-comparison](flood-myths-comparison.md)：神怒所致的滅世敘事
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Jawoyn Association Aboriginal Corporation，「Buladjang（Sickness Country）」文化解說
 - DCCEEW（環境部）Kakadu National Park｜文化與歷史故事網頁

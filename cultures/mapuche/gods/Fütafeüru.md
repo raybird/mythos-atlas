@@ -1,3 +1,9 @@
+---
+type: god
+culture: mapuche
+layer: sourced
+verification: unverified
+---
 # Fütafeüru（原始之父）
 
 - **文化：** 馬普切神話 (Mapuche Mythology)

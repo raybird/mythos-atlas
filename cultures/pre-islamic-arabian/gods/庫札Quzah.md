@@ -1,3 +1,9 @@
+---
+type: god
+culture: pre-islamic-arabian
+layer: sourced
+verification: unverified
+---
 # 庫札 (Quzah／قُزَح)
 
 - **文化：** 前伊斯蘭阿拉伯（Pre-Islamic Arabian）— 希賈茲的穆茲達里法（Muzdalifah）地區

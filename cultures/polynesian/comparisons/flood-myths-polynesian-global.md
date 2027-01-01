@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: polynesian
+layer: synthesis
+---
 # 跨文化比較：波利尼西亞洪水神話——太平洋視野下的洪水記憶
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -50,7 +57,7 @@
 
 波利尼西亞洪水神話為全球洪水傳說提供了珍貴的太平洋視角——它不受西亞道德審判洪水模式的影響，而是真實反映了島嶼文明在面對海平面上升與海洋巨變時的集體創傷。波利尼西亞人沒有將洪水解讀為神的懲罰，而是將之視為自然秩序的一部分——就如同火山噴發、颶風與潮汐一樣。這種「非道德化自然災害」的態度使波利尼西亞洪水神話在全球比較中獨樹一格。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Heider, K. G. (1970). "The Polynesian Flood Myth". *Journal of American Folklore*, 83(329), 289-299.
 - Beckwith, M. (1940). *Hawaiian Mythology*. Yale University Press.

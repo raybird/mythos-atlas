@@ -1,3 +1,9 @@
+---
+type: god
+culture: maori
+layer: sourced
+verification: unverified
+---
 # Io-matua-kore — 毛利至高無生之神
 
 - **文化：** 毛利神話 (Māori Mythology)

@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 腹中之器：胃、食慾與吞噬的跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Vessel Within: Stomach, Belly, and Appetite in Cross-Cultural Myth
 
@@ -101,7 +107,7 @@
 - [神聖饗宴：跨文化宴飲比較](sacred-feast-banquet-comparative.md)
 - [脊中之柱，髓中之源：脊柱與骨髓的跨文化神話學](spine-marrow-axis-within-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 ### 原始文本與歷史記載
 

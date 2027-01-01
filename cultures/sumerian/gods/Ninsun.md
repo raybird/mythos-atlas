@@ -1,3 +1,9 @@
+---
+type: god
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 寧孫 (Ninsun) — 智慧母神與夢兆解讀者
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

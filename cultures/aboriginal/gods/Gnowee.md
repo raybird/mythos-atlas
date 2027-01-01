@@ -1,3 +1,9 @@
+---
+type: god
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # Gnowee（諾威） — 澳洲太陽女神
 
 - **文化：** 澳洲原住民神話 (Aboriginal Australian Mythology) — Wotjobaluk 與維多利亞西部部落

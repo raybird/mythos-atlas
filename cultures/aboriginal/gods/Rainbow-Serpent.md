@@ -1,3 +1,9 @@
+---
+type: god
+culture: aboriginal
+layer: sourced
+verification: unverified
+---
 # 彩虹蛇神 — 創世之水與大地雕刻者
 
 - **文化：** 澳洲原住民神話 (Aboriginal Australian Mythology)

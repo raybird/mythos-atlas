@@ -1,3 +1,9 @@
+---
+type: story
+culture: armenian
+layer: sourced
+verification: unverified
+---
 # 瓦爾達瓦：玫瑰與水的節日 (Vardavar)
 
 - **文化：** 亞美尼亞神話 (Armenian Mythology)

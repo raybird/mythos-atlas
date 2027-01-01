@@ -1,3 +1,9 @@
+---
+type: story
+culture: norse
+layer: sourced
+verification: unverified
+---
 # 蘭之網與溺者 (Rán's Net and the Drowned)
 
 - **文化：** 北歐神話 (Norse Mythology)

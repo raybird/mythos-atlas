@@ -1,3 +1,9 @@
+---
+type: god
+culture: basque
+layer: sourced
+verification: unverified
+---
 # 赫倫蘇格 (Herensuge) — 巴斯克巨龍
 
 - **文化：** 巴斯克神話 (Basque Mythology)

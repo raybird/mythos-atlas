@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 雷鳥與閃電鳥：跨文化風暴巨鳥神話比較分析
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Thunderbird and Lightning Bird: A Comparative Analysis of Storm Bird Myths Across Cultures
 
@@ -92,7 +98,7 @@
 
 ---
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Mayor, Adrienne. *Fossil Legends of the First Americans*. Princeton University Press, 2005.（探討遠古化石發現對雷鳥神話形成的可能影響）
 2. Speck, Frank G. *Penobscot Tales and Religious Beliefs*. The Journal of American Folklore, Vol. 48, No. 187, 1935, pp. 1-107.（潘諾布斯柯族雷鳥傳說田野記錄）

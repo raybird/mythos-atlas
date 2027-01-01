@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 箸之對：筷子、成雙的抓取與被改名的器物——跨文化神話學
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Pair of Chopsticks: Paired Grasp, Funerary Boundary, and the Renamed Utensil in Cross-Cultural Myth
 
@@ -128,7 +134,7 @@
 | 24 | 李朝銀箸 | 相傳可驗毒 | 王權與安全神話 | 化學冒充道德 |
 | 25 | 公筷、一次性筷 | 公筷不入口、筷可丟 | 衛生與便利 | 禁忌世俗化轉譯 |
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. 《禮記·曲禮上》：「飯黍毋以箸」「共飯不澤手」「羹之有菜者用梜，其無菜者不用梜」；參 Project Gutenberg 錄文，https://www.gutenberg.org/cache/epub/24048/pg24048-images.html 。
 2. 許慎《說文解字》卷五竹部「箸，飯攲也」；段玉裁《說文解字注》「箸必傾側用之，故曰飯攲」。

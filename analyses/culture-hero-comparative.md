@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 文化英雄：文明的盜火者與奠基者
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## The Culture Hero: Fire Stealer and Civilizer Across World Mythology
 
@@ -101,7 +107,7 @@
 
 此外，東西方文化英雄的差異也耐人尋味：希臘神話強調盜火的「罪與罰」，凸顯個人反抗與犧牲；中國神話強調發明的「功與德」，突出聖王為民造福的集體敘事；波利尼西亞與北美神話則將文化英雄與騙子融為一體，認為文明來自狡猾而非犧牲——這種差異反映了不同文化對人神關係、自然態度與社會結構的基本假設。
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Radin, P. (1956). *The Trickster: A Study in American Indian Mythology*. New York: Philosophical Library.
 - Bucková, M. (2012). *Māui: Polynesian Culture Hero*. Studia Orientalia Monographica, Volume 3.

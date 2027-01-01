@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 火的起源與盜火者：普羅米修斯母題的跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 摘要
 
@@ -144,7 +150,7 @@
 - [灶火與家宅神話](hearth-fire-domestic-myths-comparative.md)
 - [被囚禁的神](bound-gods-divine-imprisonment-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Hesiod. *Theogony* 507–616; *Works and Days* 42–105.
 - Aeschylus. *Prometheus Bound* 109–113, 436–506.

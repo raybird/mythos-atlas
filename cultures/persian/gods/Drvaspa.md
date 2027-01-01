@@ -1,3 +1,9 @@
+---
+type: god
+culture: persian
+layer: sourced
+verification: unverified
+---
 # 德爾瓦斯帕 (Drvāspā)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)

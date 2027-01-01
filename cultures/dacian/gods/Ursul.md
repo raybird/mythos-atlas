@@ -1,3 +1,9 @@
+---
+type: god
+culture: dacian
+layer: sourced
+verification: unverified
+---
 # 熊祖 (Ursul)
 
 - **文化：** 達基亞／羅馬尼亞（Romanian folklore；*Ursul*「熊」）

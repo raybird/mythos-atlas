@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 聖鼓與神音：跨文化神聖音樂比較 (Sacred Drumming and Divine Music Across Cultures)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -51,7 +58,7 @@ Bata 鼓傳統在跨大西洋奴隸貿易中被帶到古巴，在那裡發展為
 
 在傳統約魯巴社會中，鼓手（Ayan）不僅僅是音樂家——他是阿揚的直系後裔（血緣繼承），同時也是儀式的執行者。鼓手需要接受 Ifá 占卜師的指定才能開始訓練，並且在一生的演奏生涯中遵循嚴格的禁忌（不可在非儀式場合隨意擊鼓、不可讓女性觸碰特定鼓等）。這使約魯巴鼓樂不同於大多數可以被任何人演奏的宗教音樂傳統。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 1. Villepastour, A. (Ed.). (2010). *The Yoruba God of Drumming: Transatlantic Perspectives on the Wood That Talks*. University Press of Mississippi.
 2. Amira, J. & Cornelius, S. (1992). *The Music of Santería: Traditional Rhythms of the Batá Drums*. White Cliffs Media.

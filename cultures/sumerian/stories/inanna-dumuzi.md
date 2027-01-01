@@ -1,3 +1,9 @@
+---
+type: story
+culture: sumerian
+layer: sourced
+verification: unverified
+---
 # 伊南娜與杜姆茲 (Inanna and Dumuzi)
 
 - **文化：** 蘇美神話 (Sumerian Mythology)

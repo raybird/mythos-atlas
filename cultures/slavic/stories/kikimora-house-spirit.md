@@ -1,3 +1,10 @@
+---
+type: story
+culture: slavic
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 基基莫拉：夜裡紡紗的家中惡靈 (Kikimora)
 
 - **文化：** 斯拉夫神話 (Slavic Mythology)

@@ -1,3 +1,9 @@
+---
+type: god
+culture: dacian
+layer: sourced
+verification: unverified
+---
 # 達基亞狼神與 Draco 狼旗 (The Dacian Wolf God and the Draco Standard)
 
 - **文化：** 達基亞/羅馬尼亞神話 (Dacian/Romanian Mythology)

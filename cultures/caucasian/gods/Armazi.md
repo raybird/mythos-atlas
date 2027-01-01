@@ -1,3 +1,9 @@
+---
+type: god
+culture: caucasian
+layer: sourced
+verification: unverified
+---
 # 阿爾馬齊（Armazi）— 卡特維利萬神殿的至高主神
 
 - **文化：** 高加索神話 — 卡特維利體系（Kartvelian, Kingdom of Iberia/Kartli）

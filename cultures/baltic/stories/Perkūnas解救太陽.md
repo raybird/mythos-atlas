@@ -1,3 +1,9 @@
+---
+type: story
+culture: baltic
+layer: sourced
+verification: unverified
+---
 # 佩爾庫納斯解救太陽 (Perkūnas Išlaisvina Saulę)
 
 - **文化：** 波羅的神話 (Baltic Mythology)

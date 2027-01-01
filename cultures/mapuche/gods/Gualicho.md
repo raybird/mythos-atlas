@@ -1,3 +1,9 @@
+---
+type: god
+culture: mapuche
+layer: sourced
+verification: unverified
+---
 # Gualicho — 邪靈與災厄之主
 
 - **文化：** 馬普切神話 (Mapuche Mythology)

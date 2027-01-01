@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 月兔與玉兔：跨文化神話中的月球兔形象比較研究
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Moon Rabbit and Jade Hare: A Cross-Cultural Comparative Analysis
 
@@ -101,7 +107,7 @@
 
 *2026-07-20 · Mythos Atlas — 比較神話學分析*
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - 《楚辭·天問》——「夜光何德，死則又育？厥利維何，而顧菟在腹？」
 - 《太平廣記》輯錄唐宋玉兔傳說

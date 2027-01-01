@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: mayan
+layer: synthesis
+---
 # 英雄雙子的「騙子策略」與全球騙子原型跨文化比較
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -47,7 +54,7 @@
 
 這一結構與馬雅玉米文明的深層邏輯密切相關：玉米的生長週期就是「播種（死亡）→ 發芽（復活）→ 成熟（升天）」的循環。英雄雙子的騙子策略，本質上就是玉米生命週期的神話化——死亡不是終點，而是復活的必要前提。這種「死亡作為騙子工具」的結構在全球神話中極為罕見，反映了馬雅文明對死亡與重生的獨特理解。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Dennis Tedlock, trans. *Popol Vuh: The Definitive Edition of the Mayan Book of the Dawn of Life and the Glories of Gods and Kings*. Simon & Schuster, 1985.
 - Joseph Campbell. *The Hero with a Thousand Faces*. Pantheon Books, 1949.

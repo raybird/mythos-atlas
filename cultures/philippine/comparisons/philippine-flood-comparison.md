@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: philippine
+layer: synthesis
+---
 # 菲律賓洪水神話的跨文化比較 (Philippine Flood Myths in Global Context)
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 菲律賓神話 (Philippine Mythology)
 
@@ -41,7 +48,7 @@
 
 菲律賓洪水神話的價值在於差異本身：起因可以是造山、求水或巨蟹，倖存可以靠山頂或木筏。與近東的洪水敘事相比，兄妹重建人類在呂宋版本中特別突出。由相似母題推論歷史傳播，需要更多版本與記錄年代的證據。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Beyer, H. Otley. "Origin Myths among the Mountain Peoples of the Philippines." *The Philippine Journal of Science* 8 (1913), Sec. D: 85–117.
 - Cole, Mabel Cook. *Philippine Folk Tales*. Chicago: A. C. McClurg, 1916, pp. 102–104, 125–126.

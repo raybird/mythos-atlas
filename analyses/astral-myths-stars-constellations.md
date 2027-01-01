@@ -1,4 +1,10 @@
+---
+type: analysis
+layer: synthesis
+---
 # 星辰神話：跨文化視野下的天文敘事與宇宙秩序
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Astral Myths: Stars, Constellations and Celestial Phenomena in World Mythology
 
@@ -123,7 +129,7 @@
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 - Kerenyi, C. (1959). *The Heroes of the Greeks*. Thames & Hudson.
 - Needham, J. (1959). *Science and Civilisation in China, Vol. 3: Mathematics and the Sciences of the Heavens and the Earth*. Cambridge University Press.

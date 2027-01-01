@@ -1,4 +1,11 @@
+---
+type: comparison
+culture: yoruba
+layer: synthesis
+---
 # 工匠神跨文化比較：Obalufon、赫菲斯托斯與全球工藝之神
+
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較緣起
 
@@ -27,7 +34,7 @@
 
 工匠神是每個文明對「物質世界如何被崇拜性地造出」的回答：從 Obalufon 的黃銅面具到赫菲斯托斯的牝神工坊，工藝之神承載的不是偶然的審美，而是「人賴以安身立命的技術即神聖」的核心信念。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Willett, Frank. *Ife in the History of West African Sculpture*, 1967.
 2. Drewal, Henry John. *Yoruba: Nine Centuries of African Art and Thought*, 1989.

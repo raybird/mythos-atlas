@@ -1,3 +1,9 @@
+---
+type: god
+culture: vietnamese
+layer: sourced
+verification: unverified
+---
 # 陳興道 (Trần Hưng Đạo)：民族英雄的聖化之路
 
 - **文化：** 越南神話 (Vietnamese Mythology)

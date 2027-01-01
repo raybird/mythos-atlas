@@ -1,3 +1,10 @@
+---
+type: god
+culture: tibetan
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 吉祥天母 (Palden Lhamo)
 
 - **文化：** 西藏神話 (Tibetan Mythology)／藏傳佛教

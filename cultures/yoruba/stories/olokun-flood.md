@@ -1,3 +1,10 @@
+---
+type: story
+culture: yoruba
+layer: sourced
+verification: reviewed
+verified_on: 2026-12-31
+---
 # 奧洛坤的洪水 (The Flood of Olokun)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)

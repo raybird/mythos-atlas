@@ -1,3 +1,9 @@
+---
+type: story
+culture: celtic
+layer: sourced
+verification: unverified
+---
 # 圖伊倫之子——復仇代價的命運三聯劇
 
 - **文化：** 凱爾特神話（Celtic Mythology）— 戈伊德爾分支（愛爾蘭神話）

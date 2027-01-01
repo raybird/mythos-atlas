@@ -1,3 +1,9 @@
+---
+type: story
+culture: finno-ugric
+layer: sourced
+verification: unverified
+---
 # Hiisi 的巨牛：卡勒瓦拉第二十歌的慶典祭牲（The Great Ox of Pohjola）
 
 - **文化：** 芬蘭-烏戈爾神話（卡勒瓦拉／《卡勒瓦拉》第二十歌）

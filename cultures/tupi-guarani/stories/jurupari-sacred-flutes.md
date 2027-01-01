@@ -1,3 +1,9 @@
+---
+type: story
+culture: tupi-guarani
+layer: sourced
+verification: unverified
+---
 # 尤魯帕里與神聖笛子：亞馬遜的律法故事
 
 - **文化：** 圖皮—瓜拉尼（Tupi-Guarani）及內格羅河上游諸族（Tukano、Arawak、Maku）

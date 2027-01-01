@@ -1,3 +1,9 @@
+---
+type: story
+culture: mayan
+layer: sourced
+verification: unverified
+---
 # 神聖球賽的起源與宇宙秩序 (The Origin of the Sacred Ballgame)
 
 - **文化：** 馬雅神話 (Mayan Mythology)
