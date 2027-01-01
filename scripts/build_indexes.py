@@ -23,7 +23,7 @@ COUNT_LINES = {'gods': '位神祇', 'stories': '則故事', 'comparisons': '篇�
 
 START = '<!-- INDEX_START -->'
 END = '<!-- INDEX_END -->'
-REGION = re.compile(rf'^{START}$.*?^{END}$', re.M | re.S)
+REGION = re.compile(rf'^{START}\r?$.*?^{END}(?=\r?$)', re.M | re.S)
 
 
 class MarkerError(Exception):
@@ -49,7 +49,9 @@ def with_region(root, rel, header, table):
     if not path.exists():
         return compose(header, region)
     text = read(path)
-    if (len(re.findall(rf'^{START}$', text, re.M)) != 1 or len(re.findall(rf'^{END}$', text, re.M)) != 1
+    if f'{START}\r\n' in text:
+        region = region.replace('\n', '\r\n')
+    if (len(re.findall(rf'^{START}\r?$', text, re.M)) != 1 or len(re.findall(rf'^{END}\r?$', text, re.M)) != 1
             or not REGION.search(text)):
         raise MarkerError(f'{rel}: 需要各一行、依序的 {START} 與 {END}；請把產生的內容用標記框起來（不覆寫）')
     return REGION.sub(lambda m: region, text)
@@ -60,7 +62,13 @@ def compose(*parts):
 
 
 def read(path):
-    return path.read_text(encoding='utf-8') if path.exists() else ''
+    """保留原本的換行。"""
+    return path.read_bytes().decode('utf-8') if path.exists() else ''
+
+
+def keep_newline(path, text):
+    """整份產生的檔案沿用現有的換行。"""
+    return text.replace('\n', '\r\n') if '\r\n' in read(path) else text
 
 
 def load_pages(root):
@@ -192,7 +200,7 @@ def expected(root=page_meta.ROOT):
         # 只更新總數與「及另外 N 篇」；清單本身不動
         count = len(by_dir.get('analyses', []))
         text = re.sub(r'(?m)^(>[^\n]*共 )\d+( 篇)', rf'\g<1>{count}\g<2>', block.group(0), count=1)
-        listed = set(re.findall(r'(?m)^- \[.*\]\((analyses/.+\.md)\)[ \t]*$', text))
+        listed = set(re.findall(r'(?m)^- \[.*\]\((analyses/.+\.md)\)[ \t]*\r?$', text))
         return re.sub(r'(?m)^(\.\.\. 及另外 )\d+( 篇)', rf'\g<1>{count - len(listed)}\g<2>', text)
 
     readme = read(root / 'README.md')
@@ -203,6 +211,8 @@ def expected(root=page_meta.ROOT):
     out.update(analysis_indexes(root, by_dir.get('analyses', [])))
     out['metadata.json'] = metadata(pages)
     out['stats/verification.md'] = verification_report(names, pages)
+    for rel in ('analysis-index.md', 'metadata.json', 'stats/verification.md'):
+        out[rel] = keep_newline(root / rel, out[rel])
     return out
 
 
@@ -210,25 +220,28 @@ def stale(root=page_meta.ROOT):
     return sorted(rel for rel, text in expected(root).items() if read(Path(root) / rel) != text)
 
 
+def write(root=page_meta.ROOT):
+    """寫入過期的索引，回傳改到的路徑。"""
+    root = Path(root)
+    wanted = expected(root)
+    changed = sorted(rel for rel, text in wanted.items() if read(root / rel) != text)
+    for rel in changed:
+        (root / rel).parent.mkdir(parents=True, exist_ok=True)
+        (root / rel).write_bytes(wanted[rel].encode('utf-8'))
+    return changed
+
+
 def main():
-    write = '--write' in sys.argv[1:]
+    writing = '--write' in sys.argv[1:]
     if set(sys.argv[1:]) - {'--write'}:
         print(__doc__)
         return 2
-    root = page_meta.ROOT
     try:
-        wanted = expected(root)
+        changed = write() if writing else stale()
     except MarkerError as e:
         print(e)
         return 1
-    changed = []
-    for rel, text in sorted(wanted.items()):
-        if read(root / rel) != text:
-            changed.append(rel)
-            if write:
-                (root / rel).parent.mkdir(parents=True, exist_ok=True)
-                (root / rel).write_text(text, encoding='utf-8')
-    if write:
+    if writing:
         print(f'已更新 {len(changed)} 個索引檔')
         return 0
     for rel in changed:

@@ -6,7 +6,7 @@ Theme pages are maintained by hand and are not generated.
 import argparse, json, os, sys
 
 sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), "scripts"))
-from page_meta import split_frontmatter
+from page_meta import page_info, split_frontmatter
 
 REPO = os.path.dirname(os.path.abspath(__file__))
 CATALOG = os.path.join(REPO, "_catalog.json")
@@ -169,9 +169,13 @@ def load_manual_baseline():
 
 
 def write_file(rel, lines):
-    """寫入本文；檔案原有的 frontmatter 保留。"""
+    """寫入本文；檔案原有的 frontmatter 保留，全新的文化總覽補上未查證的 frontmatter。"""
     frontmatter = read_parts(rel)[0]
     path = os.path.join(REPO, rel)
+    info = page_info(rel)
+    if info and info["type"] == "culture" and not os.path.exists(path):
+        meta = dict(info, verification="unverified")
+        frontmatter = "".join(["---\n"] + [f"{k}: {v}\n" for k, v in meta.items()] + ["---\n"])
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
         f.write(frontmatter)

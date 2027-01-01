@@ -141,6 +141,24 @@ class TestPageShape(unittest.TestCase):
         self.assertEqual(m.synthesis_sources(GOD, ok), [])
 
 
+    def test_reference_style_links_in_bibliography(self):
+        defs = '[S0]: ../../../analyses/x.md\n[s1]: <../comparisons/y.md> "題"\n'
+        uses = '## 參考文獻\n\n- [甲][s0]\n- [s1][]\n- [S1]\n'
+        for body in (f'# T\n\n{uses}\n{defs}', f'# T\n\n{uses}\n## 附\n\n{defs}', f'# T\n\n{defs}\n{uses}'):
+            self.assertEqual(len(m.synthesis_sources(GOD, body)), 3, body)
+        unused = f'# T\n\n見 [甲][s0]。\n\n## 參考文獻\n\n- [乙](Hera.md)\n- [x] 無定義\n\n{defs}'
+        self.assertEqual(m.synthesis_sources(GOD, unused), [])
+
+    def test_indented_code_is_not_h1(self):
+        for indented in ('    # 程式碼\n', '\t# 程式碼\n', '\n  \t# 程式碼\n'):
+            self.assertEqual(m.h1(indented), '', repr(indented))
+            with self.assertRaisesRegex(ValueError, '第一個非空行不是 H1'):
+                label_pages.label(COMP, indented, set(), {})
+            page = f'{self.HEAD}{indented}\n{m.NOTICE}\n'
+            self.assertTrue(any('H1' in p for p in m.validate('analyses/x.md', page)), repr(indented))
+        self.assertEqual(m.h1('\n \n   # 題\n'), '題')
+
+
 class TestIndexes(unittest.TestCase):
     def test_write_then_detect_stale(self):
         with tempfile.TemporaryDirectory() as td:
@@ -191,11 +209,56 @@ class TestIndexes(unittest.TestCase):
             self.assertEqual(b.stale(root), ['cultures/greek/gods/README.md', 'metadata.json'])
 
 
+    def test_keeps_crlf(self):
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            (root / 'analyses').mkdir()
+            (root / 'cultures').mkdir()
+            (root / '_catalog.json').write_text('{"cultures": []}', encoding='utf-8')
+            (root / 'analyses/x.md').write_text(label_pages.label('analyses/x.md', PAGE, set(), {}), encoding='utf-8')
+            readme = root / 'analyses/README.md'
+            head, tail = f'# 手寫\r\n\r\n{b.START}\r\n'.encode(), f'{b.END}\r\n\r\n手寫\n尾\r\n'.encode()
+            readme.write_bytes(head + b'stale\r\n' + tail)
+            top = root / 'README.md'
+            top.write_bytes('<!-- ANALYSES_START -->\r\n- [甲](analyses/x.md)\r\n... 及另外 9 篇\r\n'
+                            '<!-- ANALYSES_END -->\r\n'.encode())
+            (root / 'analysis-index.md').write_bytes(b'stale\r\n')
+            b.write(root)
+            new = readme.read_bytes()
+            self.assertTrue(new.startswith(head) and new.endswith(tail), new)
+            region = new[len(head):-len(tail)]
+            self.assertEqual(region.count(b'\n'), region.count(b'\r\n'))
+            self.assertIn('及另外 0 篇\r\n'.encode(), top.read_bytes())
+            index = (root / 'analysis-index.md').read_bytes()
+            self.assertEqual(index.count(b'\n'), index.count(b'\r\n'))
+            self.assertEqual(b.stale(root), [])
+
+
+def load_regen():
+    spec = importlib.util.spec_from_file_location('regen', m.ROOT / 'regenerate_all.py')
+    regen = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(regen)
+    return regen
+
+
 class TestRegenKeepsFrontmatter(unittest.TestCase):
+    def test_new_culture_page_has_frontmatter(self):
+        regen = load_regen()
+        rel = 'cultures/new/index.md'
+        with tempfile.TemporaryDirectory() as td:
+            regen.REPO = td
+            regen.write_file(rel, ['# 新文化\n'])
+            text = (Path(td) / rel).read_text(encoding='utf-8')
+            self.assertEqual(m.validate(rel, text), [])
+            self.assertEqual(m.parse(text)[0], {'type': 'culture', 'culture': 'new', 'layer': 'sourced',
+                                                'verification': 'unverified'})
+            # 既有但沒有 frontmatter 的頁面不補
+            (Path(td) / rel).write_text('# 舊\n', encoding='utf-8')
+            regen.write_file(rel, ['# 新文化\n'])
+            self.assertEqual((Path(td) / rel).read_text(encoding='utf-8'), '# 新文化\n')
+
     def test_write_and_compare(self):
-        spec = importlib.util.spec_from_file_location('regen', m.ROOT / 'regenerate_all.py')
-        regen = importlib.util.module_from_spec(spec)
-        spec.loader.exec_module(regen)
+        regen = load_regen()
         block = '---\ntype: theme\nlayer: sourced\nverification: unverified\n---\n'
         with tempfile.TemporaryDirectory() as td:
             regen.REPO = td

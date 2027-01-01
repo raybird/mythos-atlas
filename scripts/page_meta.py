@@ -27,6 +27,10 @@ REF_HEADING = re.compile(
 # Markdown 行內連結；目的地可含一層成對括號
 MD_LINK = re.compile(r'\[([^\]]*)\]\(((?:[^()\n]|\([^()\n]*\))+)\)')
 
+# 參照式連結：定義 `[id]: 目的地`；使用 `[文字][id]`、`[id][]`、`[id]`
+LINK_DEF = re.compile(r'^ {0,3}\[([^\[\]\n]+)\]:[ \t]*(<[^<>\n]*>|\S+).*$', re.M)
+LINK_REF = re.compile(r'\[([^\[\]]+)\](?:\[([^\[\]]*)\])?')
+
 FRONTMATTER = re.compile(r'\A---[ \t]*\r?\n((?:(?!---[ \t]*\r?$)[^\n]*\n)*?)---[ \t]*(?:\r?\n|\Z)', re.M)
 
 
@@ -84,11 +88,10 @@ def content_pages(root=ROOT):
 def h1_match(text):
     """本文第一個非空行若是 H1 就回傳比對結果（位置相對於全文），否則 None。
 
-    只認這一行，程式碼範例裡的 `#` 不會被當成標題。
+    只認這一行，程式碼範例裡的 `#` 不會被當成標題；縮排 4 格以上或用 tab 的是程式碼。
     """
-    block, body = split_frontmatter(text)
-    start = len(block) + len(body) - len(body.lstrip('\r\n \t'))
-    return re.compile(r'#[ \t]+([^\r\n]*[^ \t\r\n])[ \t]*(?=\r?\n|\Z)').match(text, start)
+    start = len(split_frontmatter(text)[0])
+    return re.compile(r'(?:[ \t]*\r?\n)* {0,3}#[ \t]+([^\r\n]*[^ \t\r\n])[ \t]*(?=\r?\n|\Z)').match(text, start)
 
 
 def h1(text):
@@ -113,17 +116,26 @@ def ref_sections(body):
 
 
 def synthesis_sources(rel, body):
-    """書目區塊中指向發想層的站內連結。"""
-    found = []
+    """書目區塊中指向發想層的站內連結（行內與參照式）。"""
+    definitions = {}
+    for m in LINK_DEF.finditer(body):
+        definitions.setdefault(m.group(1).strip().casefold(), m.group(2))
+    targets = []
     for section in ref_sections(body):
-        for m in MD_LINK.finditer(section):
-            target = unquote(m.group(2).split('#')[0].split('?')[0].strip().strip('<>'))
-            if '://' in target:
-                continue
-            parts = posixpath.normpath(posixpath.join(posixpath.dirname(rel), target)).split('/')
-            if 'analyses' in parts or 'comparisons' in parts:
-                found.append(m.group(2))
-    return found
+        targets += [m.group(2) for m in MD_LINK.finditer(section)]
+        for m in LINK_REF.finditer(LINK_DEF.sub('', MD_LINK.sub('', section))):
+            key = (m.group(2) or m.group(1)).strip().casefold()
+            if key in definitions:
+                targets.append(definitions[key])
+    return [t for t in targets if _is_synthesis_link(rel, t)]
+
+
+def _is_synthesis_link(rel, destination):
+    target = unquote(destination.split('#')[0].split('?')[0].strip().strip('<>'))
+    if '://' in target:
+        return False
+    parts = posixpath.normpath(posixpath.join(posixpath.dirname(rel), target)).split('/')
+    return 'analyses' in parts or 'comparisons' in parts
 
 
 def validate(rel, text):
