@@ -43,4 +43,4 @@ Kai-Kai 與 Tren-Tren 的洪水故事本身另有較早的紀錄，見 [Trentren
 
 - "Domo y Lituche (Leyenda Mapuche)". EnCuentos（註明出自 *Monitores Culturas Originarias*, Área Culturas Originarias, División de Cultura, Mineduc）. https://www.encuentos.com/leyendas/domo-y-lituche-leyenda-mapuche/
 - "Creación". Museo Chileno de Arte Precolombino, *Chile antes de Chile*（所據：Montecino Aguirre, Sonia. *Mitos de Chile: Diccionario de seres, magias y encantos*）. https://chileprecolombino.cl/arte/narraciones-indigenas/mapuche/creacion/
-- Navarro, Heddy. *Domo y lituche, o, La creación del mundo: una leyenda mapuche*. Fértil Provincia, 1995.
+- Navarro, Heddy. *Domo y lituche, o, La creación del mundo: una leyenda mapuche*. Fértil Provincia, 1995（未見原書）.

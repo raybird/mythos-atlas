@@ -39772,7 +39772,7 @@
    "重複頁面",
    "索斯魯科出生寫成石頭擊中薩塔娜子宮、薩塔娜懷胎十月；Satana 頁所記為牧人與河石（Libedinsky 譯本亦同）",
    "『膝蓋除外刀槍不入』配上狼奶浸七次、眼淚冷卻等細節與原文不符（原文為庫爾達拉貢淬於狼乳木槽，短四指）",
-   "銀鏡救援 Batradz、淘汰賽、以歌聲安撫死者等情節未見依據",
+   "從鏡中看見劍裂並派渡鴉救援 Batradz（天鏡本身有據，已補進 Satana 頁）、淘汰賽、以歌聲安撫死者等情節未見依據",
    "書目含可疑條目（Stepanyants《Nartology》、Khetagurov《Iron adæmy fændyr》當作 Nart 史詩集、Tuite 該篇與 Nart 無關）"
   ],
   "refs": [
@@ -39906,7 +39906,7 @@
   "file": "cultures/dacian/gods/Kandaon.md",
   "verdict": "withdraw",
   "reason": "Candaon 僅見於 Lycophron《Alexandra》，一處指 Orion（或 Hephaestus），一處為色雷斯 Crestonian 人所奉、古注等同 Ares；查無達基亞戰神的依據，本頁的祭典、圖騰、神話全是編造，剩下的材料不足 600 字且不屬於達基亞。",
-  "replacement": "cultures/dacian/gods/Zalmoxis.md",
+  "replacement": "",
   "errors_found": [
    "稱希羅多德記載坎達翁（查無）",
    "血宴之日、鐵製狼首、黑公羊祭、與 Zalmoxis 共生、閃電劍符號均無依據",
@@ -40434,9 +40434,7 @@
    }
   ],
   "unsure": [
-   "frontmatter culture 為 tupi-guarani，瓜拉尤屬該語系但在玻利維亞",
    "鼻子成月僅見百科條目（引 Jobes 1962 辭典），原始出處未找到",
-   "Pierini 年份：García Jordán 章節標 1908，書目檢索顯示 Anthropos 5 為 1910",
    "comparisons/跛足神與單足神跨文化比較.md 仍以單足阿班圭為例（發想層，未動）"
   ],
   "batch": "AB-suspect-2027-01-01"
@@ -40444,7 +40442,7 @@
  {
   "file": "cultures/sami/stories/saivu-paradise.md",
   "verdict": "withdraw",
-  "reason": "與 gods/saivu.md 同主題重複；頁面的情節（醉酒獵人、秋季初雪供奉、草原帳篷細節等）查無依據，可查的材料（聖山、聖湖、死後歸宿）不足以另成一篇故事。本檔未改動。",
+  "reason": "與 gods/saivu.md 同主題重複；頁面的情節（醉酒獵人、秋季初雪供奉、草原帳篷細節等）查無依據，可查的材料（聖山、聖湖、死後歸宿）不足以另成一篇故事。本檔未改動。可查的部分已補進替代頁。",
   "replacement": "cultures/sami/gods/saivu.md",
   "errors_found": [
    "醉酒獵人誤入湖水發燒的故事查無出處",
@@ -40474,15 +40472,13 @@
     "url": ""
    }
   ],
-  "unsure": [
-   "聖湖（雙層湖底、魚躲入下層）的傳統查得到（https://www.nationalparks.fi/akassaivoandseitapahta/mysterioussaivolakes，僅搜尋摘要），gods/saivu.md 只寫聖山，可考慮補一段"
-  ],
+  "unsure": [],
   "batch": "AB-suspect-2027-01-01"
  },
  {
   "file": "cultures/sami/stories/Juoksáhkká神話與男孩命定.md",
   "verdict": "withdraw",
-  "reason": "核心故事（Biegga-neita 尋訪女神、三支箭長出三棵樹）查無任何出處；真實的信仰與產後弓箭習俗屬 gods/Juoksáhkká.md 與 gods/Madderakka.md 的範圍。本檔未改動。",
+  "reason": "核心故事（Biegga-neita 尋訪女神、三支箭長出三棵樹）查無任何出處；真實的信仰與產後弓箭習俗屬 gods/Juoksáhkká.md 與 gods/Madderakka.md 的範圍。本檔未改動。可查的部分已補進替代頁。",
   "replacement": "cultures/sami/gods/Juoksáhkká.md",
   "errors_found": [
    "Biegga-neita 故事為編造",
@@ -40516,9 +40512,7 @@
     "url": ""
    }
   ],
-  "unsure": [
-   "產後 Sáráhkká 粥裡放小弓箭的習俗見英文維基（https://en.wikipedia.org/wiki/Juoks%C3%A1hkk%C3%A1），gods 頁可考慮補"
-  ],
+  "unsure": [],
   "batch": "AB-suspect-2027-01-01"
  },
  {
@@ -40606,7 +40600,7 @@
    "風災與「廣利」王號繫於太祖或太宗，版本有異，頁面已並陳",
    "「明亨大王」僅見 Henry 英譯所附漢字",
    "整修年代依 VGP 與越南維基轉述",
-   "古螺城金龜情節依一般轉述，未讀〈金龜傳〉原文"
+   "古螺城金龜足跡築城據 Redsvn 轉述，未讀原典"
   ],
   "batch": "AB-suspect-2027-01-01"
  },

@@ -30,6 +30,10 @@ verified_on: 2027-01-01
 
 在多種傳統裡，她與石生英雄索斯蘭（Sosruko／Soslan）的誕生密不可分。切爾克斯故事敘述一名牧人望見沐浴的薩塔娜，他的情慾射中河邊巨石，石中後來孕育出索斯魯科。薩塔娜照看這塊石頭，到時候請鐵匠把它剖開。在奧塞提亞的〈索斯蘭在死者之國〉裡，也是她告訴索斯蘭阿扎樹葉要向冥界之主巴拉斯提爾求取，並建議請亡妻代為說情。
 
+### 天鏡
+
+奧塞提亞故事裡，薩塔娜有一面「天鏡」（俄譯 небесное зеркало，奧塞提亞語 арвы айдæн），往裡一看就知道世上發生的事。〈阿拉赫扎烏〉一篇說，納爾特人看見遠處濃霧與成群飛鳥逼近，不知來者是誰，便請塔中的薩塔娜看鏡；她答說來的是一個抵得上整支軍隊的人，那片霧其實是他的馬噴出的鼻息。
+
 ## 跨文化對應
 
 | 薩塔娜的面向 | 可比較的人物 | 說明 |
@@ -50,5 +54,5 @@ verified_on: 2027-01-01
 
 - Colarusso, John. *Nart Sagas from the Caucasus: Myths and Legends from the Circassians, Abazas, Abkhaz, and Ubykhs*. Princeton University Press, 2002.
 - Colarusso, John. "The Woman of the Myths: The Satanaya Cycle." *The Annual of the Society for the Study of Caucasia* 2 (1989): 3–11.
-- *Сказания о нартах. Осетинский эпос*, перевод Ю. Либединского. Советская Россия, 1978. <https://ironau.ru/narty78.html>
+- *Сказания о нартах. Осетинский эпос*, перевод Ю. Либединского. Советская Россия, 1978. <https://ironau.ru/narty78.html>；天鏡見導論 <https://ironau.ru/narty78-i.html> 與 <https://ironau.ru/narty78-araxdzau.html>
 - "Uryzmaeg." *Wikipedia*. <https://en.wikipedia.org/wiki/Uryzmaeg>

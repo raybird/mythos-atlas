@@ -100,5 +100,3 @@
 - hittite：stories/song-of-emergence（寫成末世論讚歌，與 CTH 344 的神王更替不符）、stories/ship-of-silver（冥界航行情節可疑）
 - maori：gods/Tanioro（查無此神的跡象，名字拆解與事蹟可疑）
 - mapuche：gods/Lituche（與已查證的 stories/lituche-first-man 矛盾）
-
-可補的材料：sami/gods/saivu 缺聖湖傳統；sami/gods/Juoksáhkká 缺產後粥中放小弓箭的習俗。線索見 `ledger.json` 對應撤頁的 `unsure`。

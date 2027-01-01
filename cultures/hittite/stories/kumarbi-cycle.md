@@ -29,7 +29,7 @@ verified_on: 2027-01-01
 
 ## 反覆出現的格局
 
-庫馬爾比一再設法推翻特舒布，辦法常是生出或造出一個新的對手。這些挑戰者起初往往得勢，最後被擊敗，但未必遭到消滅。霍夫納（Harry A. Hoffner）指出，庫馬爾比的盟友多與地下世界相關，特舒布一方則屬於天界。智慧神埃亞（Ea）的立場也值得注意：他在〈赫達姆之歌〉中開始與庫馬爾比對立，到〈烏利庫米之歌〉時支持特舒布。後兩部作品的呼應尤其明顯，庫馬爾比都與海神結盟，女神紹什卡也都試圖以美色迷惑怪物。
+庫馬爾比一再設法推翻特舒布，辦法常是生出或造出一個新的對手。這些挑戰者起初往往得勢，最後被擊敗，但未必遭到消滅。據維基百科轉述，霍夫納（Harry A. Hoffner）指出，庫馬爾比的盟友多與地下世界相關，特舒布一方則屬於天界。智慧神埃亞（Ea）的立場也值得注意：他在〈赫達姆之歌〉中開始與庫馬爾比對立，到〈烏利庫米之歌〉時支持特舒布。後兩部作品的呼應尤其明顯，庫馬爾比都與海神結盟，女神紹什卡也都試圖以美色迷惑怪物。
 
 ## 傳承與演出
 
@@ -40,14 +40,14 @@ verified_on: 2027-01-01
 | 西臺—胡里安 | 赫西俄德《神譜》 | 相似處 |
 |---|---|---|
 | 阿努、庫馬爾比、特舒布相繼掌權 | 烏拉諾斯、克洛諾斯、宙斯 | 天界王權歷經暴力更替，最後由天氣神取得優勢 |
-| 庫馬爾比咬下阿努的生殖器 | 克洛諾斯閹割烏拉諾斯 | 以閹割奪取王權 |
+| 庫馬爾比咬下阿努的生殖器 | 克洛諾斯閹割烏拉諾斯 | 王權更替伴隨前王生殖器被毀；但庫馬爾比是先擊敗阿努，才在他逃走時咬下 |
 | 赫達姆、烏利庫米 | 泰坦與提豐 | 新王的統治仍受後起的挑戰 |
 
 兩者也有差異。庫馬爾比並不是阿努的兒子，阿努似乎屬於另一條王系；特舒布的地位也遠不如宙斯穩固。
 
 ## 參考文獻
 
-- Hoffner, Harry A., Jr. *Hittite Myths*. 2nd ed. Writings from the Ancient World 2. Scholars Press, 1998.
-- Gilan, Amir. "'Let Those Important Primeval Deities Listen': The Social Setting of the Hurro-Hittite Song of Emergence." In Adrian Kelly and Christopher Metcalf, eds., *Gods and Mortals in Early Greek and Near Eastern Mythology*, pp. 19–36. Cambridge University Press, 2021.
+- Hoffner, Harry A., Jr. *Hittite Myths*. 2nd ed. Writings from the Ancient World 2. Scholars Press, 1998（未見原書，觀點轉引自 Wikipedia, "Kumarbi"）.
+- Gilan, Amir. "'Let Those Important Primeval Deities Listen': The Social Setting of the Hurro-Hittite Song of Emergence." In Adrian Kelly and Christopher Metcalf, eds., *Gods and Mortals in Early Greek and Near Eastern Mythology*, pp. 19–36. Cambridge University Press, 2021（僅讀出版社摘要）.
 - Fulco, William J., and Alberto Bernabé. "Hurrian Religion." *Encyclopedia of Religion*. <https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hurrian-religion>
 - "Kumarbi." *Wikipedia*. <https://en.wikipedia.org/wiki/Kumarbi>

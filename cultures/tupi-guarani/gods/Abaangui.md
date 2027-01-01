@@ -36,7 +36,7 @@ verified_on: 2027-01-01
 
 ### 日與月
 
-皮耶里尼的版本說，祖父的兩個兒子朝天射箭，箭一支接一支連成梯子，兩人爬上天，成了太陽和月亮。月亮曾在夜裡偷偷找一名瓜拉尤女子，女子用炭灰抹黑他的臉好認出來人，月面的斑痕由此而來。
+皮耶里尼的版本說，祖父的兩個兒子把箭一支接一支連成梯子，爬上天，成了太陽和月亮。月亮曾在夜裡偷偷找一名瓜拉尤女子，女子用炭灰抹黑他的臉好認出來人，月面的斑痕由此而來。
 
 ## 亡者之路
 
@@ -61,5 +61,5 @@ verified_on: 2027-01-01
 ## 參考文獻
 
 - García Jordán, Pilar. *"Yo soy libre y no indio: soy guarayo". Para una historia de Guarayos, 1790-1948*. IFEA, 2006，第 2 章。
-- Pierini, Francisco. "Mitología de los guarayos de Bolivia." *Anthropos* 5 (1910): 703–710.
+- Pierini, Francisco. "Mitología de los guarayos de Bolivia." *Anthropos* 5 (1910): 703–710（未見原文，據 García Jordán 轉述）.
 - Coulter, Charles Russell, and Patricia Turner. *Encyclopedia of Ancient Deities*. Routledge, 2013, p. 6（轉引自 Wikipedia, "Abaangui"，未見原書）.

@@ -45,6 +45,6 @@ verified_on: 2027-01-01
 ## 參考文獻
 
 - *Сказания о нартах. Осетинский эпос*, перевод Ю. Либединского, вступительная статья В. И. Абаева. Советская Россия, 1978. «Рождение Батрадза»：<https://ironau.ru/narty78-brod.html>；«Как Батрадз закалил себя»：<https://ironau.ru/narty78-bzakalil.html>；«Как рождён был Сослан и как его закалили»：<https://ironau.ru/narty78-s-rodilsa.html>
-- Colarusso, John, and Tamirlan Salbiev, eds. *Tales of the Narts: Ancient Myths and Legends of the Ossetians*. Translated by Walter May. Princeton University Press, 2016. 第 5 部 "Khamis and Batraz"。
+- Colarusso, John, and Tamirlan Salbiev, eds. *Tales of the Narts: Ancient Myths and Legends of the Ossetians*. Translated by Walter May. Princeton University Press, 2016. 第 5 部 "Khamis and Batraz"（未見原書）。
 - Statius. *Achilleid* 1.133–134（忒提斯提及以冥河水浸嬰兒）.
 - "Batraz." *Wikipedia*. <https://en.wikipedia.org/wiki/Batraz>

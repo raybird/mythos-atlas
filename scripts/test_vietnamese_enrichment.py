@@ -23,8 +23,7 @@ NEW_PAGES = {
     "comparisons": [],
 }
 
-# Minimum CJK character count per page (the bare contract is 300; the three
-# Vietnamese pages are expected to be research-length, not stubs).
+# Minimum CJK character count per page; matches the AGENTS.md floor for gods/stories.
 MIN_CJK = {
     "gods/Long-Do-Bach-Ma.md": 600,
     "stories/thang-long-1010.md": 600,

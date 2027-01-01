@@ -46,7 +46,7 @@ verified_on: 2027-01-01
 
 ## 跨文化對應
 
-同屬越南築城傳說的古螺城（Cổ Loa）故事，與白馬情節最為接近：安陽王築城屢塌，得金龜神相助後才築成。兩者都是城牆不穩、由顯靈的動物解決難題；差別在於金龜除去作祟之物，白馬則以行跡指示城的位置。
+同屬越南築城傳說的古螺城（Cổ Loa）故事，與白馬情節最為接近：安陽王的城屢築屢塌，後來照著金龜神（Kim Quy）的足跡築城，才站得住。越南國家歷史博物館的介紹文章認為，循神獸足跡築城是自古就有的母題，白馬故事沿用了它。
 
 ## 相關神祇
 
@@ -56,7 +56,7 @@ verified_on: 2027-01-01
 ## 參考文獻
 
 - 《嶺南摭怪》〈龍度王氣傳〉、〈蘇瀝江傳〉。Eric Henry 英譯："Plucked-up Tales: Ancient Vietnamese Narratives, Book Three: Suppressing Monsters and Spirits", *Rising Asia Journal*, Vol. 6, Issue 2, 2026（第 5、6 則）。[英譯全文](https://www.rajraf.org/10282/uploads/article/1262/5_Eric_Henry_final_2.pdf)
-- 李濟川《越甸幽靈集》（1329），〈浩氣英靈・廣利大王〉。條目見[中文維基百科〈粵甸幽靈集〉](https://zh.wikipedia.org/wiki/粵甸幽靈集)。
+- 李濟川《越甸幽靈集》（1329），〈浩氣英靈・廣利大王〉（未見原文，篇目據[中文維基百科〈粵甸幽靈集〉](https://zh.wikipedia.org/wiki/粵甸幽靈集)）。
 - 越南政府門戶網站 Thăng Long 專頁, ["Stories of the Tô Lịch River, Nùng Mount, and the God Long Đỗ Chính Khí"](https://thanglong.chinhphu.vn/english/stories-of-the-to-lich-river-nung-mount-and-the-god-long-do-chinh-khi-110241.htm).
 - 越南政府門戶網站 Thăng Long 專頁, ["Bạch Mã – The Temple Associated with Famous Ancient Legends"](https://thanglong.chinhphu.vn/english/bach-ma-the-temple-associated-with-famous-ancient-legends-110190.htm).
 - ["Những giai thoại kỳ bí về đền thờ thần Long Đỗ"](https://baophapluat.vn/nhung-giai-thoai-ky-bi-ve-den-tho-than-long-do-post204023.html), *Báo Pháp luật Việt Nam*, 2015.

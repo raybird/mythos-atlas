@@ -20,6 +20,8 @@ verified_on: 2026-12-31
 
 各資料中常見的做法是產婦與家人為不同女神舉行供奉，例如飲食中為她們保留一份。具體器物與步驟依記錄地點而異；七歲首獵、火坑埋箭等完整流程查無可靠出處。
 
+弓箭也出現在男嬰的產後習俗裡。據維基百科引 Holmberg 1915 年的整理，產婦會吃一份獻給 Sáráhkká 的粥，生男孩時粥裡放進小弓箭，用湯匙碰到哪一件來占卜孩子的未來，之後把小弓箭放在搖籃旁，盼他成為好射手。舍費魯斯（Schefferus）十七世紀的《拉普蘭史》也說，薩米人會在男嬰搖籃上掛弓箭和馴鹿角做的矛，提醒他日後要熟練使用；他這段沒有提到 Juoksáhkká。
+
 ## 居所與位置
 
 家屋各處分屬不同神靈。有記述把她安置在火塘後方靠近 [boaššu](Boassu.md) 的區域，那裡是收放鼓和獵具之處，與她的弓相呼應。
@@ -40,5 +42,7 @@ verified_on: 2026-12-31
 
 - Holmberg, Uno. *Finno-Ugric and Siberian Mythology* (The Mythology of All Races, vol. 4). 1927.
 - Rydving, Håkan. *The End of Drum-Time: Religious Change among the Lule Saami, 1670s–1740s*. 2nd ed. Almqvist & Wiksell, 1995.
+- Scheffer, John. *The History of Lapland*. 英譯本，1674，談育兒的一章。<https://runeberg.org/hilapland/0137.html>
+- "Juoksáhkká." *Wikipedia*（引 Holmberg 1915）. <https://en.wikipedia.org/wiki/Juoks%C3%A1hkk%C3%A1>
 - Store norske leksikon, “samisk religion”. <https://snl.no/samisk_religion>
 - RiddoDuottarMuseat, “Olgomusea”（Juksáhkká 與胎兒性別）。<https://rdm.no/no/olgomusea-08/>

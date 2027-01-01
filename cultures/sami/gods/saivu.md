@@ -26,6 +26,10 @@ Sáivu（又拼作 Saivo、sájva）不是一位單獨的神，而是薩米舊�
 
 人們也盼望死後被生前最照顧自己的那座山接納，在那裡成為精靈，再反過來替親族擋住死亡。這與薩米人另外所說的死者之地 Yabme-aimo 是不同的觀念。
 
+### 雙層湖底的聖湖
+
+在芬蘭的西拉普蘭，saivo 也指清澈深邃、看不到溪流進出的湖，例如埃凱薩伊沃湖（Äkässaivo）。當地傳說這類湖有兩層湖底，魚有時會躲進下層水中；傳說裡還有 saivo 居民，他們的世界上下顛倒。
+
 ### 薩滿的動物
 
 薩滿在入神時借用動物的形體行動。傳教士記下的名稱有「saivo 鳥」「saivo 魚」「saivo 蛇」和馴鹿公牛：像鹿一樣奔過大地、像鳥一樣飛過天空、像魚一樣游過水中、像蛇一樣鑽入地下。Kildal 記載薩滿乘著 saivo 魚前往下界，醒來時由魚把他平安帶回身體。
@@ -43,3 +47,4 @@ Holmberg 認為 saivo 一詞借自古北歐語，而南方「Saivo 男女」的�
 
 - Holmberg, Uno. *Finno-Ugric, Siberian Mythology*（The Mythology of All Races, vol. 4）. Marshall Jones, 1927，死後世界、聖石與薩滿各章。
 - Bäckman, Louise 原撰，Juha Pentikäinen 修訂．"Sami Religion"．*Encyclopedia of Religion*：https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/sami-religion
+- Metsähallitus (Luontoon.fi), "Äkässaivo and Seitapahta"：https://www.luontoon.fi/en/articles/akassaivo-and-seitapahta
