@@ -7,9 +7,9 @@
 
 規則：
   short    中文字數（不含參考文獻）低於下限
-  refs     參考文獻筆數低於下限
+  refs     參考文獻筆數低於下限（只查資料層）
   garbled  譯名中間夾著片假名或外文字母（例：佩ンギ文、斯迪urluson）
-  untitled 外文著作只寫自創中譯書名，沒有原文書名，無法查證
+  untitled 外文著作只寫自創中譯書名，沒有原文書名，無法查證（只查資料層）
   similar  兩篇分析文章用字高度雷同
   case     檔名只差大小寫，在 macOS／Windows 會互相覆蓋
 
@@ -23,17 +23,18 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
+import page_meta
+from page_meta import REF_HEADING
+
 ROOT = Path(__file__).resolve().parent.parent
 BASELINE = ROOT / 'scripts' / 'quality_baseline.txt'
 MAX_BASELINE = 0  # 由 --write-baseline 之後手動調低；調高等於放寬標準
 
-#          種類          中文字數下限  文獻筆數下限
-LIMITS = {'analyses': (2000, 5), 'themes': (800, 3), 'cultures': (600, 2)}
+#          種類          中文字數下限  文獻筆數下限（None 表示不查；analyses 是發想層）
+LIMITS = {'analyses': (2000, None), 'themes': (800, 3), 'cultures': (600, 2)}
 SIMILAR_THRESHOLD = 0.20  # 2026-12-31 校準：726 篇中 0.20 以上的 9 對全部是真的重複
 TOP_TERMS = 300
 
-REF_HEADING = re.compile(
-    r'^#{2,4}\s*(參考文獻|參考來源|參考資料|References|Sources|Bibliography)\s*$', re.M)
 REF_ITEM = re.compile(r'^\s*(?:[-*]|\d+[.、])\s*\S', re.M)
 CJK = re.compile(r'[\u4e00-\u9fff]')
 GARBLED = re.compile(
@@ -48,7 +49,8 @@ UNTITLED = re.compile(
 
 
 def split_refs(text):
-    """回傳 (正文, 參考文獻區塊)。"""
+    """回傳 (正文, 參考文獻區塊)；正文不含 frontmatter 與提示行。"""
+    text = page_meta.plain_body(text)
     marks = list(REF_HEADING.finditer(text))
     if not marks:
         return text, ''
@@ -65,21 +67,22 @@ def content_pages(root=ROOT):
             yield 'cultures', path
 
 
-def check_page(kind, text):
-    """回傳 [(規則, 說明)]。"""
+def check_page(kind, text, synthesis=False):
+    """回傳 [(規則, 說明)]。分析文章一律是發想層；比較頁由呼叫者指定。發想層不查書目。"""
     found = []
     body, refs = split_refs(text)
     min_chars, min_refs = LIMITS[kind]
+    synthesis = synthesis or min_refs is None
     chars = len(CJK.findall(body))
     if chars < min_chars:
         found.append(('short', f'正文只有 {chars} 個中文字，至少要 {min_chars}'))
     count = len(REF_ITEM.findall(refs))
-    if count < min_refs:
+    if not synthesis and count < min_refs:
         found.append(('refs', f'參考文獻只有 {count} 筆，至少要 {min_refs}'))
     hit = GARBLED.search(text)
     if hit:
         found.append(('garbled', f'譯名夾雜外文字元：「{hit.group(0)}」'))
-    hit = UNTITLED.search(refs)
+    hit = not synthesis and UNTITLED.search(refs)
     if hit:
         found.append(('untitled', f'外文著作缺原文書名：「{hit.group(0).strip()[:50]}」'))
     return found
@@ -136,7 +139,8 @@ def collect(root=ROOT):
         text = path.read_text(encoding='utf-8')
         if kind == 'analyses':
             analyses[rel] = text
-        found += [(rule, rel, msg) for rule, msg in check_page(kind, text)]
+        synthesis = path.parent.name == 'comparisons'
+        found += [(rule, rel, msg) for rule, msg in check_page(kind, text, synthesis)]
     for score, a, b in similar_pairs(analyses):
         found.append(('similar', b, f'與 {a} 雷同（相似度 {score:.2f}）'))
     for group in case_collisions(tracked_files(root)):

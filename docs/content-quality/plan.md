@@ -20,7 +20,7 @@
 type: story
 culture: hittite
 layer: sourced
-verification: unverified
+verification: reviewed
 verified_on: 2027-01-01
 ---
 ```

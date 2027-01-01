@@ -17,7 +17,24 @@ class TestPageRules(unittest.TestCase):
         self.assertEqual(rules('analyses', '# 題\n\n' + '神話' * 1500 + GOOD_REFS), set())
 
     def test_short_page_and_missing_refs(self):
-        self.assertEqual(rules('analyses', '# 題\n\n' + '神' * 500), {'short', 'refs'})
+        self.assertEqual(rules('themes', '# 題\n\n' + '神' * 500), {'short', 'refs'})
+
+    def test_synthesis_needs_no_refs(self):
+        self.assertEqual(rules('analyses', '# 題\n\n' + '神' * 2000), set())
+        self.assertEqual(q.check_page('cultures', '# 題\n\n' + '神' * 600, synthesis=True), [])
+
+    def test_untitled_only_checked_in_sourced_layer(self):
+        refs = '\n## 參考文獻\n\n1. 戴安娜·埃克（Diana L. Eck），《恆河：神話與宗教》，牛津大學出版社，1982。'
+        text = '# 題\n\n' + '神' * 2000 + refs
+        self.assertIn('untitled', rules('themes', text))
+        self.assertIn('untitled', rules('cultures', text))
+        self.assertNotIn('untitled', rules('analyses', text))
+        self.assertEqual(q.check_page('cultures', text, synthesis=True), [])
+
+    def test_labels_and_unverified_reading_list_do_not_count(self):
+        text = ('---\ntype: analysis\nlayer: synthesis\n---\n# 題\n\n' + q.page_meta.NOTICE_UNVERIFIED
+                + '\n\n' + '神' * 1990 + '\n## ' + q.page_meta.UNVERIFIED_HEADING + '\n\n- ' + '書' * 100)
+        self.assertEqual(rules('analyses', text), {'short'})
 
     def test_reference_text_does_not_count_as_body(self):
         text = '# 題\n\n' + '神' * 100 + '\n## 參考文獻\n\n' + '- 書名書名\n' * 1000

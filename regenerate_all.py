@@ -2,6 +2,9 @@
 """Regenerate culture and theme markdown files from _catalog.json."""
 import argparse, json, os, sys
 
+sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), "scripts"))
+from page_meta import split_frontmatter
+
 REPO = os.path.dirname(os.path.abspath(__file__))
 CATALOG = os.path.join(REPO, "_catalog.json")
 CULTURES_DIR = os.path.join(REPO, "cultures")
@@ -103,12 +106,17 @@ def generated_files(catalog):
     return files
 
 
-def read_current(rel):
+def read_parts(rel):
+    """回傳 (frontmatter 區塊, 本文)。比對與合併只看本文。"""
     path = os.path.join(REPO, rel)
     if not os.path.exists(path):
-        return []
+        return "", ""
     with open(path, encoding="utf-8") as f:
-        return f.read().splitlines(keepends=True)
+        return split_frontmatter(f.read())
+
+
+def read_current(rel):
+    return read_parts(rel)[1].splitlines(keepends=True)
 
 
 def orphan_lines(generated, current):
@@ -167,9 +175,12 @@ def load_manual_baseline():
 
 
 def write_file(rel, lines):
+    """寫入本文；檔案原有的 frontmatter 保留。"""
+    frontmatter = read_parts(rel)[0]
     path = os.path.join(REPO, rel)
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
+        f.write(frontmatter)
         f.writelines(lines)
 
 

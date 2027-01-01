@@ -15,6 +15,8 @@ from pathlib import Path
 from datetime import datetime, timezone
 from collections import defaultdict
 
+import page_meta
+
 HAS_MATPLOTLIB = True
 try:
     import matplotlib
@@ -104,7 +106,7 @@ def compute_metrics():
         depth = 0
         for p in list(g) + list(s) + list(c):
             try:
-                depth += sum(1 for _ in open(p))
+                depth += len(page_meta.split_frontmatter(p.read_text(encoding='utf-8'))[1].splitlines())
             except:
                 pass
         ci['content_depth'] = depth
@@ -117,7 +119,7 @@ def compute_metrics():
     for af in sorted(ANALYSES.glob('*.md')):
         if af.name in ('README.md',):
             continue
-        text = af.read_text(encoding='utf-8')
+        text = page_meta.plain_body(af.read_text(encoding='utf-8'))
         found = detect_cultures_in_md(text, culture_names_en)
         for cid in found:
             analysis_refs[cid] += 1

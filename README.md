@@ -109,6 +109,8 @@ mythos-atlas/
 
 <!-- STATS_END -->
 
+各頁的查證狀態見 [查證進度](stats/verification.md)。`analyses/` 與各文化的 `comparisons/` 是 AI 彙整發想，不是學術文獻。
+
 <!-- CULTURES_START -->
 
 ## 🌍 已收錄文化

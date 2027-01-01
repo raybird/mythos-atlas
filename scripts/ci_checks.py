@@ -7,21 +7,24 @@ Usage:
 Checks:
   1. Format validation — heading consistency, broken internal links
   2. Orphan check — files not referenced from indexes
-  3. Citation check — each entry has ≥1 source reference
+  3. Citation check — each sourced-layer entry has ≥1 source reference
   4. Optional statistical diff — run generate_stats.py and compare to committed
   5. Regeneration safety — generated files cannot silently delete manual content
   6. Content quality — length, reference count, garbled names, near-duplicates,
      case-only filename collisions (see quality_checks.py)
+  7. Frontmatter — every content page is labelled (see page_meta.py)
+  8. Indexes — generated indexes are up to date (see build_indexes.py)
 """
 
 import json, os, re, sys, subprocess, glob
 from pathlib import Path
 from urllib.parse import unquote
 
+import build_indexes
+import page_meta
 import quality_checks
 
 ROOT = Path(__file__).resolve().parent.parent
-CATALOG = ROOT / '_catalog.json'
 README = ROOT / 'README.md'
 THEMES_INDEX = ROOT / 'themes' / '00-index.md'
 ANALYSES_DIR = ROOT / 'analyses'
@@ -71,8 +74,10 @@ def check_heading_hierarchy(filepath):
         warn(f'{rel(filepath)}: cannot read ({e})')
         return
 
-    lines = text.split('\n')
-    headings = [(i+1, l.strip()) for i, l in enumerate(lines) if l.strip().startswith('#')]
+    block, body = page_meta.split_frontmatter(text)
+    offset = block.count('\n')
+    lines = body.split('\n')
+    headings = [(i+1+offset, l.strip()) for i, l in enumerate(lines) if l.strip().startswith('#')]
 
     if not headings:
         err(f'{rel(filepath)}: no heading found')
@@ -121,14 +126,6 @@ def check_broken_links(filepath, all_md_files):
 
 
 # ── 2. Orphan Check ────────────────────────────────────────────────
-
-def load_catalog():
-    try:
-        return json.loads(CATALOG.read_text(encoding='utf-8'))
-    except Exception as e:
-        err(f'cannot load _catalog.json: {e}')
-        return {'cultures': [], 'themes': []}
-
 
 def get_indexed_entries(index_file):
     """Parse a markdown index file and return set of referenced filenames."""
@@ -184,36 +181,6 @@ def check_orphan_analyses():
         err(f'analysis-index.md: stale analysis entry — analyses/{filename} does not exist')
 
 
-def check_orphan_gods_stories():
-    catalog = load_catalog()
-    catalog_gods = {}
-    catalog_stories = {}
-    for c in catalog.get('cultures', []):
-        cid = c['id']
-        if 'pantheon' in c:
-            pantheon_names = set(re.split(r'[、,，]', c['pantheon']))
-            catalog_gods[cid] = pantheon_names
-        if 'stories' in c:
-            catalog_stories[cid] = set(c['stories'])
-
-    # Check gods
-    for gods_dir in sorted(CULTURES_DIR.glob('*/gods/')):
-        cid = gods_dir.parent.name
-        for f in sorted(gods_dir.glob('*.md')):
-            if f.name == 'README.md':
-                continue
-            # Check if the file exists at least (we don't enforce listing in catalog
-            # since catalog may use names not matching filenames)
-            pass  # god pages are generally OK if they exist
-
-    # Check stories
-    for stories_dir in sorted(CULTURES_DIR.glob('*/stories/')):
-        cid = stories_dir.parent.name
-        for f in sorted(stories_dir.glob('*.md')):
-            if f.name == 'README.md':
-                continue
-
-
 def check_orphan_culture_comparisons():
     """Check comparisons/ files exist and are referenced somewhere reasonable."""
     for comp_dir in sorted(CULTURES_DIR.glob('*/comparisons/')):
@@ -238,7 +205,6 @@ CITATION_SECTION_PATTERN = re.compile(
 ENTRY_DIRS = [
     ('gods/*.md', '神祇頁面'),
     ('stories/*.md', '故事頁面'),
-    ('comparisons/*.md', '比較頁面'),
 ]
 
 
@@ -295,12 +261,7 @@ def check_citations_in_file(filepath, label):
 
 
 def run_citation_checks():
-    # Check all analysis files
-    for f in sorted(ANALYSES_DIR.glob('*.md')):
-        if f.name == 'README.md':
-            continue
-        check_citations_in_file(f, '分析文章')
-
+    # 只查資料層；發想層（analyses/、comparisons/）不考核來源
     for f in sorted(THEMES_DIR.glob('*.md')):
         if f.name not in ('README.md', '00-index.md'):
             check_citations_in_file(f, '主題頁面')
@@ -311,6 +272,20 @@ def run_citation_checks():
             if f.name == 'README.md':
                 continue
             check_citations_in_file(f, label)
+
+
+# ── 7. Frontmatter / 8. Indexes ─────────────────────────────────────
+
+def check_frontmatter():
+    for rel_path in page_meta.content_pages(ROOT):
+        text = (ROOT / rel_path).read_text(encoding='utf-8')
+        for problem in page_meta.validate(rel_path, text):
+            err(f'{rel_path}: {problem}')
+
+
+def check_indexes():
+    for rel_path in build_indexes.stale(ROOT):
+        err(f'{rel_path}: 索引過期，執行 python3 scripts/build_indexes.py --write')
 
 
 # ── 4. Statistical Diff ───────────────────────────────────────────
@@ -426,21 +401,21 @@ def main():
     all_md = {f for f in ROOT.rglob('*.md') if not is_excluded(f)}
 
     # ── Section 1: Format Validation ──
-    print('\n[1/6] Format Validation')
+    print('\n[1/8] Format Validation')
     print('─' * 40)
     for f in sorted(all_md):
         check_heading_hierarchy(f)
         check_broken_links(f, all_md)
 
     # ── Section 2: Orphan Check ──
-    print('\n[2/6] Orphan Check')
+    print('\n[2/8] Orphan Check')
     print('─' * 40)
     check_orphan_themes()
     check_orphan_analyses()
     check_orphan_culture_comparisons()
 
     # ── Section 3: Citation Check ──
-    print('\n[3/6] Citation Check')
+    print('\n[3/8] Citation Check')
     print('─' * 40)
     run_citation_checks()
     if CITATION_BASELINED:
@@ -454,7 +429,7 @@ def main():
                 print(f'        ...另有 {len(stale) - 20} 筆')
 
     # ── Section 4: Optional Statistical Comparison ──
-    print('\n[4/6] Statistical Comparison')
+    print('\n[4/8] Statistical Comparison')
     print('─' * 40)
     if with_stats:
         run_stats_comparison()
@@ -462,14 +437,24 @@ def main():
         print('  [*] Skipped (use --with-stats for local stats regeneration)')
 
     # ── Section 5: Regeneration Safety ──
-    print('\n[5/6] Regeneration Safety')
+    print('\n[5/8] Regeneration Safety')
     print('─' * 40)
     check_regen_safety()
 
     # ── Section 6: Content Quality ──
-    print('\n[6/6] Content Quality')
+    print('\n[6/8] Content Quality')
     print('─' * 40)
     quality_checks.run(err)
+
+    # ── Section 7: Frontmatter ──
+    print('\n[7/8] Frontmatter')
+    print('─' * 40)
+    check_frontmatter()
+
+    # ── Section 8: Indexes ──
+    print('\n[8/8] Indexes')
+    print('─' * 40)
+    check_indexes()
 
     # ── Summary ──
     print('\n' + '═' * 60)
