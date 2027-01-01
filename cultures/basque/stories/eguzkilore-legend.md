@@ -2,7 +2,7 @@
 type: story
 culture: basque
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 太陽花護符：埃古斯基洛雷的起源傳說
 

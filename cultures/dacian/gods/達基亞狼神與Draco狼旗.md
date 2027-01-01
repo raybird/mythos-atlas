@@ -37,7 +37,6 @@ verification: unverified
 
 - **Zalmoxis**（不死大神）——Draco 狼旗被視為其大地/冥界之力的化身，白狼即其所化
 - **Gebeleizis**（雷神）——狼神與雷神同為達基亞戰士的雙重護佑
-- **Kandaon**（戰神）——其鐵製狼首圖騰帶入戰場，與 Draco 同屬狼軍神系統
 - **Bendis**（月神）——狼與月夜的連結、狼人轉形的月相背景
 
 ## 出現在

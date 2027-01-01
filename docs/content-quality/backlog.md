@@ -88,3 +88,17 @@
 - sami：stories/{saivu-paradise,Juoksáhkká神話與男孩命定}
 - tupi-guarani：comparisons/origin-of-death-myths、gods/Abaangui
 - vietnamese：gods/{than-tru-troi,Long-Do-Bach-Ma}
+
+## 2027-01-01 第二批可疑子頁查證結果
+
+上一節的 17 個資料頁已處理：改寫 9、撤下 8，紀錄在 `ledger.json`（batch `AB-suspect-2027-01-01`）。上一節的比較頁與分析文章屬發想層，不考核來源。
+
+查證時又看到、尚未查證的資料頁，已標 `suspect`（路徑省略 `cultures/`）：
+
+- basque：stories/{eguzki-ilargi-birth,eguzkilore-legend}（情節與書目可疑）
+- caucasian：stories/kurdalagon-forge-batradz-blade（「鍛刀」傳說與書目可疑）
+- hittite：stories/song-of-emergence（寫成末世論讚歌，與 CTH 344 的神王更替不符）、stories/ship-of-silver（冥界航行情節可疑）
+- maori：gods/Tanioro（查無此神的跡象，名字拆解與事蹟可疑）
+- mapuche：gods/Lituche（與已查證的 stories/lituche-first-man 矛盾）
+
+可補的材料：sami/gods/saivu 缺聖湖傳統；sami/gods/Juoksáhkká 缺產後粥中放小弓箭的習俗。線索見 `ledger.json` 對應撤頁的 `unsure`。

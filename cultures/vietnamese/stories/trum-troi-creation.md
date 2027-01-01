@@ -40,7 +40,6 @@ verified_on: 2027-01-01
 
 ## 相關主題
 
-- [撐天神（Thần Trụ Trời）](../gods/than-tru-troi.md)
 - 天圓地方宇宙觀
 - 開闢神話
 

@@ -74,7 +74,7 @@ Sáiva 聖山是一個三合一的制度裝置：鏡像世界為不可觀測的�
 - [聖石信仰：Sieidi 與世界各地的神石崇拜](../gods/Sieidi.md)
 - [諾艾迪薩滿鼓的全球比較](noaidi-drum-global.md)
 - [北極薩滿主義的全球比較](arctic-shamanism-global.md)
-- [Sáivu — 薩米靈魂世界與死者樂園](../stories/saivu-paradise.md)
+- [Sáivu](../gods/saivu.md)
 - [諾艾迪的冥界旅程](../stories/noaidi-underworld-journey.md)
 
 ## 延伸閱讀（AI 列出，未查證）

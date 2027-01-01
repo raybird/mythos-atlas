@@ -2,7 +2,7 @@
 type: god
 culture: maori
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Tanioro — 毛利海洋守護神
 
@@ -46,7 +46,6 @@ Tanioro 在毛利文化中的象徵意義與「邊界」（taha）密切相關�
 
 - **Tangaroa**（海洋之神）— Tanioro 的主人，掌管所有海洋力量
 - **Tāwhirimātea**（風暴神）— Tanioro 須面對其引發的風暴
-- **Pākea**（白鯨之神）— 共同守護海洋的夥伴
 - **Rongomā-Tāne**（和平之神）— 海洋的和平與豐收
 
 ## 出現在

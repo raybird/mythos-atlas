@@ -11,7 +11,6 @@
 | [Gebeleizis](Gebeleizis.md) | Gebeleizis（格貝雷齊斯） | 部分查證 |
 | [Heros](Heros.md) | Heros（赫羅斯） | 未查證 |
 | [Iele](Iele.md) | Iele（耶爾蕾） | 未查證 |
-| [Kandaon](Kandaon.md) | 坎達翁 (Kandaon / Κανδαύων) | 可疑 |
 | [Kotys](Kotys.md) | Kotys（科提斯） | 部分查證 |
 | [Liber_Pater](Liber_Pater.md) | Liber Pater（利貝爾·帕特） | 未查證 |
 | [Manole](Manole.md) | Manole（馬諾列） | 未查證 |

@@ -2,7 +2,7 @@
 type: story
 culture: hittite
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 白銀之船 (The Ship of Silver) — 西臺文學與冥界意象
 

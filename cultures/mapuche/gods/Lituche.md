@@ -2,7 +2,7 @@
 type: god
 culture: mapuche
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Lituche（利圖切）
 

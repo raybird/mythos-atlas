@@ -13,7 +13,7 @@
 | [Gualicho](Gualicho.md) | Gualicho — 邪靈與災厄之主 | 未查證 |
 | [Güñelve](Güñelve.md) | Güñelve（古涅爾維） | 未查證 |
 | [Kai-Kai-Filú](Kai-Kai-Filú.md) | Kai-Kai Filú | 部分查證 |
-| [Lituche](Lituche.md) | Lituche（利圖切） | 未查證 |
+| [Lituche](Lituche.md) | Lituche（利圖切） | 可疑 |
 | [Machi](Machi.md) | Machi（薩滿） | 部分查證 |
 | [Ngen](Ngen.md) | Ngen（自然守護靈） | 部分查證 |
 | [Ngenechén](Ngenechén.md) | Ngenechén (Ngünechen) | 部分查證 |

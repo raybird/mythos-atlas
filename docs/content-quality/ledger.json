@@ -39762,5 +39762,891 @@
    "gods/than-tru-troi.md（不在清單）有同樣虛構內容"
   ],
   "batch": "AA-suspect-2027-01-01"
+ },
+ {
+  "file": "cultures/caucasian/gods/Setenaya.md",
+  "verdict": "withdraw",
+  "reason": "與 Satana-Nart-Wisdom.md 是同一人物（Satana／Сэтэнай），後者已查證為 partial；本頁多數情節無依據。",
+  "replacement": "cultures/caucasian/gods/Satana-Nart-Wisdom.md",
+  "errors_found": [
+   "重複頁面",
+   "索斯魯科出生寫成石頭擊中薩塔娜子宮、薩塔娜懷胎十月；Satana 頁所記為牧人與河石（Libedinsky 譯本亦同）",
+   "『膝蓋除外刀槍不入』配上狼奶浸七次、眼淚冷卻等細節與原文不符（原文為庫爾達拉貢淬於狼乳木槽，短四指）",
+   "銀鏡救援 Batradz、淘汰賽、以歌聲安撫死者等情節未見依據",
+   "書目含可疑條目（Stepanyants《Nartology》、Khetagurov《Iron adæmy fændyr》當作 Nart 史詩集、Tuite 該篇與 Nart 無關）"
+  ],
+  "refs": [
+   {
+    "ref": "Dumézil, Mythes et dieux des Indo-Européens",
+    "status": "removed：建議整頁撤下，未逐筆查證",
+    "url": ""
+   },
+   {
+    "ref": "Colarusso, Nart Sagas from the Caucasus (2002)",
+    "status": "removed：建議整頁撤下，未逐筆查證",
+    "url": ""
+   },
+   {
+    "ref": "Stepanyants, Nartology",
+    "status": "removed：建議整頁撤下，未逐筆查證",
+    "url": ""
+   },
+   {
+    "ref": "Khetagurov, Iron adæmy fændyr",
+    "status": "removed：建議整頁撤下，未逐筆查證",
+    "url": ""
+   },
+   {
+    "ref": "Tuite, The Meaning of Dæl",
+    "status": "removed：建議整頁撤下，未逐筆查證",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AB-suspect-2027-01-01"
+ },
+ {
+  "file": "cultures/caucasian/stories/batradz-eternal-battle.md",
+  "verdict": "withdraw",
+  "reason": "主題是巴特拉茲之死，與已查證的 batradz-death.md 重複；本頁情節大多是編造的。",
+  "replacement": "cultures/caucasian/stories/batradz-death.md",
+  "errors_found": [
+   "稱巴特拉茲為薩塔娜之子（實為哈梅茨與比岑家族女子之子）",
+   "夢見閃電劈岩得嬰、三不誓言、韃靼人／下巴人入侵、膝蓋中毒箭、站立七天、鋼鐵草、薩塔娜之淚杜鵑花均未見依據，且與通行的劍投海死法矛盾",
+   "弱點寫成膝蓋（奧塞提亞文本為一段腸子；膝蓋是索斯蘭）"
+  ],
+  "refs": [
+   {
+    "ref": "Dumézil《納爾特史詩》(1930)",
+    "status": "removed：建議整頁撤下，未逐筆查證",
+    "url": ""
+   },
+   {
+    "ref": "Colarusso《納爾特傳說》(2002)",
+    "status": "removed：建議整頁撤下，未逐筆查證",
+    "url": ""
+   },
+   {
+    "ref": "奧塞提亞口傳《納爾特英雄故事集》",
+    "status": "removed：建議整頁撤下，未逐筆查證",
+    "url": ""
+   },
+   {
+    "ref": "Campbell《千面英雄》",
+    "status": "removed：建議整頁撤下，未逐筆查證",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AB-suspect-2027-01-01"
+ },
+ {
+  "file": "cultures/caucasian/stories/batradz-steel-body.md",
+  "verdict": "fixed",
+  "reason": "淬鍊故事有原典（〈巴特拉茲如何淬鍊自己〉），別頁只有一兩句帶過，已依原文全面改寫。",
+  "replacement": "",
+  "errors_found": [
+   "母親產後去世、父親帶嬰兒去淬鍊（原文：成年後自己上天求淬鍊）",
+   "弱點寫成眼睛與膝蓋（原文：一段腸子）",
+   "推翻雷車、Waig 巨人軍、頭顱金字塔、金箭射膝、劍飛回手中、死後挑戰冥界均未見依據",
+   "稱脫離人類、無法結婚的象徵詮釋無依據",
+   "書目 Tuite 1995、Panek 2000 查無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Сказания о нартах (Либединский, 1978) «Рождение Батрадза»",
+    "status": "開頁確認內容",
+    "url": "https://ironau.ru/narty78-brod.html"
+   },
+   {
+    "ref": "同書 «Как Батрадз закалил себя»",
+    "status": "開頁確認內容",
+    "url": "https://ironau.ru/narty78-bzakalil.html"
+   },
+   {
+    "ref": "同書 «Как рождён был Сослан и как его закалили»",
+    "status": "開頁確認內容",
+    "url": "https://ironau.ru/narty78-s-rodilsa.html"
+   },
+   {
+    "ref": "Colarusso & Salbiev, Tales of the Narts (2016)",
+    "status": "搜尋確認書目，未讀內文",
+    "url": "https://press.princeton.edu/node/9070"
+   },
+   {
+    "ref": "Statius, Achilleid 1.133–134",
+    "status": "開頁確認內容",
+    "url": "https://pages.pomona.edu/~cmc24747/sources/statius/ach.htm"
+   },
+   {
+    "ref": "Batraz, Wikipedia",
+    "status": "開頁確認內容",
+    "url": "https://en.wikipedia.org/wiki/Batraz"
+   },
+   {
+    "ref": "Colarusso, Nart Sagas from the Caucasus (2002)",
+    "status": "removed：收切爾克斯等傳統，未確認支持本頁的奧塞提亞淬鍊情節",
+    "url": ""
+   },
+   {
+    "ref": "Dumézil, Le Livre des Héros (1965)",
+    "status": "removed：確認書目存在，未能確認內文",
+    "url": ""
+   },
+   {
+    "ref": "Tuite 'The Tale of Batradz' (1995)；Panek (2000)",
+    "status": "removed：未見可確認的出版紀錄（未個別搜尋）",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AB-suspect-2027-01-01"
+ },
+ {
+  "file": "cultures/dacian/gods/Kandaon.md",
+  "verdict": "withdraw",
+  "reason": "Candaon 僅見於 Lycophron《Alexandra》，一處指 Orion（或 Hephaestus），一處為色雷斯 Crestonian 人所奉、古注等同 Ares；查無達基亞戰神的依據，本頁的祭典、圖騰、神話全是編造，剩下的材料不足 600 字且不屬於達基亞。",
+  "replacement": "cultures/dacian/gods/Zalmoxis.md",
+  "errors_found": [
+   "稱希羅多德記載坎達翁（查無）",
+   "血宴之日、鐵製狼首、黑公羊祭、與 Zalmoxis 共生、閃電劍符號均無依據",
+   "稱鐵器圖騰出自 Cucuteni–Trypillia（新石器—銅石並用文化，無鐵器）",
+   "另 dacian/gods/達基亞狼神與Draco狼旗.md 第 40 行沿用『鐵製狼首圖騰』"
+  ],
+  "refs": [
+   {
+    "ref": "Candaon, Wikipedia（僅供判定）",
+    "status": "開頁確認內容",
+    "url": "https://en.wikipedia.org/wiki/Candaon"
+   },
+   {
+    "ref": "Herodotus IV",
+    "status": "removed：不支持本頁宣稱，建議整頁撤下",
+    "url": ""
+   },
+   {
+    "ref": "希羅多德《歷史》徐松岩譯本",
+    "status": "removed：不支持本頁宣稱，建議整頁撤下",
+    "url": ""
+   },
+   {
+    "ref": "Paliga, Romanian Grammar and the Dacian Language",
+    "status": "removed：不支持本頁宣稱，建議整頁撤下",
+    "url": ""
+   },
+   {
+    "ref": "Eliade, Zalmoxis, the Vanishing God",
+    "status": "removed：不支持本頁宣稱，建議整頁撤下",
+    "url": ""
+   },
+   {
+    "ref": "Georgiev, The Thracian and Dacian Languages",
+    "status": "removed：不支持本頁宣稱，建議整頁撤下",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AB-suspect-2027-01-01"
+ },
+ {
+  "file": "cultures/hittite/stories/kumarbi-cycle.md",
+  "verdict": "fixed",
+  "reason": "組詩是真實主題，kingship-in-heaven.md 只講第一部並把本頁當組詩總述；改寫為總述，不重述第一部情節。",
+  "replacement": "",
+  "errors_found": [
+   "稱記於胡里安—西臺雙語泥板 CTH 344",
+   "庫馬爾比口中生出 Tigris 與 Aranzaḫ（同一河重複）",
+   "把 Šertapšuruḫi 寫成大海之神並稱共謀造烏利庫米（她是赫達姆之母、海神之女）",
+   "希臘對照錯置：Alalu=Ouranos、Anu=Kronos",
+   "Beckman《Hittite Myths》1991 與 Hoffner 1990 SBL 版本資訊錯誤"
+  ],
+  "refs": [
+   {
+    "ref": "Hoffner, Hittite Myths, 2nd ed. 1998",
+    "status": "搜尋確認書目，未讀內文",
+    "url": "https://search.worldcat.org/oclc/39455874"
+   },
+   {
+    "ref": "Gilan, in Kelly & Metcalf eds. 2021",
+    "status": "開頁確認內容（出版社章節摘要）",
+    "url": "https://www.cambridge.org/core/product/FA8170F4513E55A7439243E58C28B23A"
+   },
+   {
+    "ref": "Fulco & Bernabé, Hurrian Religion",
+    "status": "開頁確認內容",
+    "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hurrian-religion"
+   },
+   {
+    "ref": "Kumarbi, Wikipedia",
+    "status": "開頁確認內容（前 10 萬字元）",
+    "url": "https://en.wikipedia.org/wiki/Kumarbi"
+   },
+   {
+    "ref": "West 1997；Walcot 1966",
+    "status": "removed：本次未查證其支持的具體內容",
+    "url": ""
+   },
+   {
+    "ref": "Beckman, Hittite Myths 1991；Hoffner 1990",
+    "status": "removed：版本資訊錯誤",
+    "url": ""
+   },
+   {
+    "ref": "CTH 344",
+    "status": "removed：併入表格編號，非書目",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "〈白銀之歌〉中白銀是否一度稱王，來源說法不一，頁面只寫『向天上諸神挑戰』",
+   "霍夫納關於雙方盟友的看法出自維基轉述"
+  ],
+  "batch": "AB-suspect-2027-01-01"
+ },
+ {
+  "file": "cultures/aboriginal/gods/Yhi-Sun-Goddess.md",
+  "verdict": "fixed",
+  "reason": "Yhi 為太陽（陰性）見 Parker 原文；創世喚醒情節僅見里德重述本，已分開寫明",
+  "replacement": "",
+  "errors_found": [
+   "治癒植物、每夜與黑暗作戰、喚醒彩虹蛇、足跡化水潭、跨文化對應表、Bamapana 對比（Yolngu，地域不符）均無依據，已刪",
+   "『Dreamtime 起始沉睡的女神』寫成傳統神話，實出里德 1965 重述",
+   "舊書目為中譯自創形式且 Elkin、Berndt 未支持內容"
+  ],
+  "refs": [
+   {
+    "ref": "Parker, The Euahlayi Tribe, 1905, ch. XI 與詞彙表",
+    "status": "開頁確認內容",
+    "url": "https://www.gutenberg.org/cache/epub/3819/pg3819.txt"
+   },
+   {
+    "ref": "Parker, Australian Legendary Tales, 1896",
+    "status": "開頁確認內容（Gutenberg 版；1896 年份未另行核對版權頁）",
+    "url": "https://www.gutenberg.org/cache/epub/3833/pg3833.txt"
+   },
+   {
+    "ref": "Reed, Myths and Legends of Australia, 1965, pp. 15ff",
+    "status": "搜尋確認書目，未讀內文；情節依 Encyclopedia Mythica 摘要與 Fuller 2013 轉述",
+    "url": "https://pantheon.org/articles/y/yhi.html"
+   },
+   {
+    "ref": "Fuller, Norris & Trudgett 2013, arXiv:1311.0076",
+    "status": "開頁確認內容",
+    "url": "https://arxiv.org/pdf/1311.0076"
+   },
+   {
+    "ref": "Elkin《澳洲原住民》",
+    "status": "removed：查無支持 Yhi 內容",
+    "url": ""
+   },
+   {
+    "ref": "Berndt《夢境時間》",
+    "status": "removed：查無此題書目對應",
+    "url": ""
+   },
+   {
+    "ref": "Kamilaroi 部落口傳傳統",
+    "status": "removed：非書目",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "里德版本只經二手摘要與 Fuller 轉述，未讀原書",
+   "未找到早於里德的喚醒生命情節，不能證明是里德自創",
+   "Parker 詞彙表註陰性，但 Australian Legendary Tales 一段用 him"
+  ],
+  "batch": "AB-suspect-2027-01-01"
+ },
+ {
+  "file": "cultures/ainu/gods/Kunnecup-kamuy.md",
+  "verdict": "fixed",
+  "reason": "月神名稱、性別異說、月中少年、日月交換均有 19-20 世紀初原始紀錄",
+  "replacement": "",
+  "errors_found": [
+   "『黑色的光／夜光』改為『黑色發光天體之神』；別名 Kunnecip 無依據",
+   "騎鹿之神、潮汐、夢境職掌、Kunne-nuye 儀式、日月追逐、下地府巡視均無依據，已刪",
+   "日食靠敲器物趕邪靈有誤，Batchelor 記的是灑水喚醒太陽",
+   "『男性月神極罕見、源自母系社會』與跨文化表（孔與穆特為配偶等）錯誤，已刪",
+   "太陽女神之夫的說法僅見 Wikipedia 轉引，已刪",
+   "James C. Lewis 一書查無，疑為編造"
+  ],
+  "refs": [
+   {
+    "ref": "Batchelor, An Ainu-English-Japanese Dictionary, 1905",
+    "status": "開頁確認內容（OCR）",
+    "url": "https://archive.org/stream/anainuenglishja00batcgoog/anainuenglishja00batcgoog_djvu.txt"
+   },
+   {
+    "ref": "Batchelor, The Ainu of Japan, 1892",
+    "status": "開頁確認內容（OCR）",
+    "url": "https://archive.org/stream/ainujapanreligi00batcgoog/ainujapanreligi00batcgoog_djvu.txt"
+   },
+   {
+    "ref": "Chamberlain, Aino Folk-Tales, 1888",
+    "status": "開頁確認內容",
+    "url": "https://www.gutenberg.org/cache/epub/29287/pg29287.txt"
+   },
+   {
+    "ref": "Batchelor, The Ainu and Their Folk-Lore（舊列《阿伊努與其民俗》）",
+    "status": "removed：掃描檔無文字層，未能核對",
+    "url": ""
+   },
+   {
+    "ref": "阿伊努 Kamuy Yukar 日月追逐敘事",
+    "status": "removed：查無",
+    "url": ""
+   },
+   {
+    "ref": "Ohnuki-Tierney《阿伊努的世界觀》",
+    "status": "removed：未確認支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "James C. Lewis《月亮在神話中的形象》1986",
+    "status": "removed：查無",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "月中少年故事中『眾神』與『鮭魚』兩種施罰者並存，已照原文寫出"
+  ],
+  "batch": "AB-suspect-2027-01-01"
+ },
+ {
+  "file": "cultures/basque/stories/amalur-creation.md",
+  "verdict": "withdraw",
+  "reason": "四章情節（大地自海中隆起、吹山洞造人、Mari 誓言等）查無依據；唯一可查的『先造月再造日、賜太陽花』現代說法已寫在 Amalur 神祇頁，不足另成故事頁",
+  "replacement": "cultures/basque/gods/Amalur.md",
+  "errors_found": [
+   "大地犧牲身體造世界及其與 Ymir/盤古/Purusha 的對應為編造",
+   "Mari 誓言引文為編造",
+   "書目與內容不符"
+  ],
+  "refs": [
+   {
+    "ref": "Barandiarán, Mitología Vasca, 1960",
+    "status": "removed（整頁撤下）：未確認支持本頁情節",
+    "url": ""
+   },
+   {
+    "ref": "Ortiz-Osés, El matriarcalismo vasco, 1980",
+    "status": "removed（整頁撤下）：未查",
+    "url": ""
+   },
+   {
+    "ref": "Zulaika, Basque Violence, 1988",
+    "status": "removed（整頁撤下）：主題為政治暴力，不支持創世情節（未讀內文）",
+    "url": ""
+   },
+   {
+    "ref": "Webster, Basque Legends, 1877",
+    "status": "removed（整頁撤下）：未確認有此創世故事",
+    "url": ""
+   },
+   {
+    "ref": "Uberuaga, Amalur, Mother Earth, 2023（查證用）",
+    "status": "開頁確認內容",
+    "url": "https://buber.net/Basque/2023/12/31/basque-fact-of-the-week-amalur-mother-earth/"
+   }
+  ],
+  "unsure": [
+   "同資料夾 eguzki-ilargi-birth.md、eguzkilore-legend.md 也有明顯編造情節與可疑書目，未處理"
+  ],
+  "batch": "AB-suspect-2027-01-01"
+ },
+ {
+  "file": "cultures/mapuche/stories/lituche-first-man.md",
+  "verdict": "fixed",
+  "reason": "Domo 與 Lituche 是實際流傳的現代版本；改寫為該版本並註明史料限度。若主 session 認為僅通俗來源不足，可改撤下，替代頁 cultures/mapuche/stories/Trentren與Kai-Kai大戰.md",
+  "replacement": "",
+  "errors_found": [
+   "Lituche 洪水中率族人避難、收集淡水、引言、與 Trentren 立約、傳火與曆法均無依據",
+   "洪水順序相反：故事中 Lituche 在洪水之前（H1『大洪水後』不符，依規則保留，建議改題）",
+   "litu=第一的詞源無依據，已刪",
+   "跨文化洪水表已刪",
+   "Guevara 與 Erize 書目未支持內容"
+  ],
+  "refs": [
+   {
+    "ref": "Domo y Lituche, EnCuentos（註明 Mineduc Monitores Culturas Originarias）",
+    "status": "開頁確認內容",
+    "url": "https://www.encuentos.com/leyendas/domo-y-lituche-leyenda-mapuche/"
+   },
+   {
+    "ref": "Museo Chileno de Arte Precolombino, Creación（據 Montecino, Mitos de Chile）",
+    "status": "開頁確認內容；Montecino 原書未讀",
+    "url": "https://chileprecolombino.cl/arte/narraciones-indigenas/mapuche/creacion/"
+   },
+   {
+    "ref": "Navarro, Domo y lituche, Fértil Provincia, 1995",
+    "status": "搜尋確認書目，未讀內文",
+    "url": "http://biblioteca.literaturalosrios.cl/items/show/52"
+   },
+   {
+    "ref": "Guevara, Historia de Chile",
+    "status": "removed：查無支持",
+    "url": ""
+   },
+   {
+    "ref": "Erize, Diccionario comentado mapuche-español",
+    "status": "removed：未確認支持",
+    "url": ""
+   },
+   {
+    "ref": "口傳、採集、Comparative Mythology 等三筆",
+    "status": "removed：非書目",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "故事原始採錄來源不明；Mineduc 原書未能取得（curriculumnacional 連不上）",
+   "mapuche/gods/Lituche.md 含同樣編造內容且與本頁矛盾，未在清單內"
+  ],
+  "batch": "AB-suspect-2027-01-01"
+ },
+ {
+  "file": "cultures/maori/gods/Pakea.md",
+  "verdict": "withdraw",
+  "reason": "查無名為 Pākea 的鯨魚神；內容沿用已撤下的 Matawhero 虛構故事。真實傳統是祖先 Paikea（Kahutia-te-rangi）與 Ruatapu，已有專頁",
+  "replacement": "cultures/polynesian/stories/paikea-whale-rider.md",
+  "errors_found": [
+   "白鯨之神、鯨魚牧者、Tinirau 管家、半人半鯨等無出處",
+   "Matawhero 故事虛構",
+   "「鯨魚之路 Te Ara o Pākea」神格守護說無據",
+   "跨文化對應表牽強（含不明的『富士的鯨魚神話』）"
+  ],
+  "refs": [
+   {
+    "ref": "Te Ara: Whale riders / Paikea（僅供確認真實傳統）",
+    "status": "搜尋確認書目，未讀內文",
+    "url": "https://teara.govt.nz/en/te-whanau-puha-whales"
+   },
+   {
+    "ref": "Best 1922 Spiritual Concepts",
+    "status": "removed：整頁撤下",
+    "url": ""
+   },
+   {
+    "ref": "Orbell Oxford Illustrated History",
+    "status": "removed：整頁撤下，作者書名組合可疑",
+    "url": ""
+   },
+   {
+    "ref": "Buck 1949",
+    "status": "removed：整頁撤下",
+    "url": ""
+   },
+   {
+    "ref": "Lewis, We the Navigators",
+    "status": "removed：整頁撤下",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "替代頁 paikea-whale-rider.md 為 unverified，本次未查證；神鯨跨文化比較等頁提到 Paikea，未動"
+  ],
+  "batch": "AB-suspect-2027-01-01"
+ },
+ {
+  "file": "cultures/polynesian/stories/tinirau-whale.md",
+  "verdict": "fixed",
+  "reason": "依 Grey 該章重寫，附南島、薩摩亞、東加異說；maori/stories 的 matawhero-tinirau-whale 已撤下並指向本頁，無其他重複",
+  "replacement": "",
+  "errors_found": [
+   "圖圖努伊又名凱（凱是人）",
+   "鯨背祭壇、每月祭品",
+   "舞蹈使鯨骨震動、姊妹尋骨",
+   "海浪淹村、鯊魚攻擊、凱變魚或魟魚",
+   "獵鯨賠罪儀式與夏威夷版本",
+   "北歐 Álvíss 等牽強跨文化對應",
+   "漏掉南島異說與凱族人復仇殺提尼勞之子"
+  ],
+  "refs": [
+   {
+    "ref": "Grey 1855, The Legend of Kae's Theft of the Whale",
+    "status": "開頁確認內容",
+    "url": "https://standardebooks.org/ebooks/george-grey/polynesian-mythology/text/chapter-5"
+   },
+   {
+    "ref": "Tregear 1891, Kae 條",
+    "status": "搜尋摘要確認書目與條目要旨，未開原頁",
+    "url": "https://nzetc.victoria.ac.nz/tm/scholarly/tei-TreMaor-b3-0.html"
+   },
+   {
+    "ref": "Gifford 1924, Tongan Myths and Tales",
+    "status": "經維基百科 Kae and Longopoa 轉引，未讀內文",
+    "url": "https://en.wikipedia.org/wiki/Kae_and_Longopoa"
+   },
+   {
+    "ref": "Buck 1949",
+    "status": "removed：不支持本頁情節",
+    "url": ""
+   },
+   {
+    "ref": "Luomala, Voices on the Wind",
+    "status": "removed：未核對是否支持本頁",
+    "url": ""
+   },
+   {
+    "ref": "Gill 1876",
+    "status": "removed：未核對是否支持本頁",
+    "url": ""
+   },
+   {
+    "ref": "Beckwith 1940",
+    "status": "removed：夏威夷版本已刪",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "南島、薩摩亞、東加版本依維基百科與 Tregear 摘要，未讀原著"
+  ],
+  "batch": "AB-suspect-2027-01-01"
+ },
+ {
+  "file": "cultures/phoenician/stories/艾什穆恩與阿斯托諾厄.md",
+  "verdict": "fixed",
+  "reason": "依佛提烏節錄（Vita Isidori 302）的英譯全段重寫；與 gods/eshmun.md 有重疊，但本頁專講此故事",
+  "replacement": "",
+  "errors_found": [
+   "西頓王族、採藥、埃爾之孫／黎明之子",
+   "女神夜夢、化獵犬飛鳥、藥草枯萎",
+   "逃入森林、鮮血聖泉、眾神准許、天狼星等復活異說",
+   "稱狄奧多羅斯與桑楚尼亞松另有同一版本（無）",
+   "聖泉為血淚、嬰兒葬罐等",
+   "阿斯克勒庇俄斯以外的多項牽強對應",
+   "故事地點原文脈絡是貝魯特，非西頓"
+  ],
+  "refs": [
+   {
+    "ref": "Damascius §302 / Photius cod. 242；Henry 1971 vol. 6",
+    "status": "原典經 Aliquot 2020 的英譯全段確認；未讀希臘原文與 Henry 本",
+    "url": ""
+   },
+   {
+    "ref": "Aliquot 2020, The Port of Astronoe in Tyre",
+    "status": "開頁確認內容",
+    "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Levant/Tyr/Tyr-Aliquot2020.pdf"
+   },
+   {
+    "ref": "Eusebius PE 1.10",
+    "status": "經 Aliquot 與 gods/eshmun 查證紀錄確認引段，未開原典",
+    "url": ""
+   },
+   {
+    "ref": "Mettinger 2001",
+    "status": "搜尋確認書目，未讀內文（Melammu 頁引 pp.155-156）",
+    "url": "http://www.melammu-project.eu/database/gen_html/a0000307.html"
+   },
+   {
+    "ref": "Diodorus 卷一至五",
+    "status": "removed：查無此故事",
+    "url": ""
+   },
+   {
+    "ref": "Bonnet, Melqart 1988",
+    "status": "removed：非本故事來源，未核對",
+    "url": ""
+   },
+   {
+    "ref": "Bonnet & Xella 1990s",
+    "status": "removed：書目不完整",
+    "url": ""
+   },
+   {
+    "ref": "Lipiński 1995",
+    "status": "removed：未核對本頁內容（Aliquot 有引，可保留於神祇頁）",
+    "url": ""
+   },
+   {
+    "ref": "Xella 2013",
+    "status": "removed：查無確認",
+    "url": ""
+   },
+   {
+    "ref": "Markoe 2000",
+    "status": "removed：未核對",
+    "url": ""
+   },
+   {
+    "ref": "Pritchard ANET",
+    "status": "removed：與本故事無關",
+    "url": ""
+   },
+   {
+    "ref": "考古報告、博物館目錄",
+    "status": "removed：非具體書目",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Aliquot 把故事地點的判讀為貝魯特流傳的希臘語故事，屬其個人判斷"
+  ],
+  "batch": "AB-suspect-2027-01-01"
+ },
+ {
+  "file": "cultures/tupi-guarani/gods/Abaangui.md",
+  "verdict": "fixed",
+  "reason": "改依瓜拉尤人傳教士記載（García Jordán 整理）重寫；stories/abaangui-moon 已撤下指向本頁",
+  "replacement": "",
+  "errors_found": [
+   "斬首兄弟與自斬造月、滿月殘月、星辰",
+   "單足／斷腿造月、跛足神對應",
+   "名字拆解 aba+angue『人之靈』",
+   "圖皮南巴與查科瓜拉尼版本歸屬",
+   "Saci、Ceuci、Tezcatlipoca、Coyolxauhqui 等對應"
+  ],
+  "refs": [
+   {
+    "ref": "García Jordán 2006 第 2 章",
+    "status": "開頁確認內容（頁面前 100000 字與註腳摘要）",
+    "url": "https://books.openedition.org/ifea/8590"
+   },
+   {
+    "ref": "Pierini 1910, Anthropos 5: 703-710",
+    "status": "搜尋確認書目，未讀原文，內容經 García Jordán 轉述",
+    "url": ""
+   },
+   {
+    "ref": "Coulter & Turner 2013, p. 6",
+    "status": "經維基百科轉引，未讀內文",
+    "url": "https://en.wikipedia.org/wiki/Abaangui"
+   },
+   {
+    "ref": "Métraux 1928",
+    "status": "removed：未見支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Spence 1913",
+    "status": "removed：未查到相關內容",
+    "url": ""
+   },
+   {
+    "ref": "Lévi-Strauss 1964",
+    "status": "removed：與本頁無關",
+    "url": ""
+   },
+   {
+    "ref": "Nimuendajú 1914",
+    "status": "removed：阿帕波庫瓦資料，不含此神",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "frontmatter culture 為 tupi-guarani，瓜拉尤屬該語系但在玻利維亞",
+   "鼻子成月僅見百科條目（引 Jobes 1962 辭典），原始出處未找到",
+   "Pierini 年份：García Jordán 章節標 1908，書目檢索顯示 Anthropos 5 為 1910",
+   "comparisons/跛足神與單足神跨文化比較.md 仍以單足阿班圭為例（發想層，未動）"
+  ],
+  "batch": "AB-suspect-2027-01-01"
+ },
+ {
+  "file": "cultures/sami/stories/saivu-paradise.md",
+  "verdict": "withdraw",
+  "reason": "與 gods/saivu.md 同主題重複；頁面的情節（醉酒獵人、秋季初雪供奉、草原帳篷細節等）查無依據，可查的材料（聖山、聖湖、死後歸宿）不足以另成一篇故事。本檔未改動。",
+  "replacement": "cultures/sami/gods/saivu.md",
+  "errors_found": [
+   "醉酒獵人誤入湖水發燒的故事查無出處",
+   "秋季第一場雪在湖岸供奉的習俗查無出處",
+   "把 Sáivu 寫成一切死者的單一樂園；gods/saivu.md 已指出與 Yabme-aimo 有別",
+   "希臘、凱爾特、北歐、東亞對應表無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Lars Levi Læstadius《拉普蘭神話殘篇》",
+    "status": "removed：未能確認支持本頁內容，頁面建議撤下",
+    "url": ""
+   },
+   {
+    "ref": "Juha Pentikäinen《薩米神話與宇宙觀》",
+    "status": "removed：未能確認支持本頁內容，頁面建議撤下",
+    "url": ""
+   },
+   {
+    "ref": "米爾恰·伊利亞德《薩滿信仰：古老的入迷技術》",
+    "status": "removed：未能確認支持本頁內容，頁面建議撤下",
+    "url": ""
+   },
+   {
+    "ref": "薩米口傳 Joik 吟唱傳統",
+    "status": "removed：未能確認支持本頁內容，頁面建議撤下",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "聖湖（雙層湖底、魚躲入下層）的傳統查得到（https://www.nationalparks.fi/akassaivoandseitapahta/mysterioussaivolakes，僅搜尋摘要），gods/saivu.md 只寫聖山，可考慮補一段"
+  ],
+  "batch": "AB-suspect-2027-01-01"
+ },
+ {
+  "file": "cultures/sami/stories/Juoksáhkká神話與男孩命定.md",
+  "verdict": "withdraw",
+  "reason": "核心故事（Biegga-neita 尋訪女神、三支箭長出三棵樹）查無任何出處；真實的信仰與產後弓箭習俗屬 gods/Juoksáhkká.md 與 gods/Madderakka.md 的範圍。本檔未改動。",
+  "replacement": "cultures/sami/gods/Juoksáhkká.md",
+  "errors_found": [
+   "Biegga-neita 故事為編造",
+   "男嬰手握樺木箭出生、七歲首獵等流程無據",
+   "雅庫特、日本七五三等對應無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Pentikäinen, J. Sami Mythology, 1989",
+    "status": "removed：未能確認支持本頁內容，頁面建議撤下",
+    "url": ""
+   },
+   {
+    "ref": "Holmberg, U. Finno-Ugric Mythology, 1927",
+    "status": "removed：未能確認支持本頁內容，頁面建議撤下",
+    "url": ""
+   },
+   {
+    "ref": "Collinder, B. The Lapps, 1949",
+    "status": "removed：未能確認支持本頁內容，頁面建議撤下",
+    "url": ""
+   },
+   {
+    "ref": "Bäckman, L. Sámi Pre-Christian Religion, 1975",
+    "status": "removed：未能確認支持本頁內容，頁面建議撤下",
+    "url": ""
+   },
+   {
+    "ref": "Mebius, H. Bissie: Studier i samisk religionshistoria, 2003",
+    "status": "removed：未能確認支持本頁內容，頁面建議撤下",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "產後 Sáráhkká 粥裡放小弓箭的習俗見英文維基（https://en.wikipedia.org/wiki/Juoks%C3%A1hkk%C3%A1），gods 頁可考慮補"
+  ],
+  "batch": "AB-suspect-2027-01-01"
+ },
+ {
+  "file": "cultures/vietnamese/gods/Long-Do-Bach-Ma.md",
+  "verdict": "fixed",
+  "reason": "主題真實，依《嶺南摭怪》英譯、《越甸幽靈集》條目與越南政府網站改寫。",
+  "replacement": "",
+  "errors_found": [
+   "「龍肚之精、地靈之首」出自〈蘇瀝江傳〉，原頁當成二十世紀民間採錄的引文",
+   "丁朝將領與分靈廟敘述混亂且僅有單一轉述，已刪",
+   "《大越史記全書》標成成泰十四年（1479）刊、編者錯置",
+   "阮朝景宗九年（1796）之說錯誤（景宗為同慶帝）",
+   "「白馬是龍的坐騎或化身」、四鎮唯一土靈等論斷無據",
+   "跨文化表（Epona、Rishyashringa、白馬寺、風馬、龍田、Sleipnir）多為編造或無關"
+  ],
+  "refs": [
+   {
+    "ref": "《嶺南摭怪》〈龍度王氣傳〉〈蘇瀝江傳〉（Eric Henry 英譯，Rising Asia Journal 6:2, 2026）",
+    "status": "開頁確認內容",
+    "url": "https://www.rajraf.org/10282/uploads/article/1262/5_Eric_Henry_final_2.pdf"
+   },
+   {
+    "ref": "李濟川《越甸幽靈集》〈浩氣英靈・廣利大王〉",
+    "status": "搜尋確認書目，未讀內文（開中文維基條目確認篇目）",
+    "url": "https://zh.wikipedia.org/wiki/粵甸幽靈集"
+   },
+   {
+    "ref": "VGP Long Đỗ Chính Khí",
+    "status": "開頁確認內容",
+    "url": "https://thanglong.chinhphu.vn/english/stories-of-the-to-lich-river-nung-mount-and-the-god-long-do-chinh-khi-110241.htm"
+   },
+   {
+    "ref": "VGP Bạch Mã temple",
+    "status": "開頁確認內容",
+    "url": "https://thanglong.chinhphu.vn/english/bach-ma-the-temple-associated-with-famous-ancient-legends-110190.htm"
+   },
+   {
+    "ref": "Báo Pháp luật Việt Nam, 2015",
+    "status": "開頁確認內容",
+    "url": "https://baophapluat.vn/nhung-giai-thoai-ky-bi-ve-den-tho-than-long-do-post204023.html"
+   },
+   {
+    "ref": "Redsvn.net（轉載國家歷史博物館）",
+    "status": "開頁確認內容",
+    "url": "https://redsvn.net/giai-thoai-ve-cuoc-dau-phep-giua-cao-bien-va-than-long-do2/"
+   },
+   {
+    "ref": "《大越史記全書》成泰十四年刊／Ngô Sĩ Liên 條（重複且版本資訊錯誤）",
+    "status": "removed：版本資訊錯誤，未查到支持本頁情節的卷次",
+    "url": ""
+   },
+   {
+    "ref": "《大南寀京會典》吳邦基等",
+    "status": "removed：查無依據",
+    "url": ""
+   },
+   {
+    "ref": "Anderson, James. Legends of Vietnam. 2011",
+    "status": "removed：疑似虛構",
+    "url": ""
+   },
+   {
+    "ref": "Taylor, K. W. (ed.). A History of the Vietnamese. 2013",
+    "status": "removed：未確認支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Brotherson, Dorothy. Vietnamese Myth. 1982",
+    "status": "removed：疑似虛構",
+    "url": ""
+   },
+   {
+    "ref": "Wikipedia（越南語）Đền Bạch Mã",
+    "status": "removed：改引原典與政府網站",
+    "url": ""
+   },
+   {
+    "ref": "Vietnamnet 2026-02-19",
+    "status": "removed：未能確認",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "《嶺南摭怪》篇次依 Henry 譯本標示（19、26），各抄本不同",
+   "風災與「廣利」王號繫於太祖或太宗，版本有異，頁面已並陳",
+   "「明亨大王」僅見 Henry 英譯所附漢字",
+   "整修年代依 VGP 與越南維基轉述",
+   "古螺城金龜情節依一般轉述，未讀〈金龜傳〉原文"
+  ],
+  "batch": "AB-suspect-2027-01-01"
+ },
+ {
+  "file": "cultures/vietnamese/gods/than-tru-troi.md",
+  "verdict": "withdraw",
+  "reason": "與 stories/trum-troi-creation.md 完全重複（撐天神只見於這一則開闢故事，查無祭祀或其他事蹟），該故事頁已查證改寫；原頁另有大量編造情節。本檔未改動。",
+  "replacement": "cultures/vietnamese/stories/trum-troi-creation.md",
+  "errors_found": [
+   "七根泥柱化為七座山脈、身體化山川血河為編造",
+   "稱出自《嶺南摭怪》〈撐天傳〉與《大越史記全書》無據"
+  ],
+  "refs": [
+   {
+    "ref": "陳世法《嶺南摭怪》",
+    "status": "removed：無撐天神篇的依據",
+    "url": ""
+   },
+   {
+    "ref": "Nguyễn Đổng Chi, Kho Tàng Truyện Cổ Tích Việt Nam",
+    "status": "removed：故事實見其《越南神話考略》",
+    "url": ""
+   },
+   {
+    "ref": "吳士連《大越史記全書》",
+    "status": "removed：無據",
+    "url": ""
+   },
+   {
+    "ref": "Taylor, The Birth of Vietnam (1983)",
+    "status": "removed：未確認支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Eliade, The Sacred and the Profane (1957)",
+    "status": "removed：非本神的來源",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AB-suspect-2027-01-01"
  }
 ]

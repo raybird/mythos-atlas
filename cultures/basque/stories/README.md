@@ -4,11 +4,10 @@
 | 檔案 | 名稱 | 查證 |
 |------|------|------|
 | [akelarre-witches](akelarre-witches.md) | 阿克拉雷：巴斯克女巫集會 (Akelarre: The Witches' Sabbath) | 未查證 |
-| [amalur-creation](amalur-creation.md) | 大地之母的創造：巴斯克創世神話 (Amalur: The Basque Creation) | 可疑 |
 | [basajaun-civilization](basajaun-civilization.md) | 向巴薩豪恩偷學：小麥、鋸子、焊鐵與磨軸 | 已查證 |
 | [basque-first-forge](basque-first-forge.md) | 巴斯克的第一座熔爐：Basajaun 與鐵器的贈禮 | 未查證 |
-| [eguzki-ilargi-birth](eguzki-ilargi-birth.md) | 太陽與月亮的誕生——瑪麗與蛇神的婚約 (The Birth of the Sun and Moon) | 未查證 |
-| [eguzkilore-legend](eguzkilore-legend.md) | 太陽花護符：埃古斯基洛雷的起源傳說 | 未查證 |
+| [eguzki-ilargi-birth](eguzki-ilargi-birth.md) | 太陽與月亮的誕生——瑪麗與蛇神的婚約 (The Birth of the Sun and Moon) | 可疑 |
+| [eguzkilore-legend](eguzkilore-legend.md) | 太陽花護符：埃古斯基洛雷的起源傳說 | 可疑 |
 | [galtzagorriak-bayonne-box](galtzagorriak-bayonne-box.md) | 巴約訥的木盒：買回來的紅褲精靈 (The Box of Galtzagorriak) | 未查證 |
 | [jentilak-disappearance](jentilak-disappearance.md) | 亨提拉克的消失——巴斯克巨人的終章 | 未查證 |
 | [lamia-shepherd-ring](lamia-shepherd-ring.md) | 拉米亞與牧羊人的戒指——人界與靈界之間的愛情與背叛 | 未查證 |

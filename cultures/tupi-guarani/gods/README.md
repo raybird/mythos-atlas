@@ -3,7 +3,7 @@
 <!-- INDEX_START -->
 | 檔案 | 名稱 | 查證 |
 |------|------|------|
-| [Abaangui](Abaangui.md) | 阿班圭 (Abaanguí)：單足造月的混沌之神 | 可疑 |
+| [Abaangui](Abaangui.md) | 阿班圭 (Abaanguí)：瓜拉尤人的祖父 | 部分查證 |
 | [Anhanga](Anhanga.md) | 安漢加 (Anhangá / Anhanga) | 未查證 |
 | [Boitata](Boitata.md) | 波伊塔塔 (Boitatá / M'boi Tatá) | 未查證 |
 | [Caipora](Caipora.md) | Caipora（卡伊波拉）— 林中獵物的主人 | 部分查證 |

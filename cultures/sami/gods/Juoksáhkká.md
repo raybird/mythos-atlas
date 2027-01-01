@@ -36,14 +36,6 @@ verified_on: 2026-12-31
 
 部分南薩米的鼓的下方畫有三個並列的女性形象，研究者常認作 Sáráhkká、Uksáhkká 與 Juoksáhkká，其中持弓者即本條目的女神。鼓面符號沒有文字標籤，辨認依靠傳教士取得的解說，需要保留餘地。
 
-## 鼓面上的家屋女神
-
-部分南薩米的鼓的下方畫有三個並列的女性形象，研究者常認作 Sáráhkká、Uksáhkká 與 Juoksáhkká，其中持弓者即本條目的女神。鼓面符號沒有文字標籤，辨認依靠傳教士取得的解說，需要保留餘地。
-
-## 相關條目
-
-- [Juoksáhkká 神話與男孩命定](../stories/Juoksáhkká神話與男孩命定.md)
-
 ## 參考文獻
 
 - Holmberg, Uno. *Finno-Ugric and Siberian Mythology* (The Mythology of All Races, vol. 4). 1927.

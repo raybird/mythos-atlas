@@ -3,7 +3,6 @@
 <!-- INDEX_START -->
 | 檔案 | 名稱 | 查證 |
 |------|------|------|
-| [Juoksáhkká神話與男孩命定](Juoksáhkká神話與男孩命定.md) | Juoksáhkká 神話與男孩命定 | 可疑 |
 | [Sieidi神石供奉儀式](Sieidi神石供奉儀式.md) | Sieidi 神石供奉儀式 | 未查證 |
 | [beaivi-return](beaivi-return.md) | 貝伊維的冬季離去與春季回歸 (Beaivi's Winter Departure and Spring Return) | 未查證 |
 | [bear-ritual](bear-ritual.md) | 熊祭儀式（Iyomante）— 薩米熊神崇拜與靈魂歸還 | 未查證 |
@@ -16,7 +15,6 @@
 | [origin-of-sami-people](origin-of-sami-people.md) | 薩米民族的起源 (Sámide árbedálki / The Origin of the Sami People) | 未查證 |
 | [reindeer-origin](reindeer-origin.md) | 馴鹿的起源 — 太陽之女的禮物 | 部分查證 |
 | [ruohtta-plague-arrival](ruohtta-plague-arrival.md) | 魯奧塔的馬蹄聲 — 薩米瘟疫傳說 | 未查證 |
-| [saivu-paradise](saivu-paradise.md) | Sáivu — 薩米靈魂世界與死者樂園 | 可疑 |
 | [sami-fire-theft](sami-fire-theft.md) | 薩米盜火傳說 — 弱小少年與巨人的火種 | 未查證 |
 | [sami-rainbow-bridge](sami-rainbow-bridge.md) | 薩米彩虹橋傳說：連結世界的光之路 | 未查證 |
 | [shaman-drum-origin](shaman-drum-origin.md) | 薩米薩滿鼓的起源：宇宙之聲 | 未查證 |

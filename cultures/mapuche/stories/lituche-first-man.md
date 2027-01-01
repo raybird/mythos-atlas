@@ -2,46 +2,45 @@
 type: story
 culture: mapuche
 layer: sourced
-verification: suspect
+verification: partial
+verified_on: 2027-01-01
 ---
-# 利圖切：大洪水後的第一人 (Lituche: The First Man After the Great Flood)
+# Domo 與 Lituche：馬普切起源故事 (Domo y Lituche)
 
 - **文化：** 馬普切神話 (Mapuche Mythology)
 
 ## 故事背景
 
-利圖切（Lituche）是馬普切神話中的「第一人」，人類與馬普切族群的始祖。在馬普切語中，「litu」為「第一」，「che」為「人」，合之即「首人」。傳說敘述了人類如何在遠古的大洪水與天地劇變之後，由 Lituche 及其後裔重建人間、開枝散葉。這個故事與馬普切著名的山靈川川（Trentren）與水靈卡伊卡伊（Kai-Kai）之戰緊密相關——那場終極的宇宙衝突既毀滅了舊世界，也開啟了人類文明的新紀元。馬普切人透過利圖切的形象，回答了一個文明最根本的問題：我們從何而來？又如何在天地的暴烈中倖存並繁衍？
+〈Domo 與 Lituche〉是智利流傳很廣的一則馬普切起源故事，常見於兒童讀物和教學改寫。網路上的重述本註明出自智利教育部文化部門的《Monitores Culturas Originarias》一書；詩人 Heddy Navarro 1995 年也出版過同名的重述本。本次查證沒有找到這則故事更早的採錄紀錄、講述者或馬普切語原文，因此應把它看作現代流傳的版本，而不是可確認年代的古老神話。
+
+依這個版本，Lituche 是世上的第一個男人，洪水發生在他與妻子的子孫繁衍之後。
 
 ## 情節
 
-**山與水的戰爭：** 太古之時，人類已在大地上生息。然而邪靈卡伊卡伊（水靈）嫉妒人類的幸福，掀起滔天巨浪淹沒一切，想要毀滅萬物。仁慈的山靈川川（Trentren）見狀，施展神力令山峰節節升高，使倖存之人得以攀上高峰避難。兩條蛇靈在天地之間展開激烈的搏鬥——水一波波湧起，山一寸寸長高；水退則山降，山升則水漲。在這場無窮的拉鋸戰中，眾多生命葬身汪洋，唯有攀附於山巔的凡人得以存活。
+### 天上的孩子落到地上
 
-**利圖切的倖存：** 在攀上高峰的生還者之中，有一位智者──利圖切。他率領族人順著川川升起的山脊向上攀爬，並沿途採集可食的植物、收集淡水，教導眾人團結互助。當洪水終於退去，大地從水底浮現，滿目瘡痍、一片泥濘，利圖切與他的族人成為世界僅存的人類。他沒有因浩劫而絕望，反而視之為重生的契機——他向族人宣告：「水已退，山已定，天地給了我們新的土地，讓我們在此重新開始。」
+起初只有一位住在天上的靈，只有他能創造生命。他厭倦了一片靜止，造出一個活潑、富於想像的孩子，非常疼愛他，卻興高采烈地把他拋向大地，男孩重重摔了下去。
 
-**重建人間與繁衍：** 利圖切與一位在洪水中共患難的女子結為夫妻，他們在大地上定居、耕種、狩獵、生兒育女。他們的子孫不斷繁衍，分布到山林、湖畔與海濱，各自成為不同馬普切部族的祖先。據傳利圖切同樣教導後人鑽木取火、製作石器、編織與天文曆法，使人類不只是生存，更能文明地生活。部分部族的版本進一步敘述利圖切與川川立下契約：人類可以安居山間，但須敬畏聖山、不得濫奪自然——這份「與山靈的約定」成為馬普切人尊重山川水域的倫理根源，延續至今。
+男孩的母親在天上打開一扇窗尋找他，那扇窗成為月亮 Kuyén，守護人們的睡眠。天上的靈也開了一個圓洞看望兒子，那就是太陽 Antü，每天帶來溫暖與生機。
 
-## 跨文化平行
+### Domo 的到來
 
-| 文化 | 對應人物 | 共通點 |
-|------|----------|--------|
-| 兩河神話 | 烏特納庇什提姆 | 洪水義人、獲賜永生與人類始祖 |
-| 希伯來／基督宗教 | 諾亞（Noah） | 洪水方舟、人類繁衍源頭 |
-| 希臘神話 | 丟卡利翁（Deucalion） | 洪水後以石造人、重啟人類 |
-| 安第斯 | 曼科·卡帕克 | 文明始祖、走出災難奠基 |
-| 印度神話 | 摩奴（Manu） | 洪水義人、人類與梵天血脈 |
-| 北歐神話 | 貝格爾米爾（Bergelmir） | 洪水後存續的人族祖先 |
+男孩在地上感到孤單，問父親為何自己必須獨自一人。造物者 Ngnechén 於是派下一位女子 Domo。她平安落地，但赤身受凍；她走動取暖時，腳下長出青草，唱歌時，口中飛出昆蟲與蝴蝶。兩人相遇，互相稱呼對方的名字，決定一起填補大地的空虛，蓋起名為 *ruka* 的房子。
 
-## 相關主題
+Lituche 學會用南洋杉（pewén）的種子做麵食，熬過冬天；Domo 剪羊毛、紡線，在四根木棍架成的織架上織布，並用植物根部染色。兩人的子女漸漸增多，從海邊一直住到山裡。
 
-- [Trentren與Kai-Kai大戰](Trentren與Kai-Kai大戰.md) — 山靈與水靈之戰
-- [Ngenechén (Ngünechen)](../gods/Ngenechén.md)
-- [Lituche](../gods/Lituche.md) — 第一人的神祇頁
-- [Wünelfe的贈火](Wünelfe的贈火.md) — 火的來臨與文明根基
+### 洪水
 
-## 參考來源
+後來發生大災難。蛇 Kai-Kai 驅使海水上漲，住在山中的地蛇 Tren-Tren 讓山不斷升高，保護人們。水退後，倖存者從山上下來，成為「大地之人」，也就是馬普切人。他們從此記得這場災難，努力不觸怒 Ngnechén。Kuyén 與 Antü 仍輪流看顧他們。
 
-- 馬普切洪水與始祖神話（Machis 與長者口傳）
-- Tomás Guevara《Historia de Chile》創世章節
-- 馬普切天啟敘事與流域洪水傳說採集
-- Comparative Mythology: 洪水與始祖跨文化比較研究
-- Erize《Diccionario comentado mapuche-español》
+## 另一種講法
+
+智利前哥倫布藝術博物館刊出的一則創世敘事（出自 Sonia Montecino 的《Mitos de Chile》），骨架很相近：強大的天靈把年輕的兒子推落大地，再把一顆星變成女子吹送給他，母親透過天上的孔洞俯看。但它沒有使用 Lituche 和 Domo 這兩個名字，後半段的蛇、火山爆發、白色的智利鐘花（copihue）與兄弟相殘，也和上述版本不同。兩者可以互相參照，不宜拼接成一個「完整版」。
+
+Kai-Kai 與 Tren-Tren 的洪水故事本身另有較早的紀錄，見 [Trentren 與 Kai-Kai 大戰](Trentren與Kai-Kai大戰.md)。
+
+## 參考文獻
+
+- "Domo y Lituche (Leyenda Mapuche)". EnCuentos（註明出自 *Monitores Culturas Originarias*, Área Culturas Originarias, División de Cultura, Mineduc）. https://www.encuentos.com/leyendas/domo-y-lituche-leyenda-mapuche/
+- "Creación". Museo Chileno de Arte Precolombino, *Chile antes de Chile*（所據：Montecino Aguirre, Sonia. *Mitos de Chile: Diccionario de seres, magias y encantos*）. https://chileprecolombino.cl/arte/narraciones-indigenas/mapuche/creacion/
+- Navarro, Heddy. *Domo y lituche, o, La creación del mundo: una leyenda mapuche*. Fértil Provincia, 1995.

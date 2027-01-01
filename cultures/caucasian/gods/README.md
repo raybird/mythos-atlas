@@ -16,7 +16,6 @@
 | [Naf](Naf.md) | 納夫 (Naf / Næf) — 祖先靈魂之神 | 未查證 |
 | [Safa-Hearth-God](Safa-Hearth-God.md) | Safa（薩法）— 爐灶與誓言之神 | 未查證 |
 | [Satana-Nart-Wisdom](Satana-Nart-Wisdom.md) | 薩塔娜 — 納爾特史詩的智慧女主人 | 部分查證 |
-| [Setenaya](Setenaya.md) | Setenaya（賽坦納亞） | 可疑 |
 | [Sosruko](Sosruko.md) | Sosruko（Soslan）：石生英雄 | 已查證 |
 | [Syrdon](Syrdon.md) | 敘爾東 (Syrdon / Sirdon / Şırdan) | 未查證 |
 | [Tlepsh](Tlepsh.md) | Tlepsh（特萊普什）— 高加索納爾特史詩的鐵匠神 | 未查證 |

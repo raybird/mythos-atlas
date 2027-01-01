@@ -13,7 +13,6 @@
 | [Maru](Maru.md) | 瑪魯 (Maru) — 毛利戰神 | 未查證 |
 | [Matariki](Matariki.md) | Matariki — 昂宿星團與毛利新年歲首之星 | 未查證 |
 | [Maui](Maui.md) | Māui — 半神與巧智英雄 | 已查證 |
-| [Pakea](Pakea.md) | Pākea — 毛利白鯨之神 | 可疑 |
 | [Papatūānuku](Papatūānuku.md) | Papatūānuku — 毛利大地之母 | 未查證 |
 | [Punga](Punga.md) | Punga — 毛利鯊魚與爬蟲之祖 | 未查證 |
 | [Rangi-Papa](Rangi-Papa.md) | Rangi 與 Papa — 天父與地母 | 已查證 |
@@ -22,7 +21,7 @@
 | [Rūaumoko](Rūaumoko.md) | Rūaumoko — 毛利地震之神 | 未查證 |
 | [Tane-mahuta](Tane-mahuta.md) | Tāne-mahuta — 毛利森林之神 | 部分查證 |
 | [Tangaroa](Tangaroa.md) | Tangaroa — 海洋之神 | 已查證 |
-| [Tanioro](Tanioro.md) | Tanioro — 毛利海洋守護神 | 未查證 |
+| [Tanioro](Tanioro.md) | Tanioro — 毛利海洋守護神 | 可疑 |
 | [Tāwhaki](Tāwhaki.md) | Tāwhaki — 毛利雷電與天梯英雄 | 未查證 |
 | [Tāwhirimātea](Tāwhirimātea.md) | Tāwhirimātea — 毛利風暴與天氣之神 | 未查證 |
 | [Tū-matauenga](Tū-matauenga.md) | Tū-matauenga — 毛利戰神與人的代表 | 已查證 |

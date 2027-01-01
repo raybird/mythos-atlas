@@ -22,7 +22,7 @@
 | [巴力建宮殿](巴力建宮殿.md) | 巴力建宮殿 (Baal Builds His Palace) | 部分查證 |
 | [巴力戰亞姆](巴力戰亞姆.md) | 巴力戰亞姆 (Baal's Battle with Yam) | 部分查證 |
 | [巴力與摩特](巴力與摩特.md) | 巴力與摩特 (Baal's Descent to the Underworld) | 部分查證 |
-| [艾什穆恩與阿斯托諾厄](艾什穆恩與阿斯托諾厄.md) | 艾什穆恩與阿斯托諾厄 (Eshmun and Astronoë) | 可疑 |
+| [艾什穆恩與阿斯托諾厄](艾什穆恩與阿斯托諾厄.md) | 艾什穆恩與阿斯托諾厄 (Eshmun and Astronoë) | 部分查證 |
 | [阿什塔爾的徒勞登基](阿什塔爾的徒勞登基.md) | 阿什塔爾的徒勞登基 (Athtar's Failed Kingship) | 未查證 |
 | [阿喀特史詩](阿喀特史詩.md) | 阿喀特史詩 (The Epic of Aqhat) | 部分查證 |
 <!-- INDEX_END -->

@@ -23,7 +23,7 @@
 | [tane-creates-woman](tane-creates-woman.md) | Tāne 創造第一女子——紅土中的生命 | 未查證 |
 | [tane-separates-sky-and-earth](tane-separates-sky-and-earth.md) | Tāne 分離天地 — 從黑暗中引入光明 | 未查證 |
 | [tawhaki-heaven-ascension](tawhaki-heaven-ascension.md) | 塔瓦基的登天之路 (Tāwhaki's Ascent to the Heavens) | 未查證 |
-| [tinirau-whale](tinirau-whale.md) | 提尼勞與鯨魚凱 (Tinirau me Te Tohorā) | 可疑 |
+| [tinirau-whale](tinirau-whale.md) | 提尼勞、圖圖努伊與凱 (Tinirau, Tutunui and Kae) | 部分查證 |
 | [tumatauenga-revenge](tumatauenga-revenge.md) | 圖馬圖恩加的復仇 — 人類為何吃肉、魚與甘藷 | 未查證 |
 | [半神英雄傳奇](半神英雄傳奇.md) | 半神英雄傳奇：Māui、Tāwhaki 與波利尼西亞的 liminal 英雄 | 未查證 |
 | [霍圖・馬圖阿的遷徙與建國](霍圖・馬圖阿的遷徙與建國.md) | 霍圖・馬圖阿的遷徙與建國（Hōtū Matuʻa） | 未查證 |

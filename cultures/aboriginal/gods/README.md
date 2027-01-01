@@ -25,5 +25,5 @@
 | [Rainbow-Serpent](Rainbow-Serpent.md) | 彩虹蛇神 — 創世之水與大地雕刻者 | 未查證 |
 | [Wandjina](Wandjina.md) | 旺吉納 — 雲靈與雨水祖先 | 未查證 |
 | [Wuradilagu](Wuradilagu.md) | 武拉迪拉古 (Wuradilagu) — 孤獨行走大地的女祖靈 | 未查證 |
-| [Yhi-Sun-Goddess](Yhi-Sun-Goddess.md) | 太陽女神 Yhi — 光與生命的喚醒者 | 可疑 |
+| [Yhi-Sun-Goddess](Yhi-Sun-Goddess.md) | 太陽女神 Yhi — 光與生命的喚醒者 | 部分查證 |
 <!-- INDEX_END -->

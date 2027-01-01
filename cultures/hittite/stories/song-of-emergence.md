@@ -2,7 +2,7 @@
 type: story
 culture: hittite
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 出現之歌（Song of Emergence）— 赫梯末世論讚歌
 

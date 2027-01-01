@@ -65,7 +65,7 @@ verification: unverified
 - [世界樹（World Tree）](../../../themes/world-tree.md)
 - [神婚（Sacred Marriage）](../../../themes/sacred-marriage.md)
 - [冥界王 Barastyr](../gods/Barastyr.md)
-- [智慧之母 Setenaya](../gods/Setenaya.md)
+- [智慧之母 Satana](../gods/Satana-Nart-Wisdom.md)
 - [水神 Donbettyr](../gods/donbettyr.md)
 - [Barastyr 冥界跨文化比較](../comparisons/barastyr-underworld-comparison.md)
 - [巴爾薩格之輪——索斯魯科之死](sosruko-wheel-balsag.md)

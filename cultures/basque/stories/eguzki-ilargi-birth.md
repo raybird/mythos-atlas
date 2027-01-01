@@ -2,7 +2,7 @@
 type: story
 culture: basque
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 太陽與月亮的誕生——瑪麗與蛇神的婚約 (The Birth of the Sun and Moon)
 

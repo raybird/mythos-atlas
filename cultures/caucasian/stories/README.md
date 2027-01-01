@@ -6,11 +6,10 @@
 | [amirani-bound](amirani-bound.md) | 阿米拉尼被縛：卡特維利的縛鏈巨神 (Amirani Bound on Kazbek) | 未查證 |
 | [atsamaz-magic-flute](atsamaz-magic-flute.md) | 阿特薩馬茲的魔笛：以音樂贏得天女 (Atsæmæz and the Magic Flute) | 未查證 |
 | [batradz-death](batradz-death.md) | 巴特拉德之死：鋼鐵英雄的最後一戰 | 部分查證 |
-| [batradz-eternal-battle](batradz-eternal-battle.md) | 巴特拉茲的永恆戰鬥 — 納爾特最強英雄的隕落 | 可疑 |
-| [batradz-steel-body](batradz-steel-body.md) | 巴特拉茲的鋼鐵之軀 (Batradz's Metal Body) | 可疑 |
+| [batradz-steel-body](batradz-steel-body.md) | 巴特拉茲的鋼鐵之軀 (Batradz's Metal Body) | 已查證 |
 | [dzerassa-nart-birth](dzerassa-nart-birth.md) | 德澤拉莎與納爾特名門的誕生 (Dzerassa and the Birth of the Akhsartagkata) | 部分查證 |
 | [khamyts-and-the-frog-bride](khamyts-and-the-frog-bride.md) | Khamyts 與青蛙新娘（海神之女）— 巴特拉茲的誕生 | 未查證 |
-| [kurdalagon-forge-batradz-blade](kurdalagon-forge-batradz-blade.md) | 庫爾達拉貢的熔爐：巴特拉德的鋼刃 (Kurdalagon's Forge: Batradz's Steel Blade) | 未查證 |
+| [kurdalagon-forge-batradz-blade](kurdalagon-forge-batradz-blade.md) | 庫爾達拉貢的熔爐：巴特拉德的鋼刃 (Kurdalagon's Forge: Batradz's Steel Blade) | 可疑 |
 | [nart-apple-tree](nart-apple-tree.md) | 拿特人的金蘋果樹——青春之果與孤獨的守望者 | 未查證 |
 | [nart-great-feast-uatsamonga](nart-great-feast-uatsamonga.md) | 納爾特盛宴與烏阿茨蒙加聖杯 | 未查證 |
 | [nart-serpent-war](nart-serpent-war.md) | 納爾特的屠蛇之戰 — 高加索的混沌征伐 | 未查證 |

@@ -17,7 +17,7 @@
 | [Kim-un-kamuy](Kim-un-kamuy.md) | Kim-un-kamuy（山中之神：熊） | 部分查證 |
 | [Kotan-kar-kamuy](Kotan-kar-kamuy.md) | Kotan-kar-kamuy（造化之神） | 已查證 |
 | [Kotan-kor-kamuy](Kotan-kor-kamuy.md) | Kotan-kor-kamuy — 阿伊努村落守護神 | 未查證 |
-| [Kunnecup-kamuy](Kunnecup-kamuy.md) | Kunnecup-kamuy — 阿伊努月神 | 可疑 |
+| [Kunnecup-kamuy](Kunnecup-kamuy.md) | Kunnecup-kamuy — 阿伊努月神 | 部分查證 |
 | [Nusa-kor-kamuy](Nusa-kor-kamuy.md) | 努薩科爾卡穆伊 (Nusa-kor-kamuy) — 愛努祭棒之神 | 未查證 |
 | [Okikurmi](Okikurmi.md) | 奧基庫爾米 (Okikurmi) | 未查證 |
 | [Pokna-moshiri-kamuy](Pokna-moshiri-kamuy.md) | Pokna-moshiri-kamuy（地下世界之神） | 未查證 |

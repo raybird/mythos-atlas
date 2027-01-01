@@ -2,7 +2,7 @@
 type: story
 culture: caucasian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 庫爾達拉貢的熔爐：巴特拉德的鋼刃 (Kurdalagon's Forge: Batradz's Steel Blade)
 

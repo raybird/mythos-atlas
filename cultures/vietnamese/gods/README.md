@@ -4,7 +4,7 @@
 | 檔案 | 名稱 | 查證 |
 |------|------|------|
 | [Ba-Mu](Ba-Mu.md) | 婆姆（Bà Mụ）— 越南的十二生育婆神 | 未查證 |
-| [Long-Do-Bach-Ma](Long-Do-Bach-Ma.md) | 龍肚神與白馬大王（Long Đỗ / Bạch Mã Đại Vương）——大城的原始地靈與「昇龍」東鎮守護神 | 可疑 |
+| [Long-Do-Bach-Ma](Long-Do-Bach-Ma.md) | 龍肚神與白馬大王（Long Đỗ / Bạch Mã Đại Vương）——大城的原始地靈與「昇龍」東鎮守護神 | 部分查證 |
 | [Mẫu-Thượng-Ngàn](Mẫu-Thượng-Ngàn.md) | 母上巒（Mẫu Thượng Ngàn） | 未查證 |
 | [Ong-Tao](Ong-Tao.md) | Ông Táo — 越南灶神與家宅守護 | 未查證 |
 | [ba-chua-xu](ba-chua-xu.md) | 主處聖母 (Bà Chúa Xứ)：南部平原的守護女神 | 未查證 |
@@ -23,7 +23,6 @@
 | [son-tinh-thuy-tinh](son-tinh-thuy-tinh.md) | 山精與水精：越南季風神話的永恆對抗 | 未查證 |
 | [tan-vien-son-thanh](tan-vien-son-thanh.md) | Tản Viên Sơn Thánh（傘圓山聖） | 部分查證 |
 | [than-set](than-set.md) | 雷公 (Thần Sét)：越南雷神與天罰執行者 | 未查證 |
-| [than-tru-troi](than-tru-troi.md) | 撐天神 (Thần Trụ Trời)：天地分離的巨人 | 可疑 |
 | [thanh-giong](thanh-giong.md) | 扶董天王：少年英雄與國家的誕生 | 未查證 |
 | [thien-y-a-na](thien-y-a-na.md) | 天依阿那（Thiên Y A Na）— 占婆母神波·那加的越化形象 | 未查證 |
 | [tran-hung-dao](tran-hung-dao.md) | 陳興道 (Trần Hưng Đạo)：民族英雄的聖化之路 | 未查證 |

@@ -2,7 +2,8 @@
 type: story
 culture: hittite
 layer: sourced
-verification: suspect
+verification: partial
+verified_on: 2027-01-01
 ---
 # 庫馬爾比與諸王的天界
 
@@ -10,52 +11,43 @@ verification: suspect
 
 ## 故事背景
 
-Kumarbi（庫馬爾比）是西臺—胡里安神話中一位古老的神王，屬於神界權力更替敘事「天界諸王之治」（Kingship in Heaven）的核心角色。此神話記載於胡里安語—西臺語雙語泥板中（CTH 344），是地中海東部地區最重要的神系交替神話之一，對希臘的赫西俄德《神譜》產生了深遠影響。
+「庫馬爾比組詩」（Kumarbi Cycle）是現代學者對一組神話詩歌的稱呼，主軸是庫馬爾比（Kumarbi）與天氣神特舒布（Teshub）爭奪天上王權。這些作品源自胡里安傳統，主要靠哈圖沙（Boğazköy）出土的西臺語泥板保存，胡里安語只留下零星材料。名稱本身也有不同意見：因為各篇的主角其實多是特舒布，有學者主張改稱「特舒布組詩」，也有人偏好「天上王權組詩」。
 
-## 情節
+## 組成篇章
 
-### 第一代：Alalu 被推翻
+通行的核心篇章有五部，下列是常見的排列順序，但學界對順序並無定論，也有人認為原本不只一套組詩。
 
-最初的天空之王是 Alalu。他統治九年後，他的兒子 Anu（蒼天神）起而反抗，將 Alalu 趕下王位。Alalu 逃往黑暗的冥界，Anu 登上天界寶座。
+| 篇名 | 編號 | 內容大要 |
+|------|------|------|
+| 〈出現之歌〉（舊稱〈庫馬爾比之歌〉） | CTH 344 | 阿拉盧、阿努、庫馬爾比相繼為王，特舒布誕生 |
+| 〈拉瑪之歌〉 | CTH 343 | 拉瑪（LAMMA）擊敗特舒布與紹什卡而被立為王，後因埃亞與庫馬爾比轉而反對他，終被特舒布制服 |
+| 〈白銀之歌〉 | CTH 364 | 庫馬爾比與凡間女子所生的兒子「白銀」得知生父身分，向天上諸神挑戰；文本殘缺嚴重 |
+| 〈赫達姆之歌〉 | CTH 348 | 庫馬爾比與海神之女生下貪食的海怪赫達姆，用來對抗特舒布 |
+| 〈烏利庫米之歌〉 | CTH 345 | 庫馬爾比造出石巨人烏利庫米，埃亞最後協助特舒布將它擊敗 |
 
-### 第二代：Kumarbi 取代 Anu
+第一部的詳細情節見[天廷王權](kingship-in-heaven.md)。另有〈海之歌〉等殘篇是否屬於這一組，仍在討論中；原本究竟有幾篇也不清楚。
 
-Anu 統治九年後，其子 Kumarbi 起兵叛亂。在戰鬥中，Kumarbi 咬下 Anu 的生殖器並將其吞入腹中。Anu 因此失去王權，逃往天界。Kumarbi 得勝稱王，但 Anu 向他宣告一個預言：吞下的生殖器將使 Kumarbi 懷上三位新的神靈。
+## 反覆出現的格局
 
-### 第三代的孕育：Tarḫunna 與雙神
+庫馬爾比一再設法推翻特舒布，辦法常是生出或造出一個新的對手。這些挑戰者起初往往得勢，最後被擊敗，但未必遭到消滅。霍夫納（Harry A. Hoffner）指出，庫馬爾比的盟友多與地下世界相關，特舒布一方則屬於天界。智慧神埃亞（Ea）的立場也值得注意：他在〈赫達姆之歌〉中開始與庫馬爾比對立，到〈烏利庫米之歌〉時支持特舒布。後兩部作品的呼應尤其明顯，庫馬爾比都與海神結盟，女神紹什卡也都試圖以美色迷惑怪物。
 
-Kumarbi 因此懷孕，口中誕出 Teshub（西臺語 Tarḫunna）、Tigris 河神與 Aranzaḫ（底格里斯河之神）。Kumarbi 憤怒之下試圖吃掉新生的 Teshub，但 Teshub 被諸神保護並送入天界。
+## 傳承與演出
 
-### 第四代：Tarḫunna 奪權
-
-成年後的 Tarḫunna 率眾神反攻 Kumarbi，天界大戰後 Tarḫunna 擊敗父神 Kumarbi，奪取王權。此後 Tarḫunna 成為西臺萬神殿的至高之主。
-
-### 第五代：Kumarbi 的復仇企圖
-
-Kumarbi 不甘失敗，與大海之神（Šertapšuruḫi）合謀創造新的怪物——石怪 Ullikummi——企圖推翻 Tarḫunna。Ullikummi 是有生命的石山，從海底生長直達天界，威脅神界安全。Tarḫunna 最終借助智慧之神 Ea 的計策，以一把舊時代的切割工具將 Ullikummi 與基岩分離，使其失去能力。
-
-## 神話結構分析
-
-此系列神話展現了「四代神王更替」的固定模式：
-1. **神王被推翻** → 2. **繼任者自殘或吞食** → 3. **新一代從殘骸中誕生** → 4. **最終推翻舊神建立新秩序**
-
-這個精確的模式在希臘神話中完全重現：Ouranos → Kronos（割父陽具） → Zeus（推翻 Kronos） → Typhon（Kronos 最後的復仇企圖）。比較神話學者已確立 Kumarbi 神話是赫西俄德《神譜》的直接前身文本（Walcot 1966、West 1997）。
+〈出現之歌〉開篇先呼請太古諸神傾聽，接著才講述庫馬爾比的事蹟。保存下來的篇首語句和大量的直接對話，顯示這些作品可能用於吟唱或表演，但它們是否起源於口頭創作仍不確定。阿米爾・吉蘭（Amir Gilan）認為，〈出現之歌〉在地中海岸哈齊山（Mount Hazzi，希臘人稱 Kasios）的節慶中演出，是這類故事傳到希臘人耳中最可能的場合。這是一種推論，並非有文獻直接記載的事實。
 
 ## 跨文化平行
 
-| 西臺—胡里安 | 希臘對應 | 功能 |
+| 西臺—胡里安 | 赫西俄德《神譜》 | 相似處 |
 |---|---|---|
-| Alalu | Ouranos（烏拉諾斯） | 第一代神王 |
-| Anu | Kronos（克洛諾斯） | 割父上位 |
-| Kumarbi 吞 Anu 陽具 | Kronos 割 Ouranos 陽具 | 陽具暴力與權力傳承 |
-| Tarḫunna（Teshub） | Zeus（宙斯） | 第三代風暴神王 |
-| Ullikummi | Typhon（泰豐） | 石人蛇尾的最終怪物 |
-| Ea 幫助 Teshub | Metis 幫助 Zeus | 智慧協助年輕神王 |
+| 阿努、庫馬爾比、特舒布相繼掌權 | 烏拉諾斯、克洛諾斯、宙斯 | 天界王權歷經暴力更替，最後由天氣神取得優勢 |
+| 庫馬爾比咬下阿努的生殖器 | 克洛諾斯閹割烏拉諾斯 | 以閹割奪取王權 |
+| 赫達姆、烏利庫米 | 泰坦與提豐 | 新王的統治仍受後起的挑戰 |
+
+兩者也有差異。庫馬爾比並不是阿努的兒子，阿努似乎屬於另一條王系；特舒布的地位也遠不如宙斯穩固。
 
 ## 參考文獻
 
-- Gary Beckman, *Hittite Myths*, 2nd ed., 1991.
-- M. L. West, *The East Face of Helicon: West Asiatic Elements in Greek Poetry and Myth*, Oxford, 1997.
-- Peter Walcot, *Hesiod and the Near East*, 1966.
-- Harry A. Hoffner Jr., *Hittite Myths*, SBL Writings from the Ancient World, 1990.
-- CTH 344（Kumarbi 循環泥板）
+- Hoffner, Harry A., Jr. *Hittite Myths*. 2nd ed. Writings from the Ancient World 2. Scholars Press, 1998.
+- Gilan, Amir. "'Let Those Important Primeval Deities Listen': The Social Setting of the Hurro-Hittite Song of Emergence." In Adrian Kelly and Christopher Metcalf, eds., *Gods and Mortals in Early Greek and Near Eastern Mythology*, pp. 19–36. Cambridge University Press, 2021.
+- Fulco, William J., and Alberto Bernabé. "Hurrian Religion." *Encyclopedia of Religion*. <https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hurrian-religion>
+- "Kumarbi." *Wikipedia*. <https://en.wikipedia.org/wiki/Kumarbi>

@@ -1,6 +1,6 @@
 # Mythos Atlas — Stats Dashboard
 
-> 自動更新於 2027-01-01 04:18 UTC
+> 自動更新於 2027-01-01 05:06 UTC
 
 ---
 
@@ -12,12 +12,12 @@
 | 已充實 / Enriched | 44 (100.0%) |
 | 待充實 / To Enrich | 0 |
 | 分析文章 / Analyses | 656 |
-| 神祇頁面 / God Pages | 1269 |
-| 故事頁面 / Story Pages | 1154 |
+| 神祇頁面 / God Pages | 1265 |
+| 故事頁面 / Story Pages | 1150 |
 | 比較頁面 / Comparison Pages | 1156 |
-| 總頁面 / Total Pages | 3579 |
-| 平均每文化頁面 / Avg Pages/Culture | 81.3 |
-| 內容總深度 / Total Lines | 205,733 |
+| 總頁面 / Total Pages | 3571 |
+| 平均每文化頁面 / Avg Pages/Culture | 81.2 |
+| 內容總深度 / Total Lines | 205,224 |
 | 執行次數 / Runs | 350 |
 
 ---
@@ -64,28 +64,28 @@
 | **美洲原住民神話**<br>Indigenous American Mythologies | ![radar](radar/indigenous-americas.svg) | 71 | ✅ | 4 |
 | **羅馬神話**<br>Roman Mythology | ![radar](radar/roman.svg) | 71 | ✅ | 10 |
 | **斯基泰神話**<br>Scythian Mythology | ![radar](radar/scythian.svg) | 71 | ✅ | 0 |
-| **薩米神話**<br>Sámi Mythology | ![radar](radar/sami.svg) | 71 | ✅ | 1 |
 | **希臘神話**<br>Greek Mythology | ![radar](radar/greek.svg) | 70 | ✅ | 180 |
 | **凱爾特神話**<br>Celtic Mythology | ![radar](radar/celtic.svg) | 70 | ✅ | 29 |
-| **越南神話**<br>Vietnamese Mythology | ![radar](radar/vietnamese.svg) | 70 | ✅ | 2 |
 | **菲律賓神話**<br>Philippine Mythology | ![radar](radar/philippine.svg) | 70 | ✅ | 3 |
-| **毛利神話**<br>Māori Mythology | ![radar](radar/maori.svg) | 70 | ✅ | 20 |
+| **越南神話**<br>Vietnamese Mythology | ![radar](radar/vietnamese.svg) | 69 | ✅ | 2 |
+| **毛利神話**<br>Māori Mythology | ![radar](radar/maori.svg) | 69 | ✅ | 20 |
 | **米諾斯神話**<br>Minoan (Cretan) Mythology | ![radar](radar/minoan.svg) | 69 | ✅ | 0 |
+| **薩米神話**<br>Sámi Mythology | ![radar](radar/sami.svg) | 69 | ✅ | 1 |
 | **腓尼基神話**<br>Phoenician/Canaanite Mythology | ![radar](radar/phoenician.svg) | 67 | ✅ | 1 |
 | **因紐特神話**<br>Inuit Mythology | ![radar](radar/inuit.svg) | 67 | ✅ | 8 |
 | **努比亞/庫什神話**<br>Nubian/Kushite Mythology | ![radar](radar/nubian.svg) | 67 | ✅ | 0 |
 | **馬普切神話**<br>Mapuche (Araucanian) Mythology | ![radar](radar/mapuche.svg) | 67 | ✅ | 0 |
 | **非洲諸神話**<br>African Mythologies | ![radar](radar/african.svg) | 66 | ✅ | 1 |
-| **達基亞/羅馬尼亞神話**<br>Dacian/Romanian Mythology | ![radar](radar/dacian.svg) | 66 | ✅ | 0 |
 | **西藏神話**<br>Tibetan Mythology | ![radar](radar/tibetan.svg) | 65 | ✅ | 1 |
+| **達基亞/羅馬尼亞神話**<br>Dacian/Romanian Mythology | ![radar](radar/dacian.svg) | 65 | ✅ | 0 |
 | **西伯利亞神話**<br>Siberian (Tungus/Chukchi/Yakut) Mythology | ![radar](radar/siberian.svg) | 65 | ✅ | 3 |
 | **蒙古神話**<br>Mongolian Mythology | ![radar](radar/mongolian.svg) | 64 | ✅ | 3 |
 | **亞美尼亞神話**<br>Armenian Mythology | ![radar](radar/armenian.svg) | 63 | ✅ | 0 |
 | **圖皮-瓜拉尼神話**<br>Tupi-Guarani Mythology | ![radar](radar/tupi-guarani.svg) | 63 | ✅ | 1 |
-| **巴斯克神話**<br>Basque Mythology | ![radar](radar/basque.svg) | 62 | ✅ | 1 |
 | **愛努神話**<br>Ainu Mythology | ![radar](radar/ainu.svg) | 61 | ✅ | 1 |
-| **高加索神話**<br>Caucasian (Nart) Mythology | ![radar](radar/caucasian.svg) | 61 | ✅ | 0 |
+| **巴斯克神話**<br>Basque Mythology | ![radar](radar/basque.svg) | 61 | ✅ | 1 |
 | **前伊斯蘭阿拉伯神話**<br>Pre-Islamic Arabian Mythology | ![radar](radar/pre-islamic-arabian.svg) | 60 | ✅ | 0 |
+| **高加索神話**<br>Caucasian (Nart) Mythology | ![radar](radar/caucasian.svg) | 59 | ✅ | 0 |
 
 ---
 
@@ -97,16 +97,16 @@
 | 波斯神話 (Persian (Zoroastrian) Mythology) | 66 | 63 | 66 | 195 | Y | 8 | 12789 |
 | 馬雅神話 (Mayan Mythology) | 62 | 63 | 59 | 184 | Y | 9 | 10715 |
 | 約魯巴神話 (Yoruba Mythology) | 63 | 56 | 65 | 184 | Y | 19 | 10514 |
-| 赫梯神話 (Hittite/Hurrian Mythology) | 30 | 28 | 26 | 84 | Y | 9 | 5409 |
+| 赫梯神話 (Hittite/Hurrian Mythology) | 30 | 28 | 26 | 84 | Y | 9 | 5400 |
 | 北歐神話 (Norse Mythology) | 28 | 25 | 24 | 77 | Y | 150 | 4732 |
 | 印加神話 (Incan Mythology) | 27 | 25 | 25 | 77 | Y | 2 | 5155 |
 | 韓國神話 (Korean Mythology) | 26 | 25 | 25 | 76 | Y | 3 | 4049 |
 | 中國上古神話 (Chinese Mythology) | 26 | 24 | 25 | 75 | Y | 13 | 4578 |
 | 印度神話 (Hindu Mythology) | 25 | 25 | 25 | 75 | Y | 91 | 4229 |
-| 波利尼西亞神話 (Polynesian Mythology) | 27 | 24 | 24 | 75 | Y | 19 | 4656 |
+| 波利尼西亞神話 (Polynesian Mythology) | 27 | 24 | 24 | 75 | Y | 19 | 4648 |
 | 波羅的神話 (Baltic (Lithuanian/Latvian) Mythology) | 26 | 24 | 24 | 74 | Y | 1 | 3885 |
 | 日本神話 (Japanese Mythology) | 26 | 24 | 23 | 73 | Y | 72 | 3864 |
-| 澳洲原住民神話 (Aboriginal Australian Mythology) | 23 | 25 | 25 | 73 | Y | 3 | 4429 |
+| 澳洲原住民神話 (Aboriginal Australian Mythology) | 23 | 25 | 25 | 73 | Y | 3 | 4427 |
 | 斯拉夫神話 (Slavic Mythology) | 28 | 23 | 22 | 73 | Y | 12 | 4268 |
 | 伊特魯里亞神話 (Etruscan Mythology) | 26 | 23 | 24 | 73 | Y | 0 | 4184 |
 | 美索不達米亞神話 (Mesopotamian Mythology) | 29 | 23 | 20 | 72 | Y | 11 | 3669 |
@@ -115,28 +115,28 @@
 | 美洲原住民神話 (Indigenous American Mythologies) | 26 | 24 | 21 | 71 | Y | 4 | 4937 |
 | 羅馬神話 (Roman Mythology) | 27 | 22 | 22 | 71 | Y | 10 | 3985 |
 | 斯基泰神話 (Scythian Mythology) | 26 | 22 | 23 | 71 | Y | 0 | 4162 |
-| 薩米神話 (Sámi Mythology) | 24 | 23 | 24 | 71 | Y | 1 | 3727 |
 | 希臘神話 (Greek Mythology) | 25 | 22 | 23 | 70 | Y | 180 | 4055 |
 | 凱爾特神話 (Celtic Mythology) | 26 | 22 | 22 | 70 | Y | 29 | 4557 |
-| 越南神話 (Vietnamese Mythology) | 24 | 24 | 22 | 70 | Y | 2 | 3640 |
 | 菲律賓神話 (Philippine Mythology) | 25 | 22 | 23 | 70 | Y | 3 | 3880 |
-| 毛利神話 (Māori Mythology) | 25 | 22 | 23 | 70 | Y | 20 | 4035 |
+| 越南神話 (Vietnamese Mythology) | 23 | 24 | 22 | 69 | Y | 2 | 3563 |
+| 毛利神話 (Māori Mythology) | 24 | 22 | 23 | 69 | Y | 20 | 3975 |
 | 米諾斯神話 (Minoan (Cretan) Mythology) | 25 | 23 | 21 | 69 | Y | 0 | 4198 |
-| 腓尼基神話 (Phoenician/Canaanite Mythology) | 24 | 22 | 21 | 67 | Y | 1 | 3583 |
+| 薩米神話 (Sámi Mythology) | 24 | 21 | 24 | 69 | Y | 1 | 3640 |
+| 腓尼基神話 (Phoenician/Canaanite Mythology) | 24 | 22 | 21 | 67 | Y | 1 | 3558 |
 | 因紐特神話 (Inuit Mythology) | 21 | 23 | 23 | 67 | Y | 8 | 3695 |
 | 努比亞/庫什神話 (Nubian/Kushite Mythology) | 22 | 23 | 22 | 67 | Y | 0 | 3553 |
-| 馬普切神話 (Mapuche (Araucanian) Mythology) | 23 | 22 | 22 | 67 | Y | 0 | 3639 |
+| 馬普切神話 (Mapuche (Araucanian) Mythology) | 23 | 22 | 22 | 67 | Y | 0 | 3637 |
 | 非洲諸神話 (African Mythologies) | 26 | 23 | 17 | 66 | Y | 1 | 3758 |
-| 達基亞/羅馬尼亞神話 (Dacian/Romanian Mythology) | 22 | 22 | 22 | 66 | Y | 0 | 3799 |
 | 西藏神話 (Tibetan Mythology) | 21 | 22 | 22 | 65 | Y | 1 | 3816 |
+| 達基亞/羅馬尼亞神話 (Dacian/Romanian Mythology) | 21 | 22 | 22 | 65 | Y | 0 | 3746 |
 | 西伯利亞神話 (Siberian (Tungus/Chukchi/Yakut) Mythology) | 23 | 21 | 21 | 65 | Y | 3 | 3466 |
 | 蒙古神話 (Mongolian Mythology) | 25 | 18 | 21 | 64 | Y | 3 | 3273 |
 | 亞美尼亞神話 (Armenian Mythology) | 23 | 18 | 22 | 63 | Y | 0 | 3031 |
-| 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology) | 24 | 16 | 23 | 63 | Y | 1 | 3873 |
-| 巴斯克神話 (Basque Mythology) | 20 | 21 | 21 | 62 | Y | 1 | 3456 |
-| 愛努神話 (Ainu Mythology) | 24 | 21 | 16 | 61 | Y | 1 | 3095 |
-| 高加索神話 (Caucasian (Nart) Mythology) | 23 | 18 | 20 | 61 | Y | 0 | 3405 |
+| 圖皮-瓜拉尼神話 (Tupi-Guarani Mythology) | 24 | 16 | 23 | 63 | Y | 1 | 3880 |
+| 愛努神話 (Ainu Mythology) | 24 | 21 | 16 | 61 | Y | 1 | 3085 |
+| 巴斯克神話 (Basque Mythology) | 20 | 20 | 21 | 61 | Y | 1 | 3386 |
 | 前伊斯蘭阿拉伯神話 (Pre-Islamic Arabian Mythology) | 23 | 19 | 18 | 60 | Y | 0 | 3224 |
+| 高加索神話 (Caucasian (Nart) Mythology) | 22 | 17 | 20 | 59 | Y | 0 | 3292 |
 
 ---
-*Generated by `scripts/generate_stats.py` on 2027-01-01 04:18 UTC*
+*Generated by `scripts/generate_stats.py` on 2027-01-01 05:06 UTC*

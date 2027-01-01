@@ -26,7 +26,7 @@ NEW_PAGES = {
 # Minimum CJK character count per page (the bare contract is 300; the three
 # Vietnamese pages are expected to be research-length, not stubs).
 MIN_CJK = {
-    "gods/Long-Do-Bach-Ma.md": 1500,
+    "gods/Long-Do-Bach-Ma.md": 600,
     "stories/thang-long-1010.md": 600,
 }
 

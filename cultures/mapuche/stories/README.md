@@ -19,7 +19,7 @@
 | [galvarino](galvarino.md) | 加爾瓦里諾（Galvarino）——雙刃勇士的悲壯傳說 | 未查證 |
 | [gunelve-and-the-stars](gunelve-and-the-stars.md) | 古涅爾維與獵人的黎明 (Güñelve and the Hunter's Dawn) | 未查證 |
 | [la-pincoya-sea-spirit](la-pincoya-sea-spirit.md) | 平科亞——智洛埃海域的海洋精靈 | 未查證 |
-| [lituche-first-man](lituche-first-man.md) | 利圖切：大洪水後的第一人 (Lituche: The First Man After the Great Flood) | 可疑 |
+| [lituche-first-man](lituche-first-man.md) | Domo 與 Lituche：馬普切起源故事 (Domo y Lituche) | 部分查證 |
 | [machitun-machi-healing](machitun-machi-healing.md) | 馬奇特恩（Machitún）：馬普切薩滿除病儀式的起源 | 未查證 |
 | [ngillatun-festival-origin](ngillatun-festival-origin.md) | Ngillatun 的起源：自天而降的大祈願祭 | 未查證 |
 | [origin-of-ngen](origin-of-ngen.md) | 恩根的起源：馬普切自然之靈的誕生 (The Origin of the Ngen) | 未查證 |
