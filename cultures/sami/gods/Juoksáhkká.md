@@ -3,7 +3,7 @@ type: god
 culture: sami
 layer: sourced
 verification: partial
-verified_on: 2026-12-31
+verified_on: 2027-01-01
 ---
 # 尤克薩赫卡 (Juoksáhkká / Juksáhkká)
 

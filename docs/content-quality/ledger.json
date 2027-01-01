@@ -29652,6 +29652,16 @@
     "ref": "RiddoDuottarMuseat, “Olgomusea”（Juksáhkká 與胎兒性別）。<https://rdm.no/no/olgomusea-08/>",
     "status": "added",
     "url": "https://rdm.no/no/olgomusea-08/"
+   },
+   {
+    "ref": "Scheffer, The History of Lapland, 1674 英譯",
+    "status": "開頁確認內容",
+    "url": "https://runeberg.org/hilapland/0137.html"
+   },
+   {
+    "ref": "Wikipedia, Juoksáhkká（引 Holmberg 1915）",
+    "status": "開頁確認內容",
+    "url": "https://en.wikipedia.org/wiki/Juoks%C3%A1hkk%C3%A1"
    }
   ],
   "unsure": [
@@ -37332,11 +37342,15 @@
     "ref": "Wikipedia Uryzmaeg",
     "status": "confirmed",
     "url": "https://en.wikipedia.org/wiki/Uryzmaeg"
+   },
+   {
+    "ref": "Сказания о нартах, 1978，導論與〈阿拉赫扎烏〉（天鏡）",
+    "status": "開頁確認內容",
+    "url": "https://ironau.ru/narty78-araxdzau.html"
    }
   ],
   "unsure": [
-   "牧人與石頭的情節依搜尋摘要（Colarusso 書目頁）",
-   "Setenaya.md 含銀鏡、渡鴉送劍等疑似虛構，需處理並改連結"
+   "牧人與石頭的情節依搜尋摘要（Colarusso 書目頁）"
   ],
   "batch": "AA-suspect-2027-01-01"
  },
@@ -38636,11 +38650,14 @@
     "ref": "Bäckman, Louise 原撰，Juha Pentikäinen 修訂．\"Sami Religion\"．*Encyclopedia of Religion*：https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/sami-religion",
     "status": "opened",
     "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/sami-religion"
+   },
+   {
+    "ref": "Metsähallitus (Luontoon.fi), Äkässaivo and Seitapahta",
+    "status": "開頁確認內容",
+    "url": "https://www.luontoon.fi/en/articles/akassaivo-and-seitapahta"
    }
   ],
-  "unsure": [
-   "stories/saivu-paradise.md 與本頁主題重疊且內容多無據，建議另行查證"
-  ],
+  "unsure": [],
   "batch": "AA-suspect-2027-01-01"
  },
  {
