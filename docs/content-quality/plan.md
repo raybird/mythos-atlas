@@ -13,7 +13,7 @@
 
 ## Frontmatter
 
-每個內容頁開頭（各目錄的 `README.md`、`00-index.md` 除外）：
+frontmatter 之後的第一個非空行是 H1。每個內容頁開頭（各目錄的 `README.md`、`00-index.md` 除外）：
 
 ```yaml
 ---
@@ -33,7 +33,8 @@ verified_on: 2027-01-01
 | `verification` | `unverified`／`suspect`／`partial`／`reviewed` | 只有資料層，必填 |
 | `verified_on` | `YYYY-MM-DD` | 只有 `partial`、`reviewed`，必填 |
 
-- `unverified` 沒查過；`suspect` 已知可疑、尚未查；`partial` 只查過主要敘述；`reviewed` 逐頁查證過，但部分書目可能只確認存在，限度見 `ledger.json`。
+- `unverified` 沒查過；`suspect` 已知可疑、尚未查；`partial` 查證過主要內容，仍有未核對的部分；`reviewed` 逐頁查證過，查證紀錄沒有留下未解的疑點，部分書目可能只確認存在。資料層各頁的限度見 `ledger.json`。
+- 初次標示：`ledger.json` 判 fixed 的頁，`unsure` 為空標 `reviewed`，不為空標 `partial`；可疑清單優先標 `suspect`；其餘（含新的文化總覽）標 `unverified`。
 - 標題不放進 frontmatter，一律取 H1，避免兩處不一致。
 - 初次標示後，frontmatter 就是查證狀態的唯一依據；`ledger.json` 保留為歷次紀錄。
 
@@ -45,11 +46,7 @@ H1 下方加一行：
 > **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 ```
 
-書目標題改成 `延伸閱讀（AI 列出，未查證）`，標題層級不變。先前查證過的頁面，書目標題維持原樣，提示行改為：
-
-```markdown
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
-```
+書目標題一律是 `延伸閱讀（AI 列出，未查證）`，標題層級不變；查證紀錄保留在 `ledger.json`，不在頁面上另作區分。
 
 ## 執行步驟
 

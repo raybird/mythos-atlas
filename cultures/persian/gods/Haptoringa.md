@@ -63,6 +63,7 @@ verification: unverified
 - **Hvare-khshaeta（赫瓦雷·赫沙埃塔）** — 太陽神，星象體系的正中光源。參見 [Hvare-khshaeta](Hvare-khshaeta.md)。
 - **Mah（瑪赫）** — 月神，與太陽、主星共同組成天界測時機構。參見 [Mah](Mah.md)。
 - **Angra Mainyu（安格拉·曼紐）** — 惡靈，自北方裂口入侵，哈普托·伊林加所正面鎮守的方向。參見 [Angra-Mainyu](Angra-Mainyu.md)。
+- 本站關聯條目：[韓國七星神與北斗信仰跨文化比較](../../korean/comparisons/韓國七星神與北斗信仰跨文化比較.md)、[astral-myths 星座神話分析](../../../analyses/astral-myths-stars-constellations.md)、[昴宿七星姊妹比較](../../../analyses/pleiades-seven-sisters-cross-cultural.md)
 
 ## 出現在
 
@@ -81,4 +82,3 @@ verification: unverified
 - Sun Xiaochun & Jacob Kistemaker, *The Chinese Sky during the Han: Constellating Stars and Society*（Leiden: Brill, 1997）
 - Clive L. N. Ruggles (ed.), *Handbook of Archaeoastronomy and Ethnoastronomy*（New York: Springer, 2015）
 - Michael Stausberg & Yuhan Vevaina (eds.), *The Wiley-Blackwell Companion to Zoroastrianism*（Chichester: Wiley-Blackwell, 2015）
-- 本站關聯條目：[韓國七星神與北斗信仰跨文化比較](../../korean/comparisons/韓國七星神與北斗信仰跨文化比較.md)、[astral-myths 星座神話分析](../../../analyses/astral-myths-stars-constellations.md)、[昴宿七星姊妹比較](../../../analyses/pleiades-seven-sisters-cross-cultural.md)

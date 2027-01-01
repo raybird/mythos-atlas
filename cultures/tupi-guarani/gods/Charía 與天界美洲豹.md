@@ -71,6 +71,7 @@ Apapocúva-Guaraní 的一組敘事為這個結構補上了動機。天界雙生
 - [Anhanga](Anhanga.md)——同為美洲豹形象，但作用於森林與人群，方向與 Charía 相反
 - [Tupa](Tupa.md)——雷神／暴雨與洪水之力，在「世界如何被毀滅」的層面與天界捕食者共構宇宙循環
 - [Monan](Monan.md)——世界之火；蝕相的暫時性之所以成立，正因為日月並未真的死亡
+- 見本專案 [analyses/eclipse-myths.md](../../../analyses/eclipse-myths.md) 之全球蝕相神話分類；本頁「藍色皮毛」與「Antares／Aldebaran 為其雙眼」兩說**未見於上述早期文獻**，僅作為二十世紀巴西通俗傳統記錄。
 
 ## 出現在
 
@@ -91,4 +92,3 @@ Apapocúva-Guaraní 的一組敘事為這個結構補上了動機。天界雙生
 - Clastres, Pierre．"Ethnographie des Indiens Guayaki (Paraguay-Brésil)"．*Journal de la Société des américanistes*, vol. 57, no. 2, 1968, pp. 117–140——Guarani 宇宙論與動物崇拜的田野材料
 - *Huarochirí Manuscript*（Francisco de Ávila, c.1598；B Hamilton, *The Huarochirí Manuscript*, 1979）——安地斯 Guaybus 對照
 - Lemaire, Célestin（Guarani 自述的編纂者）．"The Guarani"．*Handbook of South American Indians* vol. 3, 1948 相關章節註記所引——美洲豹之危險與亡者世界之關聯
-- 見本專案 [analyses/eclipse-myths.md](../../../analyses/eclipse-myths.md) 之全球蝕相神話分類；本頁「藍色皮毛」與「Antares／Aldebaran 為其雙眼」兩說**未見於上述早期文獻**，僅作為二十世紀巴西通俗傳統記錄。

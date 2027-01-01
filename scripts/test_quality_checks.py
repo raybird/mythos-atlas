@@ -32,7 +32,7 @@ class TestPageRules(unittest.TestCase):
         self.assertEqual(q.check_page('cultures', text, synthesis=True), [])
 
     def test_labels_and_unverified_reading_list_do_not_count(self):
-        text = ('---\ntype: analysis\nlayer: synthesis\n---\n# 題\n\n' + q.page_meta.NOTICE_UNVERIFIED
+        text = ('---\ntype: analysis\nlayer: synthesis\n---\n# 題\n\n' + q.page_meta.NOTICE
                 + '\n\n' + '神' * 1990 + '\n## ' + q.page_meta.UNVERIFIED_HEADING + '\n\n- ' + '書' * 100)
         self.assertEqual(rules('analyses', text), {'short'})
 

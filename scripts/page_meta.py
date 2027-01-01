@@ -2,8 +2,10 @@
 """內容頁的 frontmatter、分層與共用常數。規則見 docs/content-quality/plan.md。"""
 
 import datetime
+import posixpath
 import re
 from pathlib import Path
+from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -14,15 +16,16 @@ DATED = ('partial', 'reviewed')
 FIELDS = ('type', 'culture', 'layer', 'verification', 'verified_on')
 SKIP_NAMES = ('README.md', '00-index.md')
 
-NOTICE_UNVERIFIED = '> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。'
-NOTICE_CHECKED = '> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。'
-NOTICES = (NOTICE_UNVERIFIED, NOTICE_CHECKED)
+NOTICE = '> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。'
 
 UNVERIFIED_HEADING = '延伸閱讀（AI 列出，未查證）'
 # 舊書目標題與發想層的未查證標題都認得；group(1) 是標題文字
 REF_HEADING = re.compile(
     r'^#{2,4}\s*(參考文獻|參考來源|參考資料|References|Sources|Bibliography|'
     + re.escape(UNVERIFIED_HEADING) + r')\s*$', re.M)
+
+# Markdown 行內連結；目的地可含一層成對括號
+MD_LINK = re.compile(r'\[([^\]]*)\]\(((?:[^()\n]|\([^()\n]*\))+)\)')
 
 FRONTMATTER = re.compile(r'\A---[ \t]*\r?\n((?:(?!---[ \t]*\r?$)[^\n]*\n)*?)---[ \t]*(?:\r?\n|\Z)', re.M)
 
@@ -78,26 +81,63 @@ def content_pages(root=ROOT):
     return sorted(found)
 
 
+def h1_match(text):
+    """本文第一個非空行若是 H1 就回傳比對結果（位置相對於全文），否則 None。
+
+    只認這一行，程式碼範例裡的 `#` 不會被當成標題。
+    """
+    block, body = split_frontmatter(text)
+    start = len(block) + len(body) - len(body.lstrip('\r\n \t'))
+    return re.compile(r'#[ \t]+([^\r\n]*[^ \t\r\n])[ \t]*(?=\r?\n|\Z)').match(text, start)
+
+
 def h1(text):
-    """第一個 H1 的文字；沒有時回傳空字串。"""
-    m = re.search(r'^#[ \t]+(.+?)[ \t\r]*$', split_frontmatter(text)[1], re.M)
+    """H1 的文字；第一個非空行不是 H1 時回傳空字串。"""
+    m = h1_match(text)
     return m.group(1) if m else ''
 
 
 def plain_body(text):
     """去掉 frontmatter 與提示行。"""
     body = split_frontmatter(text)[1]
-    return '\n'.join(line for line in body.split('\n') if line.rstrip() not in NOTICES)
+    return '\n'.join(line for line in body.split('\n') if line.rstrip() != NOTICE)
+
+
+def ref_sections(body):
+    """每個書目區塊的內容：標題下到同級或更高級標題之前。"""
+    for mark in REF_HEADING.finditer(body):
+        level = len(mark.group(0)) - len(mark.group(0).lstrip('#'))
+        rest = body[mark.end():]
+        end = re.search(rf'^#{{1,{level}}}[ \t]', rest, re.M)
+        yield rest[:end.start()] if end else rest
+
+
+def synthesis_sources(rel, body):
+    """書目區塊中指向發想層的站內連結。"""
+    found = []
+    for section in ref_sections(body):
+        for m in MD_LINK.finditer(section):
+            target = unquote(m.group(2).split('#')[0].split('?')[0].strip().strip('<>'))
+            if '://' in target:
+                continue
+            parts = posixpath.normpath(posixpath.join(posixpath.dirname(rel), target)).split('/')
+            if 'analyses' in parts or 'comparisons' in parts:
+                found.append(m.group(2))
+    return found
 
 
 def validate(rel, text):
-    """回傳內容頁的 frontmatter 與提示行問題清單。"""
+    """回傳內容頁的問題清單：檔名、frontmatter、H1、提示行、書目。"""
     info = page_info(rel)
     block, body = split_frontmatter(text)
-    if not block:
-        return ['缺少 frontmatter']
-    meta = parse(text)[0]
     problems = []
+    if '|' in rel:
+        problems.append('檔名不可含直線符號「|」，索引表格會被切開')
+    if not block:
+        return problems + ['缺少 frontmatter']
+    meta = parse(text)[0]
+    if not h1_match(text):
+        problems.append('frontmatter 之後的第一個非空行必須是 H1')
     keys = [line.partition(':')[0].strip() for line in block.splitlines()[1:-1] if line.strip()]
     for key in sorted(set(keys)):
         if key not in FIELDS:
@@ -123,8 +163,14 @@ def validate(rel, text):
         problems.append('只有 partial、reviewed 能填 verified_on')
     if info['layer'] == 'synthesis':
         lines = [line.rstrip() for line in body.split('\n') if line.strip()]
-        if len(lines) < 2 or not lines[0].startswith('# ') or lines[1] not in NOTICES:
+        if len(lines) < 2 or lines[1] != NOTICE:
             problems.append('發想層的 H1 下方要有「AI 彙整發想」提示行')
+        for m in REF_HEADING.finditer(body):
+            if m.group(1) != UNVERIFIED_HEADING:
+                problems.append(f'發想層的書目標題要用「{UNVERIFIED_HEADING}」，不能用「{m.group(1)}」')
+    else:
+        for target in synthesis_sources(rel, body):
+            problems.append(f'書目區塊不可引用發想層頁面：{target}')
     return problems
 
 

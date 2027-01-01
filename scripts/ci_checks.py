@@ -12,7 +12,8 @@ Checks:
   5. Regeneration safety — generated files cannot silently delete manual content
   6. Content quality — length, reference count, garbled names, near-duplicates,
      case-only filename collisions (see quality_checks.py)
-  7. Frontmatter — every content page is labelled (see page_meta.py)
+  7. Page rules — frontmatter, H1, synthesis notice, sourced pages do not cite
+     synthesis pages (see page_meta.py)
   8. Indexes — generated indexes are up to date (see build_indexes.py)
 """
 
@@ -59,9 +60,7 @@ def warn(msg):
     print(f'  [WARN] {msg}')
 
 
-# Markdown inline link. The destination may itself contain one level of
-# balanced parentheses (e.g. 大洪水(神族戰爭淹沒).md), which CommonMark allows.
-MD_LINK = re.compile(r'\[([^\]]*)\]\(((?:[^()\n]|\([^()\n]*\))+)\)')
+MD_LINK = page_meta.MD_LINK
 
 
 # ── 1. Format Validation ───────────────────────────────────────────
@@ -284,7 +283,12 @@ def check_frontmatter():
 
 
 def check_indexes():
-    for rel_path in build_indexes.stale(ROOT):
+    try:
+        stale = build_indexes.stale(ROOT)
+    except build_indexes.MarkerError as e:
+        err(str(e))
+        return
+    for rel_path in stale:
         err(f'{rel_path}: 索引過期，執行 python3 scripts/build_indexes.py --write')
 
 

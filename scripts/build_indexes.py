@@ -4,6 +4,9 @@
 Usage:
   python3 scripts/build_indexes.py          # 檢查是否過期
   python3 scripts/build_indexes.py --write  # 寫入
+
+目錄 README 與 analyses/README.md 只改寫 INDEX_START／INDEX_END 標記之間的內容。
+檔案存在但沒有標記時報錯，不覆寫。其他索引檔整份都是產生的。
 """
 
 import json
@@ -18,9 +21,13 @@ SECTIONS = {'gods': '神祇', 'stories': '故事', 'comparisons': '跨文化比�
 STATUS = {'unverified': '未查證', 'suspect': '可疑', 'partial': '部分查證', 'reviewed': '已查證'}
 COUNT_LINES = {'gods': '位神祇', 'stories': '則故事', 'comparisons': '篇比較'}
 
-TABLE_LINE = re.compile(r'^\|')
-LIST_LINK = re.compile(r'^- \[[^\]]*\]\([^)/]+\.md\)\s*$')
-OLD_FOOTER = re.compile(r'^\*(Auto-generated|Updated) on [^*]*\*$')
+START = '<!-- INDEX_START -->'
+END = '<!-- INDEX_END -->'
+REGION = re.compile(rf'^{START}$.*?^{END}$', re.M | re.S)
+
+
+class MarkerError(Exception):
+    pass
 
 
 def link(filename):
@@ -35,16 +42,17 @@ def cell(text):
     return text.replace('|', '\\|')
 
 
-def handwritten(text, generated):
-    """回傳 (索引內容之前, 之後) 的手寫行；H1、分隔線、舊時間戳記與索引本身不算。"""
-    before, after, seen = [], [], False
-    for line in text.split('\n'):
-        stripped = line.strip()
-        if any(p.match(stripped) for p in generated):
-            seen = True
-        elif not (stripped.startswith('# ') or stripped == '---' or OLD_FOOTER.match(stripped)):
-            (after if seen else before).append(line.rstrip())
-    return '\n'.join(before).strip('\n'), '\n'.join(after).strip('\n')
+def with_region(root, rel, header, table):
+    """把 table 放進標記之間；檔案不存在時整份建立。"""
+    region = f'{START}\n{table}\n{END}'
+    path = root / rel
+    if not path.exists():
+        return compose(header, region)
+    text = read(path)
+    if (len(re.findall(rf'^{START}$', text, re.M)) != 1 or len(re.findall(rf'^{END}$', text, re.M)) != 1
+            or not REGION.search(text)):
+        raise MarkerError(f'{rel}: 需要各一行、依序的 {START} 與 {END}；請把產生的內容用標記框起來（不覆寫）')
+    return REGION.sub(lambda m: region, text)
 
 
 def compose(*parts):
@@ -76,8 +84,7 @@ def directory_index(root, culture, name, section, pages):
             row += f' {STATUS.get(page["meta"].get("verification"), STATUS["unverified"])} |'
         rows.append(row)
     rel = f'cultures/{culture}/{section}/README.md'
-    before, after = handwritten(read(root / rel), [TABLE_LINE])
-    return rel, compose(f'# {name} — {SECTIONS[section]}', before, '\n'.join(rows), after)
+    return rel, with_region(root, rel, f'# {name} — {SECTIONS[section]}', '\n'.join(rows))
 
 
 def analysis_indexes(root, pages):
@@ -88,8 +95,7 @@ def analysis_indexes(root, pages):
         title = cell(page['title'])
         rows.append(f'| [{filename[:-3]}]({link(filename)}) | {title} |')
         numbered.append(f'| {i} | {filename} | {title} |')
-    before, after = handwritten(read(root / 'analyses' / 'README.md'), [TABLE_LINE, LIST_LINK])
-    yield 'analyses/README.md', compose('# 分析文章目錄', before, '\n'.join(rows), after)
+    yield 'analyses/README.md', with_region(root, 'analyses/README.md', '# 分析文章目錄', '\n'.join(rows))
     yield 'analysis-index.md', compose(
         f'# 已分析母題索引（{len(pages)} 篇）',
         '> 由 `scripts/build_indexes.py` 產生，請勿手改。此索引供排程任務快速查詢，避免重複分析。',
@@ -132,9 +138,9 @@ def verification_report(names, pages):
         '# 查證進度',
         '> 由 `scripts/build_indexes.py` 依各頁 frontmatter 產生，請勿手改。',
         '## 狀態的意思',
-        '- **未查證**：沒查過。\n- **可疑**：已知可疑，尚未查。\n- **部分查證**：只查過主要敘述。\n'
-        '- **已查證**：逐頁查證過，但部分書目可能只確認存在、沒有核對內文；'
-        '各頁的限度見 [查證紀錄](../docs/content-quality/ledger.json)。',
+        '- **未查證**：沒查過。\n- **可疑**：已知可疑，尚未查。\n- **部分查證**：查證過主要內容，仍有未核對的部分。\n'
+        '- **已查證**：逐頁查證過，查證紀錄沒有留下未解的疑點；部分書目可能只確認存在。',
+        '資料層各頁的限度見 [查證紀錄](../docs/content-quality/ledger.json)。',
         '## 資料層',
         '\n'.join(head + rows),
         '## 發想層',
@@ -183,9 +189,11 @@ def expected(root=page_meta.ROOT):
                       row, block.group(0), flags=re.M)
 
     def total(block):
-        # 只更新總數那一行；清單與「及另外 N 篇」不動
+        # 只更新總數與「及另外 N 篇」；清單本身不動
         count = len(by_dir.get('analyses', []))
-        return re.sub(r'(?m)^(>[^\n]*共 )\d+( 篇)', rf'\g<1>{count}\g<2>', block.group(0), count=1)
+        text = re.sub(r'(?m)^(>[^\n]*共 )\d+( 篇)', rf'\g<1>{count}\g<2>', block.group(0), count=1)
+        listed = set(re.findall(r'(?m)^- \[.*\]\((analyses/.+\.md)\)[ \t]*$', text))
+        return re.sub(r'(?m)^(\.\.\. 及另外 )\d+( 篇)', rf'\g<1>{count - len(listed)}\g<2>', text)
 
     readme = read(root / 'README.md')
     if readme:
@@ -208,8 +216,13 @@ def main():
         print(__doc__)
         return 2
     root = page_meta.ROOT
+    try:
+        wanted = expected(root)
+    except MarkerError as e:
+        print(e)
+        return 1
     changed = []
-    for rel, text in sorted(expected(root).items()):
+    for rel, text in sorted(wanted.items()):
         if read(root / rel) != text:
             changed.append(rel)
             if write:

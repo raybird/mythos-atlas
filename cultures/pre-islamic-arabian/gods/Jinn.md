@@ -55,6 +55,7 @@ El-Sulaiman 收錄的另一支傳統說，卡巴拉（Kaaba）原是精靈的聚
 - **Shayātīn（薩旦群）** — 前伊斯蘭的精靈總稱之一，亦譯「污穢者」
 - **Solomon（所羅門）與 Bilqis（示巴女王）** — 精靈唯一一次以「僱傭」身分介入歷史
 - **出現在：** 《古蘭經》4:117、6:100、6:112、7:3、7:43、7:70-72、15:61、18:98-102、21:103、27:38-40、55:27-45、72；Ibn Hisham《聖傳》；al-Ṭabarī《歷史》；al-Masudi《黃金草原》；al-Jāḥiẓ《動物之書》；Ibn Qutayba《詩與詩人》
+- 本庫相關頁面：[精靈Jinn與跨文化不可見存在比較](../comparisons/前伊斯蘭阿拉伯精靈信仰與跨文化不可見存在比較.md)、[詩人與詩靈Jinn](../stories/詩人與詩靈Jinn.md)
 
 ## 參考文獻
 
@@ -71,4 +72,3 @@ El-Sulaiman 收錄的另一支傳統說，卡巴拉（Kaaba）原是精靈的聚
 - Juliette L. Harunaga, “Jinn: From the Qurʾān to the Pre-Islamic Period,” in *Animal Spirits* (Brill, 2002)
 - Joseph Nave & Jean Larivaille, *Essai sur le parler magien des Hobâra de Yemen* (1994)
 - Ibn Taymiyya《論精靈》（al-Radd ʿalā man qāla bi-jinn wa-shayṭān wa-lay ṣaddaqahum）— 改革派對精靈占卜的系統批判
-- 本庫相關頁面：[精靈Jinn與跨文化不可見存在比較](../comparisons/前伊斯蘭阿拉伯精靈信仰與跨文化不可見存在比較.md)、[詩人與詩靈Jinn](../stories/詩人與詩靈Jinn.md)

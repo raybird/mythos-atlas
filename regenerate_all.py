@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Regenerate culture and theme markdown files from _catalog.json."""
+"""Regenerate culture overviews and the two index files from _catalog.json.
+
+Theme pages are maintained by hand and are not generated.
+"""
 import argparse, json, os, sys
 
 sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), "scripts"))
@@ -48,19 +51,6 @@ def generate_culture_md(cat):
     return "".join(lines)
 
 
-def generate_theme_md(th):
-    lines = [
-        f"# {th['name']}\n",
-        f"## {th['name_en']}\n\n",
-        f"## 涉及文化\n\n",
-    ]
-    for c in th["cultures_covered"]:
-        lines.append(f"- {c}\n")
-    lines.append(f"\n## 關鍵觀察\n\n{th['key_observations']}\n\n")
-    lines.append(f"\n---\n*Generated on 2026-06-20 from _catalog.json*\n")
-    return "".join(lines)
-
-
 def generate_cultures_index(catalog):
     entries = []
     for cat in catalog["cultures"]:
@@ -99,8 +89,6 @@ def generated_files(catalog):
     files = []
     for cat in catalog["cultures"]:
         files.append((f"cultures/{cat['id']}/index.md", generate_culture_md(cat)))
-    for th in catalog["themes"]:
-        files.append((f"themes/{th['id']}.md", generate_theme_md(th)))
     files.append(("cultures/00-index.md", generate_cultures_index(catalog)))
     files.append(("themes/00-index.md", generate_themes_index(catalog)))
     return files
@@ -127,7 +115,13 @@ def orphan_lines(generated, current):
 
 def missing_lines(generated, current):
     cur = {norm(line) for line in current if norm(line)}
-    return [line for line in generated if norm(line) and norm(line) not in cur]
+    return [line for line in generated if norm(line) and norm(line) not in cur
+            and not (current and is_footer(line))]
+
+
+def is_footer(line):
+    """產生器的頁尾；人工改寫過的頁面沒有它，不必補回去。"""
+    return norm(line).startswith("*Generated on ")
 
 
 def merge_lines(generated, current):
@@ -143,7 +137,7 @@ def merge_lines(generated, current):
     positions = {}
     for line in generated:
         key = norm(line)
-        if not key or key in current_keys:
+        if not key or key in current_keys or (current and is_footer(line)):
             continue
         section = generated_by_section.get(key)
         pos = len(current)

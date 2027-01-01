@@ -81,6 +81,7 @@ Zilipuri 的案例同時是理解「千神之邦」赫梯神系的另一把鑰�
 - **Iyarri（伊亞里）** — 戰神，其哈梯前身 Wurunkatte 與 Zilipuri 同見於哈梯神名層。參見 [Iyarri](Iyarri.md)。
 - **Istanu（伊斯坦努）** — 太陽神，哈梯太陽女神 Eštan 的赫梯化形態，神名層積的另一標本。參見 [Istanu](Istanu.md)。
 - **Tarhunna（塔爾渾納）** — 風暴神，安尼塔詛咒哈圖沙所呼喚的執行神。參見 [Tarhunna](Tarhunna.md)。
+- 本站關聯條目：[〈安尼塔與哈圖沙的詛咒〉](../stories/anitta-hattusa-curse.md)、[千神之邦比較](../comparisons/thousand-gods-religious-syncretism.md)、[Pirwa](Pirwa.md)、[Šuwaliyat](Šuwaliyat.md)
 
 ## 出現在
 
@@ -101,4 +102,3 @@ Zilipuri 的案例同時是理解「千神之邦」赫梯神系的另一把鑰�
 - Calvert Watkins, *How to Kill a Dragon: Aspects of Indo-European Poetics*（New York: Oxford University Press, 1995）
 - Annelies Kammenhuber, "Hattisch," in *Reallexikon der Assyriologie und Vorderasiatischen Archäologie*, Bd. 4（Berlin: de Gruyter, 1972–75）
 - Gernot Wilhelm, *The Hurrians*（Warminster: Aris & Phillips, 1989）
-- 本站關聯條目：[〈安尼塔與哈圖沙的詛咒〉](../stories/anitta-hattusa-curse.md)、[千神之邦比較](../comparisons/thousand-gods-religious-syncretism.md)、[Pirwa](Pirwa.md)、[Šuwaliyat](Šuwaliyat.md)

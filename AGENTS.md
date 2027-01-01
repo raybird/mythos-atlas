@@ -39,11 +39,13 @@ verified_on: 2027-01-01
 | `verification` | `unverified`／`suspect`／`partial`／`reviewed` | 只有資料層，必填 |
 | `verified_on` | `YYYY-MM-DD` | 只有 `partial`、`reviewed`，必填 |
 
-`unverified` 沒查過；`suspect` 已知可疑、尚未查；`partial` 只查過主要敘述；`reviewed` 逐頁查證過（部分書目可能只確認存在）。標題一律取 H1。
+`unverified` 沒查過；`suspect` 已知可疑、尚未查；`partial` 查證過主要內容，仍有未核對的部分；`reviewed` 逐頁查證過，查證紀錄沒有留下未解的疑點（部分書目可能只確認存在）。資料層各頁的限度見 `docs/content-quality/ledger.json`。
+
+標題一律取 H1；frontmatter 之後的第一個非空行必須是 H1。檔名不可含 `|`。
 
 - 新頁面自己寫 frontmatter；新的資料層頁面沒查證就填 `unverified`。
 - 查證一頁後更新 `verification` 與 `verified_on`。
-- 新增、改名、刪除頁面，或改了 H1、frontmatter 後，執行 `python3 scripts/build_indexes.py --write`。
+- 新增、改名、刪除頁面，或改了 H1、frontmatter 後，執行 `python3 scripts/build_indexes.py --write`。目錄 README 只有 `<!-- INDEX_START -->`／`<!-- INDEX_END -->` 之間會被改寫，手寫內容放在標記外。
 
 ### 發想層的提示行
 
@@ -53,11 +55,7 @@ H1 下方加一行：
 > **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 ```
 
-列書目不是必要的；要列就用標題 `## 延伸閱讀（AI 列出，未查證）`。書目先前查證過的頁面，維持原標題，提示行用：
-
-```markdown
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
-```
+列書目不是必要的；要列就用標題 `## 延伸閱讀（AI 列出，未查證）`，不可用「參考文獻」等一般書目標題。
 
 ## 擴充方向優先級
 
@@ -160,7 +158,8 @@ H1 下方加一行：
 
 ### CI 檢查（`python3 scripts/ci_checks.py`）
 
-- 標題層級、站內連結、孤兒檔案、frontmatter、發想層提示行、索引是否過期。
+- 標題層級、站內連結、孤兒檔案、索引是否過期。
+- 每頁的 frontmatter、H1、檔名；發想層的提示行與書目標題；資料層書目區塊不可連到 `analyses/` 或 `comparisons/`。
 - 資料層的參考文獻區塊（`gods/`、`stories/`、`themes/`）。
 - 內容品質（`scripts/quality_checks.py`）：
 
@@ -196,6 +195,8 @@ H1 下方加一行：
 ```
 
 ## 新增主題標準
+
+主題頁 `themes/<id>.md` 手寫維護，`regenerate_all.py` 只由 catalog 產生 `themes/00-index.md`。新增主題時兩邊都要加。
 
 ```json
 {

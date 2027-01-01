@@ -3845,20 +3845,6 @@
       "order": 116
     },
     {
-      "id": "thunder-cross-cultural-combined",
-      "name": "五大風暴神跨文化傳奇",
-      "name_en": "Five Great Storm Gods: Cross-Cultural Legends",
-      "cultures_covered": [
-        "Caucasian",
-        "Greek",
-        "Norse",
-        "Hindu",
-        "Slavic"
-      ],
-      "key_observations": "五大風暴神（北歐 Thor、希臘 Zeus、吠陀 Indra、斯拉夫 Perun、高加索 Wacilla/Mardagan/Uastyrdzhi）的跨文化傳奇：皆手持雷電武器、乘戰車/公羊/白象、與混沌之蛇交戰、與雨水與農業豐收相關，源自印歐祖神 *Perkʷunos。",
-      "order": 117
-    },
-    {
       "id": "resurrection-myths",
       "name": "死而復生：救贖與重生的神話原型",
       "name_en": "Resurrection and Rebirth Myths",
@@ -4061,20 +4047,6 @@
       ],
       "key_observations": "跨文化普遍存在「黃金—白銀—青銅—黑鐵」的退化敘事與循環時間觀。印度四Yuga(864萬年→43.2萬年遞減)、希臘赫西俄德五時代、馬雅五太陽紀、北歐諸神黃昏後的再生、波斯九千年世界周期、伊特魯里亞萬年期——共同揭示人類對時間退化與循環復興的原型認知。關鍵區別：線性vs循環vs螺旋時間觀的文明偏好，及其與社會階層、王權正當性的關聯。",
       "order": 127
-    },
-    {
-      "id": "great-flood-cross-cultural-combined",
-      "name": "大洪水回聲：五大文明的滅世之水與新生傳奇",
-      "name_en": "Great Flood Echoes: Deluge and Rebirth Across Five Civilizations",
-      "cultures_covered": [
-        "Mesopotamian",
-        "Greek",
-        "Chinese",
-        "Indian",
-        "Norse"
-      ],
-      "key_observations": "大洪水母題在美索不達米亞、希臘、中國、印度與北歐五個文明中反覆出現，共享「滅世之水、倖存種子、新生開始」的基本骨架，卻在洪水緣起、倖存方式與事後象徵上各異：美索不達米亞與希臘以神警告倖存者建造舟船，中國以禹治水疏導，印度以魚神拖船倖存，北歐則以優米爾之血淹沒世界，僅貝爾格米爾一對祖先倖存。此母題顯示水既是毀滅者也是淨化者，是人類最深刻的跨文化記憶之一。",
-      "order": 128
     }
   ]
 }
