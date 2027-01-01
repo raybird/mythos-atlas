@@ -19451,7 +19451,7 @@
  {
   "file": "cultures/inuit/gods/Angakkuq.md",
   "verdict": "fixed",
-  "reason": "改寫入巫與儀式內容",
+  "reason": "改寫入巫與儀式內容　2027-01-02 補入薩滿起源的兩種說法與 Issitôq 助靈。",
   "replacement": "",
   "errors_found": [
    "「被內部怪獸吞噬再生」「靈魂之眼／第三隻眼」無據",
@@ -19479,13 +19479,15 @@
     "url": "https://www.jstor.org/stable/j.cttq4857"
    }
   ],
-  "unsure": [],
+  "unsure": [
+   "Issitôq 助靈圖說的頁碼依掃描文字推定，未看書影"
+  ],
   "batch": "round4"
  },
  {
   "file": "cultures/inuit/gods/Inuit-Spirit-Pantheon.md",
   "verdict": "fixed",
-  "reason": "刪除虛構神名並改寫",
+  "reason": "刪除虛構神名並改寫　2027-01-02 補入 Bilby 附錄記的四個靈。",
   "replacement": "",
   "errors_found": [
    "日月追逐方向顛倒（寫成太陽追月亮）",
@@ -19511,7 +19513,8 @@
    }
   ],
   "unsure": [
-   "日月故事的冒犯情節各版本不同"
+   "日月故事的冒犯情節各版本不同",
+   "Bilby 附錄的頁碼依掃描文字推定，未看書影"
   ],
   "batch": "round4"
  },
@@ -48657,5 +48660,706 @@
    "情節五與警告的內容依網站摘錄的《Hittite Myths》譯文，未與原書核對"
   ],
   "batch": "AG-hittite-2027-01-02"
+ },
+ {
+  "file": "cultures/inuit/gods/Ataksak.md",
+  "verdict": "withdraw",
+  "reason": "名稱真實，但唯一查到的一手材料是 Bilby 附錄的一小段（維基另列幾本百科，未讀），不足以寫成一頁；原頁的女神、創世、格陵蘭等內容都沒有依據；替代頁目前沒有提到此名，是否補入由主 session 決定　查證時留下的材料：Bilby 1923 附錄（pp. 268–269，巴芬島）：Atakśak（掃描作 Ataksdk）住在天上，形如球，自身帶著喜悅、是賜喜者；薩滿召請時以光球形象到來，衣上掛許多明亮的護符串，被視為善靈。原文用男性代名詞 he。",
+  "replacement": "cultures/inuit/gods/Inuit-Spirit-Pantheon.md",
+  "errors_found": [
+   "把男性代名詞的天靈寫成女性創造神",
+   "地域誤作格陵蘭，出處是巴芬島",
+   "穿越天空通道、與極晝極夜的關係、Sila 互補、跨文化表均無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Bilby, Julian W. Among Unknown Eskimo. London: Seeley, Service; Philadelphia: J. B. Lippincott, 1923. Appendix \"Eskimo Deities\", pp. 265–270（巴芬島）",
+    "status": "開頁確認內容（archive.org 掃描文字）",
+    "url": "https://archive.org/details/amongunknowneski00bilb"
+   },
+   {
+    "ref": "Rasmussen, Myths and Legends from Greenland (1921)",
+    "status": "removed：查不到 Ataksak；此書名與出版資訊未確認",
+    "url": ""
+   },
+   {
+    "ref": "Ostermann, The Alaska Eskimos (1942)",
+    "status": "removed：阿拉斯加材料，與本頁無關",
+    "url": ""
+   },
+   {
+    "ref": "Saladin d'Anglure 1994",
+    "status": "removed：與本頁主題無關",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AH-inuit-2027-01-02"
+ },
+ {
+  "file": "cultures/inuit/gods/Eeyeekalduk.md",
+  "verdict": "withdraw",
+  "reason": "只查到 Bilby 附錄的一小段（原拼 Eeyeekadluk）；「醫藥大神」、薩滿上界會診等整套敘述是編造的，Boas《The Central Eskimo》查無此名；替代頁目前沒有提到此名，是否補入由主 session 決定　查證時留下的材料：Bilby 1923 附錄（p. 265，巴芬島）：Eeyeekadluk 住在陸上，外形像矮小男子，眼睛頗大、黑臉、腿很短，眼神嚇人，住在石屋；是善靈，會設法治病。",
+  "replacement": "cultures/inuit/gods/Inuit-Spirit-Pantheon.md",
+  "errors_found": [
+   "稱 Boas 1888 有原始記錄（全文檢索無此名）",
+   "上界會診、核可治癒、授權薩滿的制度均無依據",
+   "拼法 Eeyeekalduk 應是 Eeyeekadluk 的訛傳（推測）"
+  ],
+  "refs": [
+   {
+    "ref": "Bilby, Julian W. Among Unknown Eskimo. London: Seeley, Service; Philadelphia: J. B. Lippincott, 1923. Appendix \"Eskimo Deities\", pp. 265–270（巴芬島）",
+    "status": "開頁確認內容（archive.org 掃描文字）",
+    "url": "https://archive.org/details/amongunknowneski00bilb"
+   },
+   {
+    "ref": "Boas, The Central Eskimo (1888) 作為本靈出處",
+    "status": "removed：全文無此名",
+    "url": ""
+   },
+   {
+    "ref": "Rink 1875、Rasmussen 1929、Merkur、Oosten、Kleivan & Sonne、Fienup-Riordan、Lévi-Strauss、Bennett & Rowley",
+    "status": "removed：不支持本靈（Rink、Rasmussen Iglulik 全文檢索無此名；其餘未讀）",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AH-inuit-2027-01-02"
+ },
+ {
+  "file": "cultures/inuit/gods/Nootaikqq.md",
+  "verdict": "withdraw",
+  "reason": "只查到 Bilby 附錄三四行（原拼 Nootaitok，冰山之靈），H1 的 Nootaikqq 連拼法都不對（網路作 Nootaikok）；不足以成頁；替代頁目前沒有提到此名，是否補入由主 session 決定　查證時留下的材料：Bilby 1923 附錄（p. 268，巴芬島）：Nootaitok 是冰山之靈，住在海裡，外形像因紐特人，穿黑色皮衣、眼睛明亮；善靈，召請時賜予海豹。",
+  "replacement": "cultures/inuit/gods/Inuit-Spirit-Pantheon.md",
+  "errors_found": [
+   "冰川下行走、冰中沉睡者、與 Sedna 默契、格陵蘭傳說均無依據",
+   "原典說它給海豹，原頁寫成災害預兆",
+   "兩筆書目書名不存在或張冠李戴（Jenness 沒有《伊格利克因紐特人》）"
+  ],
+  "refs": [
+   {
+    "ref": "Bilby, Julian W. Among Unknown Eskimo. London: Seeley, Service; Philadelphia: J. B. Lippincott, 1923. Appendix \"Eskimo Deities\", pp. 265–270（巴芬島）",
+    "status": "開頁確認內容（archive.org 掃描文字）",
+    "url": "https://archive.org/details/amongunknowneski00bilb"
+   },
+   {
+    "ref": "Rasmussen《極地之旅》",
+    "status": "removed：不是第五次圖勒報告的書名，且查無此靈",
+    "url": ""
+   },
+   {
+    "ref": "Jenness《伊格利克因紐特人》",
+    "status": "removed：查無此書",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AH-inuit-2027-01-02"
+ },
+ {
+  "file": "cultures/inuit/gods/agloolik.md",
+  "verdict": "withdraw",
+  "reason": "只查到 Bilby 附錄一小段（維基另引百科，未見學術一手材料）；海象靈、薩滿入門守門人、冰下聚會等都是編造的；替代頁目前沒有提到此名，是否補入由主 session 決定　查證時留下的材料：Bilby 1923 附錄（p. 268，巴芬島）：Agloolik 像 ogjuk（髯海豹）一樣住在冰下，是海豹呼吸孔的守護靈，把海豹賜給獵人，被視為善靈。注意原文是比作髯海豹，不是海象靈。",
+  "replacement": "cultures/inuit/gods/Inuit-Spirit-Pantheon.md",
+  "errors_found": [
+   "寫成海象靈；原文是呼吸孔守護靈",
+   "游入冰洞受 Sedna 考驗、導致獵物遷移、東格陵蘭聚會均無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Bilby, Julian W. Among Unknown Eskimo. London: Seeley, Service; Philadelphia: J. B. Lippincott, 1923. Appendix \"Eskimo Deities\", pp. 265–270（巴芬島）",
+    "status": "開頁確認內容（archive.org 掃描文字）",
+    "url": "https://archive.org/details/amongunknowneski00bilb"
+   },
+   {
+    "ref": "Rasmussen 1929 Iglulik",
+    "status": "removed：全文檢索未見此名",
+    "url": ""
+   },
+   {
+    "ref": "Boas 1888、Hawkes 1916",
+    "status": "removed：全文檢索未見此名",
+    "url": ""
+   },
+   {
+    "ref": "Merkur 1992、Oosten 1984",
+    "status": "removed：未讀，無法確認支持本頁",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AH-inuit-2027-01-02"
+ },
+ {
+  "file": "cultures/inuit/gods/Issitoq.md",
+  "verdict": "withdraw",
+  "reason": "真實但材料只有 Rasmussen 伊格盧利克卷的一則圖說（薩滿 Anarqâq 的助靈），加上百科轉述；巨鷹形貌、護佑孤寡等全屬編造，不足以成頁；替代頁目前沒有提到此名，是否補入由主 session 決定（亦可補在 Angakkuq.md 的助靈段）　查證時留下的材料：Rasmussen, Intellectual Culture of the Iglulik Eskimos (1929)，Anarqâq 助靈圖說（約 p. 192）：Issitôq（掃描作 Issit6g）意為巨眼，是憂鬱的助靈，在 Anarqâq 失去父母後不久前來，說自己也與哀傷的念頭搏鬥，願隨他作助靈；短硬豎毛、每眼分兩部、嘴是直的、上一長牙下兩短牙；專長是找出違反禁忌的人。這是一位薩滿個人的助靈，不是格陵蘭的神。",
+  "replacement": "cultures/inuit/gods/Angakkuq.md",
+  "errors_found": [
+   "寫成巨鷹；原典是巨眼",
+   "地域誤作格陵蘭，出處是加拿大 Iglulik 卷",
+   "護佑孤兒寡婦、懲罰攫走違禁者、與薩滿善惡結盟均無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Rasmussen, Knud. Intellectual Culture of the Iglulik Eskimos (1929), Anarqâq 助靈圖說",
+    "status": "開頁確認內容（archive.org 掃描文字；頁碼依掃描頁眉推定）",
+    "url": "https://archive.org/details/intellectualcult00rasm_1"
+   },
+   {
+    "ref": "Rasmussen, Myths and Legends from Greenland (1921)",
+    "status": "removed：書名未確認，不支持本頁",
+    "url": ""
+   },
+   {
+    "ref": "Thalbitzer, The Ammassalik Eskimo (1914)",
+    "status": "removed：未查到相關內容（只檢索了第二部第二分冊）",
+    "url": ""
+   },
+   {
+    "ref": "Laugrand & Oosten 2010",
+    "status": "removed：未讀，無法確認支持本頁",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AH-inuit-2027-01-02"
+ },
+ {
+  "file": "cultures/inuit/gods/Irdlirvirisissong.md",
+  "verdict": "fixed",
+  "reason": "主題真實且材料充足（逗笑後掏腸的月宮旁女靈）。全頁依一手記錄改寫；H1 原為「月神之女與吞噬罪人的冥界存在」，改為「通往月亮路上的掏腸女靈」。",
+  "replacement": "",
+  "errors_found": [
+   "寫成月神之女、冥界死後審判與淨化靈魂，完全未提逗笑掏腸",
+   "暗月飢渴、冬季吞噬、道德教育等敘事無依據",
+   "跨文化表（含「馬雅 Xibalba 月之審判」）無依據，整節刪除",
+   "Boas 1888、Rasmussen 1921 原書目未指明位置，Nuttall 與本靈無關"
+  ],
+  "refs": [
+   {
+    "ref": "Kroeber 1899, BAMNH 12: 318–319",
+    "status": "開頁確認內容（archive.org／Gutenberg 掃描文字）",
+    "url": "https://archive.org/details/bulletin-american-museum-natural-history-12-265-327"
+   },
+   {
+    "ref": "Rink 1875, p. 48, pp. 440–442",
+    "status": "開頁確認內容（archive.org／Gutenberg 掃描文字）",
+    "url": "https://archive.org/details/talestraditionso01rink"
+   },
+   {
+    "ref": "Boas 1888, pp. 598–599",
+    "status": "開頁確認內容（archive.org／Gutenberg 掃描文字）",
+    "url": "https://www.gutenberg.org/ebooks/42084"
+   },
+   {
+    "ref": "Boas 1901, pp. 198–199",
+    "status": "開頁確認內容（archive.org／Gutenberg 掃描文字）",
+    "url": "https://archive.org/details/bulletin-american-museum-natural-history-15-001-370"
+   },
+   {
+    "ref": "Rasmussen 1929 Iglulik, pp. 76–98",
+    "status": "開頁確認內容（archive.org／Gutenberg 掃描文字）",
+    "url": "https://archive.org/details/intellectualcult00rasm_1"
+   },
+   {
+    "ref": "Rasmussen 1931 Netsilik, p. 232",
+    "status": "開頁確認內容（archive.org／Gutenberg 掃描文字）",
+    "url": "https://archive.org/details/netsilikeskimoss00rasm"
+   },
+   {
+    "ref": "Thalbitzer 1941, pp. 714–715",
+    "status": "開頁確認內容（archive.org／Gutenberg 掃描文字）",
+    "url": "https://archive.org/details/ammassalikeskimo02thaluoft"
+   },
+   {
+    "ref": "Nuttall 1992",
+    "status": "removed：與本靈無關",
+    "url": ""
+   },
+   {
+    "ref": "Rasmussen, Myths and Legends from Greenland (1921)",
+    "status": "removed：書名未確認",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AH-inuit-2027-01-02"
+ },
+ {
+  "file": "cultures/inuit/stories/blind-boy-loon.md",
+  "verdict": "fixed",
+  "reason": "主題真實（獨角鯨由來）。依 Boas 1888 改寫，並列 Rink、Boas 1901、Iglulik 版本；此頁兼為獨角鯨之角的替代頁。H1 未改",
+  "replacement": "",
+  "errors_found": [
+   "母親被推下懸崖（原典為綁在獵繩上被白鯨拖入海成獨角鯨）",
+   "漏掉母親謊稱沒射中熊",
+   "繼父、祖母引路、Sedna 詛咒、潛鳥告誡、流浪化極光皆無依據",
+   "五項跨文化對應無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Boas, The Central Eskimo, 1888",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/thecentraleskimo42084gut"
+   },
+   {
+    "ref": "Boas, The Eskimo of Baffin Land and Hudson Bay, 1901",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/bulletin-american-museum-natural-history-15-001-370"
+   },
+   {
+    "ref": "Rink, Tales and Traditions of the Eskimo, 1875",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/talestraditionso01rink"
+   },
+   {
+    "ref": "Rasmussen, Intellectual Culture of the Iglulik Eskimos, 1929",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/intellectualcult00rasm_1"
+   },
+   {
+    "ref": "Mishler, The Blind Man and the Loon, 2013",
+    "status": "搜尋確認書目，未讀內文",
+    "url": "https://www.uaf.edu/anla/blindmanandloon/"
+   },
+   {
+    "ref": "（正文轉述，未列書目）Wikipedia, Blind Man and the Loon：Lumaaq 1975 年份與版本",
+    "status": "開頁確認內容",
+    "url": "https://en.wikipedia.org/wiki/Blind_Man_and_the_Loon"
+   },
+   {
+    "ref": "（正文提及）NFB, Lumaajuuq",
+    "status": "開頁確認內容",
+    "url": "https://www.nfb.ca/film/nunavut_animation_lab_lumaajuuq/"
+   },
+   {
+    "ref": "Rasmussen, The Alaskan Eskimos, 1929",
+    "status": "removed：無法對應本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Nungak & Arima, Eskimo Stories, 1969",
+    "status": "removed：未讀內文",
+    "url": ""
+   },
+   {
+    "ref": "Hall, The Eskimo Storyteller, 1975",
+    "status": "removed：未讀內文",
+    "url": ""
+   },
+   {
+    "ref": "Fienup-Riordan, Boundaries and Passages, 1994",
+    "status": "removed：未讀內文",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "《Lumaajuuq》2010 年份據搜尋結果，NFB 片頁未載年份"
+  ],
+  "batch": "AH-inuit-2027-01-02"
+ },
+ {
+  "file": "cultures/inuit/stories/獨角鯨之角.md",
+  "verdict": "withdraw",
+  "reason": "三個版本（薩滿魚叉、梳子或骨針、海母賜角）在查過的 Boas、Rink、Rasmussen 文本中都沒有依據；真正的獨角鯨由來即盲童故事，與 blind-boy-loon 同一件事",
+  "replacement": "cultures/inuit/stories/blind-boy-loon.md",
+  "errors_found": [
+   "三版本無出處",
+   "漏掉盲童之母被白鯨拖走化為獨角鯨",
+   "書目含可疑的《Encyclopedia of Inuit Mythology》（Greenhaven）等，未逐一查證，整頁撤下"
+  ],
+  "refs": [
+   {
+    "ref": "Boas, The Central Eskimo, 1888",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/thecentraleskimo42084gut"
+   },
+   {
+    "ref": "Boas, The Eskimo of Baffin Land and Hudson Bay, 1901",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/bulletin-american-museum-natural-history-15-001-370"
+   },
+   {
+    "ref": "Rink, Tales and Traditions of the Eskimo, 1875",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/talestraditionso01rink"
+   },
+   {
+    "ref": "原頁全部書目",
+    "status": "removed：整頁撤下，未逐筆查證",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AH-inuit-2027-01-02"
+ },
+ {
+  "file": "cultures/inuit/stories/nuliajuk-underworld-revenge.md",
+  "verdict": "fixed",
+  "reason": "依 Rasmussen 奈特西利克兩則講述改寫。H1 未改（「深海復仇」「沉入海底的少女」與原典「她因此報復」大致相符）",
+  "replacement": "",
+  "errors_found": [
+   "套用巴芬島鳥丈夫情節與 Anguta",
+   "稱流傳於阿拉斯加 Inupiat、連結西伯利亞尤皮克",
+   "海藻頭髮、父親成冥界守衛等無依據",
+   "跨文化表（Svarog、俄瑞斯忒斯等）錯誤"
+  ],
+  "refs": [
+   {
+    "ref": "Rasmussen, The Netsilik Eskimos, 1931",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/netsilikeskimoss00rasm"
+   },
+   {
+    "ref": "Rasmussen, Intellectual Culture of the Iglulik Eskimos, 1929",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/intellectualcult00rasm_1"
+   },
+   {
+    "ref": "Boas, The Central Eskimo, 1888",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/thecentraleskimo42084gut"
+   },
+   {
+    "ref": "Lantis《阿拉斯加尤皮克人的宗教》",
+    "status": "removed：尤皮克不是本頁對象",
+    "url": ""
+   },
+   {
+    "ref": "Charles C. Hughes 等《因紐特人的世界》",
+    "status": "removed：無法對應本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "《極地之旅》（書名不明確，改列分卷）",
+    "status": "removed：無法對應本頁內容",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AH-inuit-2027-01-02"
+ },
+ {
+  "file": "cultures/inuit/stories/kiviuq-journey.md",
+  "verdict": "fixed",
+  "reason": "依 Netsilik、Iglulik、Boas、Rink 各版本改寫。H1 未改（奧德賽僅為比喻，內文已註明）",
+  "replacement": "",
+  "errors_found": [
+   "鳥妻 Kuujjuaq、雙性老人三警告、以呼吸馴熊、巨人時代最後人類皆無依據",
+   "巨蚌情節被加油添醋",
+   "歌之路、多塞特記憶等詮釋無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Rasmussen, The Netsilik Eskimos, 1931",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/netsilikeskimoss00rasm"
+   },
+   {
+    "ref": "Rasmussen, Intellectual Culture of the Iglulik Eskimos, 1929",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/intellectualcult00rasm_1"
+   },
+   {
+    "ref": "Boas, The Central Eskimo, 1888",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/thecentraleskimo42084gut"
+   },
+   {
+    "ref": "Boas, The Eskimo of Baffin Land and Hudson Bay, 1901",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/bulletin-american-museum-natural-history-15-001-370"
+   },
+   {
+    "ref": "Rink, Tales and Traditions of the Eskimo, 1875",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/talestraditionso01rink"
+   },
+   {
+    "ref": "Van Deusen, Kiviuq: An Inuit Hero and His Siberian Cousins, 2009",
+    "status": "搜尋確認書目，未讀內文",
+    "url": "https://www.powells.com/book/kiviuq-9780773535008"
+   },
+   {
+    "ref": "Nunatsiaq News, Kiviuq: hero, shaman, ladies' man, 2007",
+    "status": "開頁確認內容",
+    "url": "https://nunatsiaq.com/stories/article/kiviuq_hero_shaman_ladies_man/"
+   },
+   {
+    "ref": "H. Ostermann《格陵蘭因紐特傳說》",
+    "status": "removed：無法對應本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "《極地之旅》《巴芬島愛斯基摩人》（改列確切書名）",
+    "status": "removed：無法對應本頁內容",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "「天鵝處女」型的比較是本頁依情節相似自行指出，未引學者"
+  ],
+  "batch": "AH-inuit-2027-01-02"
+ },
+ {
+  "file": "cultures/inuit/stories/tupilak-creation.md",
+  "verdict": "fixed",
+  "reason": "主題真實。改寫為格陵蘭三則故事加地區差異；H1 由「薩滿的魔法造物」改為「暗中做成的害人造物」，因故事中的製作者多為普通人",
+  "replacement": "",
+  "errors_found": [
+   "薩滿 Qalagánguaq 救女主線虛構（Rasmussen 民間故事集有同名近似的 Qalagánguasê，是另一個故事）",
+   "材料象徵、藍火眼小人等虛構",
+   "誤把 tupilak 說成防禦社區用途",
+   "跨文化表（付喪神、Enkidu 由吉爾伽美什製造等）錯誤"
+  ],
+  "refs": [
+   {
+    "ref": "Rink, Tales and Traditions of the Eskimo, 1875",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/talestraditionso01rink"
+   },
+   {
+    "ref": "Rasmussen, Eskimo Folk-Tales, 1921",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/eskimofolktales28932gut"
+   },
+   {
+    "ref": "Rasmussen, Intellectual Culture of the Iglulik Eskimos, 1929",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/intellectualcult00rasm_1"
+   },
+   {
+    "ref": "Boas, The Central Eskimo, 1888",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/thecentraleskimo42084gut"
+   },
+   {
+    "ref": "Boas, The Eskimo of Baffin Land and Hudson Bay, 1901",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/bulletin-american-museum-natural-history-15-001-370"
+   },
+   {
+    "ref": "Wikipedia, Tupilaq（僅支持今日雕像段落）",
+    "status": "開頁確認內容",
+    "url": "https://en.wikipedia.org/wiki/Tupilaq"
+   },
+   {
+    "ref": "Rasmussen, The Fifth Thule Expedition, 1929",
+    "status": "removed：無此籠統書目，改列分卷",
+    "url": ""
+   },
+   {
+    "ref": "Liestøl, Tupilak-Problemet, 1933",
+    "status": "removed：本次未查證存在",
+    "url": ""
+   },
+   {
+    "ref": "Petersen, The Tupilak, Études/Inuit/Studies 2005",
+    "status": "removed：本次未查證存在",
+    "url": ""
+   },
+   {
+    "ref": "Kapel, Tupilak, Meddelelser om Grønland 2005",
+    "status": "removed：本次未查證存在",
+    "url": ""
+   },
+   {
+    "ref": "Nuttall, The Universe Within, 2017",
+    "status": "removed：本次未查證存在",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "雕像起源僅據維基百科，頁面已標明"
+  ],
+  "batch": "AH-inuit-2027-01-02"
+ },
+ {
+  "file": "cultures/inuit/stories/raven-steals-light.md",
+  "verdict": "fixed",
+  "reason": "主題真實，依原文改寫。H1 由「烏鴉盜光：因紐特的創世與光明起源」改為「烏鴉與光：因紐特與尤皮克的幾種說法」：加拿大因紐特兩則是烏鴉與狐狸爭晝夜、沒有偷竊；偷回光／太陽的是 Nelson 所記阿拉斯加西部（Unalit、下育空）的說法，屬尤皮克地區。初篩有一點不對：Unalit 版本確有『化作小葉子被喝下、重生、哭著要太陽』情節（Nelson pp.461–462），與特林吉特高度相似，但化雪片／沙粒、層層皮箱、老人詛咒羽毛變黑是頁面自編。",
+  "replacement": "",
+  "errors_found": [
+   "化雪片再變沙石、層層皮箱、光球撕破成星月、老人詛咒烏鴉變黑：原文皆無",
+   "把尤皮克地區說法當因紐特，並稱阿留申人也流傳（無依據）",
+   "Tulugaq「烏鴉之父」「人類與鳥自由變形」等泛稱套在所有地區",
+   "跨文化表的普羅米修斯、奧丁、毛伊、夸父對應刪除"
+  ],
+  "refs": [
+   {
+    "ref": "Rasmussen, Iglulik (1929) p.253",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/intellectualcult00rasm_1"
+   },
+   {
+    "ref": "Boas, Baffin Land and Hudson Bay (1901) p.306",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/bulletin-american-museum-natural-history-15-001-370"
+   },
+   {
+    "ref": "Nelson (1899) pp.452–462, 483–485",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/eskimoberingstrait00nelsrich"
+   },
+   {
+    "ref": "Swanton, Tlingit Myths and Texts (1909) Tale 31",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28tlingit+myths+and+texts%29"
+   },
+   {
+    "ref": "Boas, The Central Eskimo (1888)",
+    "status": "removed：全文搜尋未見烏鴉取光故事",
+    "url": "https://www.gutenberg.org/ebooks/42084"
+   },
+   {
+    "ref": "Houston, The White Dawn (1971)",
+    "status": "removed：小說，非來源",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Nelson 所記地區歸為尤皮克是依今日語言分類，原書一律稱 Eskimo",
+   "北阿拉斯加因紐皮雅特的渡鴉取光版本（Jenness 1924、Rasmussen 阿拉斯加資料）未讀到原文，本頁未收"
+  ],
+  "batch": "AH-inuit-2027-01-02"
+ },
+ {
+  "file": "cultures/inuit/stories/star-husband.md",
+  "verdict": "withdraw",
+  "reason": "Star Husband 是北美其他原住民的故事型；在 Boas 1888、Baffin 1901、Nelson、Rink、Rasmussen（Iglulik、Polar North、Folk-Tales）、Thalbitzer 的掃描文字中沒查到『兩女許願嫁星』，頁面稱 Boas 首次記錄、每支族群都有，係虛構。沒有專講因紐特星辰的 partial／reviewed 頁，故指向 partial 的 index.md。indigenous-americas/stories/星辰丈夫.md 是同型故事頁但標 suspect、屬清單外。　查證時留下的材料：獵戶座腰帶起源：三名男子駕橇追熊升空成星（熊為參宿四，腰帶為追者，獵戶座之劍為雪橇），掉手套的男孩返回。Boas, The Central Eskimo (1888)，〈The Constellation Udleqdjun〉；伊格盧利克：星辰原是人，薩滿靈魂上天時賓客要猜出星星生前的人名。Rasmussen, Iglulik (1929) 約 pp.129–130",
+  "replacement": "cultures/inuit/index.md",
+  "errors_found": [
+   "Boas 1888 沒有這則故事",
+   "人物名 Nuliajuk／Kappianaq 套用海母等名稱",
+   "『A652 Star Husband』錯，A652 是 World-tree（查的是網路鏡像索引）"
+  ],
+  "refs": [
+   {
+    "ref": "Boas, The Central Eskimo (1888)",
+    "status": "開頁確認內容（只有 Udleqdjun 星座故事）",
+    "url": "https://www.gutenberg.org/ebooks/42084"
+   },
+   {
+    "ref": "Rasmussen, Thule Expeditions (1921-1924)",
+    "status": "removed：籠統書目",
+    "url": ""
+   },
+   {
+    "ref": "Thompson, Motif-Index A652",
+    "status": "removed：母題編號錯",
+    "url": "https://folkmasa.org/motiv/motiv_list_p.php?mishtane=9"
+   },
+   {
+    "ref": "Lixfeld 1994；Brownscombe 1951",
+    "status": "removed：頁面撤下，未查",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AH-inuit-2027-01-02"
+ },
+ {
+  "file": "cultures/inuit/stories/orphan-boy-polar-bear.md",
+  "verdict": "withdraw",
+  "reason": "『薩滿受詛咒困於熊身、純潔心靈解咒、白光變形』查不到出處。真實的相關傳統是『老婦收養小熊』（主角是老婦不是孤兒）與孤兒 Kaassassuk（已有 kagsagsuk-amarok.md）。替代頁選 kagsagsuk-amarok.md 是因為它是清單外唯一講孤兒傳統的頁，但它標 unverified、未查證；若要用已查證頁則只能退到 index.md。　查證時留下的材料：老婦收養小熊：熊像兒子般長大、為她獵食，村人嫉妒要殺牠，牠離去。Boas, The Central Eskimo (1888)（轉引 Hall II p.240）；Rasmussen, Iglulik (1929) pp.267–268（熊臨走允諾之後供她肉食）；Rasmussen, Eskimo Folk-Tales (1921)〈The woman who had a bear as a foster-son〉；Boas 1901 記有 Smith Sound 等異文",
+  "replacement": "cultures/inuit/stories/kagsagsuk-amarok.md",
+  "errors_found": [
+   "主要情節虛構",
+   "熊靈一律稱 Nanook"
+  ],
+  "refs": [
+   {
+    "ref": "Boas, The Central Eskimo (1888)",
+    "status": "開頁確認內容（收養小熊故事，非本頁情節）",
+    "url": "https://www.gutenberg.org/ebooks/42084"
+   },
+   {
+    "ref": "Rasmussen, Iglulik (1929)",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/intellectualcult00rasm_1"
+   },
+   {
+    "ref": "Rasmussen, Eskimo Folk-Tales (1921)",
+    "status": "開頁確認篇目",
+    "url": "https://archive.org/details/eskimofolktales00rasm"
+   },
+   {
+    "ref": "Rasmussen, Across Arctic America；Hall 1975；Fienup-Riordan 1994",
+    "status": "removed：頁面撤下，未查",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AH-inuit-2027-01-02"
+ },
+ {
+  "file": "cultures/inuit/stories/Apanuugak-與巨人之戰.md",
+  "verdict": "withdraw",
+  "reason": "Apanuugpak 是阿拉斯加西南部尤皮克弓箭戰爭時期的戰士首領，不是銅因紐特打巨人的矮小英雄；查不到頁面所述巨人之戰。尤皮克材料沒有讀到故事內文，不足以改寫，且 H1、檔名都指向巨人之戰。無對應的替代頁，指向 index.md。　查證時留下的材料：尤皮克（非因紐特）：Apanuugpak 為弓箭戰爭口述歷史中的人物。Fienup-Riordan, 'Robert Redford, Apanuugpak, and the Invention of Tradition', American Ethnologist 15(3), 1988；Fienup-Riordan & Rearden, Anguyiim Nalliini/Time of Warring (University of Alaska Press, 2016)。兩者皆未讀內文",
+  "replacement": "cultures/inuit/index.md",
+  "errors_found": [
+   "地區族群錯置（尤皮克寫成銅因紐特）",
+   "巨人之戰情節與 Jenness 記錄之說查無依據",
+   "書目『The Copper Eskimos: An Area Economic and Social Study』未查到此書名（Jenness 1922 的是 The Life of the Copper Eskimos）"
+  ],
+  "refs": [
+   {
+    "ref": "Fienup-Riordan 1988, American Ethnologist 15(3)",
+    "status": "搜尋確認書目，未讀內文",
+    "url": "https://anthrosource.onlinelibrary.wiley.com/doi/10.1525/ae.1988.15.3.02a00020"
+   },
+   {
+    "ref": "Fienup-Riordan & Rearden 2016",
+    "status": "開頁確認書目，未讀內文",
+    "url": "https://muse.jhu.edu/book/98379"
+   },
+   {
+    "ref": "Jenness 1923／1957、Boas 1888、銅因紐特口傳",
+    "status": "removed：頁面撤下",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AH-inuit-2027-01-02"
+ },
+ {
+  "file": "cultures/inuit/stories/第一位Angakkuq.md",
+  "verdict": "withdraw",
+  "reason": "Kumagdlak 在 Rasmussen《The People of the Polar North》是〈Kumagdlak, with the living arrows〉的弓箭復仇故事主角，在 Rink 是另一則 Kumagdlat 英雄故事，都與薩滿起源無關；七天七夜、熊馱冰山、第二顆心臟等虛構。替代頁 gods/Angakkuq.md（reviewed）。　查證時留下的材料：伊格盧利克的薩滿起源（gods/Angakkuq.md 尚未寫）：早期人們沒有薩滿；饑荒時一名男子在皮簾後潛入地下去見海獸之母，帶回獵物，成為第一位薩滿，之後薩滿發展出神聖語言。Rasmussen, Intellectual Culture of the Iglulik Eskimos (1929) pp.110–111〈How shamans first arose〉",
+  "replacement": "cultures/inuit/gods/Angakkuq.md",
+  "errors_found": [
+   "主角與情節虛構",
+   "把 Rasmussen 1908 掛作薩滿起源記錄"
+  ],
+  "refs": [
+   {
+    "ref": "Rasmussen, The People of the Polar North (1908)",
+    "status": "開頁確認內容（與薩滿起源無關）",
+    "url": "https://archive.org/details/peopleofpolarnor00rasmuoft"
+   },
+   {
+    "ref": "Rink, Tales and Traditions (1875), Kumagdlat and Asalok",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/talesandtraditi01rinkgoog"
+   },
+   {
+    "ref": "Rasmussen, Iglulik (1929) pp.110–111",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/intellectualcult00rasm_1"
+   },
+   {
+    "ref": "Thalbitzer 1914",
+    "status": "removed：掃描文字無 Kumagdlak",
+    "url": ""
+   },
+   {
+    "ref": "Eliade 1951",
+    "status": "removed：頁面撤下",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AH-inuit-2027-01-02"
  }
 ]

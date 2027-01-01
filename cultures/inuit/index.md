@@ -48,7 +48,7 @@ Sedna(海洋之母/海獸提供者；格陵蘭北部稱 Nerrivik)、Aningan(月�
 - Sedna的手指化為海獸
 - Aningan追逐Malina(日夜交替)
 - Kiviuq英雄之旅
-- 烏鴉盜光
+- 烏鴉與光
 - Qallupilluit冰下妖怪
 - Amarok巨狼傳說
 

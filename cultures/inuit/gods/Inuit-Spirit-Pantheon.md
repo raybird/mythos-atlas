@@ -3,7 +3,7 @@ type: god
 culture: inuit
 layer: sourced
 verification: partial
-verified_on: 2026-12-31
+verified_on: 2027-01-02
 ---
 # 因紐特的神靈觀念
 
@@ -29,6 +29,15 @@ verified_on: 2026-12-31
 
 許多規矩涉及陸獸與海獸的分隔、分娩和死亡後的限制、女性在特定時期的行動。Boas 指出，有些禁令被認為出自海中女主人，她不喜歡兩類獵物相混。違禁的後果不僅落在個人身上，可能讓全村挨餓，所以人們有理由彼此監督，也需要薩滿查明過失。
 
+## 薩滿召請的幾個靈（巴芬島）
+
+Julian W. Bilby 在 1923 年著作的附錄列了一批巴芬島的「神靈」，其中幾則常被網路名單轉抄。每則只有幾行，以下只照原文摘述，原書拼法可能與今日通行寫法不同。
+
+- **Ataksak（Ataksdk、Ataksok）：** 住在天上，形如球，自身帶著喜悅，是賜喜者。薩滿召請時他化作光球到來，衣上掛著許多明亮的護符串，使人歡喜；被視為善靈。原文用男性代名詞。
+- **Eeyeekadluk：** 住在陸上，像矮小的男子，眼睛頗大、臉黑、腿很短，眼神嚇人，住在石屋裡。是善靈，會設法治病。
+- **Nootaitok：** 冰山之靈，住在海裡，外形像因紐特人，穿黑色皮衣，眼睛明亮。是善靈，召請時賜予海豹。
+- **Agloolik：** 像髯海豹（ogjuk）一樣住在冰下，是海豹呼吸孔的守護靈，把海豹賜給獵人，被視為善靈。
+
 ## 名字與靈魂
 
 亡者的名字常傳給新生兒，使兩者之間保有聯繫；薩滿出行時，也有同名的亡靈前來相助。這顯示人與死者並非截然分離。
@@ -49,3 +58,4 @@ verified_on: 2026-12-31
 - Rasmussen, Knud. *Intellectual Culture of the Iglulik Eskimos*. Report of the Fifth Thule Expedition 1921–24, vol. VII, no. 1. Gyldendal, 1929.
 - Boas, Franz. *The Central Eskimo*. Sixth Annual Report of the Bureau of Ethnology, 1888.
 - Laugrand, Frédéric B., and Jarich G. Oosten. *Inuit Shamanism and Christianity: Transitions and Transformations in the Twentieth Century*. McGill-Queen's University Press, 2010.
+- Bilby, Julian W. *Among Unknown Eskimo*. Seeley, Service & Co., 1923, Appendix "Eskimo Deities", pp. 265, 268–269.

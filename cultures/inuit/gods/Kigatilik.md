@@ -34,10 +34,8 @@ Kigatilik 的恐怖在於「斬斷溝通」：薩滿行靈魂遠行前，必須�
 
 ## 相關條目
 
-- [第一位 Angakkuq](../stories/第一位Angakkuq.md)
 - [Sedna](../gods/Sedna.md)
 - [Tornarsuk](../gods/Tornarsuk.md)
-- [Agloolik](../gods/agloolik.md)
 - [因紐特主要神靈](../gods/Inuit-Spirit-Pantheon.md)
 
 ## 參考文獻
