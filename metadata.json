@@ -688,7 +688,7 @@
 {"path": "cultures/aboriginal/gods/Bunjil.md", "title": "本吉爾 (Bunjil) — 鷹隼造物主與天父", "type": "god", "culture": "aboriginal", "layer": "sourced", "verification": "unverified"},
 {"path": "cultures/aboriginal/gods/Daramulum-Keeper-of-Secrets.md", "title": "Daramulum — 啟蒙之神與祕密守護者", "type": "god", "culture": "aboriginal", "layer": "sourced", "verification": "unverified"},
 {"path": "cultures/aboriginal/gods/Djanggawul.md", "title": "Djanggawul（雙嘎兀）— 雍古族創世祖先兄妹", "type": "god", "culture": "aboriginal", "layer": "sourced", "verification": "unverified"},
-{"path": "cultures/aboriginal/gods/Eingana.md", "title": "Eingana — 夢蛇母神", "type": "god", "culture": "aboriginal", "layer": "sourced", "verification": "suspect"},
+{"path": "cultures/aboriginal/gods/Eingana.md", "title": "Eingana — 夢蛇母神", "type": "god", "culture": "aboriginal", "layer": "sourced", "verification": "partial", "verified_on": "2027-01-02"},
 {"path": "cultures/aboriginal/gods/Gidja-moon-god.md", "title": "Gidja（吉賈）— 月之男神：死而復生的夜燈", "type": "god", "culture": "aboriginal", "layer": "sourced", "verification": "suspect"},
 {"path": "cultures/aboriginal/gods/Gnowee.md", "title": "Gnowee（諾威） — 澳洲太陽女神", "type": "god", "culture": "aboriginal", "layer": "sourced", "verification": "unverified"},
 {"path": "cultures/aboriginal/gods/Gurangatch-Rainbow-Fish.md", "title": "Gurangatch — 彩虹魚與水界祖先", "type": "god", "culture": "aboriginal", "layer": "sourced", "verification": "suspect"},

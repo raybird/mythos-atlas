@@ -35,7 +35,7 @@ Julunggul（又拼為 Julungul、Yurlunggur）是澳洲阿納姆地（Arnhem Lan
 
 - **彩虹蛇（Rainbow Serpent）**：泛澳洲創世蛇神的通用名稱
 - **Gurangatch**：彩虹魚神，新南威爾斯地區的創世水靈
-- **Eingana**：生育與創世母神，有時也以蛇形出現
+- **Eingana**：Jawoyn 族創世敘事中的母蛇，與 Julunggul 分屬不同族群的故事
 - **Wawalag Sisters**：瓦瓦拉格姊妹神話中與 Julunggul 相遇的兩姊妹
 
 ## 參考文獻

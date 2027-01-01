@@ -40,7 +40,7 @@ Jawoyn 族人說，布拉是「先於一切律法」的存在：他在夢世紀�
 
 ## 相關神祇
 
-- [Eingana (Eingana)](Eingana.md)：Kunwinjku 族的蛇母創世神，與布拉同屬「創世即地景」的母題
+- [Eingana (Eingana)](Eingana.md)：Jawoyn 族創世敘事中的母蛇
 - [Wandjina (Wandjina)](Wandjina.md)：金伯利岩畫創世神，與布拉可互為參照的岩畫化祖神
 - [Baiame (Baiame)](Baiame-All-Father.md)：南方系的「天父」──不同於布拉的「地閘」角色
 

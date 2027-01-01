@@ -11,7 +11,7 @@
 | [Bunjil](Bunjil.md) | 本吉爾 (Bunjil) — 鷹隼造物主與天父 | 未查證 |
 | [Daramulum-Keeper-of-Secrets](Daramulum-Keeper-of-Secrets.md) | Daramulum — 啟蒙之神與祕密守護者 | 未查證 |
 | [Djanggawul](Djanggawul.md) | Djanggawul（雙嘎兀）— 雍古族創世祖先兄妹 | 未查證 |
-| [Eingana](Eingana.md) | Eingana — 夢蛇母神 | 可疑 |
+| [Eingana](Eingana.md) | Eingana — 夢蛇母神 | 部分查證 |
 | [Gidja-moon-god](Gidja-moon-god.md) | Gidja（吉賈）— 月之男神：死而復生的夜燈 | 可疑 |
 | [Gnowee](Gnowee.md) | Gnowee（諾威） — 澳洲太陽女神 | 未查證 |
 | [Gurangatch-Rainbow-Fish](Gurangatch-Rainbow-Fish.md) | Gurangatch — 彩虹魚與水界祖先 | 可疑 |
