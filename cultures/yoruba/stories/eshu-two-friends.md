@@ -2,7 +2,7 @@
 type: story
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 艾舒與兩位好友的考驗 (Eshu Tests the Two Friends)
 

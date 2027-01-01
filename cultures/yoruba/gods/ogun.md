@@ -2,48 +2,72 @@
 type: god
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: partial
+verified_on: 2027-01-01
 ---
 # 奧貢 (Ògún / Ogun)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)
-- **職掌：** 鐵器、戰爭、冶金、狩獵、工匠、道路開闢者、正義
-- **象徵：** 砍刀／大刀 (Àdá)、鐵砧、棕櫚葉、狗
-- **顏色：** 深藍、黑色與綠色
-- **伴侶：** 不定，部分傳說與 Oya 或 Oshun 相關
+- **職掌：** 鐵、戰爭、狩獵、鍛冶、開路
+- **象徵：** 任何一件鐵器；祭牲以狗最具代表性
+- **稱號：** Olulana（開路者）、Oshin Imole（神靈之首）、Onire（伊雷之主）
 
 ## 概述
 
-奧貢是約魯巴萬神殿中最古老且最具力量的奧里沙之一，掌管一切關於鐵與金屬的事務——從黑鐵匠鋪到戰爭戰場，從手工工具到刀劍武器。他被稱為「道路的開闢者」(Onílé Oníta)，因為傳說他用砍刀穿越叢林，為人類開闢了第一條路徑。奧貢既是一位毀滅者，也是一位創造者——他的鐵可以用來鑄造劍（殺戮）也可用來打造犁（耕種）。這種雙重性使得奧貢成為文明與戰爭必然共存的象徵：沒有鐵，人類無法進步；有了鐵，人類也學會了殺戮。
+奧貢（Ògún）是約魯巴的鐵神，也是戰神與獵人的守護者。英國軍官 A. B. Ellis 在 1894 年記載，凡鐵匠與使用鐵製武器、工具的人都特別敬奉祂；鐵對祂是神聖的，人們指奧貢起誓時，常以舌頭碰觸一件鐵器。任何鐵塊都可以當作祂的象徵，土地也因出產鐵礦而與祂相關。Ellis 認為名字的意思是「刺穿者」。傳教士 Stephen S. Farrow 則提醒，ogun 一詞依聲調有多種意思，祂常被誤與奧貢河或泛指「藥物」的詞混淆。
 
-奧貢是 Orishas 中最先降臨人間的奧里沙之一。當眾神毀滅了最初的森林後，大地覆蓋著濃密的植被，人類無法進入。奧貢以他的砍刀劈開叢林，為人類開拓了定居之路。因此每一位約魯巴人在展開新事業之前，都會向奧貢獻祭以祈求道路暢通。他也是獵人與鐵匠的守護神——在約魯巴社會中，鐵匠被認為擁有魔法力量，因為他們能將無生命的礦石轉化為有功效的工具。
+## 起源與地位
+
+Ellis 與 Farrow 都把奧貢列為從葉瑪雅身體迸出的神靈之一。Farrow 記下的說法是，祂因此是早於人類的神，不是被神化的凡人；又說祂最先教人打獵，並指示人們哪些樹是祂的聖樹。
+
+另一方面，伊雷（Ire-Ekiti）的傳統講述奧貢在人間的事蹟，把祂當作曾生活於當地的戰士與鐵匠。研究者 Oluwafunke Adeola Adeleye 記述，祂因率領眾神來到大地而稱 Oshin Imole，又稱 Olulana；由於刀是鐵造的，血祭時祂享有優先受祭的地位。
 
 ## 神話事蹟
 
-奧貢與尚戈的競爭是約魯巴神話中的重要故事。兩者都擁有強大的軍事力量，但尚戈以雷電與火焰統治天空，奧貢則以鐵與戰術統治地面。在一次爭執中，奧貢封鎖了所有的道路，眾神無法旅行交流——最終 Olodumare 必須介入，賜予奧貢更廣泛的權限，使他成為正義與邏各斯的執行者。在 Ifá 占卜系統中，奧貢經常被呼喚以克服障礙——他的砍刀象徵切斷一切困境的決心。
+- **為眾神開路：** 奧貢走在眾神之前，清出通往大地的道路。各版本與作家索因卡的重述，見[〈奧貢開闢人間之路〉](../stories/ogun-opens-path.md)。
+- **伊雷的慘劇：** 奧貢回到伊雷時無人招呼（索因卡的版本則是醉酒），大開殺戒，事後悔悟、沒入大地，並應允族人呼求時前來相助。詳見[〈奧貢的復仇：伊雷城的毀滅〉](../stories/ogun-ire-wrath.md)。
 
-## 跨文化對應
+## 七位奧貢
 
-- **希臘赫菲斯托斯 (Hephaestus)**：鐵匠與工匠之神，但赫菲斯托斯以精巧工藝聞名，奧貢更偏重於鐵的戰鬥與開拓層面
-- **羅馬武爾坎 (Vulcan)**：火與鐵匠之神，奧貢也有火之屬性（冶鐵需要火）
-- **印度陀濕多 (Tvashtr)**：工匠之神的吠陀版本
-- **中國蚩尤**：戰神兼金屬兵器發明者，與黃帝大戰——奧貢的戰鬥與冶金雙重性與之高度對應
-- **北歐維蘭德 (Wayland / Völundr)**：傳奇鐵匠之神
-- **凱爾特戈伊布紐 (Goibniu)**：愛爾蘭神族的鐵匠與戰士
+奧貢並非只有一種面貌。Adeleye 引錄一首稱為 ijala 的獵人吟唱〈Ogun Meje〉（七位奧貢），依各地、各類崇拜者列出不同供品：
 
-奧貢在跨文化中最獨特之處在於他同時是毀滅者與建設者——這種矛盾統一的性格在神話中較少見。
+| 名號 | 供品 |
+|------|------|
+| Ogun Alara | 狗 |
+| Ogun Onire | 公羊 |
+| Ogun Onikola | 蝸牛 |
+| Elemona | 烤山藥 |
+| Ogun Akirun | 公羊角 |
+| Gbenagbena（木雕匠）的奧貢 | 龜肉 |
+
+詩末再提到 Ogun-makinde，各地名單不盡相同。Yaw Adu-Gyamfi 引述的另一首 ijala 唱道，伊雷分為七，奧貢有七臂；他並說明，人們依各種用鐵的行業辨識出多種奧貢。
+
+研究者韋爾熱 (Pierre Verger) 另記下伊雷的一句話 Ògún méjeje lóòde Ire，說奧貢由七部分組成，指的是伊雷周圍曾有的七個村落；在巴伊亞，奧貢也有七個名號，包括 Ogum Onirê、Ogum Akorô、Ogum Alagbedê 與 Ogum Mejê（據 Ifa Wisdom 網站轉述，未見原書）。
+
+## 祭祀
+
+Ellis 記載奧貢的常祭是狗，配以禽類與棕櫚油，鐵匠作坊顯眼處常掛著狗頭。他引諺語說「老狗須獻給奧貢」，而 Farrow 記的是相反的措辭「老狗不可獻給奧貢」，意思是不可拿次等物敬祂；兩書都以「奧貢要最好的」來理解。十九世紀的記錄還提到戰前以人為犧牲。
+
+伊雷每年舉行 Ogun Onire 節，Adeleye 說在八月；《太陽報》（The Sun）2019 年的報導說通常接近年底；Harold Courlander 所記向 Ogun Onire 獻祭的 Iwude-Ogun 節則在十二月。Adeleye 提到一段伊法（Ifa）經文說明野兔曾調解奧貢與其子的糾紛，因此這個節慶不以兔為祭；只有伊雷的奧貢接受國王（Onire）獻上的公羊，當地解釋為兒子以公羊敬父。
+
+## 美洲的傳承
+
+奧貢隨大西洋奴隸貿易傳到美洲。Sandra T. Barnes 主編的《Africa's Ogun》增訂版收有關於海地 Ogou 與巴西 Umbanda 中 Ogum 的篇章，說明這位鐵神在新環境中的持續與轉變（未讀內文）。
 
 ## 相關神祇
 
-- Olodumare：至高神，賜予奧貢鐵的知識
-- Shango（競爭者）：雷神，與奧貢既競爭又有合作
-- Oshun（盟友）：河流女神，為奧貢的怒火帶來淨化
-- Oya（部分傳說中的伴侶）：風暴女神
-- Eshu（信使）：奧貢的行動需要 Eshu 的通行許可
-- Orunmila（智慧）：Ifá 占卜指引奧貢的戰術與決策
+- 葉瑪雅（Yemaja）：在起源故事中是母親
+- 奧索西（Oshosi）：Farrow 稱其為奧貢的兄弟、次要的獵神
+- 埃舒（Eshu）：獵人出發前常與奧貢、奧索西一併獻祭
 
-## 參考來源
+## 參考文獻
 
-- 口傳 Ifá 系統與 Odù 經文
-- 《鐵之神：約魯巴奧貢的跨文化比較》(Sandra T. Barnes, 1997)
-- 《約魯巴神話體系》(J. O. Awolalu, 1979)
+- Ellis, A. B. *The Yoruba-Speaking Peoples of the Slave Coast of West Africa*. Chapman and Hall, 1894, ch. II.
+- Farrow, Stephen S. *Faith, Fancies and Fetich, or Yoruba Paganism*. SPCK, 1926（頁 46, 51–52, 61）.
+- Adeleye, Oluwafunke Adeola. "A Historical Analysis of the Interconnectivity of Ogun Onire Festival and Ire-Ekiti: Tracing the Ancestral Link." *Intellectual Archive*, 2019 年 1 月. DOI: 10.32370/IA_2019_01_5.
+- "Ogun Onire." *The Sun* (Nigeria), 2019-10-24. https://thesun.ng/ogun-onire/
+- Courlander, Harold. *Tales of Yoruba Gods and Heroes*. Crown Publishers, 1973, p. 36.（[全文](https://nigeriareposit.nln.gov.ng/bitstreams/5b300773-6b99-446c-ae92-dde501b94a1a/download)）
+- Adu-Gyamfi, Yaw. "Wole Soyinka's 'Dawn' and the Cults of Ogun." *ARIEL: A Review of International English Literature* 28(4), 1997.
+- Verger, Pierre Fatumbi. *Orixás: deuses iorubás na África e no Novo Mundo*. Corrupio, 1981, pp. 41, 48（未見原書，據下列 Ifa Wisdom 頁面轉述）。
+- Ifa Wisdom, "Ogum". https://www.ifa-wisdom.com/en/orixas/ogum
+- Barnes, Sandra T., ed. *Africa's Ogun: Old World and New*. 2nd expanded ed. Indiana University Press, 1997.（未見原書，僅確認書目與篇目）

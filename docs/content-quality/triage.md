@@ -164,4 +164,4 @@
 
 ## 放錯目錄
 
-- sumerian/stories/timi-of-ede.md：內容是約魯巴的 Timi of Ede 故事。
+- sumerian/stories/timi-of-ede.md：內容是約魯巴的 Timi of Ede 故事。（2027-01-01 已搬到 `yoruba/stories/`）

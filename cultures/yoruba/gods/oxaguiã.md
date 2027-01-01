@@ -2,50 +2,57 @@
 type: god
 culture: yoruba
 layer: sourced
-verification: suspect
+verification: partial
+verified_on: 2027-01-01
 ---
-# 奧夏吉昂 (Ọ̀ṣángó / Oxaguiã)
+# 奧夏吉昂 (Oxaguiã / Òṣàgiyán)
 
-- **文化：** 約魯巴神話 (Yoruba Mythology)
-- **職掌：** 新生兒守護、戰士初階、純潔、白色、河流
-- **象徵：** 白色布匹、短劍、棕櫚葉
-- **顏色：** 純白
-- **伴侶：** 獨身（或與 Oshun 的河域相關聯）
+- **文化：** 約魯巴神話及其在巴西的坎東布雷 (Candomblé) 傳承
+- **性質：** Oxalá（即 [Obatala](obatala.md)）的青年戰士形象
+- **象徵：** 劍、研缽與杵 (pilão)、atori 細枝
+- **顏色：** 白色，衣飾可鑲淺藍
+- **別名：** Elejigbô（Ejigbo 之主）、Ajagunã、Ògìrìyán
 
 ## 概述
 
-奧夏吉昂 (Ọ̀ṣángó) 是約魯巴萬神殿中尚戈 (Ṣango) 的 younger brother，屬於奧里沙 (Orisha) 中的戰士系譜。他的名字源於約魯巴語「Ọ̀ṣá」（戰士）與「gó」（前往），意為「奔赴戰場之人」。在約魯巴宇宙觀中，奧夏吉昂代表的不是成熟的戰神——那是他兄長尚戈的領域——而是戰士的初始階段：純潔、未經考驗、充滿潛力的年輕戰士。他守護新生兒與初生的生命，因為新生兒與新兵都處於最脆弱也最具可能性的狀態。
+在巴西的坎東布雷裡，Oxalá 主要分成老、少兩個面向。年老的 Oxalufã 是彎著腰、拄著 opaxorô 長杖緩步而行的和平之神；年輕的 Oxaguiã 則是精力旺盛的戰士，舞蹈剛健，手持武器。兩者都屬於穿白衣的 funfun（白色）神祇。
 
-奧夏吉昂穿著純白衣物，這在約魯巴宗教中象徵 Obatala（純潔之神）的祝福與精神的初始狀態。他的白色不僅代表純潔，也代表尚未被戰火與血污染指的「空白」——一個戰士尚未書寫的歷史。在坎東布雷 (Candomblé) 傳統中，奧夏吉昂被稱為 Oxaguiã，被視為 Obatala 的戰士面向，與 Obatala 共享白色衣著的象徵體系。
+他的名字一般解釋為「吃搗山藥的 òrìṣà」（Òrìṣà-je-iyán），搗成泥的山藥 (iyán) 是他最愛的食物，許多神話圍繞這項嗜好，以及他如何保佑山藥豐收。Parizi 據此推測他與農耕關係密切；這是該作者的推論，不是神話本身的說法。
+
+本頁的神話主要據 Parizi 整理，該書有不少材料引自坎東布雷相關網站，宜視為巴西部分傳承的說法，不是各地通行的定本。
+
+「Elejigbô」的稱號把他與約魯巴地區的 Ejigbo 城連在一起，巴西傳承中視他為 Ejigbo 之王。
 
 ## 神話事蹟
 
-**初試鋒芒：** 傳說中，奧夏吉昂首次參戰是在尚戈率軍征討鄰邦之時。尚戈命令弟弟負責後方防衛，但年輕氣盛的奧夏吉昂違抗軍令，擅自衝入敵陣。他以白袍與短劍在戰場上來回穿梭，動作迅捷如風，敵人甚至無法分辨他的位置。然而，缺乏經驗的他很快被包圍，身負重傷。尚戈不得不親自上陣救出弟弟。事後，尚戈沒有懲罰他，反而說：「你的勇氣足以證明你的血統，但你的傷疤將提醒你，戰士的智慧來自耐心而非衝動。」奧夏吉昂的傷疤成為他最重要的標記——在後來的崇拜儀式中，祭司會在奧夏吉昂的聖像上刻畫細小的白色線條，象徵這些最初的創傷。
+### 好戰與和平
 
-**守護新生：** 在另一則傳說中，奧夏吉昂被 Olorun（至高神的另一稱謂）指派守護人間的第一批新生兒。當時，Ajogun（災禍精靈） regularly 侵擾人類村莊，專門攻擊最脆弱的嬰兒。奧夏吉昂以白袍包裹嬰兒，將他們藏在 Oshun 河的河岸洞穴中，並以棕櫚葉編織的籬笆圍住洞口。當 Ajogun 找到洞穴時，他們被棕櫚葉的白色光芒灼傷——因為 Obatala 的純潔之力附著在奧夏吉昂的白色結界上。從此，奧夏吉昂成為所有新生兒與產婦的守護者，新生兒命名儀式 (ìsọmọlórúkọ) 中必有向奧夏吉昂祈禱的環節。
+Oxaguiã 總是投入新的戰鬥，不達目標不罷休。他既能挑起衝突，也能平息衝突；在巴西的詮釋裡，衝突是進步與轉變之前的必經階段。他與戰神 [Ogun](ogun.md) 關係極近，學到了戰爭技藝，因此有「Ogun 是藍色的 Oxalá，Oxaguiã 是白色的 Ogun」的說法。
 
-**與 Ogun 的競爭：** 奧夏吉昂與奧貢 (Ogun)——鐵與戰爭之神——之間存在微妙的張力。奧貢代表成熟的、工業化的戰爭（鐵器、冶金、道路開闢），而奧夏吉昂代表原始的、本能的戰鬥力量。在某些約魯巴城邦的歷史中，這兩位奧里沙的祭司團曾為爭奪軍事保護權而競爭。最終，兩者被賦予不同範疇：奧貢守護鐵匠與工匠，奧夏吉昂守護新兵與新生兒。這種分工反映了約魯巴社會對「生命週期」的深刻理解——每個階段都有專屬的守護神。
+### 正義與 atori
 
-## 跨文化對應
+Oxaguiã 與掌管正義的 [Shango](shango.md)（Xangô）關係密切。他懲罰不義之人，手執稱為 atori 的細枝，舞蹈時也用它輕擊信徒。
 
-- **希臘阿瑞斯 (Ares) 與赫菲斯托斯 (Hephaestus)**：阿瑞斯代表原始的、暴力的戰爭衝動（對應奧夏吉昂），赫菲斯托斯代表技術性的、鍛造的戰爭（對應奧貢）。希臘神話中二者亦有張力
-- **羅馬馬爾斯 (Mars) 與伏爾甘 (Vulcan)**：同源於希臘的戰神二分結構。馬爾斯在早期羅馬亦守護新生兒（Lares Compitalices 與 Crossroads 十字路口信仰）
-- **印度室建陀 (Skanda/Kartikeya)**：戰神室建陀亦是年輕的戰士神，母親為帕爾瓦蒂，常與象頭神甘尼夏並列——象徵「新生」與「戰鬥」的雙重主題
-- **北歐提爾 (Tyr)**：提爾是戰神，但更強調犧牲與勇氣的「精神」層面，與奧夏吉昂的「純潔戰士」概念呼應
-- **日本建御雷神 (Takemikazuchi)**：日本神話中的武神，亦守護新生兒與初生的國家（日本國體的誕生）
+### 兩顆頭
 
-## 相關神祇
+有一則神話說，Oxaguiã 出生時沒有頭。[Ori](ori.md) 給了他一顆用搗山藥做的白頭，但這顆頭太熱，使他不斷捲入衝突。後來 [Iku](iku.md)（死亡）送他一顆黑色的冷頭，冷得讓他劇痛。Ogun 想幫他拔掉黑頭，用力過猛，兩顆頭融成一顆深藍色的頭，他才得到平衡。信徒佩戴的珠串以白珠配一顆深藍色的珠子，就對應白色神祇與 Ogun 的藍。
 
-- Shango（兄）：雷電與成熟戰士之神，與奧夏吉昂共享戰士系譜
-- Ogun（競爭者）：鐵與工業戰爭之神，代表戰爭的另一面向
-- Obatala（庇護者）：純潔之神，奧夏吉昂的白色衣著來自 Obatala 的祝福
-- Oshun（河流守護者）：奧夏吉昂守護新生兒的洞穴位於 Oshun 河岸
-- Olorun（至高神）：指派奧夏吉昂守護新生兒的至高力量
+### 山藥杵與 Oxalá 的獲釋
+
+在 Oxalá 蒙冤入獄的神話中，他最後由 Xangô 與 Oxaguiã 解救出來；事後 Oxaguiã 得到用來搗山藥的 pilão。完整情節見 [Obatala 的囚禁與獲釋](../stories/obatala-liberation.md)。
+
+## 儀式
+
+坎東布雷有紀念這組神話的 Águas de Oxalá（Oxalá 之水）儀式週期：參與者穿白衣、守靜默、吃不加鹽的食物，以淨水供奉。巴伊亞 (Bahia) 的祭祀場所 Ilê Obá L'Okê 以獻給 Oxaguiã 的搗缽節 (Festa do Pilão) 為 Águas de Oxalá 週期收尾。各祭祀場所 (terreiro) 的日程與做法不盡相同。
+
+## 出現在
+
+- 巴西坎東布雷的神話與祭儀
+- Pierre Verger 整理的 òrìṣà 故事（延伸閱讀）
 
 ## 參考來源
 
-- 口傳 Ifá 系統與 Odù 經文（Ọ̀ṣá 系列 Odù）
-- 《約魯巴奧里沙崇拜》(J. Omosade Awolalu & L. Ademola, 1979)
-- 《坎東布雷的奧里沙》(Victor L. Karas & Juana Elbein dos Santos, 1977)
-- 《非洲宗教》(E. Bolaji Idowu, 1973)
-- 非裔美洲宗教中的 Oxaguiã 研究 (Robert Farris Thompson, 1983)
+- Parizi, Vicente Galvão. *O livro dos Orixás: África e Brasil*. Editora Fi, 2020, pp. 77–80（Oxaguiã 與 Oxalufã）. https://projetos.uel.br/bibliotecacomum/bc-texto/obras/2021pack0988.pdf
+- Sacred Arts of the Black Atlantic, Duke University. "Ritual outfit for a priest of Oxaguiã (Obàtálá)." https://sacredart.caaar.duke.edu/artifacts/ritual-outfit-for-a-priest-of-oxaguia-obatala/
+- "Ilê Obá L'Okê realiza tradicional Festa do Pilão neste sábado (26)." *Correio*（Salvador）. https://www.correio24horas.com.br/minha-bahia/ile-oba-loke-realiza-tradicional-festa-do-pilao-neste-sabado-26-0926
+- Verger, Pierre. *Orixás: Deuses iorubás na África e no Novo Mundo*. Corrupio, 1981.（延伸書目；未見原書）

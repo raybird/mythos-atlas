@@ -69,7 +69,6 @@
 | [sumerian-debate-winter-summer](sumerian-debate-winter-summer.md) | 夏日與冬日之辯 (The Debate between Winter and Summer) | 未查證 |
 | [sumerian-king-list](sumerian-king-list.md) | 蘇美王表 (Sumerian King List) | 未查證 |
 | [three-ox-drivers-adab](three-ox-drivers-adab.md) | 阿達布的三個牛車夫 (The Three Ox-Drivers from Adab) | 未查證 |
-| [timi-of-ede](timi-of-ede.md) | Timi of Ede — 蒂米變河馬 (The Legend of Timi of Ede) | 可疑 |
 | [ur-namma-death](ur-namma-death.md) | 烏爾那姆之死 (The Death of Ur-Namma) | 未查證 |
 | [ur-nammu-code](ur-nammu-code.md) | 烏爾那姆法典 (Code of Ur-Nammu) — 最早的成文法典與天上律法 | 未查證 |
 | [uruk-lament](uruk-lament.md) | 烏魯克哀歌 (Lament for Uruk) | 可疑 |

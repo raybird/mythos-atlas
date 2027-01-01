@@ -63,7 +63,7 @@ verification: unverified
 - [靈魂引渡者](../../../themes/psychopomp.md)（psychopomp）——Oya 守門、Èṣù 開路，埃貢貢行走其中
 - [神聖王權](../../../themes/sacred-kingship.md)（sacred kingship）——奧約 Alàgbàá 與宮殿比鄰：亡者議會對王權的制衡
 - [埃貢貢（神格檔案）](../gods/egungun.md)——祖先集體力量的制度性描述
-- [死亡的起源](origin-of-death.md)——埃貢貢制度以「凡人必死」為前提
+- [死神伊庫](../gods/iku.md)——埃貢貢制度以「凡人必死」為前提
 - [祖先崇拜與社會秩序](../comparisons/ancestor-worship.md)——供養契約的跨文化版圖
 - [性別權力與奧里沙萬神殿](../comparisons/gender-power-orisha-polytheism.md)——Gèlèdé 與埃貢貢的陰陽對位
 

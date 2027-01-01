@@ -40659,5 +40659,2493 @@
   ],
   "unsure": [],
   "batch": "AB-suspect-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/ogun-opens-path.md",
+  "verdict": "fixed",
+  "reason": "開路傳統查得到，整頁改寫為保留頁；加上清楚標明的索因卡重述。H1 未改。",
+  "replacement": "",
+  "errors_found": [
+   "七天七夜、稱號 Onílé Oníta、眾神嘲笑、尚戈嫉妒與 Olodumare 劃分權責查無依據，已刪",
+   "跨文化平行與相關主題為泛比或不存在的項目，已刪"
+  ],
+  "refs": [
+   {
+    "ref": "Adeleye, Oluwafunke Adeola. A Historical Analysis of the Interconnectivity of Ogun Onire Festival and Ire-Ekiti (2019), DOI 10.32370/IA_2019_01_5",
+    "status": "開頁確認內容",
+    "url": "http://www.intellectualarchive.com/Journal_Files/IAJ_2019_01_005.pdf"
+   },
+   {
+    "ref": "Ogun Onire, The Sun (Nigeria), 2019-10-24",
+    "status": "開頁確認內容",
+    "url": "https://thesun.ng/ogun-onire/"
+   },
+   {
+    "ref": "Adu-Gyamfi, Wole Soyinka's 'Dawn' and the Cults of Ogun, ARIEL 28(4), 1997",
+    "status": "開頁確認內容",
+    "url": "https://journalhosting.ucalgary.ca/index.php/ariel/article/view/34170/28209"
+   },
+   {
+    "ref": "Soyinka, Myth, Literature and the African World, CUP 1976",
+    "status": "搜尋確認書目，未讀內文（頁面註明據 Adu-Gyamfi 轉述）",
+    "url": ""
+   },
+   {
+    "ref": "口傳 Ifá 系統與 Odù 經文",
+    "status": "removed：未查到支持該頁情節",
+    "url": ""
+   },
+   {
+    "ref": "《鐵之神：約魯巴奧貢的跨文化比較》(Barnes 1997，中譯書名為自創)",
+    "status": "removed：未查到支持該頁情節",
+    "url": ""
+   },
+   {
+    "ref": "《約魯巴神話》(Awolalu 1979)",
+    "status": "removed：未查到支持該頁情節",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "索因卡原書未見，據論文轉述"
+  ],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/ogun-ire-wrath.md",
+  "verdict": "fixed",
+  "reason": "伊雷事件查得到，改寫為版本並陳（沉默聚會、祭司說法、索因卡醉酒版）；棕櫚酒事件寫在本頁。H1 未改，內文註明「毀滅」指殺害城民。",
+  "replacement": "",
+  "errors_found": [
+   "忘記獻祭、Orunmila 勸解、七天七夜、七雞七壺酒、阿拉達稱號均無依據，已刪",
+   "跨文化平行與不存在的相關主題已刪"
+  ],
+  "refs": [
+   {
+    "ref": "Adeleye, Oluwafunke Adeola. A Historical Analysis of the Interconnectivity of Ogun Onire Festival and Ire-Ekiti (2019), DOI 10.32370/IA_2019_01_5",
+    "status": "開頁確認內容",
+    "url": "http://www.intellectualarchive.com/Journal_Files/IAJ_2019_01_005.pdf"
+   },
+   {
+    "ref": "Ogun Onire, The Sun (Nigeria), 2019-10-24",
+    "status": "開頁確認內容",
+    "url": "https://thesun.ng/ogun-onire/"
+   },
+   {
+    "ref": "Adu-Gyamfi, Wole Soyinka's 'Dawn' and the Cults of Ogun, ARIEL 28(4), 1997",
+    "status": "開頁確認內容",
+    "url": "https://journalhosting.ucalgary.ca/index.php/ariel/article/view/34170/28209"
+   },
+   {
+    "ref": "Soyinka, Myth, Literature and the African World, CUP 1976",
+    "status": "搜尋確認書目，未讀內文（頁面註明據 Adu-Gyamfi 轉述）",
+    "url": ""
+   },
+   {
+    "ref": "口傳 Ifá (Odu Osa, Odu Oturupon)",
+    "status": "removed：未查到支持該頁情節",
+    "url": ""
+   },
+   {
+    "ref": "《奧貢：非洲的鐵之神》(Barnes 1997，自創中譯)",
+    "status": "removed：未查到支持該頁情節",
+    "url": ""
+   },
+   {
+    "ref": "Beier 1980《約魯巴神話中的復仇主題》",
+    "status": "removed：未查到支持該頁情節",
+    "url": ""
+   },
+   {
+    "ref": "Willett 1967《伊雷城的考古與傳說》",
+    "status": "removed：未查到支持該頁情節",
+    "url": ""
+   },
+   {
+    "ref": "Thompson 1983《鐵祭》",
+    "status": "removed：未查到支持該頁情節",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "H1「毀滅」稍重於各版本情節（內文已說明）",
+   "《太陽報》僅經抓取工具摘要讀取"
+  ],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/ogun-iron-journey.md",
+  "verdict": "withdraw",
+  "reason": "開路部分與 ogun-opens-path 重複；敲劍柄造火、Nsibidi、鐵之原等查無依據。",
+  "replacement": "cultures/yoruba/stories/ogun-opens-path.md",
+  "errors_found": [
+   "Nsibidi 屬奈及利亞東南部，非約魯巴開路刻記"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/ogun-palm-wine.md",
+  "verdict": "withdraw",
+  "reason": "Obatala 勸醉酒 Ogun、對坐七日、毀田立誓查無記載。可查的奧貢醉酒情節是索因卡版本，已寫入 ogun-ire-wrath；Obatala 醉酒造人屬另一故事。",
+  "replacement": "cultures/yoruba/stories/ogun-ire-wrath.md",
+  "errors_found": [],
+  "refs": [],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/ogun-seven-roads.md",
+  "verdict": "withdraw",
+  "reason": "核心「七條人生道路」、鐵階梯返天等為編造。Ògún méje 是讚詩中的七種奧貢，屬神祇資料而非故事。　查證時留下的材料：Ògún méje：ìjálà 詩句列七位奧貢及供品：Alara 受狗、Onire 受公羊、Onikola 受蝸牛、Elemona 受烤山藥、Akirun 受公羊角、Gbenagbena 受龜肉，末句 Ogun-Makinde（Adeleye 2019，http://www.intellectualarchive.com/Journal_Files/IAJ_2019_01_005.pdf）。各地名單不盡相同。；另一首獵人 ìjálà「伊雷分為七，奧貢有七臂」（Adu-Gyamfi 1997 引 Denis Williams, Icon and Image）；Ifá 經文（Odu Idingbe）：野兔調解奧貢與其子 Onire，故 Ogun Onire 節不以兔獻祭（Adeleye 2019）",
+  "replacement": "cultures/yoruba/gods/ogun.md",
+  "errors_found": [],
+  "refs": [],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/ogun-seven-year-road.md",
+  "verdict": "withdraw",
+  "reason": "逐年七年旅程、虛空之地、原初之火皆無記載，主題與開路頁重複。",
+  "replacement": "cultures/yoruba/stories/ogun-opens-path.md",
+  "errors_found": [
+   "oṣè 是尚戈的雙斧，不是奧貢的雙刃刀"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/ogun-shango-conflict.md",
+  "verdict": "withdraw",
+  "reason": "聖樹 Àjà 大戰、Òfún Méjì 引句、Obatala 調停查無依據。可查的相關傳統是奧雅離開奧貢投向尚戈後的追逐，但目前只有二手網站轉述 Verger，不足以獨立成頁。　查證時留下的材料：據 ifa-wisdom.com 轉述 Verger《Orixás》頁 41–42（未見原書，僅此網站明示頁碼）：奧貢給奧雅一根能把男子分成七份、女子分成九份的鐵杖；奧雅隨尚戈出走，追逐中兩人同時以杖相擊，奧貢分為七（Ògún Mejé）、奧雅分為九（Iansã）。https://www.ifa-wisdom.com/en/orixas/ogum ；替代頁目前沒有此情節（oya-shango-separation 亦無）",
+  "replacement": "cultures/yoruba/stories/oya-shango-separation.md",
+  "errors_found": [],
+  "refs": [],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/oshun-brings-orishas-to-earth.md",
+  "verdict": "fixed",
+  "reason": "併入 osahun-saves-world.md 有出處而本頁沒有的內容（雨水與疫病、至高神點人數、Seegesi、以胎兒性別為條件、數出宴席）",
+  "replacement": "",
+  "errors_found": [],
+  "refs": [
+   {
+    "ref": "Paneque 部落格（轉述 Abiodun 2001）",
+    "status": "開頁確認內容",
+    "url": "https://cosettepaneque.com/when-the-world-needed-a-woman-the-orisha-oshun/"
+   }
+  ],
+  "unsure": [
+   "阿比奧敦版本未見原書，據 Paneque 轉述（頁面已註明）"
+  ],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/osun-osogbo-sacred-grove.md",
+  "verdict": "fixed",
+  "reason": "建城傳說與聖林真實可查；改寫為 Larooye、Timehin 與染缸版本，另列 Olutimehin 版本",
+  "replacement": "",
+  "errors_found": [
+   "Lóyè 遇老婦為誤",
+   "酋長 Ọ̀yọ́ 砍樹流血遭洪水沖走查無依據",
+   "Wenger 為第一位非裔祭司（她是奧地利人）",
+   "聖林跨文化平行牽強，已刪"
+  ],
+  "refs": [
+   {
+    "ref": "Ogundiran, The Conversation（The African Mirror 轉載）, 2025",
+    "status": "開頁確認內容",
+    "url": "https://theafricanmirror.africa/lifestyle/arts-and-entertainment/nigerias-o%e1%b9%a3un-o%e1%b9%a3ogbo-festival-celebrates-the-power-of-a-yoruba-goddess/"
+   },
+   {
+    "ref": "Wikipedia Osun-Osogbo",
+    "status": "開頁確認內容",
+    "url": "https://en.wikipedia.org/wiki/Osun-Osogbo"
+   },
+   {
+    "ref": "UNESCO 1118",
+    "status": "搜尋確認面積與列名年份，官網開啟回 403",
+    "url": "https://whc.unesco.org/en/list/1118/"
+   },
+   {
+    "ref": "Probst, Osogbo and the Art of Heritage, 2011",
+    "status": "搜尋確認書目，未讀內文",
+    "url": "https://muse.jhu.edu/book/12782"
+   },
+   {
+    "ref": "Drewal & Pemberton 2009",
+    "status": "removed：查無此書或未能確認支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Awolalu 聖林與水崇拜",
+    "status": "removed：查無此書或未能確認支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Van Spanckeren 2009",
+    "status": "removed：查無此書或未能確認支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Falade 2014",
+    "status": "removed：查無此書或未能確認支持本頁內容",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "奧盧提梅欣版本、面積與列名年份據維基百科；Probst 未讀內文"
+  ],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/oya-shango-separation.md",
+  "verdict": "fixed",
+  "reason": "原版把藏皮獵人換成尚戈、並編造撞毀宮殿離去；改寫為水牛女與尼日河頁（奧貢藏皮、留角、隨尚戈至 Tapa／Ira）。H1 改為「奧雅的水牛皮與尼日河」（檔名保留，索引需重建）。gods/oya.md（不在本清單）仍寫尚戈偷皮、衝破宮殿，與此矛盾，請主 session 處理",
+  "replacement": "",
+  "errors_found": [
+   "藏水牛皮者是奧貢而非尚戈",
+   "撞毀尚戈宮殿、尚戈雷電追擊等查無依據",
+   "與她追隨尚戈的記載相矛盾"
+  ],
+  "refs": [
+   {
+    "ref": "Ifa Wisdom, Iansã（轉述 Verger Orixás pp.59–61）",
+    "status": "開頁確認內容",
+    "url": "https://www.ifa-wisdom.com/orixas/iansa"
+   },
+   {
+    "ref": "Ifa Wisdom, Oya (Iansã)（轉述 Verger、Prandi）",
+    "status": "開頁確認內容",
+    "url": "https://www.ifa-wisdom.com/en/blog/iansa-oya-orixa-ventos-tempestades-yoruba"
+   },
+   {
+    "ref": "Wikipedia Oya",
+    "status": "開頁確認內容",
+    "url": "https://en.wikipedia.org/wiki/Oya"
+   },
+   {
+    "ref": "Verger, Orixás, 1981",
+    "status": "搜尋確認書目，未讀內文",
+    "url": ""
+   },
+   {
+    "ref": "Prandi, Mitologia dos orixás, 2001",
+    "status": "搜尋確認書目，未讀內文",
+    "url": ""
+   },
+   {
+    "ref": "Verger, Lendas africanas dos orixás, 1985",
+    "status": "搜尋確認書目，未讀內文",
+    "url": "https://openlibrary.org/books/OL2318953M"
+   },
+   {
+    "ref": "Gleason 1987（未讀，未列）",
+    "status": "removed：查無此書或未能確認支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Awolalu 1979",
+    "status": "removed：查無此書或未能確認支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Michele E. Lee 2008",
+    "status": "removed：查無此書或未能確認支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Thompson 1971",
+    "status": "removed：查無此書或未能確認支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Iná Casandra 2011",
+    "status": "removed：查無此書或未能確認支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Ifa Wisdom, Ogum（轉述 Verger Orixás pp.41–42）",
+    "status": "開頁確認內容",
+    "url": "https://www.ifa-wisdom.com/en/orixas/ogum"
+   }
+  ],
+  "unsure": [
+   "韋爾熱、普蘭迪、Beier 均未見原書，只據網站轉述或引錄（頁面已註明）"
+  ],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/oya-underworld-journey.md",
+  "verdict": "withdraw",
+  "reason": "尚戈敗於奧貢墜冥界、奧雅下七層冥界尋夫查無任何記載，結構套用伊南娜下冥界，書目亦多為虛構",
+  "replacement": "cultures/yoruba/stories/oya-shango-separation.md",
+  "errors_found": [
+   "整個情節與七層冥界名稱為編造",
+   "奧貢與尚戈爭伊費的大戰與已撤下的 ogun-shango-conflict.md 同類，查無依據"
+  ],
+  "refs": [
+   {
+    "ref": "原頁全部 6 筆書目",
+    "status": "removed：查無此書或未能確認支持本頁內容",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/oshun-deep-sea-journey.md",
+  "verdict": "withdraw",
+  "reason": "瘟疫、原初之水、犧牲美貌的深海之旅查無記載",
+  "replacement": "cultures/yoruba/gods/oshun.md",
+  "errors_found": [
+   "整個情節查無依據"
+  ],
+  "refs": [
+   {
+    "ref": "原頁書目（含 Gleason 1973、Badejo 等真書，但不支持此情節）",
+    "status": "removed：查無此書或未能確認支持本頁內容",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/oshun-water-journey.md",
+  "verdict": "withdraw",
+  "reason": "金船、鱷魚索蜜、餵嬰、投金幣三考驗查無記載",
+  "replacement": "cultures/yoruba/gods/oshun.md",
+  "errors_found": [
+   "每月投金幣儀式起源為編造"
+  ],
+  "refs": [
+   {
+    "ref": "Joan African-Beatrice 1980（查無此人此書）",
+    "status": "removed：查無此書或未能確認支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "其餘原頁書目",
+    "status": "removed：查無此書或未能確認支持本頁內容",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/oshun-yemaya-contest.md",
+  "verdict": "withdraw",
+  "reason": "倒灌鹹水、七個月僵局、Orunmila 講水循環查無記載，為現代生態觀念套入　查證時留下的材料：古巴傳統另有奧順與葉瑪雅為姊妹、共掌水域、葉瑪雅把河交給奧順的說法（僅據搜尋摘要，未開頁；Otero 章節 https://cfs.osu.edu/sites/cfs.osu.edu/files/Ch%203%20Yemaya%CC%81%20y%20Ochu%CC%81n%20Otero_0.pdf ）。補入前須查證",
+  "replacement": "cultures/yoruba/gods/oshun.md",
+  "errors_found": [
+   "情節查無依據"
+  ],
+  "refs": [
+   {
+    "ref": "原頁全部書目",
+    "status": "removed：查無此書或未能確認支持本頁內容",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/oshunmare-rainbow-covenant.md",
+  "verdict": "withdraw",
+  "reason": "七色七約、人類遺忘致彩虹中斷查無記載，像套用挪亞之約；可查材料已屬神祇頁範圍",
+  "replacement": "cultures/yoruba/gods/oshunmare.md",
+  "errors_found": [
+   "七色七條約定、伊西帕儀式查無依據",
+   "與無原罪聖母融合查無依據"
+  ],
+  "refs": [
+   {
+    "ref": "原頁全部書目",
+    "status": "removed：查無此書或未能確認支持本頁內容",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/gods/logunede.md",
+  "verdict": "fixed",
+  "reason": "神祇真實可查；父系改為 Erinlẹ（或 Oxóssi），刪除以奧貢為父展開的情節。H1 中把父名 Inle 當別名，已改為「洛貢埃德 (Logunede / Lògún Ẹ̀dẹ)」（索引需重建）",
+  "replacement": "",
+  "errors_found": [
+   "父親非 Ogun",
+   "Inle 是父名不是別名",
+   "調解 Ogun 與 Shango、河底魔鏡查無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Ifa Wisdom, Logunedé: mitos e fontes（轉述 Verger p.53、Prandi）",
+    "status": "開頁確認內容",
+    "url": "https://www.ifa-wisdom.com/orixas/logunede"
+   },
+   {
+    "ref": "Ribeiro, Orixás series – Logun Edé, 2025",
+    "status": "開頁確認內容",
+    "url": "https://www.djamilaribeiro.com.br/en/orixas-series-logun-ede-teaches-us-that-we-can-be-multiple-things-at-the-same-time/"
+   },
+   {
+    "ref": "Wikipedia Erinle",
+    "status": "開頁確認內容",
+    "url": "https://en.wikipedia.org/wiki/Erinle"
+   },
+   {
+    "ref": "Verger, Orixás, 1981",
+    "status": "搜尋確認書目，未讀內文",
+    "url": ""
+   },
+   {
+    "ref": "Prandi, Mitologia dos orixás, 2001",
+    "status": "搜尋確認書目，未讀內文",
+    "url": ""
+   },
+   {
+    "ref": "Courlander 1973 辭典",
+    "status": "removed：查無此書或未能確認支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Barnes 1997",
+    "status": "removed：查無此書或未能確認支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Murphy 1988",
+    "status": "removed：查無此書或未能確認支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Míguez González 2001",
+    "status": "removed：查無此書或未能確認支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Odu Iwori",
+    "status": "removed：查無此書或未能確認支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Candomblé da Bahia, LOGUM EDÉ/LOGUNEDÉ, 2012",
+    "status": "開頁確認內容",
+    "url": "https://candombledabahia.wordpress.com/2012/08/13/logum-ede-logunede/"
+   }
+  ],
+  "unsure": [
+   "Verger 與 Prandi 內容只據網站轉述"
+  ],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/gods/Agemo.md",
+  "verdict": "fixed",
+  "reason": "主題真實（變色龍與 Ijebu 的 Agemo 信仰）。H1 由「阿格莫 (Agèmò / The Chameleon Trickster Fly)」改為「阿格莫 (Agẹmọ)」：沒有「蠅」的依據。刪去騙子神、市場女長老故事與跨文化對應。",
+  "replacement": "",
+  "errors_found": [
+   "「騙子蠅」無依據",
+   "與 Iyalode 對決、栽贓貨物等情節查無來源",
+   "Anansi、Coyote、Reynard 等對應無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Farrow 1926 pp.82-84",
+    "status": "開頁確認內容（經抓取工具摘要）",
+    "url": "https://archive.org/stream/faithfanciesfeti00farr/faithfanciesfeti00farr_djvu.txt"
+   },
+   {
+    "ref": "Lynch & Roberts, African Mythology A to Z, p.5",
+    "status": "未讀原書，據 Mythopedia 轉述",
+    "url": "https://mythopedia.com/topics/olorun/"
+   },
+   {
+    "ref": "Wikipedia, Agemo festival",
+    "status": "開頁確認內容",
+    "url": "https://en.wikipedia.org/wiki/Agemo_festival"
+   },
+   {
+    "ref": "Akintayo 2013 訪問紀錄",
+    "status": "開頁確認內容",
+    "url": "https://www.akinblog.nl/2013/11/the-agemo-traditions-of-ijebuland-primer.html"
+   },
+   {
+    "ref": "Courlander, A Treasury of African Folklore 1975",
+    "status": "removed：未能確認收有本頁故事",
+    "url": ""
+   },
+   {
+    "ref": "Pelton, The Trickster in West Africa 1980",
+    "status": "removed：未能確認支持本頁",
+    "url": ""
+   },
+   {
+    "ref": "Bascom, Ifa Divination 1969",
+    "status": "removed：未能確認支持本頁",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Obatala 之子一說只見維基百科（所引論文未讀）",
+   "祭典細節主要依維基百科與個人部落格",
+   "Farrow 的 Eluku 關係依前一輪抓取摘要"
+  ],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/agemo-and-the-queen-mother.md",
+  "verdict": "withdraw",
+  "reason": "變色龍扮商人、偽造貿易地圖擊敗 Iyalode 的故事查無任何採錄，整頁是虛構。真實的 Agemo 故事（與奧洛坤比布）已寫在替代頁。",
+  "replacement": "cultures/yoruba/stories/olokun-flood.md",
+  "errors_found": [
+   "整個故事情節無來源",
+   "「Adeboye Babatunde, Yoruba Oral Literature 2004」查無佐證"
+  ],
+  "refs": [
+   {
+    "ref": "Adeboye Babatunde 2004；Courlander 1975；Pelton 1980",
+    "status": "removed：隨頁撤下，無一能確認收有此故事",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/gods/agba.md",
+  "verdict": "withdraw",
+  "reason": "Àgbà 是對長者的通稱（Baba Àgbà、Ìyá Àgbà 指長者），查不到名為 Àgbà 的神靈或「長老節」。",
+  "replacement": "cultures/yoruba/gods/egungun.md",
+  "errors_found": [
+   "Àgbà-Akàn 活三百歲、Odù Òfún 起源故事查無依據",
+   "「長老節」查無依據",
+   "開頭格言與解釋不通"
+  ],
+  "refs": [
+   {
+    "ref": "搜尋 Àgbà orisha / Odun Agba",
+    "status": "搜尋無此神；僅見長者尊稱",
+    "url": "https://sk.sagepub.com/ency/edvol/embed/africanreligion/chpt/elders"
+   },
+   {
+    "ref": "原頁各書目",
+    "status": "removed：隨頁撤下",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/gods/aja.md",
+  "verdict": "fixed",
+  "reason": "Àjà 有十九、二十世紀的記載；刪去螢火蟲女神、與 Oshossi 結盟、對抗 Ajogun 等內容，改依 Ellis、Farrow 重寫。",
+  "replacement": "",
+  "errors_found": [
+   "名字意為螢火蟲不實（Ellis 作野藤，後世作旋風）",
+   "螢火隧道、Ajogun 對抗查無依據",
+   "Idowu《西非宗教傳統》、Karenga《約魯巴神話中的動物象徵》等書目查無佐證"
+  ],
+  "refs": [
+   {
+    "ref": "Ellis 1894 ch.III",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/stream/yorubaspeakingp00elligoog/yorubaspeakingp00elligoog_djvu.txt"
+   },
+   {
+    "ref": "Farrow 1926 pp.65-66",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/stream/faithfanciesfeti00farr/faithfanciesfeti00farr_djvu.txt"
+   },
+   {
+    "ref": "Wikipedia, Aja (orisha)",
+    "status": "開頁確認內容；其註腳來源品質差",
+    "url": "https://en.wikipedia.org/wiki/Aja_(orisha)"
+   },
+   {
+    "ref": "Awolalu 1979 中譯名；Idowu 1973；Karenga 2001",
+    "status": "removed：無法確認支持本頁",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "7 天至 3 個月的學藝期限只有維基百科等後世來源"
+  ],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/gods/araunaye.md",
+  "verdict": "withdraw",
+  "reason": "查不到 Araunaye／Arauna 這位約魯巴大地神，原頁情節應為編造。",
+  "replacement": "cultures/yoruba/stories/ogboni-society-origin.md",
+  "errors_found": [
+   "神名與全部情節查無依據",
+   "宣稱 Olupona《City of 201 Gods》論及此神，無佐證"
+  ],
+  "refs": [
+   {
+    "ref": "搜尋 Araunaye / Arauna",
+    "status": "搜尋無結果",
+    "url": ""
+   },
+   {
+    "ref": "原頁各書目",
+    "status": "removed：隨頁撤下（書本身多為真書，但查無支持此神）",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/gods/ayelala.md",
+  "verdict": "fixed",
+  "reason": "Ayelala 信仰真實。原頁稱自 Olodumare 分化，應為被獻祭以立約的女子；刪去國王與商人故事、散居宗教說法，改依兩篇開頁讀過的論文重寫。",
+  "replacement": "",
+  "errors_found": [
+   "自 Olodumare 分化的起源不實",
+   "阿德尼伊王、兩商人鐵釘故事查無來源",
+   "稱存於 Santería／Candomblé 無依據",
+   "Fatunmbi、Verger、Lawal 等書目未能確認支持本頁"
+  ],
+  "refs": [
+   {
+    "ref": "Shemudara 2021, IJCLLR 1(1):25-34",
+    "status": "開頁確認內容（PDF 全文）",
+    "url": "https://www.civillawjournal.com/article/5/1-1-9-460.pdf"
+   },
+   {
+    "ref": "Shishima & Folaranmi 2024, AJRMA 17(2)",
+    "status": "開頁確認內容（PDF 全文）",
+    "url": "https://distantreader.org/stacks/journals-ojs/ajrma/ajrma-6042.pdf"
+   },
+   {
+    "ref": "Awolalu 1979",
+    "status": "搜尋確認書目，未讀內文",
+    "url": "https://discovery.ifa.de/vufind/Record/012230820"
+   },
+   {
+    "ref": "原頁 Idowu 1962、Fatunmbi 1992、Abimbola 1976、Verger 1995、Lawal 1996",
+    "status": "removed：未能確認支持本頁",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "兩篇論文期刊水準不高，起源各版本來自田野口述",
+   "Awolalu 原書未見"
+  ],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/gods/dada.md",
+  "verdict": "fixed",
+  "reason": "Dada 真實（捲髮孩子之名；Ellis 記為新生兒與蔬菜之神，男性）。原頁作女神、Ibeji 孿生姊妹等全刪。",
+  "replacement": "",
+  "errors_found": [
+   "性別錯（應為男神）",
+   "Ibeji 孿生姊妹、Oshun 之女不實（Ellis 作 Yemaja 之子）",
+   "棕櫚冠生蔬菜、Akashic 記錄等虛構",
+   "多筆中譯書目查無佐證"
+  ],
+  "refs": [
+   {
+    "ref": "Ellis 1894 ch.III",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/stream/yorubaspeakingp00elligoog/yorubaspeakingp00elligoog_djvu.txt"
+   },
+   {
+    "ref": "Johnson 1921 p.81, pp.148-154",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/stream/historyofyorubas00john/historyofyorubas00john_djvu.txt"
+   },
+   {
+    "ref": "Farrow 1926 p.61",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/stream/faithfanciesfeti00farr/faithfanciesfeti00farr_djvu.txt"
+   },
+   {
+    "ref": "Agwuele 2019, The Conversation",
+    "status": "開頁確認內容",
+    "url": "https://theconversation.com/in-nigeria-dreadlocks-are-entangled-with-beliefs-about-danger-123463"
+   },
+   {
+    "ref": "原頁 Awolalu 1979、Lawal 1996、Opoku 2001、Drewal 1989 題名",
+    "status": "removed：查無佐證",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/gods/irawo.md",
+  "verdict": "withdraw",
+  "reason": "ìràwọ̀ 是「星」的通稱；查不到星靈體系、航海占星或 Àṣàrò 等內容。Ellis 並明言星辰似未被神格化。可用材料不足成頁。　查證時留下的材料：{\"content\": \"星辰在神話中是日月的女兒：太陽的兒子們被逐出天空，女兒留在母親身邊，夜裡仍伴隨她。星辰似未被神格化。金星靠近月亮時稱 Aja-Oshu（月之犬）；天狼星稱 Irawo-oko，被認為指引獨木舟夫。諺語把星辰比作跟著母雞（月亮）的小雞。\", \"source\": \"Ellis 1894, Sun and Moon 一節（約 pp.83-84）, https://archive.org/stream/yorubaspeakingp00elligoog/yorubaspeakingp00elligoog_djvu.txt\"}",
+  "replacement": "cultures/yoruba/gods/osupa-moon.md",
+  "errors_found": [
+   "星辰神靈體系、Àṣàrò 不動之誓、七姊妹與獵人故事查無依據",
+   "256 Odù 各對應星辰配置不實",
+   "《約魯巴的天文學與占星術》(Peek)、《西非的航海與星辰崇拜》(Smith) 查無佐證"
+  ],
+  "refs": [
+   {
+    "ref": "Ellis 1894",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/stream/yorubaspeakingp00elligoog/yorubaspeakingp00elligoog_djvu.txt"
+   },
+   {
+    "ref": "原頁各書目",
+    "status": "removed：隨頁撤下",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/gods/iyami-agba.md",
+  "verdict": "withdraw",
+  "reason": "與 iyami-aje 是同一概念（眾母）；四原力、別名 Ìyá Mọjága、獨立神格查無依據",
+  "replacement": "cultures/yoruba/gods/iyami-aje.md",
+  "errors_found": [
+   "Ìyámi Àgbá 與 Olodumare、Odu、Opele 並列創世前四原力：查無",
+   "Ìyá Mọjága 別名：查無",
+   "胎盤、臍帶之母的神格：查無"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/gods/iyami-aje.md",
+  "verdict": "fixed",
+  "reason": "保留頁，全頁改寫。H1 改為「Ìyámi Àjẹ́ — 眾母 (Our Mothers)」（原標題把 àjẹ́ 與財富 ajé 混為一詞）",
+  "replacement": "",
+  "errors_found": [
+   "ajé（財富）與 àjẹ́ 不是同一詞",
+   "阿比庫與眾母簽約、耳邊咒語：刪",
+   "「九重天」引文無出處：刪",
+   "Pomba Gira 延續：刪",
+   "跨文化對應表無具體依據：整段刪",
+   "Orunmila 年輕時闖世界邊緣立約：改為 Prince 記錄的 Eshu/Orunmila 誓約版本"
+  ],
+  "refs": [
+   {
+    "ref": "Verger 1965, JSA 35(1):141-243",
+    "status": "開頁確認內容（僅首頁）；PDF 回 403",
+    "url": "https://www.persee.fr/doc/jafr_0037-9166_1965_num_35_1_1393"
+   },
+   {
+    "ref": "Mathews 2014 UCLA M.A. thesis",
+    "status": "開頁確認內容",
+    "url": "https://escholarship.org/content/qt60b6p51f/qt60b6p51f_noSplash_20e8899dbe10375f580c5ab90407f1da.pdf"
+   },
+   {
+    "ref": "Soetan 2021 NJAS 30(2)",
+    "status": "開頁確認內容",
+    "url": "https://njas.fi/njas/article/download/774/565"
+   },
+   {
+    "ref": "Drewal & Drewal 1983 Gelede",
+    "status": "搜尋確認書目，未讀內文（延伸）",
+    "url": ""
+   },
+   {
+    "ref": "Abimbola 1976; Awolalu 1979; Blier 1998; Thompson 1983; Odù Ose Otura／Oke Otura",
+    "status": "removed：未查得支持本頁內容",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Lawal 葫蘆故事、Prince 誓約版本只經碩士論文轉述"
+  ],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/gods/ìyà-àgbà-seven-mothers.md",
+  "verdict": "withdraw",
+  "reason": "七位分工太母、賭約、契約故事查無；真實部分（眾母）已在 iyami-aje",
+  "replacement": "cultures/yoruba/gods/iyami-aje.md",
+  "errors_found": [
+   "七位太母名目查無",
+   "出自 Odù Òfún／Ogundá 及 Bascom：未見依據",
+   "書目多筆未能確認"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/gods/odu.md",
+  "verdict": "fixed",
+  "reason": "改寫為 Orunmila 之妻、祕儀的女神 Odù，並與 256 卦分開。H1 由「奧杜 (Odu / Òdu)」改為「奧杜 (Odù)」",
+  "replacement": "",
+  "errors_found": [
+   "原初巨卵創世敘事：刪",
+   "Niara Van der Post 書目與 Ògúndá 引文：刪",
+   "「十六個主 Odù 由此神分裂」：刪",
+   "漏掉 Odù 為 Orunmila 之妻與禁忌"
+  ],
+  "refs": [
+   {
+    "ref": "Ogunnaike 2018, JSRAAD 4(1):15-34",
+    "status": "開頁確認內容",
+    "url": "https://journals.uj.ac.za/index.php/ujsrad/article/view/3406"
+   },
+   {
+    "ref": "UNESCO Ifa divination system",
+    "status": "開頁確認內容",
+    "url": "https://ich.unesco.org/en/RL/ifa-divination-system-00146"
+   },
+   {
+    "ref": "Abimbola & Miller 2003 pp.86-87",
+    "status": "未讀內文，據 Ogunnaike 引注（延伸）",
+    "url": ""
+   },
+   {
+    "ref": "Bascom 1969; Idowu 1962; Eliade 1958; Parrinder 1967; Epega 1995（舊中譯書名）",
+    "status": "removed：未查得支持舊內容",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/gods/ose.md",
+  "verdict": "withdraw",
+  "reason": "Ọ̀sẹ́ 是 Ifá 卦名；查不到同名生育水源女神，棕櫚果與祈雨故事無依據",
+  "replacement": "cultures/yoruba/gods/ifá-divination.md",
+  "errors_found": [
+   "女神 Ọṣẹ、棕櫚果發現、祈雨故事、名稱詞源：查無"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/gods/orisa-ona.md",
+  "verdict": "withdraw",
+  "reason": "查不到名為 Òrìṣà Ọ̀nà 的獨立神祇；道路職能屬 Èṣù",
+  "replacement": "cultures/yoruba/gods/eshu.md",
+  "errors_found": [
+   "獨立道路神及三則故事：查無"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/gods/oxaguiã.md",
+  "verdict": "fixed",
+  "reason": "改寫為 Oxalá 的青年戰士相。H1 由「奧夏吉昂 (Ọ̀ṣángó / Oxaguiã)」改為「奧夏吉昂 (Oxaguiã / Òṣàgiyán)」；職掌、象徵欄一併更正",
+  "replacement": "",
+  "errors_found": [
+   "非 Shango 之弟",
+   "Ọ̀ṣángó 名稱與詞源虛構",
+   "新生兒守護、衝陣、藏嬰洞穴故事：刪"
+  ],
+  "refs": [
+   {
+    "ref": "Parizi 2020, O livro dos Orixás pp.77-80",
+    "status": "開頁確認內容",
+    "url": "https://projetos.uel.br/bibliotecacomum/bc-texto/obras/2021pack0988.pdf"
+   },
+   {
+    "ref": "Duke Sacred Arts of the Black Atlantic 條目",
+    "status": "開頁確認內容",
+    "url": "https://sacredart.caaar.duke.edu/artifacts/ritual-outfit-for-a-priest-of-oxaguia-obatala/"
+   },
+   {
+    "ref": "Verger 1981 Orixás",
+    "status": "未見原書（延伸）",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "神話主要出自 Parizi 一書，其部分材料來自信仰網站（頁面已註明）"
+  ],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/obatala-liberation.md",
+  "verdict": "fixed",
+  "reason": "改寫為探訪 Shango 蒙冤入獄版本。H1 由「Obatala 的解放 (Ìtúra Obatala)」改為「Obatala 的囚禁與獲釋」（原約魯巴語標題無依據）",
+  "replacement": "",
+  "errors_found": [
+   "囚禁者是 Shango 非 Oduduwa",
+   "洞穴雕刻、鐵鍊變白蛇：刪"
+  ],
+  "refs": [
+   {
+    "ref": "Ajayi 1998",
+    "status": "未見原書，Encyclopedia.com 條目開頁確認",
+    "url": "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/religion-and-philosophy-obatala"
+   },
+   {
+    "ref": "Parizi 2020 pp.80-81",
+    "status": "開頁確認內容",
+    "url": "https://projetos.uel.br/bibliotecacomum/bc-texto/obras/2021pack0988.pdf"
+   },
+   {
+    "ref": "Ford 1999 pp.148-155",
+    "status": "未見原書，Our Mythical Childhood Survey 摘要開頁確認",
+    "url": "https://www.omc.obta.al.uw.edu.pl/myth-survey/item/185"
+   },
+   {
+    "ref": "Verger, Lendas africanas dos orixás",
+    "status": "未見原書，展覽文字引用開頁確認（延伸）",
+    "url": "https://bdta.abcd.usp.br/directbitstream/ca313be1-7189-43a7-bdcf-d8e68136ebf8/Oxala_FAU.pdf"
+   },
+   {
+    "ref": "舊頁原有書目",
+    "status": "removed：依舊版情節，未支持改寫內容",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Ajayi、Ford、Verger 均未見原書（頁面已註明）"
+  ],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/ogboni-society-origin.md",
+  "verdict": "fixed",
+  "reason": "改寫為大地崇拜與查得到的起源說法；沒有完整創社故事，頁面照實寫",
+  "replacement": "",
+  "errors_found": [
+   "七靈長老起源、三大法則、兄弟爭地、第七任 Alaafin 廢社與樹根纏王座：刪"
+  ],
+  "refs": [
+   {
+    "ref": "Ribeiro Junior & Salum 2003, Rev. MAE-USP 13:227-258",
+    "status": "開頁確認內容",
+    "url": "https://arteafricana.fflch.usp.br/sites/arteafricana.fflch.usp.br/files/uploads/shared/artigos/ogboni.pdf"
+   },
+   {
+    "ref": "Morton-Williams 1960, Africa 30(4)",
+    "status": "搜尋確認書目，未讀全文",
+    "url": "https://doi.org/10.2307/1157598"
+   },
+   {
+    "ref": "Lawal 1995, African Arts 28(1)",
+    "status": "未讀原文，據 Ribeiro Junior 與 Salum 引述",
+    "url": ""
+   },
+   {
+    "ref": "舊頁原有書目",
+    "status": "removed：支持的是編造情節",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Morton-Williams、Lawal 均未見原文，只據論文轉述（頁面已註明）"
+  ],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/iku-orunmila-wager.md",
+  "verdict": "withdraw",
+  "reason": "核心的賭約、連環變形追逐、『占卜能預知死亡源自此賭約』查無任何記載；H1 即是該賭約。查得到的只是零散的 Ifá 詩節，未讀到可撐起一頁的材料。　查證時留下的材料：{\"content\": \"Ifá 的 Eji Ogbe 詩節提到：Orunmila 膚色很淺的妻子在 Ejigbomekun 市場打了死神的母親；該段另述 Orunmila 受指示獻祭以免死神帶走妻子。\", \"source\": \"ASK-DL (Harvard) Odu Ifa 頁，開頁確認內容 https://ask-dl.fas.harvard.edu/odu-ifa\"}",
+  "replacement": "cultures/yoruba/gods/iku.md",
+  "errors_found": [
+   "賭約與變形追逐無出處",
+   "五筆中文化書名的書目查無依據"
+  ],
+  "refs": [
+   {
+    "ref": "《Ifá 占卜系統中的死亡概念》Bascom 1969",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "《約魯巴神話中的 Ikú 與 Orunmila》Awolalu 1976",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "《約魯巴宇宙論：死亡、命運與自由意志》Olupona 1991",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "《西非神話中的智慧敘事》Finnegan 1970",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "《約魯巴的 Ifá 系統》Idowu 1962",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/origin-of-death.md",
+  "verdict": "withdraw",
+  "reason": "主體（使者傳錯『祭祀可得永生』的口信）查無約魯巴記載，後半是虛構賭約；真實材料只有兩小段，不足以誠實寫成 600 字一頁。　查證時留下的材料：{\"content\": \"約魯巴死亡起源：很久以前人不會死，長得極大後又縮小如孩童、化為石頭；老人太多，人們請 Olorun 讓他們解脫，Olorun 應允，極老者於是死去。\", \"source\": \"Hans Abrahamsson, The Origin of Death (Uppsala, 1951), pp. 73–77，經 https://ethicsofsuicide.lib.utah.edu/?p=1323 摘錄（開頁確認內容；未見原書）\"}；{\"content\": \"一篇討論 Oyeku-Pose 詩節的論文稱：Orunmila 回答死亡是神的善意；另述青少年在 Ejigbo 市場打了 Iku 的母親，以及賄賂 Iku 之妻 Olojongbodu 的情節。\", \"source\": \"ResearchGate 380110868；僅搜尋摘要，開頁回 403，補入前需另行查證\"}",
+  "replacement": "cultures/yoruba/gods/iku.md",
+  "errors_found": [
+   "傳錯口信情節無出處",
+   "H1 的 Ìkú Àbíyè 未見作為此神話名稱",
+   "跨文化平行多處有誤（北歐伊登蘋果神話說成人類失去永生）"
+  ],
+  "refs": [
+   {
+    "ref": "Abimbola 1991; Bascom 1969; Morton-Williams 1964; Olawoye 1969",
+    "status": "removed：隨撤下不使用；未查證是否支持本頁情節",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/orunmila-exile.md",
+  "verdict": "fixed",
+  "reason": "Shango 猜忌、白公雞預言、流放森林全屬虛構；改寫為查得到的『幼子 Olowo 不肯行禮，Orunmila 返回天上、留下十六顆棕櫚果核』。H1 由『奧倫米拉的流放』改為『奧倫米拉離開人間 (Orunmila\\'s Departure)』（檔名未動）。",
+  "replacement": "",
+  "errors_found": [
+   "尚戈宮廷流放情節無出處",
+   "Forest of Tiled（Eso Igbo）不成詞",
+   "五筆書目不可靠"
+  ],
+  "refs": [
+   {
+    "ref": "Akintan & Adetimehin 2021, KIU J. Soc. Sci. 7(1):121–127",
+    "status": "開頁確認內容",
+    "url": "https://www.niujournals.ac.ug/ojs/index.php/niujoss/article/download/1148/1016/"
+   },
+   {
+    "ref": "Abimbola 1976, Ifá: An Exposition",
+    "status": "搜尋確認書目，未讀內文",
+    "url": ""
+   },
+   {
+    "ref": "Abimbola 1977, Ifá Divination Poetry",
+    "status": "搜尋確認書目，未讀內文",
+    "url": ""
+   },
+   {
+    "ref": "Bascom 1969（中文書名）",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Awolalu 1979《約魯巴的神與權力》",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Morton-Williams 1964《伊費》",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Forde 1966《非洲政治傳統》",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "口傳 Odù Oturupon",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Abimbola 兩部著作未見原書"
+  ],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/ela-descent-of-gentle-character.md",
+  "verdict": "withdraw",
+  "reason": "葫蘆靈水、彩虹橋降世止戰、勸婦人、收服 Eshu 查無任何 Ifá 記載；『溫良品格由此起源』即核心虛構。　查證時留下的材料：{\"content\": \"伊巴丹的 Araba（Chief Ifalere Odegbemi Odegbola II）稱：Ela 是出生在 Ifá 經文（Ejiogbe）中被預言的人，是 Orunmila 第一位門徒，未死而升天，留下占問的指示。屬當代傳統祭司的說法。\", \"source\": \"New Telegraph 2025-05，開頁確認內容 https://newtelegraphng.com/ela-in-ifa-corpus-different-from-other-religions-says-traditionalist/\"}",
+  "replacement": "cultures/yoruba/gods/ela.md",
+  "errors_found": [
+   "核心情節無出處",
+   "跨文化平行牽強"
+  ],
+  "refs": [
+   {
+    "ref": "口傳 Ifá；Idowu 1962；Abimbola 1976；Awolalu 1979",
+    "status": "removed：未見任何依據支持葫蘆靈水情節",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/ikilo-sacred-covenant.md",
+  "verdict": "withdraw",
+  "reason": "查不到名為 Ìkìlọ̀ 的聖約傳統；木匠陶匠、腳踝鐵鍊故事與『宇宙三大支柱』皆無依據。約魯巴的盟約詞是 ìmùlẹ̀。　查證時留下的材料：{\"content\": \"ìmùlẹ̀ 指兩方以上的盟約，立誓儀式與『飲地』有關，違約稱 ilẹ̀ dídà，後果嚴重。本頁未提此詞，如要補到 ayelala 或其他頁需另讀原文。\", \"source\": \"搜尋摘要（journals.ui.edu.ng/index.php/ajem/article/download/381/336），未讀內文\"}",
+  "replacement": "cultures/yoruba/gods/ayelala.md",
+  "errors_found": [
+   "聖約名稱與故事虛構"
+  ],
+  "refs": [
+   {
+    "ref": "Abimbola 1976; Adebanjo 1991; Fatunmbi 1992; Lawal 1997; Verger 1995",
+    "status": "removed：隨撤下不使用；無一支持該故事",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/osahun-saves-world.md",
+  "verdict": "withdraw",
+  "reason": "與 oshun-brings-orishas-to-earth.md 同為 Ọ̀sẹ́túrá 故事，可用內容已併入",
+  "replacement": "cultures/yoruba/stories/oshun-brings-orishas-to-earth.md",
+  "errors_found": [],
+  "refs": [],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/oranmiyan-bribed-oracle-opa.md",
+  "verdict": "withdraw",
+  "reason": "Johnson 全文無繼母買通祭司放逐之事（開原文檢索確認），核心為編造並偽託 Johnson。",
+  "replacement": "cultures/yoruba/stories/oranmiyan-departure.md",
+  "errors_found": [
+   "偽託 Johnson",
+   "Ekaladiran（Ekaladerhan）不是 Oranmiyan 的貝寧名",
+   "跨文化表大量牽附"
+  ],
+  "refs": [
+   {
+    "ref": "Johnson 1921",
+    "status": "開頁確認內容：不支持本頁核心",
+    "url": "https://archive.org/stream/historyofyorubas00john/historyofyorubas00john_djvu.txt"
+   },
+   {
+    "ref": "其餘 Egharevba、Law、Blier、Willett、Bascom、Abimbola、Peel、Herodotus、史記、聖經、Justin",
+    "status": "removed：隨撤下不使用",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/oranmiyan-departure.md",
+  "verdict": "fixed",
+  "reason": "猴麵包樹、銅鏡渡河、銀羽神鷹為編造；依 Johnson 原文改寫（分得土地、北征受阻、大蟒引路建奧約、回伊費、Opa Oranyan），並分列貝寧說法。",
+  "replacement": "",
+  "errors_found": [
+   "三重試煉無出處",
+   "建奧約方式與 Johnson 記載不符",
+   "注意：cultures/yoruba/gods/oranmiyan.md 有同樣的魔法森林、努佩大戰情節（unverified）"
+  ],
+  "refs": [
+   {
+    "ref": "Johnson 1921, pp. 8–11, 143–146",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/stream/historyofyorubas00john/historyofyorubas00john_djvu.txt"
+   },
+   {
+    "ref": "Egharevba, A Short History of Benin",
+    "status": "搜尋確認書目，未讀內文",
+    "url": ""
+   },
+   {
+    "ref": "Wikipedia Eweka I",
+    "status": "搜尋確認內容摘要，未逐字開頁",
+    "url": "https://en.wikipedia.org/wiki/Eweka_I"
+   },
+   {
+    "ref": "Awolalu 1979",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Law 1977《約魯巴史詩與建國敘事》",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Willett 1967",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "貝寧一般轉述部分依維基百科；Egharevba 未見原書；Ekaladerhan 說有爭議"
+  ],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/eshu-opens-crossroads.md",
+  "verdict": "withdraw",
+  "reason": "『天地無路、Eshu 以謊言入天界建十字路口』及敲杖聽指引、議價等敘事查不到依據；Eshu 作為信使與十字路口之神是真實的，替代頁已涵蓋。",
+  "replacement": "cultures/yoruba/gods/eshu.md",
+  "errors_found": [
+   "創路敘事無出處"
+  ],
+  "refs": [
+   {
+    "ref": "Bascom 1980; Pemberton 1975; Thompson 1984; Pelton 1980",
+    "status": "removed：隨撤下不使用；未查得支持本頁敘事",
+    "url": ""
+   },
+   {
+    "ref": "未具名田野紀錄",
+    "status": "removed：無法查證",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/timi-of-ede.md",
+  "verdict": "fixed",
+  "reason": "原在 cultures/sumerian/stories/，搬到約魯巴。變河馬、Ayesan、Oro 降罰全為編造；依 Johnson 原文改寫，另列地方口傳（Agbale Olofa-ina）與 Duro Ladipo 劇作。H1 由『蒂米變河馬』改為『埃代的神射手蒂米 (The Timi of Ede)』。檔案仍在 sumerian 目錄，frontmatter culture 未動，待主 session 搬到 yoruba。",
+  "replacement": "",
+  "errors_found": [
+   "變河馬傳說無出處",
+   "Timi 稱作 Alaafin 有誤（Alaafin 是奧約王號）",
+   "Babayemi 1978 書目未能確認"
+  ],
+  "refs": [
+   {
+    "ref": "Johnson 1921, pp. 156–158",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/stream/historyofyorubas00john/historyofyorubas00john_djvu.txt"
+   },
+   {
+    "ref": "Owolabi 2026, IRE Journals 9(11)",
+    "status": "開頁確認內容（低嚴謹度刊物，僅用於地方說法）",
+    "url": "https://www.irejournals.com/formatedpaper/1717580.pdf"
+   },
+   {
+    "ref": "Wikipedia Ọba kò so",
+    "status": "開頁確認內容",
+    "url": "https://en.wikipedia.org/wiki/%E1%BB%8Cba_k%C3%B2_so"
+   },
+   {
+    "ref": "Falola & Heaton 2008",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Peel 2000",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Babayemi 1978",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "田野採集錄音",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/aganju-volcanic-journey.md",
+  "verdict": "withdraw",
+  "reason": "火山七日試煉、成為荒野之王、兄弟重逢全無記載；查得到的只有 Ellis 的簡短家系與百科級的古巴渡船說法，不足以寫成一頁　查證時留下的材料：{\"content\": \"Ellis 1894：Aganju 意為無人居住的荒野、平原或森林，是 Obatala 與 Odudua 之子，娶姊妹 Yemaja 生 Orungan；其崇拜似已廢弛或併入母親崇拜，Oyo 王宮前的空地仍稱 Oju-Aganju\", \"source\": \"https://sacred-texts.com/book/yoruba-speaking-peoples-of-the-slave-coast-of-west-africa/chapter-ii-chief-gods\"}；{\"content\": \"離散傳承中 Aganju 為渡夫、拒載 Obatala 的故事，古巴併為聖克里斯多福；僅見網站轉述，可信度低，未建議補入\", \"source\": \"https://johnsonokunade.com/2019/09/aganju-the-deified-4th-alaafin-of-oyo.html（僅搜尋摘要）\"}",
+  "replacement": "cultures/yoruba/gods/aganju.md",
+  "errors_found": [
+   "七日火山試煉無記載",
+   "聖徒對應寫成 San Lázaro，一般作聖克里斯多福",
+   "名字拆解無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Thompson, Flash of the Spirit",
+    "status": "removed：查無依據或假題名，不支持本頁",
+    "url": ""
+   },
+   {
+    "ref": "Awolalu, Yoruba Sacrificial Practice",
+    "status": "removed：查無依據或假題名，不支持本頁",
+    "url": ""
+   },
+   {
+    "ref": "Verger, Orishas（題名混雜德文與中文）",
+    "status": "removed：查無依據或假題名，不支持本頁",
+    "url": ""
+   },
+   {
+    "ref": "Ellis 1894 ch.II",
+    "status": "開頁確認內容",
+    "url": "https://sacred-texts.com/book/yoruba-speaking-peoples-of-the-slave-coast-of-west-africa/chapter-ii-chief-gods"
+   }
+  ],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/aje-wealth-test.md",
+  "verdict": "withdraw",
+  "reason": "三旅人與乞丐考驗查無記載；Aje 的可靠材料只有 Ellis 的幾句與諺語，找到的 Ifá 故事僅見信仰性部落格摘要　查證時留下的材料：{\"content\": \"Ellis 1894：Aje Shaluga 是財富之神，象徵物為大寶螺（不作貨幣用），也是染料與顏色的守護者，出自 Yemaja 身體。諺語：Aje Shaluga 常略過先到市集的商隊，把好處裝給最後一隊；走路撿到寶螺的人受 Aje Shaluga 眷顧\", \"source\": \"https://sacred-texts.com/book/yoruba-speaking-peoples-of-the-slave-coast-of-west-africa/chapter-iii-minor-gods\"}",
+  "replacement": "cultures/yoruba/gods/aje-shaluga.md",
+  "errors_found": [
+   "三旅人寓言套用",
+   "書目為中譯假題名掛真作者"
+  ],
+  "refs": [
+   {
+    "ref": "Bascom 1969",
+    "status": "removed：查無依據或假題名，不支持本頁",
+    "url": ""
+   },
+   {
+    "ref": "Awolalu 1979",
+    "status": "removed：查無依據或假題名，不支持本頁",
+    "url": ""
+   },
+   {
+    "ref": "Finnegan 1970",
+    "status": "removed：查無依據或假題名，不支持本頁",
+    "url": ""
+   },
+   {
+    "ref": "Peel 2000",
+    "status": "removed：查無依據或假題名，不支持本頁",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/ijapa-and-hare.md",
+  "verdict": "withdraw",
+  "reason": "查無約魯巴龜兔賽跑的可靠記錄（Ellis 與 Ogumefu 的龜故事中都沒有野兔賽跑）；標題即為該組合，不宜掛別的故事　查證時留下的材料：{\"content\": \"〈龜騎大象〉：龜打賭能騎象進城，以指路、喊累騙象讓他上背，進城後稱象是父親的奴隸；象怒把他摔進沼澤，龜潛泥逃脫，象從此不進城。gods/ijapa.md 的「伊賈帕與大象」是另一套情節（刻樹記號、泥坑），查無依據\", \"source\": \"https://sacred-texts.com/book/yoruba-speaking-peoples-of-the-slave-coast-of-west-africa/chapter-xiv-folk-lore-tales\"}；{\"content\": \"〈龜與蜥蜴偷山藥〉：龜忘了開石咒語被主人抓住、摔碎後由蟑螂螞蟻黏回，龜殼因此粗糙\", \"source\": \"https://sacred-texts.com/book/yoruba-speaking-peoples-of-the-slave-coast-of-west-africa/chapter-xiv-folk-lore-tales\"}",
+  "replacement": "cultures/yoruba/gods/ijapa.md",
+  "errors_found": [
+   "三回合比賽編造",
+   "仲裁者與貓頭鷹名無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Courlander & Prempeh 1957",
+    "status": "removed：查無依據或假題名，不支持本頁",
+    "url": ""
+   },
+   {
+    "ref": "Beier 1980",
+    "status": "removed：查無依據或假題名，不支持本頁",
+    "url": ""
+   },
+   {
+    "ref": "Lindfors 1999",
+    "status": "removed：查無依據或假題名，不支持本頁",
+    "url": ""
+   },
+   {
+    "ref": "Gibbs 2002",
+    "status": "removed：查無依據或假題名，不支持本頁",
+    "url": ""
+   },
+   {
+    "ref": "Babalola 1973",
+    "status": "removed：查無依據或假題名，不支持本頁",
+    "url": ""
+   },
+   {
+    "ref": "Ellis 1894 ch.XIV",
+    "status": "開頁確認內容",
+    "url": "https://sacred-texts.com/book/yoruba-speaking-peoples-of-the-slave-coast-of-west-africa/chapter-xiv-folk-lore-tales"
+   },
+   {
+    "ref": "Ogumefu, Yoruba Legends（龜故事目錄）",
+    "status": "開頁確認目錄",
+    "url": "https://sacred-texts.com/book/yoruba-legends/contents"
+   }
+  ],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/babalu-aye-curse-redemption.md",
+  "verdict": "fixed",
+  "reason": "改寫為 Ellis 記錄的宴會嘲笑與放逐，及 Prandi 收錄的兩則巴西故事；H1 原題依賴編造情節，已改",
+  "replacement": "",
+  "errors_found": [
+   "幼名 Opele、Olokun 詛咒與收養四年全無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Ellis 1894 ch.III",
+    "status": "開頁確認內容",
+    "url": "https://sacred-texts.com/book/yoruba-speaking-peoples-of-the-slave-coast-of-west-africa/chapter-iii-minor-gods"
+   },
+   {
+    "ref": "Döler et al. 2020",
+    "status": "開頁確認內容",
+    "url": "https://www.redalyc.org/journal/6317/631765936006/631765936006.pdf"
+   },
+   {
+    "ref": "Prandi 2001 pp.204-207",
+    "status": "未見原書，據 Döler 引文",
+    "url": ""
+   },
+   {
+    "ref": "Bascom 1969",
+    "status": "removed：查無依據或假題名，不支持本頁",
+    "url": ""
+   },
+   {
+    "ref": "Brown 2003",
+    "status": "removed：查無依據或假題名，不支持本頁",
+    "url": ""
+   },
+   {
+    "ref": "Janzen 1992",
+    "status": "removed：查無依據或假題名，不支持本頁",
+    "url": ""
+   },
+   {
+    "ref": "Prandi, Omolu 2001",
+    "status": "removed：查無依據或假題名，不支持本頁",
+    "url": ""
+   },
+   {
+    "ref": "Odù Òtúrá Méjì",
+    "status": "removed：查無依據或假題名，不支持本頁",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Prandi 兩則故事未見原書"
+  ],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/orisha-oko-farming.md",
+  "verdict": "fixed",
+  "reason": "改寫為 Ogumefu 的〈Orisa Oko〉洞穴神判故事，加 Ellis 與杜克館藏的祭儀資料；H1 改為洞穴神判",
+  "replacement": "",
+  "errors_found": [
+   "創世播木薯（美洲作物）",
+   "葫蘆下凡、阿約嘲笑無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Ellis 1894 ch.III",
+    "status": "開頁確認內容",
+    "url": "https://sacred-texts.com/book/yoruba-speaking-peoples-of-the-slave-coast-of-west-africa/chapter-iii-minor-gods"
+   },
+   {
+    "ref": "Ogumefu 1929",
+    "status": "開頁確認內容",
+    "url": "https://sacred-texts.com/book/yoruba-legends/ix-orisa-oko"
+   },
+   {
+    "ref": "Duke Sacred Arts D028",
+    "status": "開頁確認內容",
+    "url": "https://sacredart.caaar.duke.edu/artifacts/opa-ori%E1%B9%A3a-oko-and-ewu-ori%E1%B9%A3a/"
+   },
+   {
+    "ref": "Awolalu 1979",
+    "status": "removed：查無依據或假題名，不支持本頁",
+    "url": ""
+   },
+   {
+    "ref": "Willett 1967",
+    "status": "removed：查無依據或假題名，不支持本頁",
+    "url": ""
+   },
+   {
+    "ref": "Davidson 1969",
+    "status": "removed：查無依據或假題名，不支持本頁",
+    "url": ""
+   },
+   {
+    "ref": "Beier 1980",
+    "status": "removed：查無依據或假題名，不支持本頁",
+    "url": ""
+   },
+   {
+    "ref": "Odu Ose-Otura",
+    "status": "removed：查無依據或假題名，不支持本頁",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/osanyin-and-the-covenant-of-herbs.md",
+  "verdict": "fixed",
+  "reason": "改寫為 Prandi 與 Verger 記述的除草與風吹葫蘆故事，標明主要流傳於巴西；H1 原「百草之約」為編造的對等契約，已改",
+  "replacement": "",
+  "errors_found": [
+   "對等契約、國王奪葫蘆、化鳥飛散編造"
+  ],
+  "refs": [
+   {
+    "ref": "Ellis 1894 ch.III",
+    "status": "開頁確認內容",
+    "url": "https://sacred-texts.com/book/yoruba-speaking-peoples-of-the-slave-coast-of-west-africa/chapter-iii-minor-gods"
+   },
+   {
+    "ref": "Mortagua 2023",
+    "status": "開頁確認內容",
+    "url": "https://pergamum.ufpel.edu.br/pergamumweb/vinculos/000107/0001073b.pdf"
+   },
+   {
+    "ref": "Morais 2013",
+    "status": "開頁確認內容",
+    "url": "https://rbec.ect.ufrn.br/data/_uploaded/artigo/N4/RBEC_N4_A7.pdf"
+   },
+   {
+    "ref": "Parizi 2020",
+    "status": "開頁確認內容",
+    "url": "https://projetos.uel.br/bibliotecacomum/bc-texto/obras/2021pack0988.pdf"
+   },
+   {
+    "ref": "Verger 1997 p.24",
+    "status": "未見原書，據 Morais",
+    "url": ""
+   },
+   {
+    "ref": "Prandi 2001 pp.152-154",
+    "status": "未見原書，據 Mortagua",
+    "url": ""
+   },
+   {
+    "ref": "原頁舊書目",
+    "status": "removed：隨舊內文全部刪除",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Verger、Prandi 均未見原書"
+  ],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/oshossi-hunting.md",
+  "verdict": "fixed",
+  "reason": "改寫為 Verger 記述的 Oxotokanxoxô 一箭射巫鳥（巴西），加 Ellis 的約魯巴 Oshosi 資料；H1 改",
+  "replacement": "",
+  "errors_found": [
+   "白穿山甲三問編造",
+   "第二問套用西方哲學"
+  ],
+  "refs": [
+   {
+    "ref": "Ellis 1894 ch.III",
+    "status": "開頁確認內容",
+    "url": "https://sacred-texts.com/book/yoruba-speaking-peoples-of-the-slave-coast-of-west-africa/chapter-iii-minor-gods"
+   },
+   {
+    "ref": "Inocêncio 2023",
+    "status": "開頁確認內容",
+    "url": "https://periodicos.uem.br/ojs/index.php/EspacoAcademico/article/download/64884/751375156033"
+   },
+   {
+    "ref": "Correa 2019",
+    "status": "開頁確認內容",
+    "url": "https://www.klineeditora.com/revistajesushistorico/arquivos23/3-marco-aurelio-dossie.pdf"
+   },
+   {
+    "ref": "Verger 1997 p.20",
+    "status": "未見原書，據 Inocêncio",
+    "url": ""
+   },
+   {
+    "ref": "Beier 1980",
+    "status": "removed：查無依據或假題名，不支持本頁",
+    "url": ""
+   },
+   {
+    "ref": "Breidenbach 1975",
+    "status": "removed：查無依據或假題名，不支持本頁",
+    "url": ""
+   },
+   {
+    "ref": "Abimbola 1976",
+    "status": "removed：查無依據或假題名，不支持本頁",
+    "url": ""
+   },
+   {
+    "ref": "Àlọ́ Àpìtàn",
+    "status": "removed：查無依據或假題名，不支持本頁",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Verger 原書未見"
+  ],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/the-sacred-iroko-tree.md",
+  "verdict": "fixed",
+  "reason": "改寫為 Ogumefu 的 Iroko 與 Oluronbi 故事，加 Ellis 樹靈記載與巴西 Iroko；H1 改",
+  "replacement": "",
+  "errors_found": [
+   "獵人阿耶與樹女故事編造",
+   "稱 Osun 為森林之神",
+   "Alaafin 誤作伊費王"
+  ],
+  "refs": [
+   {
+    "ref": "Ogumefu 1929",
+    "status": "開頁確認內容",
+    "url": "https://sacred-texts.com/book/yoruba-legends/xxiv-oluronbi"
+   },
+   {
+    "ref": "Ellis 1894 ch.VI",
+    "status": "開頁確認內容",
+    "url": "https://sacred-texts.com/book/yoruba-speaking-peoples-of-the-slave-coast-of-west-africa/chapter-vi-egungun-oro-abiku-and-various-superstitions"
+   },
+   {
+    "ref": "Parizi 2020",
+    "status": "開頁確認內容",
+    "url": "https://projetos.uel.br/bibliotecacomum/bc-texto/obras/2021pack0988.pdf"
+   },
+   {
+    "ref": "Johnson, History of the Yorubas",
+    "status": "removed：查無依據或假題名，不支持本頁",
+    "url": ""
+   },
+   {
+    "ref": "Drewal & Drewal, Gelede",
+    "status": "removed：查無依據或假題名，不支持本頁",
+    "url": ""
+   },
+   {
+    "ref": "Verger, Ewé（題名誤）",
+    "status": "removed：查無依據或假題名，不支持本頁",
+    "url": ""
+   },
+   {
+    "ref": "Afolabi 1969",
+    "status": "removed：查無依據或假題名，不支持本頁",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/stories/nana-buluku-world-order.md",
+  "verdict": "withdraw",
+  "reason": "約魯巴本土無此創世故事；可靠材料是達荷美 Fon 的 Nana Buluku 生 Mawu、Lisa 後退隱，神祇頁已寫，另立故事頁材料不足　查證時留下的材料：{\"content\": \"Fon：Nana Buluku 兼具男女兩性，生雙生子 Mawu（夜、月）與 Lisa（晝、日）\", \"source\": \"Michelle Gilbert, 'Fon and Ewe Religion', Encyclopedia of Religion（開頁確認） https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/fon-and-ewe-religion\"}；{\"content\": \"Mawu-Lisa 的子女分掌領域：Sogbo 雷、雙生 Sagbata 地、雙生 Agbe 海，其後 Gu、Age 等（神祇頁沒有這段）\", \"source\": \"https://en.wikipedia.org/wiki/Dahomean_religion（開頁；百科來源，宜再核 Herskovits）\"}",
+  "replacement": "cultures/yoruba/gods/nana-buluku.md",
+  "errors_found": [
+   "自分為日月並生 Obatala、Oduduwa、Olokun 不符",
+   "Yemaya 左肋出生與死亡對話編造"
+  ],
+  "refs": [
+   {
+    "ref": "Awolalu 1979",
+    "status": "removed：查無依據或假題名，不支持本頁",
+    "url": ""
+   },
+   {
+    "ref": "Herskovits 1938（假題名）",
+    "status": "removed：查無依據或假題名，不支持本頁",
+    "url": ""
+   },
+   {
+    "ref": "Idowu 1962（假題名）",
+    "status": "removed：查無依據或假題名，不支持本頁",
+    "url": ""
+   },
+   {
+    "ref": "Griaule 1965",
+    "status": "removed：查無依據或假題名，不支持本頁",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/gods/oshun.md",
+  "verdict": "fixed",
+  "reason": "改寫：世界遺產為聖林而非節慶；古巴姊妹關係依 Otero 章節開頁查證後補入",
+  "replacement": "",
+  "errors_found": [
+   "節慶被寫成世界遺產",
+   "Olodumare 派她以舞蹈蜂蜜賦予人類欲望、尚戈失勢後說服眾神等情節無依據",
+   "媽祖、弁財天等空泛跨文化對應"
+  ],
+  "refs": [
+   {
+    "ref": "Ellis 1894, The Yoruba-Speaking Peoples, ch. II–III",
+    "status": "開頁確認內容（讀同批查證者下載的全書掃描文字；sacred-texts 直接開頁回 403）",
+    "url": "https://sacred-texts.com/book/yoruba-speaking-peoples-of-the-slave-coast-of-west-africa/chapter-iii-minor-gods"
+   },
+   {
+    "ref": "Ìpilẹ̀ṣẹ̀ Ọ̀ṣun",
+    "status": "開頁確認內容",
+    "url": "https://ipilese.com/read/06-orisa/osun"
+   },
+   {
+    "ref": "Ogundiran, The Conversation（African Mirror 轉載）",
+    "status": "開頁確認內容",
+    "url": "https://theafricanmirror.africa/lifestyle/arts-and-entertainment/nigerias-o%e1%b9%a3un-o%e1%b9%a3ogbo-festival-celebrates-the-power-of-a-yoruba-goddess/"
+   },
+   {
+    "ref": "Otero 2013, Yemayá y Ochún, in Yemoja, SUNY Press",
+    "status": "開頁確認內容",
+    "url": "https://cfs.osu.edu/sites/cfs.osu.edu/files/Ch%203%20Yemaya%CC%81%20y%20Ochu%CC%81n%20Otero_0.pdf"
+   },
+   {
+    "ref": "Wikipedia Osun-Osogbo",
+    "status": "開頁確認內容",
+    "url": "https://en.wikipedia.org/wiki/Osun-Osogbo"
+   },
+   {
+    "ref": "Murphy & Sanford《奧順：約魯巴河流女神》中譯書名（原書為 Ọ̀ṣun across the Waters，未讀）",
+    "status": "removed：未能確認存在或支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "UNESCO 文獻（官網回 403，未列）",
+    "status": "removed：未能確認存在或支持本頁內容",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/gods/oshunmare.md",
+  "verdict": "fixed",
+  "reason": "保留頁；併入 Oshumare.md 可查內容",
+  "replacement": "",
+  "errors_found": [
+   "蛇蛻皮換記憶、與尚戈鬥法、聖樹彩虹橋情節無依據",
+   "五筆中譯書目疑虛構"
+  ],
+  "refs": [
+   {
+    "ref": "Ellis 1894, The Yoruba-Speaking Peoples, ch. II–III",
+    "status": "開頁確認內容（讀同批查證者下載的全書掃描文字；sacred-texts 直接開頁回 403）",
+    "url": "https://sacred-texts.com/book/yoruba-speaking-peoples-of-the-slave-coast-of-west-africa/chapter-iii-minor-gods"
+   },
+   {
+    "ref": "Ifa Wisdom Oxumaré（轉述 Verger、Prandi）",
+    "status": "開頁確認內容",
+    "url": "https://www.ifa-wisdom.com/orixas/oxumare"
+   },
+   {
+    "ref": "Wikipedia Oshunmare",
+    "status": "開頁確認內容",
+    "url": "https://en.wikipedia.org/wiki/Oshunmare"
+   },
+   {
+    "ref": "Wikipédia Oxumarê（葡）",
+    "status": "開頁確認內容",
+    "url": "https://pt.wikipedia.org/wiki/Oxumar%C3%AA"
+   },
+   {
+    "ref": "Beier 1980、Bascom 1969、Griaule 1965、Drewal 1992、Thompson 1983 舊書目",
+    "status": "removed：未能確認存在或支持本頁內容",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "韋爾熱與普蘭迪的內容只據 Ifa Wisdom 網站轉述，未見原書"
+  ],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/gods/Oshumare.md",
+  "verdict": "withdraw",
+  "reason": "與 oshunmare.md 為同一神；內容含編造（Odù Ọ̀bara 創世引路、Oshun 盟約、Obatala 金鍊束縛）",
+  "replacement": "cultures/yoruba/gods/oshunmare.md",
+  "errors_found": [
+   "彩虹蛇先於創世並為 Obatala 指路",
+   "Oshun 盟約",
+   "Obatala 束縛彩虹蛇",
+   "舊書目六筆疑虛構或不支持本頁"
+  ],
+  "refs": [
+   {
+    "ref": "本頁舊書目全部",
+    "status": "removed：未能確認存在或支持本頁內容",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/gods/oya.md",
+  "verdict": "fixed",
+  "reason": "改寫：藏皮者改為奧貢，與 stories/oya-shango-separation.md 一致",
+  "replacement": "",
+  "errors_found": [
+   "尚戈偷水牛皮",
+   "撕開羊膜守護新生兒無依據",
+   "銅劍切斷生死連結、九色布焚物儀式無依據",
+   "卡莉等空泛對應"
+  ],
+  "refs": [
+   {
+    "ref": "Ellis 1894, The Yoruba-Speaking Peoples, ch. II–III",
+    "status": "開頁確認內容（讀同批查證者下載的全書掃描文字；sacred-texts 直接開頁回 403）",
+    "url": "https://sacred-texts.com/book/yoruba-speaking-peoples-of-the-slave-coast-of-west-africa/chapter-iii-minor-gods"
+   },
+   {
+    "ref": "Ifa Wisdom Iansã（轉述 Verger pp.42, 59–61、Prandi）",
+    "status": "開頁確認內容",
+    "url": "https://www.ifa-wisdom.com/orixas/iansa"
+   },
+   {
+    "ref": "Wikipedia Ọya",
+    "status": "開頁確認內容",
+    "url": "https://en.wikipedia.org/wiki/%E1%BB%8Cya"
+   },
+   {
+    "ref": "Awolalu 1979、Michele E. Lee 2008、『康東布雷祭祀文獻』",
+    "status": "removed：未能確認存在或支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Gleason 1987（書存在但未讀，未列）",
+    "status": "removed：未能確認存在或支持本頁內容",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "韋爾熱、普蘭迪、Beier 的內容只據網站轉述或引錄，未見原書"
+  ],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/gods/babalu-aye.md",
+  "verdict": "fixed",
+  "reason": "改寫，與 stories/babalu-aye-curse-redemption.md 一致；補 Nanã 遺棄、Yemanjá 收養",
+  "replacement": "",
+  "errors_found": [
+   "Olokun 收養教導",
+   "Obatala 下令遺棄、父子道歉情節",
+   "Ogun 為父",
+   "保生大帝、布里吉德等空泛對應"
+  ],
+  "refs": [
+   {
+    "ref": "Ellis 1894, The Yoruba-Speaking Peoples, ch. II–III",
+    "status": "開頁確認內容（讀同批查證者下載的全書掃描文字；sacred-texts 直接開頁回 403）",
+    "url": "https://sacred-texts.com/book/yoruba-speaking-peoples-of-the-slave-coast-of-west-africa/chapter-iii-minor-gods"
+   },
+   {
+    "ref": "Döler et al. 2020, Olubajé",
+    "status": "開頁確認內容",
+    "url": "https://www.redalyc.org/journal/6317/631765936006/631765936006.pdf"
+   },
+   {
+    "ref": "Wikipedia Babalú-Ayé",
+    "status": "開頁確認內容",
+    "url": "https://en.wikipedia.org/wiki/Babal%C3%BA-Ay%C3%A9"
+   },
+   {
+    "ref": "Wikipedia Sopona",
+    "status": "開頁確認內容",
+    "url": "https://en.wikipedia.org/wiki/Sopona"
+   },
+   {
+    "ref": "Bascom 1969、Awolalu 1979、Barnet 1997、Thompson 1983、Odù Òwórin",
+    "status": "removed：未能確認存在或支持本頁內容",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "古巴聖拉撒路與朝聖一段只據維基百科",
+   "Sapara 調查的經過只據維基百科（CDC 只佐證 1907 年禁令）"
+  ],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/gods/iku.md",
+  "verdict": "fixed",
+  "reason": "刪除賭約、Egungun 協議、Oya 雙重死亡通道、鐮刀等象徵與跨文化對應；補入 Abrahamsson 死亡起源、ASK-DL 智避死神、Johnson 喪俗。",
+  "replacement": "",
+  "errors_found": [
+   "賭約、Egungun 協議、雙重死亡通道無出處",
+   "鐮刀象徵套西方死神",
+   "舊書目查無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Abrahamsson 1951, pp.73-77",
+    "status": "開頁確認內容（摘錄頁；未見原書）",
+    "url": "https://ethicsofsuicide.lib.utah.edu/?p=1323"
+   },
+   {
+    "ref": "ASK-DL Odu Ifa",
+    "status": "開頁確認內容",
+    "url": "https://ask-dl.fas.harvard.edu/odu-ifa"
+   },
+   {
+    "ref": "Johnson 1921 pp.137-140",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/stream/historyofyorubas00john/historyofyorubas00john_djvu.txt"
+   },
+   {
+    "ref": "Wikipedia Ajogun",
+    "status": "開頁確認內容",
+    "url": "https://en.wikipedia.org/wiki/Ajogun"
+   },
+   {
+    "ref": "口傳 Ifá (Odu Oyeku, Obara)",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Awolalu 1976",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Mbiti 1969",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Bascom 1980",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Idowu 1962《約魯巴宗教的宇宙論》",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Abrahamsson 只見摘錄（頁面已註明）",
+   "Ajogun 段只據維基百科"
+  ],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/gods/ela.md",
+  "verdict": "fixed",
+  "reason": "刪除溫良之水、教 Orunmila 委婉解卦、冷卻儀式與跨文化對應；改為並列各家說法。",
+  "replacement": "",
+  "errors_found": [
+   "溫良之水與教導解卦情節無出處",
+   "Ìwà pẹ̀lẹ́ 人格化與引用諺語無依據",
+   "舊書目無一支持原情節"
+  ],
+  "refs": [
+   {
+    "ref": "Adetoyese 2025",
+    "status": "開頁確認內容（基督教比較研究）",
+    "url": "https://www.biblicaltheology.com/light/The%20Concept%20of%20ELA%20in%20Yoruba%20Belief%20and%20Biblical%20Christology.pdf"
+   },
+   {
+    "ref": "Idowu 1962 pp.103-104",
+    "status": "搜尋確認書目，未讀內文（據 Adetoyese 引述）",
+    "url": ""
+   },
+   {
+    "ref": "Johnson 1921 pp.147-148",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/stream/historyofyorubas00john/historyofyorubas00john_djvu.txt"
+   },
+   {
+    "ref": "New Telegraph 2025",
+    "status": "開頁確認內容",
+    "url": "https://newtelegraphng.com/ela-in-ifa-corpus-different-from-other-religions-says-traditionalist/"
+   },
+   {
+    "ref": "Aiyejina 講稿",
+    "status": "開頁確認內容（僅一句提及 Ela）",
+    "url": "https://sta.uwi.edu/newspics/2009/Esu%20Elegbara3.pdf"
+   },
+   {
+    "ref": "Wiktionary Ẹ̀là",
+    "status": "開頁確認內容",
+    "url": "https://en.wiktionary.org/wiki/%E1%BA%B8la"
+   },
+   {
+    "ref": "Abimbola 1976",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Awolalu 1979",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Verger 1954",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "口傳 Odù",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Idowu、Adeoye 均據 Adetoyese 轉述"
+  ],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/gods/eshu.md",
+  "verdict": "fixed",
+  "reason": "帽子故事改依 Baudin 1884（Prandi 引錄），惡魔形象改為說明來歷；刪 Ifá 起源、考驗 Obatala 與多數跨文化對應。",
+  "replacement": "",
+  "errors_found": [
+   "帽子故事顛倒（原為埃舒挑起爭端）",
+   "Idowu 1994《埃舒》等書目疑虛構",
+   "考驗 Obatala、引導 Orunmila 傳 Ifá 等情節未查得出處"
+  ],
+  "refs": [
+   {
+    "ref": "Aiyejina 講稿",
+    "status": "開頁確認內容",
+    "url": "https://sta.uwi.edu/newspics/2009/Esu%20Elegbara3.pdf"
+   },
+   {
+    "ref": "Prandi 2001, Revista USP 50",
+    "status": "開頁確認內容",
+    "url": "https://revistas.usp.br/revusp/article/download/35275/37995/41553"
+   },
+   {
+    "ref": "Baudin 1884 pp.49-51",
+    "status": "未見原書，據 Prandi 引錄",
+    "url": ""
+   },
+   {
+    "ref": "Johnson 1921 p.28",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/stream/historyofyorubas00john/historyofyorubas00john_djvu.txt"
+   },
+   {
+    "ref": "Cleveland Museum of Art 2018.34",
+    "status": "開頁確認內容",
+    "url": "https://www.clevelandart.org/art/2018.34"
+   },
+   {
+    "ref": "Idowu 1994",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Bascom 1969（中文書名）",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Awolalu 1979《約魯巴的神》",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Thompson 1983",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Baudin 未見原書，據 Prandi 引錄"
+  ],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/gods/ifá-divination.md",
+  "verdict": "fixed",
+  "reason": "年份改為 2005 公布、2008 列入；刪四助手與 Iyemọja 抗議故事；改寫占具、傳承與 Johnson 記的起源，與 odu.md 分工。",
+  "replacement": "",
+  "errors_found": [
+   "UNESCO 2003 有誤",
+   "四助手故事編造且 Ejiogbe、Ogbe 重複",
+   "Iyemọja 要求新增 Odù 無依據",
+   "ikin 誤作 16 對",
+   "跨文化對應中的 Bascom 歸屬無據"
+  ],
+  "refs": [
+   {
+    "ref": "UNESCO 條目",
+    "status": "開頁確認內容",
+    "url": "https://ich.unesco.org/en/RL/ifa-divination-system-00146"
+   },
+   {
+    "ref": "Bascom 1969",
+    "status": "搜尋確認書目，未讀內文",
+    "url": ""
+   },
+   {
+    "ref": "Olupona 2005",
+    "status": "開頁確認內容",
+    "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/divination-ifa-divination"
+   },
+   {
+    "ref": "Johnson 1921 pp.32-34,158-160",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/stream/historyofyorubas00john/historyofyorubas00john_djvu.txt"
+   },
+   {
+    "ref": "Thalira 書評",
+    "status": "開頁確認內容（部落格；劃記與求問步驟的依據）",
+    "url": "https://thalira.com/blogs/quantum-codex/ifa-divination-bascom"
+   },
+   {
+    "ref": "Wikipedia Ifá",
+    "status": "開頁確認內容（16 卦排序）",
+    "url": "https://en.wikipedia.org/wiki/If%C3%A1"
+   },
+   {
+    "ref": "Sage Ikin 條目",
+    "status": "開頁僅見預覽",
+    "url": "https://sk.sagepub.com/ency/edvol/embed/africanreligion/chpt/ikin"
+   },
+   {
+    "ref": "Abimbola 1976",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Maupoil 1943",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Epega & Neimark 1995",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "UNESCO 2003",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Bascom 未見原書",
+   "Fa、Afa「同樣使用 16 顆」只見 Sage 預覽，未另核對"
+  ],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/gods/oranmiyan.md",
+  "verdict": "fixed",
+  "reason": "依 Johnson 改寫，與 stories/oranmiyan-departure.md 一致；補 Ogumefu 石柱說法、貝寧 Erinmwinde 與 Ile-Ibinu；刪詞源、魔法森林、地裂吞軍與跨文化對應。",
+  "replacement": "",
+  "errors_found": [
+   "『以敵人之骨鑄劍者』詞源不實",
+   "魔法森林、地裂吞噬努佩軍無出處",
+   "傳授尚戈雙頭斧與雷鼓無出處",
+   "尚戈母親有名可查（Torosi）"
+  ],
+  "refs": [
+   {
+    "ref": "Johnson 1921",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/stream/historyofyorubas00john/historyofyorubas00john_djvu.txt"
+   },
+   {
+    "ref": "Ogumefu 1929 pp.46-47",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/in.ernet.dli.2015.54438"
+   },
+   {
+    "ref": "Egharevba",
+    "status": "未見原書",
+    "url": ""
+   },
+   {
+    "ref": "Wikipedia Oranmiyan",
+    "status": "開頁確認內容",
+    "url": "https://en.wikipedia.org/wiki/Oranmiyan"
+   },
+   {
+    "ref": "伊費口述傳統 (Ile-Ife Oral Corpus)",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Willett 1967",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Beier 1980",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Smith 1976",
+    "status": "removed：未能確認此書目存在或支持本頁內容",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Egharevba 未見原書",
+   "Egor、Erinmwinde 情節只據維基百科",
+   "石柱高度兩種數字不一致"
+  ],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/gods/aganju.md",
+  "verdict": "fixed",
+  "reason": "依 Ellis、Farrow、Johnson 重寫；美洲說法另節並註明據維基百科。撤下頁 keep 的家系與 Oju-Aganju 已補入；渡夫故事未補（僅網站轉述）。",
+  "replacement": "",
+  "errors_found": [
+   "葉瑪雅同生自 Nana Buluku、化身沙漠第七天變綠洲、與 Obatala 對立等無依據",
+   "Ogun 等為阿甘居之子不實",
+   "跨文化對應（火神泛比）刪除"
+  ],
+  "refs": [
+   {
+    "ref": "Ellis 1894",
+    "status": "開頁確認內容（OCR 全文）",
+    "url": "https://archive.org/stream/yorubaspeakingp00elligoog/yorubaspeakingp00elligoog_djvu.txt"
+   },
+   {
+    "ref": "Farrow 1926",
+    "status": "開頁確認內容（OCR 全文）",
+    "url": "https://archive.org/stream/faithfanciesfeti00farr/faithfanciesfeti00farr_djvu.txt"
+   },
+   {
+    "ref": "Johnson, History of the Yorubas 1921",
+    "status": "開頁確認內容（OCR 全文）",
+    "url": "https://archive.org/stream/historyofyorubas00john/historyofyorubas00john_djvu.txt"
+   },
+   {
+    "ref": "Wikipedia, Aganju",
+    "status": "開頁確認內容；條目自身被標示缺文內註腳",
+    "url": "https://en.wikipedia.org/wiki/Aganju"
+   },
+   {
+    "ref": "Thompson 1983、Verger 1954、Awolalu 1979、Eliade 1958 的中譯題名、Odu Aganju",
+    "status": "removed：原頁書目查無佐證或不支持本頁",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "約魯巴本地（Shaki）與美洲傳承只有維基百科支持，條目自身標示來源不足"
+  ],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/gods/aje-shaluga.md",
+  "verdict": "fixed",
+  "reason": "依 Ellis、Farrow 重寫，補當代伊費 Aje 節。撤下頁 keep 的象徵物、染料、諺語已全部補入。",
+  "replacement": "",
+  "errors_found": [
+   "乞丐與寡婦山藥粥、貝殼河、Orunmila 十六條財富法則無依據",
+   "性別不定、泛財神對應刪除"
+  ],
+  "refs": [
+   {
+    "ref": "Ellis 1894",
+    "status": "開頁確認內容（OCR 全文）",
+    "url": "https://archive.org/stream/yorubaspeakingp00elligoog/yorubaspeakingp00elligoog_djvu.txt"
+   },
+   {
+    "ref": "Farrow 1926",
+    "status": "開頁確認內容（OCR 全文）",
+    "url": "https://archive.org/stream/faithfanciesfeti00farr/faithfanciesfeti00farr_djvu.txt"
+   },
+   {
+    "ref": "Ezeobi, ThisDay 2020",
+    "status": "開頁確認內容",
+    "url": "https://www.thisdaylive.com/2020/03/09/celebrating-aje-festival-at-the-cradle-of-humanity/"
+   },
+   {
+    "ref": "The Sun (Nigeria) 2018",
+    "status": "開頁確認內容",
+    "url": "https://thesun.ng/aje-yoruba-deity-of-wealth/"
+   },
+   {
+    "ref": "Awolalu 1979、Bascom 1969、Hogendorn & Johnson 1986、Peel 2000 的中譯題名",
+    "status": "removed：原頁書目查無佐證或不支持本頁",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "女性與 Olokun 親屬關係只有維基百科支持"
+  ],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/gods/ijapa.md",
+  "verdict": "fixed",
+  "reason": "依 Ellis 重寫，改用〈龜騎大象〉〈龜與蜥蜴偷山藥〉。H1 聲調 Ìjápá 改為 Ìjàpá（需重建索引）。撤下頁兩則 keep 已補入。",
+  "replacement": "",
+  "errors_found": [
+   "棕櫚酒宴高帽、與象刻記號、偷改死亡壽命簿查無依據",
+   "引用的約魯巴諺語與多筆書目疑虛構",
+   "Coyote、Loki、奧德修斯等泛比刪除"
+  ],
+  "refs": [
+   {
+    "ref": "Ellis 1894",
+    "status": "開頁確認內容（OCR 全文）",
+    "url": "https://archive.org/stream/yorubaspeakingp00elligoog/yorubaspeakingp00elligoog_djvu.txt"
+   },
+   {
+    "ref": "Owomoyela, Yoruba Trickster Tales 1997",
+    "status": "搜尋確認書目，未讀內文",
+    "url": "https://openlibrary.org/books/OL998555M"
+   },
+   {
+    "ref": "Kambon 2017, CJAS 4(2)",
+    "status": "搜尋確認書目與摘要，未讀內文（開檔逾時）",
+    "url": "https://journals.ug.edu.gh/index.php/cjas/article/view/66"
+   },
+   {
+    "ref": "Beier 1980、Courlander & Prempeh 1957、Lindfors 1999、Babalola 1973、Pieterse 1966 的中譯題名",
+    "status": "removed：原頁書目查無佐證或不支持本頁",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Owomoyela 與 Kambon 未讀內文"
+  ],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/gods/nana-buluku.md",
+  "verdict": "fixed",
+  "reason": "分芳族與巴西兩套說法重寫；Anansi 取智慧故事查無依據已刪。撤下頁 keep 兩項（雙生神、子女分掌）已補入。約魯巴本土的 Nana Bukuu 崇拜未查到可靠材料，未寫。",
+  "replacement": "",
+  "errors_found": [
+   "Anansi 向娜娜換智慧、蓮花守護者、循環朝聖、Dan 與 Olokun 源自娜娜等無依據",
+   "跨文化對應（太極、卡俄斯等）刪除"
+  ],
+  "refs": [
+   {
+    "ref": "Gilbert, Fon and Ewe Religion",
+    "status": "開頁確認內容",
+    "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/fon-and-ewe-religion"
+   },
+   {
+    "ref": "Herskovits & Herskovits 1933",
+    "status": "未見原書，據維基百科轉述",
+    "url": "https://en.wikipedia.org/wiki/Dahomean_religion"
+   },
+   {
+    "ref": "Gaia & Scorsolini-Comin, Memorandum 37, 2020",
+    "status": "開頁確認內容（PDF）",
+    "url": "https://periodicos.ufmg.br/index.php/memorandum/article/download/16346/16747/56630"
+   },
+   {
+    "ref": "Duke, Ibiri the Goddess of Nanã",
+    "status": "開頁確認內容",
+    "url": "https://sacredart.caaar.duke.edu/artifacts/ibiri-the-goddess-of-nana/"
+   },
+   {
+    "ref": "Wikipédia, Nanã",
+    "status": "開頁確認內容",
+    "url": "https://pt.wikipedia.org/wiki/Nan%C3%A3"
+   },
+   {
+    "ref": "Herskovits 1938、Awolalu 1979、Idowu 1962、Herskovits 1958、Erdman 1995 的中譯題名",
+    "status": "removed：原頁書目查無佐證或不支持本頁",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "約魯巴本地崇拜只據維基百科轉述；Herskovits 亦只據維基轉述"
+  ],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/gods/ogun.md",
+  "verdict": "fixed",
+  "reason": "依 Ellis、Farrow、Adeleye 重寫，長篇情節只連到兩篇故事頁；加入撤下頁的 Ogun Meje 與野兔經文。",
+  "replacement": "",
+  "errors_found": [
+   "與尚戈爭執封路、Olodumare 擴權無依據",
+   "泛跨文化對應刪除"
+  ],
+  "refs": [
+   {
+    "ref": "Ellis 1894",
+    "status": "開頁確認內容（OCR 全文）",
+    "url": "https://archive.org/stream/yorubaspeakingp00elligoog/yorubaspeakingp00elligoog_djvu.txt"
+   },
+   {
+    "ref": "Farrow 1926",
+    "status": "開頁確認內容（OCR 全文）",
+    "url": "https://archive.org/stream/faithfanciesfeti00farr/faithfanciesfeti00farr_djvu.txt"
+   },
+   {
+    "ref": "Adeleye 2019, DOI 10.32370/IA_2019_01_5",
+    "status": "開檔確認內容（前一輪下載的文字檔）",
+    "url": "http://www.intellectualarchive.com/Journal_Files/IAJ_2019_01_005.pdf"
+   },
+   {
+    "ref": "Adu-Gyamfi, ARIEL 28(4) 1997",
+    "status": "開檔確認內容（前一輪下載的文字檔）",
+    "url": "https://journalhosting.ucalgary.ca/index.php/ariel/article/view/34170/28209"
+   },
+   {
+    "ref": "Barnes ed., Africa's Ogun 2nd ed. 1997",
+    "status": "搜尋確認書目與篇目，未讀內文",
+    "url": "https://muse.jhu.edu/book/3971"
+   },
+   {
+    "ref": "口傳 Ifá 系統（無具體出處）、Awolalu《約魯巴神話體系》、自創中譯《鐵之神》",
+    "status": "removed：原頁書目查無佐證或不支持本頁",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Verger 據網站轉述；Barnes 未讀內文；節期各家不同"
+  ],
+  "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/yoruba/gods/osupa-moon.md",
+  "verdict": "fixed",
+  "reason": "依 Ellis、Farrow 重寫，補入星辰起源、星名與諺語、記月法；刪去與本頁無關的書目與比較表。",
+  "replacement": "",
+  "errors_found": [
+   "潮汐、生育、女巫月下集會、水神合流、Ifá 詩歌並舉日月（「精液的 Odù」亂碼）等無依據",
+   "十二筆書目多與本頁無關或查無此題名"
+  ],
+  "refs": [
+   {
+    "ref": "Ellis 1894",
+    "status": "開頁確認內容（OCR 全文）",
+    "url": "https://archive.org/stream/yorubaspeakingp00elligoog/yorubaspeakingp00elligoog_djvu.txt"
+   },
+   {
+    "ref": "Farrow 1926",
+    "status": "開頁確認內容（OCR 全文）",
+    "url": "https://archive.org/stream/faithfanciesfeti00farr/faithfanciesfeti00farr_djvu.txt"
+   },
+   {
+    "ref": "Idowu、Abimbola、Bascom、Lawal、Awolalu、Drewal、Beier、Farrow 以外的比較神話書目（Graves、Black & Green、Hultkrantz、Knipe）",
+    "status": "removed：原頁書目查無佐證或不支持本頁",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "oòrùn 拼法只據維基詞典"
+  ],
+  "batch": "AC-yoruba-2027-01-01"
  }
 ]

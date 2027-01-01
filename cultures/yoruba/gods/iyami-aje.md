@@ -2,59 +2,57 @@
 type: god
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: partial
+verified_on: 2027-01-01
 ---
-# Ìyámi Aje — 眾母之巫 (The Mothers of Wealth)
+# Ìyámi Àjẹ́ — 眾母 (Our Mothers)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)
-- **職掌：** 巫術、命運、財富、女性神秘力量、生死循環
-- **象徵：** 群鳥（尤其是貓頭鷹與禿鷹）、旋風、暗夜
-- **性質：** 超自然女性群體（非單一神祇）
+- **性質：** 擁有 àjẹ́ 力量的女性群體，常以集體稱呼，而非單一神祇
+- **常見稱號：** Àwọn Ìyá Wa（我們的母親）、Ìyámi Òṣòròǹgà、Ẹlẹ́yẹ（持鳥者）、Ìyá Nlá（大母）
+- **相關儀式：** Gẹ̀lẹ̀dẹ́
 
 ## 概述
 
-Ìyámi Aje（字面意為「財富之母」或「巫術之母」）是約魯巴萬神殿中最神秘也最令人敬畏的超自然力量之一。她們並非單一神祇，而是一群擁有毀滅性力量的超自然女性存在——被稱為「眾母」（Ìyá Mi，「我的母親們」）。在約魯巴宇宙觀中，Ìyámi Aje 掌管著宇宙最深層的秘密：生命的賦予與收回、命運的編織、以及女性力量中最隱蔽也最強大的維度——àjé（巫術/財富）。她們被認為栖居於世界的邊緣地帶，尤其在十字路口、深林與夜空之上盤旋。每一位約魯巴女性在靈魂深處都承載著Ìyámi Aje 的一絲力量，但只有少數被選中的女性（通常通過 Ifá 占卜得知）能夠完全覺醒這種力量。
+約魯巴語的 àjẹ́ 指一種力量，也指擁有這種力量的人，這些人主要是女性。Margaret Thompson Drewal 把它解釋為女性身上高度集中的生命力與 àṣẹ（使事情發生的能力），可以帶來好的結果，也可以帶來壞的結果（未見原書，據 Mathews 2014 轉述）。英語文獻常把它譯成 witch（女巫），但不少學者認為這個譯法只突出了害人的一面。Soetan 2021 也說它本身是中性的力量，在善惡兩端之間擺盪。
+
+需要分清兩個拼法相近的詞：àjẹ́ 是這裡所說的力量；ajé 指財富與貿易，也是掌管市場財富的女神之名（見 [Aje Shaluga](aje-shaluga.md)）。兩者聲調與母音不同，Mathews 的論文把它們當作兩個概念分別討論。
+
+人們提到這些女性時常用委婉的敬稱，例如「我們的母親」。「Òṣòròǹgà」是 Ifá 占卜與讚美詩中對她們的稱呼之一。
 
 ## 神話敘事
 
-### 盤旋之鳥
+### Odùduwà 的葫蘆
 
-在 Ifá 經文中最著名的Ìyámi Aje 敘事中，眾母被描述為棲息在世界頂端的巨大鳥群。她們以鳥的形態飛越大地，俯瞰人類的一切行為。當她們降落時，大地為之震動；當她們憤怒時，旋風捲起塵土形成毀滅性風暴。經文記載：「Ìyámi Aje 居於九重天之上，她們的翅膀遮蔽太陽，她們的叫聲化為雷鳴。」這些鳥形的眾母與歐洲中世紀「女巫變形為鳥」的意象有驚人的平行。
+Babatunde Lawal 記錄了一則 Ifá 占卜詩中的說法（未見原書，據 Mathews 2014 轉述）：至高神造了三位神祇，兩男一女，兩位男神先得到了各自的能力。女性的 Odùduwà 詢問自己能得到什麼，至高神交給她一只封閉的葫蘆，內裝特殊的 àṣẹ。她表示會用它懲罰侮辱她的人，也會用它幫助支持她的人。這股力量就是 àjẹ́。這裡的 Odùduwà 是女性，與伊費王權傳統中的男性始祖 [Oduduwa](oduduwa.md) 形象不同。
 
-### 與Orunmila的契約
+### Eshu、Orunmila 與誓約
 
-在另一段重要敘事中，先知Orunmila（伊法占卜之神）在年輕時曾冒險前往Ìyámi Aje 的領域——世界的邊緣。他以智慧與歌聲贏得眾母的尊重，並與她們簽訂了神聖契約：人類可以通過Ifá 占卜了解Ìyámi Aje 的意圖，但永遠不可試圖直接控制她們的力量。這個契約確立了約魯巴宗教中「占卜作為人神中介」的核心原則——人類無法改變Ìyámi Aje 的決定，但可以通過占卜提前知曉並做出調整。
+另一則說法見於 Raymond Prince 1961 年的研究（未見原文，據 Mathews 2014 轉述）：女人們向 [Eshu](eshu.md) 求取這種力量，Eshu 給了她們，但要她們先去見 [Orunmila](orunmila.md)。Orunmila 讓她們立誓遵守某些物事與記號，使人們有辦法在這股力量前保護自己；她們再到至高神面前確認誓言。
 
-### 阿比庫的命運之母
+### 鳥
 
-Ìyámi Aje 與Abíkú（反覆投胎的孩童）有著密切的關聯。在約魯巴信仰中，Abíkú 是那些在靈魂世界（Orun）中與Ìyámi Aje 簽訂了契約的靈魂——他們承諾反覆降生又反覆死亡，以此戲弄人間的父母。要打敗這個契約，父母必須在孩子身上佩戴帶有 Ifá 經文的護身符，並在孩子耳邊吟唱特定的咒語，說服孩子放棄Ìyámi Aje 的承諾。
+鳥是眾母最常見的形象。人們相信她們聚會時以鳥、貓或蝙蝠的形態出現（Lawal、Drewal 的研究，據 Mathews 2014 轉述），「Ẹlẹ́yẹ」一稱即指持有鳥的人。
 
-## 跨文化對應
+## 信仰與儀式
 
-| 約魯巴 Ìyámi Aje | 對應概念 | 文化 |
-|---|---|---|
-| 群鳥形態的超自然女性 | 命運三女神（Moirai） | 希臘 |
-| 掌管生死的眾母 | 诺恩三女神（Norns） | 北歐 |
-| 巫術與女性力量的源頭 | 三相女神（Triple Goddess） | 凱爾特 |
-| 以鳥形盤旋的女巫 | 哈耳庇厄（Harpies） | 希臘 |
-| 暗夜旋風中的女性力量 | 女巫安息日（Walpurgis Night） | 歐洲 |
-| 生死循環的女性守護者 | 創世原水中的母性力量 | 美索不達米亞 |
-| 掌管命運的超自然群體 | 二十八宿與星辰命運 | 中國 |
+眾母的力量被認為與生育和婦女的血有關，年長婦女尤其常被認為擁有它，Mathews 引 Drewal 的研究說，停經後的婦女因為把血保留在體內而特別有力量；市場是她們活動的重要場所。在一些研究者引述的說法裡，她們的力量可與諸 òrìṣà 相當甚至更大。
 
-## 深層意義
+約魯巴西部與沿海地區的 Gẹ̀lẹ̀dẹ́ 面具展演，就是向「我們的母親」致敬並安撫她們的儀式。Drewal 夫婦指出，它的基本目的是向女性的神祕力量致敬並從中獲益；展演常在市場舉行，由男性舞者戴面具演出。
 
-Ìyámi Aje 的概念揭示了約魯巴宗教中一個深刻而獨特的宇宙觀：宇宙中最強大的力量並非來自男性戰神（如Shango或Ogun），而是來自女性的隱蔽力量。àjé 一詞在約魯巴語中同時意為「巫術」與「財富」——這並非巧合，而是反映了一種古老的世界觀：創造（生育）、毀滅（巫術）與繁榮（財富）是同一種力量的不同面向。在約魯巴社會中，這種信仰深刻影響了性別關係——女性被賦予了神聖的敬畏，而 witchcraft 的指控則成為社會控制的工具。
+Pierre Verger 在 1965 年的長文開頭指出，依照占卜師傳述的 ìtàn（故事），女巫的活動與諸神以及創世神話是相連的，並不只是社會之外的反常行為；同時他也記下一般人對她們的評價多半不好。畏懼與尊敬並存，是理解眾母的關鍵。
 
 ## 出現在
 
-- Ifá 占卜經文中的多個Odù篇章，尤其是Ose Otura、Oke Otura
-- 約魯巴口傳創世敘事中作為宇宙秩序的維護者
-- 非裔美洲宗教（Candomblé、Santería）中以Pomba Girira等形式延續
+- Ifá 占卜的 ìtàn 與詩歌
+- Gẹ̀lẹ̀dẹ́ 展演
+- 現代約魯巴語電影中的女巫形象（Soetan 2021 的研究主題）
 
 ## 參考來源
 
-- Wande Abimbola, *Ifá: An Exposition of the Literary Corpus* (1976)
-- J. Omosade Awolalu, *Yoruba Sacrificial Practice* (1979)
-- Suzanne Blier, *The Royal Arts of Africa* (1998)
-- IfáOdù經文：Ose Otura篇、Oke Otura篇
-- Robert Farris Thompson, *Flash of the Spirit* (1983)
+- Verger, Pierre. "Grandeur et décadence du culte de Ìyámi Òṣòròǹgà (ma mère la sorcière) chez les Yoruba." *Journal de la Société des Africanistes* 35(1), 1965, pp. 141–243. https://doi.org/10.3406/jafr.1965.1393（僅讀到首頁）
+- Mathews, Sarah Jenise. *Ajé & Àjé: Gender and Female Power in Yorùbáland*. M.A. thesis, University of California, Los Angeles, 2014. https://escholarship.org/content/qt60b6p51f/qt60b6p51f_noSplash_20e8899dbe10375f580c5ab90407f1da.pdf
+- Soetan, Olusegun. "Òṣòròmọ̀nìgà: Representations of Witchcraft in Yoruba Films." *Nordic Journal of African Studies* 30(2), 2021. https://njas.fi/njas/article/download/774/565
+- Lawal, Babatunde. *The Gẹ̀lẹ̀dẹ́ Spectacle: Art, Gender, and Social Harmony in an African Culture*. University of Washington Press, 1996.（未見原書，本頁據 Mathews 轉述）
+- Prince, Raymond. "The Yoruba Image of the Witch." *Journal of Mental Science* 107, 1961, pp. 795–805.（未見原文，本頁據 Mathews 轉述）
+- Drewal, Henry John, and Margaret Thompson Drewal. *Gẹlẹdẹ: Art and Female Power among the Yoruba*. Indiana University Press, 1983.（延伸書目；未見原書，本頁據 Mathews 轉述）

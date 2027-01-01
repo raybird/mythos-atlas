@@ -2,45 +2,55 @@
 type: god
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: reviewed
+verified_on: 2027-01-01
 ---
 # 奧順 (Ọṣun / Oshun)
 
-- **文化：** 約魯巴神話 (Yoruba Mythology)
-- **職掌：** 河流、愛情、美麗、豐收、生育、蜂蜜、外交
-- **象徵：** 扇子 (Abẹbẹ)、銅鈴 (Àjà)、黃銅梳子、鱷魚（信使）、蜂蜜
-- **顏色：** 黃色與金色
-- **伴侶：** 尚戈 (Ṣango，第二任妻子)
+- **文化：** 約魯巴神話 (Yoruba Mythology) 及其在古巴、巴西的傳承
+- **職掌：** 河流與淡水、生育與兒童、醫治、財富、美
+- **象徵：** 黃銅扇 (abẹ̀bẹ̀)、黃銅器物
+- **顏色：** 黃色
+- **伴侶：** [尚戈](shango.md)（諸妻之一）
 
 ## 概述
 
-奧順是約魯巴萬神殿中最受人愛戴的奧里沙之一，掌管奧順河 (Osun River) 及其所有甜美之水。她的名字本身就意謂著「水源」，她是純淨、溫柔與生育力的化身。傳說中奧順擁有驚人的美貌，皮膚散發銅色光芒，以蜂蜜般的嗓音與智慧調解眾神之間的衝突。她是尚戈的第二任妻子，也是眾神之間的和平締造者。
+奧順是奈及利亞奧孫河 (Osun River) 的河流女神，也就是那條河本身。當代的約魯巴文化介紹把淡水、生育與兒童、醫治、財富和美列為她的領域，以黃銅為她的金屬、黃色為她的顏色、黃銅扇為主要法器。她與十六枚子安貝占卜法 (mẹ́rìndínlógún) 也有關聯。
 
-奧順最著名的神話之一涉及創世的關鍵轉折：當 Obatala 造人完成後，人類缺少了某個本質——沒有歡笑、沒有愛情、沒有生兒育女的渴望。Olodumare 派奧順降臨人間，她以舞蹈、音樂和蜂蜜為人類帶來了感官之美與傳宗接代的欲望。因此她被視為賦予生命「甜味」的神祇，沒有奧順，世界將是冰冷而無趣的。每年前往奧索博 (Osogbo) 的奧順神廟朝聖——奧順-奧索博節 (Osun-Osogbo Festival)——是聯合國教科文組織認證的世界文化遺產，數十萬信眾聚集向奧順祈求生育、淨化與祝福。
+英國軍官暨民族誌作者 A. B. Ellis 於 1894 年記下的說法是：奧順出自葉瑪雅 (Yemaja) 的身體，是雷神尚戈的第二位妻子；帶某些記號的鱷魚對她是神聖的，被看作她的使者。他並稱奧順河是 Jebu Ode 的聖河。這是十九世紀末一位外來記錄者的材料，與今日奧索博 (Osogbo) 一地的崇拜重心並不相同。
 
 ## 神話事蹟
 
-尚戈失勢後，奧順利用她的外交智慧說服其他奧里沙不要拋棄人類。在 Ifá 占卜傳統中，奧順也被認為是 Eshu 與 Orunmila 的合作者——她協助解讀命運之痕，引導信徒走向豐收。她也以保護弱勢者（尤其是婦女與孩童）聞名。奧順的信徒向她祈求治療不孕症、婦女疾病以及情感創傷——她以蜂蜜與涼水治癒破碎的心。
+### 第十七位神
 
-## 跨文化對應
+伊法 (Ifá) 經文 Ọ̀ṣẹ́túrá 一系的敘事說，至高神奧洛杜馬雷 (Olódùmarè) 派十七位神靈到大地建立秩序，奧順是其中唯一的女性。男神們把她排除在外，結果諸事不成，直到他們回頭請她合作。各家講述的細節不同，詳見[被排除的第十七位](../stories/oshun-brings-orishas-to-earth.md)。
 
-- **希臘阿芙蘿黛蒂 (Aphrodite)**：愛情與美的化身，誕生於海洋（如同奧順誕生於河流）
-- **埃及伊西斯 (Isis)**：魔法、生育、河流女神，兩者皆以黃金與銅為象徵
-- **中國媽祖／龍女**：水域守護神，回應信眾祈求
-- **日本弁財天 (Benzaiten)**：河流、音樂、豐收女神，與蛇／龍相關——奧順也與鱷魚（水爬蟲）關聯
-- **印度拉克什米 (Lakshmi)**：豐收、美麗、財富的賜予者
+### 奧索博的盟約
+
+奧索博的起源傳說把城鎮的建立和女神連在一起。歷史學者奧貢迪蘭 (Akinwumi Ogundiran) 的轉述是：十六世紀旱災期間，獵人 Láròóyè 與 Tìmẹ́hìn 帶領移民來到河邊；他們打破了在當地染布的精靈所用的染缸，奧順因此發怒現身。Láròóyè 懇求寬恕，女神答應原諒，條件是人們要尊重這條河。移民其後遷居到今日聖林範圍內的 Ohùntótó。另一種通行的講法則說，女神應許保護與興旺，人們每年獻祭作為回報。詳見[奧索博聖林的起源](../stories/osun-osogbo-sacred-grove.md)。
+
+## 節慶與聖林
+
+奧索博的奧順節是當地一年中最重要的活動，大約在七月下旬至八月舉行。遊行由王宮走向河邊的聖林，王族出身的少女 Arugbá 頭頂盛祭品的葫蘆走在隊中，途中必須保持沉默。節期的長短，各家記載不一。
+
+列入聯合國教科文組織《世界遺產名錄》的是**奧順－奧索博聖林** (Osun-Osogbo Sacred Grove，2005 年)，屬於一處場所；列名的對象是聖林，節慶是在聖林舉行的活動。
+
+## 美洲的奧順
+
+在古巴的桑特利亞 (Santería)，她稱為 Ochún，與銅城慈悲聖母 (Our Lady of Charity of El Cobre) 相連；在巴西稱為 Oxum。學者 Solimar Otero 指出，古巴作家 Lydia Cabrera 記錄的故事把海洋女神葉瑪雅 (Yemayá) 與奧順寫成一對姊妹，葉瑪雅是年長、寬容的一方，兩人共掌水域；Cabrera 也記下葉瑪雅為妹妹把鹹水變成甜水的故事。Otero 另從一位受訪的信徒聽到：奧順容貌美麗卻幾乎沒有頭髮，葉瑪雅便把自己的長髮分給她。信徒中有「兩種水的兒女」的說法，指同時親近河與海兩位女神的人。
+
+兩者的親屬關係並不固定。Otero 引述辭典資料指出，約魯巴神話中究竟是葉瑪雅生下奧順，還是奧順生下葉瑪雅，本有不同說法。
 
 ## 相關神祇
 
-- Olodumare：至高神，奧順的差遣者
-- Shango（夫）：雷神，奧順以溫柔平衡他的暴烈
-- Oya（姊／共夫）：風暴女神，與奧順共享尚戈
-- Oba（姊／共夫）：河流女神，三人為尚戈的三位妻子
-- Yemaya（母系）：海洋之母，奧順被視為 Yemaya 的後裔或化身
-- Eshu：十字路口之神，奧順與人間的溝通橋樑
+- [尚戈](shango.md)：雷神，奧順是他的妻子之一
+- [奧雅](oya.md) 與奧巴 (Ọba)：Ellis 記為尚戈的另外兩位妻子，兩人也都是河流女神
+- [葉瑪雅](yemaya.md)：Ellis 記為奧順的母親；古巴傳承中多視為姊姊
 
 ## 參考來源
 
-- 口傳傳統 Ifá 系統
-- 《奧順：約魯巴河流女神》(Joseph M. Murphy & Mei-Mei Sanford, 2001)
-- UNESCO Osun-Osogbo Sacred Grove 文獻
+- Ellis, A. B. *The Yoruba-Speaking Peoples of the Slave Coast of West Africa*. London: Chapman and Hall, 1894. Chapter II–III.
+- Ìpilẹ̀ṣẹ̀. "Ọ̀ṣun." *Òrìṣà · Yorùbá Culture and History*. https://ipilese.com/read/06-orisa/osun
+- Ogundiran, Akinwumi. "Nigeria's Ọ̀ṣun Òṣogbo festival celebrates the power of a Yoruba goddess." *The Conversation*（The African Mirror 轉載）。 https://theafricanmirror.africa/lifestyle/arts-and-entertainment/nigerias-o%e1%b9%a3un-o%e1%b9%a3ogbo-festival-celebrates-the-power-of-a-yoruba-goddess/
+- Otero, Solimar. "Yemayá y Ochún: Queering the Vernacular Logics of the Waters." In Solimar Otero and Toyin Falola, eds., *Yemoja: Gender, Sexuality, and Creativity in the Latina/o and Afro-Atlantic Diasporas*. SUNY Press, 2013, pp. 85–112. https://cfs.osu.edu/sites/cfs.osu.edu/files/Ch%203%20Yemaya%CC%81%20y%20Ochu%CC%81n%20Otero_0.pdf
+- Wikipedia, "Osun-Osogbo"（世界遺產列名）。 https://en.wikipedia.org/wiki/Osun-Osogbo

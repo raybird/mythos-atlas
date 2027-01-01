@@ -2,55 +2,47 @@
 type: god
 culture: yoruba
 layer: sourced
-verification: suspect
+verification: reviewed
+verified_on: 2027-01-01
 ---
 # 達達 (Dada)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)
-- **職掌：** 兒童、胎兒、植物生長、蔬菜、豐饒
-- **象徵：** 棕櫚葉、白色棉布、芋頭、青蔬
-- **顏色：** 白、綠
-- **聖日：** 與 Ibeji 共享節日
+- **職掌：** 新生兒、蔬菜與植物的生長
+- **別名：** Eda、Ida（Ellis 所記）
+- **關聯：** 葉瑪雅之子；與雷神尚戈為兄弟
 
 ## 概述
 
-達達（Dada，亦稱 Dada-Agbaya 或 Dada-Olokunrin）是約魯巴萬神殿中掌管兒童、胎兒與植物生長的奧里沙。在約魯巴語中，「Dada」一詞同時指涉「頭髮濃密捲曲的孩子」和「蔬菜的嫩葉」——這個語義雙關精準地表達了達達的神格核心：祂既是兒童的保護者，也是植物萌芽生長的力量。達達與雙生神 Ibeji 關係密切——Ibeji 保護雙胞胎，達達則保佑所有兒童順利成長。
+「Dada」在約魯巴語境中首先是對一類孩子的稱呼：生來頭髮捲曲糾結的孩子。Samuel Johnson 在《約魯巴人的歷史》中，把 Dada 列在依出生特徵而得的名字裡，指捲髮的孩子。這一類名字稱為 amutorunwa，意思是孩子「從天上帶來」的名字：出生時的特殊狀況本身就決定了稱呼，不必另外挑選。
 
-達達常被描繪為頭戴棕櫚嫩葉環冠的年輕女子，手持一串象徵生命延續的白色貝殼。在約魯巴傳統中，新生兒出生後第七天會舉行命名儀式（Ikosewai）——達達在該儀式中被祈求保佑嬰兒的靈魂剛硬、抵抗疾病。據 Ifá 經文記載，Olodumare 在創造人類後即派遣達達降臨人間，囑咐祂「守護那些尚未能言語的生命」。
+作為神祇，A. B. Ellis 在 1894 年記載 Dada 是掌管新生嬰兒與蔬菜的男神，名字帶有「自然生成」的意味。他把 Dada 列為女神[葉瑪雅](yemaya.md)所生的眾神之一，象徵物是一個飾有貝幣的葫蘆，上面放一團靛藍染料。在 Ellis 抄錄的葉瑪雅子女名單上，Dada 排在第一位，後面依次是雷神尚戈、鐵神奧貢、海神奧洛坤等；Ellis 也註明另有一種排序：Olokun、Olosa、尚戈、Oshun、Oba、奧貢之後才是 Dada。他把 Dada 本身歸入「次要神祇」一章。Stephen Farrow 在 1926 年的著作中沿用了這項記載。
 
 ## 神話事蹟
 
-### 達達與 Ibeji 的約定
+### 尚戈的兄長
 
-傳說達達與 Ibeji 原為孿生姊妹——二人同時從 Oshun 的子宮中誕生。Olodumare 分配任務時，Ibeji 負責守護雙胞胎，達達則被賦予保護所有兒童——無論是尚未出生的胎兒還是已經能夠行走的幼童。達達與 Ibeji 約定：每當一個孩子健康地度過童年，她們便會在冥界的記錄冊上畫一道線——這些線條最終將化為該人命運之布（Aso-Ori）上的紋路。
+人類學者 Augustine Agwuele 指出，約魯巴神話中的 Dada 是葉瑪雅的兒子，也是一位被神化的約魯巴君王，雷神[尚戈](shango.md)是他的弟弟。
 
-### 棕櫚葉的神蹟
+巴西學者 Reginaldo Prandi 與 Armando Vallado 整理的神話（收在一本討論坎東布雷 Ketu 傳統的書裡）明確把兩者連起來：奧蘭尼揚 (Oraniã) 死後，其子阿賈卡 (Ajacá) 成為奧約的第三任阿拉芬 (Alafin)。他生來頭髮長而捲曲，綽號 Dadá，性情溫和，不善作戰與治理。弟弟尚戈廢黜了他，把他流放到一座偏遠小城為王，在那裡戴一頂稱為 Baiani 的小貝幣冠。
 
-在一次大旱災中，約魯巴地的兒童開始因飢餓而虛弱。達達摘下自己的棕櫚葉頭冠種入土中——瞬間長出了茂盛的芋頭、山藥與蔬菜。達達教導婦女如何採集這些植物餵養兒童，並警告：「這些蔬菜只可餵給尚未成年的孩子——成年人若食之，將永遠失去理解兒童純真的能力。」從此，芋頭與棕櫚嫩葉成為約魯巴兒童斷奶後最早接觸的固體食物，代代相傳。
+約魯巴牧師兼歷史學者 Johnson 記載的阿賈卡 (Ajaka) 性情溫和、喜愛農事，因為在尚武的時代顯得軟弱，被廢黜後退居 Igbodo 七年，由弟弟尚戈執政；尚戈死後他重返王位，這時變得比尚戈更好戰。情節與上述相近，但本頁查到的 Johnson 段落沒有用 Dada 稱呼他，也沒有說他死後被奉為神。
 
-### 兒童的守門者
+## 捲髮孩子的習俗
 
-在約魯巴宇宙觀中，達達站立於人間與冥界（Orun-Apadi）之間的關口。當一個胎兒即將降生時，達達會從 Akashic 記錄中讀取其命運，並在嬰兒的頭頂留下名為「Dada 印記」的胎記——據信這是兒童與祂之間的契約標誌。若兒童在成長過程中受到虐待或忽視，達達將以枯萎的植物或無法解釋的兒童疾病作為警示。
+Agwuele 記述，這樣的孩子被視為神明的贈禮、帶來財富的人，家人會以貝幣象徵這份福氣，並設宴慶賀。孩子的頭髮不梳理，只有母親可以碰。到青春期以前，會在河邊舉行剃髮儀式：剃下的頭髮與藥材、河水一同收在罐中，孩子日後生病時取用。剃髮之後長出的頭髮照一般方式打理，這個人也就不再帶著顯眼的靈性標記。
 
-## 跨文化對應
-
-- **希臘阿緹蜜絲（Artemis）**：兒童與分娩的保護女神——但阿緹蜜絲側重於分娩過程，達達則貫穿兒童的整個成長階段
-- **中國送子娘娘**：賜予子嗣並保護兒童的神祇——與達達的護童職能精確對應，但送子娘娘更側重於「求子」而非「育兒」
-- **印度鬼母（Hariti）**：原是食子夜叉，後被佛陀感化為兒童守護神——與達達一樣關注兒童的滋養與成長
-- **埃及貝斯（Bes）**：家庭與兒童的矮人保護神——與達達同樣是非主流萬神殿但在日常崇拜中極受歡迎
-- **日本菅原道真（學問之神）**：雖職掌不同，但菅原信仰中的「孩子守護」面向與達達類似
+同一種髮型出現在成年人身上時，社會的觀感往往完全不同，可能被認為是中邪或危險人物。
 
 ## 相關神祇
 
-- Ibeji（雙生神）：達達的姊妹，共同構成約魯巴對兒童的雙重保護
-- Oshun（愛與河）：達達的母親，賦予達達溫柔與養育的特質
-- Obatala（造人神）：達達的上級——Obatala 以黏土造人，達達則確保成品健康存活
-- Iku（死神）：達達的對立面——Iku 帶走生命，達達守護生命
+- [葉瑪雅](yemaya.md)：Ellis 記載中的母親
+- [尚戈](shango.md)：傳說中的弟弟
 
-## 參考來源
+## 參考文獻
 
-- 口傳 Ifá 系統 (Odu Eji-Ogbe, 提及 Dada 的段落)
-- 《約魯巴宗教中的兒童保護》(J. Omosade Awolalu, 1979)
-- 《兒童與奧里沙：約魯巴靈性中的 Dada》(Babatunde Lawal, 1996)
-- 《非洲宗教與兒童福祉》(Kofi Asare Opoku, 2001)
-- 《Yoruba Art and the Spirit of Childhood》(Henry John Drewal, 1989)
+- Ellis, A. B. *The Yoruba-Speaking Peoples of the Slave Coast of West Africa*. Chapman and Hall, 1894, ch. III "Minor Gods".（[全文](https://archive.org/details/yorubaspeakingp00elligoog)）
+- Johnson, Samuel. *The History of the Yorubas*. 1921, p. 81, pp. 148–154.（[全文](https://archive.org/details/historyofyorubas00john)）
+- Farrow, Stephen S. *Faith, Fancies and Fetich, or Yoruba Paganism*. SPCK, 1926, p. 61.（[全文](https://archive.org/details/faithfanciesfeti00farr)）
+- Prandi, Reginaldo, e Armando Vallado. ["Xangô, rei de Oió"](https://www.reginaldoprandi.fflch.usp.br/sites/reginaldoprandi.fflch.usp.br/files/inline-files/Xango_rei_de_Oio.pdf). In Aulo Barreti Filho (org.), *Dos yorùbá ao candomblé kétu*. Edusp, 2010, pp. 141–161.
+- Agwuele, Augustine. ["In Nigeria dreadlocks are entangled with beliefs about danger"](https://theconversation.com/in-nigeria-dreadlocks-are-entangled-with-beliefs-about-danger-123463). *The Conversation*, 2019.

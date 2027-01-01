@@ -2,7 +2,7 @@
 type: god
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 奧里沙·奧科 (Orisha Oko / Òrìṣà Òkò)
 

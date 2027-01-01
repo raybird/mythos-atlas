@@ -22,7 +22,7 @@ verification: unverified
 
 ### 二、鐵匠的罈與舟
 
-奧巴塔拉召來諸神中的鐵匠奧岡（Ogun），命他以新金屬打造一隻罈和一條船。奧岡在[鐵的取得故事](ogun-iron-journey.md)中本就是開路者，於此則升格為天體工具的製造者：罈用來盛裝光，舟用來運載罈——光不是憑空發出的，而是被裝進容器、再被送往上天的。這是一極為典型的約魯巴技術隱喻：神聖效力必須有載體，正如祝詞需要聲音、藥物需要葉片、王權需要權杖。
+奧巴塔拉召來諸神中的鐵匠奧岡（Ogun），命他以新金屬打造一隻罈和一條船。奧岡在[鐵的取得故事](ogun-opens-path.md)中本就是開路者，於此則升格為天體工具的製造者：罈用來盛裝光，舟用來運載罈——光不是憑空發出的，而是被裝進容器、再被送往上天的。這是一極為典型的約魯巴技術隱喻：神聖效力必須有載體，正如祝詞需要聲音、藥物需要葉片、王權需要權杖。
 
 ### 三、「你不聽我說的話」的航行
 
@@ -76,7 +76,7 @@ verification: unverified
 
 - 約魯巴口傳創世敘事的天體起源組，見 Knappert《非洲神話》第一八九頁摘要
 - 伊羅科樹禁忌、奧岡鍛造與 Olodumare 造月等母題，散見 Beier 與 Courlander 採集版本
-- 站內可對讀：[聖伊羅科樹](the-sacred-iroko-tree.md)、[造地](obatala-creates-humans.md)、[鐵的取得](ogun-iron-journey.md)
+- 站內可對讀：[聖伊羅科樹](the-sacred-iroko-tree.md)、[造地](obatala-creates-humans.md)、[鐵的取得](ogun-opens-path.md)
 
 ## 參考文獻
 

@@ -104,3 +104,14 @@
 ## 2027-01-01 初篩
 
 未查證的 1,859 個神祇與故事頁已初篩，分級、疑似重複與放錯目錄的頁面見 [triage.md](triage.md)。
+
+## 2027-01-01 約魯巴可疑頁查證結果
+
+約魯巴的 49 個可疑頁、放錯在蘇美目錄的 `timi-of-ede.md`、2 個與可疑頁重複的頁面，加上 16 個要接替撤下頁的神祇頁，共 68 頁已處理：改寫 38、撤下 30，紀錄在 `ledger.json`（batch `AC-yoruba-2027-01-01`）。Verger、Prandi、Abimbola 等原書多半沒讀到，逐頁限度見 `unsure`。
+
+查證時又看到、尚未查證的資料頁，已標 `suspect`（路徑省略 `cultures/yoruba/`）：
+
+- gods/{iroko,orisha-oko}（情節與改寫後的同名故事頁不合）
+- stories/eshu-two-friends（人名與擴寫可疑；較早的記錄是 Baudin 1884）、stories/moremi-legend（與 Johnson 的記載相反）、stories/oya-tornado-goddess（多處情節無出處）
+
+還沒補進頁面：巴西的 Exu 在 Oxalá 家十六年而掌管十字路口的故事，只見搜尋摘要，要核對 Prandi《Mitologia dos Orixás》原書。

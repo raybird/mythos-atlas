@@ -2,60 +2,53 @@
 type: story
 culture: yoruba
 layer: sourced
-verification: suspect
+verification: partial
+verified_on: 2027-01-01
 ---
-# Obatala 的解放 (Ìtúra Obatala)
+# Obatala 的囚禁與獲釋
 
-- **文化：** 約魯巴神話
+- **文化：** 約魯巴神話及其在巴西的傳承
+- **主角：** [Obatala](../gods/obatala.md)（巴西稱 Oxalá，年老形象為 Oxalufã）、[Shango](../gods/shango.md)（Xangô）、[Eshu](../gods/eshu.md)（Exu）
 
 ## 故事背景
 
-Obatala 是約魯巴萬神殿中最高貴的奧里沙之一——純潔之神、造人者、白色衣袍的王者。他的名號之一是「阿達塔」(Aládáàta)，意即「創造差異者」。但在約魯巴神話的深層敘事中，Obatala 並非始終自由——他曾經歷了一段被囚禁的黑暗時期。這段故事與 Oduduwa（約魯巴人的始祖與伊費王權的奠基者）之間的權力鬥爭密切相關。這個神話不僅記錄了兩位神祇之間的衝突，更深入探討了純潔與權力、創造與統治之間的永恆張力。
-
-Obatala 與 Oduduwa 的關係在約魯巴神話中極為複雜。在某些版本中，Oduduwa 是 Obatala 的兄弟；在另一些版本中，He 是 Obatala 的兒子或下屬。兩者之間的衝突根源於創世任務的分派——當 Olodumare（至高神）派遣 Obatala 下凡創造陸地時，Obatala 因醉酒未能完成任務，Oduduwa 接手完成了造地工作。從此 Oduduwa 獲得了陸地的主權，而 Obatala 失去了原本屬於他的王權。這個故事的後續——Obatala 被囚禁與解放——是約魯巴神話中最動人的篇章之一。
+Obatala 是穿白衣的造人之神，以潔淨與沉穩著稱。這則故事講他去探訪雷神兼 Oyo 國王 Shango，途中蒙冤入獄，使全國遭殃。它在奈及利亞與巴西都有流傳，細節因記錄者而異。
 
 ## 情節
 
-### 王權的失落
+### 途中的捉弄
 
-Obatala 以金鍊從天界垂降，奉命以沙土與白雞創造陸地。但在出發前，他參加了眾神的告別宴會——在那場宴會中，他飲用了過多的棕櫚酒。當 Obatala 抵達原水之上時，他已經醉得不省人事，無法完成造地的任務。Oduduwa 在 Olodumare 的默許下接替了 Obatala——他清醒、堅定、精準地完成了將沙土撒入原水的工作，白雞將泥土耙開，形成了約魯巴地（Ifẹ̀ 的周圍土地）。
+Obatala 啟程去拜訪老友 Shango。依 Clyde W. Ford 1999 年的重述（據華沙大學的摘要），至高神事先告誡他，無論受到什麼對待都不要報復；途中 Eshu 三次挑釁他，他都忍住了。在巴西的版本裡，Exu 用棕櫚油和炭弄髒了他的白衣，使人認不出他。
 
-Obatala 醒來後發現陸地已被創造——但不是出於他之手。他憤怒地質問 Oduduwa，但 Oduduwa 回答：「你帶著醉意降臨，而 Olodumare 的命令是『清醒者造陸』。」Obatala 回到 Olodumare 面前抗議，但 Olodumare 裁定：創造陸地的榮耀歸於 Oduduwa，從此 Oduduwa 將成為陸地之王。Obatala 不服裁決，試圖以自己的方式重啟造地——但他的每一次嘗試都失敗了。在最激烈的對抗中，Oduduwa 將 Obatala 囚禁於 Ile-Ife 的一處地下洞穴中，由 Ogun 的鐵鍊鎖住。
+### 蒙冤入獄
 
-### 寂靜中的蛻變
+Obatala 隨後被當成偷了 Shango 馬匹的盜賊。依 Omofolabo Ajayi 的記述，他未經審理就被關進牢裡，而且沒有表明自己的身分，這一關就是七年。
 
-Obatala 在地穴中被囚禁了長達七年的時間。這段時間裡，他由最初的不甘與憤怒，逐漸轉變為內省與覺悟。洞穴中沒有光——但他在黑暗中學會了看到自己的內心；沒有聲音——但他在寂靜中聽到了靈魂的聲音。他開始以泥土在洞壁上雕刻——創造出了第一批非人類的形態：鳥、魚、貝殼。這些是他從未被指派創造的事物——不帶任何目的，純粹為了美。
+### 國家遭災
 
-傳說 Obatala 在洞穴中的雕刻啟發了後來的約魯巴藝術。他被囚禁期間創造的每一個小雕像、每一幅泥板畫，都成為後世約魯巴工匠的靈感源泉。這也是為什麼 Obatala 除了是造人者之外，也被視為藝術家與工匠的守護神。洞穴中的七年並非懲罰，而是創造力從「功能性」（造人/造陸）轉向「純粹美學」的轉化過程。
+義人受冤，災禍隨之而來。Ajayi 列舉疾病、饑荒、戰爭、不孕與早夭；巴西的講法是各種雌性生物不再生育，莊稼枯萎，天不降雨。
 
-### Eshu 的介入
+### 真相大白
 
-第七年結束時，Olodumare 注意到 Obatala 已經發生了內在的轉變。祂派 Eshu（信使與變化之神）前往 Ile-Ife，以巧妙的手段促成 Obatala 的解放。Eshu 來到 Oduduwa 的王宮，以一系列謎語與變形戲法分散了守衛的注意力。Eshu 將 Obatala 的鐵鍊變成了白蛇——白蛇滑落後，Obatala 自由了。
+最後人們透過 Ifá 占卜查出原因。Shango 得知獄中人是誰，放他出來並道歉。人們用清水把他洗淨，和平與豐饒隨之恢復。巴西版本說解救者是 Xangô 與 Oxaguiã；Xangô 為了賠罪，讓自己的兒子 Airá 永遠陪伴 Oxalá，[Oxaguiã](../gods/oxaguiã.md) 則得到搗山藥的杵臼。
 
-但 Obatala 並沒有立即離開洞穴。他平靜地走出洞穴入口，在 Ile-Ife 的中央廣場上坐了下來，全身覆蓋著白色的泥土與灰塵。當 Oduduwa 的官員前來逮捕他時，Obatala 開口說出了他七年來的第一句話——一句成為約魯巴核心哲學的話語：
+## 儀式中的重演
 
-「Ìwà lẹ̀wà——品格即美麗。Oduduwa 擁有王權，但我擁有品格。時間將證明誰的寶座更持久。」
+巴西坎東布雷的 Águas de Oxalá（Oxalá 之水）儀式紀念這段故事：眾人身穿白衣、保持靜默以示懺悔，到水源取水為 Oxalufã 清洗，祭期中的食物不加鹽。在 Bahia，這個節慶還與天主教融合，表現為清洗 Bonfim 教堂臺階的活動 (Lavagem)。一份以聖保羅祭祀場所 Axé Ilê Oba 為題的攝影展，引用 Pierre Verger《非洲 òrìṣà 傳說》裡的呼告：Oyo 的人民要穿上白衣向白衣之王表示悔意，再去河邊打水。Parizi 另指出，約魯巴某些地方每天靜默更換 Obatala 祭器中的淨水，這可能也是該儀式的來源之一。
 
-Oduduwa 聽到這句話後深受觸動。他親自來到廣場，向 Obatala 鞠躬，宣布 Obatala 將永遠受到約魯巴人的尊崇——不是作為地上的國王，而是作為靈魂的統治者。從此 Obatala 的白色成為約魯巴宗教中最神聖的顏色——代表超越了政治權力的靈性純粹。
+## 意義
 
-## 跨文化平行
-
-- **希臘普羅米修斯被囚 (Prometheus Bound)**：普羅米修斯因盜火被宙斯鎖於高加索山——與 Obatala 同為因「高貴的失敗」而被囚禁的神祇，二者最終都在囚禁中獲得了超越性的智慧
-- **北歐奧丁被吊在世界樹上 (Odin's Self-Sacrifice)**：奧丁為獲得智慧把自己吊在 Yggdrasil 上九夜——Obatala 的七年囚禁與奧丁的九夜自縊共享「透過受苦獲得更深智慧」的核心母題
-- **中國周文王演周易**：周文王被紂王囚禁於羑里時推演六十四卦——囚禁中的創造性對話與 Obatala 在洞穴中雕刻創作的模式完全平行
-- **埃及歐西里斯被賽特囚禁 (Osiris Imprisoned)**：歐西里斯被賽特誘入棺中投入尼羅河——與 Obatala 的囚禁同為「光明之神被黑暗力量壓制」原型
+故事的重點在 Obatala 的忍耐。他有神的地位，卻不以身分脫身，也不報復；而掌權者的一次不公，代價由整個國家承擔。恢復秩序靠的是查明真相、認錯與潔淨，而不是戰鬥。
 
 ## 相關主題
 
-- themes/divine-imprisonment（神祇囚禁主題）
-- themes/character-and-destiny（品格與命運）
-- themes/sacred-art（神聖藝術的起源）
-- themes/reconciliation-myths（和解神話）
+- 冤獄與天災
+- 王權的過失與賠罪
+- 水的淨化
 
-## 參考來源
+## 參考文獻
 
-- Ifá Odù Obara Méjì：關於 Obatala 被囚的經文敘述
-- 《約魯巴神話與宗教》(E. Bolaji Idowu, 1962)
-- 《Obatala：約魯巴純潔之神》(John Mason, 1996)
-- 《約魯巴神話中的囚禁與解放》(Wande Abimbola, 1976)
-- 《奧杜經文中的王權與靈性》(Sophie B. Oluwole, 2001)
+- Ajayi, Omofolabo S. *Yoruba Dance: The Semiotics of Movement and Body Attitude in a Nigerian Culture*. Africa World Press, 1998.（未見原書，據 Encyclopedia.com 的 Obatala 條目轉述：https://www.encyclopedia.com/history/news-wires-white-papers-and-books/religion-and-philosophy-obatala ）
+- Parizi, Vicente Galvão. *O livro dos Orixás: África e Brasil*. Editora Fi, 2020, pp. 80–81. https://projetos.uel.br/bibliotecacomum/bc-texto/obras/2021pack0988.pdf
+- Ford, Clyde W. *The Hero with an African Face: Mythic Wisdom of Traditional Africa*. Bantam, 1999, pp. 148–155.（未見原書，據華沙大學 Our Mythical Childhood Survey 摘要：https://www.omc.obta.al.uw.edu.pl/myth-survey/item/185 ）
+- Verger, Pierre. *Lendas africanas dos orixás*. Corrupio.（延伸書目；未見原書，據聖保羅大學典藏的 Axé Ilê Oba 攝影展檔案引用：https://bdta.abcd.usp.br/directbitstream/ca313be1-7189-43a7-bdcf-d8e68136ebf8/Oxala_FAU.pdf ）

@@ -2,59 +2,63 @@
 type: god
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: partial
+verified_on: 2027-01-01
 ---
 # 埃拉 (Èlà / Ela)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)
-- **職掌：** 溫良品格（Ìwà pẹ̀lẹ́）、神聖之光、秩序、純潔
-- **象徵：** 白光、晨曦、潔白的布、冷卻之水
-- **顏色：** 白
-- **性別：** 中性／雄性形象為主，常與 Orunmila 並列出現
+- **性質：** 與 Ifá、Orunmila 密切相連的神聖存在；各家說法不一
+- **相關：** Ifá 占卜與祈請詞
 
 ## 概述
 
-埃拉（Èlà，亦拼作 Ela）是約魯巴萬神殿中最抽象也最貼近「倫理本身」的存在。不同於 Shango 以雷電顯威、Ogun 以鐵火征戰，埃拉不是司掌某一自然現象的神祇，而是溫良品格（Ìwà pẹ̀lẹ́）的人格化。在 Ifá 經文中，埃拉常與智慧之神 Orunmila 一同被召喚，被視為「品格之光」——所有美好德行與正直行為的源頭。約魯巴人相信，一個人在世間能夠展現多少溫良與仁愛，取決於其內在埃拉之光的明亮程度。
+埃拉（Èlà，亦寫作 Ela）是約魯巴宗教裡身分很難界定的名號。它和占卜之神 [Orunmila](orunmila.md) 及 Ifá 傳統緊密相連，但到底是 Orunmila 的別名、一位獨立的神，還是一種原初的力量，不同的來源講法不同：
 
-埃拉的另一層意義與宇宙秩序相連。在 Ifá 創世觀中，混沌與衝突是人類苦難的根源，而埃拉代表的是「使萬物各歸其位」的溫和力量——祂不靠暴力強制，而以光明與良善引導。這種「以德服人」而非「以力服人」的品格，使埃拉成為約魯巴倫理思想中最高的典範。祭司在舉行 Ifá 占卜前，會先祈禱埃拉降臨，確保解讀過程不摻雜貪欲與偏私。
+- 有的把 Èlà 當作 Orunmila 的另一個稱呼。
+- 有的視之為一股原初的神聖力量，與占卜相連，宇宙由此而生。
+- 有的把它看作獨立的神。西印度大學的 Funso Aiyejina 在講稿中提到 Ela 是掌管更新、再生的神。
 
-值得注意的是，埃拉常被描述為 Orunmila 的「第二自我」或精神孿生。部分口傳版本認為，當 Olodumare 將宇宙智慧授予 Orunmila 時，同時將溫良品格授予埃拉——智慧若缺乏品格將成危險，品格若缺乏智慧則成軟弱，二者必須並行。因此約魯巴諺語說：「沒有品格，智慧只是一把沒有鞘的劍。」（Ìwà pẹ̀lẹ́ ni èso Ifá）——品格是 Ifá 的果實。
+本頁把這些說法並列，不把其中一種當作定論。
 
 ## 神話事蹟
 
-### 埃拉與溫良品格的建立
+### 安排大地的事務
 
-根據 Ifá 奧杜（Odù）的敘事，Olodumare 在創造人類時發現，單憑智慧不足以使人類安居。人類獲得聰明才智後彼此欺騙、爭鬥不休，奧里沙們亦無法以武力永遠壓制混亂。Olodumare 於是派遣埃拉降臨人間，隨身攜帶「溫良之水」——凡飲此水者，心性趨於平和，懂得寬恕與謙遜。埃拉走遍各村莊，將水注入井中與河裡，人類從此學會以禮相待。這則神話解釋了為何約魯巴文化如此重視打招呼、尊重長者與語言的分寸——因為這些都是埃拉之水的痕跡。
+神學家 E. Bolaji Idowu 在《Olódùmarè》中指出，口傳雖說是 Orunmila 隨 Òrìṣà-ńlá（[Obatala](obatala.md)）下來佈置大地，另有明確的說法認為是 Ela 整理世間事務、讓萬物各就其位，甚至說萬物藉由他而存在。（本段依 Adetoyese 的引述轉述。）
 
-### 埃拉與 Orunmila 的合作
+### 修復被攪亂的世界
 
-在 Ifá 占卜儀式中，埃拉與 Orunmila 的合作關係最為關鍵。傳說 Orunmila 最初獨自進行占卜時，雖能準確預測未來，卻常因缺乏慈悲而直言不諱，導致問卜者絕望。埃拉前來相助，教導 Orunmila 在傳達神諭時以安慰與引導的方式呈現——正如曙光不以烈日灼人，而以溫柔漸亮。從此，Babalawo（占卜祭司）在解讀卦象時，除了陳述吉凶，還會提供獻祭與修正之道，這正是埃拉精神的體現。
+Adetoyese 依據 C. L. Adeoye 與 Idowu 轉述：人的世界原本井然有序，後來被 [Eshu](eshu.md) 攪得天翻地覆，其他神祇嘗試整頓都沒有成功，至高神 Olódùmarè 於是派 Ela 下界修復。因此 Ela 有「修復世界者」的稱號。Idowu 另引 Kenyo 記下的 Ifá 詩句，大意是：每當 Elegbara（Eshu）打算把世界翻過來，Ela Iwori 就出面阻擋。
 
-### 埃拉與「冷卻」儀式
+### 降生與升天的講述
 
-埃拉也與「冷卻」（tutu）的概念緊密相連。約魯巴宗教儀式中，任何因衝突、喪葬或疾病而「發熱」的狀態，都需要以冷水、白布與白色祭品來「降溫」。這種冷卻儀式被視為召喚埃拉——讓燥熱的憤怒與悲傷回歸平靜。與追求激烈力量的奧里沙相比，埃拉代表的是「冷靜而堅定」的智慧：真正的力量不在於掀起風暴，而在於平息風暴。
+伊巴丹的 Araba（當地 Ifá 祭司首長）Ifalere Odegbemi Odegbola II 在 2025 年受訪時說，Ela 是一位真實出生的人，其降生早在 Ejiogbe 卦的經文中已有預告。母親 Oyigi 原本不育，占問後得知將生下一個有天賦的孩子；Ela 後來成為 Orunmila 的第一位門徒，在老師離世後接續其工作，最後沒有死亡，而是藉一條鏈子升天，並留下占問的指示。母親 Oyigi 與沿鏈升天的情節，也見於 Adetoyese 轉述的 C. L. Adeoye《Igbagbo ati Esin Yoruba》（未見原書）。該版本中 Ela 與 Eshu 大戰七日，被 Eshu 殺死，其後復活，沿著 Olódùmarè 放下的鏈子回到天上。兩者的差別在於 Ela 是否經歷過死亡；這些都不能視為各地共通的版本。
 
-## 跨文化對應
+### 與 Olúorogbo 的關係
 
-- **波斯瑣羅亞斯德教的善思（Vohu Manah）**：阿胡拉·馬茲達七天使之一，司掌善念與道德直覺——與埃拉同為「倫理之靈」，皆以光明象徵良善，且皆引導人在善惡二元中選擇正道
-- **埃及瑪特（Ma'at）**：真理、秩序與正義的女神，以其羽毛衡量死者之心——與埃拉同樣代表「使宇宙和諧的道德原則」，但瑪特偏向規範與審判，埃拉偏向溫和與啟迪
-- **中國儒家的「仁」與文昌帝君**：仁為眾德之首，強調以愛人之心待人；文昌帝君司掌功名與德行——儒家以「德性內化」與埃拉的「品格之光」在精神上高度對應
-- **希臘的赫斯提亞（Hestia）**：爐灶女神，代表家中恆常的溫和之火——赫斯提亞與埃拉皆不以戰爭顯名，而是以「穩定、純潔、中道」守護社群
-- **印度阿育吠陀的薩埵（Sattva）**：三德中最清淨、最接近光的性質，使人平和純淨——與埃拉「溫良即光明」的品格論在結構上平行
-- **佛教的「般若」與慈悲**：智慧與慈悲並行不悖，如埃拉與 Orunmila 的孿生關係——大乘佛教強調「智悲雙運」，與約魯巴「智慧＋品格」的並重理念異曲同工
+Èlà 又與伊費的名號 Olúorogbo 相連。Johnson《約魯巴史》記的伊費傳說中，女英雄 Moremi（書中說她可能是 Oranmiyan 之妻）有一個獨子，名叫「Ela 或 Olurogbo」。Moremi 為拯救伊費向溪神許願，事成之後被要求獻上這個兒子；孩子其實沒有死透，甦醒後以繩索攀上天界，伊費人盼他有朝一日歸來。
+
+Adetoyese 引訪談意見認為，Moremi 之子只是沿用一位更古老神祇的名號。兩者是否同一位，仍有爭議。
+
+## 研究上需留意之處
+
+把 Ela 描寫為「神子」「拯救者」的文字，有一部分出自基督教背景的作者，例如 Adetoyese 的論文就是以 Ela 和耶穌作比較。這類比較可能受基督教概念影響，引用時宜與傳統內部的說法分開看。
+
+Johnson 書中也把 Moremi 故事比附《聖經》人物，同樣屬於記錄者自己的詮釋。
 
 ## 相關神祇
 
-- Orunmila（智慧神）：埃拉的精神孿生與 Ifá 系統的搭檔
-- Olodumare（至高神）：派遣埃拉降臨人間建立溫良品格
-- Obatala（純潔神）：與埃拉共享白色、純潔與和平的象徵
-- Eshu（十字路口之神）：與埃拉形成對照——Eshu 考驗秩序，埃拉恢復秩序
-- Oshun（河流女神）：以甘甜的淡水滋養眾生，與埃拉的「溫良之水」意象相通
+- [Orunmila](orunmila.md)：常與 Ela 視為一體或並提
+- [Eshu](eshu.md)：在修復世界的敘事中是 Ela 的對手
+- [Obatala](obatala.md)：創造大地敘事中的另一位主角
 
 ## 參考來源
 
-- 《Ifá：約魯巴占卜文獻選集》（Wande Abimbola, 1976）
-- 《Olódùmarè：約魯巴信仰中的神》（E. Bolaji Idowu, 1962）
-- 《約魯巴宗教與神話》（J. Omosade Awolalu, 1979）
-- 《非洲神明：約魯巴與巴西的奧里沙》（Pierre Verger, 1954）
-- 口傳 Odù 經文與 Ifá 傳統
+- Adetoyese, John Olu. "The Concept of ELA in Yoruba Belief and Biblical Christology." *Light in a Once-Dark World* 10, December 2025, pp. 72–88. https://www.biblicaltheology.com/light/The%20Concept%20of%20ELA%20in%20Yoruba%20Belief%20and%20Biblical%20Christology.pdf
+- Adeoye, C. L. *Igbagbo ati Esin Yoruba*. Ibadan: Evans Brothers, 1985, pp. 237–240.（未見原書，據 Adetoyese 引述）
+- Idowu, E. Bolaji. *Olódùmarè: God in Yoruba Belief*. Longman, 1962, pp. 103–104.（未見原書，據 Adetoyese 引述）
+- Johnson, Samuel. *The History of the Yorubas*. Edited by O. Johnson. Lagos: C.M.S. (Nigeria) Bookshops, 1921（所據掃描本為後來的重印本）. pp. 147–148. https://archive.org/details/historyofyorubas00john
+- "Ela in Ifa corpus different from other religions, says traditionalist." *New Telegraph*, 2025. https://newtelegraphng.com/ela-in-ifa-corpus-different-from-other-religions-says-traditionalist/
+- Aiyejina, Funso. "Esu Elegbara: A Source of an Alter/Native Theory of African Literature and Criticism." https://sta.uwi.edu/newspics/2009/Esu%20Elegbara3.pdf
+- "Ẹ̀là." *Wiktionary*. https://en.wiktionary.org/wiki/%E1%BA%B8la

@@ -2,57 +2,67 @@
 type: god
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: partial
+verified_on: 2027-01-01
 ---
 # 巴巴魯・艾耶 (Babalú-Ayé / Omolu / Ṣọpọna)
 
-- **文化：** 約魯巴神話 (Yoruba Mythology)
-- **職掌：** 疾病、治療、天花、瘟疫、大地力量、死後重生
-- **象徵：** 棕櫚殼、茅草面具、乾枯樹枝、狗、豆子
-- **顏色：** 棕、白、黑相間
-- **禁忌：** 天花患者的名字、直視病人的傷口
+- **文化：** 約魯巴神話 (Yoruba Mythology) 及其在巴西、古巴的傳承
+- **職掌：** 天花與其他疾病、醫治、大地
+- **象徵：** 草衣、短帚狀法器 xaxará、爆米花
+- **別名：** Shankpanna／Ṣọ̀pọ̀na、Obaluaê、Omolu、Xapanã
 
 ## 概述
 
-巴巴魯・艾耶是約魯巴萬神殿中最令人敬畏又最受愛戴的奧里沙之一。他的名字「Babalú-Ayé」意為「世界的父親」，但他有多個名號——在約魯巴本土他常被稱為 Ṣọpọna（天花之神），在巴西的坎東布雷（Candomblé）傳統中被稱為 Omolu 或 Obaluaiyê，在古巴的聖靈教（Santería）中則以 Babalú-Ayé 廣為人知。他是掌管傳染病、瘟疫與天花的奧里沙，卻也同時是醫治之神：他施加疾病，也教導人類如何治癒。這種雙重性使他成為約魯巴神話中道德最複雜的神祇之一。
+這位神能降下疾病，也能醫治。約魯巴地區稱他 Ṣọ̀pọ̀na 或 Shankpanna，其名一向避諱直呼；巴西多稱 Obaluaê 或 Omolu；Babalú-Ayé 是美洲離散傳承中常見的稱呼。
 
-巴巴魯・艾耶的形象極具衝擊力：他的身體覆蓋著茅草或棕櫚殼，面部被遮蓋殆盡，因為根據神話，他的身體曾被疾病侵蝕而面目全非。他手持一根乾枯的樹枝（象徵疾病與死亡），但這根樹枝同時也生長出新的嫩芽（象徵治癒與復活）。他的祭典通常在深夜進行，信徒以豆子、烤玉米和爆米花供奉他——爆米花在儀式中象徵天花膿皰的爆發與治癒。
+A. B. Ellis 於 1894 年記錄的 Shankpanna 年老而跛足，拄杖行走，另有助手 Buku。他的廟建在村鎮外一段距離的叢林中，用意是讓他遠離人家。天花流行時，人們只能透過他的祭司求情，祭司因此能向驚恐的居民索取很高的代價。蒼蠅與蚊子是他的使者，他的標記是一根塗著紅白斑點的棍子，象徵他在患者身上留下的痕跡。
 
 ## 神話事蹟
 
-**Babalú-Ayé 的誕生與詛咒：** 巴巴魯・艾耶是海洋之母 Yemaya 與創世神 Obatala 之子——但部分版本中他是 Yemaya 與 Ogun（戰神／鐵神）的兒子。他出生時渾身布滿傷口與膿瘡，被視為不祥之物。Obatala 下令將他遺棄在荒野——Yemaya 不忍心殺死自己的孩子，於是將他包裹在棕櫚殼中，置於森林邊緣。巴巴魯在荒野中獨自存活，學會了與疾病共存，也理解了疾病的本質。他的身體雖被侵蝕，但他的靈魂變得純淨而強大。
+### 親屬
 
-**地母的接納與奧利沙的畏懼：** 大地之母 Olokun（海水／土地）收養了被遺棄的巴巴魯，教導他大地的秘密——繁殖、腐爛、新生循環。巴巴魯因此而理解了疾病是自然循環的一部分而非詛咒。當他成年後回到眾神之間，其他奧里沙因為他的外貌而恐懼回避他——只有 Obatala 認出了自己的兒子，但為時已晚，巴巴魯拒絕接受父親的道歉。這個故事象徵了社會對疾病者的隔離與疾病者自身的內在轉化。
+父母是誰，各地說法不同。Ellis 記他出自葉瑪雅 (Yemaja) 的身體；另有傳承把他當作 Nana Buluku 的兒子（也有說是丈夫）。巴西坎東布雷常見的故事是：母親 Nanã 遺棄了滿身瘡痍的 Omolu，由海洋女神 Yemanjá 收養。
 
-**天花降臨與治癒的雙重力量：** Olodumare 賦予巴巴魯「降下疾病」與「治癒疾病」的雙重權力——他掌握著數以千計的微粒（àrùn），每一粒微粒代表一種疾病。當人類違反宇宙秩序（Aṣẹ）或對大地不敬時，巴巴魯便釋放微粒引發瘟疫。但對於舉行正確儀式、供奉敬拜的人們，巴巴魯會教導草藥的知識與治療的方法。約魯巴傳統醫者（Oníṣègùn）在治病前必先向巴巴魯祈禱。
+### 被放逐與被接納
 
-**大地的清理者：** 巴巴魯不僅是疾病的化身，他也是「清理者」（Omolu Olode）。在風暴和災難之後，他以乾枯的掃帚清掃大地，移除死亡與腐敗，為新生騰出空間。這個角色使他在約魯巴宇宙論中不僅是毀滅者，更是重生的前導。
+Ellis 記的故事說，眾神在奧巴塔拉 (Obatala) 宮中跳舞，Shankpanna 因一腿萎縮而跌倒，眾神哄笑。他想讓他們染上天花，奧巴塔拉持矛把他趕走，從此他獨居荒野。
+
+巴西故事的結局不同：他因容貌不敢參加慶典，奧貢替他披上草衣引他入內，卻無人願意靠近；伊揚颯 (Iansã，即[奧雅](oya.md)) 吹起一陣風掀開草衣，他的瘡化作爆米花灑滿會場，顯出俊美的青年樣貌。兩個版本的完整敘述見[被嘲笑的舞者與風掀起的草衣](../stories/babalu-aye-curse-redemption.md)。
+
+## 崇拜
+
+### 約魯巴地區
+
+Samuel Johnson 在《約魯巴史》中記載，Ṣọ̀pọ̀na 的代表物是一把掃帚，用去掉葉子的竹棕枝紮成，塗上紅木粉 (camwood)。信者認為把熱的炒玉米或芝麻撒在這件聖物上，可以召喚他的報復，使疫病蔓延。Johnson 是基督教牧師，書中把這位神稱為惡魔之一。
+
+### 巴西
+
+Omolu 以草衣遮住頭臉與身體，手持 xaxará，用來散布與掃除疾病，也用以驅邪。爆米花是獻給他的主要供品，儀式中信徒領取爆米花、抹在身上，祈求健康。為他舉行的盛大宴儀稱為 Olubajé。
+
+### 古巴
+
+在桑特利亞中，他與聖拉撒路 (San Lázaro) 相混融，每年十二月十七日有大批信眾前往哈瓦那一帶朝聖。
+
+### 禁令
+
+英國殖民政府於 1907 年禁止這位神的崇拜。事情起因於醫師 Oguntola Sapara 懷疑祭司刻意散播天花，於是暗中加入教團調查。禁令之後，信徒仍繼續敬奉他。美國疾病管制與預防中心 (CDC) 博物館的藏品說明也記載 1907 年的禁令，理由是殖民當局懷疑祭司刻意散播天花。
 
 ## 跨文化對應
 
-- **希臘阿斯克勒庇俄斯 (Asclepius)**：醫神，蛇杖為象徵，同樣掌管治癒的力量，但巴巴魯同時也施加疾病，而阿斯克勒庇俄斯只負責醫治
-- **中國保生大帝**：醫藥之神，精通草藥與針灸，生前為宋代名醫——巴巴魯的「雙重力量」觀念在中國神祇中較少見
-- **美索不達米亞古拉 (Gula / Ninisina)**：醫藥女神，掌握疾病與治癒的知識，也以狗為象徵（巴巴魯的聖獸同為狗）
-- **印度檀梵塔利 (Dhanvantari)**：阿育吠陀之神，手持藥草與甘露壺——巴巴魯的乾枯樹枝與其藥壺形成對比
-- **凱爾特布里吉德 (Brigid)**：醫療女神、詩歌與冶鐵的三重守護者——巴巴魯的「三重本質」（疾病／治癒／清理）與之平行
+- **豐族的 Sakpata**：貝南一帶豐 (Fon)、埃維 (Ewe) 等族的大地與天花之神，能致病也能治病。Ellis 記埃維人的天花神 Sapatan 同樣以蒼蠅與蚊子為使者，並推測這個觀念可能來自約魯巴人。
 
 ## 相關神祇
 
-- Yemaya（海洋之母）：巴巴魯的母親
-- Obatala（創造之父）：巴巴魯的父親，曾遺棄他
-- Olokun（海洋之神）：收養巴巴魯並教導大地智慧
-- Ogun（鐵神）：部分傳承中為巴巴魯之父
-- Oya（風暴／死亡女神）：與巴巴魯共同守護墓地的入口
-- Eshu（信使）：在巴巴魯儀式中傳遞祭品
-
-## 在約魯巴離散宗教中的發展
-
-巴巴魯・艾耶在美洲約魯巴離散宗教中獲得了極大的發展——在古巴聖靈教中他被等同於天主教聖拉撒路（San Lázaro，聖經中渾身瘡痍的乞丐），每年 12 月 17 日數以萬計的信徒穿著麻衣、爬行朝聖。在巴西的坎東布雷中，Omolu / Obaluaiyê 是主導葬禮與循環的神。此一融合展現了巴巴魯從約魯巴本土疾病之神轉化為全球性的苦難與重生象徵。
+- [葉瑪雅](yemaya.md)：Ellis 記為母親，巴西故事中為養母
+- Obatala／Oxalá：Ellis 版本中驅逐他的神
+- [奧雅](oya.md)（Iansã）與[奧貢](ogun.md)：巴西慶典故事中幫助他的神
 
 ## 參考來源
 
-- 《奧里沙：約魯巴萬神殿導論》(William R. Bascom, 1969)
-- 《約魯巴神話與奧里沙崇拜》(J. Omosade Awolalu, 1979)
-- 《Santería 與約魯巴傳統》(Miguel Barnet, 1997)
-- 《非洲離散宗教中的 Babalú-Ayé》(Robert Farris Thompson, 1983)
-- 若蟲傳說與 Ifá 經文（Odù Òwórin）
+- Ellis, A. B. *The Yoruba-Speaking Peoples of the Slave Coast of West Africa*. London: Chapman and Hall, 1894. Chapter III, "Minor Gods". https://archive.org/details/yorubaspeakingp00elligoog
+- Johnson, Samuel. *The History of the Yorubas*. Edited by O. Johnson. Lagos: C.M.S. (Nigeria) Bookshops, 1921（所據掃描本為後來的重印本）. p. 28. https://archive.org/details/historyofyorubas00john
+- Döler, Édila, et al. "Olubajé: O discurso religioso para o ritual de agradecimento no Ilè Asè Iyà Ogunté." *Revista Internacional de Folkcomunicação* 18, no. 40 (2020): 80–95. https://www.redalyc.org/journal/6317/631765936006/631765936006.pdf
+- Wikipedia, "Babalú-Ayé". https://en.wikipedia.org/wiki/Babal%C3%BA-Ay%C3%A9
+- Wikipedia, "Sopona". https://en.wikipedia.org/wiki/Sopona
+- Centers for Disease Control and Prevention, David J. Sencer CDC Museum. "Shapona." https://www.cdc.gov/museum/history/shapona.html

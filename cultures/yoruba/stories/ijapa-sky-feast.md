@@ -67,8 +67,7 @@ verification: unverified
 
 - [騙徒原型](../../../themes/trickster-figures.md)（trickster archetype）——Ìjàpá 是約魯巴動物騙徒的首席代表，與神界騙徒 Èṣù 構成雙層結構
 - [伊賈帕（Ìjàpá）](../gods/ijapa.md)——騙徒龜的神格化檔案
-- [伊賈帕與野兔](ijapa-and-hare.md)——同一騙徒的另一場規則博弈
-- [Èṣu 的惡作劇](eshu-mischief.md)與[ Èṣu 打開十字路口](eshu-opens-crossroads.md)——神界騙徒與動物騙徒的分工
+- [Èṣu 的惡作劇](eshu-mischief.md)與[Èṣu](../gods/eshu.md)——神界騙徒與動物騙徒的分工
 - [Àṣẹ 神聖之力](../comparisons/yoruba-ase-concept.md)——言語何以擁有分配世界的力量
 - [祖先崇拜與社會秩序](../comparisons/ancestor-worship.md)——宴席、祭品與社群契約
 

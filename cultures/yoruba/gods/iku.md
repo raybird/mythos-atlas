@@ -2,56 +2,49 @@
 type: god
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: partial
+verified_on: 2027-01-01
 ---
 # 伊庫 (Iku / Ikú)
 
 - **文化：** 約魯巴神話 (Yoruba Mythology)
-- **職掌：** 死亡之神、生命終結者、靈魂收割者、祖先領域的守門者
-- **象徵：** 頭骨、鐮刀、暗影、貓頭鷹、沉默
-- **顏色：** 黑、白（喪服白）、深紅
-- **性別：** 男性（多數版本），部分 Ifá 經文以女性形象出現
+- **性質：** 死亡（ikú）的人格化；一般列在 Ajogun（與人為敵的惡力）之中
+- **相關：** Ifá 詩節、喪葬儀式
 
 ## 概述
 
-伊庫（Iku）在約魯巴語中即「死亡」本身——祂不是執行死亡的神明，而是死亡作為宇宙現象的擬人化。在約魯巴宇宙觀中，Iku 並非邪惡的存在：祂是 Olorun（至高神）指派的宇宙秩序執行者，負責在 Olodumare 決定的時刻將靈魂從人間（Ayé）引渡至天界（Orun）或祖先領域。Iku 與 Babalu-Aye（疾病之神）有本質區別：Babalu-Aye 以疾病與瘟疫帶來死亡，但 Iku 是死亡本身——無論死因為何，最終都必須經過 Iku 的領域。
-
-在約魯巴宗教中，Iku 的地位帶著矛盾的敬畏。人們不在日常祈禱中呼叫 Iku 的名字——因為呼叫死亡等同於邀請死亡。但在 Ifá 占卜中，Iku 的出現並非災難的預兆，而是提醒求卜者珍惜時間、完成使命。這種對死亡的中性——甚至帶有智慧意涵——的態度，使 Iku 成為約魯巴哲學中最深奧的概念之一。
+約魯巴語的 ikú 就是「死亡」。在神話與 Ifá 詩節裡，死亡常以有行動、有言語的角色出現。它屬於 Ajogun。Ajogun 是一群與 òrìṣà 及人類對立、帶來災禍的力量，其中包括疾病 (Àrùn)、損失 (Òfò)、癱瘓 (Ẹ̀gbà)、咒詛 (Èpè) 等；一般說法以 Iku 為首。這些名單與數目在口傳裡並不一致。依這類說法，人不把 Ajogun 當成祈福的對象，而是透過獻祭避開或安撫它們，獻祭由 [Eshu](eshu.md) 傳送。另見 [Ajogun](ajogun.md)。
 
 ## 神話事蹟
 
-### Iku 與 Orunmila 的賭約
+### 很久以前人不會死
 
-最著名的 Iku 神話出自 Ifá 的 Odu Oyeku 經文。一日，Iku 與 Orunmila（智慧之神）打賭：Iku 聲稱人類永遠無法逃脫祂的掌握，Orunmila 則認為人類的智慧與儀式可以推遲死亡的降臨。Orunmila 教授人類 Ifá 占卜與祭祀的知識——當 Iku 前來收割靈魂時，人類以祭品、祈禱與正確的儀式換取時間。Iku 承認 Orunmila 的智慧確實可以延緩死亡，但始終強調：「死亡可以被推遲，但從不會被取消。」這個神話成為約魯巴人面對死亡的哲學基礎：接受死亡的必然性，同時以儀式的尊嚴從容準備。
+瑞典學者 Abrahamsson 研究非洲死亡起源神話時，收有一則約魯巴說法：很久以前人不會死，而是長得極為巨大，年紀更大後又縮小得像孩童，最後變成石頭。老人實在太多，人們便請天神 Olorun 讓他們解脫。Olorun 應允，極老的人於是死去。在這則故事裡，死亡是人自己請求來的解脫，也沒有出現擬人化的 Iku。
 
-### Iku 與 Egungun 的約定
+### 死神的母親在市場挨打
 
-Iku 是祖先領域的守門者。只有通過 Iku，靈魂才能從人間轉化為祖先（Egungun）並回到永恆的家族序列中。傳說 Iku 與 Orunmila 達成協議：只要後代在 Egungun 祭典中以正確的儀式紀念祖先，Iku 會暫時鬆開把手，讓祖先精靈通過 Egungun 的面具回到人間，為後代帶來祝福。這個約定是 Egungun 祭典的宇宙論基礎。
+Ifá 的 Èjì Ogbè 卦下有一則詩節。[Orunmila](orunmila.md) 有一位膚色很淺的妻子 Sinimọ，她在 Ejigbomẹkun 市場和一名老婦打架，把對方打得很重。旁人說那是死神的母親，她不當一回事。Orunmila 聽說後大驚，立刻占問 Ifá。Ifá 要他趕快獻祭，並用名為 ibuje 的藥用植物把家中膚色淺的女子全部染黑，讓死神認不出來。
 
-### 死亡的雙面性：Oya 與 Iku
+第二天，Iku 帶著棍棒來到 Orunmila 家的路口，指控他的妻子前一天在市場打了一名老婦。Orunmila 說自己沒有淺膚色的妻子。Iku 要他叫所有妻子排成一列，逐一查看，果然找不到，只好哭著離開。詩節以此勸求問者及早獻祭，免得死神在這一年帶走家中的人。
 
-Oya（風暴與死亡女神）與 Iku 之間存在密切的共生關係。Oya 被稱為「死亡之門的守護者」——她握有穿過 Iku 領域的鑰匙。在約魯巴神話中，Oya 是唯一可以在 Iku 的領域中自由移動的奧里沙，因為她本身就是變化與轉化的本質。當人去世時，Oya 引導靈魂穿越到 Iku 的領域前，Iku 在那裡等待著最後的收割。這種「Oya 引導、Iku 收割」的結構——被稱為「雙重死亡通道」——是約魯巴死亡神學的核心。
+這則故事顯示 Iku 有親人、會動怒，也可能被瞞過。它是占卜詩節中的一例，不代表約魯巴人對死亡只有一種看法。
 
-## 跨文化對應
+## 喪葬中的年老與早逝
 
-- **希臘塔納托斯（Thanatos）**：死亡之神，非邪惡、非暴力——Iku 與塔納托斯共享中性死亡的象徵，兩者都是自然死亡過程的擬人化而非恐怖之王
-- **印度閻魔（Yama）**：死亡之王，掌管亡靈審判——Iku 與閻魔的差異在於 Iku 不具有審判功能（約魯巴的審判屬 Olodumare 與 Egungun 集體）
-- **日本伊邪那美（Izanami）**：黃泉之主——Iku 更接近伊邪那美在黃泉中「不可逆轉地吞噬」的面相，但 Iku 並非復仇的死者而是中立的自然力
-- **北歐赫爾（Hel）**：冥界女神，掌管非戰死者的靈魂——赫爾的領域偏向負面，Iku 的領域則是中性的轉化樞紐
-- **中國酆都大帝／閻羅王**：冥界官僚系統的統治者——不同的是 Iku 不具有官僚體系，祂是孤獨的存在，宇宙中每一場死亡的「必要原因」
+Samuel Johnson 在《約魯巴史》裡記下他所知的約魯巴（以奧約為主）喪俗，老人與青年的死受到很不同的對待。年長者葬在屋內走廊或臥室，富裕人家在兩個月左右後再設宴跳舞紀念；喪期三個月，期間舉行呼喚亡者的儀式，並由 [Egungun](egungun.md) 面具扮演亡者回家祝福子女。青年男女過世時，儀式簡單得多：同伴走到兩路交會處，呼喚亡者三次，告訴他彼此的友伴關係就此分開，然後回家。
+
+Johnson 是基督教牧師，書中對這些儀式常帶批評語氣，閱讀時需要留意。他也記載夭折的嬰兒不葬在家中，並稱之為 [Àbíkú](abiku.md)（生來就要死的孩子），即相信這類孩子能再投生，又隨意離去。
 
 ## 相關神祇
 
-- Babalu-Aye（疾病之神）：以疾病帶來死亡的外部工具
-- Oya（風暴與死亡女神）：Iku 的夥伴——她引導靈魂，Iku 收割靈魂
-- Orunmila（智慧之神）：以 Ifá 智慧緩解 Iku 的力量
-- Egungun（祖先精靈）：通過 Iku 的領域從死亡返回人間的存在
-- Olodumare（至高神）：唯一能命令 Iku 推遲或暫停的存在
+- [Orunmila](orunmila.md)：在上述詩節中以占卜與獻祭保住妻子
+- [Eshu](eshu.md)：傳送獻祭的使者
+- [Ajogun](ajogun.md)：Iku 所屬的惡力群體
+- [Egungun](egungun.md)：亡者藉面具回到家中的儀式
 
 ## 參考來源
 
-- 口傳 Ifá 系統 (Odu Oyeku, Odu Obara)
-- 《約魯巴的死亡概念》(J. Omosade Awolalu, 1976)
-- 《非洲宗教中的死亡與祖先》(John S. Mbiti, 1969)
-- 《Ifá 中的死亡隱喻》(William R. Bascom, 1980)
-- 《約魯巴宗教的宇宙論》(E. Bolaji Idowu, 1962)
+- Abrahamsson, Hans. *The Origin of Death: Studies in African Mythology*. Studia Ethnographica Upsaliensia III. Almqvist & Wiksells, 1951, pp. 73–77.（未見原書，據 The Ethics of Suicide Digital Archive 摘錄：https://ethicsofsuicide.lib.utah.edu/?p=1323）
+- "Odu Ifa," Èjì Ogbè. ASK-DL, Harvard University. https://ask-dl.fas.harvard.edu/odu-ifa
+- Johnson, Samuel. *The History of the Yorubas*. Edited by O. Johnson. Lagos: C.M.S. (Nigeria) Bookshops, 1921（所據掃描本為後來的重印本）. pp. 137–140（喪葬）. https://archive.org/details/historyofyorubas00john
+- "Ajogun." *Wikipedia*. https://en.wikipedia.org/wiki/Ajogun
