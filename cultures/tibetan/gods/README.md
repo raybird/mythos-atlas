@@ -22,6 +22,8 @@
 | [閻魔德迦](閻魔德迦.md) | 閻魔德迦 |
 | [魯](魯.md) | 魯 |
 | [Ekajati](Ekajati.md) | Ekajati |
+| [金剛手菩薩（Vajrapāṇi）](vajrapani.md) | 金剛手菩薩（Vajrapāṇi） |
+| [雅拉夏波 — 吐蕃王室的聖山守護神](yar-lha-sham-po.md) | 雅拉夏波 — 吐蕃王室的聖山守護神 |
 
 ---
 *Auto-generated on 2026-08-15 16:10 UTC*

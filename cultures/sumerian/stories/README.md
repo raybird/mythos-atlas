@@ -75,5 +75,6 @@
 | [阿達布的三個牛車夫](three-ox-drivers-adab.md) | 阿達布的三個牛車夫 |
 | [農家之訓 (The Farmer's Instructions)](farmer-instructions.md) | 農家之訓 (The Farmer's Instructions) |
 | [ninurta-anzu-tablet-of-destinies](ninurta-anzu-tablet-of-destinies.md) | 命運石板之戰——尼努爾塔與安祖鳥 |
+| [妮妮西娜的尼普爾之旅 (Ninisina's Journey to Nippur)](ninisina-journey-to-nippur.md) | 妮妮西娜的尼普爾之旅 (Ninisina's Journey to Nippur) |
 ---
 *Auto-generated on 2026-09-28 18:30 UTC*

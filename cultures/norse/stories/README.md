@@ -26,6 +26,7 @@
 | [夜夜復活的軍隊：希亞丁尼永恆戰場](hjadningavig-eternal-battle.md) | 夜夜復活的軍隊：希亞丁尼永恆戰場 |
 | [吉爾菲的幻覺](吉爾菲的幻覺.md) | 吉爾菲的幻覺：阿斯嘉特宮殿中的宇宙問答 |
 | [西格德殺龍與寶藏詛咒](sigurd-dragon-slayer.md) | 西格德殺龍與寶藏詛咒 |
+| [亞薩與華納眾神之戰 (The Æsir–Vanir War)](亞薩與華納眾神之戰.md) | 亞薩與華納眾神之戰 (The Æsir–Vanir War) |
 
 ---
 *Auto-generated on 2026-08-15 16:10 UTC*

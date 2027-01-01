@@ -7,15 +7,15 @@
 
 - 《阿維斯塔》
 - 《班達希申》
-- 《王書》(Shahnameh)
+- 《王書》(Shahnameh，約1010年成書，伊斯蘭時期)
 
 ## 創世神話
 
-Ahura Mazda以靈創造世界，首先創造原始人Gayomart(有終之生命)與原始牛。Angra Mainyu(惡神)入侵，殺原人與原牛——牛死後化為五穀與藥草，Gayomart死後精子存於土中四十年生大黃植物，從中生第一對人類。
+據《班達希申》，Ahura Mazda 先造精神界，再依次造天、水、地、植物、原牛、原人 Gayomart 與火。Angra Mainyu(惡神)入侵，使原牛與 Gayomart 死亡——原牛身上生出穀物與藥草；Gayomart 在遭侵襲後又活三十年，死後其精子在土中四十年，長出大黃，化爲第一對人類 Mashya 與 Mashyana。
 
 ## 洪水傳說
 
-Ahura Mazda預告嚴冬與洪水將毀滅世界，令Yima建造Vara(地下堡壘)保存一切生物種子與知識。Yima的Vara為諾亞方舟的平行版本。
+《萬迪達德》第二章：Ahura Mazda 預告酷寒的冬天與融雪大水，令 Yima 建造 Vara(圍場)保存最優良的人、畜與植物種類。常被拿來與挪亞方舟比較，但主要災難是嚴冬。
 
 ## 神系
 
@@ -31,8 +31,8 @@ Ahura Mazda(智慧主)、Mithra(密特拉/契約與光)、Anahita(水/豐收)、
 
 ## 跨文化平行
 
-- **Gayomart的牛死後化身萬物** ↔ Ymir/Purusha/盤古
-- **Yima洪水避難** ↔ 諾亞/吉爾伽美什/禹
+- **原牛死後生出穀物藥草、Gayomart 生出人類** ↔ Ymir/Purusha/盤古
+- **Yima洪水避難** ↔ 諾亞/吉爾伽美什
 
 ## 重要故事
 

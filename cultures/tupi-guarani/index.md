@@ -7,55 +7,54 @@
 
 - José de Anchieta傳教士記錄
 - Alfred Métraux民族誌
-- 瓜拉尼口傳《Ayvu Rapyta》
-- Curt Nimuendajú研究
+- 姆比亞瓜拉尼神聖傳統《Ayvu Rapyta》(León Cadogan 採錄)
+- Curt Nimuendajú 採錄的阿帕波庫瓦(Apapocúva)瓜拉尼神話
 
 ## 創世神話
 
-Nhanderuvuçú(我們的偉大先祖)在一片無邊黑暗與水中獨自存在。他以智慧創造宇宙——先以言創造光與暗、天與地、晝與夜。第一批人類由Nhanderuvuçú以黏土與植物汁液塑造——他們最初知道完美的語言(瓜拉尼語)並與神直接交流。但因人類犯錯，Nhanderuvuçú以洪水毀滅世界並退居遠方。第二代人從洪水後倖存的人類中重新繁衍。Mair(或Sumé)從天神處盜取火種、教人耕種與編織。
+各群體的說法不同。阿帕波庫瓦瓜拉尼人說，Nhanderuvuçú(我們的大父)在黑暗中顯現，胸前帶著太陽，把永恆的木十字架朝東放下、踩上去造地；他的妻子Nhandecý懷上同母異父的雙胞胎。姆比亞瓜拉尼人的《Ayvu Rapyta》則說，真父Ñamandú在造地之前先生出人類語言的根源。
 
 ## 洪水傳說
 
-圖皮-瓜拉尼洪水神話極爲豐富——兄弟太陽與月觀看人類腐敗行爲後決定以洪水淨化。僅一善良的薩滿Maira-Monã預先知曉，他建造獨木舟避難並攜帶所有動物種子。洪水由Tupã(雷神)降下——暴雨覆蓋大地數月，陸地上所有生靈滅亡。洪水退後薩滿以棕櫚枝重新創造人類與動物。
+圖皮-瓜拉尼各群體有多種大地毀滅與洪水敘事。阿帕波庫瓦版本中，Nhanderuvuçú警告巫者Guyraypoty大地將壞；大地崩落、起火，大水隨後湧來，Guyraypoty與家人在木屋中歌舞，屋子浮起升到天門。文本沒有把災難說成對人類罪行的懲罰。東巴西圖皮人另有版本：兩兄弟爭吵時，其中一人跺地使大水湧出，兄弟各自帶著妻子爬上高樹倖存。
 
 ## 神系
 
-Nhanderuvuçú/Nhanderu(創世神/先祖)、Tupã(雷神/創造之音)、Jaci(月神/愛/生育)、Guaraci(太陽神)、Mair/Sumé(文化英雄)、Anhangá(森林守護靈)、Curupira(森林惡魔)、Saci-Pererê(獨腳精靈)、Boitatá(火蛇)、Yara/Iara(水仙女)、Pajé(薩滿)、Tupojara(閃電主人)、Rudá(愛情神)、Karai(火/神話先祖)
+Nhanderuvuçú(大父/造地者)、Ñamandú(姆比亞的真父)、Tupã(雷雨之神)、Jaci(月)、Guaraci(太陽)、Maíra/Sumé(文化英雄)、Anhangá(森林靈)、Curupira(反腳的森林守護者)、Saci-Pererê(獨腳精靈)、Boitatá(火蛇)、Yara/Iara(水仙女)、Rudá(愛神，見 Couto de Magalhães 1876 年的整理)、Karaí Ru Ete(姆比亞的火神)。Pajé則是薩滿（人，非神祇）。
 
 ## 核心母題
 
-- Nhanderuvuçú創世神
-- 洪水後第二次創造
-- 太陽/月神兄弟
-- Mair文化英雄/火種盜取
-- Jaci月神/愛情
-- Tupã雷神/創造之音
-- Anhangá森林守護靈
-- Curupira森林惡魔(反轉腳)
+- Nhanderuvuçú造地與大地支架
+- 大地毀滅與洪水
+- 雙胞胎兄弟
+- Maíra文化英雄/取火
+- Ñamandú與語言的根源
+- Tupã雷雨
+- Anhangá森林靈
+- Curupira森林守護者(反轉腳)
 - Saci-Pererê獨腳精靈
 - Boitatá火蛇
-- 光輝之土Yvy Marãe'ỹ
+- 無惡之地Yvy Marãe'ỹ
 
 ## 跨文化平行
 
-- **Nhanderuvuçú以言創世** ↔ 聖經/埃及Ptah
-- **洪水後人類重生** ↔ 諾亞/杜卡利翁/摩奴
-- **Mair偷火/教人農耕** ↔ 普羅米修斯/伏羲
-- **太陽月神兄弟** ↔ 埃及Horus/Set/瑪雅英雄雙子
+- **Ñamandú的語言根源** ↔ 聖經/埃及Ptah的言語創造
+- **大水中倖存** ↔ 諾亞/杜卡利翁/摩奴
+- **Maíra取火/教人農耕** ↔ 普羅米修斯/伏羲
+- **雙胞胎兄弟** ↔ 瑪雅英雄雙子
 
 ## 重要故事
 
-- Nhanderuvuçú以言創世
-- 太陽與月亮兄弟(善惡對立)
-- Mair從秃鷲處盜火
-- 洪水後第二世界重建
+- Nhanderuvuçú造地
+- 阿帕波庫瓦雙胞胎向美洲豹復仇
+- Maíra從禿鷲處取火(坦貝人 Tembé 傳統)
+- Guyraypoty與大地毀滅
 - Curupira的陷阱(保護森林)
 - Saci-Pererê的頑皮行爲
-- Boitatá火蛇屠殺貪婪者
+- Boitatá火蛇守護原野
 - Yara水仙女誘惑漁夫
-- Pajé薩滿上升天堂取靈藥
 - 光輝之土Yvy Marãe'ỹ的尋找
-- 與伊普皮亞拉之戰(斬滅水域掠食者)
+- 與伊普皮亞拉之戰(16 世紀葡萄牙史書所記)
 
 ---
 *Generated on 2026-06-20 from _catalog.json*

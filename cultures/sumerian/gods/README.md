@@ -83,5 +83,6 @@
 | [Duttur（母羊女神/杜姆茲之母）](Duttur.md) | Duttur |
 | [伊什塔蘭（Ištaran）— 蛇形公正之神與德爾城守護者](Ištaran.md) | 伊什塔蘭（Ištaran）— 蛇形公正之神與德爾城守護者 |
 | [加圖姆杜 (Gatumdu)](Gatumdu.md) | 加圖姆杜 (Gatumdu) |
+| [Isimud（伊西穆德）— 兩面使者與恩基的參謀長](Isimud.md) | Isimud（伊西穆德）— 兩面使者與恩基的參謀長 |
 ---
 *Auto-generated on 2026-09-28 18:30 UTC*

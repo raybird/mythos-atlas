@@ -28,6 +28,7 @@
 | [Vichama](Vichama.md) | Vichama |
 | [Viracocha](Viracocha.md) | Viracocha |
 | [阿馬魯](阿馬魯.md) | 阿馬魯 |
+| [曼科·卡帕克 (Manco Cápac)](Manco-Capac.md) | 曼科·卡帕克 (Manco Cápac) |
 
 ---
 *Auto-generated on 2026-09-27 10:08 UTC*

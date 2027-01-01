@@ -11,20 +11,20 @@
 - 〈拉瑪之歌〉(Song of LAMMA, CTH 343)
 - 《白銀之歌》(Song of Silver)
 - 《釋放之歌》Hurro-Hittite 雙語 (CTH 789)
-- Beckman & Hoffner《Hittite Myths》(1998)
-- Haas《Hethitische mythologische Texte》(2003)
+- Hoffner《Hittite Myths》第二版(Beckman 編，1998)
+- Haas《Die hethitische Literatur》(2006)
 
 ## 創世神話
 
-Anu(天神)被Kumarbi取代，Kumarbi吞下Anu的生殖器懷孕，生下風暴神Teshub。Teshub以風暴雷電戰勝Kumarbi，取得王權。此後Kumarbi以石巨神Ullikummi挑戰眾神，Teshub再次擊敗。
+現存文獻沒有完整的宇宙起源神話，開天闢地只在他篇中順帶提及(天地原本相連，後以工具分開)。神王更替見庫馬爾比系列：Alalu被Anu推翻，Anu又被Kumarbi推翻；Kumarbi咬下並吞下Anu的生殖器而受孕，風暴神Teshub由此出生。其後Kumarbi生出石巨人Ullikummi挑戰Teshub，Ea以當初分開天地的切割工具將石巨人自腳下斬斷；結局部分泥板殘缺。
 
 ## 洪水傳說
 
-赫梯文獻保留「洪水毀滅」的隱喻——Ullikummi神話中石巨人從海中升起象徵宇宙秩序的混亂重啟，而有些學者認為赫梯洪水傳說通過胡里安(Hurrian)媒介影響了希臘神話。
+赫梯與胡里安本土神話中未見可確認的大洪水傳說。哈圖沙出土過美索不達米亞《阿特拉哈西斯》的赫梯語殘片，但殘缺過甚，其中是否含洪水段落難以確定。
 
 ## 神系
 
-Teshub(風暴神)、Hepat(太陽女神)、Kumarbi(穀神/父神)、Anu(天神)、Ea(智慧神)、Shaushka(愛神)、Arinna的太陽女神、Halki(穀物神)、Kušuḫ(胡里安月神／誓約守護神)
+Teshub(胡里安風暴神，赫梯稱Tarḫunna)、Hepat(胡里安神后，特舒布之配偶，帝國晚期與阿林納太陽女神等同)、Kumarbi(穀神/父神)、Anu(天神)、Ea(智慧神)、Shaushka(愛神)、Arinna的太陽女神、Halki(穀物神)、Kušuḫ(胡里安月神／誓約守護神)
 
 ## 核心母題
 
@@ -42,7 +42,6 @@ Teshub(風暴神)、Hepat(太陽女神)、Kumarbi(穀神/父神)、Anu(天神)�
 - **Kumarbi取代Anu** ↔ 希臘Uranus→Cronus→Zeus世代
 - **Ullikummi** ↔ 泰坦/巨人神話
 - **上古神被囚於黑暗大地** ↔ 希臘泰坦囚於塔耳塔洛斯
-- **祭品降格：禽鳥取代牛羊** ↔ 羅馬 porcus hostiae（無血之豬牲）／日本禊與大祓詞
 - **LAMMA 篡位與神群飢餓** ↔ 阿里斯托芬《鳥》諸神因斷絕獻祭被餓出天庭
 
 ## 重要故事

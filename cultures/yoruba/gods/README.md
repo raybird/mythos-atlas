@@ -65,6 +65,7 @@
 
 | [Obalufon（歐巴魯馮）](Obalufon（歐巴魯馮）.md) | Obalufon（歐巴魯馮） |
 | [osupa-moon](osupa-moon.md) | Òṣùpá（月神） |
+| [伊亞阿格巴：七位太母 (Ìyà Àgbà / Àwọn Ìyá Méje)](ìyà-àgbà-seven-mothers.md) | 伊亞阿格巴：七位太母 (Ìyà Àgbà / Àwọn Ìyá Méje) |
 
 ---
 *Auto-generated on 2026-08-15 16:10 UTC*

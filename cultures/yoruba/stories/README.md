@@ -58,5 +58,6 @@
 | [ijapa-sky-feast](ijapa-sky-feast.md) | ijapa-sky-feast |
 | [egungun-masquerade-origin](egungun-masquerade-origin.md) | egungun-masquerade-origin |
 | [sun-jar-flint-moon-creation](sun-jar-flint-moon-creation.md) | 太陽的罈與月亮的燧石——約魯巴《太陽與月亮的創造》 |
+| [奧貢的七條道路 (Ògún Méje / Ògún's Seven Roads)](ogun-seven-roads.md) | 奧貢的七條道路 (Ògún Méje / Ògún's Seven Roads) |
 ---
 *Auto-generated on 2026-08-15 16:10 UTC*

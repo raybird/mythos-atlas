@@ -26,6 +26,7 @@
 | [烏莎斯](烏莎斯.md) | 烏莎斯（Uṣas）— 黎明女神 |
 | [樓陀羅](樓陀羅.md) | 樓陀羅（Rudra）— 毀滅與醫治雙面神 |
 | [羅摩](羅摩.md) | 羅摩（Rama）— 理想國王與毗濕奴化身 |
+| [迦嚆尸羅（Hayagriva）— 馬頭明王](Hayagriva.md) | 迦嚆尸羅（Hayagriva）— 馬頭明王 |
 
 ---
 *Auto-generated on 2026-09-09 UTC*

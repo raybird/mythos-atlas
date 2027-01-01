@@ -12,15 +12,15 @@
 
 ## 創世神話
 
-凱爾特沒有單一創世神話文本，但《入侵之書》(Lebor Gabála Érenn)描述愛爾蘭文明經歷一系列神族入侵：Cessair、Partholón、Nemed、Fir Bolg、Tuatha Dé Danann、人類(米勒之子)。
+凱爾特沒有單一創世神話文本，但《入侵之書》(Lebor Gabála Érenn)把愛爾蘭的歷史寫成一批批移居者的登陸：Cessair、Partholón、Nemed、Fir Bolg、Tuatha Dé Danann、米勒之子(蓋爾人祖先)。此書約十一世紀編成，作者把本地傳說與聖經年代接合。
 
 ## 洪水傳說
 
-Partholón時代，所有子民因瘟疫死亡。Nemed時代又逢洪水淹沒了所有塔樓與要塞。傳說中愛爾蘭西部曾有陸地連接亞特蘭提斯，後被大洪水隔離。
+《入侵之書》借用聖經洪水：Cessair在洪水前四十天抵達愛爾蘭，其族人除Fintan外皆死於洪水。後來Partholón的族人亡於瘟疫；Nemed的後人攻打Fomoire的Conand之塔時，海水漫上淹死多數人，僅一船三十人生還。愛爾蘭沒有獨立於聖經影響之外、毀滅全人類的洪水神話可考。
 
 ## 神系
 
-Dagda(善神)、Lugh(光之神)、Morrigan(戰爭女神)、Brigid(詩歌/醫療)、Cernunnos(角神)、Epona(馬神)
+Dagda(善神)、Lugh(精通百藝之神)、Morrigan(戰爭女神)、Brigid(詩歌/醫療)、Cernunnos(角神)、Epona(馬神)
 
 ## 核心母題
 
@@ -34,7 +34,7 @@ Dagda(善神)、Lugh(光之神)、Morrigan(戰爭女神)、Brigid(詩歌/醫療)
 ## 跨文化平行
 
 - **Otherworld仙域** ↔ 希臘Elysium/北歐Valhalla
-- **大洪水(神族戰爭淹沒)** ↔ 柏拉圖Atlantis沉沒
+- **Cessair一行遭洪水覆滅** ↔ 聖經諾亞洪水(中世紀作者的接合)
 
 ## 重要故事
 

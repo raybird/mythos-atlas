@@ -25,6 +25,7 @@
 | [al-qaum](al-qaum.md) | al-qaum |
 | [庫札Quzah](庫札Quzah.md) | 庫札Quzah |
 | [Jinn](Jinn.md) | Jinn |
+| [Allah（前伊斯蘭時期的至高造物主）](Allah-pre-Islamic.md) | Allah（前伊斯蘭時期的至高造物主） |
 
 ---
 *Auto-generated on 2026-08-15 16:10 UTC*
