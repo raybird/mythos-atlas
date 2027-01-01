@@ -82,7 +82,7 @@ Bathala 剖椰造人的版本尤其值得注意：它把「埋屍長樹」的傳
 - [神聖穀物與主食起源跨文化比較](../comparisons/sacred-grain-cross-cultural.md)
 - [歐西里斯神話](../../egyptian/stories/歐西里斯神話.md)
 - [阿多尼斯與戰神的年度戰爭](../../greek/stories/阿多尼斯與戰神的年度戰爭.md)
-- [玉米神在冥界的復活](../../mayan/stories/maize-god-resurrection.md)
+- [玉米神的復活](../../mayan/stories/maize-god-resurrection.md)
 - [死亡長出的植物：墳墓植被跨文化比較](../../../analyses/plants-born-of-death-grave-vegetation-comparative.md)
 - [椰子神話跨文化比較](../../../analyses/coconut-myths-comparative.md)
 - [復活與再生神話主題](../../../themes/resurrection-myths.md)

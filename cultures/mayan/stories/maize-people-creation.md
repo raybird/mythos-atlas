@@ -2,65 +2,46 @@
 type: story
 culture: mayan
 layer: sourced
-verification: suspect
+verification: partial
+verified_on: 2027-01-01
 ---
 # 玉米人的創造 (The Creation of the Maize People)
 
-- **文化：** 馬雅神話 (Mayan Mythology)
+- **文化：** 基切 (K'iche') 馬雅神話
+- **出處：** 《波波爾·烏》(Popol Vuh)
 
 ## 故事背景
 
-在所有神話的造人嘗試中，馬雅的版本最為獨特：人類的肉體不是泥土、不是灰塵、不是石頭或木頭——而是玉米做的。玉米是馬雅文明的生命基礎，從神話到農業、從曆法到飲食無處不在。《波波爾·烏》中造人的三次嘗試，本質上是一場尋找「正確材料」的神聖實驗。
+《波波爾·烏》的造物者希望造出能開口呼喚、供養他們的生靈。先造的動物只會鳴叫；泥做的人鬆軟潰散；木人能說話、繁衍，卻沒有心思、不記得造主，被大水與自家器物、牲畜毀滅，遺種成為猴子（詳見[創世敘事](popol-vuh-creation.md)）。書中接著講一段雙子與其父輩的長篇故事，之後才回到造人。
 
 ## 情節
 
-### 第一次嘗試：動物
+### 尋找人的血肉
 
-Huracan（天之心）、Tepeu（主宰者）、Gucumatz（羽蛇）創造世界後，覺得世界缺少可以呼喚他們名字的存在。首先他們命令動物說話——鹿、鳥、美洲豹、蛇。動物們發出叫聲，但無法說出規範的語言。創造者不滿意，將動物貶入森林，注定被人類食用。
+日月星辰出現之前，造物者在黑暗中商議，要找出能成為人肉身的材料。黃玉米和白玉米來自名叫帕希爾 (Paxil) 與卡亞拉 (Cayala) 的地方。指路的是四種動物：狐狸、郊狼、鸚哥和烏鴉。那是一座滿藏美味的山，除了玉米，還有帕塔斯特可可與可可、各種果子和蜂蜜。
 
-### 第二次嘗試：泥土
+### 九次研磨
 
-第二次，創造者用泥土捏製人類。泥人變軟、沒有力量、沒有智慧，放入水中就溶解。他們的臉歪向一邊，視力模糊，無法直立行走。創造者沮喪地毀滅了他們。
+什穆卡內 (Xmucane) 把黃、白玉米磨了九遍，加上水，人的肉與脂肪由此而成。由造物者塑出形體的是四個男人：巴蘭·基澤 (Balam Quitze)、巴蘭·阿卡布 (Balam Acab)、馬胡庫塔 (Mahucutah) 與伊基·巴蘭 (Iqui Balam)。他們不由女人所生，是靠造物者的神奇力量而成。
 
-### 第三次嘗試：木頭人
+### 看得太清楚
 
-第三次嘗試較為成功：木頭人看起來像人類，會說話、行走、繁衍。但他們無法理解創造者的意志，沒有靈魂，忘記了對 Huracan 與 Tepeu 的敬意。他們在世界上走動，燒毀森林，虐待動物。創造者決定懲罰木頭人——Huracan 降下洪水與滾燙的瀝青雨，使天空變暗。
+四人能言、能聽、能走、能拿東西，而且目光完美：不必走動就能看盡天地，視線穿過樹木、岩石、湖海與山谷。造物者問他們對自身的存在有何體會，他們連聲道謝，說自己已知道遠近大小的一切。
 
-木頭人試圖逃跑，但所有他們創造的事物背叛了他們。狗說：「你沒有餵我們，現在我們要咬你。」磨石說：「你磨碎我們，現在要壓碎你。」鍋碗瓢盆說：「你用我們做飯，現在我們要砸碎你的臉。」木頭人全數毀滅。傳說少數逃入森林的木頭人成為猴子——因此猴子與人類如此相似。
+造物者認為不妥：被造之物不該與神相等。天之心胡拉坎 (Huracan) 於是矇住他們的眼睛，像對鏡面呵氣一般，從此他們只看得清近處，最初的知識也就失去了。
 
-### 第四次嘗試：玉米人
+### 妻子
 
-最後，四位創造者找到正確的材料。動物們告訴他們存在一種金色的穀物——玉米。Xmucane（創世祖母／編年之母）將黃色與白色的玉米粒磨碎成麵團，以她的唾液混合塑形。九次嘗試後，第一對真正的男人被造出。
+之後眾神為四人造妻：卡哈帕盧娜 (Cahapaluna)、喬米哈 (Chomiha)、祖努尼哈 (Tzununiha) 與卡基沙哈 (Caquixaha)，分別配給上述四人。男子像在睡夢中得到她們，醒來十分歡喜。前三人成為基切三大支系的始祖，伊基·巴蘭沒有兒子。接下來是眾人在黑暗中等待日出，見[第一道曙光](first-dawn-maize-people.md)。
 
-這兩位最初的男人——胡納普（並非英雄雙子，而是第一代人類同名者）與斯巴蘭克——擁有完美的視力、智慧與辨識力。他們能看到天空的盡頭、地下的一切。他們可以看見所有隱藏的事物。
+## 帕希爾與相近的傳說
 
-但創造者們又感到不安——太完美的視力使人類像神一樣。Huracan 於是吹氣遮蔽人類的眼睛，使他們的視力變得模糊——從此人類只能看到近處的事物，不再擁有神級的感知。
+譯者克里斯滕森 (Allen J. Christenson) 在註中指出，paxil 意為「破開、裂開」，藏玉米的山是中美洲常見的信仰。他舉的例子包括皮皮爾人 (Pipil) 的說法：最小的雨矮人劈開藏玉米的山，玉米才被發現（克里斯滕森作瓜地馬拉的皮皮爾人；他所引舒爾策－耶納 (Schultze-Jena) 1935 年的書，記的是薩爾瓦多伊薩爾科 (Izalco) 的皮皮爾人）。當代馬姆 (Mam) 人與墨西哥中部的相近說法，見 [Chaac 與玉米之神](Chaac與玉米之神.md)。
 
-玉米人的後代成為馬雅人的祖先——他們耕種玉米、建造金字塔、觀察星辰，並以書寫文字記錄創造者的故事。
-
-## 跨文化平行
-
-| 文化 | 對應故事 | 比較 |
-|------|---------|------|
-| 希臘 | 普羅米修斯以泥土造人 | 造人材料為土（需加入神力）/ 馬雅版本加入玉米文化特有的農業神聖性 |
-| 聖經 | 上帝以塵土造亞當 | 唯一造人循環 → 馬雅四次嘗試體現美索美洲特有的試驗性創世模式 |
-| 北歐 | 奧丁與兄弟以 Askr 與 Embla 樹木造人 | 三次失敗（動物/泥/木頭）展現「發展式造人」的不同於其他文明的完美造人敘事 |
-| 中國 | 女媧以泥土造人 | 女媧在洪水後重新造人；馬雅為洪水前消滅木頭人的洪水 |
-| 霍皮族 | 四個世界與四種人類 | 四次造人嘗試：同為世界時代更替（World Ages）的序列類型 |
-
-## 相關主題
-
-- 人類的創造（Creation of Humans）
-- 文化英雄（Culture Hero）
-- 四次造人嘗試（Multiple Creation Attempts）
-- 世界週期毀滅（World Ages）
-- 玉米作為生命之本（Maize as Sacred Substance）
-- 神對人的盲目（Divine Jealousy）
+墨西哥中部傳說裡，羽蛇神 (Quetzalcoatl) 取出玉米的那座山叫托納卡特佩特爾 (Tonacatepetl，「給養之山」)。名稱來自納瓦語，但學者也用「給養之山」稱呼古典期馬雅圖像中的玉米山：馬丁 (Simon Martin) 就這樣解讀柏林藏的一件古典早期黑陶（玉米神葬在山中，遺體長出果樹，見[可可的起源](origin-of-cacao.md)）和帕倫克葉形十字碑上的山。《波波爾·烏》用的地名是帕希爾與卡亞拉。
 
 ## 參考文獻
 
-- *Popol Vuh*, Part I & III（玉米人造人段落）
-- Tedlock, D. *Popol Vuh: The Mayan Book of the Dawn of Life*, 1996
-- Taube, K. *The Maize God in Maya Mythology*, 1985
-- Freidel, D., Schele, L. & Parker, J. *Maya Cosmos: Three Thousand Years on the Shaman's Path*, 1993
-- Christenson, A.J. *Popol Vuh: The Sacred Book of the Maya*, 2007
+- Christenson, Allen J., trans. *Popol Vuh: Sacred Book of the Quiché Maya People*. Mesoweb, 2007（電子版；紙本 University of Oklahoma Press, 2007）。本頁據〈The Creation of Humanity〉至〈The Creation of the Mothers of the Quiché Nation〉各節及〈The Discovery of Maize〉註 454。https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf
+- Martin, Simon. "Cacao in Ancient Maya Religion: First Fruit from the Maize Tree and Other Tales from the Underworld." In *Chocolate in Mesoamerica: A Cultural History of Cacao*, edited by Cameron L. McNeil, 154–183. University Press of Florida, 2006. pp. 157–158. https://www.mesoweb.org/about/martin/Martin_2006_Cacao.pdf
+- Tedlock, Dennis, trans. *Popol Vuh: The Mayan Book of the Dawn of Life*. Revised ed. Simon & Schuster, 1996.（另一英譯本，供延伸閱讀；本頁撰寫時未讀內文）

@@ -51,7 +51,7 @@ verified_on: 2026-12-31
 
 - **[帕瓦吞](pawahtun.md)**：老人神，天空的支撐者。
 - **[巴卡布](Bacab.md)**：與年份輪替相關的四位天空支撐者。
-- **[瓦耶伯](Uayeb.md)**：歲末五日。
+- **[瓦耶伯](../stories/uayeb-the-five-days.md)**：歲末五日。
 
 ## 出現在
 

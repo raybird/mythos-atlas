@@ -2,83 +2,71 @@
 type: god
 culture: mayan
 layer: sourced
-verification: unverified
+verification: partial
+verified_on: 2027-01-01
 ---
-# Chaac (查克) — 馬雅雨神、四方水之主
+# Chaac (查克) — 馬雅雨神
 
 - **文化：** 馬雅神話 (Mayan Mythology)
-- **職掌：** 雨神、雷神、閃電、農業豐收、水資源守護者
-- **象徵：** 石斧（用以劈雲降雷）、水甕、蛙、響尾蛇、玉米
-- **四方方位：** Chac Xib Chaac（紅/東）、Sac Xib Chaac（白/北）、Ek Xib Chaac（黑/西）、Kan Xib Chaac（黃/南）
-- **聖地：** 奇琴伊察聖井 (Cenote Sagrado)、烏斯馬爾 (Uxmal)
+- **職掌：** 雨、雷電、玉米田
+- **象徵：** 閃電斧、貝殼耳飾（古典期圖像）
+- **相關地點：** 洞穴、天然井 (cenote)
 
 ## 概述
 
-Chaac（查克，又作 Chahk 或 Chaak）是馬雅神話中最重要的功能性神祇之一，掌管雨水、雷電與農業豐收。在一個以玉米農業為文明根基的社會中，雨神的地位幾乎與至高創世神 Itzamna 等量齊觀——如果說 Itzamna 創造了宇宙的結構，那麼 Chaac 則維繫著這個結構的日常運轉。沒有雨水，玉米枯萎；沒有玉米，人間斷糧。因此，Chaac 的祭祀是馬雅宗教生活中最頻繁、最迫切的實踐。
+查克（Chaac，學界亦寫作 Chaahk）是馬雅的雨與雷電之神，從前古典期的圖像一直延續到二十世紀的祈雨儀式。後古典期抄本裡的這位神，學者沿用 Schellhas 的字母編號稱為「B 神」，抄本是最早讓研究者在圖像上辨認出他的材料。查克既可指一位神，也可指分居四方的四位，甚至一群雨神。
 
-在馬雅象形文字中，Chaac 的名字符號通常表現為一個張開大嘴、露出獠牙的面具形象，頭頂常有蛇形或水滴裝飾。古典期的馬雅陶器與壁畫中，Chaacs 被描繪為長著長鼻（類似大象鼻子，但馬雅世界並無大象——此形象被解讀為蛇鼻或雨雲的擬人化）、獠牙外露、手持石斧的神靈。石斧是 Chaac 最具標誌性的象徵——他以石斧劈開雲層，釋放閃電與雨水。
+## 各時代的查克
 
-在古典期（250-900 CE）的馬雅政治體系中，每一位城邦的君主 (ajaw) 都兼任首席祭司，負責主持 Chaac 的祭祀儀式。國王的 legitimación（正當性）很大程度上取決於他能否為國家帶來足夠的雨水——乾旱被視為國王失德的徵兆。因此，Chaacs 的祭祀不僅是宗教行為，更是政治權力的展演。
+### 前古典期與古典期
 
-## 神話事蹟
+García Barrios 指出，前古典期的查克圖像（如聖巴托洛壁畫、卡拉克穆爾灰泥飾帶）都在洞穴中或與洞穴相關，手中還沒有斧頭。古典期早期他常戴貝殼耳飾、吐出蛇形舌。古典期晚期，斧頭成為重要標誌；約西元七世紀末起，他也出現在戰爭場景中，君主在戰服上佩戴查克的面具頭飾。不少君主的名號也含有查克之名。
 
-### 四方雨神體系
+古典期陶器上有查克以燃燒的斧頭劈開大龜背甲、讓玉米神重生的場景。Martin 引 Taube 指出，查克的閃電武器化身為神祇 K'awiil，他的蛇形腿就是閃電。
 
-馬雅人相信 Chaac 並非單一存在，而是四位一體的四方神靈。每位 Chaac 鎮守一個方位，各有專屬顏色、樹種與棲息地：
+### 抄本
 
-| 方位 | 名稱 | 顏色 | 樹種 | 特徵 |
+德勒斯登與馬德里抄本裡有許多以查克為主角的占卜曆。例如馬德里抄本第 69b 頁有他坐在鹿肉供品前的畫面，第 73b 頁有他與天然井相連的畫面（Vail 與 Hernández 圖版）。
+
+### 殖民時期的猶加敦
+
+蘭達記載，查克是玉米田的神。在 Chen 或 Yax 月有一個叫 Ocná 的節日，為查克翻修神廟、更換陶像與香爐。祭儀中另有四位也稱為 chac 的年長男子，每次臨時選出，協助祭司：他們坐在庭院四角、牽起繩子圍出儀式場地，並鑽取新火。
+
+在新年前後的儀式裡，蘭達把四方的巴卡布 (Bacab)、帕瓦頓 (Pauahtun) 與四個「Xib Chac」名號並列：
+
+| 方位 | 年名 | 巴卡布 | 查克名號 | 顏色 |
 |---|---|---|---|---|
-| 東方 | Chac Xib Chaac | 紅 | 木棉 (Ceiba) | 黎明之雨 |
-| 北方 | Sac Xib Chaac | 白 | 桄榔 (Palm) | 正午之雨 |
-| 西方 | Ek Xib Chaac | 黑 | 烏木 (Ebony) | 黃昏之雨 |
-| 南方 | Kan Xib Chaac | 黃 | 伊薩提 (Izote) | 午夜之雨 |
+| 南 | Kan | Hobnil | Kan Xib Chac | 黃 |
+| 東 | Muluc | Can Tzicnal | Chac Xib Chac | 紅 |
+| 北 | Ix | Zac Cimi | Zac Xib Chac | 白 |
+| 西 | Cauac | Hozan Ek | Ek Xib Chac | 黑 |
 
-四位 Chaac 共同從天空的四角向大地傾注雨水。在德勒斯登手抄本 (Dresden Codex) 中，Chaacs 的祭祀曆法以 20 天為一個週期，不同方位的 Chaac 在不同日期接受獻祭。這種精密的時間-空間-神靈對應系統，展現了馬雅宗教天文學的複雜程度。
+Roys 指出，《莫圖爾詞典》把這四者視為一人，說 Chaac 是一位教人耕作的巨人，後來被當作麵包、水、雷與閃電之神。東方的紅色查克另見[Chac Xib Chac](Chac-Xib-Chac.md)。
 
-### 聖井 (Cenote) 與活人獻祭
+乾旱時向奇琴伊察聖井獻祭的記載，見[奇琴伊察聖井](../stories/奇琴伊察聖井傳說.md)。
 
-奇琴伊察的聖井 (Cenote Sagrado) 是 Chaac 最神聖的居所之一。這座天然石灰岩溶井直徑約 60 公尺，深約 35 公尺，水面幽深莫測，被馬雅人視為通往地下世界 (Xibalba) 的入口之一。考古學家在井底發現了超過 40 具人類骨骼、數千件金玉器物、黑曜石刀具與可可豆容器，證實了長期的活人獻祭實踐。
+## 祈雨與民間傳說
 
-獻祭儀式通常在嚴重乾旱時舉行。被選為祭品的人（通常是年輕女性或戰俘）被帶到井口，由祭司將其投入深水。在某些版本中，獻祭者身上綁有樹脂火把，使其在墜落過程中發光，象徵閃電墜入地下世界——Chaacs 的石斧劈開雲層後，閃電如火蛇般墜落大地。這一意象將死亡與重生、天界與冥界的通道完美地編織在一起。
+二十世紀的猶加敦與伯利茲北部仍舉行 Ch'a Chaak（「取雨」）儀式。Love 整理民族誌材料指出，Gann 記錄的禱詞呼喚天上的查克父神 (yum can chaacob)；Rejón García 則記載祭司 (h-men) 在儀式中召喚風與雨；Thompson 提到這類儀式裡青蛙與查克相連。Love 的結論是，在殖民文獻、民族誌與禱詞三類材料中，查克的重要性是最穩定的共同點。
 
-### 德勒斯登手抄本中的 Chaac 曆法
+Thompson 在 1930 年出版的伯利茲調查中綜述古今馬雅的查克：他們是雷、閃電與雨的主宰，也是玉米田之主；四位大查克分屬四方與四色，另有無數小查克；他們身形巨大，手持石斧，閃電劈樹就是他們用斧頭砍的；他們住在山頂，也與風相關。雷神劈開岩石取出玉米的故事見[Chaac 與玉米之神](../stories/Chaac與玉米之神.md)。
 
-德勒斯登手抄本（約 13-15 世紀抄寫，內容追溯至古典期）是馬雅天文學最重要的文獻之一。其中第 29-32 頁記載了精密的 Chaac 祭祀曆法：以 104 天為一個大週期（四個 260 天 Tzolk'in 週期的五分之一），每個大週期內 Chaacs 按特定順序輪流接受祭祀。曆法表格中還包含了日月蝕的預測、金星週期的標記以及農業播種的吉日——顯示 Chaac 的祭祀與天文觀測、農業實踐形成了不可分割的整體。
+### 查克的僕人
+
+Thompson 在同一本書裡記下一則以查克為主角的故事（pp. 146–150）。它收在聖安東尼奧村的民間故事一章；這個村子以說馬雅語（今稱莫潘）的居民為主，也有凱克奇移民，書中沒有寫明講述者。湯普森在第 62 頁說，有兩三則查克傳說可以毫不猶豫歸於馬雅文化（相對於凱克奇與高地各族），並以這則故事裡的青蛙為例，說高地各族沒有已知的對應。
+
+一個人上樹取蠟，被林中食人怪物 Mahanamatz 追趕，逃到查克家。查克喚來美洲豹和美洲獅撕碎怪物，收他當僕人。僕人一再不守吩咐，還把查克請來的青蛙樂師與賓客當成弄髒屋子的東西趕出去。後來他趁查克熟睡，偷走衣服、風袋、盛水的葫蘆、斧頭和鼓，想學著當查克。他放出風卻收不回，把整個葫蘆的水倒光，鼓敲出的雷聲也停不下來，自己掉進海裡。查克醒後向另一位查克借來衣服和風袋，收住風雨與雷聲，再去找人，發現他已被最大的黑風打得粉碎。查克在屍身上施法九次把他救活，打發他回人間，送他一葫蘆用不完的蜜和一袋用不完的黑蠟。故事末段，僕人回去探望查克時妻子偷偷跟來，夫妻兩人被一陣大風捲走。Thompson 另記一個版本，主角是個男孩，沒有取蠟遇怪的開頭。
 
 ## 跨文化對應
 
-| 馬雅 Chaac | 對應神祇 | 文化 | 共通點 |
-|---|---|---|---|
-| 以斧劈雲降雷 | 雷公（雷錘/雷斧） | 中國 | 雷聲為神祇劈開雲層的聲音 |
-| 四方雨神體系 | 四海龍王 | 中國 | 四方各有一位水神鎮守 |
-| 蛙為雨神信使 | 雨蛙崇拜 | 多地文化 | 蛙鳴預示降雨 |
-| 聖井活人獻祭以求雨 | 特諾奇提特蘭湖祭 | 阿茲特克 | 水域中的人祭換取豐收 |
-| 雨神與農業生存 | Indra（因陀羅） | 印度吠陀 | 雷雨之神賜予農業之水 |
-| 石斧劈雲 | Thor（索爾） | 北歐 | 雷神以武器劈開天空 |
-| 雨神作為王權正當性 | Jupiter / Zeus | 羅馬/希臘 | 最高雷神與王權的直接關聯 |
-
-## 相關神祇
-
-- **Itzamna（伊薩姆納）**：至高創世神，Chaacs 為其農業體系的水源供應者
-- **Kukulkan（庫庫爾坎）**：羽蛇神，與 Chaacs 共同掌管風雨循環
-- **Tlaloc（特拉洛克）**：阿茲特克雨神，中美洲雨神信仰的平行對應
-- **Ix Chel（伊希切爾）**：月亮與洪水女神，Chaac 的水界伴侶
-- **Bacab（巴卡布）**：四位支撐天空的神靈，與四方 Chaacs 形成空間對應
-- **Cizin（西辛）**：死亡之神，Chaac 的冥界對立面——雨帶來生命，乾旱帶來死亡
-
-## 出現在
-
-- 德勒斯登手抄本 (Dresden Codex) — 第 29-32 頁，Chaacs 祭祀曆法
-- 迪亞哥·德·蘭達《尤卡坦風物誌》(Relación de las cosas de Yucatán, 1566)
-- 奇琴伊察聖井 (Cenote Sagrado) 考古發掘報告
-- 烏斯馬爾 (Uxmal) 總督宮建築裝飾
-- 瑪雅波波爾·烏 (Popol Vuh) — 間接提及
+墨西哥中部的雨神特拉洛克 (Tlaloc) 是中美洲另一套重要的雨神傳統。García Barrios 認為古典期查克的戰爭面向，可能受到來自外地的特拉洛克影響。
 
 ## 參考文獻
 
-- Diego de Landa. *Relación de las cosas de Yucatán* (1566). Ed. Alfred M. Tozzer. Peabody Museum, 1941.
-- Michael D. Coe. *The Maya*. 9th ed. Thames & Hudson, 2011.
-- Simon Martin & Nikolai Grube. *Chronicle of the Maya Kings and Queens*. 2nd ed. Thames & Hudson, 2008.
-- Linda Schele & Mary Ellen Miller. *The Blood of Kings: Dynasty and Ritual in Maya Art*. George Braziller, 1986.
-- J. Eric S. Thompson. *Maya Hieroglyphic Writing: An Introduction*. 3rd ed. University of Oklahoma Press, 1971.
-- E. Wyllys Andrews V. *Chichén Itzá: A Guide to the Ruins*. Revised ed. University of New Mexico Press, 2001.
+- Landa, Diego de. *Relation des choses de Yucatan*（西班牙原文與法譯對照），ed. Brasseur de Bourbourg. Paris, 1864. 洗禮儀式、新年儀式與 Chen／Yax 月節慶部分。https://archive.org/details/relationdeschos00landgoog
+- García Barrios, Ana. "El aspecto bélico de Chaahk, el dios de la lluvia, en el Periodo Clásico maya." *Revista Española de Antropología Americana* 39.1 (2009): 7–29. https://revistas.ucm.es/index.php/REAA/article/view/REAA0909110007A
+- Martin, Simon. "Cacao in Ancient Maya Religion: First Fruit from the Maize Tree and Other Tales from the Underworld." In *Chocolate in Mesoamerica*, ed. Cameron L. McNeil, 154–183. University Press of Florida, 2006. https://www.mesoweb.com/about/martin/Martin_2006_Cacao.pdf
+- Love, Bruce. "The Gods of Yucatán from A.D. 1560 to 1980." *Estudios de Cultura Maya* 37 (2011). https://scielo.org.mx/j/ecm/a/d7jdndtXmdSg7FQn3C9C6HM/?lang=en
+- Thompson, J. Eric. *Ethnology of the Mayas of Southern and Central British Honduras*. Field Museum of Natural History, 1930. https://archive.org/details/ethnologyofmayas172thom
+- Roys, Ralph L. *The Book of Chilam Balam of Chumayel*. Carnegie Institution of Washington, 1933. https://archive.org/details/book-of-chilam-balam-the-of-chumayel
+- Vail, Gabrielle, and Christine Hernández. *Re-Creating Primordial Time: Foundation Rituals and Mythology in the Postclassic Maya Codices*. University Press of Colorado, 2013.（僅讀出版社公開的節錄）https://www.upcolorado.com/media/acfupload/9781607322214.pdf

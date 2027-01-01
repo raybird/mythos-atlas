@@ -2,7 +2,7 @@
 type: story
 culture: mayan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 十三巴克頓：瑪雅長曆法的世界終結與重生
 

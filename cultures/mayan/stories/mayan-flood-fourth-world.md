@@ -3,7 +3,7 @@ type: story
 culture: mayan
 layer: sourced
 verification: partial
-verified_on: 2026-12-31
+verified_on: 2027-01-01
 ---
 # 馬雅的洪水與前一個世界 (The Maya Flood and the Previous World)
 
@@ -41,6 +41,12 @@ verified_on: 2026-12-31
 
 十六世紀的拉斯卡薩斯（Bartolomé de las Casas）記錄，瓜地馬拉高地的人稱那場洪水為「布蒂克」（Butic），意為「大水」，也有「審判」之意。他們相信將來還有另一次「布蒂克」，不過那次來的是火。
 
+### 二十世紀初的猶加敦：現在是第四期
+
+托澤（Alfred Tozzer）1907 年記下巴利亞多利德（Valladolid）一帶馬雅人的說法：世界現在處於第四期。這是當地馬雅人自己的分期，各期沒有太陽之名，和阿茲特克的「第四太陽」不是同一件事。第一期住著矮人 Saiyamwinkoob，他們在太陽出現前的黑暗中建造了那些如今已成廢墟的城市，太陽一出就變成石頭。當時天上懸著一條連接各城的路，是一條中間流著血的活繩索（kuxan sum），食物靠它送給統治者；後來繩子被割斷，血流出來，繩子從此消失。這一期由名為 Haiyokokab（「大地上的水」）的洪水結束。
+
+第二期住的是 dzolob（「冒犯者」），又被洪水毀去大半；之後由今日馬雅人（Masehual）當家；再一場稱為 Hunyekil 或 Bulkabal 的洪水後，進入第四期，以前各期的人混居在猶加敦。這是征服數百年後的口傳，其中已有天主教神父借洪水講三位一體的痕跡，不能直接當成古代馬雅的紀元表。
+
 ## 與阿茲特克「五個太陽」的區別
 
 | | 馬雅（《波波爾·烏》） | 阿茲特克（《太陽傳說》等） |
@@ -69,5 +75,6 @@ verified_on: 2026-12-31
 
 - Christenson, Allen J., trans. *Popol Vuh: The Sacred Book of the Maya*. University of Oklahoma Press, 2007. 動物、泥人與木頭人的創造及毀滅，註 123（Butic）。
 - Roys, Ralph L. *The Book of Chilam Balam of Chumayel*. Carnegie Institution of Washington, 1933. pp. 98–107。
+- Tozzer, Alfred M. *A Comparative Study of the Mayas and the Lacandones*. Macmillan, 1907. pp. 153–154。
 - Carlson, John B. "The Maya Deluge Myth and Dresden Codex Page 74: Not the End but the Eternal Regeneration of the World." In *Cosmology, Calendars, and Horizon-Based Astronomy in Ancient Mesoamerica*, 197–226. University Press of Colorado, 2015.
 - Miller, Mary, and Karl Taube. *An Illustrated Dictionary of the Gods and Symbols of Ancient Mexico and the Maya*. Thames & Hudson, 1997. "Five Suns"、"creation accounts" 條。

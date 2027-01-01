@@ -86,7 +86,7 @@ verified_on: 2026-12-31
 - [山神比較](../analyses/mountain-deities-comparative.md)
 - [天梯神話](../analyses/sky-ladder-heaven-ladder-comparative.md)
 - [天孫降臨](../cultures/japanese/stories/天孫降臨.md)
-- [瑪雅的食物之山](../cultures/mayan/stories/mountain-of-sustenance.md)
+- [馬雅的藏玉米之山](../cultures/mayan/stories/maize-people-creation.md)
 - [世界樹](world-tree.md)
 
 ## 參考文獻

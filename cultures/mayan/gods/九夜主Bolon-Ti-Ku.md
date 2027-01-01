@@ -2,50 +2,52 @@
 type: god
 culture: mayan
 layer: sourced
-verification: suspect
+verification: reviewed
+verified_on: 2027-01-01
 ---
-# 九夜主 Bolon Ti Ku
+# 九神 Bolon Ti Ku（常稱「九夜主」）
 
 - **文化：** 馬雅神話 (Mayan Mythology)
-- **職掌：** 夜界九大主宰、星辰運行、時間循環、冥界守衛
+- **材料：** 主要見於殖民時期猶加敦的《契蘭·巴蘭書》
+- **相關：** 十三神 (Oxlahun Ti Ku)、曆法銘文中的九個「G 符號」
 
 ## 概述
 
-Bolon Ti Ku（九夜主）是馬雅神話中掌管夜間的九位神祇的統稱，對應馬雅天文學中肉眼可見的九顆行星（加上太陽、月亮與五星，扣除固定星辰後所餘的夜界主宰）。在馬雅碑銘與德累斯頓抄本（Dresden Codex）中，九夜主被描繪為交替巡行夜空的神靈，每位主管一個夜間時段。他們的合體形象出現在帕倫克（Palenque）等遺址的浮雕中，通常以九個相同的側面輪廓排列，象徵時間的均質循環。
+Bolon Ti Ku 是猶加敦馬雅語，意思是「九位神」。它在《契蘭·巴蘭書》中指一組神，常與「十三神」Oxlahun Ti Ku 對舉。一般讀物把九神和十三神分別配給地下九層與天上十三層。
 
-九夜主與馬雅長計曆（Long Count Calendar）密切相關。馬雅人將每一天賦予一個「夜主」序號，九日一輪，構成宇宙運行的基本節奏。這種制度類似於中國的天干紀日與蘇美的星期制度，體現了古代文明對天文週期的共同關注。
+中文和英文讀物常把他們叫作「九夜主」，這其實混合了兩樣東西：一是殖民時期文獻裡的九神，二是學者在古典期銘文中辨認出的九個輪值符號。兩者都是「九」，但是否為同一組神，目前沒有定論。
 
-## 神話事蹟
+## 《丘馬耶爾書》裡的衝突
 
-在波波爾烏（Popol Vuh）的敘事中，九夜主是 Xibalba（冥界）的統治者之一。當英雄雙子 Hunahpu 與 Xbalanque 被召喚至冥界時，他們面對的審判者包括九夜主與死亡四Lord。九夜主負責維持冥界的時間秩序——在那裡，時間的流動方式與人間截然不同，日夜被顛倒、空間被扭曲。英雄雙子通過巧妙的策略欺騙了九夜主，最終在冥界_ballgame_中取得勝利，象徵生命力量戰勝死亡的永恆循環。
+《丘馬耶爾的奇蘭·巴蘭書》第十章有一段常被引用的創世與毀滅敘事。大意是：在 11 Ahau 卡頓時，十三神被蒙住了臉，接著九神擒住十三神。火、繩索、石頭與樹木降下，十三神的頭被打傷、臉被掌摑、身上被吐唾沫、仰面摔倒，又被奪走了標誌與黑彩。各種豆類、瓜子等種子被搗碎包起，帶往第十三層天。
 
-在馬雅天文學傳統中，九夜主各自承載不同的宇宙功能：有的主導星辰的升起與落下，有的掌管冥界河流的流向，有的維護地下世界（Xibalba）與天界之間的平衡。他們並非邪惡力量，而是宇宙秩序的必要執行者——正如死亡是生命循環中不可或缺的一環。
+標誌被奪之後，大水驟至，天空塌落在大地上。四位[巴卡布](Bacab.md)這時被立起，世界隨之毀滅；之後各方樹起白、黑、黃、綠的大樹，作為那次毀滅的記號。
+
+同一章後段又寫到十三神在某一朝哭泣、九神坐在紅色的蓆座上，並以貶斥的語氣描述掌權者的貪婪與傲慢，把神名和卡頓的政治預言交織在一起。書中還夾雜基督教內容，例如預告將來再有一次大洪水，之後耶穌基督降臨。這是殖民時期的馬雅抄寫者整理的文本，不能直接當成征服前原貌。
+
+## 別的版本：九神與鱷魚
+
+《馬尼書》與《蒂西明書》的相關段落講法不同：十三神與九神共同造出世界和生命；後來九神舉起大地鱷魚，引發大災變與洪水，又割斷鱷魚的喉嚨，用牠的身體做成佩騰 (Petén) 的地面。這裡九神並不是單純的破壞者。詳見[大地鱷魚 Itzam Cab Ain](../stories/itzam-cab-ain.md)。
+
+《丘馬耶爾書》另一章的問答裡，受考問者回答自己是向「九神」與 Oxlahun-ti-citbil 數念珠祈禱。
+
+## 和「九夜主」G1–G9 的關係
+
+古典期的許多紀年銘文，在日期之後附有一個九天一輪的符號。學者把這九個符號編號為 G1 到 G9。湯普森 (J. Eric S. Thompson) 把它們比照墨西哥中部曆書裡的九位「夜之主」，認為功能相當，於是有了「九夜主」的稱呼。
+
+這些符號的讀法大多沒有確定，所以至今仍用編號。把 G1–G9 直接稱作 Bolon Ti Ku，是現代研究者與讀物的聯繫；本頁沒有查到任何馬雅文獻替 G1–G9 一一列出神名並稱之為 Bolon Ti Ku。格羅內邁爾 (Sven Gronemeyer) 另提出一種看法：這九個符號是玉米神從播種到成熟的九種面貌，而不是墨西哥中部那種「夜之主」。
+
+## 常見的誤解
+
+- 《波波爾·烏》裡審問雙子的是西巴爾巴的冥界主宰（如 Hun Came、Vucub Came），不是 Bolon Ti Ku。
+- 九神與行星沒有查到可靠的對應依據。
 
 ## 跨文化對應
 
-| 母題 | 馬雅 Bolon Ti Ku | 跨文化對應 | 文化 |
-|---|---|---|---|
-| 九位夜界主宰 | 九夜主巡行夜空 | 九曜（Navagraha） | 印度 |
-| 時間循環守衛 | 每日輪替執勤 | 七曜（星期制度） | 美索不達米亞 |
-| 冥界審判者 | Xibalba 的統治者 | 冥界十二神（Olympians） | 希臘 |
-| 星辰與時間關聯 | 行星對應夜間時段 | 北斗九星 | 中國 |
-
-## 相關神祇
-
-- **死亡四 Lord**（Mictlantecuhtli 對應）：Xibalba 的共同統治者
-- **Hunahpu 與 Xbalanque**（英雄雙子）：九夜主的對手與最終超越者
-- **Itzamna**（天神）：高於九夜主的天界至高存在
-- **Kinich Ahau**（太陽神）：白天的對應統治者
-
-## 出現在
-
-- 《波波爾烏》（Popol Vuh）Xibalba 敘事段落
-- 德累斯頓抄本（Dresden Codex）天文曆法部分
-- 帕倫克遺址（Palenque）浮雕
-- 科潘（Copán）碑銘
+墨西哥中部的「九夜之主」同樣是九天一輪的曆法神，是 G1–G9 最直接的比較對象。這項比較針對的是曆法功能，各神的身分不能逐一互換。
 
 ## 參考文獻
 
-- Dennis Tedlock《Popol Vuh: The Definitive Edition of the Mayan Book of the Dawn of Life and the Glories of Gods and Kings》
-- Linda Schele & David Freidel《A Forest of Kings: The Untold Story of the Ancient Maya》
-- J. Eric S. Thompson《A Commentary on the Dresden Codex of Maya Hieroglyphs》
+- Roys, Ralph L. *The Book of Chilam Balam of Chumayel*. Carnegie Institution of Washington, 1933. 第十章（世界的創造）與問答章。
+- Velásquez García, Erik. "The Maya Flood Myth and the Decapitation of the Cosmic Caiman." *The PARI Journal* 7(1), 2006, pp. 1–10.
+- Gronemeyer, Sven. "Glyphs G and F: Identified as Aspects of the Maize God." *Wayeb Notes* 22, 2006.

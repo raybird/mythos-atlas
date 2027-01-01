@@ -2,7 +2,7 @@
 type: god
 culture: mayan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Bolon Yokte' Ku（波隆·約克特·庫）
 

@@ -2,70 +2,76 @@
 type: god
 culture: mayan
 layer: sourced
-verification: unverified
+verification: partial
+verified_on: 2027-01-01
 ---
 # Chak Ek'（察克·艾克）
 
-- **文化：** 瑪雅神話（馬雅文明，古典—後古典時期）
-- **職掌：** 金星戰神、晨星（啟明星）、戰爭、獵人、曆法與預言
-- **象徵：** 長矛、擲出的光矛、星落大地之字元、鬍鬚獵人形象
-- **領域：** 天空（晨空）、西巴巴（Xibalba）冥界、四個方位
+- **文化：** 馬雅神話（古典期、後古典期與殖民時期以後的材料）
+- **指稱：** 金星，尤指晨星
+- **相關名稱：** Noh Ek'（大星）、Xux Ek'（胡蜂星）
 
 ## 概述
 
-察克·艾克（Chak Ek'，源自馬雅語「大星」或「紅星」）是馬雅人對金星——天上最亮的天體之一——的神格化身。在馬雅宇宙觀中，祂是太陽神啟命王（K'inich Ajaw）的孿生哥哥：祂比太陽先登上天空，卻又被太陽的光芒掩蓋。這份天文事實被神話化為兄弟間的忌妒與圖謀，使祂成為所有行星神中最危險、最需以儀式防備的一位。
+Chak Ek' 是馬雅人對金星的稱呼之一，可譯「紅星」或「大星」。德勒斯登抄本的金星頁面就用這個名字指金星。猶加敦語另有幾個名稱：沃伊特（Claudia Voit）2012 年的碩士論文整理出 Noh Ek（大星）、Chac Ek（紅星）、Sastal Ek（亮星）與 Xux Ek（胡蜂星）（本頁只見到該論文的摘錄）。西班牙殖民時期的莫蘭（Morán）詞彙則以 noh ek' 指「北方」，林格爾指出它在別處指金星。
 
-馬雅人不把金星當成愛情與美的象徵，而是視其為**戰爭與死亡之星**。它週期性地消失、復現，被理解為星的死亡與復活，也是開啟戰爭的時刻。
+因此，Chak Ek' 和 Noh Ek' 宜看成同一顆行星的不同叫法。本頁沒有查到把兩者分成兩位神祇、分別掌管晨昏的原始材料。金星在抄本中又能以多位神祇的面貌出現，「Chak Ek'」不等於一位性格固定的單一神。
 
 ## 神話敘事
 
-### 與太陽的孿生關係
+### 德勒斯登抄本的金星表
 
-據馬雅晨星神話，察克·艾克從冥界升起，浮出東方海面，一躍升上天空；祂的弟弟啟命王（太陽）緊隨其後。雖然察克·艾克先一步升起，太陽的耀眼光芒卻徹底蓋過了祂。感到被奪去光輝的察克·艾克憤而回到冥界，密謀傷害兄長與其盟友。學者指出這則神話與《波波爾·烏》（Popol Vuh）英雄雙子升天成日月之事高度呼應——部分學者認為胡納普（Hunahpu）與巴蘭圭（Xbalanque）升天後即化身太陽與金星，使英雄雙子與行星神產生疊合。
+德勒斯登抄本第 24 頁與第 46–50 頁追蹤金星 584 天的會合週期，把它分為晨星可見、隱沒、昏星可見、再隱沒幾段；昏星可見約 250 天，之後約有 8 天看不見，然後重新在晨空出現。五個金星週期恰好等於八個 365 天的年。頁面上以不同的神祇代表金星各次現身，文字提到晨星初升會帶來災禍。第 47 頁圖中的 Lahun Chan 即是與金星相關的一位。
 
-### 戰爭與「星戰」
+### 鬍鬚獵人與雨神
 
-馬雅銘文以「星落於地」（star-over-earth）字元記錄一類戰爭，學者稱之為「星戰」（Star War）——王室選擇金星於晨空出現的特定時刻發動征服之戰。晨星首次顯現，被視為察克·艾克自冥界歸返、滿載超自然威力的一刻。金星戰神拉胡恩·昌（Lahun Chan）以向大地擲出長矛的形象出現，軍團遂成為祂在人世的兵器。最著名的實例是 562 年卡拉克穆爾（Calakmul）在金星啟明時分擊滅蒂卡爾（Tikal），使後者陷入長達一百三十年的衰弱。
+韋爾（Gabrielle Vail）2017 年的研究指出，民族誌與殖民史料把晨星和一群蓄鬚的狩獵神祇聯繫起來，這類形象近年也在馬德里抄本的狩獵曆中被辨識出來。抄本裡雨神查克 (Chaak) 同樣可以扮演晨星與昏星，商神（M 神）在某些場合可能與昏星有關。
 
-### 鬚獵人與抄本形象
+### 民族誌與高地傳統
 
-後古典時期手抄本（德勒斯登抄本、馬德里抄本）顯示，晨星面向的察克·艾克經常以帶著鬍鬚的狩獵神形象出現，手持金星相關的武器與裝束；雨神恰克（Chaak）則同時兼有晨星與昏星兩種面貌。德勒斯登抄本的金星表（Venus table）以 584 天的金星週期精確推算晨星與昏星出現的相位，並以四位方向神輪流承擔晨星降臨的凶險。
+湯普森（J. Eric S. Thompson）1930 年出版的調查記下，今貝里斯南部的馬雅村落稱晨星之神為 Xulab，又稱 Noh Ich 或 Nohoch Ich（大眼）。他是農耕、狩獵與捕魚的守護者，尤其是後兩者，並把這份職權交給山谷之神 Mam；較守舊的村民在黎明先向他獻祭祈禱，之後再向 Mam（p. 63）。
 
-### 死亡與復活的循環
+### 長兄晨星與弟弟太陽
 
-在 584 天的金星循環中，當金星繞行至地球與太陽之間，會於天空消失約八日，被理解為察克·艾克的「死亡」；它重新於晨空出現的瞬間（太陽附近升起的啟明），即是它「復活」並以最凶險面目顯現的時刻。整個週期因此是反覆的冥界之旅與回歸，與瑪雅「死亡—重生」的核心宇宙觀完全一致。
+同書另有一則長篇故事（pp. 119–132）。湯普森向四位報告人採集後整理成一篇，認為傳說可歸於凱克奇（Q'eqchi'）人，當時也已融入聖安東尼奧村各族的口傳（pp. 135–136）。
+
+Xulab 是長兄，太陽 Kin 是弟弟，另有一個幼弟。Xulab 被寫得相當遲鈍，除掉欺騙他們的祖母和她的怪物情人時，主意都出自 Kin。後來 Kin 堅持要長兄成家。Xulab 是世上一切動物的主人，白天在外照料圈養的牲獸；有人挑撥他的妻子，叫她看清丈夫滿臉鬍子的醜相。妻子點起松柴一看便大笑，Xulab 驚起，動物衝出圈欄四散。
+
+他發誓不再與女人往來，把動物託給 Mam，臨走立下規矩：打獵的人要整夜守候，趁黎明前他還沒升高時焚柯巴香向他求賜獵物，到了獵場或耕地再向 Mam 焚香祈禱；不照做的人只能碰上幾隻不願住在他圈欄裡的走獸，田裡收成差，捕到的魚也小（pp. 124–125）。猶加敦的狩獵祭儀另見[齊普之禮](../stories/rite-of-the-zip.md)。
+
+Kin 另娶善織的 X't'actani。Xulab 來與夫婦同住，Kin 懷疑兩人私通，做了一個塞滿辣椒的玉米粽讓他們吃下作為懲罰。妻子隨後被兀鷹帶走，Kin 把她找回。最後眾人升天：Kin 成為太陽，長兄成為晨星，幼弟成為昏星，妻子成為月亮。幼弟的下落各人說法不一（pp. 64, 138）；湯普森也說明，第四位報告人只把太陽當作 Xulab 收養的兄弟（p. 136）。
+
+基切人的《波波爾·烏》裡，最早的祖先們禁食守望東方，等待那顆在太陽誕生時發光的「大星」；基切語稱晨星為 Ik'oq'ij，意思是走在太陽之前者。
+
+### 現代改寫的「兄弟爭輝」故事
+
+流傳甚廣的一個版本說：Chak Ek' 先從下界經東方海面升天，兄弟太陽 K'in Ahaw 隨後升起，光芒蓋過了他；Chak Ek' 心懷不平，回到下界圖謀對付太陽與其盟友。這是韋爾為 TED-Ed 動畫（2019 年）講述的版本。晨星與太陽是兄弟、彼此不和，確有上述湯普森的採錄；但「回到下界圖謀報復」的情節，本頁沒有查到出自哪一部抄本、銘文或採錄，宜視為現代的綜合改寫。
+
+## 金星與戰爭
+
+古典期銘文有一個由星形符號構成的戰爭動詞，常被稱為「星戰」，並長期被認為是配合金星位置擇日開戰。阿爾達納（Gerardo Aldana）2005 年質疑此說，認為把該字與金星相連的圖像依據不穩固，戰爭按金星相位擇時的說法缺乏足夠證據。這個問題仍有爭議。
 
 ## 跨文化對應
 
-| 馬雅 Chak Ek' | 對應神祇 | 文化 |
-|---|---|---|
-| 晨星戰神、擲矛 | Tlahuizcalpantecuhtli（晨星之主） | 阿茲特克 |
-| 晨昏星、戰爭與愛慾 | Inanna／Ishtar（伊南娜） | 美索不達米亞 |
-| 晨星、軍神／刑殺 | 太白金星 | 中國 |
-| 星群導師、戰敗者之師 | Shukra（太白仙人） | 印度 |
-| 晨星（雙重晨昏星） | Eosphorus／Phosphorus（黎明之星） | 希臘 |
-| 墜落晨星 | Helel ben Shachar／Lucifer | 希伯來／基督教傳統 |
+韋爾把《波波爾·烏》的英雄雙子與祖尼 (Zuni) 的雙戰神作比較，後者分別對應晨星與昏星。這是研究者提出的比較，不表示兩地神話有已知的傳承關係。
 
 ## 相關神祇
 
-- **K'inich Ajaw（啟命王）：** 太陽神，察克·艾克之弟與對手
-- **Lahun Chan（拉胡恩·昌）：** 金星戰爭神、星戰時擲矛者
-- **Hunahpu 與 Xbalanque：** 英雄雙子，傳說中升天成太陽與金星
-- **Chaak（恰克）：** 雨神，亦有晨星／昏星面貌
-- **Kukulkan（庫庫爾坎）：** 羽蛇神，金星循環神話中的教導者形象
+- **Lahun Chan：** 德勒斯登抄本金星頁中的一位
+- **Chaak（查克）：** 雨神，抄本中亦有晨星、昏星面貌
+- **Xulab：** 莫潘與凱克奇傳統的晨星神
 
 ## 出現在
 
-- 德勒斯登抄本金星表（Dresden Codex Venus Table）
-- 馬德里抄本狩獵曆（Madrid Codex almanacs）
-- 《波波爾·烏》（Popol Vuh）英雄雙子敘事
-- 古典期銘文「星落於地」星戰紀錄（562 年 Calakmul 擊滅 Tikal）
-- 十七世紀瓜地馬拉資料中的晨星傳說
+- 德勒斯登抄本第 24、46–50 頁
+- 馬德里抄本狩獵曆（韋爾的辨識）
+- 《波波爾·烏》祖先守望黎明的段落
 
 ## 參考文獻
 
-- Gabrielle Vail, "Venus Lore in the Postclassic Maya Codices", Ancient Mesoamerica, 2017
-- Dennis Tedlock（trans.）《Popol Vuh: The Definitive Edition of the Mayan Book of the Dawn of Life and the Glories of Gods and Kings》, 1996
-- Anthony F. Aveni《Skywatchers: A Revised and Updated Version of Skywatchers of Ancient Mexico》, 2001
-- Simon Martin & Nikolai Grube《Chronicle of the Maya Kings and Queens》, 2008
-- Florence & Dennis Tedlock（eds.）《The Dresden Codex and Maya Astronomy》, 相關專文
+- Vail, Gabrielle. "Venus Lore in the Postclassic Maya Codices: Deity Manifestations of the Morning and Evening Star." *Ancient Mesoamerica* 28, no. 2 (2017): 475–488.（僅讀摘要）
+- Chung, Heajoo. "El Calendario Maya: Identificación de las constelaciones en las páginas 45 a 50 del Códice de Dresden." *XX Simposio de Investigaciones Arqueológicas en Guatemala, 2006*, 1129–1139. https://www.mesoweb.com/Simposio/pdf/20/Chung.2007.pdf
+- Aldana, Gerardo. "Agency and the 'Star War' Glyph: A Historical Reassessment of Classic Maya Astrology and Warfare." *Ancient Mesoamerica* 16, no. 2 (2005): 305–320.（僅讀摘要）
+- Thompson, J. Eric. *Ethnology of the Mayas of Southern and Central British Honduras*. Field Museum of Natural History, 1930. pp. 63–64, 119–140. https://archive.org/details/ethnologyofmayas172thom
+- Christenson, Allen J., trans. *Popol Vuh: Sacred Book of the Quiché Maya People*. Mesoweb 電子版。https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf
+- Vail, Gabrielle. "The Maya Myth of the Morning Star." TED-Ed, 2019. https://www.ted.com/talks/ted_ed_the_maya_myth_of_the_morning_star

@@ -2,59 +2,54 @@
 type: god
 culture: mayan
 layer: sourced
-verification: suspect
+verification: reviewed
+verified_on: 2027-01-01
 ---
-# Jacawitz — 山神、守護者與基切人始祖
+# Jacawitz（哈卡維茨）— 基切守護神與聖山
 
-- **文化：** 馬雅神話（Mayan Mythology）
-- **職掌：** 山神、基切（K'iche'）氏族守護神、第一位人類
+- **文化：** 馬雅神話 (Mayan Mythology)／基切馬雅 (K'iche' Maya)
+- **職掌：** 基切守護神之一；名字同時指供奉他的山與城寨
 
 ## 概述
 
-Jacawitz（哈卡維茨）是基切瑪雅神話中最重要的氏族守護神之一。在《波波爾·烏》中，Jacawitz 最初是第一批被成功創造的人類——他與 Balam Quitzé（美洲虎笑）、Balam Ak'ab（夜晚美洲虎）、Mahucutah（被讚美者）和 Iqi Balam（風美洲虎）一同出現在故事中。他們是從玉米團塑形而成的人類，具有超越常人的智慧。
+哈卡維茨（Hacavitz／Jacawitz）是《波波爾·烏》中與[托希爾](Tohil.md)、阿維利什（Auilix）並列的基切守護神。他是神，不是人類始祖：基切最早的四位男子是巴蘭·基澤（Balam Quitze）、巴蘭·阿卡布（Balam Acab）、馬胡庫塔（Mahucutah）與伊基·巴蘭（Iqui Balam），其中馬胡庫塔在圖蘭（Tulan）領到的神就是哈卡維茨。
 
-在創世後的歲月中，這些初代人類向神靈祈禱。神靈賜予他們各自的神像與聖物（Pizom Gagel／神聖包裹）。Jacawitz 被分配了山地之神與氏族守護者的職責，他的名字本身即意為「山之容」或「山的臉」。他代表的守護山位於今天的瓜地馬拉高地的哈卡維茨山（Cerro Jacawitz），被認為是基切人最早的定居神聖場所。
+名字的解釋有幾種。克里斯滕森（Allen J. Christenson）指出 *witz* 是低地馬雅語的「山」；另一部基切文獻《雅克斯名銜書》（Título Yax）把神名寫作 Q'aq'awitz（火之山），他據此認為哈卡維茨和托希爾一樣，主要是火神；《托托尼卡潘名銜書》(Título Totonicapán) 則寫作 Jaq'awitz（橫臥之山）。他也提到，在喬爾（Cholan）語中 Jakawitz 有「最初之山」的意思。
 
 ## 神話事蹟
 
-### 玉米人的誕生
+### 在圖蘭領神
 
-在《波波爾·烏》的創世敘事中，造物主特佩烏（Tepeu）與古庫馬茨（Gucumatz，即庫庫爾坎的基切語名）經歷了泥土造人、木頭造人兩次失敗後，以白玉米與黃玉米混合神血創造了第三代人。Jacawitz 為這一代中的第一人。描述中他被賦予了「能看穿山脈、遍覽全球」的視野——這種力量使神靈害怕人類與神平等，因此遮蔽了人類的眼睛。
+各部族抵達圖蘭，諸神依次出現。巴蘭·基澤背起托希爾，巴蘭·阿卡布背起阿維利什，馬胡庫塔接受哈卡維茨；伊基·巴蘭領到的神另有名字（Nicacah Tacah）。
 
-### 氏族的遷徙
+### 安置在山上
 
-Jacawitz 與其他四位初代人在圖蘭（Tulan Zuyva，神話中的七個洞穴之城）中從神靈那裡得到了各自的神像和裝在包裹中的寶物。Jacawitz 的聖物代表山的力量。五人從圖蘭出發，穿越沙漠與海洋，最終抵達瓜地馬拉高地。在路途中，由於語言的混亂（參考圖蘭的語言變亂），他們分道揚鑣——但 Jacawitz 始終帶領他的後裔。到達高地後，Jacawitz 的崇拜者建立了一座城市，即以他的聖山命名的哈卡維茨城。
+離開圖蘭之後，始祖們背著神尋找可以迎接黎明的地方。阿維利什被留在一處峽谷，托希爾藏在大森林裡，哈卡維茨則安置在一座清空了樹木的山上、一處「大火屋」的頂端，那座山從此也叫哈卡維茨。四位始祖就在山頂一起等待日出。
 
-### 山的化身
+### 第一次日出與石化
 
-在基切神話中，當初代五人去世後，Jacawitz 成為一座山——他的身體轉化為聖山，永久守護其後裔。此模式反映了瑪雅文化中祖先與山川密不可分的世界觀：山不僅是地理實體，更是活著的祖先的化身。在現代瓜地馬拉高地的瑪雅社群中，人們仍然向周圍的聖山祈禱，稱它們為「阿瓦」（Ajaw，主人／神聖祖先）。
+太陽、月亮與星辰在哈卡維茨山上升起，始祖焚香迎接。日頭的熱力使托希爾、阿維利什、哈卡維茨以及美洲獅、美洲豹、毒蛇的神像化為石頭。此後三神仍能與始祖交談，外出行走時顯現為三名少年。基切始祖也開始在路上擄人，向三神獻祭。
 
-## 跨文化對應
+### 始祖的告別
 
-| 馬雅 Jacawitz | 對應神祇 | 文化 | 備註 |
-|--------------|---------|------|------|
-| 首位人類／祖先神 | 曼努（Manu） | 印度 | 首人、洪水倖存者、人類祖先 |
-| 化為聖山 | 山神崇拜 | 日本 | 神體在山（神明降臨） |
-| 守護氏族（圖騰） | 神武天皇 | 日本 | 第一位人類統治者 |
-| 神聖包裹傳承 | 約櫃／聖物文化 | 希伯來 | 攜帶聖物引導遷徙 |
-| 人類始祖 | 盤古（化為萬物）／伏羲女媧 | 中國 | 人類起源的男性始祖 |
+四位始祖在哈卡維茨山上向兒子們訣別。巴蘭·基澤留下一個不打開的聖包裹（Pisom Q'aq'al，「包裹起來的榮耀」）作紀念，然後四人消失，沒有人看見他們如何離去，妻兒也沒有埋葬他們。《波波爾·烏》沒有說其中任何人化成了山。
+
+## 城寨與神廟
+
+哈卡維茨山上的聚落是基切人的第一座城寨，後人增多後遷往他處。它的確切位置有不同意見：卡馬克（Robert Carmack）與福克斯（John Fox）認為是楚胡尤普（Chujuyup）谷西緣的 Chitinamit 遺址，阿克倫（Ruud van Akkeren）主張在奇奇卡斯特南戈（Chichicastenango）以南（均據克里斯滕森注釋轉述）。
+
+後來的都城庫馬爾卡赫（Q'umarkaj）有三座主神廟，分別以三神為名；哈卡維茨神廟是阿豪·基切（Ahau Quiché）一系守護神的居所。《波波爾·烏》列出的阿豪·基切四位領主中，也有一位頭銜叫「哈卡維茨領主」，克里斯滕森認為很可能是這位神的祭司。
 
 ## 相關神祇
 
-- **同代兄弟：** Balam Quitzé、Balam Ak'ab、Mahucutah、Iqi Balam
-- **造物主：** Tepeu、Gucumatz
-- **守護物：** Pizom Gagel（神聖包裹）
-- **聖山：** Cerro Jacawitz（瓜地馬拉基切省份）
+- **[托希爾](Tohil.md)：** 卡維克支系的守護神，賜火者
+- **阿維利什（Auilix）：** 尼海布（Nihaib）支系的守護神
 
 ## 出現在
 
-- 《波波爾·烏》（Popol Vuh）第二部與第三部
-- 基切王族系譜文獻
-- 現代瓜地馬拉瑪雅山神信仰
+- 《波波爾·烏》後半部：圖蘭領神、藏神、第一次日出、始祖告別、庫馬爾卡赫的神廟與頭銜
 
-## 參考來源
+## 參考文獻
 
-- *Popol Vuh: The Sacred Book of the Maya*, translated by Allen J. Christenson, University of Oklahoma Press, 2007
-- Dennis Tedlock, *Popol Vuh: The Definitive Edition of the Mayan Book of the Dawn of Life and the Glories of Gods and Kings*, Touchstone, 1996
-- Robert M. Carmack, *Kik'ulmatajem le K'iche' (The K'iche' Maya: History of a People)*, University of Oklahoma Press, 2001
-- ミゲル・レオン＝ポルティーリャ《マヤの神話と宗教》，岩波書店
+- Christenson, Allen J., trans. *Popol Vuh: The Sacred Book of the Maya*. University of Oklahoma Press, 2007.（Mesoweb 電子版；本頁情節與注釋依此）
+- Tedlock, Dennis, trans. *Popol Vuh: The Definitive Edition of the Mayan Book of the Dawn of Life*. Simon & Schuster, 1985.（另一英譯本，供對照）

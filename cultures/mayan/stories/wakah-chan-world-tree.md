@@ -3,7 +3,7 @@ type: story
 culture: mayan
 layer: sourced
 verification: partial
-verified_on: 2026-12-31
+verified_on: 2027-01-01
 ---
 # Wakah Chan — 世界樹的升起 (The Raising of the World Tree)
 
@@ -40,6 +40,12 @@ verified_on: 2026-12-31
 
 卡拉威主張帕倫克的十字樹是一棵「玉樹」。他的結論並非定論，但足以說明「Wakah Chan＝世界樹的正式名稱」不能當作既定事實。
 
+## 另一套材料：《丘馬耶爾》的四方樹與中央綠樹
+
+以下是殖民時期的猶加敦文獻，和上面古典期帕倫克的爭議是兩回事，不能拿來證明「Wakah Chan」這個名稱。
+
+《丘馬耶爾的奇蘭·巴蘭書》第一章〈四方的儀式〉把四種顏色配上四個方位，各有一棵「豐饒的木棉（ceiba）」：東方紅、北方白、西方黑、南方黃，石、鳥、玉米與豆子也各依其色。第十章〈世界的創造〉敘述世界毀滅之後，在北方立起白色的豐饒之樹作為撐天的柱子，接著立黑樹（西）、黃樹（南），最後在世界中央立起綠樹，作為這場毀滅的紀念。
+
 ## 跨文化平行
 
 下表比較的是「宇宙中央的樹」這一母題，不代表彼此有傳承關係。
@@ -57,6 +63,7 @@ verified_on: 2026-12-31
 
 ## 參考文獻
 
+- Roys, Ralph L. *The Book of Chilam Balam of Chumayel*. Carnegie Institution of Washington, 1933. 第一章、第十章。
 - Schele, Linda, and David Freidel. *A Forest of Kings: The Untold Story of the Ancient Maya*. William Morrow, 1990.
 - Freidel, David, Linda Schele, and Joy Parker. *Maya Cosmos: Three Thousand Years on the Shaman's Path*. William Morrow, 1993.
 - Callaway, Carl Douglas. *The Maya Cross at Palenque: A Reappraisal*. M.A. thesis, University of Texas at Austin, 2006.

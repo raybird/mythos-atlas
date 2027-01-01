@@ -2,84 +2,72 @@
 type: story
 culture: mayan
 layer: sourced
-verification: suspect
+verification: partial
+verified_on: 2027-01-01
 ---
-# 三爐創世 (Three Hearths of Creation) — 馬雅宇宙中心的建立
+# 三石創世 (The Three Stones of Creation) — 馬雅宇宙中心的建立
 
-- **文化：** 馬雅神話 (Mayan Mythology)
-- **出處：** 《波波爾·烏》(Popol Vuh) 第一冊、口傳傳統、帕倫克 (Palenque) 考古
-- **關聯概念：** 三石火塘 (Hearths)、世界樹 (Wakah-Chan)、宇宙中心 (Axis Mundi)
+- **文化：** 馬雅神話 (Maya Mythology)
+- **主要材料：** 基里瓜（Quiriguá）C 石碑銘文（古典期）
+- **別稱：** 三爐創世
 
 ## 故事背景
 
-在馬雅創世神話中，「三爐創世」(Lumb'aj Q'ij / Three Stones of Creation) 是一個核心概念，描述了宇宙秩序的建立過程。根據《波波爾·烏》的記載，在第一和第二次世界毀滅之後，造物主 Tepeu 與 Gucumatz（又作 Huracan、 Xmucane）決定以更完美的方式創造世界。他們首先在天空與大地之間確立了宇宙的中心——以三塊巨石（三座火塘）作為支撐，形成宇宙的基石。
+馬雅人家中的火塘由三塊石頭支起鍋具。古典期銘文記載創世日立起三塊石頭，學者把這件事與火塘連在一起。
 
-三爐的概念在馬雅語中被稱為「Oxib' Kej」（三鹿日）或「Oxib' Ti'」（三爐/三處火塘），與 Tzolk'in 祭祀曆中的特定日期對應。這三座火塘的確立不僅是物理空間的組織，更是時間秩序的建立——它們標記了宇宙時間的起點，使混亂的原初狀態轉化為有序的時空結構。
+最詳細的文本是瓜地馬拉基里瓜的 C 石碑。石碑立於西元 775 年，追記三千多年前的一天：13.0.0.0.0、4 Ahau 8 Cumku，也就是長紀曆當前週期的起點，換算為西元前 3114 年 8 月。碑文很簡短，是紀年與事件的記錄，沒有情節鋪陳。
 
 ## 情節
 
-### 原初的黑暗與沉默
+### 兩種釋讀
 
-《波波爾·烏》開篇描述了世界創造之前的狀態：
+這段碑文有不同讀法。
 
-> 「從前，只有沉默的天空與寧靜的海洋。大地尚未從水中浮現。只有天空、海洋與黎明的微光。大地上沒有任何東西搖曳，沒有任何東西站立。沒有樹木、沒有叢林、沒有房屋。只有寧靜的海洋、沉默的天空。」
+謝勒（Linda Schele）與比列拉（Khristaan Villela）在 1990 年代讀作這一天有一個「形象顯現」(halhi k'ohba)，就是三次立石。墨西哥國立自治大學的 Erik Velásquez 為史密森尼美洲印第安人博物館提供的較新釋讀，開頭則是「爐灶被更換」(jehlaj k'o'b')、「三石被綁起」(k'ahlaj uhx tuun)：火塘直接出現在碑文裡。
 
-在這片無限的虛空中，造物主以言語（ek' / 言語力量）開始創造。他們首先呼喚大地從水中升起——大地像霧氣一樣從海面凝聚，然後逐漸堅實。但這片大地是脆弱的、不穩定的——它需要支撐。
+### 三塊石頭
 
-### 三座火塘的確立
+| 順序 | 謝勒與比列拉 | Velásquez |
+|---|---|---|
+| 第一石 | 槳手雙神在 Na Ho Chan（「第一五天」或「五天之屋」）安置美洲豹寶座石 | 槳手雙神在 Nah Ho' Chan 安置美洲豹石寶座 |
+| 第二石 | 身分未明的神在 Kab Kah（「地之城鎮」）安置蛇寶座石 | Ihk' Naah Chak… 在 Lakam(?) Kaaj(?) 安置鯊魚 (xook) 石寶座 |
+| 第三石 | 伊察姆納 (Itzamna) 安置水寶座石（或海寶座石） | 伊察姆納綁起水石寶座 |
 
-造物主 Xmucane（月亮女神/助產神）與 Xpiacoc（時間之父）以玉米麵團製作了第一個「人」——但這個試驗品是失敗的（木頭人），因此他們轉而關注宇宙結構的建立。
+地點的總稱，前者讀作「躺臥之天、第一三石處」，後者讀作「天的邊緣、第一三石處」。兩種釋讀都說此事由「六天之主」(Wak Chan Ajaw) 主持。斯圖爾特（David Stuart）指出，槳手雙神主持的第一次立石，後來成為國王在曆法周期末舉行立石儀式時援引的範例。
 
-三座火塘被放置在宇宙的三個關鍵位置，形成一個等邊三角形：
+### 天空被撐起
 
-| 爐位 | 方位 | 關聯星象 | 象徵意義 |
-|------|------|----------|----------|
-| 第一爐 | 東方 | 獵戶座腰帶 | 創生、黎明、玉米種子 |
-| 第二爐 | 北方 | 北極星區域 | 秩序、平衡、世界樹之根 |
-| 第三爐 | 西方 | 天蠍座/心宿二 | 死亡、冥界入口、再生 |
+帕倫克十字神廟的碑文接著記載：創世日之後 542 天，一位代稱 GI 的神「進入天空」，並啟用一座名稱含「六」與「天」的北方之屋。謝勒一派把它理解為把天抬起、在中央立起世界樹。這一步的爭議見本站 [Wakah Chan — 世界樹的升起](wakah-chan-world-tree.md)。
 
-三爐確立後，世界樹 (Wakah-Chan / Ceiba) 從三爐之間升起，根部深入地下世界 (Xibalba)，樹冠觸及天空。世界樹的升起使天空與大地永久分離——但同時也建立了天地之間的通道，使祭司、國王與神靈可以在三界之間旅行。
+## 解讀：火塘與星空
 
-### 第五世界的創造
+謝勒等人當年由三石與「第一三石處」的地名字符推論那就是火塘：火塘必有三石，地名字符也作三角排列；上述較新的釋讀則直接在碑文讀出「爐灶」一詞。謝勒與比列拉另提到，麥克勞德（Barbara MacLeod，1991）把這三塊石頭同《丘馬耶爾的契蘭·巴蘭書》裡的創世敘述聯繫起來（本頁未讀麥克勞德原文）。
 
-三爐確立後，造物主以玉米麵團創造了第五世界的人類（玉米人 / Luch'bal）。這些新人類與之前的木頭人不同——他們內心充滿對造物主的記憶，能夠言語、思考、感受。但他們太過完美，幾乎等同於神，因此造物主限制了他們的視野，使他們只能看到日常可見之物，無法窺見全部的神聖奧秘。
+在天上的位置方面，謝勒等人引泰德洛克（Dennis Tedlock）的說法，指獵戶座下方的參宿一 (Alnitak)、參宿六 (Saiph)、參宿七 (Rigel) 在基切人那裡是火塘三石，中間的獵戶座大星雲是火；芭芭拉·泰德洛克（Barbara Tedlock）另記基切人稱獵戶座一帶為「散開的火」。
 
-三爐的火焰在此成為人類文明的象徵——火是從三爐中取出的，人類學會用火烹飪食物、照亮黑夜、燒製陶器。每一座馬雅家庭的三石火塘 (tuj k'ajol / hearth) 都是宇宙三爐的微縮模型——家庭的火種必須從神聖的火中取來，維繫著人與宇宙秩序的直接連結。
+需要分清兩件事：三星為火塘是近現代基切人的星象知識；古典期碑文裡的三石指的就是這三顆星，則是 1990 年代學者的推論。
 
-### 帕倫克的考古證據
+其他多通石碑也以「第一三石（火塘）處」標示 4 Ahau 8 Cumku 這一天，但逐塊立石的細節只見於基里瓜。舍費爾（David M. Schaefer）提醒，只靠一地一碑來解釋如此重要而古老的概念可能有問題。
 
-帕倫克 (Palenque) 的銘文神廟 (Temple of the Inscriptions) 與十字神廟 (Temple of the Cross) 中保存了三爐創世的考古證據。十字神廟的中央浮雕描繪了世界樹從三座火塘中升起的場景——這被認為是帕倫克國王 K'inich Kan Bahlam 二世的就職紀念，將他的統治與宇宙創世直接連結。
+## 《波波爾·烏》裡的爐石
+
+基切人的《波波爾·烏》並沒有敘述在創世時安放三石。書中出現爐石的著名段落是木人時代的覆滅：被虐待的器物與家畜起來報復，火塘的石頭從火中飛出，砸向木人的頭。把《波波爾·烏》和基里瓜碑文合成一個連續故事，沒有原典根據。
 
 ## 跨文化平行
 
-### 希臘：Delphi 世界肚臍
-
-希臘人相信 Delphi（德爾菲）是世界的肚臍 (Omphalos)，由 Zeus 從天地之間放出兩隻老鷹交匯之處所確定。與馬雅的三爐類似，Delphi 是一個「宇宙中心」的概念——三腳鼎 (Tripod) 在 Delphi 的阿波羅神殿中被視為與神靈溝通的工具，與三爐作為人神通道的象徵形成對應。 Delphi 的三腳架與馬雅的三爐都使用「三」的數字來表達宇宙的穩定性與完整性。
-
-### 印度：Agni 三火
-
-印度吠陀宗教中，Agni（火神）以三種形態存在：Garhapatya（家主火，東方）、Dakshinachinna（祖先火，南方）與Ahavaniya（供奉火，北方）。三火的配置與馬雅三爐形成了驚人的結構對應——兩者都使用「三火」作為宇宙秩序的微縮模型，兩者都將家庭火塘視為神聖空間的延伸。更重要的是，兩者都將火視為溝通人神的媒介。
-
-### 中國：三才（天、地、人）
-
-中國宇宙觀中的「三才」概念——天、地、人——與馬雅三爐的宇宙結構形成結構對應。三才不是空間位置而是存在層次，但其核心邏輯與馬雅一致：宇宙由三個基本要素的穩定關係所支撐，三者缺一不可。
-
-### 北歐：Yggdrasil 與三根
-
-北歐世界樹 Yggdrasil 有三條主根，分別伸向三口命運之井（Urðarbrunnr、Mímisbrunnr、Hvergelmir）。三根的結構直接對應馬雅三爐——兩者都使用「三」作為宇宙之樹的支撐結構，兩者都將地下世界、中間世界與天空連結為一個垂直的宇宙軸。
+以三石支灶是許多社會的日常做法，但本頁沒有查到可據以主張三石創世與他地神話有傳承關係的研究，因此不列對照表。
 
 ## 相關主題
 
-- 創世原水 (creation-primordial-waters.md)
-- 世界樹 (Maya-world-tree-comparison.md)
-- 火種起源 (火種起源比較.md)
-- 宇宙中心 (Axis Mundi 跨文化比較)
+- [創世神話](../../../themes/creation-myths.md)
+- [世界樹](../../../themes/world-tree.md)
+- [槳手雙神](../gods/Paddler-Gods.md)
 
 ## 參考文獻
 
-- Christenson, Allen J. *Popol Vuh: The Sacred Book of the Maya*. University of Oklahoma Press, 2007.
-- Tedlock, Dennis. *Popol Vuh: The Definitive Edition of the Mayan Book of the Dawn of Life and the Glories of Gods and Kings*. Touchstone, 1996.
-- Freidel, David, Linda Schele, and Joy Parker. *Maya Cosmos: Three Thousand Years on the Shaman's Path*. William Morrow, 1993.
-- Schele, Linda, and David Freidel. *A Forest of Kings: The Untold Story of the Ancient Maya*. William Morrow, 1990.
-- Miller, Mary. *The Art of Mesoamerica: From Olmec to Aztec*. 5th ed. Thames & Hudson, 2012.
-- Robertson, Merle Greene. *The Sculpture of Palenque*. Princeton University Press, 1983.
+- Schele, Linda, and Khristaan D. Villela. "Creation, Cosmos, and the Imagery of Palenque and Copan." PARI Online Publications. https://mesoweb.org/pari/publications/RT10/Creation.pdf
+- Velásquez, Erik, 釋讀. "Stela C of Quiriguá, Izabal, Guatemala." National Museum of the American Indian, Smithsonian Institution. https://maya.nmai.si.edu/sites/default/files/resources/Quirigua%20Stela%20C%20Deciphered.pdf
+- Stuart, David. "More on the Paddler Gods." *Maya Decipherment*, 2016. https://mayadecipherment.com/2016/07/28/more-on-the-paddler-gods/
+- Schaefer, David M. "Los 'Cielos Numerados' en el mito de las tres piedras de la creación." *XXV Simposio de Investigaciones Arqueológicas en Guatemala, 2011* (2012), 1133–1145. https://www.mesoweb.com/Simposio/pdf/25/Schaefer.2012.pdf
+- Christenson, Allen J., trans. *Popol Vuh: Sacred Book of the Quiché Maya People*. Mesoweb 電子版。https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf
+- Freidel, David, Linda Schele, and Joy Parker. *Maya Cosmos: Three Thousand Years on the Shaman's Path*. William Morrow, 1993.（未見原書，據前列論文轉述）

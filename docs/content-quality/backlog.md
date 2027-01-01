@@ -115,3 +115,14 @@
 - stories/eshu-two-friends（人名與擴寫可疑；較早的記錄是 Baudin 1884）、stories/moremi-legend（與 Johnson 的記載相反）、stories/oya-tornado-goddess（多處情節無出處）
 
 還沒補進頁面：巴西的 Exu 在 Oxalá 家十六年而掌管十字路口的故事，只見搜尋摘要，要核對 Prandi《Mitologia dos Orixás》原書。
+
+## 2027-01-01 馬雅可疑頁查證結果
+
+馬雅的 41 個可疑頁、15 個重複或要接替撤下頁的頁面已處理，另在 3 個查證過的頁面補入撤下頁留下的材料，共 59 頁：改寫或補入 38、撤下 21，紀錄在 `ledger.json`（batch `AD-mayan-2027-01-01`；補入的 3 頁併在原紀錄）。逐頁限度見 `unsure`。
+
+查證時又看到、尚未查證的資料頁，已標 `suspect`（路徑省略 `cultures/mayan/`）：
+
+- gods/Bolon-Yokte-Ku（書目與說法可疑）、gods/渾渾阿普（與已查證的 gods/hun-hunahpu 同一人物）
+- stories/hero-twins-ballgame-xibalba（球內灌鉛、三天後復活等與原典不合，且與 stories/hero-twins-xibalba 重複）、stories/the-thirteen-baktun（把阿茲特克的五太陽當成馬雅紀元，有沒註明出處的長引文）
+
+待補主題：猶加敦守護天然井的大蛇 Tsukán，可查 Evia Cervantes 2007（只確認書目）。發想層 comparisons/maize-deities 通篇把 Yum Kaax 當玉米神，comparisons/black-deities-sacred-darkness-cross-cultural 仍把 Xaman Ek 當北極星神，改寫時一併修正。

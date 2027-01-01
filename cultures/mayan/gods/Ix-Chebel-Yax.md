@@ -2,55 +2,50 @@
 type: god
 culture: mayan
 layer: sourced
-verification: suspect
+verification: partial
+verified_on: 2027-01-01
 ---
-# Ix Chebel Yax — 織繪與色彩的女神
+# Ix Chebel Yax — 繪畫與織紋的女神
 
 - **文化：** 馬雅神話 (Mayan Mythology)
-- **職掌：** 編織、繪畫、染色、創造、女性工藝
-- **象徵：** 織布機、染料、彩虹、布帛
-- **關聯：** Itzamna（伊察姆納，夫妻）、Ix Chel（姊妹）、Kinich Ahau（太陽之子）
+- **職掌：** 繪畫、在衣物上織出圖紋；Knowlton 主張也包括書寫
 
 ## 概述
 
-Ix Chebel Yax（伊克斯·切貝爾·亞什，部分學者拼作 Ix Chelbel Yax）是馬雅神話中掌管編織、繪畫與染色的女神。她的名字由 Ix（女性前綴）與 Chebel Yax 組成，其中 Chebel 與「染布、繪彩」相關，Yax（亞什）在馬雅語中意為「藍綠」——恰是馬雅人最珍視的顏料色（藍色，Maya Blue）與玉米新芽的顏色。在後古典時期的墨西哥與猶加敦銘文中，她被描繪為手持織布機與染色器皿的女性，與創世神伊察姆納（Itzamna）組成夫妻搭檔：伊察姆納象徵秩序與書寫，而 Ix Chebel Yax 象徵物質的轉化——把纖維變為布帛、把植物變為顏料，正如宇宙把混沌變為萬物。
+Ix Chebel Yax 是西班牙文殖民文獻記下的猶加敦女神名。Knowlton 把它譯作「藍綠畫筆夫人」：cheeb 是羽毛筆或畫筆，yax 是藍綠色，同時帶有濕潤、植物與珍貴的意味。
 
-在馬雅宇宙觀中，編織並非單純的家務，而是「創造的縮影」：織布機的縱橫經緯對應宇宙的方位軸，梭子來回穿梭如同日月運行。Ix Chebel Yax 被視為宇宙之「織婦」，她以線與色彩維繫萬物的聯繫。祭司在舉行重要儀式前，會祈請她賦予祭衣與祭器的色彩以神聖力量——顏色不只是裝飾，而是神的言語。
+名字只出現在西班牙文材料裡，《奇蘭·巴蘭諸書》和《巴卡布儀式書》中都沒有這個寫法。
+
+## 記載
+
+- **蘭達**：1517 年西班牙人在「女島」看到的女神像中，有一尊叫 Ixchebeliax，與伊希切爾等並列。
+- **科戈柳多（López de Cogolludo，17 世紀）**：一尊女性神像是繪畫和在衣服上織出圖紋的發明者，所以人們敬拜她，稱為 Yxchebelyax（據 Knowlton 引文）。
+- **傳教士 Francisco Hernández 致拉斯卡薩斯的信**：女神 Chibirias（Chebel Yax 的訛寫）是 Hischen（伊希切爾）的女兒，也是巴卡布（Bacab）的母親，孩子的父親是 Izona（伊察姆納）。這是傳教士以基督教三位一體的眼光詮釋當地信仰時留下的記述，需謹慎使用。
 
 ## 神話事蹟
 
-### 神聖織布機與宇宙經緯
+本頁沒有查到任何殖民文獻記載她「織出天地」。在本頁查閱的蘭達書中，只在女島神像名單裡見到她的名字。Knowlton 認為，她在《巴卡布儀式書》中以別的稱號出現，例如「繪寫的女主人」「布的女主人」「藍綠的女藝匠」（X Yaxal Chuen）。以下兩段是他的辨識，不是原文直接點名 Ix Chebel Yax。
 
-根據殖民時期猶加敦祭司的記載（收錄於西班牙傳教士蘭達的《尤卡坦事紀》，1566），Ix Chebel Yax 在創世之初以織布機編織「世界之帛」：她先織出水平面的四方（東、西、南、北），再以穿梭的梭子織出垂直的天與地，最後用彩色的線織出太陽、月亮與星辰的軌跡。這則敘事把「紡織」與「創世」直接等同——世界是一座被織出來的布，而非被捏出來的泥。學者指出，這種「宇宙即織物」的隱喻與安地斯、希臘與北歐的神話形成跨文化呼應（見跨文化對應表）。
+### 樹的顏色
 
-### 顏色的發明：Maya Blue 的傳說
+一則治牙蛀的咒語講到兩種樹的顏色由來：女神用紅土替裂欖樹（chacah）上色，又用 yaxcab 替 habin 樹上色。《維也納辭典》把 yaxcab 解釋為用靛藍 (añir) 加白土製成的綠色顏料 (cardenillo)，Knowlton 推論這就是馬雅藍；早先的譯者 Roys 等人則把它當成另一種樹。
 
-馬雅人發明了世界上最穩定的藍色顏料「Maya Blue」——以靛青植物與帕特石（palygorskite）黏土混合而成，歷經千年不褪色。民間傳說將這項發明歸於 Ix Chebel Yax：她從天上的彩虹採集藍色，以月亮的光亮固色，再將染好的布贈予人類祭司，作為與神溝通的媒介。因此，藍色在馬雅文化中是「神聖的顏色」，用於祭壇、壁畫與皇室葬禮。Ix Chebel Yax 因而被尊為「染色的贈予者」，她的禮物讓凡人得以把看不見的神界畫進看得見的世界。
+### 替爬行類大地上色
 
-### 織婦與織女星
-
-在部分馬雅天文傳統中，Ix Chebel Yax 與織女星（Vega，天琴座α）相關聯，因為它在夜空中的位置被想像為「紡織者的星」。她以星星為線，織出夜晚的帷幕，天亮時再把帷幕收起。此一聯想與東亞「牛郎織女」神話形成強烈對照——兩者都把織女星想像為一位辛勤的女織工，只是馬雅敘事中她織的是宇宙本身，而非僅是凡間布帛。
+另一則咒語涉及爬行類大地怪獸被割喉獻祭的神話。女神在犧牲之前，替蜥蜴與龜合體的怪獸背部塗上紅、白、黑、黃各色。
 
 ## 跨文化對應
 
-| 文化 | 對應神祇/概念 | 共通點 |
-|------|-------------|--------|
-| 希臘 | 雅典娜（Athena）— 工藝與織布女神 | 女神作為工藝的庇護者；競技織布 |
-| 北歐 | 諾恩（Norns）／弗蕾亞（Freyja） | 以織布／紡線比喻命運與世界的維繫 |
-| 中國 | 織女（Weaver Girl） | 織女星、星宿化身的織工女神 |
-| 安地斯 | 瑪瑪·克露卡（Mama Quilla 織衣傳統）／Coya | 紡織作為宇宙秩序與王權的隱喻 |
-| 埃及 | 內赫貝特／塞沙特（Seshat） | 女神掌管記錄與度量，與文字相鄰 |
-| 印度 | 遮菈姬／蘇利耶之妻織紋傳統 | 織布與神的形象（puja 布）之連結 |
+本頁只就功能指出一個相近例子：希臘的雅典娜同樣掌管織造技藝。沒有任何材料顯示兩者有歷史關係。
 
-## 結論
+## 相關神祇
 
-Ix Chebel Yax 顯示馬雅神話對「女性工藝」的高度神聖化：她不只是家庭的織婦，而是宇宙的織婦、顏色的發明者與星辰的管理者。透過編織的隱喻，馬雅人把「創造」理解為一種有序、重複且可傳承的工藝行為——這與希臘雅典娜、東亞織女、安地斯紡織王權等傳統共享同一結構，證明「織物即宇宙」是遍布全球的古老母題。
+- [伊希切爾](Ix-Chel.md)：同列於女島神像；Hernández 的信稱兩者為母女
+- [伊察姆納](Itzamna.md)：Hernández 的信稱他是她孩子的父親
+- [Ixazaluoh](Ixazaluoh.md)：科戈柳多記載的另一位與織造有關的女神
 
 ## 參考文獻
 
-- Diego de Landa. *Relación de las cosas de Yucatán* (1566). Ed. Alfred M. Tozzer. Peabody Museum, 1941.
-- Karl Taube. *The Major Gods of Ancient Yucatan*. Dumbarton Oaks, 1992.
-- Mary Miller & Karl Taube. *An Illustrated Dictionary of The Gods and Symbols of Ancient Mexico and the Maya*. Thames & Hudson, 1993.
-- Michael D. Coe. *The Maya*. 9th ed. Thames & Hudson, 2011.
-- 袁珂．《中國神話傳說》．里仁書局，1987（織女星母題）。
-- Marija Gimbutas（紡織與女神符號之比較研究）.
+- Knowlton, Timothy W. "The Maya Goddess of Painting, Writing, and Decorated Textiles." *The PARI Journal* 16(2), 2015: 31–41. https://www.mesoweb.com/pari/publications/journal/1602/Knowlton_MayaGoddess.pdf
+- Landa, Diego de. *Relación de las cosas de Yucatán*（約 1566 年）。Miguel Rivera Dorado 編, Madrid: Dastin。第二章。
+- López de Cogolludo, Diego. *Historia de Yucathan*. Madrid, 1688，卷四第八章。本頁核對掃描文字與 1867 年第三版。https://archive.org/details/historiadeyucath00lpez ；https://archive.org/details/historiadeyucata01lope

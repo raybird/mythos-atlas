@@ -23199,7 +23199,7 @@
  {
   "file": "cultures/mayan/stories/mayan-flood-fourth-world.md",
   "verdict": "fixed",
-  "reason": "分清馬雅與阿茲特克版本，依原典改寫",
+  "reason": "分清馬雅與阿茲特克版本，依原典改寫　2027-01-01 補入撤下頁留下的材料。",
   "replacement": "",
   "errors_found": [
    "把阿茲特克的五個太陽、Nahui Atl、Chalchiuhtlicue 說成馬雅古典碑文與《奇蘭·巴蘭》的內容",
@@ -23229,12 +23229,18 @@
     "ref": "Miller, Mary, and Karl Taube. *An Illustrated Dictionary of the Gods and Symbols of Ancient Mexico and the Maya*. Thames & Hudson, 1997",
     "status": "added",
     "url": "Open Library"
+   },
+   {
+    "ref": "Tozzer 1907 pp.153–154",
+    "status": "開啟掃描文字確認內容",
+    "url": "https://archive.org/details/comparativestudy00tozz"
    }
   ],
   "unsure": [
    "檔名仍為 mayan-flood-fourth-world.md，標題已改，索引頁若顯示舊標題需更新",
    "查證方式：以下書目只以書目資料庫（Open Library／Crossref）確認存在，未讀內文，且該查法已停用，待 WebSearch 恢復後複查：Carlson, John B；Miller, Mary, and Karl Taube",
-   "查證方式：以下文獻讀的是 archive.org 掃描全文：Roys, Ralph L"
+   "查證方式：以下文獻讀的是 archive.org 掃描全文：Roys, Ralph L",
+   "托澤的拼字依掃描文字"
   ],
   "batch": "D3"
  },
@@ -23268,7 +23274,7 @@
  {
   "file": "cultures/mayan/stories/wakah-chan-world-tree.md",
   "verdict": "fixed",
-  "reason": "撤除編造的銘文引述，改寫為重建說與反證",
+  "reason": "撤除編造的銘文引述，改寫為重建說與反證　2027-01-01 補入撤下頁留下的材料。",
   "replacement": "",
   "errors_found": [
    "「帕倫克銘文 XIX」記四神推升世界樹",
@@ -23296,6 +23302,11 @@
     "ref": "Stuart 2005",
     "status": "added",
     "url": "https://www.mesoweb.org/publications/Stuart/TXIX.s.pdf (via luna)"
+   },
+   {
+    "ref": "Roys 1933, ch. I、X",
+    "status": "開啟掃描文字確認內容",
+    "url": "https://archive.org/details/book-of-chilam-balam-the-of-chumayel"
    }
   ],
   "unsure": [
@@ -23307,7 +23318,7 @@
  {
   "file": "cultures/mayan/stories/奇琴伊察聖井傳說.md",
   "verdict": "fixed",
-  "reason": "改依史料與考古研究重寫，修正標題層級",
+  "reason": "改依史料與考古研究重寫，修正標題層級　2027-01-01 補入撤下頁留下的材料。",
   "replacement": "",
   "errors_found": [
    "伊克切爾參與聖井、求子婦女投偶像：查無來源",
@@ -23347,11 +23358,32 @@
     "ref": "Thompson, People of the Serpent, 1932（未用於支持本頁）",
     "status": "removed",
     "url": ""
+   },
+   {
+    "ref": "Arnold et al. 2008",
+    "status": "開頁確認摘要，未讀全文",
+    "url": "https://www.cambridge.org/core/journals/antiquity/article/abs/first-direct-evidence-for-the-production-of-maya-blue-rediscovery-of-a-technology/7C2ECE8C12BFC7332C906FDDCE76751B"
+   },
+   {
+    "ref": "Archaeology, Top 10 Discoveries of 2008",
+    "status": "搜尋摘要確認，未開原頁",
+    "url": "https://archive.archaeology.org/0901/topten/maya_blue.html"
+   },
+   {
+    "ref": "Knowlton 2015",
+    "status": "開啟 PDF 確認內容",
+    "url": ""
+   },
+   {
+    "ref": "Landa（人祭塗藍）",
+    "status": "開啟掃描文字確認內容",
+    "url": "https://archive.org/details/de-landa-diego.-relacion-de-las-cosas-de-yucatan-ocr-2002"
    }
   ],
   "unsure": [
    "查證方式：以下書目只以書目資料庫（Open Library／Crossref）確認存在，未讀內文，且該查法已停用，待 WebSearch 恢復後複查：Coggins, Clemency Chase, and Orrin C",
-   "查證方式：以下文獻讀的是 archive.org 掃描全文：Tozzer, Alfred M；Roys, Ralph L"
+   "查證方式：以下文獻讀的是 archive.org 掃描全文：Tozzer, Alfred M；Roys, Ralph L",
+   "Arnold 2008 僅讀摘要"
   ],
   "batch": "D3"
  },
@@ -43147,5 +43179,2254 @@
    "oòrùn 拼法只據維基詞典"
   ],
   "batch": "AC-yoruba-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/gods/Ix-Chel.md",
+  "verdict": "fixed",
+  "reason": "改寫；H1 由「伊克斯·切爾」改為「伊希切爾」。分開殖民文獻、抄本女神 O、古典期月亮女神。",
+  "replacement": "",
+  "errors_found": [
+   "名字直譯「彩虹女神」過於確定",
+   "生下 13 天之神 Bacab 與 9 夜之神、被 Itzamna 綁架化豹滅世、月蝕敲金屬儀式、雙子求醫：查無依據，刪",
+   "跨文化對應表牽強，刪",
+   "Milbrath、Tedlock 書目未核對，刪"
+  ],
+  "refs": [
+   {
+    "ref": "Landa, Relación（Rivera Dorado 編，Dastin）",
+    "status": "開全文確認相關段落（archive.org OCR）",
+    "url": "https://archive.org/details/de-landa-diego.-relacion-de-las-cosas-de-yucatan-ocr-2002"
+   },
+   {
+    "ref": "Knowlton 2015, PARI Journal 16(2):31–41",
+    "status": "開全文確認",
+    "url": "https://www.mesoweb.com/pari/publications/journal/1602/Knowlton_MayaGoddess.pdf"
+   },
+   {
+    "ref": "Taube 1992",
+    "status": "搜尋確認書目，未讀內文",
+    "url": ""
+   },
+   {
+    "ref": "Ardren 2006, Antiquity 80(307):25–37",
+    "status": "開頁確認摘要",
+    "url": "https://doi.org/10.1017/S0003598X00093236"
+   },
+   {
+    "ref": "INAH: A Great Deal Still to Learn",
+    "status": "僅搜尋摘要（網域無法解析，未開頁）",
+    "url": "https://lugares.inah.gob.mx/en/node/5452"
+   },
+   {
+    "ref": "英文維基 Ixchel",
+    "status": "開頁確認內容",
+    "url": "https://en.wikipedia.org/wiki/Ixchel"
+   },
+   {
+    "ref": "Milbrath 1999",
+    "status": "removed：未核對支持內容",
+    "url": ""
+   },
+   {
+    "ref": "Tedlock 1985",
+    "status": "removed：Popol Vuh 無此神敘事",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "婦女渡海朝拜科蘇梅爾的說法只見英文維基轉引 Tozzer 1941，未見原書",
+   "韋拉帕斯十三子之說僅二手，未見拉斯卡薩斯原文",
+   "Taube 的女神 O 辨識、生育瓶論證未見原書",
+   "月亮女神舊說受質疑的理由據英文維基整理",
+   "Ardren 2006 僅讀摘要"
+  ],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/gods/Ix-Chebel-Yax.md",
+  "verdict": "fixed",
+  "reason": "改寫；H1 改為「繪畫與織紋的女神」。依 Knowlton 2015。",
+  "replacement": "",
+  "errors_found": [
+   "蘭達記她織出四方日月星辰：無此記載",
+   "彩虹取藍、月光固色傳說為編造",
+   "織女星 Vega 無依據",
+   "名字拼法 Chelbel、稱為 Itzamna 之妻與 Kinich Ahau 之子、Ix Chel 姊妹：無依據（Hernández 信稱其為 Ix Chel 之女）",
+   "跨文化表多處虛構（Mama Quilla 織衣傳統等）"
+  ],
+  "refs": [
+   {
+    "ref": "Knowlton 2015, PARI Journal 16(2):31–41",
+    "status": "開全文確認",
+    "url": "https://www.mesoweb.com/pari/publications/journal/1602/Knowlton_MayaGoddess.pdf"
+   },
+   {
+    "ref": "Landa, Relación（Rivera Dorado 編，Dastin）",
+    "status": "開全文確認相關段落（archive.org OCR）",
+    "url": "https://archive.org/details/de-landa-diego.-relacion-de-las-cosas-de-yucatan-ocr-2002"
+   },
+   {
+    "ref": "Cogolludo 1688 卷四",
+    "status": "未讀原書，據 Knowlton 引述",
+    "url": ""
+   },
+   {
+    "ref": "Taube 1992、Miller & Taube 1993、Coe 2011",
+    "status": "removed：未核對支持內容",
+    "url": ""
+   },
+   {
+    "ref": "袁珂《中國神話傳說》、Gimbutas",
+    "status": "removed：與本頁無關或無法確認",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "兩段咒語指 Ix Chebel Yax 是 Knowlton 的辨識",
+   "Hernández 信經傳教士基督教化詮釋"
+  ],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/gods/Akna.md",
+  "verdict": "fixed",
+  "reason": "改寫為以拉坎敦分娩女神為主（Tozzer 1907），另列同名月亮與香爐。",
+  "replacement": "",
+  "errors_found": [
+   "稱出現在德勒斯登、馬德里抄本與浮雕：查無",
+   "Alux 分娩女戰士、紅白棉線、Ix-aj-tz'a'ab 禱詞：查無",
+   "四色四化身：查無",
+   "與伊希切爾分工、銘文中並見：查無"
+  ],
+  "refs": [
+   {
+    "ref": "Tozzer 1907, A Comparative Study of the Mayas and the Lacandones",
+    "status": "開全文確認（archive.org OCR）",
+    "url": "https://archive.org/details/acomparativestu00conggoog"
+   },
+   {
+    "ref": "Landa, Relación（Rivera Dorado 編，Dastin）",
+    "status": "開全文確認相關段落（archive.org OCR）",
+    "url": "https://archive.org/details/de-landa-diego.-relacion-de-las-cosas-de-yucatan-ocr-2002"
+   },
+   {
+    "ref": "Thompson 1970、Miller & Taube 1993、Jones & Molyneaux 2001",
+    "status": "removed：未核對支持內容",
+    "url": ""
+   },
+   {
+    "ref": "德勒斯登、馬德里抄本",
+    "status": "removed：查無此辨識",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "猶加敦生育女神一般稱號之說僅見通俗網站，頁面已標未確認"
+  ],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/gods/Chac-Chel.md",
+  "verdict": "fixed",
+  "reason": "改寫，保留女神 O 主題；頁面標明多處圖像描述依英文維基。",
+  "replacement": "",
+  "errors_found": [
+   "洪水四色四方分降：查無",
+   "洪水頁 40–43 應為第 74 頁；馬德里 70–75 應為第 30 頁等",
+   "cenote 紅色沉積為經血、帕倫克浮雕老年月神：查無",
+   "命運之線比諾倫、提亞瑪特等對應：刪"
+  ],
+  "refs": [
+   {
+    "ref": "英文維基 Chac Chel",
+    "status": "開頁確認內容",
+    "url": "https://en.wikipedia.org/wiki/Chac_Chel"
+   },
+   {
+    "ref": "Taube 1992",
+    "status": "搜尋確認書目，未讀內文",
+    "url": ""
+   },
+   {
+    "ref": "Vail & Hernández 2014 章節",
+    "status": "僅見維基書目，未讀內文",
+    "url": ""
+   },
+   {
+    "ref": "Coe、Thompson 1970、De Anda 2007、Schele & Freidel 1990",
+    "status": "removed：未核對支持內容",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "抄本第 42 頁、馬德里 30 頁、圖倫壁畫的描述僅據英文維基，未見抄本影像",
+   "Taube 的論點未見原書",
+   "墨西哥中部女神的比較僅據維基"
+  ],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/stories/ixchel-moon-mirror.md",
+  "verdict": "withdraw",
+  "reason": "核心全部編造（月長石寶鏡、公主 Ix Kak、月蝕鏡碎）。查得的鏡子題材（Thompson 故事中祖父的 sastun、太陽置於天心的鏡子）與 Ix Chel 無關。",
+  "replacement": "cultures/mayan/gods/Ix-Chel.md",
+  "errors_found": [
+   "整篇情節無出處",
+   "卡珊德拉、伊西斯金鏡等平行虛構",
+   "themes/ 相關連結多不存在"
+  ],
+  "refs": [
+   {
+    "ref": "原列四筆書目",
+    "status": "removed：無一支持寶鏡故事",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/stories/月亮上的兔子.md",
+  "verdict": "fixed",
+  "reason": "主題真實（圖像、Thompson 1930 村民說法、神 L 插曲）；兩則故事刪除，改寫。H1 保留。",
+  "replacement": "",
+  "errors_found": [
+   "女神飢餓欲食兔、兔子自薦上月：查無",
+   "兔子與太陽接力賽跑：查無",
+   "阿茲特克欄與分析過度引申；原書目無法辨識"
+  ],
+  "refs": [
+   {
+    "ref": "Thompson 1930, Ethnology of the Mayas",
+    "status": "開全文確認（archive.org OCR）",
+    "url": "https://archive.org/details/ethnologyofmayas172thom"
+   },
+   {
+    "ref": "Princeton 2016-1123",
+    "status": "開頁確認內容",
+    "url": "https://artmuseum.princeton.edu/art/collections/objects/18122"
+   },
+   {
+    "ref": "Grofe 2009, Wayeb Note 30",
+    "status": "開全文確認",
+    "url": "https://www.wayeb.org/notes/wayeb_notes0030.pdf"
+   },
+   {
+    "ref": "Kerr & Kerr, The Way of God L",
+    "status": "開全文確認",
+    "url": "https://www.mayavase.com/godl.pdf"
+   },
+   {
+    "ref": "英文維基 Maya moon goddess",
+    "status": "開頁確認內容",
+    "url": "https://en.wikipedia.org/wiki/Maya_moon_goddess"
+   },
+   {
+    "ref": "原三筆（法典兔子圖像、Thompson 1956、比較研究）",
+    "status": "removed：非可查書目",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "近代 Q'eqchi' 月兔由來說法未核對",
+   "K5166 場景僅據英文維基",
+   "K1398 銘文讀法有分歧"
+  ],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/stories/hummingbird-creation.md",
+  "verdict": "fixed",
+  "reason": "改寫為兩個可查版本：現代流傳玉箭傳說（無採錄來源，頁面已標明）與 Thompson 1930 太陽借蜂鳥皮。H1 副題「眾神遺落的羽毛」改為「玉箭的傳說」。",
+  "replacement": "",
+  "errors_found": [
+   "眾神集會對白、各神賜能力：虛構",
+   "女子夢見愛人、傷蜂鳥者心停、戰士護身符、猶加敦仍守禁忌：查無",
+   "原列六筆書目無一確認支持"
+  ],
+  "refs": [
+   {
+    "ref": "Thompson 1930, Ethnology of the Mayas",
+    "status": "開全文確認（archive.org OCR）",
+    "url": "https://archive.org/details/ethnologyofmayas172thom"
+   },
+   {
+    "ref": "INPI 2022, Ts'unu'um",
+    "status": "開全文確認序言",
+    "url": "https://www.gob.mx/cms/uploads/attachment/file/711200/Libro-Tsunuum-historias-del-colibri-INPI.pdf"
+   },
+   {
+    "ref": "México Desconocido",
+    "status": "開頁確認內容",
+    "url": "https://www.mexicodesconocido.com.mx/la-leyenda-maya-del-colibri.html"
+   },
+   {
+    "ref": "Tozzer 1907、Thompson 1970、Chumayel、Roys 1965、Redfield & Villa Rojas 1934、Miller & Taube",
+    "status": "removed：未見支持原頁情節",
+    "url": ""
+   },
+   {
+    "ref": "Pausanias, Description of Greece 2.17.4",
+    "status": "搜尋確認內容，未開頁",
+    "url": "https://cts.perseids.org/read/greekLit/tlg0525/tlg001/perseus-eng2/2.16.2-2.17.4"
+   }
+  ],
+  "unsure": [
+   "玉箭傳說沒有採錄者與地點，僅見現代出版品與網站"
+  ],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/stories/legend-of-maya-blue.md",
+  "verdict": "withdraw",
+  "reason": "標題所稱「傳說」查無（西語與中文材料都只有製作技術與儀式用途），情節整段編造。清單外替代頁奇琴伊察聖井傳說.md（partial），該頁目前未提馬雅藍。　查證時留下的材料：馬雅藍由靛藍與坡縷石（palygorskite）加熱結合。Arnold et al. 2008 分析聖井出土陶缽，推定在獻祭儀式中與柯巴香一起燒製（另有學者不同意）。Arnold, D. E., et al. \"The first direct evidence for the production of Maya Blue: rediscovery of a technology.\" Antiquity 82(315), 2008: 151–164（僅搜尋確認）https://www.cambridge.org/core/journals/antiquity/article/abs/first-direct-evidence-for-the-production-of-maya-blue-rediscovery-of-a-technology/7C2ECE8C12BFC7332C906FDDCE76751B；蘭達記載人祭前把犧牲者全身塗藍，祭石也塗藍（Relación 第五章）；Zip 月節慶把伊希切爾小像與占卜石塗藍（第六章）。；Knowlton 2015：《巴卡布儀式書》中繪畫女神用 chacal yaxcab（他解作備好的馬雅藍）塗樹與器物（PARI Journal 16(2):31–41）。",
+  "replacement": "cultures/mayan/stories/奇琴伊察聖井傳說.md",
+  "errors_found": [
+   "尋藍、四恰克烘雲、祭司割耳滴血成藍：編造",
+   "安地斯「庫帕藍」、特奧蒂瓦坎金字塔受雨等錯誤"
+  ],
+  "refs": [
+   {
+    "ref": "原列四筆",
+    "status": "removed：只支持顏料科學，不支持傳說",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/gods/Itzamna.md",
+  "verdict": "fixed",
+  "reason": "改寫；H1 改為「伊察姆納 (Itzamna)」。",
+  "replacement": "",
+  "errors_found": [
+   "《波波爾·烏》中伊察姆納為天空之心並造人：該書無此名",
+   "蘭達記白髮老者自海上登陸伊薩馬爾、發明文字曆法：查蘭達西文本沒有此段",
+   "虛構伴侶 Ixazaluoh、名字意為玉米糊之母、金星化身"
+  ],
+  "refs": [
+   {
+    "ref": "Landa, Relación",
+    "status": "開頁確認內容（西班牙文 OCR 掃描）",
+    "url": "https://archive.org/details/de-landa-diego.-relacion-de-las-cosas-de-yucatan-ocr-2002"
+   },
+   {
+    "ref": "López de Cogolludo, Historia de Yucathan, 1688",
+    "status": "開頁確認內容（OCR 掃描）",
+    "url": "https://archive.org/details/historiadeyucath00lpez"
+   },
+   {
+    "ref": "Taube 1989/2018, Itzam Cab Ain",
+    "status": "開頁確認內容",
+    "url": "https://www.mesoweb.org/publications/Works1/Taube[1989]2018b.pdf"
+   },
+   {
+    "ref": "Stuart 2007, Old Notes on the Possible ITZAM Sign",
+    "status": "開頁確認內容",
+    "url": "https://mayadecipherment.com/2007/09/29/old-notes-on-the-possible-itzam-sign/"
+   },
+   {
+    "ref": "Velásquez García 2006, PARI Journal 7(1)",
+    "status": "開頁確認內容",
+    "url": "https://www.mesoweb.com/pari/publications/journal/701/Flood.pdf"
+   },
+   {
+    "ref": "Tedlock Popol Vuh",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   },
+   {
+    "ref": "Schele & Freidel 1990",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   },
+   {
+    "ref": "Coe The Maya",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   },
+   {
+    "ref": "Taube 1993",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   },
+   {
+    "ref": "Martin & Grube 2008",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "科戈盧多、利薩納的 Maya 詞形取自掃描文字（利薩納 OCR 作 caun，本頁作 caan）"
+  ],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/gods/Uayeb.md",
+  "verdict": "withdraw",
+  "reason": "Uayeb 是年末五日而非神，「門檻之神人格化」為虛構，與故事頁重複。蘭達所記的 Uayayab 神像已寫進替代頁。",
+  "replacement": "cultures/mayan/stories/uayeb-the-five-days.md",
+  "errors_found": [
+   "五日人格化為門檻之神",
+   "引文「地獄之門打開了」無出處",
+   "重新點火為巨人舞前身、玉米粉保護圓圈、此時出生者為薩滿"
+  ],
+  "refs": [
+   {
+    "ref": "Landa/Tozzer pp.135-141（舊頁頁碼未核對）",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   },
+   {
+    "ref": "Tedlock 1996",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   },
+   {
+    "ref": "Thompson 1960",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   },
+   {
+    "ref": "Milbrath 1999",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/gods/九夜主Bolon-Ti-Ku.md",
+  "verdict": "fixed",
+  "reason": "改寫；H1 改為「九神 Bolon Ti Ku（常稱「九夜主」）」，分清 Chumayel 九神與銘文 G1–G9。",
+  "replacement": "",
+  "errors_found": [
+   "九顆行星",
+   "《波波爾·烏》中九夜主統治冥界、審判雙子",
+   "帕倫克浮雕九個相同側面輪廓無據"
+  ],
+  "refs": [
+   {
+    "ref": "Roys 1933, Chumayel",
+    "status": "開頁確認內容（archive.org 上的全文轉錄，不含腳註；頁碼未逐一核對）",
+    "url": "https://archive.org/details/book-of-chilam-balam-the-of-chumayel"
+   },
+   {
+    "ref": "Velásquez García 2006, PARI Journal 7(1)",
+    "status": "開頁確認內容",
+    "url": "https://www.mesoweb.com/pari/publications/journal/701/Flood.pdf"
+   },
+   {
+    "ref": "Gronemeyer 2006, Wayeb Notes 22",
+    "status": "開頁確認內容",
+    "url": "https://www.wayeb.org/notes/wayeb_notes0022.pdf"
+   },
+   {
+    "ref": "Tedlock Popol Vuh",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   },
+   {
+    "ref": "Schele & Freidel 1990",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   },
+   {
+    "ref": "Thompson, Commentary on the Dresden Codex",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/stories/itzam-cab-ain.md",
+  "verdict": "fixed",
+  "reason": "改寫為銘文、《馬尼》《蒂西明》《丘馬耶爾》、圖像四類材料；洪水與天塌不重述，連到 mayan-flood-fourth-world.md。",
+  "replacement": "",
+  "errors_found": [
+   "三個版本（巨杖刺海、恰克翻鱷成谷、銀河脊椎與黃道）無出處",
+   "漏掉斬鱷與帕倫克銘文"
+  ],
+  "refs": [
+   {
+    "ref": "Velásquez García 2006, PARI Journal 7(1)",
+    "status": "開頁確認內容",
+    "url": "https://www.mesoweb.com/pari/publications/journal/701/Flood.pdf"
+   },
+   {
+    "ref": "Roys 1933, Chumayel",
+    "status": "開頁確認內容（archive.org 上的全文轉錄，不含腳註；頁碼未逐一核對）",
+    "url": "https://archive.org/details/book-of-chilam-balam-the-of-chumayel"
+   },
+   {
+    "ref": "Taube 1989/2018, Itzam Cab Ain",
+    "status": "開頁確認內容",
+    "url": "https://www.mesoweb.org/publications/Works1/Taube[1989]2018b.pdf"
+   },
+   {
+    "ref": "Taube 1993",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   },
+   {
+    "ref": "Miller & Taube 1993",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   },
+   {
+    "ref": "Schele & Freidel 1990",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   },
+   {
+    "ref": "Thompson 1970",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "陶布 1995 原文未見，據貝拉斯克斯轉述",
+   "《馬尼書》段落據貝拉斯克斯引用的 Craine & Reindorp 英譯",
+   "帕倫克銘文部分詞的讀法仍屬暫定"
+  ],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/stories/origin-of-the-maya-calendar.md",
+  "verdict": "fixed",
+  "reason": "以 Chumayel 第十三章〈月（uinal）的誕生〉改寫；H1 改為「曆法的誕生：〈月（uinal）的誕生〉」。",
+  "replacement": "",
+  "errors_found": [
+   "祖母 Xmucane 磨玉米、伊察姆納傳曆為虛構",
+   "曆法循環 78 天（實為 52 年）",
+   "長紀曆單位全錯",
+   "帕倫克祭司在 2012 舉行世界樹重生儀式"
+  ],
+  "refs": [
+   {
+    "ref": "Roys 1933, Chumayel",
+    "status": "開頁確認內容（archive.org 上的全文轉錄，不含腳註；頁碼未逐一核對）",
+    "url": "https://archive.org/details/book-of-chilam-balam-the-of-chumayel"
+   },
+   {
+    "ref": "Landa, Relación",
+    "status": "開頁確認內容（西班牙文 OCR 掃描）",
+    "url": "https://archive.org/details/de-landa-diego.-relacion-de-las-cosas-de-yucatan-ocr-2002"
+   },
+   {
+    "ref": "Zorich 2012, Primer: Three Maya Calendars",
+    "status": "開頁確認內容",
+    "url": "https://archaeology.org/issues/70-features/maya-2012/197-calendars-primer"
+   },
+   {
+    "ref": "Tedlock",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   },
+   {
+    "ref": "Thompson 1970",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   },
+   {
+    "ref": "Schele & Freidel",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   },
+   {
+    "ref": "Coe",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   },
+   {
+    "ref": "Taube 1993",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   },
+   {
+    "ref": "Aveni 1980",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "阿茲特克 52 年週期只據維基百科"
+  ],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/stories/itzamna-writing-calendar.md",
+  "verdict": "withdraw",
+  "reason": "白鬚老者降臨、化鬣蜥入海並預言歸來等情節為編造；可查的部分（科戈盧多：伊察姆納發明文字；蘭達：第一位祭司）已在改寫後的神祇頁，曆法起源在 origin-of-the-maya-calendar.md。",
+  "replacement": "cultures/mayan/gods/Itzamna.md",
+  "errors_found": [
+   "降臨／離去／預言情節",
+   "二十日符稱為 Winal、眾神之父 Hun Itzamna",
+   "蘭達第八至十二章載此事"
+  ],
+  "refs": [
+   {
+    "ref": "Landa 第八至十二章",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   },
+   {
+    "ref": "Roys 1933",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   },
+   {
+    "ref": "Thompson 1970",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   },
+   {
+    "ref": "Taube 1992",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   },
+   {
+    "ref": "Coe & Van Stone 2005",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/stories/uayeb-the-five-days.md",
+  "verdict": "fixed",
+  "reason": "依蘭達改寫；H1 改為「瓦亞布——年末的五天 (Wayeb)」。",
+  "replacement": "",
+  "errors_found": [
+   "觀測昴宿星團點新火（阿茲特克新火儀式套用）",
+   "嬰兒不受洗、不剃鬚、藏紅色物品等禁忌",
+   "漏掉年神像迎送"
+  ],
+  "refs": [
+   {
+    "ref": "Landa, Relación",
+    "status": "開頁確認內容（西班牙文 OCR 掃描）",
+    "url": "https://archive.org/details/de-landa-diego.-relacion-de-las-cosas-de-yucatan-ocr-2002"
+   },
+   {
+    "ref": "Velásquez García 2006, PARI Journal 7(1)",
+    "status": "開頁確認內容",
+    "url": "https://www.mesoweb.com/pari/publications/journal/701/Flood.pdf"
+   },
+   {
+    "ref": "Zorich 2012, Primer: Three Maya Calendars",
+    "status": "開頁確認內容",
+    "url": "https://archaeology.org/issues/70-features/maya-2012/197-calendars-primer"
+   },
+   {
+    "ref": "B. Tedlock 1982",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   },
+   {
+    "ref": "Milbrath 1999",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   },
+   {
+    "ref": "Closs 1989（無法確認存在，未查）",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "nemontemi 的性質與年末位置只據維基百科"
+  ],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/stories/five-world-ages.md",
+  "verdict": "withdraw",
+  "reason": "整頁以阿茲特克五個太陽為骨架，虛構「馬雅版本／古典期碑文」對應；馬雅與阿茲特克的區別，替代頁（partial）已寫清楚。　查證時留下的材料：可補進替代頁：Tozzer, A Comparative Study of the Mayas and the Lacandones (1907), pp.153–154：Valladolid 附近的馬雅人說世界現處第四期。第一期住矮人 Saiyamwinkoob，在黑暗中建造遺址，日出後化為石頭；當時天上有一條中間流血的活繩索（kuxan sum／sacbe），被割斷後消失；以洪水 Haiyokokab 結束。第二期住 dzolob（違犯者），又遭洪水；之後是 Masehual（今馬雅人）的時代，再一次洪水 Hunyekil／Bulkabal 後進入第四期，各族混居。https://archive.org/details/comparativestudy00tozz （OCR 拼字請對原頁）",
+  "replacement": "cultures/mayan/stories/mayan-flood-fourth-world.md",
+  "errors_found": [
+   "阿茲特克五太陽套作馬雅紀元",
+   "虛構古典期碑文逐一對應",
+   "木人對應第二世界、52 年大風等矛盾"
+  ],
+  "refs": [
+   {
+    "ref": "León-Portilla",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   },
+   {
+    "ref": "Tedlock",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   },
+   {
+    "ref": "Taube 1993",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   },
+   {
+    "ref": "Townsend",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   },
+   {
+    "ref": "Coe",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   },
+   {
+    "ref": "López Austin & López Luján",
+    "status": "removed：未支持改寫後內容或未查證",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/gods/Wakah-Chan.md",
+  "verdict": "withdraw",
+  "reason": "Wakah Chan 不是神祇，是銘文中的屋名與學者重建的樹名；與已查證的故事頁重複。波波爾·烏種樹、Huracan 埋種、巴克頓枯萎、2012 口傳皆無依據　查證時留下的材料：Chumayel 的四方與中央之樹（Roys 1933《The Book of Chilam Balam of Chumayel》第 I 章 The Ritual of the Four World-Quarters：紅（東）、白（北）、黑（西）、黃（南）的 abundance ceiba；第 X 章 The Creation of the World：毀滅後立白、黑、黃樹於北西南，綠樹立於中央）。OCR 開頁確認 https://archive.org/details/book-of-chilam-balam-the-of-chumayel 。屬殖民時期猶加敦材料，替代頁（古典期世界樹）沒有寫到。",
+  "replacement": "cultures/mayan/stories/wakah-chan-world-tree.md",
+  "errors_found": [
+   "波波爾·烏無眾神種 Wakah Chan",
+   "契蘭·巴蘭無每巴克頓世界樹枯萎之說"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/gods/Wacah-Chan.md",
+  "verdict": "withdraw",
+  "reason": "同一詞的舊拼法，重複頁；詞義「升起之蛇、天空喚醒者」錯；非神祇　查證時留下的材料：Chumayel 的四方與中央之樹（Roys 1933《The Book of Chilam Balam of Chumayel》第 I 章 The Ritual of the Four World-Quarters：紅（東）、白（北）、黑（西）、黃（南）的 abundance ceiba；第 X 章 The Creation of the World：毀滅後立白、黑、黃樹於北西南，綠樹立於中央）。OCR 開頁確認 https://archive.org/details/book-of-chilam-balam-the-of-chumayel 。屬殖民時期猶加敦材料，替代頁（古典期世界樹）沒有寫到。",
+  "replacement": "cultures/mayan/stories/wakah-chan-world-tree.md",
+  "errors_found": [
+   "詞義錯",
+   "波波爾·烏無四角木棉",
+   "建木出處引《大宛列傳》錯誤"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/gods/Paddler-Gods.md",
+  "verdict": "fixed",
+  "reason": "改寫：槳手名稱、蒂卡爾 116 號墓刻骨、基里瓜 C 石碑立石、周期末儀式；刪除名字 Jun Ajaw／Yax Hal Chaak、老少之分、聖巴托洛壁畫、每日渡日與跨文化表。H1 移除錯誤名字",
+  "replacement": "",
+  "errors_found": [
+   "兩神名稱錯",
+   "非一老一少"
+  ],
+  "refs": [
+   {
+    "ref": "Stuart 2016 More on the Paddler Gods",
+    "status": "開頁確認內容",
+    "url": "https://mayadecipherment.com/2016/07/28/more-on-the-paddler-gods/"
+   },
+   {
+    "ref": "Schele & Villela, Creation, Cosmos...",
+    "status": "開頁確認內容（PDF 全文）",
+    "url": "https://mesoweb.org/pari/publications/RT10/Creation.pdf"
+   },
+   {
+    "ref": "Trik 1963, Expedition 6(1)",
+    "status": "開頁確認內容（僅確認圖說有舟首舟尾槳手與報告書目）",
+    "url": "https://www.penn.museum/sites/expedition/the-splendid-tomb-of-temple-i-at-tikal-guatemala/"
+   },
+   {
+    "ref": "Coe 1978 Lords of the Underworld",
+    "status": "removed：未逐筆查證或不支持改寫後內容",
+    "url": ""
+   },
+   {
+    "ref": "Maya Cosmos 1993",
+    "status": "removed：未逐筆查證或不支持改寫後內容",
+    "url": ""
+   },
+   {
+    "ref": "Taube 1985",
+    "status": "removed：未逐筆查證或不支持改寫後內容",
+    "url": ""
+   },
+   {
+    "ref": "Saturno et al. 2005",
+    "status": "removed：未逐筆查證或不支持改寫後內容",
+    "url": ""
+   },
+   {
+    "ref": "Kerr, Maya Vase Book",
+    "status": "removed：未逐筆查證或不支持改寫後內容",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Trik 1963 只確認書目與圖版說明"
+  ],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/gods/Xaman-Ek.md",
+  "verdict": "fixed",
+  "reason": "主題真實但只能寫成「舊辨識的來歷」：Schellhas C 神＝北極星、Ringle 讀 k'u、蘭達記旅人祈求 Ek Chuah。H1 去掉「/ Chak Ek」（Chak Ek' 是金星）。刪除商人化星、螢火蟲之約、卡克奇克爾白鹿祭、聖雅各融合。主 session 若認為缺故事的神祇頁不該保留，可改撤下（替代頁 gods/ek-chuaj.md，未查證）",
+  "replacement": "",
+  "errors_found": [
+   "Chak Ek 非北極星",
+   "三則故事均查無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Schellhas 1904",
+    "status": "開頁確認內容",
+    "url": "https://www.gutenberg.org/ebooks/18013"
+   },
+   {
+    "ref": "Ringle 1988",
+    "status": "開頁確認內容",
+    "url": "https://www.mesoweb.com/bearc/cmr/RRAMW18.pdf"
+   },
+   {
+    "ref": "Landa, Relación 第五章（2002 年版 OCR）",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/de-landa-diego.-relacion-de-las-cosas-de-yucatan-ocr-2002"
+   },
+   {
+    "ref": "Oxford Reference: Xaman Ek（只在正文提及，未列書目）",
+    "status": "搜尋確認，未讀內文",
+    "url": "https://www.oxfordreference.com/display/10.1093/oi/authority.20110803125154123"
+   },
+   {
+    "ref": "Chilam Balam of Chumayel",
+    "status": "removed：未逐筆查證或不支持改寫後內容",
+    "url": ""
+   },
+   {
+    "ref": "Dresden Codex",
+    "status": "removed：未逐筆查證或不支持改寫後內容",
+    "url": ""
+   },
+   {
+    "ref": "Aveni 1980",
+    "status": "removed：未逐筆查證或不支持改寫後內容",
+    "url": ""
+   },
+   {
+    "ref": "Miller & Taube 1993",
+    "status": "removed：未逐筆查證或不支持改寫後內容",
+    "url": ""
+   },
+   {
+    "ref": "Milbrath 1999",
+    "status": "removed：未逐筆查證或不支持改寫後內容",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Morley 的「商人的嚮導」與路旁焚香兩說在該節沒有出處（頁面已寫明）",
+   "最早提出「Xaman Ek」者未查證（頁面已寫明）"
+  ],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/gods/Chak-Ek.md",
+  "verdict": "fixed",
+  "reason": "作為金星名稱的唯一保留頁改寫；併入現代 TED-Ed 版故事的說明與 Xulab、波波爾·烏晨星。刪除孿生兄長設定、562 年金星啟明擊滅蒂卡爾、多神跨文化表、可疑書目",
+  "replacement": "",
+  "errors_found": [
+   "兄弟爭輝不是可查的馬雅原典神話",
+   "562 年戰役按金星擇時寫得過確定"
+  ],
+  "refs": [
+   {
+    "ref": "Vail 2017 Ancient Mesoamerica 28(2)",
+    "status": "開頁確認摘要",
+    "url": "https://www.cambridge.org/core/product/4DAD92A8172BB7039C228FEF5B8FFFB0"
+   },
+   {
+    "ref": "Chung 2007",
+    "status": "開頁確認內容",
+    "url": "https://www.mesoweb.com/Simposio/pdf/20/Chung.2007.pdf"
+   },
+   {
+    "ref": "Aldana 2005",
+    "status": "開頁確認摘要",
+    "url": "https://www.cambridge.org/core/journals/ancient-mesoamerica/article/agency-and-the-star-war-glyph-a-historical-reassessment-of-classic-maya-astrology-and-warfare/95FE99F33F0654BD229DD945B1B0B843"
+   },
+   {
+    "ref": "Šprajc 1993（引 Thompson 1930:63）",
+    "status": "開頁確認內容",
+    "url": "https://iaps.zrc-sazu.si/sites/default/files/Sprajc_Venus-rain-maize_part2.pdf"
+   },
+   {
+    "ref": "Christenson, Popol Vuh",
+    "status": "開頁確認內容",
+    "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf"
+   },
+   {
+    "ref": "Vail, TED-Ed 2019",
+    "status": "開頁確認故事摘要與署名",
+    "url": "https://www.ted.com/talks/ted_ed_the_maya_myth_of_the_morning_star/transcript"
+   },
+   {
+    "ref": "Voit 2012 碩士論文（正文提及）",
+    "status": "搜尋摘錄，未讀內文",
+    "url": "https://digitalcommons.wayne.edu/oa_theses/220"
+   },
+   {
+    "ref": "Florence & Dennis Tedlock (eds.), The Dresden Codex and Maya Astronomy",
+    "status": "removed：查無此書",
+    "url": ""
+   },
+   {
+    "ref": "Tedlock Popol Vuh 1996",
+    "status": "removed：未逐筆查證或不支持改寫後內容",
+    "url": ""
+   },
+   {
+    "ref": "Aveni Skywatchers 2001",
+    "status": "removed：未逐筆查證或不支持改寫後內容",
+    "url": ""
+   },
+   {
+    "ref": "Martin & Grube 2008",
+    "status": "removed：未逐筆查證或不支持改寫後內容",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Voit 2012 的名稱表只見摘錄",
+   "Vail 2017、Aldana 2005 只讀摘要",
+   "TED-Ed 版情節的原始依據查不到（頁面已註明）",
+   "長篇故事是湯普森綜合四位報告人的整理本，猴子起源等段落由他併入；頁面只摘要主線"
+  ],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/gods/Noh-Ek.md",
+  "verdict": "withdraw",
+  "reason": "與 Chak-Ek 同指金星；晨昏兩化身、18 Rabbit 金星戰役、帕卡爾登基對準晨星、金星樹、戰爭指令皆無據",
+  "replacement": "cultures/mayan/gods/Chak-Ek.md",
+  "errors_found": [
+   "Noh Ek／Chak Ek 分化為兩神無據"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/stories/three-hearths-creation.md",
+  "verdict": "fixed",
+  "reason": "改以基里瓜 C 石碑與謝勒一派解讀為主，分清基切星象知識與學者推論；刪除波波爾·烏三爐說、東北西配置表、虛構引文與詞彙（Lumb'aj Q'ij 等）、跨文化表、壞掉的相關主題連結",
+  "replacement": "",
+  "errors_found": [
+   "波波爾·烏無創世三爐",
+   "三爐方位星象表虛構",
+   "開篇引文非原文"
+  ],
+  "refs": [
+   {
+    "ref": "Schele & Villela",
+    "status": "開頁確認內容",
+    "url": "https://mesoweb.org/pari/publications/RT10/Creation.pdf"
+   },
+   {
+    "ref": "Stuart 2016",
+    "status": "開頁確認內容",
+    "url": "https://mayadecipherment.com/2016/07/28/more-on-the-paddler-gods/"
+   },
+   {
+    "ref": "Schaefer 2012",
+    "status": "開頁確認內容",
+    "url": "https://www.mesoweb.com/Simposio/pdf/25/Schaefer.2012.pdf"
+   },
+   {
+    "ref": "Christenson, Popol Vuh",
+    "status": "開頁確認內容",
+    "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf"
+   },
+   {
+    "ref": "Maya Cosmos 1993",
+    "status": "未見原書，頁面已註明",
+    "url": ""
+   },
+   {
+    "ref": "Tedlock Popol Vuh 1996",
+    "status": "removed：未逐筆查證或不支持改寫後內容",
+    "url": ""
+   },
+   {
+    "ref": "A Forest of Kings 1990",
+    "status": "removed：未逐筆查證或不支持改寫後內容",
+    "url": ""
+   },
+   {
+    "ref": "Miller, Art of Mesoamerica",
+    "status": "removed：未逐筆查證或不支持改寫後內容",
+    "url": ""
+   },
+   {
+    "ref": "Robertson, Sculpture of Palenque",
+    "status": "removed：未逐筆查證或不支持改寫後內容",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "NMAI 釋讀頁面未標發表年份，故頁面只稱「較新」",
+   "Freidel 等 1993 未見原書（頁面已註明）",
+   "MacLeod 1991 據 Schele 與 Villela 轉述",
+   "Velásquez 第二石地名 Lakam(?) Kaaj(?) 原釋讀即帶問號"
+  ],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/stories/paddler-gods-underworld-crossing.md",
+  "verdict": "withdraw",
+  "reason": "冥河三問審判整段編造；真實材料（刻骨獨木舟場景）已寫入槳手雙神頁",
+  "replacement": "cultures/mayan/gods/Paddler-Gods.md",
+  "errors_found": [
+   "槳手不渡亡靈、無三問審判",
+   "帕倫克棺蓋不是登蛇舟"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/stories/chak-ek-morning-star-venus-myth.md",
+  "verdict": "withdraw",
+  "reason": "敘事為現代改寫（與 Vail 的 TED-Ed 2019 版同骨架）加上本站虛構對白，無原典或採錄；與 Chak-Ek 重複，該版本已在 Chak-Ek 頁交代",
+  "replacement": "cultures/mayan/gods/Chak-Ek.md",
+  "errors_found": [
+   "殖民與民族誌晨星傳說無可指出的出處"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/gods/Kukulkan.md",
+  "verdict": "fixed",
+  "reason": "改寫：蘭達、Chic Kaban、Chumayel 預言、奇琴伊察光影。H1 去掉「風與金星之主」（本頁沒有查到馬雅材料依據）。併入離去傳說。",
+  "replacement": "",
+  "errors_found": [
+   "Topiltzin Quetzalcoatl 誤作特拉卡埃爾",
+   "Dzilbalché 登陸、庫庫爾坎法典、風暴之年誓言無依據",
+   "蘭達離別記述沒有承諾歸來；承諾歸來的材料是 Chumayel 4 Ahau 卡頓預言（殖民時期抄本）",
+   "詞源 k'uk'+ulk'an 解釋、古典期 G-II／God K 等同無依據",
+   "印度／中國等跨文化對應牽強"
+  ],
+  "refs": [
+   {
+    "ref": "Landa, Relation des choses de Yucatan, ed. Brasseur 1864（西文原文）",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/relationdeschos00landgoog"
+   },
+   {
+    "ref": "Roys 1933, The Book of Chilam Balam of Chumayel",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/book-of-chilam-balam-the-of-chumayel"
+   },
+   {
+    "ref": "Christenson, Popol Vuh 2007",
+    "status": "開頁確認內容",
+    "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf"
+   },
+   {
+    "ref": "Šprajc & Sánchez Nava, El Sol en Chichén Itzá y Dzibilchaltún",
+    "status": "開頁確認內容（期號年份未確認，未寫）",
+    "url": "https://iaps.zrc-sazu.si/sites/default/files/sprajcsol_chichen_dzibilchaltun_am149.pdf"
+   },
+   {
+    "ref": "Ringle, Gallareta Negrón & Bey 1998",
+    "status": "搜尋確認書目，未讀內文",
+    "url": "https://doi.org/10.1017/S0956536100001954"
+   },
+   {
+    "ref": "Townsend 2003, AHR 108.3",
+    "status": "搜尋確認書目，未讀內文",
+    "url": ""
+   },
+   {
+    "ref": "Taube 1993, Aztec and Maya Myths",
+    "status": "removed：未讀",
+    "url": ""
+   },
+   {
+    "ref": "Schele & Miller 1986",
+    "status": "removed：未讀",
+    "url": ""
+   },
+   {
+    "ref": "Coe, The Maya",
+    "status": "removed：未讀",
+    "url": ""
+   },
+   {
+    "ref": "Tedlock 1985",
+    "status": "removed：改引 Christenson",
+    "url": ""
+   },
+   {
+    "ref": "Andrews V & Fash, The Maya",
+    "status": "removed：查無，疑編造",
+    "url": ""
+   },
+   {
+    "ref": "Koontz, Lighting the Way 2021",
+    "status": "removed：書名內容不符，疑編造",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Ringle 等 1998、Townsend 2003 未見內文（頁面已註明）"
+  ],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/gods/Chaac.md",
+  "verdict": "fixed",
+  "reason": "改寫為各時代分述；H1 去掉「四方水之主」。",
+  "replacement": "",
+  "errors_found": [
+   "樹種、時辰表、104 天大週期、火把祭品、40 具骨骸均無依據",
+   "北/南顏色配置表缺出處（依蘭達重列）",
+   "Cizin、Ix Chel 伴侶等對應無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Landa, Relation des choses de Yucatan, ed. Brasseur 1864（西文原文）",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/relationdeschos00landgoog"
+   },
+   {
+    "ref": "García Barrios 2009, El aspecto bélico de Chaahk",
+    "status": "開頁確認內容",
+    "url": "https://revistas.ucm.es/index.php/REAA/article/view/REAA0909110007A"
+   },
+   {
+    "ref": "Martin 2006, Cacao in Ancient Maya Religion",
+    "status": "開頁確認內容（出版社與書名編者未另外搜尋確認）",
+    "url": "https://www.mesoweb.com/about/martin/Martin_2006_Cacao.pdf"
+   },
+   {
+    "ref": "Thompson 1930, Ethnology of the Mayas of Southern and Central British Honduras",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/ethnologyofmayas172thom"
+   },
+   {
+    "ref": "Roys 1933, The Book of Chilam Balam of Chumayel",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/book-of-chilam-balam-the-of-chumayel"
+   },
+   {
+    "ref": "Love 2011, The Gods of Yucatán, ECM 37",
+    "status": "開頁確認內容",
+    "url": "https://scielo.org.mx/j/ecm/a/d7jdndtXmdSg7FQn3C9C6HM/?lang=en"
+   },
+   {
+    "ref": "Vail & Hernández 2013",
+    "status": "開頁確認內容（僅節錄）",
+    "url": "https://www.upcolorado.com/media/acfupload/9781607322214.pdf"
+   },
+   {
+    "ref": "Tozzer 1941",
+    "status": "removed：未直接讀，改引 1864 西文本",
+    "url": ""
+   },
+   {
+    "ref": "Coe；Martin & Grube 2008；Schele & Miller；Thompson 1971",
+    "status": "removed：未讀",
+    "url": ""
+   },
+   {
+    "ref": "Andrews V, Chichén Itzá: A Guide to the Ruins",
+    "status": "removed：查無依據",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "「查克的僕人」講述者族群不明（頁面已寫明）",
+   "Vail 與 Hernández 2013 僅讀節錄（頁面已註明）"
+  ],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/gods/Chac-Xib-Chac.md",
+  "verdict": "fixed",
+  "reason": "與 Chaac 頁不重複：寫殖民時期東方紅雨神、古典期陶器上的 Chak Xib Chaahk、史書中的奇琴伊察人物。",
+  "replacement": "",
+  "errors_found": [
+   "東方巴卡布是 Can Tzicnal，不是 Hobnil（原表四位巴卡布全配錯）",
+   "Xib 不是東方",
+   "世界樹守護、朝露 Yuk、春分共同降臨均無依據；Chumayel 東方紅木棉屬紅色 Mucencab"
+  ],
+  "refs": [
+   {
+    "ref": "Landa, Relation des choses de Yucatan, ed. Brasseur 1864（西文原文）",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/relationdeschos00landgoog"
+   },
+   {
+    "ref": "Roys 1933, The Book of Chilam Balam of Chumayel",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/book-of-chilam-balam-the-of-chumayel"
+   },
+   {
+    "ref": "García Barrios 2009, El aspecto bélico de Chaahk",
+    "status": "開頁確認內容",
+    "url": "https://revistas.ucm.es/index.php/REAA/article/view/REAA0909110007A"
+   },
+   {
+    "ref": "García Barrios et al., The Royal Names of the Classic (FAMSI)",
+    "status": "開頁確認內容",
+    "url": "https://www.famsi.org/reports/03101/61garcia_barrios/61garcia_barrios.pdf"
+   },
+   {
+    "ref": "Tozzer 1941；Coe；Taube 1993；Schele & Freidel 1990；Vail & Hernández",
+    "status": "removed：未直接支持內容",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "《The Blood of Kings》未見原書（頁面已註明）"
+  ],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/stories/origin-of-cenotes.md",
+  "verdict": "withdraw",
+  "reason": "核心（羽蛇撞地造井、Alux 守井、Dz'onot Ts'aak 聖井節、打油詩）查無任何依據；聖井獻祭已在替代頁。本頁沒有查到馬雅的天然井起源神話。替代頁內文有連回本頁的「天然井的起源」連結，需主 session 移除。",
+  "replacement": "cultures/mayan/stories/奇琴伊察聖井傳說.md",
+  "errors_found": [
+   "整個故事為虛構"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/stories/kukulkan-departure.md",
+  "verdict": "withdraw",
+  "reason": "離去一事只有蘭達一小段，已寫入 Kukulkan 頁；蛇筏、白袍長鬚、球場告別、投聖井等虛構。",
+  "replacement": "cultures/mayan/gods/Kukulkan.md",
+  "errors_found": [
+   "東去應為返回墨西哥（蘭達：循原路，經昌波東）",
+   "四梯各 91 加頂台才是 365"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/stories/Chaac與玉米之神.md",
+  "verdict": "fixed",
+  "reason": "原 Yum Kaax 故事虛構，改寫為古典期劈龜甲場景與莫潘口傳劈岩取玉米（Thompson 1930）。H1 改為「Chaac 與玉米之神：雷霆劈開之後」。與 mountain-of-sustenance（另一查證者）可能重疊，本頁以口傳故事為主。",
+  "replacement": "",
+  "errors_found": [
+   "Yum Kaax 躲冥界、四甕、擊敗 Ah Puch、Chaac-Chaac 舞爬樹打葫蘆等均虛構"
+  ],
+  "refs": [
+   {
+    "ref": "Thompson 1930, Ethnology of the Mayas of Southern and Central British Honduras",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/ethnologyofmayas172thom"
+   },
+   {
+    "ref": "Martin 2006, Cacao in Ancient Maya Religion",
+    "status": "開頁確認內容（出版社與書名編者未另外搜尋確認）",
+    "url": "https://www.mesoweb.com/about/martin/Martin_2006_Cacao.pdf"
+   },
+   {
+    "ref": "Christenson, Popol Vuh 2007",
+    "status": "開頁確認內容",
+    "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf"
+   },
+   {
+    "ref": "Peretti 2020, Indiana 37.1",
+    "status": "開頁確認內容",
+    "url": "https://journals.iai.spk-berlin.de/index.php/indiana/article/view/2726"
+   },
+   {
+    "ref": "Dresden Codex；Tozzer 1941；Taube 1992；Freidel et al. 1993",
+    "status": "removed：不支持原內容",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "聖克魯斯版本據 Peretti 轉述 Búcaro Moraya 1991",
+   "皮皮爾與馬姆說法據 Christenson 註轉述",
+   "墨西哥中部劈山者：Martin、Šprajc 轉述不一（Thompson p. 140 引《Cuauhtitlan》另作 Xolotl，頁面未寫）",
+   "古典期龜甲場景的神名 Yopaat 為可能的辨識"
+  ],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/stories/chac-xib-chac-dawn-rain.md",
+  "verdict": "withdraw",
+  "reason": "整個故事（冥界領主吸水、隕石斧、朝露）虛構，假託《奇蘭·巴蘭》。",
+  "replacement": "cultures/mayan/gods/Chac-Xib-Chac.md",
+  "errors_found": [
+   "Chilam Balam 無此故事"
+  ],
+  "refs": [
+   {
+    "ref": "Roys 1933, The Book of Chilam Balam of Chumayel",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/book-of-chilam-balam-the-of-chumayel"
+   }
+  ],
+  "unsure": [],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/gods/Ah-Puch.md",
+  "verdict": "fixed",
+  "reason": "主題（通行的死神名）真實，整頁改寫為名稱與材料辨析；H1 由「阿赫·普赫 (Ah Puch / Yum Cimil / Kisin)」改為「阿赫·普赫 (Ah Puch)：通行卻來歷薄弱的死神名」。",
+  "replacement": "",
+  "errors_found": [
+   "Ah Puch 寫成 Xibalba 十二冥主領袖；《波波爾·烏》首領是 Hun Came、Vucub Came，全文無 Ah Puch",
+   "棋局引誘、雙子永久殺死 Ah Puch 均為編造",
+   "把 Yum Cimil、Kisin、Hun Ahau 併為同一神",
+   "跨文化對應表無具體依據"
+  ],
+  "refs": [
+   {
+    "ref": "Landa 1864 (Brasseur 版)，Hunhau",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/relationdeschose00land"
+   },
+   {
+    "ref": "Christenson, Popol Vuh 電子版",
+    "status": "開頁確認內容（全文搜尋無 Ah Puch）",
+    "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf"
+   },
+   {
+    "ref": "Rodríguez, Estudios de Cultura Maya XLIV",
+    "status": "開頁確認內容",
+    "url": "https://www.scielo.org.mx/pdf/ecm/v44/v44a2.pdf"
+   },
+   {
+    "ref": "Roys 1933 Chumayel 第一章",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/book-of-chilam-balam-the-of-chumayel"
+   },
+   {
+    "ref": "維基百科 Maya death gods",
+    "status": "開頁確認內容（二手）",
+    "url": "https://en.wikipedia.org/wiki/Maya_death_gods"
+   },
+   {
+    "ref": "Tedlock 1985",
+    "status": "removed：未核對本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Coe, The Maya 2015",
+    "status": "removed：未讀",
+    "url": ""
+   },
+   {
+    "ref": "Thompson 1970",
+    "status": "removed：未見原書，僅在正文註明經維基轉引",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Thompson 1970:303 的判斷只經英文維基轉引",
+   "恰帕斯 Pukuh 僅據英文維基",
+   "Eopuco 與 Ah Puch 的對應是 Seler 的還原（據 Saville 註，未見 Seler 原文）",
+   "Uacmitunahau 對應 A' 神僅據英文維基"
+  ],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/gods/Kisin.md",
+  "verdict": "fixed",
+  "reason": "改寫：分拉坎敦、猶加敦、貝里斯三地民族誌；地震材料屬實。H1 不變。",
+  "replacement": "",
+  "errors_found": [
+   "《奇蘭·巴蘭》記基辛踏步引發地震、終結第五太陽紀：無此內容（後者套阿茲特克）",
+   "奇琴伊察浮雕、黑曜石刀、聖數顏色、跨文化對應無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Tozzer 1907",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/comparativestudy00tozz"
+   },
+   {
+    "ref": "Thompson 1930 pp.67-68",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/ethnologyofmayas172thom"
+   },
+   {
+    "ref": "Marión, Cuicuilco 5(12), 1998",
+    "status": "開頁確認內容",
+    "url": "https://revistas.inah.gob.mx/index.php/cuicuilco/article/download/20258/21657/43033"
+   },
+   {
+    "ref": "維基百科 Cizin",
+    "status": "搜尋摘要確認（二手）",
+    "url": "https://en.wikipedia.org/wiki/Cizin"
+   },
+   {
+    "ref": "Chilam Balam of Chumayel (Roys)",
+    "status": "removed：查無基辛",
+    "url": ""
+   },
+   {
+    "ref": "三大抄本",
+    "status": "removed：籠統",
+    "url": ""
+   },
+   {
+    "ref": "Thompson 1970、Miller & Taube 1993",
+    "status": "removed：未讀",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "殖民時期文獻提及基辛是 Marión 的概括，本頁未逐一核對原文獻",
+   "Chol 人用 Kisin 之名經維基轉引 Tozzer 1941",
+   "語源兩說未獨立查核"
+  ],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/gods/ah-muzen-cab.md",
+  "verdict": "fixed",
+  "reason": "主題真實（Chumayel 的 Mucencab）。整頁改寫。H1 不變。",
+  "replacement": "",
+  "errors_found": [
+   "《波波爾·烏》記蜜蜂由造物主創造：無",
+   "馬德里抄本 28-33 頁祭祀曆：養蜂部分在 103-112 頁",
+   "蜂群參戰浮雕、莫拉桑陶器、蜂與可可神婚禮、跨文化表：無據",
+   "蘭達養蜂節的庇護者是 Bacab/Hobnil，舊頁未分"
+  ],
+  "refs": [
+   {
+    "ref": "Roys 1933 Chumayel 導論、第一章、第十章",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/book-of-chilam-balam-the-of-chumayel"
+   },
+   {
+    "ref": "Landa 1864 Tzoz/Tzec/Mol",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/relationdeschose00land"
+   },
+   {
+    "ref": "Tozzer & Allen 1910",
+    "status": "開頁確認內容",
+    "url": "https://www.gutenberg.org/files/19042/19042.txt"
+   },
+   {
+    "ref": "Tozzer 1907",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/comparativestudy00tozz"
+   },
+   {
+    "ref": "維基百科 Ah-Muzen-Cab",
+    "status": "搜尋摘要確認（二手）",
+    "url": "https://en.wikipedia.org/wiki/Ah-Muzen-Cab"
+   },
+   {
+    "ref": "Landa/Tozzer 1941、Coe、Miller & Taube、Vail & Macri 2003、Quezada 1992、Crane 1983",
+    "status": "removed：未讀或無法確認支持本頁",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "下降神即蜂神為研究者推定"
+  ],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/gods/cit-bolon-tum.md",
+  "verdict": "fixed",
+  "reason": "主題真實（蘭達 Zip 月醫者祭儀；Tozzer 1907 的 Sitbolontun），材料少但足以成頁。H1 不變。",
+  "replacement": "",
+  "errors_found": [
+   "《奇拉姆·巴拉姆》記他從冥界帶回藥草、犬診斷、放血守護、抄本與陶器圖像、格言：查閱的出處皆無"
+  ],
+  "refs": [
+   {
+    "ref": "Landa 1864 Zip 月（約 pp.288-289）",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/relationdeschose00land"
+   },
+   {
+    "ref": "Tozzer 1907 約 p.157",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/comparativestudy00tozz"
+   },
+   {
+    "ref": "Roys, Ethno-Botany 1931、Thompson 1970、Miller & Taube、Vail & Aveni 2004",
+    "status": "removed：未讀或未能確認與本神有關",
+    "url": ""
+   },
+   {
+    "ref": "Chilam Balam of Chumayel",
+    "status": "removed：全文搜尋無此名",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "殖民初期到近代的傳承過程沒有直接材料"
+  ],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/stories/kisin-earthquake-legend.md",
+  "verdict": "withdraw",
+  "reason": "核心情節（創世廢料化生、四木棉束縛、燒橡膠安撫、第五太陽紀、德勒斯登末頁掙脫）為編造或套用阿茲特克；真實的地震傳統（怒擊支撐世界的樑木）已寫入改寫後的 Kisin 神祇頁。",
+  "replacement": "cultures/mayan/gods/Kisin.md",
+  "errors_found": [
+   "《奇蘭·巴蘭》記基辛由創世廢棄物所化：無",
+   "猶加敦地處板塊邊界、歷史多次強震之說無據"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/stories/xtabay-utz-colel.md",
+  "verdict": "fixed",
+  "reason": "改寫：修正善惡兩女對應，標明為 20 世紀流傳版本，補 1905/1907/1930 較早記載。H1 不變。",
+  "replacement": "",
+  "errors_found": [
+   "把善良放浪女寫成 Xtabay、偽善女寫成 Utz-Colel：實為放浪善良者 Xkeban，Utz-Colel 化為 Xtabay",
+   "稱西班牙殖民前、瑪雅潘時期古傳說：無據",
+   "跨文化表無據"
+  ],
+  "refs": [
+   {
+    "ref": "Osborn, Humanities 11(4):96, 2022",
+    "status": "開頁確認內容",
+    "url": "https://www.mdpi.com/2076-0787/11/4/96"
+   },
+   {
+    "ref": "Rejón García 1905",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/supersticionesy00garcgoog"
+   },
+   {
+    "ref": "Tozzer 1907",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/comparativestudy00tozz"
+   },
+   {
+    "ref": "Thompson 1930",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/ethnologyofmayas172thom"
+   },
+   {
+    "ref": "Redfield 1941",
+    "status": "removed：未讀",
+    "url": ""
+   },
+   {
+    "ref": "UADY 民族誌檔案",
+    "status": "removed：查不到",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "tzacam 一名只見通俗網站",
+   "雙女版本最早寫下者不明；《Leyendas y consejas》作者係依 UNAM 文章列舉順序推定，未見原書",
+   "Mediz Bolio 版僅據 Osborn 英譯"
+  ],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/stories/yum-kaax-hunter-covenant.md",
+  "verdict": "withdraw",
+  "reason": "獵人 Ojhel 生擒白鹿的故事查無任何採錄；狩獵契約的真實傳統以 Sip 為主，rite-of-the-zip 已涵蓋。替代頁在清單外且為 unverified。　查證時留下的材料：尤姆·卡克斯是荒野植物與野獸之主、獵人會祈求，並非玉米神 God E（英文維基 Yum Kaax，二手，引 Muntsch 1943、Thompson 1930/1970）；gods/Yum-Kaax.md 目前混為一談，宜另行查證；Santos-Fita et al. 2015 只順帶提到 Yuum K'áax，獸主以 Sip 為主（https://pmc.ncbi.nlm.nih.gov/articles/PMC4588688/）",
+  "replacement": "cultures/mayan/stories/rite-of-the-zip.md",
+  "errors_found": [
+   "Ojhel 故事、拉坎敦「最古老戒律」為編造",
+   "引 Nations 2006 作口傳出處無據"
+  ],
+  "refs": [
+   {
+    "ref": "Miller & Taube、Thompson 1970、Weeks、Nations 2006、Morley 1946",
+    "status": "removed：不支持此故事",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/stories/maize-god-beheading.md",
+  "verdict": "withdraw",
+  "reason": "與父輩下冥界同一事件，併入 hun-hunahpu-xibalba；古典期圖像併入 maize-god-resurrection",
+  "replacement": "cultures/mayan/stories/hun-hunahpu-xibalba.md",
+  "errors_found": [
+   "稱 Vucub Caquix 是玉米神的雙生兄弟",
+   "死者寫成 Hvunahpu，實為 Hun Hunahpu",
+   "稱六屋全入、敗於火焰屋；原典只進黑暗之屋",
+   "稱帕倫克十字神殿浮雕描繪渾·胡納普頂葫蘆樹出土（虛構）",
+   "跨文化表多為牽強或錯誤（普羅米修斯、伊卡洛斯等）"
+  ],
+  "refs": [
+   {
+    "ref": "Coe, The Maya",
+    "status": "removed：未核對，或不支撐改寫後內容",
+    "url": ""
+   },
+   {
+    "ref": "Schele & Miller, The Blood of Kings",
+    "status": "removed：未核對，或不支撐改寫後內容",
+    "url": ""
+   },
+   {
+    "ref": "Taube, Aztec and Maya Myths",
+    "status": "removed：未核對，或不支撐改寫後內容",
+    "url": ""
+   },
+   {
+    "ref": "Freidel, Schele & Parker, Maya Cosmos",
+    "status": "removed：未核對，或不支撐改寫後內容",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/stories/maize-god-xibalba.md",
+  "verdict": "withdraw",
+  "reason": "父輩部分併入 hun-hunahpu-xibalba，雙子部分已有 hero-twins-xibalba.md，玉米神詮釋併入 maize-god-resurrection",
+  "replacement": "cultures/mayan/stories/hun-hunahpu-xibalba.md",
+  "errors_found": [
+   "冥王譯為「一豹」「七豹」，原典是一死、七死",
+   "稱 Vucub Hunahpu 在蝙蝠屋被吸乾、苦役搬石碑",
+   "稱頭掛樹後結出第一個玉米，原典結葫蘆",
+   "稱雙子「用火把代替身體通過冷屋」「豪豬刺」等"
+  ],
+  "refs": [
+   {
+    "ref": "Coe, The Maya",
+    "status": "removed：未核對，或不支撐改寫後內容",
+    "url": ""
+   },
+   {
+    "ref": "Schele & Miller, The Blood of Kings",
+    "status": "removed：未核對，或不支撐改寫後內容",
+    "url": ""
+   },
+   {
+    "ref": "Taube, Aztec and Maya Myths",
+    "status": "removed：未核對，或不支撐改寫後內容",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/stories/maize-god-resurrection.md",
+  "verdict": "fixed",
+  "reason": "改寫為古典期圖像與《波波爾·烏》對照，寫明 Taube 推定與 Braakhuis 異議",
+  "replacement": "",
+  "errors_found": [
+   "稱雙子埋父骨長出第一株玉米，原典無",
+   "稱 Hun-Nal-Ye 意為「唯一的玉米發芽者」（未查到支持，刪）",
+   "國王登基重生舞、帕倫克墓碑的具體描述無依據",
+   "阿提斯、后稷等跨文化表牽強"
+  ],
+  "refs": [
+   {
+    "ref": "Taube 1985 (2018 重刊)",
+    "status": "開頁確認內容",
+    "url": "https://www.mesoweb.org/publications/Works1/Taube[1985]2018.pdf"
+   },
+   {
+    "ref": "Braakhuis 2009, Wayeb Notes 32",
+    "status": "開頁確認內容",
+    "url": "https://www.wayeb.org/notes/wayeb_notes0032.pdf"
+   },
+   {
+    "ref": "Christenson, Popol Vuh (Mesoweb 電子版 2007／OUP 2003)",
+    "status": "開頁確認內容",
+    "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf"
+   },
+   {
+    "ref": "Taube, Aztec and Maya Myths",
+    "status": "removed：未核對，或不支撐改寫後內容",
+    "url": ""
+   },
+   {
+    "ref": "Schele & Miller, The Blood of Kings",
+    "status": "removed：未核對，或不支撐改寫後內容",
+    "url": ""
+   },
+   {
+    "ref": "「帕倫克石碑銘文與圖像學研究」（非書目）",
+    "status": "removed：未核對，或不支撐改寫後內容",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "K1892 館藏資訊：MFA 頁面本次未能取得內容，僅審查者的搜尋摘要支持"
+  ],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/stories/七胡納胡普的隕落.md",
+  "verdict": "withdraw",
+  "reason": "與渾·胡納普兄弟下冥界同一事件且情節幾乎全錯",
+  "replacement": "cultures/mayan/stories/hun-hunahpu-xibalba.md",
+  "errors_found": [
+   "稱 Xquic 是胡納普之妻並事前警告",
+   "交出物品造假人、蝙蝠屋斷首（斷首的是雙子中的胡納普）",
+   "稱 Vucub Hunahpu 骨頭長出葫蘆藤",
+   "稱死亡四主與九夜主",
+   "跨文化表與「盤古→伏羲→堯舜」牽強"
+  ],
+  "refs": [
+   {
+    "ref": "Tedlock",
+    "status": "removed：未核對，或不支撐改寫後內容",
+    "url": ""
+   },
+   {
+    "ref": "Christenson",
+    "status": "removed：未核對，或不支撐改寫後內容",
+    "url": ""
+   },
+   {
+    "ref": "Coe, The Maya",
+    "status": "removed：未核對，或不支撐改寫後內容",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/stories/hun-hunahpu-xibalba.md",
+  "verdict": "fixed",
+  "reason": "父輩下冥界的保留頁，依 Christenson 逐段改寫；H1 改用「渾·胡納普」譯名",
+  "replacement": "",
+  "errors_found": [
+   "稱歷六重試煉屋，原典只進黑暗之屋",
+   "稱球賽中被作弊打敗，原典未及比賽即獻祭",
+   "稱路為下行「階梯」後即六屋，漏掉路口與木偶、熱凳",
+   "密特拉、女媧等跨文化對應牽強"
+  ],
+  "refs": [
+   {
+    "ref": "Christenson, Popol Vuh (Mesoweb 電子版 2007／OUP 2003)",
+    "status": "開頁確認內容",
+    "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf"
+   },
+   {
+    "ref": "Braakhuis 2009, Wayeb Notes 32",
+    "status": "開頁確認內容",
+    "url": "https://www.wayeb.org/notes/wayeb_notes0032.pdf"
+   },
+   {
+    "ref": "Coe, The Maya",
+    "status": "removed：未核對，或不支撐改寫後內容",
+    "url": ""
+   },
+   {
+    "ref": "Schele & Miller, The Blood of Kings",
+    "status": "removed：未核對，或不支撐改寫後內容",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/stories/maize-people-creation.md",
+  "verdict": "fixed",
+  "reason": "造人與發現玉米的保留頁；併入帕希爾與相近傳說",
+  "replacement": "",
+  "errors_found": [
+   "稱首批玉米人兩名且叫胡納普、斯巴蘭克，原典四人",
+   "稱以唾液和麵、九次嘗試；原典是磨九遍加水",
+   "稱木頭人燒毀森林等",
+   "霍皮等跨文化表牽強"
+  ],
+  "refs": [
+   {
+    "ref": "Christenson, Popol Vuh (Mesoweb 電子版 2007／OUP 2003)",
+    "status": "開頁確認內容",
+    "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf"
+   },
+   {
+    "ref": "Tedlock, Popol Vuh, rev. ed. 1996",
+    "status": "搜尋確認書目，未讀內文",
+    "url": "https://www.simonandschuster.com/books/Popol-Vuh/Dennis-Tedlock/9780684818450"
+   },
+   {
+    "ref": "Taube, \"The Maize God in Maya Mythology\", 1985（查無此題名，實際篇名不同）",
+    "status": "removed：未核對，或不支撐改寫後內容",
+    "url": ""
+   },
+   {
+    "ref": "Freidel, Schele & Parker, Maya Cosmos",
+    "status": "removed：未核對，或不支撐改寫後內容",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "皮皮爾傳說為克里斯滕森轉述 Schultze-Jena 1935，原書未見（地點依書目題名）"
+  ],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/stories/first-dawn-maize-people.md",
+  "verdict": "fixed",
+  "reason": "初次日出是獨立事件，保留並依原典改寫；造人部分只留連結；H1 改題",
+  "replacement": "",
+  "errors_found": [
+   "稱在托希爾指引下曙光升起",
+   "稱造人材料混神之血",
+   "稱先祖以舞蹈祈求、獻橡膠",
+   "盤古、梵天、北歐等跨文化表牽強"
+  ],
+  "refs": [
+   {
+    "ref": "Christenson, Popol Vuh (Mesoweb 電子版 2007／OUP 2003)",
+    "status": "開頁確認內容",
+    "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf"
+   },
+   {
+    "ref": "Tedlock, Popol Vuh, rev. ed. 1996",
+    "status": "搜尋確認書目，未讀內文",
+    "url": "https://www.simonandschuster.com/books/Popol-Vuh/Dennis-Tedlock/9780684818450"
+   },
+   {
+    "ref": "León-Portilla, Time and Reality（未核對）",
+    "status": "removed：未核對，或不支撐改寫後內容",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/stories/mountain-of-sustenance.md",
+  "verdict": "withdraw",
+  "reason": "發現玉米屬造人前的情節，已在 maize-people-creation；遷徙部分在 first-dawn-maize-people；「豐盛之山」是墨西哥中部說法（保留頁已註明）",
+  "replacement": "cultures/mayan/stories/maize-people-creation.md",
+  "errors_found": [
+   "稱四始祖遷徙中發現玉米山，原典在造人之前由四種動物指路",
+   "稱地點為 Sivan／帕努克、神夢中指示",
+   "引文為捏造",
+   "稱授予「玉米婦女 Ixnal」",
+   "作物清單含番薯、豆、南瓜，原典該段未列"
+  ],
+  "refs": [
+   {
+    "ref": "Coe, The Maya",
+    "status": "removed：未核對，或不支撐改寫後內容",
+    "url": ""
+   },
+   {
+    "ref": "Taube, Aztec and Maya Myths",
+    "status": "removed：未核對，或不支撐改寫後內容",
+    "url": ""
+   },
+   {
+    "ref": "林恩·V·福斯特《瑪雅文明》牛津中譯本（未核對）",
+    "status": "removed：未核對，或不支撐改寫後內容",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/gods/jacawitz.md",
+  "verdict": "fixed",
+  "reason": "主題真實。H1 改為「Jacawitz（哈卡維茨）— 基切守護神與聖山」（原題稱基切人始祖，錯誤）",
+  "replacement": "",
+  "errors_found": [
+   "稱 Jacawitz 是第一批玉米人之一（實為馬胡庫塔在圖蘭領到的神）",
+   "稱初代五人、他死後化為聖山（初代男子四人，且沒有化山）",
+   "天眼被遮蔽、沙漠海洋遷徙等套在該神身上",
+   "曼努、神武天皇、盤古等對應無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Christenson 2007 Popol Vuh",
+    "status": "開頁確認內容",
+    "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf"
+   },
+   {
+    "ref": "Tedlock 1985",
+    "status": "搜尋確認書目，未讀內文（沿用 gods/Tohil.md 已查證書目）",
+    "url": ""
+   },
+   {
+    "ref": "Tedlock 1996",
+    "status": "removed：改列 1985 版",
+    "url": ""
+   },
+   {
+    "ref": "Carmack, Kik'ulmatajem le K'iche' (2001)",
+    "status": "removed：未查證",
+    "url": ""
+   },
+   {
+    "ref": "ミゲル・レオン＝ポルティーリャ《マヤの神話と宗教》",
+    "status": "removed：未查證",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/stories/rabinal-achi.md",
+  "verdict": "fixed",
+  "reason": "主題真實，原頁劇情大半錯誤，依布拉瑟本系統重寫",
+  "replacement": "",
+  "errors_found": [
+   "敵我顛倒（卡維克是基切武士，被拉比納爾俘虜）",
+   "Job' Toj 是拉比納爾之王，原頁作基切國王",
+   "台詞、婦女哀歌、世界樹、頭顱掛神樹、遣使和解等無依據",
+   "把黑曜石剖心寫成定本",
+   "跨文化平行（伊利亞德、毛利 haka 等）泛泛，已刪"
+  ],
+  "refs": [
+   {
+    "ref": "Brasseur de Bourbourg 1862（Gutenberg 15309，僅基切語）",
+    "status": "開頁確認內容",
+    "url": "https://www.gutenberg.org/ebooks/15309"
+   },
+   {
+    "ref": "Leinaweaver 1968 LATR 1(2):3-53",
+    "status": "開頁確認內容",
+    "url": "https://journals.ku.edu/latr/article/view/57"
+   },
+   {
+    "ref": "Mesoweb 2005（含 van Akkeren 摘要）",
+    "status": "開頁確認內容",
+    "url": "https://mesoweb.com/reports/rabinal.html"
+   },
+   {
+    "ref": "UNESCO Rabinal Achí",
+    "status": "搜尋摘錄；原頁有驗證碼未開",
+    "url": "https://ich.unesco.org/en/RL/rabinal-achi-dance-drama-tradition-00144"
+   },
+   {
+    "ref": "Tedlock 2003",
+    "status": "搜尋確認書目，未讀內文（PDF 回 403，斬首說據 encyclopedia.com 轉述）",
+    "url": "https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/rabinal-achi"
+   },
+   {
+    "ref": "van Akkeren 2000 原書",
+    "status": "removed：未見原書，改經 Mesoweb 轉述",
+    "url": ""
+   },
+   {
+    "ref": "Carmack 1981",
+    "status": "removed：未查證",
+    "url": ""
+   },
+   {
+    "ref": "Acuña 1992",
+    "status": "removed：未查證",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "阿克倫箭射說：未見原書，Mesoweb 轉述",
+   "特德洛克斬首說：未見原書，Encyclopedia.com 轉述",
+   "UNESCO 簡介僅依搜尋摘錄（原頁未開）",
+   "西斯抄寫年份 1850 或 1830",
+   "布拉瑟法譯本未查，舞台指示的來源（布拉瑟或蒙特爾德）不確定"
+  ],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/stories/origin-maya-ballgame.md",
+  "verdict": "withdraw",
+  "reason": "與 sacred-ballgame-origin 重複，情節（眾神開鑿球場、蜘蛛絲假人、pitz 得名）為編造",
+  "replacement": "cultures/mayan/stories/sacred-ballgame-origin.md",
+  "errors_found": [
+   "骨頭蜘蛛絲假人與閃電比賽無原典",
+   "橡膠尚未發明、Itzamna 降橡膠球",
+   "pitz 得名於撞擊聲",
+   "胡納胡普偶然發現球場"
+  ],
+  "refs": [
+   {
+    "ref": "原頁六筆書目",
+    "status": "removed：撤下，未逐筆查證",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/stories/sacred-ballgame-origin.md",
+  "verdict": "fixed",
+  "reason": "兩篇球戲起源合併於此重寫；H1 保留",
+  "replacement": "",
+  "errors_found": [
+   "天界日月球賽與 Hunab Ku 訂規則，原典無",
+   "父輩在冥界球賽中被作弊擊敗（實為比賽前即被獻祭）",
+   "雙子掘父骨埋球場長出玉米，無",
+   "把每場球賽敗者獻祭寫成通則",
+   "Houston 被列為 The Sport of Life and Death 的作者（該書他人主編）"
+  ],
+  "refs": [
+   {
+    "ref": "Christenson 2007",
+    "status": "開頁確認內容",
+    "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf"
+   },
+   {
+    "ref": "Hill, Blake & Clark 1998 Nature 392",
+    "status": "開頁確認摘要",
+    "url": "https://ideas.repec.org/a/nat/nature/v392y1998i6679d10.1038_31837.html"
+   },
+   {
+    "ref": "Schuster 1998 Archaeology 51(4)",
+    "status": "開頁確認內容",
+    "url": "https://archive.archaeology.org/9807/newsbriefs/ballcourt.html"
+   },
+   {
+    "ref": "Zender 2004 PARI 4(4) 兩篇",
+    "status": "開頁確認內容",
+    "url": "https://www.precolumbia.org/pari/journal/archive/PARI0404.pdf"
+   },
+   {
+    "ref": "Tokovinine 2002",
+    "status": "開頁確認內容",
+    "url": "https://www.mesoweb.com/features/tokovinine/Ballgame.pdf"
+   },
+   {
+    "ref": "Tedlock 1985, Coe 2011, Schele & Miller 1986, Taube 1993, Pohl & Pool 1995, Houston 2001",
+    "status": "removed：未查證或不支持改寫內容",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/stories/ek-chuaj-cacao-origin-maya.md",
+  "verdict": "withdraw",
+  "reason": "整則冥界盜可可故事為編造，gods/ek-chuaj.md 已明說查無來源",
+  "replacement": "cultures/mayan/stories/origin-of-cacao.md",
+  "errors_found": [
+   "九層冥界、七條七頭蛇、蝙蝠骨笛等全無原典",
+   "可可種在 Ichcansiho 廣場"
+  ],
+  "refs": [
+   {
+    "ref": "原頁五筆書目",
+    "status": "removed：撤下，不支持本頁情節",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/stories/origin-of-cacao.md",
+  "verdict": "fixed",
+  "reason": "兩篇可可起源合併於此重寫",
+  "replacement": "",
+  "errors_found": [
+   "雙子自冥界帶回可可的「尤卡坦口傳版」",
+   "閃電劈出三色可可豆、父血澆灌",
+   "稱可可樹生在山頂、位階高於他作物",
+   "可可字為魚形象形符號",
+   "阿茲特克羽蛇神偷可可、普羅米修斯、神農等對應（未查證，已刪）"
+  ],
+  "refs": [
+   {
+    "ref": "Christenson 2007",
+    "status": "開頁確認內容",
+    "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf"
+   },
+   {
+    "ref": "Martin 2006, in McNeil ed. pp.154-183",
+    "status": "開頁確認內容",
+    "url": "https://www.mesoweb.org/about/martin/Martin_2006_Cacao.pdf"
+   },
+   {
+    "ref": "Stuart 1988 Antiquity 62:153-157",
+    "status": "搜尋確認書目，未讀內文",
+    "url": "https://www.cambridge.org/core/journals/antiquity/article/abs/rio-azul-cacao-pot-epigraphic-observations-on-the-function-of-a-maya-ceramic-vessel/4993EEB5BD05F494E3F7F002A85A3399"
+   },
+   {
+    "ref": "Hall et al. 1990 American Antiquity 55:138-143",
+    "status": "搜尋確認書目與摘要",
+    "url": "https://resolve.cambridge.org/core/journals/american-antiquity/article/cacao-residues-in-ancient-maya-vessels-from-rio-azul-guatemala/941ABB5996FA30C84EAED017E010B738"
+   },
+   {
+    "ref": "Coe & Coe 2013, Grivetti & Shapiro 2009, Miller & Taube 1993, Tedlock 1996",
+    "status": "removed：未查證",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Stuart 1988、Hall 等 1990 的可可殘留僅據搜尋摘要"
+  ],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/gods/Yum-Kaax.md",
+  "verdict": "fixed",
+  "reason": "H1 改為森林之主，移除 God E／剃髮玉米神的等同；改寫為民族誌材料與混淆史。",
+  "replacement": "",
+  "errors_found": [
+   "H1 與全文把森林之主當玉米神",
+   "龜殼重生壁畫、玉米山守護者、跨文化對應表無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Thompson, Ethnology of the Mayas of British Honduras 1930",
+    "status": "開啟掃描文字確認內容",
+    "url": "https://archive.org/details/ethnologyofmayas172thom"
+   },
+   {
+    "ref": "Santos-Fita et al. 2015",
+    "status": "開頁確認內容",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4588688/"
+   },
+   {
+    "ref": "Brinton, A Primer of Mayan Hieroglyphics 1895",
+    "status": "開頁確認內容",
+    "url": "https://www.gutenberg.org/cache/epub/57540/pg57540-images.html"
+   },
+   {
+    "ref": "Taube 1985/2018, The Classic Maya Maize God",
+    "status": "開啟 PDF 確認內容",
+    "url": "https://www.mesoweb.org/publications/Works1/Taube[1985]2018.pdf"
+   },
+   {
+    "ref": "英文維基 Yum Kaax（引 Muntsch 1943、Thompson 1970:289，原書未讀）",
+    "status": "開頁確認內容，二手",
+    "url": "https://en.wikipedia.org/wiki/Yum_Kaax"
+   },
+   {
+    "ref": "原列 Popol Vuh、Coe、Miller & Taube、Freidel 等",
+    "status": "removed：不支持森林之主的內容",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "托澤的神名拼寫依掃描文字與審查者辨讀，未開頁面影像",
+   "湯普森 1970 第 289 頁未見，據維基百科轉述",
+   "獵人祈求與 Muntsch 1943 之說只據維基百科"
+  ],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/gods/ah-tabai.md",
+  "verdict": "fixed",
+  "reason": "分清蘭達獵神名單、民間惡靈 Tabai、鹿之主 Sip；祭典細節移交祭典頁。兩頁不合併。",
+  "replacement": "",
+  "errors_found": [
+   "Sip 與 Ah Tabai 逕稱同一神",
+   "「對流血深惡」「獵神契約仲裁者」推演",
+   "九項跨文化對應無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Landa（Rivera Dorado 版）",
+    "status": "開啟掃描文字確認內容",
+    "url": "https://archive.org/details/de-landa-diego.-relacion-de-las-cosas-de-yucatan-ocr-2002"
+   },
+   {
+    "ref": "Brasseur 1864",
+    "status": "開啟掃描文字確認內容",
+    "url": "https://archive.org/details/relationdeschose00land"
+   },
+   {
+    "ref": "Tozzer 1907 p.98",
+    "status": "開啟掃描文字確認內容",
+    "url": "https://archive.org/details/comparativestudy00tozz"
+   },
+   {
+    "ref": "Thompson, Ethnology of the Mayas of British Honduras 1930",
+    "status": "開啟掃描文字確認內容",
+    "url": "https://archive.org/details/ethnologyofmayas172thom"
+   },
+   {
+    "ref": "Santos-Fita et al. 2015",
+    "status": "開頁確認內容",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4588688/"
+   },
+   {
+    "ref": "Asensio Ramos 2009",
+    "status": "開啟 PDF 確認內容",
+    "url": "https://www.mesoweb.com/Simposio/pdf/22/Asensio.2009.pdf"
+   },
+   {
+    "ref": "Lopes & Davletshin 2004",
+    "status": "開啟 PDF 確認內容",
+    "url": "https://www.wayeb.org/notes/wayeb_notes0011.pdf"
+   },
+   {
+    "ref": "Taube 1992、Thompson 1970、Pohl 1981、Montolíu 1976、Miller & Taube",
+    "status": "removed：未讀內文",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "蘭達名單斷詞與 Sip 的關係未定",
+   "格魯貝的 SIP 讀法據洛佩斯與達夫列欽轉述"
+  ],
+  "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/mayan/stories/rite-of-the-zip.md",
+  "verdict": "fixed",
+  "reason": "依蘭達西文本改寫齊普月與薩克月祭典，Loojil Ts'oon 依 Santos-Fita。",
+  "replacement": "",
+  "errors_found": [
+   "獵人祭典誤作七日",
+   "藍色顏料誤作瀝青",
+   "獸血塗在獵人臉上（原文為神像臉上）",
+   "Don Manuel Balam 是祭師非研究者",
+   "跨文化平行無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Landa（Rivera Dorado 版）",
+    "status": "開啟掃描文字確認內容",
+    "url": "https://archive.org/details/de-landa-diego.-relacion-de-las-cosas-de-yucatan-ocr-2002"
+   },
+   {
+    "ref": "Brasseur 1864",
+    "status": "開啟掃描文字確認內容",
+    "url": "https://archive.org/details/relationdeschose00land"
+   },
+   {
+    "ref": "Santos-Fita et al. 2015",
+    "status": "開頁確認內容",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4588688/"
+   },
+   {
+    "ref": "Pohl 1981、Taube 1992、Montolíu 1976",
+    "status": "removed：未讀內文",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "齊普月七日與各行日序的關係，蘭達原文簡略"
+  ],
+  "batch": "AD-mayan-2027-01-01"
  }
 ]

@@ -2,54 +2,40 @@
 type: god
 culture: mayan
 layer: sourced
-verification: suspect
+verification: partial
+verified_on: 2027-01-01
 ---
-# 阿赫·普赫 (Ah Puch / Yum Cimil / Kisin)
+# 阿赫·普赫 (Ah Puch)：通行而來歷有爭議的死神名
 
 - **文化：** 馬雅神話 (Mayan Mythology)
-- **職掌：** 死亡之神、冥界之主、疾病與腐朽
+- **指涉對象：** 通俗書籍裡的馬雅死神
 
 ## 概述
 
-Ah Puch（也作 Ah Puchah、Hun Ahau、Yum Cimil；在古典馬雅碑文中常以「A」符號作為名字）是馬雅神話中的死亡之神、冥界（Xibalba）的統治者之一。在尤卡坦馬雅語中，Yum Cimil 直譯為「死亡之主」。他的形象通常被描繪為一具腐敗的骷髏或浮腫的屍體，頭戴貓頭鷹頭飾，身上綴有鈴鐺，象徵死亡的逼近。
+阿赫·普赫（Ah Puch，也有人寫作 Ah P'uuch）是今天介紹馬雅神話的書籍和網站最常用的死神名字，但它作為猶加敦死神本名的直接證據很少，而且有爭議。英文維基百科〈Maya death gods〉條目認為它看來不是道地的馬雅死神名，引 J. Eric S. Thompson 1970 年著作第 303 頁（本頁未見 Thompson 原書）；另一方面，也有 16 世紀的材料常被學者拿來支持它（見下文 Eopuco）。閱讀時不宜把它當成抄本或銘文裡已經確認的神名。
 
-Ah Puch 是 Xibalba 的 12 位死亡領主之一——Xibalba 的統治集團由六對（12 位）疾病與死亡之神組成，Ah Puch 為其領袖。每位領主掌管一種特定的死亡形式（出血、衰竭、嘔吐、黃疸等）。
+## 各種材料怎麼稱呼死神
 
-## 神話事蹟
+- **蘭達（Diego de Landa，16 世紀，猶加敦）：** 他記述猶加敦人相信惡人死後要到地下的 Mitnal，那裡有一位統領所有魔鬼的首領，稱為 Hunhau。這是西班牙傳教士的轉述，用了基督教的魔鬼、地獄語彙。Roys 另引《莫圖爾辭典》：冥界神名之一 Cumhau（或 Hun Ahau）被解作「路西法，魔鬼之首」。蘭達在年末祭儀中還提到另一個「魔鬼」Uacmitunahau，英文維基百科把它對應到抄本的 A' 神。
+- **Eopuco：** 傳教士 Francisco Hernández 在 1545 年前後寫給拉斯卡薩斯的信記載，當地人說 Eopuco 鞭打並害死了巴卡布 (Bacab)。Seler 把這個名字讀作 Ah uoh puc 或 Ah-puch（死神），Brinton 解作「毀壞者」一類的避諱稱呼。這是學者的還原，引出的信文並沒有說 Eopuco 是死神。
+- **抄本研究：** 保羅·謝爾哈斯（Paul Schellhas）以字母為抄本神祇編號，骷髏形象的死神稱為「A 神」（God A）。這是研究者的代號，不是馬雅人的叫法。抄本與銘文裡表示死亡的日名是 Kimi。
+- **猶加敦與其他地區的名稱：** 二手整理常列出 Yum Kimil（死亡之主）、Cizin 或 Kisin，恰帕斯另有 (Ah) Pukuh；Kisin 是拉坎敦人死神的名字，見本站〈基辛〉一頁。
 
-Ah Puch 在《波波爾·烏》英雄雙子神話中擔任主要反派角色：
+契蘭·巴蘭《楚馬耶爾之書》的 Roys 英譯第一章出現過 Ah Puch，是一串分別「主持」四方的名號之一，在北方和南方都出現，文中沒有說他是死神。同一章稍前另有「Puch 家族的第一人」（the first of the men of the Puch family）。
 
-**第一代英雄的失敗**：英雄雙子之父 Hun-Hunahpu 與其兄弟 Vucub-Hunahpu 被 Ah Puch 與 Xibalba 諸神以棋局引誘至冥界。他們在冥界遭遇多項考驗（暗屋、刀屋、荊棘屋、火屋、蝙蝠屋），最終被 Ah Puch 擊敗。Hun-Hunahpu 被斬首，頭顱被吊在葫蘆樹上。
+## 形象
 
-**第二代英雄的復仇**：Hun-Hunahpu 之子 Hunahpu 與 Xbalanque 長大後追隨父親腳步進入 Xibalba。但他們以智慧而非力量對抗死亡之神：預先避開陷阱、戲弄死亡領主、最後以死而復生的魔術騙過 Ah Puch。他們假裝死亡、跳舞復活，令 Ah Puch 著迷，自願接受同樣的「魔術表演」——卻被英雄雙子永久殺死，無法復活。
+墨西哥學者 Rodríguez 在 2014 年的文章裡用 Ah P'uuch 稱呼抄本中的 A 神：頭部呈骷髏狀，身上可見脊骨，有時腹部鼓脹、皮膚帶黑圈，像是腐敗中的屍體；頸掛鈴鐺，髮間編著眼球狀的飾物。她的圖一取自《德勒斯登抄本》第 13 頁。她把這些特徵和屍體分解現象相對照，這是她從法醫學角度提出的解讀。
 
-## 跨文化對應
+## 和《波波爾·烏》的關係
 
-| 文化 | 對應神祇 | 共享特徵 |
-|------|---------|---------|
-| 埃及 | 阿努比斯（Anubis，死亡之神）、Osiris（冥界之王） | 死者審判、冥界的雙重結構（神與王的雙重性） |
-| 希臘 | Hades（冥王，掌管地下世界） | 冥界領袖被英雄欺騙或挑戰的神話結構 |
-| 北歐 | Hel（冥界女神） | 死者的領域，冥界中的疾病與腐朽特徵 |
-| 日本 | 伊邪那美（Yomotsu-Ōkami，死與穢的女神） | 冥界之主的腐敗形象（伊邪那美同樣腐敗） |
-| 中國 | 泰山府君（冥界主宰）＋閻羅王（地獄審判者） | 死亡之王的雙重統治概念 |
-
-## 相關神祇
-
-- 盟友：Xibalba 的 11 位死亡領主（Ahal Puh（化膿之神）、Ahal Gana（黃疸之神）、Chamiabac（骨頭之神）等）
-- 僕人：蝙蝠之神 Camazotz（蝙蝠屋考驗的執行者）
-- 犧牲者：Hun-Hunahpu（英雄雙子之父，被 Ah Puch 斬首）
-- 毀滅者：Hunahpu 與 Xbalanque（英雄雙子最終永久殺死 Ah Puch）
-
-## 出現在
-
-- *Popol Vuh*（波波爾·烏）Part II — 英雄雙子的冥界冒險
-- 馬雅古典時期陶器繪畫中 Ah Puch 的「A」符號人物
-- 德累斯頓手抄本（Dresden Codex）中的死亡場景
-- 西班牙殖民時期尤卡坦宗教詞典中的 Yum Cimil 詞條
+不少通俗介紹說阿赫·普赫是西巴爾巴 (Xibalba) 的首領、被英雄雙子消滅。《波波爾·烏》並不是這樣寫的。這部基切馬雅文獻裡的冥府首領是渾·卡梅（Hun Came，一死）與烏庫布·卡梅（Vucub Came，七死）；渾·胡納普兄弟是因為打球的聲響驚動了冥府而被召下去，後來打敗冥主的是胡納普與斯巴蘭克。Christenson 的英譯本全文沒有出現 Ah Puch；不過冥主中有一位名字相近的 Ajal Puj（譯作 Pus Demon，膿魔），他只是眾冥主之一，不是首領。猶加敦的名號和基切高地的故事屬於不同傳統，不宜混成一個人物。
 
 ## 參考文獻
 
-- *Popol Vuh*, translated by D. Tedlock, 1985
-- Coe, M. *The Maya*, 2015
-- Christenson, A.J. *Popol Vuh: The Sacred Book of the Maya*, 2007（最完整的學術版本）
-- Thompson, J.E.S. *Maya History and Religion*, 1970
+- Landa, Diego de. *Relation des choses de Yucatan*. Ed. Brasseur de Bourbourg. Paris, 1864（西班牙文與法文對照；Hunhau 見論來世的一節）。https://archive.org/details/relationdeschose00land
+- Christenson, Allen J. *Popol Vuh: Sacred Book of the Quiché Maya People*. 2007 年電子版（Mesoweb）。https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf
+- Rodríguez, Lizbeth de las Mercedes. "El singular dios maya de la muerte bajo la mirada actual de las ciencias biológicas forenses." *Estudios de Cultura Maya* XLIV. https://www.scielo.org.mx/pdf/ecm/v44/v44a2.pdf
+- Roys, Ralph L. *The Book of Chilam Balam of Chumayel*. Washington: Carnegie Institution, 1933（第一章；Cumhau 見書中曆日創造一章的註）。https://archive.org/details/book-of-chilam-balam-the-of-chumayel
+- Saville, Marshall H., ed. *Reports on the Maya Indians of Yucatan*. Indian Notes and Monographs vol. IX. New York: Museum of the American Indian, Heye Foundation, 1921（Hernández 的信與 Eopuco 註）。https://www.gutenberg.org/ebooks/39914
+- "Maya death gods." 英文維基百科（二手整理）。https://en.wikipedia.org/wiki/Maya_death_gods

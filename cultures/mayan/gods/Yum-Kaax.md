@@ -2,70 +2,60 @@
 type: god
 culture: mayan
 layer: sourced
-verification: unverified
+verification: partial
+verified_on: 2027-01-01
 ---
-# 玉米神——尤姆·卡克斯 (Yum Kaax / God E / Tonsured Maize God)
+# 尤姆·卡克斯（Yum Kaax）— 猶加敦的森林之主
 
 - **文化：** 馬雅神話 (Mayan Mythology)
-- **職掌：** 玉米、農業、生育、豐收、生命循環
+- **職掌：** 森林與荒野、野生動植物（依近現代猶加敦語系社群的記錄與二手整理）
 
 ## 概述
 
-尤姆·卡克斯（Yum Kaax，馬雅語意為「森林之主」或「玉米之主」）是馬雅神話中最古老且最重要的神祇之一，在馬雅古典時期（約公元250–900年）的陶器、碑文與壁畫中頻繁出現。他常被稱為「剃髮玉米神」（Tonsured Maize God）或「少年玉米神」（Young Maize God），以別於阿茲特克神話中的同類神祇。
-
-在馬雅創世史詩《波波爾·烏》（*Popol Vuh*）中，玉米不僅是主食，更是人類生命的本質——眾神以玉米麵團塑造了人類的肉體與靈魂。尤姆·卡克斯因此處於馬雅宇宙觀的核心位置：他象徵死亡與重生的永恆循環，對應玉米的播種、發芽、成熟、收割與來年再生的農業節奏。
+尤姆·卡克斯（Yum Kaax，也拼作 Yum Kax、Yuum K'áax）意思是「森林之主」：yum 是主人或尊長，k'áax 是森林、灌木叢。許多通俗介紹把他寫成馬雅的玉米神，甚至配上古典期那位年輕俊美、剃髮的玉米神圖像。本頁查到的材料不支持把兩者當成同一位：森林之主的記錄來自民族誌，玉米神的辨識則來自抄本與古典期圖像，是兩組不同的證據。
 
 ## 神話事蹟
 
-### 玉米的起源
+目前沒有查到以尤姆·卡克斯為主角的古代神話。能說的是人們在什麼場合提到他，以及相近的森林守護者。
 
-在《波波爾·烏》的創世敘事中，動物們（狐狸、郊狼、鸚鵡、烏鴉）指引眾神前往「分裂之水」（Split Place / Paxil）與「黃色玉米堆積之處」（Yellow Corn Accumulation Place / Cayalá），那裡隱藏著玉米之山。眾神從此山中取來黃色與白色的玉米穗，由創世祖母 Xmucane 研磨成麵團，注入了神之血，以此塑造了第一批真正的人類——四名馬雅先祖。
+### 英屬宏都拉斯的「森林諸主」
 
-尤姆·卡克斯即為此玉米之山的守護者與化身。他的形象常以玉米穗為頭飾，頭部後方延伸出玉米葉，如同待收割的玉米苞葉。他的面容年輕俊美，象徵玉米在生長季中的朝氣。
+湯普森（J. Eric S. Thompson）1930 年記錄英屬宏都拉斯（今貝里斯）索科茨（Socotz）一帶馬雅人的信仰：森林有許多守護者，常稱 Yumil Qasob（森林諸主），聽命於身材矮小的 Ah T'up（「最小的兒子」）。人進入森林時，會有三位森林之主隨行保護，女人則需要四位。舉行田間獻祭 primicia（以玉米飲 posol 為主，開墾前就要做）時，他們也到場收取供品。湯普森認為他們和看顧玉米田的神靈很可能是同一群，理由是田地本來就是從森林開墾出來的。
 
-### 死亡與重生
+他在同一段也說，蘭達主教稱 Yum kax 是農業之神。本頁在所查的一種西班牙文版蘭達《事物誌》掃描文字中沒有找到這個名字，因此只記為湯普森的說法。
 
-馬雅古典時期的神話場景中，尤姆·卡克斯經常經歷死亡、被魚或龜吞噬、最終從裂開的龜殼中重生的敘事。這一組象徵直接對應玉米的農作循環——種子埋入土中（死亡）、經過黑暗的地下階段（冥界考驗）、最後破土而出（重生）。烏拉克斯圖倫（Uaxactún）的壁畫和科潘（Copán）的雕刻中反覆出現玉米神從龜殼中升起的場景，學者將其解讀為農業重生與宇宙復甦的雙重隱喻。
+### 金塔納羅奧的獵人社群
 
-### 球賽中的玉米神
+桑托斯－菲塔（Santos-Fita）等人 2015 年研究墨西哥金塔納羅奧州中部的狩獵儀式，提到當地與動物有關的超自然力量包括 Yuum K'áax（森林之主）、小精靈阿魯克斯（alux）與聖歐斯塔基奧等天主教聖人。不過在他們的記錄裡，掌管獵物、接受特別供品的主要是西普（Sip），尤姆·卡克斯只是順帶一提。
 
-尤姆·卡克斯與馬雅球賽有密切關聯。在《波波爾·烏》中，英雄雙子的父親 Hun-Hunahpu 的頭顱被懸掛在葫蘆樹上，其形象常與玉米神的頭顱符號重疊。古典時期球場浮雕中，玉米神被斬首的場景直接連結到球賽的犧牲儀式——球賽的勝負隱喻農業年度的豐歉。
+英文維基百科另稱他是野生植物之神與動物的守護者，獵人向他祈求，並引用 Muntsch 1943 年的記錄；本頁未讀該文。
 
-## 跨文化對應
+## 和玉米神的混淆
 
-| 文化 | 對應神祇／概念 | 共享特徵 |
-|------|-------------|---------|
-| 阿茲特克 | Centeotl（玉米神）／Chicomecoatl（七蛇女神） | 玉米之神/女神主掌農業豐收，以玉米穗為標誌 |
-| 印加 | Saramama（玉米之母）／Pachamama（地母） | 玉米擬人化神靈，與大地母神共生 |
-| 埃及 | Osiris（冥神/重生之神） | 被殺後復活的神，象徵尼羅河岸的植物循環 |
-| 希臘 | Demeter（農耕女神）／Persephone（春夏女神） | 母女輪迴對應季節循環——Persephone 每年死而復生 |
-| 美索不達米亞 | Dumuzi/Tammuz（牧神/植物神） | 每年死亡入冥界又回歸，對應植物枯萎與再生 |
-| 北歐 | Freyr（豐收/和平之神） | 主掌農業、生殖與和平，以穀穗為象徵 |
-| 日本 | Ukemochi（保食神） | 被殺後身體化為五穀 |
+- **早期的田神說：** 托澤（Alfred Tozzer）1907 年寫道，早期馬雅人有一位田神 Yumkash，早於湯普森 1930 年的記述。
+- **早期寫法：** 布林頓（Daniel G. Brinton）1895 年的《馬雅象形文字入門》在善神名單中列「Yum Kaax，收成田地之主」。該書另以 Ghanan 之名討論抄本裡的玉米神（謝爾哈斯的 God E），在本頁所查的段落中並未把兩個名字明寫成一位。
+- **抄本的玉米神：** 德國學者謝爾哈斯（Paul Schellhas）以字母替抄本神祇編號，其中 God E 是玉米神。陶布（Karl Taube）指出，謝爾哈斯最早分辨出後古典期玉米神的特徵與名字符號。
+- **古典期的剃髮玉米神：** 陶布 1985 年重新論證古典期陶器上那位剃髮、長顱的年輕人物是玉米神，並認為他和帶葉的玉米神可能是同一實體的不同面貌，但未必完全等同。他的討論依據圖像與文字符號，沒有用「尤姆·卡克斯」這個名字。
+- **後來的修正：** 英文維基百科指出，把尤姆·卡克斯當作農業神或 God E 是至今流行的誤解，並引湯普森 1970 年著作第 289 頁；本頁未見該頁。
+
+是誰最先把「Yum Kaax」這個名字正式套到 God E 或古典期玉米神身上，本頁沒有查到原始出處。
 
 ## 相關神祇
 
-- 協作者：Xmucane（創世祖母，研磨玉米造人）、Huracan（創世風暴，指引尋玉米之山）
-- 被殺者／化身：Hun-Hunahpu（英雄雙子之父，被斬首後頭顱掛於葫蘆樹，象徵玉米種子）
-- 關係者：Chaac（雨神，為玉米生長提供雨水）、Kukulkan（羽蛇神，農業與知識之神）
-- 敵人：Xibalba 死亡領主（以疾病與死亡威脅玉米的豐收）
+- [阿·塔拜與西普](ah-tabai.md)：蘭達的獵神名單與鹿之主西普。
+- 阿魯克斯：桑托斯－菲塔等人將他們與森林之主並列。
 
 ## 出現在
 
-- *Popol Vuh*（波波爾·烏）Part I（玉米山的發現與人類的創造）
-- 馬雅古典時期陶器（玉米神重生場景，以龜殼為標誌）
-- 科潘（Copán）祭壇 Q 與 22 號神廟浮雕
-- 帕倫克（Palenque）十字神廟（玉米神作為世界樹的中心形象）
-- 烏拉克斯圖倫（Uaxactún）第 7 號建築壁畫
-- 馬德里手抄本（Madrid Codex）農業與豐收儀式場景
+- 湯普森 1930 年的英屬宏都拉斯民族誌（森林諸主）
+- 桑托斯－菲塔等人 2015 年的金塔納羅奧研究
+- 布林頓 1895 年的入門書（舊說）
 
 ## 參考文獻
 
-- *Popol Vuh*, translated by D. Tedlock, 1996
-- Christenson, A.J. *Popol Vuh: The Sacred Book of the Maya*, 2007
-- Coe, M. *The Maya*, 8th ed., 2015
-- Miller, M.E. & Taube, K. *An Illustrated Dictionary of the Gods and Symbols of Ancient Mexico and the Maya*, 1993
-- Freidel, D., Schele, L. & Parker, J. *Maya Cosmos: Three Thousand Years on the Shaman's Path*, 1993
-- Taube, K. *Aztec and Maya Myths*, 1993
-- Thompson, J.E.S. *Maya History and Religion*, 1970
-- Taube, K. "The Maize God in Maya Art," in *The Maya Vase Book*, Vol. 1, 1989
+- Thompson, J. Eric S. *Ethnology of the Mayas of Southern and Central British Honduras*. Field Museum of Natural History, Anthropological Series 17(2), 1930. pp. 107–108、115–117。
+- Tozzer, Alfred M. *A Comparative Study of the Mayas and the Lacandones*. Macmillan, 1907. p. 155。
+- Santos-Fita, Dídac, et al. "Symbolism and ritual practices related to hunting in Maya communities from central Quintana Roo, Mexico." *Journal of Ethnobiology and Ethnomedicine* 11 (2015): 71.
+- Brinton, Daniel G. *A Primer of Mayan Hieroglyphics*. 1895. "The Good Gods" 與 Ghanan 兩節。
+- Taube, Karl A. "The Classic Maya Maize God: A Reappraisal." 1985；重刊於 *Studies in Ancient Mesoamerican Art and Architecture*, Precolumbia Mesoweb Press, 2018, pp. 76–93。
+- "Yum Kaax." 英文維基百科（二手整理；條目本身標示引用不足）。

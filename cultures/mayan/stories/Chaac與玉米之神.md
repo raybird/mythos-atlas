@@ -2,47 +2,59 @@
 type: story
 culture: mayan
 layer: sourced
-verification: suspect
+verification: partial
+verified_on: 2027-01-01
 ---
-# Chaac 與玉米之神：雨與農業的結盟
+# Chaac 與玉米之神：雷霆劈開之後
 
 - **文化：** 馬雅神話 (Mayan Mythology)
+- **材料：** 古典期陶器圖像；二十世紀伯利茲南部採錄的凱克奇 (Q'eqchi') 口傳故事；高地各族的相關說法
 
 ## 故事背景
 
-Chaac（雨神）與 Yum Kaax（玉米神／森林神）是馬雅萬神殿中關係最密切的兩位神祇——沒有 Chaac 的雨水，玉米無法生長；沒有 Yum Kaax 的森林與田野，雨水將無處可以落下。在馬雅宇宙觀中，Chaac 與 Yum Kaax 的關係象徵了天地之間的陰陽合作：Chaac 代表來自天空的男性力量（雨水、雷電、雲霧），Yum Kaax 代表來自大地的女性力量（種子、發芽、收成）。馬雅國王在農業儀式中同時扮演兩種角色——以血祭（穿孔儀式）模擬降雨，以播種模擬 Yum Kaax 的生育力量。
+雷雨之神用閃電打開藏糧之處，是中美洲流傳很廣的母題。古典期圖像裡，查克劈開龜甲讓玉米神重生；近現代的口傳故事裡，雷神劈開岩石讓人類得到玉米。兩者相隔千年，本頁分開敘述，不把它們接成一個故事。
 
 ## 情節
 
-### Chaac 的四個容器
+### 古典期：龜甲裂開
 
-Chaac 居住在天上的一座洞穴中——馬雅人稱之為 Chaac 的倉庫。洞穴中有四個巨大的陶甕，各自對應四個方向與四種氣候類型：紅色東方甕盛裝帶來生長之雨的水；白色北方甕盛裝寒冷的霧；黑色西方甕盛裝毀滅性暴風雨；黃色南方甕盛裝乾旱。Chaac 以雷電為茅，劈開一個甕時，該甕的特定雨水便降臨人間。馬雅祭司的職責之一是觀察天象以判斷哪個方向的 Chaac 正在降雨——如果過多的西方暴風雨降臨，祭司必須以獻祭祈求 Chaac 轉為東方的溫和雨水。在 Dresden Codex 的 Chaac 圖表頁中，天文學家記錄了 Chaac 與金星運動的對應關係，以此預測降雨季節的開始與結束。
+有些彩繪陶器畫著查克與一位可能是風暴神 Yopaat 的神，用燃燒的斧頭劈開大龜的背，玉米神將從裂口重生於地上（Martin 引 Taube 的研究）。陶器上沒有完整的敘事文字，場景的意義出於學者解讀。另見[玉米神的復活](maize-god-resurrection.md)。
 
-### Yum Kaax 的藏身與被發現
+### 凱克奇口傳：岩石下的玉米
 
-Yum Kaax 是森林與玉米的守護者，祂的形象既是年輕俊美的玉米田農夫（玉米成熟期），也是年邁的森林智者（休耕期）。一個重要的馬雅神話講述 Yum Kaax 因人類的過度砍伐而躲入地下世界 Xibalba，造成大地五年無收成。Chaac 決定尋找祂——祂以雨水將自己化為一條彩虹，從天空垂降至 Xibalba 的入口。在 Xibalba 的十三層考驗中，Chaac 以閃電擊敗冥界蝙蝠、以雷聲震懾死亡之神 Ah-Puch，最終在玉米地下種子庫中找到了疲憊的 Yum Kaax。Chaac 允諾只要人類正確地輪耕（在森林休養期間不砍伐）、以蜂蜜與玉米獻祭、不在滿月時播種，Yum Kaax 就會返回地表。此神話具有強烈的生態訓誡意義——它將農業健康的責任交還給人類的行為選擇。
+以下故事由 Thompson 在伯利茲聖安東尼奧村記下，1930 年出版。該村以說馬雅語（今稱莫潘）者為主；Thompson 依四位報告人的出身，把這則傳說歸於凱克奇人，並說它已融入全村的口傳（pp. 135–136）。故事中的雷神叫 Mam；Thompson 記載當地人認為查克與 Mam 是同一類神，但兩套神靈的融合並不完全。
 
-### 雨季儀式：Chaac-Chaac 舞
+起初人類沒有玉米，靠果子和樹根過活。玉米藏在一塊大岩石下，只有切葉蟻知道，牠們從細縫鑽進去搬運。狐狸撿到螞蟻掉落的穀粒，覺得美味，便偷偷跟蹤。其他動物聞到牠身上的香味起了疑心，也跟去發現了祕密。螞蟻供不應求，不肯再替大家搬；大紅蟻和老鼠又鑽不進去。動物們只好告訴人類，人類便向 Mam 求助。
 
-在現代尤卡坦半島（如 Yaxcabá、Piste 等村落），馬雅人仍每年舉行 Chaac-Chaac 祈雨舞蹈儀式。H-men（薩滿）在儀式中扮演 Chaac，以石斧擊打地面模仿雷聲，以洒水罐模仿降雨。儀式的高潮是 H-men 攀爬木梯至樹頂（接近 Chaac 的天上倉庫），將盛滿水的葫蘆從高處打破。同時社群以玉米麵團與蜂蜜製作 Chaac 與 Yum Kaax 的形象，在儀式後分食。此儀式的結構與前哥倫布時期的馬雅 Chaac 祭典幾乎沒有變化——這是世界上持續時間最長的有記錄宗教儀式之一。
+最大的 Mam 叫 Yaluk，當時不在場。另外三位大 Mam 各自用雷電轟擊岩石，都失敗了。他們去請 Yaluk，他起先推說自己年老、讓年輕人去做，拒絕兩次後才答應。他先派啄木鳥敲遍岩石，找出最薄處，囑咐牠躲在岩稜後面、不要探頭。Yaluk 使盡全力擲出雷電，岩石應聲裂開。啄木鳥偏偏伸出頭，被碎石擊中流血，從此頭頂是紅色的。
+
+雷火燒到了玉米：原本全是白玉米，燒焦的變成紅色，燻黑的變成黃色。Yaluk 用力過度昏了過去，另外三位搶走白玉米。Yaluk 醒來只剩紅、黃玉米，他照樣種下，長得很好；三位的白玉米卻兩度不發芽。他們來問原因，Yaluk 仍在生氣，隨口說自己把種子在石灰水裡泡了三天。三人照做，勉強長出一些瘦弱的苗。玉米就這樣來到世上。
+
+### 後半：長滿作物的大樹
+
+Mam 把玉米交給人類耕種時，世上還沒有別的作物。後來有人在林中發現一棵高大的曼密果樹，枝上長著豆子、番薯、南瓜等各種蔬果，動物早就知道這棵樹。人們想取種子，便動手砍樹，但每到天黑總剩一小截，隔天砍痕全部復原。第三晚他們守在樹旁，看見動物撿起木屑，交給狐狸一片片放回原處。第四次他們日夜不停地砍，終於把樹放倒，取了果實種進田裡（pp. 134–135）。
+
+## 其他地區的說法
+
+- 基切地區：Peretti 整理指出，數則口傳故事說山貓、烏鴉、啄木鳥、狐狸、郊狼或切葉蟻發現玉米藏在山洞中，人們靠雷電劈開山。
+- 聖克魯斯韋拉帕斯 (Santa Cruz de Verapaz)：Peretti 轉述 Búcaro Moraya（1991）採錄的一則變體。太陽神帶走一位老人的女兒，後來託一個拉比納爾人看守她七年，再把她安置在山洞裡；她在洞中化為玉米。山貓和狐狸發現玉米粒，十三位雷神中最年輕的一位劈開岩石，人們因此得到玉米。
+- 馬姆人：Christenson 引民族誌指出，當地人稱某座山為 Paxil，說是跳蚤從窄縫帶出最早的玉米。
+- 皮皮爾人：Christenson 引述，最小的雨矮人劈開藏玉米的山（他寫作瓜地馬拉的皮皮爾人；所引 Schultze-Jena 1935 年著作記的是薩爾瓦多伊薩爾科一帶）。
+- 《波波爾·烏》：黃、白玉米來自帕希爾 (Paxil，「裂開」) 與卡亞拉 (Cayala)，由狐狸、郊狼、鸚鵡與烏鴉指路；這一段沒有寫雷電劈山。詳見[玉米人的創造](maize-people-creation.md)。
 
 ## 跨文化平行
 
-- **希臘：** Demeter 與 Persephone — 穀物女神因女兒被擄至冥界而讓大地荒蕪；Yum Kaax 的 Xibalba 藏身與 Demeter 的寒冬有象徵結構的平行性
-- **埃及：** Osiris — 玉米與豐收之神被殺後復活，與 Yum Kaax 的死亡（藏在冥界）與回歸（Chaac 的救援）共享「農業神的死亡-重生循環」
-- **日本：** 稻荷大明神 — 稻穀與豐收之神，與 Yum Kaax 的農業守護功能平行
-- **印加：** Inti 與 Pachamama — 太陽神（支持降雨）與大地母親（接受種子）的協作，類似 Chaac 與 Yum Kaax 的性別式合作
-- **印度：** Indra 與 Prithvi — 雷雨之神與大地女神的合作
+墨西哥中部也有從食糧之山取得玉米的故事。Martin 引 Bierhorst 的譯本，寫克察爾科亞特爾取出玉米、山由閃電劈開；Šprajc 則指出克察爾科亞特爾只是找到玉米，劈開山的是 Nanahuatl。兩種轉述對劈山者說法不一，但都與上述凱克奇故事同屬「藏糧於山石、由他力打開」的母題。
 
 ## 相關主題
 
-- 農業神話
-- 死亡與重生之神
-- 生態神話
+- [Chaac](../gods/Chaac.md)
+- [玉米人的創造](maize-people-creation.md)
 
-## 參考來源
+## 參考文獻
 
-- *Dresden Codex* — Chaac 圖表與降雨預測天文計算
-- Tozzer, Alfred M., *Landa's Relación de las Cosas de Yucatán* (1941) — 殖民時期 Chaac 儀式記錄
-- Taube, Karl, *The Major Gods of Ancient Yucatan* (1992) — Chaac 與 Yum Kaax 的功能分析
-- Freidel, David, Schele, Linda & Parker, Joy, *Maya Cosmos* (1993) — 馬雅宇宙宗教
+- Thompson, J. Eric. *Ethnology of the Mayas of Southern and Central British Honduras*. Field Museum of Natural History, 1930. pp. 132–136 及宗教章節。https://archive.org/details/ethnologyofmayas172thom
+- Martin, Simon. "Cacao in Ancient Maya Religion." In *Chocolate in Mesoamerica*, ed. Cameron L. McNeil, 154–183. University Press of Florida, 2006. https://www.mesoweb.com/about/martin/Martin_2006_Cacao.pdf
+- Peretti, Leda. "El origen del maíz en relación a los dos géneros y la creación de la tierra fértil en el mito de Tlaltecuhtli." *Indiana* 37.1 (2020): 7–31. https://journals.iai.spk-berlin.de/index.php/indiana/article/view/2726
+- Šprajc, Ivan. "The Venus-Rain-Maize Complex in the Mesoamerican World View: Part II." *Archaeoastronomy* 18 (*Journal for the History of Astronomy* 24, 1993). https://iaps.zrc-sazu.si/sites/default/files/Sprajc_Venus-rain-maize_part2.pdf
+- Christenson, Allen J., trans. *Popol Vuh: Sacred Book of the Quiché Maya People*. Mesoweb, 2007. 造人前的玉米發現一節及註 454。https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf

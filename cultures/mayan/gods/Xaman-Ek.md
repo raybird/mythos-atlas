@@ -2,47 +2,46 @@
 type: god
 culture: mayan
 layer: sourced
-verification: suspect
+verification: partial
+verified_on: 2027-01-01
 ---
-# 夏曼·埃克 (Xaman Ek / Chak Ek)
+# 夏曼·艾克 (Xaman Ek)
 
-- **文化：** 馬雅神話 (Mayan Mythology)
-- **職掌：** 北極星、旅行者守護、航海指引、商賈
-- **象徵：** 北極星、龜甲、旅行杖、螢火蟲
-- **顏色：** 黃色與白色
-- **聖獸：** 龜（因其緩慢但堅定的行進）
+- **文化：** 馬雅神話 (Maya Mythology)
+- **名稱：** 猶加敦語 xaman 指「北」，ek' 指「星」
+- **性質：** 以「北極星神」之名流傳，其根據主要是二十世紀初對抄本「C 神」的辨識，今日已受修正
 
 ## 概述
 
-夏曼·埃克（Xaman Ek，猶加敦馬雅語中意為「北方之星」；亦稱 Chak Ek，即「大星」）是馬雅神話中的北極星神。在馬雅天文學中，北極星因位於天空旋轉的中心點，被視為宇宙秩序的象徵——眾星環繞它運行，如同人間的朝聖者圍繞聖城。夏曼·埃克的形象常以一位揹負旅行袋、手持拐杖的長者出現——他頭戴一頂寬邊草帽，帽上裝飾北極星符號。
+通俗讀物常把夏曼·艾克寫成北極星之神，是旅人與商人的嚮導。這個形象和後古典期抄本裡一個猴臉般的神頭符號綁在一起，而那個辨識需要分開來看。
 
-由於北極星在赤道低緯度地區（馬雅地區位於北緯15-20度）的觀測特性——它懸於接近天頂的位置而非靠近地平線——馬雅人將夏曼·埃克視為「不移之星」與天界旅行者的最終目的地。他與其他星神的區別在於：他不掌管戰爭或命運，而僅僅指引正確的方向。
+## 名稱與形象的來歷
+
+考古學者莫利（Sylvanus G. Morley）的《The Ancient Maya》（1946 年初版；本頁核對的是 Brainerd 修訂的 1956 年第三版）有「Xaman Ek, God of the North Star (God C)」一節。書中把抄本裡的 C 神稱為夏曼·艾克，說他在三部抄本中出現 61 次，是抄本中第五常見的神；又說有一處稱他為「商人的嚮導」，商人也據說在路旁的祭壇向他焚柯巴香。該節沒有註明這兩個說法的出處。這個名稱與這些說法最早由誰提出，本頁沒有查證。
 
 ## 神話事蹟
 
-### 孤獨的北極星
+本頁沒有查到任何殖民時期或近代記錄下來、以夏曼·艾克為主角的神話故事。可以追查的是學者如何認識這個神。
 
-馬雅神話中，夏曼·埃克原本是地面上的旅行商人——他因誠實與樂於助人被眾神接入天界，化為北極星。從那天起，他永遠站在天空的中心，成為所有夜間旅行者與貿易商隊的標誌。在沒有指南針的時代，馬雅商人——特別是可可豆與黑曜石的長途貿易商——依靠夏曼·埃克穿越猶加敦半島的叢林。
+### 謝爾哈斯的 C 神
 
-### 與螢火蟲的契約
+德國學者謝爾哈斯（Paul Schellhas）為馬德里、德勒斯登、巴黎三部抄本的神祇用字母編號。他把其中面部有紋飾的一位稱為 C 神，承認無法把他對應到任何文獻記載的神，但推測他代表某個重要天體，「大概是北極星」。理由包括：C 神的頭有時環繞著光芒、出現在天象帶中，也出現在表示「北」的字裡。佛斯特曼（Förstemann）進一步把他擴大解釋為整個小熊座。謝爾哈斯本人也注意到難處：C 神同樣和其他三個方位一起出現。
 
-《奇蘭·巴蘭經文》記載一個美麗的傳說：夏曼·埃克曾與螢火蟲（Cocay）訂立契約——螢火蟲在夜間為地面上的旅人提供微光，而夏曼·埃克則在天空為螢火蟲指引歸途。如果旅人迷路了，他可以向夏曼·埃克祈禱，後者會派遣螢火蟲照亮正確的路。這就是為什麼馬雅人相信螢火蟲是「掉落的星星」。
+### 字符的重新解讀
 
-### 卡克奇克爾族的北極星祭祀
+C 神的頭形字符（湯普森編號 T1016）後來被另行解讀。林格爾（William M. Ringle）1988 年沿用巴特爾（Thomas Barthel）早先的建議，主張它讀作猶加敦語的 k'u（喬爾語 ch'u），意思是「神」「神聖」。按此說法，這個符號是標示超自然或神聖性質的記號和稱號，不能當成某一位特定神祇的名字。至於馬德里抄本裡用它寫「北」的少數例子，林格爾提出可能是書手疏忽，也可能是另一種寫法，未作定論。
 
-瓜地馬拉高地的卡克奇克爾族（Kaqchikel）保存了獨特的夏曼·埃克崇拜儀式。每年的冬至之夜，祭司在聖山頂上舉行「北星祭祀」——以一隻白色雄鹿獻祭，祈禱來年貿易繁榮、旅行平安。在殖民時期，天主教將夏曼·埃克與聖地亞哥（Santiago／聖雅各）融合——後者同樣是旅行者的守護聖人。
+### 路旁焚香的另一位神
 
-## 跨文化對應
+十六世紀蘭達（Diego de Landa）記下的旅人夜間焚香，祈求的是商人之神 Ek Chuah，不是北極星；詳見[艾克·楚瓦](ek-chuaj.md)。
 
-- **希臘—羅馬卡斯托爾與波魯克斯 (Castor & Pollux)**：雙子座作為航海守護星——但這是雙星而非北極星，功能上為海上的保護者
-- **北歐世界樹 (Yggdrasil) 的天頂概念**：世界樹的中心點是眾神的居所——與夏曼·埃克作為天界旋轉中心的象徵意義一致
-- **中國北斗七星與紫微星**：中國以北斗為車、紫微星（北極星）為天帝居所——被眾星環繞的「天之中樞」概念與馬雅對北極星的理解完全相同
-- **波利尼西亞航海星神**：波利尼西亞人同樣依靠星辰導航，但其主導星神（如 Sirius 與 Arcturus）隨季節改變位置，而馬雅強調北極星的恆定性
+## 相關神祇
 
-## 參考來源
+- **[艾克·楚瓦](ek-chuaj.md) (Ek Chuah)：** 蘭達記載中旅人祈求的神
 
-- 《奇蘭·巴蘭經文》（Chilam Balam of Chumayel），Ralph L. Roys 英譯本
-- 《德勒斯登手抄本》(Dresden Codex) 中的金星與星辰表
-- Anthony Aveni,《古馬雅天文學》(Skywatchers of Ancient Mexico), 1980
-- Mary Miller & Karl Taube,《古馬雅眾神與象徵》(An Illustrated Dictionary of the Gods and Symbols of Ancient Mexico and the Maya), 1993
-- Susan Milbrath,《馬雅王權天文學》(Star Gods of the Maya: Astronomy in Art, Folklore, and Calendars), 1999
+## 參考文獻
+
+- Schellhas, Paul. *Representation of Deities of the Maya Manuscripts*. Papers of the Peabody Museum, vol. 4, no. 1, 1904, "C. The God with the Ornamented Face". https://www.gutenberg.org/ebooks/18013
+- Ringle, William M. "Of Mice and Monkeys: The Value and Meaning of T1016, the God C Hieroglyph." *Research Reports on Ancient Maya Writing* 18 (1988): 1–22. https://www.mesoweb.com/bearc/cmr/RRAMW18.pdf
+- Morley, Sylvanus G. *The Ancient Maya*. 3rd ed., revised by George W. Brainerd. Stanford University Press, 1956.「Xaman Ek, God of the North Star (God C)」一節。https://archive.org/details/dli.ernet.507400
+- Landa, Diego de. *Relación de las cosas de Yucatán*. 旅人焚香的段落。https://archive.org/details/de-landa-diego.-relacion-de-las-cosas-de-yucatan-ocr-2002

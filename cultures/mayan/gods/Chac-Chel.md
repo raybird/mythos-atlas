@@ -2,56 +2,62 @@
 type: god
 culture: mayan
 layer: sourced
-verification: unverified
+verification: partial
+verified_on: 2027-01-01
 ---
 # 查克切爾 (Chac Chel / Goddess O)
 
 - **文化：** 馬雅神話 (Mayan Mythology)
-- **職掌：** 醫藥、助產、編織、洪水、衰老與重生
+- **職掌：** 接生、醫療、占卜、紡織、雨水與洪水
 
 ## 概述
 
-查克切爾（Chac Chel，馬雅語意為「紅色虹彩」或「大虹」）是馬雅神話中的老年女神，在德勒斯登手抄本（Dresden Codex）與馬德里手抄本（Madrid Codex）中以女神 O（Goddess O）的身份出現。她與伊克切爾（Ix Chel，年輕月神）構成月神的雙重面向——少女與老嫗、創造與毀滅、醫治與洪水。在馬雅宇宙論中，查克切爾司掌女性生命週期中的關鍵轉折：分娩的危險、疾病的療癒、織布機的韻律，以及洪水毀滅的不可預測性。
+查克切爾是後古典期抄本中的老年女神。德國學者 Schellhas 給她的編號是「女神 O」。名字按抄本圖文可讀作 Chak Chel；chak 是「紅」或「大」，chel 可解作「彩虹」，整個名字的意思仍有不同說法。
 
-查克切爾的外貌特徵極為鮮明——她通常被描繪為面部有皺紋、下頷鬆垂的年長女性，身著帶有交叉骨頭的裙子，手持有毒的水罐或紡錘。她頭頂常有蛇形頭飾，雙腳有時呈現鳥爪的形態——這些特徵共同傳達她跨越不同界域的力量。
+她常有紅色的身體、爪與尖牙，穿飾有交叉骨頭的裙子，頭上盤著蛇。陶貝（Karl Taube）等學者認為她就是 16 世紀猶加敦所稱的[伊希切爾](Ix-Chel.md)的老年相貌；通常與年輕的月亮女神分開看待。二手整理的說法並不一致：英文維基百科〈Chac Chel〉條目說伊希切爾是年輕的生育女神、查克切爾是她的老年相貌，〈Ixchel〉條目則說伊希切爾本身就是老年女神。
 
 ## 神話事蹟
 
-**洪水之罐**：在德勒斯登手抄本中，查克切爾傾倒手中的水罐，降下毀滅性的洪水。此洪水分別在四個方向以顏色標記——東方紅色、北方白色、西方黑色、南方黃色，對應馬雅宇宙的四象限結構。她傾倒的水罐象徵天空的裂口，雨水不再溫柔降下而是化為毀滅性的瀑布。查克切爾的洪水並非懲罰人類的道德譴責，而是在宇宙週期終結時必然發生的自然重整——此概念與北歐諸神黃昏、印度宇宙循環（Yuga）中的劫末洪水共享深層結構。
+抄本是曆書和占卜用書，沒有附上敘事文字版的故事。以下是圖像內容與學者的解讀。
 
-**編織與命運**：查克切爾是有名的編織女神，以紡錘與織布機交織出人類的命運之線。她編織的不僅是衣物與布匹，更是世界秩序本身的紋理。此角色使她與伊斯蘭教的時運女神曼娜特（Manat）、北歐的諾倫三女神（Norns）——烏爾德、薇兒丹蒂、詩蔻蒂——以及希臘的摩伊賴（Moirai）形成跨文化平行。編織作為命運的象徵出現在從北歐到東亞的眾多文明中——查克切爾以老年女性的身份承擔此角色，強調了命運的不可逆與接受性。
+### 《德勒斯登抄本》第 74 頁
 
-**醫藥與助產**：作為醫藥女神，查克切爾擁有草藥知識與接生的技能。馬雅產婦在分娩時向她祈禱——查克切爾被認為能讓胎兒在子宮中正確轉向，也同時掌管產後熱病的治療。她與中美洲的天然井（cenote）深度關聯——天然井中的紅色沉積物被認為是她的經血，具有治療與淨化的力量。
+天上的爬行類怪獸口中與身上傾瀉大水，老女神查克切爾倒持水罐。Velásquez García 描述同頁還有一位塗黑的神 L，手持兵器與長杖。這一頁常稱為「洪水頁」，有人讀作世界毀滅，也有人認為只是大雷雨或雨季的景象。
+
+### 其他場景
+
+- 《德勒斯登抄本》第 42 頁：一處坐在金字塔上，手持盛著神 C 面孔的鏡碗，解作占卜；另一處站在蛇上，髮間插著纏棉線的紡錘。
+- 《馬德里抄本》第 30 頁：藍色水流從她的胸部與腰胯湧出。
+- 圖倫（Tulum）壁畫：她研磨玉米；另一處哺育年幼的玉米神。
+
+### 接生
+
+古典期的「生育瓶」上，年老的美洲豹耳女神主持分娩，身邊的老婦頭戴紡織用具。陶貝以此把抄本女神 O 和醫藥接生的伊希切爾連起來。
+
+## 同一位神的多重面貌
+
+她既哺育、接生，也帶來水災與死亡的意象。把她單純叫作「毀滅女神」或「慈祥祖母」都只看到一半。彩虹在一些馬雅社群中被看作不祥之兆，這也是把名字解為「紅虹」的學者聯想到洪水的原因之一。
 
 ## 跨文化對應
 
-| 文化 | 對應神祇 | 共享特徵 |
-|------|---------|---------|
-| 希臘 | 赫拉（Hera，老年面向） | 掌管婦女生育、老年女性守護者 |
-| 北歐 | 諾倫三女神（Norns） | 紡織命運之線、世界樹下的編織者 |
-| 印度 | 卡莉（Kali，時間與毀滅） | 毀滅與重生雙重角色、不可阻擋的力量 |
-| 埃及 | 塞赫麥特（Sekhmet，戰爭與醫藥） | 同時掌管醫治與毀滅 |
-| 美索不達米亞 | 提亞瑪特（Tiamat，原始鹹水） | 原始洪水女神、宇宙創新的混沌力量 |
-| 中國 | 女媧（補天/洪水控制） | 女性創世力量、水界象徵中的控制與釋放 |
+英文維基百科提到，墨西哥中部的 Cihuacoatl、Tlazolteotl 等女神與她有相似之處。這是圖像與職能上的比較，本頁沒有查到兩者同源的證明。
 
 ## 相關神祇
 
-- **Ix Chel（伊克切爾）**：年輕月神，與 Chac Chel 為同一女神的雙重面向
-- **Itzamna（伊察姆納）**：創世之神，常與 Ix Chel／Chac Chel 成對出現
-- **Chaac（查克）**：雨神，與 Chac Chel 的洪水力量共同構成馬雅水循環的整體
-- **Bacab（巴卡布）**：四位撐天神，象徵宇宙四方向與四季，與 Chac Chel 的四色洪水相呼應
+- [伊希切爾](Ix-Chel.md)：一般認為是同一神在殖民時期的名字
+- [查克](Chaac.md)：雨神；Vail 與 Hernández 有專章以兩者解釋巴蘭坎切洞穴器物所涉的創造、豐饒與水
+- [伊察姆納](Itzamna.md)：抄本與文獻中的重要老年神
 
 ## 出現在
 
-- 德勒斯登手抄本（Dresden Codex）頁 40–43（洪水場景）
-- 馬德里手抄本（Madrid Codex）頁 70–75（醫藥與編織場景）
-- 馬雅古典期陶器繪畫（典型的神 O 形象）
-- 帕倫克（Palenque）的神廟浮雕中作為月神的老年顯現
+- 《德勒斯登抄本》第 42、74 頁
+- 《馬德里抄本》第 30 頁
+- 圖倫壁畫、奇琴伊察的浮雕
 
 ## 參考文獻
 
-- Taube, K. *The Major Gods of Ancient Yucatan*, 1992（對 Chac Chel 及其符號系統最完整的分析）
-- Coe, M. *The Maya*, 8th ed., 2015
-- Thompson, J.E.S. *Maya History and Religion*, 1970（中美洲女神信仰的奠基性研究）
-- De Anda, G. *Sacred Waters: The Cenote as a Ritual Space*, 2007
-- Schele, L. & Freidel, D. *A Forest of Kings*, 1990（馬雅王權與神靈體系）
+- Taube, Karl A. *The Major Gods of Ancient Yucatan*. Dumbarton Oaks, 1992.（未見原書，據維基百科轉述）
+- Vail, Gabrielle, and Christine Hernández. "Rain and Fertility Rituals in Postclassic Yucatan Featuring Chaak and Chak Chel." 收於 Geoffrey E. Braswell 編 *The Ancient Maya of Mexico*, Acumen, 2012（線上版 2014），pp. 285–305。（僅讀摘要：以抄本與壁畫解釋巴蘭坎切洞穴的器物組合）https://cambridge.org/core/books/ancient-maya-of-mexico/rain-and-fertility-rituals-in-postclassic-yucatan-featuring-chaak-and-chak-chel/BE50C8E2F526A941D5BE44264FD6F311
+- Velásquez García, Erik. "The Maya Flood Myth and the Decapitation of the Cosmic Caiman." *The PARI Journal* 7(1), 2006: 1–10（第 74 頁圖像描述）。https://www.mesoweb.com/pari/journal/archive/PARI0701.pdf
+- "Chac Chel." 英文維基百科（本頁抄本頁碼與圖像描述的主要依據）。https://en.wikipedia.org/wiki/Chac_Chel
+- "Ixchel." 英文維基百科。https://en.wikipedia.org/wiki/Ixchel
