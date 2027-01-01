@@ -3,7 +3,7 @@ type: god
 culture: incan
 layer: sourced
 verification: partial
-verified_on: 2026-12-31
+verified_on: 2027-01-01
 ---
 # Pachamama — 安地斯的大地之母
 
@@ -16,11 +16,11 @@ Pachamama 由克丘亞語與艾馬拉語通用的 pacha 和 mama 組成。pacha 
 
 ## 印加時代
 
-西班牙神父 Bernabé Cobo 在十七世紀記述安地斯宗教時，把大地列為農民敬奉的對象之一。印加國家祭祀以太陽、造物者等為重，對土地的供奉則深入村落與家戶的農事，因此帝國滅亡後仍能持續。
+西班牙神父 Bernabé Cobo 在十七世紀記述安地斯宗教時，把大地列為農民敬奉的對象之一。他說（第 13 卷第 7 章），人們常在田地中央立一塊長石，當作祭壇或她的像，在那裡祈求她看顧田地、使之肥沃；田地越肥沃，敬意越高。印加國家祭祀以太陽、造物者等為重，對土地的供奉則深入村落與家戶的農事，因此帝國滅亡後仍能持續。
 
 ## 當代祭儀
 
-在安地斯許多地方，人們飲 chicha 或酒之前先灑一點在地上。民族學者 Catherine Allen 在秘魯高地社群的研究指出，嚼食古柯葉前挑三片葉子吹氣，向大地與山神致意，是日常互惠關係的一部分：人接受土地的供養，也必須回敬。
+在安地斯許多地方，人們飲 chicha 或酒之前先灑一點在地上。厄瓜多的卡尼亞爾（Cañari）人稱大地母親為 Allpa Mama，六月 Inty Raymi 節慶中有向她祈求豐饒的儀式，以樂聲和她溝通。民族學者 Catherine Allen 在秘魯高地社群的研究指出，嚼食古柯葉前挑三片葉子吹氣，向大地與山神致意，是日常互惠關係的一部分：人接受土地的供養，也必須回敬。
 
 阿根廷西北部等地以 8 月 1 日為 Pachamama 的重要節日，稱為 corpachada。人們在地上挖穴，放入食物、飲料與古柯葉，感謝收成與牲畜繁衍，並祈求來年。八月是南半球冬末、播種之前，傳統上認為大地此時「張口」、需要餵養。
 
@@ -41,3 +41,4 @@ Pachamama 由克丘亞語與艾馬拉語通用的 pacha 和 mama 組成。pacha 
 - Cobo, Bernabé. *Inca Religion and Customs*. Translated by Roland Hamilton. University of Texas Press, 1990.
 - Allen, Catherine J. *The Hold Life Has: Coca and Cultural Identity in an Andean Community*. Smithsonian Institution Press, 1988.
 - 阿根廷文化部（Ministerio de Cultura de la Nación），"Celebración de la Pachamama: la cultura de ser parte de un todo".
+- Pauta-Ortiz, Patricia, Alexander Mansutti-Rodríguez y Diego Apolo. "Códigos sonoros en el ritual de fecundidad de la Allpa Mama en el Inty Raymi cañari en Ecuador." *Chungara* 52(4), 2020, pp. 671–682. https://www.chungara.cl/Vols/2020/52-4/12_PAUTA_ORTIZ_ET_AL.pdf

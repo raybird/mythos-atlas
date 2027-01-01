@@ -22,6 +22,8 @@ verified_on: 2027-01-01
 
 較明確的是詞義在殖民時代的轉變。16 世紀的編年史家謝薩·德·萊昂（Cieza de León）在《秘魯編年史》第二部敘述庫斯科被西班牙人進入後的情形時寫道，當地人目睹征服者的劣行，開始說這些人不是神之子，比 Supai 更壞，並解釋 Supai 是他們對魔鬼的稱呼。這條紀錄顯示，當時西班牙作者已把兩者當作對等詞。
 
+**加西拉索的三界：** 加西拉索 (Garcilaso de la Vega) 記印加的智者把宇宙分為三層：天上的 hanan pacha、人間的 hurin pacha，以及地下的 ucu pacha。善人死後上天受賞，惡人則往 ucu pacha，這裡又稱 supaypa huasin，他解釋為「魔鬼之家」，並拿基督教的地獄來比。這段記述同樣帶著殖民時期的基督教框架，文中沒有描述蘇帕伊如何統治那裡。
+
 **礦山中的地下主人：** 在玻利維亞的礦業社群，礦工向坑道中的地下主人獻上供品，祈求平安與礦脈。人類學家 June Nash 研究奧魯羅錫礦社區時記述了這類儀式，並把礦業與地下世界的祭祀週期同 Supay 觀念相連。礦工平日多以西班牙語的「舅舅／叔叔」（Tío）稱呼這位礦山之主，避免直呼帶有魔鬼含義的 supay；兩者關係在研究中並非毫無分歧。
 
 ## 跨文化對應
@@ -40,6 +42,7 @@ verified_on: 2027-01-01
 
 ## 參考文獻
 
+- De la Vega, Garcilaso. *First Part of the Royal Commentaries of the Yncas*. Trans. Clements R. Markham. Hakluyt Society, 1869–1871（原書 1609）. 第二卷第七章。
 - Cieza de León, Pedro de. *The Second Part of the Chronicle of Peru*. Trans. Clements R. Markham. Hakluyt Society, 1883.
 - Nash, June. *We Eat the Mines and the Mines Eat Us: Dependency and Exploitation in Bolivian Tin Mines*. Columbia University Press, 1979.
 - Ricard Lanata, Xavier. *Ladrones de sombra*. Institut français d'études andines, 2007.

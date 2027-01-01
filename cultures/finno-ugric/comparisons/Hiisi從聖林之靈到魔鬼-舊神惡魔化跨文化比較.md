@@ -52,7 +52,7 @@ Hiisi 的漂移揭示了惡魔化的三段語法：**保留詞形、更換指涉
 
 ### 三、敵人的實用性：惡魔化作為轉教技術
 
-新宗教需要一個**在地的對手**，否則教義中的撒旦對鄉民而言太過遙遠。基督教在波羅的海-芬蘭地區把 hiisi 收編為魔鬼的地方代理人，等於把抽象的神學鬥爭翻譯成具體的地理鬥爭——森林深處、沼澤邊緣、巨石堆下，皆是可指認的前線。斯拉夫林靈、波羅的海 Ragana（見本庫 [Ragana](../../baltic/gods/Ragana.md)）、印加 Supay（見本庫 [Supay 的冥界王國](../../incan/stories/supay-underworld-kingdom.md)）的遭遇同構：傳教不是在真空裡推銷新神，而是在舊神的地盤上**招聘敵人**。值得注意的是 Supay 案的「改名不徹底」：官方文件裡它是魔鬼，礦坑口人們照樣供養它——收編歸收編，實用歸實用，兩套帳本長期並行。
+新宗教需要一個**在地的對手**，否則教義中的撒旦對鄉民而言太過遙遠。基督教在波羅的海-芬蘭地區把 hiisi 收編為魔鬼的地方代理人，等於把抽象的神學鬥爭翻譯成具體的地理鬥爭——森林深處、沼澤邊緣、巨石堆下，皆是可指認的前線。斯拉夫林靈、波羅的海 Ragana（見本庫 [Ragana](../../baltic/gods/Ragana.md)）、印加 Supay（見本庫 [蘇帕伊](../../incan/gods/Supay.md)）的遭遇同構：傳教不是在真空裡推銷新神，而是在舊神的地盤上**招聘敵人**。值得注意的是 Supay 案的「改名不徹底」：官方文件裡它是魔鬼，礦坑口人們照樣供養它——收編歸收編，實用歸實用，兩套帳本長期並行。
 
 ### 四、反向復活：被貶者的重返舞台
 
@@ -67,7 +67,7 @@ Hiisi 的三層身分（聖地名、史詩對手、魔鬼罵名）完整示範�
 - 本庫 [Hiisi](../gods/Hiisi.md)、[Tapio](../gods/Tapio.md)（Hiisi 的仁慈對立面）、[Surma](../gods/Surma.md)、[Iku-Turso](../gods/Iku-Turso.md)、[Louhi](../gods/Louhi.md)
 - 本庫故事：[Hiisi 的麋鹿追獵](../stories/hiisi-elk-chase.md)、[Hiisi 的巨牛](../stories/hiisi-ox.md)
 - 本庫比較：[芬蘭森林神靈與跨文化自然崇拜比較](芬蘭森林神靈與跨文化自然崇拜比較.md)、[卡勒瓦拉與跨文化民族史詩比較](卡勒瓦拉與跨文化民族史詩比較.md)、[daeva 與 deva 的詞義倒轉](../../persian/comparisons/daeva-deva-inversion.md)
-- 跨文化：[Ragana](../../baltic/gods/Ragana.md)、[Supay 的冥界王國](../../incan/stories/supay-underworld-kingdom.md)、[潘](../../greek/gods/潘.md)
+- 跨文化：[Ragana](../../baltic/gods/Ragana.md)、[蘇帕伊](../../incan/gods/Supay.md)、[潘](../../greek/gods/潘.md)
 - 分析：[天魔地鬼：惡魔與邪靈比較](../../../analyses/demons-evil-spirits-comparative.md)、[驅蠅符與蒼蠅之主](../../../analyses/fly-averter-and-lord-of-flies-comparative.md)
 
 ## 延伸閱讀（AI 列出，未查證）

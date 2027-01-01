@@ -2,64 +2,54 @@
 type: god
 culture: incan
 layer: sourced
-verification: suspect
+verification: partial
+verified_on: 2027-01-01
 ---
-# 瓦里 (Huari / Wari) — 前印加創世神與戰神
+# 瓦里 (Huari / Guari) — 中部高地谷地農耕世系的始祖與神
 
-- **文化：** 印加神話 (Incan Mythology) / 瓦里前印加傳承
-- **職掌：** 至高神之戰士面向、部落創始者、宇宙力量之源
-- **象徵：** 美洲豹、鷹、戰爭棍棒、乾旱與暴雨
-- **聖地：** 瓦里帝國（Ayacucho 周邊）、Pikillaqta、Conchopata
-- **別名：** Wari（克丘亞語「神明祖先」）、Huarí、在某些地區與 Viracocha 混同
+- **文化：** 安地斯中部高地的地方信仰（殖民時期利馬大主教區，以卡哈坦博一帶的紀錄最詳細）
+- **職掌：** 最早的居民與開村者；田地、灌溉渠、水與糧食
+- **別名：** 西班牙文獻作 Huari 或 Guari
 
 ## 概述
 
-瓦里（Huari / Wari）是安地斯中部地區前印加時期的重要神靈，起源於瓦里文明（公元500-1000年，以秘魯 Ayacucho 為中心），並在後續的印加宗教體系中保留了重要的神話地位。學術界長期關注 Viracocha 與 Inti 在印加萬神殿中的至上位置，但 Huari 的信仰其實深植於安地斯山區的農民傳統之中——對於 Ayacucho 與 Cusco 周邊的農村社區而言，Huari 是比 Viracocha 更直接干預人類日常生活的神靈。
+瓦里（Huari）不是庫斯科印加國教的神。這個名稱主要見於十七世紀天主教會「根除偶像崇拜」行動留下的紀錄：傳教士與巡查官審問中部高地的村民，要找出並銷毀他們的瓦卡（huaca）與祖先遺體。紀錄中的瓦里，既指一類祖先與他們的後代族群，也指單一的神。這些文字出自要消滅該信仰的一方，證詞又是在審訊中取得的，閱讀時應一併考慮。
 
-在瓦里文明的宗教中，Huari 被視為宇宙的創造者與維持者，但他的特性與 Viracocha 截然不同：Viracocha 以智慧和文明教化為核心，Huari 則以力量、權威、戰鬥與自然力量的狂暴展現為特徵。Huari 的神格本質上是至高的宇宙雄性力量——他是未馴化的自然之力本身：地震是 Huari 的呼吸、乾旱是他的沉默、暴雨是他的憤怒。
+考古學上另有以阿亞庫喬（Ayacucho）附近遺址命名的瓦里（Wari）文化。本頁引用的殖民時期文獻沒有提到兩者的關係，名稱相同不能當作同一對象的證據。
 
-## 神話事蹟
+## 瓦里人與利亞夸斯人
 
-### Huari 創造瓦里文明
+阿里亞加（Pablo José de Arriaga）在 1621 年的《根除秘魯偶像崇拜》第 15 章建議，審問高地村民時先問他是利亞夸斯（Llacuaz）還是瓦里。瓦里指祖輩一直住在本村、不記得自己從外地遷來的人；利亞夸斯則是祖先從別處遷來的人，即使本人生在村中仍算外來者。利亞夸斯是外來者，瓦卡較少，特別敬奉祖先的遺體（malqui）；瓦里是開村者、土地原來的主人與最早的居民，瓦卡很多。兩邊各有自己的傳說，村中宗族之間常因此分派、不和。
 
-根據 Ayacucho 地區的口傳傳統，在大地尚未被人類安居之前，Huari 從安地斯山深處降臨。他以鷹的形態飛越山谷，以美洲豹的腳掌踏足山脈，在 Conchopata（今 Ayacucho 郊區）停下腳步。他以石頭建造了第一座城市——不是人類規模的房屋，而是以巨大石塊磊成的紀念性建築（今日瓦里遺址中可見的矩形巨石圍牆，被認為是 Huari 親手完成的工程）。
+法國學者杜維奧爾（Pierre Duviols）1973 年的論文把這組關係當作安地斯的一種二元結構來討論。人類學家薩洛蒙（Frank Salomon）依杜維奧爾的研究概述：瓦里世系與古老、農耕、定居、植物的豐饒相連；利亞夸斯世系自認是高原牧人的後代、「閃電的子女」，敬奉雷雨與雪峰的力量。兩者互相對立，也互相依存。
 
-Huari 從山頂呼喚第一批人類——他們從土壤中站起，是強壯的戰士與熟練的工匠。Huari 教他們如何以石頭建造、如何馴服美洲駝、如何以農業梯田養活大規模的人口。但與 Viracocha 的溫柔教導不同，Huari 是以嚴厲與絕對服從為前提的——不服從命令者會被 Huari 化為石像，至今矗立在 Ayacucho 的荒漠中（當地農民指認這些天然岩柱為「Huari 的懲罰」）。
+## 神話與祭祀
 
-### Huari 與 Viracocha 的衝突
+阿里亞加第 2 章記載，村民敬奉瓦里的房舍，說瓦里是當地最早的居民，而且是巨人；他們在耕田或蓋房時呼求瓦里，稱他是「力量之神」，請他把力氣借給自己。書中記各村巡查的部分也提到，有一尊沒有手臂的石造巨人，全身埋在土中、只露出頭部，名叫瓦里，又名查尼（Chani），村民常把嚼過的古柯葉放進它口中。
 
-印加神話的後期版本中保留了 Huari 與 Viracocha 之間一場宇宙性的鬥爭。當 Viracocha 以文明教化行走安地斯時，Huari 認為人類不應該被溫柔對待——他們應該通過鬥爭與磨練來證明自己的價值。Huari 試圖以一年的乾旱破壞 Viracocha 教導人類的農業文明，Viracocha 則以的的喀喀湖之水回應。二者在天地之間戰鬥——Viracocha 與 Inti 聯手，Huari 與 Illapa 的某個面向短暫結盟。最終 Viracocha 以智慧（而非武力）說服 Huari——人類同時需要嚴厲與慈愛才能成長——乾旱與降雨的循環自此被保留為宇宙秩序的一部分。
+卡哈坦博 1656 年的審訊紀錄由杜維奧爾整理出版。以下據格雷羅（Vidal Guerrero）與加萊斯（Iris Gareis）兩篇論文的引錄，本頁未見原書：
 
-這個神話本質上與波斯善惡二元論以及北歐神話中阿薩神族與華納神族的融合有結構相似性——不是絕對的善惡對抗，而是兩種不同宇宙原則的調和。Huari 代表嚴厲的父權與自然力量，Viracocha 代表智慧與教化——兩者共存於安地斯世界觀中，形成一種動態平衡。
+- 證人里馬欽（Domingo Rimachin）說，瓦里人是有鬍子的巨人，由太陽養育；利亞夸斯人則由閃電養育。
+- 主持祭儀的努納·喬皮斯（Domingo Nuna Chaupis）轉述前任的教導：在有印加人以前，瓦里神以有鬍子的西班牙老人模樣現身，把田地與水渠分給各村各派，並賜予糧食和水。「西班牙人模樣」顯然是殖民時代的說法。
+- 里馬欽又說，神有一張石座供他坐，他來的時候像一陣大風。
 
-### 印加之下的 Huari 轉化
+巡查官維加·巴桑（Estanislao de Vega Bazán）另有一段把瓦里寫成單一神格的記述：瓦里會變成人、蛇等多種形狀，尤其化為疾風，每天巡行並治理世界，對不敬奉、不服事他的人降下疾病、蛇等災害，給服事他的人生命與健康；傳教此說的人宣稱他是神，是大地的創造者。本頁未見原書，據格雷羅轉引文圖羅利（Venturoli 2011, p. 57）。
 
-當印加帝國在 15 世紀擴張至 Ayacucho 地區時，印加統治者並未消滅 Huari 的崇拜——而是將他納入新的帝國宗教體系中。Huari 被重新定義為 Viracocha 的一位地方性面向（類似於 Viracocha 的戰士化身），同時 Huari 的名稱被賦予了一個重要的政治意義——印加皇帝在巡視 Ayacucho 時，會進行 Huari 的祭祀，以宣告對前瓦里帝國領土的精神征服與合法繼承。Huari 大神廟的遺址至今仍可在 Ayacucho 郊外的瓦里考古區看見——以巨大的花崗岩塊壘砌而成，象徵 Huari 永恆的力量。
+審訊紀錄另記：
 
-## 跨文化對應
+- 神像被巡查官阿文達尼奧（Fernando de Avendaño）毀壞後，祭祀沒有停止；禱詞稱他為「被燒掉的父親」，向他求水、求田、求食物，並說自從他被燒，人們就挨餓。
 
-| 印加 Huari | 對應神祇 | 文化 | 共通點 |
-|-----------|---------|------|--------|
-| 嚴厲的至高神 | 宙斯（Zeus） | 希臘 | 至高父權、以雷電制裁不服從者 |
-| 自然力量之神 | 濕婆（Shiva） | 印度 | 毀滅與創造的雙重性、自然狂暴力量 |
-| 以石造物之神 | 普羅米修斯（Prometheus） | 希臘 | 以泥土/石材創造人類的先驅 |
-| 鷹+美洲豹形象 | 阿胡拉·馬茲達（Ahura Mazda）的 Fravashi | 波斯 | 以猛禽為象徵的至高神 |
-| 戰士與文明建立者 | 馬爾杜克（Marduk） | 美索不達米亞 | 戰勝混沌後建立文明秩序 |
+## 同名的歌舞
 
-Huari 的特殊性在於他既是至高神又是地方神、既是宇宙的創造者又是部落的守護者——這種「宏觀與微觀兼具」的特質在安地斯山區的神學中非常典型。
-
-## 相關神祇
-
-- **Viracocha（創世神）**：Huari 在宇宙層面的對手與後來融合的對象
-- **Inti（太陽神）**：Huari 在 Viracocha 衝突中的盟友反面
-- **Pachamama（大地之母）**：Huari 的力量與大地緊密連結
-- **Illapa（雷神）**：與 Huari 在部分功能上有重疊
-- **Supay（冥界之王）**：Huari 的地下對應，同樣代表不可馴服的自然力量
+莫利納（Cristóbal de Molina）與科博（Bernabé Cobo）記載，庫斯科貴族少年的成年禮中有一種稱為 huari 的歌舞（taqui）。本頁沒有查到它與高地瓦里神的關係。
 
 ## 參考文獻
 
-- Schreiber, K. (1992). *Wari Imperialism in Middle Horizon Peru*. Museum of Anthropology, University of Michigan.
-- Isbell, W.H. (2008). "Wari and Tiwanaku: International Identities in the Central Andean Middle Horizon." In *The Handbook of South American Archaeology*.
-- Dillehay, T.D. & Netherly, P. (1988). *La Frontera del Estado Inca*. 第六章——Huari 崇拜的地方延續。
-- Bastien, J.W. (1978). *Mountain of the Condor: Metaphor and Ritual in an Andean Ayllu*. West Publishing.
-- Urton, G. (1999). *Inca Myths*. University of Texas Press. 收錄 Huari-Viracocha 衝突的簡要記述。
+- Arriaga, Pablo José de. *Extirpacion de la idolatria del Piru*. Lima, 1621. Cap. II, XV，及各村巡查的記述。
+- Salomon, Frank. *At the Mountains' Altar: Anthropology of Religion in an Andean Community*. Routledge, 2017. Ch. 1.（據作者公開的第 1 章稿本）
+- Gareis, Iris. "Extirpación de idolatrías e identidad cultural en las sociedades andinas del Perú virreinal (siglo XVII)". *Boletín de Antropología* 18 (35), Universidad de Antioquia, 2004, pp. 262–282.
+- Guerrero, Vidal. "San Pedro de Huancarpata (Huari, Áncash): un caso de heterogeneidad a partir de tres deidades prehispánicas". *Diálogo Andino* 63, 2020.
+- Duviols, Pierre (ed.). *Procesos y visitas de idolatrías: Cajatambo, siglo XVII*. IFEA / Pontificia Universidad Católica del Perú, Lima, 2003.（未見原書，1656 年證詞據 Gareis 與 Guerrero 引錄）
+- Duviols, Pierre. "Huari y Llacuaz. Agricultores y pastores. Un dualismo prehispánico de oposición y complementaridad". *Revista del Museo Nacional* 39, Lima, 1973, pp. 153–191.（未見原文，據 Salomon 轉述）
+- Molina, Cristóbal de. "The Fables and Rites of the Yncas", in *Narratives of the Rites and Laws of the Yncas*, trans. Clements R. Markham. Hakluyt Society, 1873.
+- Cobo, Bernabé. *Historia del Nuevo Mundo*, libro XIII, cap. XXV.

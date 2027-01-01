@@ -19172,7 +19172,7 @@
  {
   "file": "cultures/incan/gods/Pachamama.md",
   "verdict": "fixed",
-  "reason": "改寫並刪除無據內容",
+  "reason": "改寫並刪除無據內容　2027-01-01 補入厄瓜多卡尼亞爾人的 Allpa Mama 與科博記的田中長石。",
   "replacement": "",
   "errors_found": [
    "「掌管地震」「時間母親」別名無據",
@@ -19194,11 +19194,22 @@
     "ref": "阿根廷文化部（Ministerio de Cultura de la Nación），\"Celebración de la Pachamama: la cultura de ser parte de un todo\".",
     "status": "added",
     "url": "https://www.cultura.gob.ar/celebracion-de-la-pachamama-la-cultura-de-ser-parte-de-un-todo-9312/"
+   },
+   {
+    "ref": "Chungara 52(4), 2020, 671–682（卡尼亞爾人的 Allpa Mama）",
+    "status": "開頁確認內容",
+    "url": ""
+   },
+   {
+    "ref": "Cobo, Bernabé. Historia del Nuevo Mundo, 第 13 卷第 7 章",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/historiadelnuev00espagoog"
    }
   ],
   "unsure": [
    "Cobo 具體章節未能核對；厄瓜多 2008 憲法條文依通行知識",
-   "Allen 書中古柯葉禮俗依通行知識，未開啟原書"
+   "Allen 書中古柯葉禮俗依通行知識，未開啟原書",
+   "原有的 Catherine Allen 內容與 Hamilton 英譯本次未重查"
   ],
   "batch": "round4"
  },
@@ -38018,7 +38029,7 @@
  {
   "file": "cultures/incan/gods/Supay.md",
   "verdict": "fixed",
-  "reason": "詞彙與殖民翻譯、礦區信仰有實據。",
+  "reason": "詞彙與殖民翻譯、礦區信仰有實據。　2027-01-01 補入加西拉索記的三界名稱。",
   "replacement": "",
   "errors_found": [
    "黑曜石宮殿、美洲豹守門、與 Inti 每夜爭戰、日蝕解釋無依據",
@@ -38044,10 +38055,16 @@
     "ref": "PUCP article on supay translation",
     "status": "search summary only; not listed on page",
     "url": "https://revistas.pucp.edu.pe/index.php/espinela/article/download/25816/24341"
+   },
+   {
+    "ref": "Garcilaso de la Vega. First Part of the Royal Commentaries of the Yncas, 第 2 卷第 7 章，Markham 英譯",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/firstpartofroyal01vega"
    }
   ],
   "unsure": [
-   "Nash 書中對 Supay 的具體敘述未讀原書"
+   "Nash 書中對 Supay 的具體敘述未讀原書",
+   "同頁原有的 Taylor、Duviols 等轉述與 Nash 內容本次未重查"
   ],
   "batch": "AA-suspect-2027-01-01"
  },
@@ -47443,5 +47460,1151 @@
    "十世紀酒杯詩例依 Azamian 引述"
   ],
   "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/incan/gods/Mama-Coca.md",
+  "verdict": "fixed",
+  "reason": "保留為古柯主題唯一頁面；改寫為托雷多調查的女子化古柯傳說、阿里亞加的 Cocamama 聖物、科博與加西拉索的供獻和用途。H1 不變。",
+  "replacement": "",
+  "errors_found": [
+   "太陽光芒生出女神、翠綠肌膚與左右半身無依據",
+   "九月節慶、古柯鋪路迎信使、Inti Raymi 皇帝嚼第一片葉無依據",
+   "天主教聖母持古柯枝無依據",
+   "跨文化對應表空泛",
+   "Cocamama 實為聖物／傳說女子，不是國家女神"
+  ],
+  "refs": [
+   {
+    "ref": "Arriaga 1621, caps. II, IV",
+    "status": "開頁確認內容（本機全文）",
+    "url": ""
+   },
+   {
+    "ref": "Cobo, Historia, lib. XIII caps. XVIII, XXII, XXXIV",
+    "status": "開頁確認內容（本機全文）",
+    "url": ""
+   },
+   {
+    "ref": "Garcilaso (Markham), VIII.15",
+    "status": "開頁確認內容（本機全文）",
+    "url": ""
+   },
+   {
+    "ref": "Santoni & Torres, La coca",
+    "status": "開頁確認內容；刊物與年份未查到",
+    "url": "https://www.edisalta.ar/ANTROPO/coca.pdf"
+   },
+   {
+    "ref": "Allen 1988",
+    "status": "removed：未讀原書，改寫後未使用",
+    "url": ""
+   },
+   {
+    "ref": "Plowman 1984",
+    "status": "removed：未查證，未使用",
+    "url": ""
+   },
+   {
+    "ref": "安地斯民族植物學記錄",
+    "status": "removed：非書目",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "1571 年尤卡伊供詞只經 Santoni 與 Torres（轉引 Rostworowski 1973）引用，未見 Levillier 原書",
+   "macoca／mamacoca 的讀法未核對原刊本"
+  ],
+  "batch": "AF-incan-2027-01-01"
+ },
+ {
+  "file": "cultures/incan/stories/mama-coca-origin.md",
+  "verdict": "withdraw",
+  "reason": "核心情節（Inti 造女神、與農夫成婚生子、被召回）為編造，且與史料中的女子被剖半傳說相反；同一主題併入改寫後的 gods/Mama-Coca。",
+  "replacement": "cultures/incan/gods/Mama-Coca.md",
+  "errors_found": [
+   "愛情與犧牲情節無出處",
+   "「秘魯國家文化研究院檔案 1985」無法證實",
+   "Cobo 卷四第十四章的引用無依據",
+   "Gayomart 生大黃等跨文化對應扭曲"
+  ],
+  "refs": [
+   {
+    "ref": "Mortimer 1901",
+    "status": "removed：未使用",
+    "url": ""
+   },
+   {
+    "ref": "1985 田野檔案",
+    "status": "removed：查無",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AF-incan-2027-01-01"
+ },
+ {
+  "file": "cultures/incan/gods/Mama-Allpa.md",
+  "verdict": "withdraw",
+  "reason": "本機史料（阿里亞加、科博、莫利納等）沒有這個神名；網路上只找到神話網站的短條目與一個自動生成百科對爭議手稿（Exsul immeritus）的轉述。不足以成頁。",
+  "replacement": "cultures/incan/gods/Pachamama.md",
+  "errors_found": [
+   "Vilcanota 播種起源、與 Pachamama 的梯田約定、「Mama Allpa 的腳印」儀式均無出處",
+   "稱各村都有其祭壇、usnu 屬 Pachamama 均無依據"
+  ],
+  "refs": [
+   {
+    "ref": "godchecker MAMA-ALLPA",
+    "status": "僅搜尋摘要，不可當來源",
+    "url": "https://godchecker.com/inca-mythology/MAMA-ALLPA"
+   },
+   {
+    "ref": "Allen、Gose、Silverblatt、Bastien、Garcilaso 卷五",
+    "status": "removed：沒有支持此神的內容",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AF-incan-2027-01-01"
+ },
+ {
+  "file": "cultures/incan/stories/origin-of-quinoa.md",
+  "verdict": "fixed",
+  "reason": "原情節全刪，改為有採錄的「上天的狐狸」故事（Itier 1997），含玻利維亞藜麥版本（Métraux 1934，經 Itier 轉述）。檔名與 H1 不變。",
+  "replacement": "",
+  "errors_found": [
+   "天神之女化藜麥、老隱者撒種、與玉米神聖婚姻無依據",
+   "Andre《Mama Kinuwa》論文查無支持，刪除",
+   "「chisiya mama」、驛遞食物等說法刪除"
+  ],
+  "refs": [
+   {
+    "ref": "Itier 1997, BIFEA 26(3):307–346",
+    "status": "開頁確認內容（頁面影像 pp.307–311, 320–327）",
+    "url": "https://www.redalyc.org/pdf/126/12626302.pdf"
+   },
+   {
+    "ref": "Cobo, Historia, lib. IV cap. V",
+    "status": "開頁確認內容（本機全文）",
+    "url": ""
+   },
+   {
+    "ref": "Garcilaso (Markham), VIII.9",
+    "status": "開頁確認內容（本機全文）",
+    "url": ""
+   },
+   {
+    "ref": "Andre 1985",
+    "status": "removed：疑虛構",
+    "url": ""
+   },
+   {
+    "ref": "Urton 1999 Inca Myths",
+    "status": "removed：未查證，未使用",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "星星女子版本只見 earthstoriez.com 轉述，未見 Quispe Chambi 的原刊",
+   "Métraux 1934 原文未見"
+  ],
+  "batch": "AF-incan-2027-01-01"
+ },
+ {
+  "file": "cultures/incan/stories/Pachamama與人類的契約.md",
+  "verdict": "withdraw",
+  "reason": "Tika 立約故事查無採錄；八月祭儀已由 gods/Pachamama 涵蓋。　查證時留下的材料：科博《新大陸史》第 13 卷第 7 章：人們敬拜大地，稱 Pachamama，在田地中央立一塊長石作為她的祭壇或像，向她祈求守護與肥沃田地；田越肥沃，敬意越高。gods/Pachamama.md 目前未寫。",
+  "replacement": "cultures/incan/gods/Pachamama.md",
+  "errors_found": [
+   "Tika、44 天祈禱、三誡無出處",
+   "Viracocha Inca 時代版圖由哥倫比亞到智利的說法錯誤"
+  ],
+  "refs": [
+   {
+    "ref": "Allen 2002、Bastien 1985、Sillar 2000、Garcilaso、Cobo（原頁）",
+    "status": "removed：不支持該故事",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AF-incan-2027-01-01"
+ },
+ {
+  "file": "cultures/incan/stories/pachamama-coropuna.md",
+  "verdict": "fixed",
+  "reason": "原爭水故事全刪；改寫為科羅普納的神諭與亡靈之鄉。H1 改為「科羅普納 (Coropuna)——雪峰神諭與亡靈之鄉」，檔名不改（檔名仍含 pachamama，主 session 可考慮是否更名）。",
+  "replacement": "",
+  "errors_found": [
+   "Pachamama 與 Coropuna 爭水、美洲獅傳話、Mutuy 調解儀式、金銀祭壇均無出處",
+   "「考古證實該神話」錯誤"
+  ],
+  "refs": [
+   {
+    "ref": "Cieza (Markham 1883), ch. XXVIII",
+    "status": "開頁確認內容（本機全文）",
+    "url": ""
+   },
+   {
+    "ref": "Guaman Poma f.273[275]",
+    "status": "開頁確認內容",
+    "url": "https://poma.kb.dk/permalink/2006/poma/275/es/text/"
+   },
+   {
+    "ref": "Garcilaso (Markham), III.9",
+    "status": "開頁確認內容（本機全文）",
+    "url": ""
+   },
+   {
+    "ref": "Salcamayhua (Markham 1873)",
+    "status": "開頁確認內容（本機全文）",
+    "url": ""
+   },
+   {
+    "ref": "Valderrama & Escalante 1980",
+    "status": "開頁確認內容；卷期頁碼據搜尋結果",
+    "url": "https://revistas.pucp.edu.pe/index.php/debatesensociologia/article/view/6827"
+   },
+   {
+    "ref": "Ziółkowski 2008",
+    "status": "搜尋確認書目，未讀內文",
+    "url": ""
+   },
+   {
+    "ref": "Reinhard 2005、Salomon & Urioste 1991、「現代民族誌儀式記錄」",
+    "status": "removed：不支持原內容",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Ziółkowski 該章未讀內文（頁面已註明）；末頁 159 未查到佐證"
+  ],
+  "batch": "AF-incan-2027-01-01"
+ },
+ {
+  "file": "cultures/incan/gods/Chasca.md",
+  "verdict": "fixed",
+  "reason": "金星 Chasca 有加西拉索記載；重寫為太陽侍從與星廳。H1 由「印加曙光與金星女神」改為「印加的金星」。",
+  "replacement": "",
+  "errors_found": [
+   "Inti 光暈與月光結合誕生為編造並假掛加西拉索",
+   "Chasca Quyllur 成年儀式、調解 Inti 與 Illapa、與 Mama Coca 重疊均無據",
+   "希臘/埃及等對應失實（伊西斯與金星等）"
+  ],
+  "refs": [
+   {
+    "ref": "Garcilaso, Royal Commentaries, Markham 譯, Hakluyt 1869–71",
+    "status": "開頁確認內容（本機全文 inc/src）",
+    "url": ""
+   },
+   {
+    "ref": "Cobo, Historia del Nuevo Mundo, Sevilla 1890–95, 第十三卷",
+    "status": "開頁確認內容（本機掃描全文）",
+    "url": ""
+   },
+   {
+    "ref": "Urton 1981；Bauer & Dearborn 1995；Zuidema 1982",
+    "status": "removed：未讀，正文無內容依賴",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "佚名耶穌會士書的作者與年代有爭議",
+   "pp. 138、142、178 與奧古斯丁報告 p. 42 的頁碼依掃描文字頁眉判定，未開頁面影像"
+  ],
+  "batch": "AF-incan-2027-01-01"
+ },
+ {
+  "file": "cultures/incan/stories/inti-mamaquilla-separation.md",
+  "verdict": "withdraw",
+  "reason": "日月原本並照、Pachamama 求夜、協議與露水眼淚均無出處，且假掛《王家述評》與維拉科查雙生說。　查證時留下的材料：日月爭輝（Sarmiento 第七章太陽撒灰）已寫入 Mama-Quilla 與 Inti",
+  "replacement": "cultures/incan/gods/Mama-Quilla.md",
+  "errors_found": [
+   "分離神話整體查無；月食、日食段落混入編造"
+  ],
+  "refs": [
+   {
+    "ref": "De la Vega 卷二（無此情節）",
+    "status": "removed：未查得支持本頁內容或僅為充數",
+    "url": ""
+   },
+   {
+    "ref": "Urton 1999；Zuidema 1964；安地斯口傳傳統",
+    "status": "removed：未查得支持本頁內容或僅為充數",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AF-incan-2027-01-01"
+ },
+ {
+  "file": "cultures/incan/stories/IntiRaymi的起源.md",
+  "verdict": "fixed",
+  "reason": "起源故事（人類忘祭、太陽離去）查無；祭典本身記載豐富，且清單中沒有其他專頁，改寫為祭典頁。H1 改為「Inti Raymi——庫斯科的太陽祭」。",
+  "replacement": "",
+  "errors_found": [
+   "遺忘與太陽回歸故事、Viracocha 對話、女祭司見淚為編造",
+   "三天全國齋戒不得生育等細節混雜",
+   "皇帝金鋤頭翻土、聖約翰節延續無據"
+  ],
+  "refs": [
+   {
+    "ref": "Garcilaso, Royal Commentaries, Markham 譯, Hakluyt 1869–71",
+    "status": "開頁確認內容（本機全文 inc/src）",
+    "url": ""
+   },
+   {
+    "ref": "Cobo, Historia del Nuevo Mundo, Sevilla 1890–95, 第十三卷",
+    "status": "開頁確認內容（本機掃描全文）",
+    "url": ""
+   },
+   {
+    "ref": "Molina, Fables and Rites, Markham 1873",
+    "status": "開頁確認內容",
+    "url": "https://www.gutenberg.org/ebooks/79927"
+   },
+   {
+    "ref": "Sarmiento, History of the Incas, Markham 1907",
+    "status": "開頁確認內容",
+    "url": ""
+   },
+   {
+    "ref": "Andina, Inti Raymi 報導",
+    "status": "開頁確認內容",
+    "url": "https://andina.pe/agencia/noticia-en-consiste-inti-raymi-cual-es-su-historia-y-que-lugares-cusco-ocurre-989247.aspx"
+   },
+   {
+    "ref": "Plutarch, Numa 9",
+    "status": "搜尋確認內容摘要，未開頁（僅跨文化對應一句）",
+    "url": "https://lexundria.com/plut_num/9/prr"
+   },
+   {
+    "ref": "Zuidema 1964；Bauer & Dearborn 1995",
+    "status": "removed：未查得支持本頁內容或僅為充數",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "1944 年重演細節僅據 Andina 通訊社報導（本次未重查）"
+  ],
+  "batch": "AF-incan-2027-01-01"
+ },
+ {
+  "file": "cultures/incan/stories/Capac-Raymi-origin.md",
+  "verdict": "fixed",
+  "reason": "Cápac Raymi 是十二月成年禮大祭，依科博、莫利納重寫。H1 改為「卡帕克·拉伊米——十二月的成年大祭」。",
+  "replacement": "",
+  "errors_found": [
+   "誤作六月冬至太陽祭、改編為聖體節",
+   "太陽穿冥界戰 Supay、熄聖火與鏡火敘事套他文化"
+  ],
+  "refs": [
+   {
+    "ref": "Cobo, Historia del Nuevo Mundo, Sevilla 1890–95, 第十三卷",
+    "status": "開頁確認內容（本機掃描全文）",
+    "url": ""
+   },
+   {
+    "ref": "Molina, Fables and Rites, Markham 1873",
+    "status": "開頁確認內容",
+    "url": "https://www.gutenberg.org/ebooks/79927"
+   },
+   {
+    "ref": "Sarmiento, History of the Incas, Markham 1907",
+    "status": "開頁確認內容",
+    "url": ""
+   },
+   {
+    "ref": "Garcilaso, Royal Commentaries, Markham 譯, Hakluyt 1869–71",
+    "status": "開頁確認內容（本機全文 inc/src）",
+    "url": ""
+   },
+   {
+    "ref": "Zuidema 1964；「安地斯天文考古學」",
+    "status": "removed：未查得支持本頁內容或僅為充數",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AF-incan-2027-01-01"
+ },
+ {
+  "file": "cultures/incan/gods/Mama-Cocha.md",
+  "verdict": "fixed",
+  "reason": "海的敬拜有加西拉索、科博、阿里亞加記載。",
+  "replacement": "",
+  "errors_found": [
+   "Viracocha 影子分離、四元素之母、三禁令、海鳥海豚、海鹽拭嬰、Mama Cocha 節均無據",
+   "媽祖/Tiamat 等對應刪除"
+  ],
+  "refs": [
+   {
+    "ref": "Garcilaso, Royal Commentaries, Markham 譯, Hakluyt 1869–71",
+    "status": "開頁確認內容（本機全文 inc/src）",
+    "url": ""
+   },
+   {
+    "ref": "Cobo, Historia del Nuevo Mundo, Sevilla 1890–95, 第十三卷",
+    "status": "開頁確認內容（本機掃描全文）",
+    "url": ""
+   },
+   {
+    "ref": "Arriaga, La extirpación de la idolatría del Pirú, 1621",
+    "status": "開頁確認內容",
+    "url": ""
+   },
+   {
+    "ref": "Ávila, Huarochiri 敘述, Markham 1873",
+    "status": "開頁確認內容",
+    "url": ""
+   },
+   {
+    "ref": "Molina, Fables and Rites, Markham 1873",
+    "status": "開頁確認內容",
+    "url": "https://www.gutenberg.org/ebooks/79927"
+   },
+   {
+    "ref": "Zuidema 1964；Allen 2002；Rostworowski 1988",
+    "status": "removed：未查得支持本頁內容或僅為充數",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "卡韋略·巴爾博亞的敬拜記述未見原書，僅據 Civallero 2022 網頁轉述",
+   "祭壇圖的水體讀作海是 Fink 的詮釋；Fink 文用審查者下載的本機 PDF 核對",
+   "圖的年代只寫十七世紀初"
+  ],
+  "batch": "AF-incan-2027-01-01"
+ },
+ {
+  "file": "cultures/incan/gods/Mama-Nina.md",
+  "verdict": "withdraw",
+  "reason": "所查早期史料與學術來源中沒有名為 Mama Nina 的火神；只見於現代網站與維基百科（引通俗書）。本機史料只有名為 Nina 的祭火石盆瓦卡。　查證時留下的材料：科博第十三卷：Nina 石火盆瓦卡與祭火規定、加西拉索凹面鏡取新火，均已寫入 Inti.md",
+  "replacement": "cultures/incan/gods/Inti.md",
+  "errors_found": [
+   "Viracocha 毛孔迸火、與 Inti 爭光、帕查庫特克時巫女平火山、Nina Raymi、婚禮分火均無據"
+  ],
+  "refs": [
+   {
+    "ref": "Wikipedia Mama Qucha（四元素之母引 Issitt & Main 2014）",
+    "status": "開頁確認內容，未採用",
+    "url": "https://en.wikipedia.org/wiki/Mama_Qucha"
+   },
+   {
+    "ref": "Urton 1999；Platt 1983；Reinhard 1985",
+    "status": "removed：未查得支持本頁內容或僅為充數",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AF-incan-2027-01-01"
+ },
+ {
+  "file": "cultures/incan/gods/Inti.md",
+  "verdict": "fixed",
+  "reason": "依科博、加西拉索、薩米恩托重寫；H1 不變。併入 Nina 火盆。",
+  "replacement": "",
+  "errors_found": [
+   "黃金戰車、與 Supay 交鋒、忘祭起源神話、融合聖母升天節、普塔對應、馬丘比丘聖殿等刪除"
+  ],
+  "refs": [
+   {
+    "ref": "Garcilaso, Royal Commentaries, Markham 譯, Hakluyt 1869–71",
+    "status": "開頁確認內容（本機全文 inc/src）",
+    "url": ""
+   },
+   {
+    "ref": "Cobo, Historia del Nuevo Mundo, Sevilla 1890–95, 第十三卷",
+    "status": "開頁確認內容（本機掃描全文）",
+    "url": ""
+   },
+   {
+    "ref": "Sarmiento, History of the Incas, Markham 1907",
+    "status": "開頁確認內容",
+    "url": ""
+   },
+   {
+    "ref": "Molina, Fables and Rites, Markham 1873",
+    "status": "開頁確認內容",
+    "url": "https://www.gutenberg.org/ebooks/79927"
+   },
+   {
+    "ref": "Urton 1999；Zuidema 1964；Bauer 1998",
+    "status": "removed：未查得支持本頁內容或僅為充數",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "佚名耶穌會士書的作者與年代有爭議"
+  ],
+  "batch": "AF-incan-2027-01-01"
+ },
+ {
+  "file": "cultures/incan/gods/Mama-Quilla.md",
+  "verdict": "fixed",
+  "reason": "依加西拉索、科博、薩米恩托、阿里亞加重寫。",
+  "replacement": "",
+  "errors_found": [
+   "月神制定 29.5 天曆法、怪物來自 Supay、撒玉米粉誘離、初潮隔離、月相農事、皇后主持月亮殿等刪除"
+  ],
+  "refs": [
+   {
+    "ref": "Garcilaso, Royal Commentaries, Markham 譯, Hakluyt 1869–71",
+    "status": "開頁確認內容（本機全文 inc/src）",
+    "url": ""
+   },
+   {
+    "ref": "Cobo, Historia del Nuevo Mundo, Sevilla 1890–95, 第十三卷",
+    "status": "開頁確認內容（本機掃描全文）",
+    "url": ""
+   },
+   {
+    "ref": "Sarmiento, History of the Incas, Markham 1907",
+    "status": "開頁確認內容",
+    "url": ""
+   },
+   {
+    "ref": "Arriaga, La extirpación de la idolatría del Pirú, 1621",
+    "status": "開頁確認內容",
+    "url": ""
+   },
+   {
+    "ref": "Molina, Fables and Rites, Markham 1873",
+    "status": "開頁確認內容",
+    "url": "https://www.gutenberg.org/ebooks/79927"
+   },
+   {
+    "ref": "Silverblatt, Moon, Sun, and Witches, 1987",
+    "status": "搜尋確認書目，未讀內文",
+    "url": "https://press.princeton.edu/books/ebook/9781400843343/moon-sun-and-witches"
+   },
+   {
+    "ref": "Garcilaso 西文版（Wikisource，狐狸抱月段；Markham 譯本略去）",
+    "status": "開頁確認內容",
+    "url": "https://es.wikisource.org/wiki/Historia_general_del_Per%C3%BA,_o_Comentarios_reales_de_los_incas_(Tomo_I)/Cap%C3%ADtulo_XLIX"
+   },
+   {
+    "ref": "Urton 1999；Allen 1988",
+    "status": "removed：未查得支持本頁內容或僅為充數",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Silverblatt 1987 未讀原書",
+   "佚名耶穌會士書的作者與年代有爭議"
+  ],
+  "batch": "AF-incan-2027-01-01"
+ },
+ {
+  "file": "cultures/incan/stories/huatyacuri.md",
+  "verdict": "fixed",
+  "reason": "依《瓦羅奇里手稿》第 5 章重寫",
+  "replacement": "",
+  "errors_found": [
+   "移山、建渠、與神跳舞三試煉為編造",
+   "漏掉狐狸對話、治病、實際的比試（歌舞飲酒、雪衣、獅皮、蓋屋、變鹿）",
+   "章次誤作第 11–13 章",
+   "村長女兒說服、八天婚禮、結尾顯神等均無依據",
+   "跨文化對應表無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Dioses y hombres de Huarochirí，Arguedas 西譯，1966",
+    "status": "開頁確認內容（archive.org 掃描文字）",
+    "url": "https://archive.org/details/ManuscritoDeHuarochiriJMArguedasCompleto"
+   },
+   {
+    "ref": "Taylor, Ritos y tradiciones de Huarochirí, IEP/IFEA, 1987",
+    "status": "開頁確認內容（archive.org 掃描文字，抽查第 5、6、16、22 章相關段落）",
+    "url": "https://archive.org/details/taylor-g-ritos-y-tradiciones-de-huarochiri"
+   },
+   {
+    "ref": "Ávila 摘述，Markham, Narratives of the Rites and Laws of the Yncas, 1873",
+    "status": "開頁確認內容（本機掃描文字，第 5 章）",
+    "url": "https://archive.org/details/narrativesofrite00moli"
+   },
+   {
+    "ref": "Duviols 1969 'Huatyacuri: Un mythe andin'（查無，疑似編造）",
+    "status": "removed：與本頁改寫內容無關或未讀、無法確認支持內容",
+    "url": ""
+   },
+   {
+    "ref": "Itier 2008（疑似編造，未另行搜尋確認）",
+    "status": "removed：與本頁改寫內容無關或未讀、無法確認支持內容",
+    "url": ""
+   },
+   {
+    "ref": "Urton, Inca Myths",
+    "status": "removed：與本頁改寫內容無關或未讀、無法確認支持內容",
+    "url": ""
+   },
+   {
+    "ref": "Brosseder, The Power of Huacas",
+    "status": "removed：與本頁改寫內容無關或未讀、無法確認支持內容",
+    "url": ""
+   },
+   {
+    "ref": "Salomon & Urioste 1991（未讀內文）",
+    "status": "removed：與本頁改寫內容無關或未讀、無法確認支持內容",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AF-incan-2027-01-01"
+ },
+ {
+  "file": "cultures/incan/gods/Pariacaca.md",
+  "verdict": "fixed",
+  "reason": "依手稿第 1、5–9、16、23 章重寫；H1 原作『印加創世洪水與水源之神』有誤，改為『瓦羅奇里的山神』",
+  "replacement": "",
+  "errors_found": [
+   "女子 Quisca 拾柴、禿鷹投五色蛋、金銀銅蛋對應五兄弟為編造",
+   "化閃電穿耳撕頰、瓦亞略化美洲豹為編造",
+   "爭吵者石化為編造（實為丘基蘇索化石）",
+   "教人釀玉米酒的情節無依據",
+   "稱印加創世神"
+  ],
+  "refs": [
+   {
+    "ref": "Dioses y hombres de Huarochirí，Arguedas 西譯，1966",
+    "status": "開頁確認內容（archive.org 掃描文字）",
+    "url": "https://archive.org/details/ManuscritoDeHuarochiriJMArguedasCompleto"
+   },
+   {
+    "ref": "Taylor, Ritos y tradiciones de Huarochirí, IEP/IFEA, 1987",
+    "status": "開頁確認內容（archive.org 掃描文字，抽查第 5、6、16、22 章相關段落）",
+    "url": "https://archive.org/details/taylor-g-ritos-y-tradiciones-de-huarochiri"
+   },
+   {
+    "ref": "Ávila 摘述，Markham, Narratives of the Rites and Laws of the Yncas, 1873",
+    "status": "開頁確認內容（本機掃描文字，第 5 章）",
+    "url": "https://archive.org/details/narrativesofrite00moli"
+   },
+   {
+    "ref": "Salomon & Urioste 1991（未讀內文）",
+    "status": "removed：與本頁改寫內容無關或未讀、無法確認支持內容",
+    "url": ""
+   },
+   {
+    "ref": "Spalding 1984",
+    "status": "removed：與本頁改寫內容無關或未讀、無法確認支持內容",
+    "url": ""
+   },
+   {
+    "ref": "Duviols 1977",
+    "status": "removed：與本頁改寫內容無關或未讀、無法確認支持內容",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AF-incan-2027-01-01"
+ },
+ {
+  "file": "cultures/incan/gods/Vichama.md",
+  "verdict": "fixed",
+  "reason": "主題真實（卡蘭查），整頁依出處重寫",
+  "replacement": "",
+  "errors_found": [
+   "誤稱出自《瓦羅奇里手稿》",
+   "誤稱帕查卡馬克之子（實為太陽之子、帕查卡馬克的兄弟）",
+   "巨人殺母、盡滅巨人、旱災、冬季獻祭、魚類象徵均為編造",
+   "跨文化對應無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Calancha, Coronica moralizada, 1638, 第 2 卷第 19 章",
+    "status": "開頁確認內容（本機掃描文字，約第 412–415 頁）",
+    "url": ""
+   },
+   {
+    "ref": "Eeckhout, Relatos míticos y prácticas rituales en Pachacamac, BIFEA 33(1), 2004",
+    "status": "開頁確認內容",
+    "url": "https://journals.openedition.org/bifea/5786"
+   },
+   {
+    "ref": "Salomon & Urioste 1991",
+    "status": "removed：與本頁改寫內容無關或未讀、無法確認支持內容",
+    "url": ""
+   },
+   {
+    "ref": "Urton 1999",
+    "status": "removed：與本頁改寫內容無關或未讀、無法確認支持內容",
+    "url": ""
+   },
+   {
+    "ref": "Arguedas 1966（手稿無 Vichama）",
+    "status": "removed：與本頁改寫內容無關或未讀、無法確認支持內容",
+    "url": ""
+   },
+   {
+    "ref": "Taylor 1987（手稿無 Vichama）",
+    "status": "removed：與本頁改寫內容無關或未讀、無法確認支持內容",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "特魯埃爾版本未讀杜維奧斯刊本，只據埃克豪特摘述"
+  ],
+  "batch": "AF-incan-2027-01-01"
+ },
+ {
+  "file": "cultures/incan/gods/Pachacamac.md",
+  "verdict": "fixed",
+  "reason": "重寫；H1 簡化為『帕查卡馬克 (Pachacamac)』；康的交替與維查馬只摘要並連到專頁",
+  "replacement": "",
+  "errors_found": [
+   "撕裂妻子化為魚群（混淆：卡蘭查是殺維查馬之母；手稿撒魚的是庫尼拉亞）",
+   "帕查庫特克親訪遇地震、1533 年大地震、地震占卜系統、rijchariy 均無依據",
+   "遺址位置與『瓦里文化主神』等概括"
+  ],
+  "refs": [
+   {
+    "ref": "Cieza, 第二部第 58 章（Markham 1883 英譯）",
+    "status": "開頁確認內容（本機掃描文字）",
+    "url": ""
+   },
+   {
+    "ref": "Garcilaso, 第 6 卷第 30–31 章",
+    "status": "開頁確認內容（本機 Markham 英譯掃描文字，抽讀相關段落）",
+    "url": ""
+   },
+   {
+    "ref": "Hernando Pizarro 書信 1533",
+    "status": "開頁確認內容（網頁英譯節錄）",
+    "url": "https://faculty.chass.ncsu.edu/slatta/hi216/documents/pizarro.htm"
+   },
+   {
+    "ref": "Dioses y hombres de Huarochirí，Arguedas 西譯，1966",
+    "status": "開頁確認內容（archive.org 掃描文字）",
+    "url": "https://archive.org/details/ManuscritoDeHuarochiriJMArguedasCompleto"
+   },
+   {
+    "ref": "Calancha, Coronica moralizada, 1638, 第 2 卷第 19 章",
+    "status": "開頁確認內容（本機掃描文字，約第 412–415 頁）",
+    "url": ""
+   },
+   {
+    "ref": "Eeckhout, Relatos míticos y prácticas rituales en Pachacamac, BIFEA 33(1), 2004",
+    "status": "開頁確認內容",
+    "url": "https://journals.openedition.org/bifea/5786"
+   },
+   {
+    "ref": "Sepúlveda et al. 2020, PLOS ONE",
+    "status": "開頁確認內容",
+    "url": "https://doi.org/10.1371/journal.pone.0226244"
+   },
+   {
+    "ref": "Rostworowski, Los Ayarmaca（與本題無關）",
+    "status": "removed：與本頁改寫內容無關或未讀、無法確認支持內容",
+    "url": ""
+   },
+   {
+    "ref": "Eeckhout 1999 BAR（未讀；所列書名出版社未查證）",
+    "status": "removed：與本頁改寫內容無關或未讀、無法確認支持內容",
+    "url": ""
+   },
+   {
+    "ref": "Shimada 1991（書目寫法有誤：為 Uhle 1903 重印本）",
+    "status": "removed：與本頁改寫內容無關或未讀、無法確認支持內容",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "埃斯特特打碎神像一事只據塞普爾韋達等人引述（頁面已註明）"
+  ],
+  "batch": "AF-incan-2027-01-01"
+ },
+ {
+  "file": "cultures/incan/stories/kon-vs-pachacamac.md",
+  "verdict": "fixed",
+  "reason": "依戈馬拉與薩拉特重寫",
+  "replacement": "",
+  "errors_found": [
+   "蘆葦藤蔓造人、暴雨對 puquios 鬥法、梯田、火與種子、厄爾尼諾之約均為編造",
+   "神廟原為康的露天祭壇無依據",
+   "稱帕查卡馬克把人變成狐狸、山獅（薩拉特為鳥、猴、貓、熊、獅、鸚鵡）",
+   "經濟模式分析與跨文化表無依據"
+  ],
+  "refs": [
+   {
+    "ref": "López de Gómara, Historia general de las Indias, 第 122 章",
+    "status": "開頁確認內容",
+    "url": "https://www.biblioteca-antologica.org/es/wp-content/uploads/2018/03/LOPEZ-DE-GOMARA-Historia-General-de-las-Indias.pdf"
+   },
+   {
+    "ref": "Zárate 1555, 第 1 卷第 10 章",
+    "status": "開頁確認內容（archive.org 掃描文字）",
+    "url": "https://archive.org/details/zaratea.d.1555.historiadeldescubrimientoyconquistadelperuconlascosasnaturalesque"
+   },
+   {
+    "ref": "Eeckhout, Relatos míticos y prácticas rituales en Pachacamac, BIFEA 33(1), 2004",
+    "status": "開頁確認內容",
+    "url": "https://journals.openedition.org/bifea/5786"
+   },
+   {
+    "ref": "Salomon & Urioste 1991",
+    "status": "removed：與本頁改寫內容無關或未讀、無法確認支持內容",
+    "url": ""
+   },
+   {
+    "ref": "Rostworowski 1983（未讀）",
+    "status": "removed：與本頁改寫內容無關或未讀、無法確認支持內容",
+    "url": ""
+   },
+   {
+    "ref": "Patterson 1991",
+    "status": "removed：與本頁改寫內容無關或未讀、無法確認支持內容",
+    "url": ""
+   },
+   {
+    "ref": "Shimada 1994（講莫切）",
+    "status": "removed：與本頁改寫內容無關或未讀、無法確認支持內容",
+    "url": ""
+   },
+   {
+    "ref": "Garcilaso（本頁情節非出自該書）",
+    "status": "removed：與本頁改寫內容無關或未讀、無法確認支持內容",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AF-incan-2027-01-01"
+ },
+ {
+  "file": "cultures/incan/gods/Huari.md",
+  "verdict": "fixed",
+  "reason": "原頁的創城、與 Viracocha 大戰、印加皇帝巡祭全屬編造。改寫為十七世紀根除偶像崇拜紀錄中的 Huari（與 Llacuaz 相對的農耕祖先與神）。H1 由『瓦里 (Huari / Wari) — 前印加創世神與戰神』改為『瓦里 (Huari / Guari) — 中部高地谷地農耕世系的始祖與神』。catalog/索引需更新。",
+  "replacement": "",
+  "errors_found": [
+   "Ayacucho 口傳創城、石像懲罰：查無",
+   "Huari 與 Viracocha 乾旱大戰、Illapa 結盟：查無",
+   "印加皇帝祭祀、Huari 大神廟：查無",
+   "把 Wari 考古文化的神寫成此名",
+   "跨文化對應表（宙斯、濕婆等）無據",
+   "書目（Urton Inca Myths 收錄衝突、Dillehay & Netherly 第六章等）與內容不符"
+  ],
+  "refs": [
+   {
+    "ref": "Arriaga 1621, Cap. II, XV 與巡查記述",
+    "status": "開頁確認內容（本機掃描文字）",
+    "url": ""
+   },
+   {
+    "ref": "Salomon, At the Mountains' Altar, ch.1",
+    "status": "開頁確認內容（作者公開稿本）",
+    "url": "https://www.anthropology.wisc.edu/wp-content/uploads/2018/01/Approved-Ms_Salomon-AT-MTN-ALTAR-Ch.1-Single-nest-pdf-FOR-ONLINE-USE-.pdf"
+   },
+   {
+    "ref": "Gareis 2004",
+    "status": "開頁確認內容",
+    "url": "https://www.redalyc.org/pdf/557/55703514.pdf"
+   },
+   {
+    "ref": "Guerrero 2020",
+    "status": "開頁確認內容",
+    "url": "https://scielo.conicyt.cl/scielo.php?pid=S0719-26812020000300037&script=sci_arttext_plus&tlng=es"
+   },
+   {
+    "ref": "Duviols 1973",
+    "status": "搜尋確認書目，未讀內文",
+    "url": ""
+   },
+   {
+    "ref": "Molina（Markham 1873）",
+    "status": "開頁確認內容（本機）",
+    "url": ""
+   },
+   {
+    "ref": "Cobo libro XIII",
+    "status": "開頁確認內容（本機）",
+    "url": ""
+   },
+   {
+    "ref": "Schreiber 1992",
+    "status": "removed：Wari 考古，與本頁無關",
+    "url": ""
+   },
+   {
+    "ref": "Isbell 2008",
+    "status": "removed：同上",
+    "url": ""
+   },
+   {
+    "ref": "Dillehay & Netherly 1988",
+    "status": "removed：不支持內容",
+    "url": ""
+   },
+   {
+    "ref": "Bastien 1978",
+    "status": "removed：不支持內容",
+    "url": ""
+   },
+   {
+    "ref": "Urton 1999",
+    "status": "removed：未見支持內容",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "1656 年審訊證詞未見 Duviols 原書，據 Gareis、Guerrero 引錄",
+   "維加·巴桑記述僅據 Guerrero 轉引 Venturoli",
+   "Salomon 章節用公開稿本"
+  ],
+  "batch": "AF-incan-2027-01-01"
+ },
+ {
+  "file": "cultures/incan/stories/圖帕克尤潘基的遠航.md",
+  "verdict": "fixed",
+  "reason": "改以 Sarmiento 第 46 章為主。H1 由『圖帕克尤潘基的遠航：太平洋上的黃金群島』改為『…：南海上的兩座島』。",
+  "replacement": "",
+  "errors_found": [
+   "主要出處寫成 Garcilaso，實為 Sarmiento（Garcilaso 英譯本中只見 Markham 引 Balboa 的註）",
+   "稱 Sarmiento 存疑，實則正面記述；存疑的是 Balboa",
+   "Garcilaso 親見島上老者、銅杖存於太陽神廟：虛構",
+   "百艘至兩百艘筏、紅髮白膚俘虜、Spondylus 清單、艦隊損失：Sarmiento 無",
+   "十二筆參考文獻多與內容無關，Ioannidis 雞骨條目張冠李戴"
+  ],
+  "refs": [
+   {
+    "ref": "Sarmiento, Markham 1907, ch. XLVI",
+    "status": "開頁確認內容（本機）",
+    "url": ""
+   },
+   {
+    "ref": "Cabello Balboa 1586",
+    "status": "開頁確認內容（法譯轉英譯網頁）",
+    "url": "https://whalesite.org/galapagos/1580_Balboa_Colecci%C3%B3n_ENG.htm"
+   },
+   {
+    "ref": "Civallero 2022",
+    "status": "開頁確認內容",
+    "url": "https://galapagueana.darwinfoundation.org/en/history/hist003.html"
+   },
+   {
+    "ref": "Anderson et al. 2016",
+    "status": "搜尋確認書目與摘要，未讀全文",
+    "url": "https://eprints.whiterose.ac.uk/id/eprint/159894/"
+   },
+   {
+    "ref": "Garcilaso, Comentarios Reales",
+    "status": "removed：不記此事",
+    "url": ""
+   },
+   {
+    "ref": "Cobo 1653",
+    "status": "removed：未查到相關記述",
+    "url": ""
+   },
+   {
+    "ref": "Rowe 1946; D'Altroy 2002; Bauer 1992; Heyerdahl 1952, 1947; Yen 1974; Ioannidis 2014; Paulsen; 中譯本",
+    "status": "removed：未查證或與內容不符",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "穆魯阿的記述僅據 Civallero 英文轉引",
+   "巴爾博亞據 19 世紀法譯與網路英譯，未見西班牙文本",
+   "海爾達爾的主張僅據 Anderson 等人摘要"
+  ],
+  "batch": "AF-incan-2027-01-01"
+ },
+ {
+  "file": "cultures/incan/gods/Urcaguary.md",
+  "verdict": "fixed",
+  "reason": "改寫為瓦馬丘科奧斯定會士報告的 Uscaiguai 及名稱流變。H1 改為『烏斯卡伊瓜伊 (Uscaiguai／Urcaguay) — 瓦馬丘科的財富之蛇』，索引/catalog 需更新。",
+  "replacement": "",
+  "errors_found": [
+   "美洲豹、翡翠、金尾、礦工祭典、波托西母脈、跨文化對應表：查無，全刪",
+   "把瓦馬丘科地方信仰寫成印加國教",
+   "書目 Garcilaso、Berthelot、Tandeter 不支持此神"
+  ],
+  "refs": [
+   {
+    "ref": "Relación ... agustinos, CDI t. III (1865), p. 39",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/coleccindedocume03crde"
+   },
+   {
+    "ref": "Ternaux-Compans 1840, p. 106",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/recueildedocume00amergoog"
+   },
+   {
+    "ref": "Müller 1855, p. 366",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/geschichtederam00mlgoog"
+   },
+   {
+    "ref": "Réville 1884, p. 199",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/lecturesonorigi00rv"
+   },
+   {
+    "ref": "es.wikipedia Urcaguary",
+    "status": "開頁確認內容（僅在正文述及，不列書目）",
+    "url": "https://es.wikipedia.org/wiki/Urcaguary"
+   }
+  ],
+  "unsure": [
+   "Uscaiguai 改拼為 Urcaguai 的環節未查清（Müller 引的 Lacroix 未查到原書）",
+   "西班牙文維基所引《拉魯斯神話百科》未見原書"
+  ],
+  "batch": "AF-incan-2027-01-01"
+ },
+ {
+  "file": "cultures/incan/stories/supay-underworld-kingdom.md",
+  "verdict": "withdraw",
+  "reason": "核心情節（黑暗分離、三層迷宮、三問審判、日夜戰鬥）編造，且主題與已查證的 gods/Supay.md 重複。　查證時留下的材料：Garcilaso《王家述評》第 2 卷第 7 章：智者 (amautas) 相信靈魂不滅；分 hanan pacha（善人所往）、hurin pacha（人世）、ucu pacha（惡人所往），後者又稱 supaypa huasin『魔鬼之家』；來世仍是有身體的生活，善者安逸、惡者受病苦勞累。作者有基督教化傾向。Supay.md 未寫，可補。",
+  "replacement": "cultures/incan/gods/Supay.md",
+  "errors_found": [
+   "Supay 為 Viracocha 分離的黑暗、三層迷宮、三問審判、輪迴：編造",
+   "Taylor 1980 BIFEA 論文題名未確認"
+  ],
+  "refs": [
+   {
+    "ref": "Garcilaso, Comentarios Reales, lib. II cap. VII",
+    "status": "開頁確認內容（本機 Markham 英譯）",
+    "url": ""
+   },
+   {
+    "ref": "Urton 1999; MacCormack 1991; Cobo libro XIII; Taylor 1980",
+    "status": "removed：本頁撤下，未逐一查證",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AF-incan-2027-01-01"
+ },
+ {
+  "file": "cultures/incan/stories/quipu-origin.md",
+  "verdict": "withdraw",
+  "reason": "查不到結繩起源神話；Yachay Wasi 夢授故事虛構（yachay wasi 意為學堂）。沒有專講結繩的已查證資料頁，替代頁只能用文化總覽（未提結繩）。　查證時留下的材料：結繩的史實（清單內無頁面可放）：Cieza《編年史》第二部第 11–12 章 quipucamayoc 與帳目；Garcilaso《王家述評》第 6 卷結繩官以繩結與顏色配合詩歌保存歷史；Sarmiento 第 9 章稱以結與顏色記數與大事；科博第 12 卷記以結繩查出六年前命案嚮導的事例。",
+  "replacement": "cultures/incan/stories/yaravi-cradle-song.md",
+  "errors_found": [
+   "牧羊女 Yachay Wasi、Mama Ocllo 夢授、滿月同步結繩：虛構",
+   "《印加記：第一位印加裔歷史學家》中譯本與 Salomon 1976 等書目可疑"
+  ],
+  "refs": [
+   {
+    "ref": "Cieza 第二部、Garcilaso、Sarmiento、Cobo",
+    "status": "開頁確認內容（本機，章次除科博事例外未逐章核對）",
+    "url": ""
+   },
+   {
+    "ref": "原頁六筆書目",
+    "status": "removed：本頁撤下，未逐一查證",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AF-incan-2027-01-01"
+ },
+ {
+  "file": "cultures/incan/stories/yaravi-cradle-song.md",
+  "verdict": "fixed",
+  "reason": "改寫為加西拉索 II.27 的天上持罐公主與哈拉威詩歌史料。H1 改為『哈拉威與天上的持罐公主』，索引/catalog 需更新。",
+  "replacement": "",
+  "errors_found": [
+   "Yaravilla 與 Wayna Inti 故事、自造克丘亞歌詞、傳播史、Urton 田野筆記：查無",
+   "Olsen 的 Warao 研究與安地斯無關",
+   "跨文化對應無據"
+  ],
+  "refs": [
+   {
+    "ref": "Garcilaso lib. II cap. XXVII; lib. VI caps. VIII–IX (Markham)",
+    "status": "開頁確認內容（本機）",
+    "url": ""
+   },
+   {
+    "ref": "Molina, Markham 1873, p. 52",
+    "status": "開頁確認內容（本機）",
+    "url": ""
+   },
+   {
+    "ref": "Cieza 第二部 chs. XI–XII (Markham 1883)",
+    "status": "開頁確認內容（本機）",
+    "url": ""
+   },
+   {
+    "ref": "原頁五筆書目",
+    "status": "removed：與新內容無關或查無",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "詩與情歌據 Markham 英譯及其附的克丘亞語（掃描文字），未核對西班牙文初版",
+   "瓦雷拉手稿僅經加西拉索轉述"
+  ],
+  "batch": "AF-incan-2027-01-01"
+ },
+ {
+  "file": "cultures/incan/gods/Kon.md",
+  "verdict": "fixed",
+  "reason": "原頁與改寫後的 stories/kon-vs-pachacamac.md 矛盾，且多處無依據；依戈馬拉、薩拉特重寫。H1 原稱「印加前萬神殿中的風雨創世神」無依據，改為「康 (Kon)：海岸傳說中的創造者」。Oculate Being 與康的關聯查不到具名學者主張，未寫。",
+  "replacement": "",
+  "errors_found": [
+   "以藤蔓與蘆葦造人、海中魚類為食",
+   "與維拉科查為兄弟、別名 Kon Tiqui Viracocha",
+   "巴爾博亞記康只要敬意",
+   "聖嬰現象時以暴風雨回到海岸",
+   "稱為風雨之神、沒有固定神廟",
+   "漁獵經濟被農業取代的解釋",
+   "跨文化對應表"
+  ],
+  "refs": [
+   {
+    "ref": "López de Gómara, Historia general de las Indias, cap. 122",
+    "status": "開頁確認內容",
+    "url": "https://www.biblioteca-antologica.org/es/wp-content/uploads/2018/03/LOPEZ-DE-GOMARA-Historia-General-de-las-Indias.pdf"
+   },
+   {
+    "ref": "Zárate 1555, lib. I, cap. X",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/zaratea.d.1555.historiadeldescubrimientoyconquistadelperuconlascosasnaturalesque"
+   },
+   {
+    "ref": "Rivero y Tschudi, Antigüedades peruanas, 1851, pp. 143–144",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/antigedadesperu00rivegoog"
+   },
+   {
+    "ref": "Eeckhout 2004",
+    "status": "開頁確認內容",
+    "url": "https://journals.openedition.org/bifea/5786"
+   },
+   {
+    "ref": "Cabello de Balboa, Miscelánea Antártica",
+    "status": "removed：支持不了原頁說法",
+    "url": ""
+   },
+   {
+    "ref": "Molina, Relación de las fábulas y ritos",
+    "status": "removed：未查到支持本頁的康記載",
+    "url": ""
+   },
+   {
+    "ref": "Cieza de León, Crónica del Perú",
+    "status": "removed：未查到支持本頁的康記載",
+    "url": ""
+   },
+   {
+    "ref": "Rostworowski, Estructuras andinas del poder",
+    "status": "removed：未讀",
+    "url": ""
+   },
+   {
+    "ref": "Salomon & Urioste 1991",
+    "status": "removed：本頁內容不依此書",
+    "url": ""
+   },
+   {
+    "ref": "Garcilaso, Royal Commentaries",
+    "status": "removed：本頁內容不依此書",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "里韋羅與楚迪版本沒有交代出處（頁面已註明）",
+   "埃克豪特關於 Con 詞根只是名稱觀察（頁面已註明）"
+  ],
+  "batch": "AF-incan-2027-01-01"
  }
 ]

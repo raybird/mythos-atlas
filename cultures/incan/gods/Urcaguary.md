@@ -2,57 +2,42 @@
 type: god
 culture: incan
 layer: sourced
-verification: suspect
+verification: partial
+verified_on: 2027-01-01
 ---
-# 烏爾卡瓜里 (Urcaguary / Urcaguay)
+# 烏斯卡伊瓜伊 (Uscaiguai／Urcaguay) — 瓦馬丘科的財富之蛇
 
-- **文化：** 印加神話 (Incan Mythology)
-- **職掌：** 地下寶藏之神、礦物守護、冶金庇護
+- **文化：** 安地斯北部高地瓦馬丘科（Huamachuco）的地方信仰，印加統治時期；不是庫斯科的印加國教
+- **所求：** 致富
+- **別名：** Uscaiguai（十六世紀西班牙文報告）；Urcaguai、Urcaguay、Urcaguary（十九世紀以後的著作與現代網站）
 
 ## 概述
 
-烏爾卡瓜里（Urcaguary，克丘亞語可能源自「urqu」山與「huay」物，意為「山中之物」）是印加神話中掌管地下寶藏、礦物與冶金的神祇。在印加人將金屬視為太陽眼淚的宗教觀念下，Urcaguary 被賦予守護地球內部一切貴重礦物的神聖職責——黃金（Inti 的汗水）、白銀（Mama Quilla 的眼淚）、銅（用於實用器具）與翡翠（神聖寶石）均在他的管轄之下。Urcaguary 的形象通常被描繪為一頭巨大的美洲豹（或蛇與美洲豹的混合體），頭部鑲嵌著翡翠寶石，尾巴由純金鑄造，背脊上嵌滿銀鱗——象徵大地深處蘊藏的豐饒礦藏。他的雙眼射出光芒，能在最黑暗的地下隧道中照亮道路。
+這條蛇最早見於約 1560 年奧古斯丁會（Agustinos）傳教士關於秘魯宗教與儀式的報告，主要記的是他們在瓦馬丘科一帶根除地方信仰時所見所聞，原文名稱是 Uscaiguai。傳教士要消滅這些信仰，因此把蛇直接寫成化身的魔鬼。本頁沒有查到另一份獨立的早期記載。
 
-## 神話事蹟
+今天常見的名字 Urcaguary，以及「印加神話的地下寶藏之神」一類說法，是這段記載經過多次轉譯、轉述後的面貌。
 
-### 地下世界的財富守護者
+## 瓦馬丘科的記載
 
-Urcaguary 居住在 Uku Pacha（地下世界）的金色洞穴中，該洞穴的牆壁以純金與銀礦鋪成，地面覆蓋翠綠的翡翠。他在這裡守護從創世以來所有被埋入地下的寶藏——包括印加帝國在修築神廟與宮殿時獻祭給大地的金屬供品。與 Supay（冥界之王）不同，Urcaguary 並非統治亡者的神靈，而是專注於非生物的地下寶藏——礦物、寶石與金屬——因此他與礦工、冶金匠以及金屬工藝師的關聯最為密切。
+報告先提到，印加王的建築上大多畫有很大的蛇，當地人到那時仍在畫；據說兩條蛇是印加王的徽記，執筆的修士本人在庫斯科和瓦馬丘科的許多驛舍（tambo）見過。接著才敘述瓦馬丘科人的說法：
 
-### 礦工的保護者與考驗者
+從前，統治全境的印加王手下將領恰科奇馬（Chacochima）率大軍駐在瓦馬丘科時，魔鬼化成一條蛇出現。見過的人說，牠像人的大腿那麼粗，身上有毛，頭像鹿頭；身體極長，即使在平地上，從蛇頭處也看不到蛇尾。人們稱牠 Uscaiguai。牠尾部帶著幾個黃金小匣，當地人為了致富而向牠行禮敬拜，之後大肆歡慶，說已經拜過自己的主和神，從此會富有。
 
-印加礦工在進入坑道前必須向 Urcaguary 獻祭古柯葉、契查酒與少量金粉。他們相信 Urcaguary 既可能引導他們走向富礦脈，也可能設下陷阱懲罰貪婪的開採者——傳說中 Urcaguary 在坑道中設置「虛幻的黃金」，使貪婪的礦工跟隨假礦脈深入地下而迷路；只有懷著敬意與感恩之心的人，才能找到真正的礦藏。在印加帝國的金礦區（如 Carabaya 省），礦工在每月的新月之夜舉行 Urcaguary 祭典，將精美的金屬工藝品埋入採礦坑口作為回報。
+後來蛇再度現身，說自己要升到天上。在場各族的人看著牠在空中盤旋而上，直到消失不見。修士說，他為了查看各人說法是否一致而問過許多人，大家講的都相同。為紀念這件事，當地人舉行盛大的節慶與遊戲；傳教士認定這是偶像崇拜，強力禁止並廢除了它，也不准人們再畫蛇。
 
-### 殖民時期的轉變
+報告裡的蛇最後去了天上。這段文字沒有說牠住在地下，也沒有提到礦坑、礦工或看守寶藏；與財富的關聯，是尾上的金匣和人們求富的敬拜。
 
-西班牙殖民者到來後，Urcaguary 的崇拜並未消失但呈現雙重面貌——一方面他被天主教會貶為異教魔鬼，另一方面殖民者對於印加金屬工藝的精湛感到驚嘆，間接承認了 Urcaguary 所象徵的冶金智慧。在波托西銀礦的傳說中，Urcaguary 被描述為一頭在銀礦深處守護「母脈」（Veta Madre，最豐饒的銀礦脈）的黃金美洲豹——礦工相信只要 Urcaguary 還在守護礦脈，波托西的銀產量就不會枯竭。
+## 名稱與形象的變化
 
-## 跨文化對應
+- **1840 年法譯本：** 泰爾諾－孔龐（Henri Ternaux-Compans）把這份報告譯成法文，名字仍作 Uscaiguai。尾上的黃金小匣變成「金鈴」，蛇改為出現在將軍面前，並加上「印地安人因此視牠為財富之神」的表述。
+- **1855 年德文著作：** 繆勒（J. G. Müller）的《美洲原始宗教史》寫作 Urcaguai，稱牠是以蛇的形象呈現的財富之神，尾上有金色小鏈；比大腿還粗、頭似鹿、向主帥現身、盤旋回天等情節都還在。他在段末列的出處是赫雷斯、加西拉索與拉克魯瓦（Lacroix），沒有列泰爾諾。名字究竟在哪一步改拼，本頁沒有查清。
+- **1884 年英譯講座：** 雷維爾（Albert Réville）的希伯特講座寫作 Urcaguay，稱之為「地下寶藏之神」：一條尾上有小金鏈、頭上有鹿角般犄角的大蛇。瓦馬丘科的地點、兩次現身和升天都不見了。
 
-| 文化 | 對應神祇 | 共通點 |
-|------|----------|--------|
-| 希臘神話 | 普路托斯（Plutus） | 財富之神、地下資源 |
-| 北歐神話 | 安德瓦里（Andvari） | 侏儒寶藏守護者、黃金詛咒 |
-| 中國神話 | 五顯／趙公明 | 財神、礦藏守護 |
-| 斯拉夫神話 | 地精（Skarbnik） | 地下礦藏守護精靈 |
-| 埃及神話 | 貝斯（Bes） | 礦山守護神、金礦保護者 |
+西班牙文維基百科的 Urcaguary 條目沿著後一種形象，稱牠是印加神話中掌管地下寶藏、金屬與珠寶的神，其主要依據標為《拉魯斯神話百科》（本頁未見原書）；同一條目也另行引錄了 Uscaiguai 的記載。依本頁所見的文本，「地下」與「寶藏守護」不能當作十六世紀瓦馬丘科人的原話。
 
-## 相關神祇
+## 參考文獻
 
-- **Supay（冥界之王）**——Urcaguary 在地下世界的上級或平行存在
-- **Pachamama（大地之母）**——土地的母親，Urcaguary 守護地下的資源
-- **Inti（太陽神）**——黃金被視為 Inti 的汗水，Urcaguary 是這些神聖金屬的看管者
-- **Illapa（雷電神）**——雷電擊中地面形成礦脈，與 Urcaguary 的地下領域相關
-
-## 出現在
-
-- 印加礦工口傳傳統
-- 殖民時期民族誌中的礦工信仰記錄
-- 現代安地斯礦工保護神信仰
-
-## 參考來源
-
-- De la Vega, G. (1609). *Comentarios Reales de los Incas*.
-- Berthelot, J. (1986). "The Extraction of Silver in the Potosí Region". *Annales*.
-- Tandeter, E. (1993). *Coercion and Market: Silver Mining in Colonial Potosí*. University of New Mexico Press.
-- 安地斯礦工民間信仰考察
+- "Relación de la religión y ritos del Perú, hecha por los primeros religiosos agustinos que allí pasaron para la conversión de los naturales", en *Colección de documentos inéditos relativos al descubrimiento, conquista y colonización de las posesiones españolas en América y Oceanía*, t. III. Madrid, 1865, p. 39.
+- Ternaux-Compans, Henri (ed.). *Recueil de documents et mémoires originaux sur l'histoire des possessions espagnoles dans l'Amérique*. Paris, 1840, p. 106.
+- Müller, Johann Georg. *Geschichte der amerikanischen Urreligionen*. Basel, 1855, p. 366.
+- Réville, Albert. *Lectures on the Origin and Growth of Religion as Illustrated by the Native Religions of Mexico and Peru*, trans. Philip H. Wicksteed. London, 1884, p. 199.

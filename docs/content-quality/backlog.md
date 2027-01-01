@@ -138,3 +138,11 @@
 - stories/frashokereti-final-renovation（湖水沸騰成熔金屬河等情節可疑）
 
 還沒統一的譯名：資料層其他波斯頁仍有「羅斯坦」「羅斯坦姆」「羅斯塔姆」（魯斯塔姆）、「斯拉奧沙」（斯勞沙），查到那些頁時一併改。
+
+## 2027-01-01 印加可疑頁查證結果
+
+印加的 20 個可疑頁、5 個可能承接內容的頁面，加上與改寫後內容矛盾的 gods/Kon，共 26 頁已處理：改寫 19、撤下 7；另在 2 個查證過的頁面（gods/Pachamama、gods/Supay）補入材料。紀錄在 `ledger.json`（batch `AF-incan-2027-01-01`；補入的 2 頁併在原紀錄）。逐頁限度見 `unsure`。
+
+- gods/Urcaguary 原判撤下，審查者查到約 1560 年瓦馬丘科報告裡的 Uscaiguai，改為重寫；stories/yaravi-cradle-song 同樣由撤改留，寫加西拉索記的持罐公主。
+- gods/阿馬魯（未查證）引加西拉索、瓦曼·波馬與 Arguedas 的說法還沒核對。stories/Ayar-siblings 與 stories/Ayar兄弟的考驗 重複，查 B 級頁面時合併。
+- 檔名與內容不完全相符、暫不改名：stories/pachamama-coropuna（內容是科羅普納雪峰）、stories/IntiRaymi的起源（內容是祭典）、stories/yaravi-cradle-song（內容是哈拉威與持罐公主）。

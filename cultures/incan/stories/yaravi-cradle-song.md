@@ -2,67 +2,66 @@
 type: story
 culture: incan
 layer: sourced
-verification: suspect
+verification: partial
+verified_on: 2027-01-01
 ---
-# Yaraví 的起源——哀歌中的印加靈魂
+# 哈拉威與天上的持罐公主
 
-- **文化：** 印加神話 (Incan Mythology)
+- **文化：** 印加傳統（據十七世紀初加西拉索的記述）
 
 ## 故事背景
 
-Yaraví（克丘亞語 harawi，意為「哀歌」或「孤獨之歌」）是安地斯山區最古老、最具情感的音樂傳統之一——一種以五聲音階譜寫、節奏緩慢而哀傷的抒情歌曲，通常以笛子與鼓伴奏。在印加帝國與殖民時期，Yaraví 不僅是音樂形式，更是安地斯人表達集體與個人悲傷的儀式性出口——失去親人、戰爭創傷、分離與流亡的情感被壓縮在 Yaraví 的旋律中，一代一代傳承下去。
+哈拉威（harawi，又寫作 yaraví）是安地斯克丘亞語的詩歌名稱。加西拉索 (Garcilaso de la Vega) 在《王家述評》(Comentarios reales) 第 2 卷第 27 章談印加的詩歌時，把詩人稱作 haravec 或 haravicu，說這個詞的本義是「發明者」。英譯者馬卡姆（Clements Markham）在註中另作解釋：harahuec 是歌者或詩人，harahui 或 yaravy 是歌或哀歌。
 
-Yaraví 的神話起源與一位名為 Yaravilla 的女性有關——她是一位半人半神的女性，她的故事被保存在庫斯科山谷的克丘亞口傳敘事中。這個神話同時解釋了為什麼安地斯音樂本質上總是帶有憂鬱的氣質——因為它來自一位永遠失去摯愛的女性的靈魂。
+同一章保存了一則關於雷電、雨雪的故事與一首詩。加西拉索說，他在耶穌會士布拉斯·瓦雷拉（Blas Valera）的手稿裡讀到它；他自己幼年時也聽親人講過這個故事，只是當時年紀小，沒有追問含義。
 
-## 情節
+## 天上的持罐公主
 
-### 第一幕：Yaravilla 與 Inti 之子的相遇
+故事說，造物主把一位國王的女兒安置在天上。她捧著盛滿水的器皿，在大地需要時把水倒下。有時她的兄弟把器皿打破，這一擊便生出雷鳴、閃電與落雷。講述的人解釋，這些猛烈的事屬於兇猛的男子，不像溫柔女子所為；降雪、下雹、降雨則較為和善、帶來許多好處，所以由公主掌管。
 
-在印加帝國的早期歲月中，庫斯科山谷中住著一位名為 Yaravilla 的年輕女性——她是人類女性與 Apu（山神）的女兒，因此她擁有人類的身體與神靈的嗓音。她的歌聲極其美妙——當她在山谷中歌唱時，鳥類停止飛行，河流的流速放緩，連風都安靜下來聆聽她的旋律。
+據說是一位通曉天象的印加詩人作了這首詩，讚美公主的德行，說神把這些能力賜給她，好讓她造福地上的生靈。故事和詩裡都沒有說出兄妹的名字。
 
-一天，Inti（太陽神）的兒子——名為 Wayna Inti（年輕太陽）——從天空中俯視大地，聽到了 Yaravilla 的歌聲。他被她的嗓音深深吸引，化為一名年輕的男子降到人間。他在 Yaravilla 常去唱歌的溪流邊與她相遇，兩人墜入愛河。Wayna Inti 沒有透露自己的真實身份——他告訴 Yaravilla 他是一名來自遠方的安地斯旅行者，在庫斯科短暫停留。
+詩以「Sumac ñusta」（美麗的公主）開頭。ñusta 指王室血統的少女。以下依馬卡姆英譯轉譯大意：
 
-### 第二幕：短暫的幸福
+> 美麗的公主，
+> 你的兄弟
+> 正打破你的水罐，
+> 因此雷鳴電閃，
+> 霹靂落下。
+> 而你，高貴的少女，
+> 用清澈的水
+> 降下雨來，
+> 有時也給我們冰雹，
+> 給我們白雪。
+> 世界的創造者，
+> [帕查卡馬克](../gods/Pachacamac.md)、[維拉科查](../gods/Viracocha.md)，
+> 為了這項職分
+> 安置了你，
+> 造就了你。
 
-Wayna Inti 與 Yaravilla 結婚後，在 Vilcanota 河畔的一個小村莊中生活。Wayna Inti 以他的陽光照拂這片山谷——雖然他隱藏了自己的神性，但他的存在本身就使村莊的莊稼長得特別茂盛、果實特別甜美。Yaravilla 為他生下了一個女兒——一個同樣擁有美妙歌聲的孩子。
+瓦雷拉以拉丁文翻譯此詩，加西拉索再從克丘亞語譯成西班牙文。詩的用意被解釋為描寫神如何藉「第二因」造成天象；這套說法帶有歐洲神學的語彙，讀的時候應分清故事本身與記錄者的詮釋。
 
-然而 Wayna Inti 終究是神——他無法永遠留在人間。當他的父親 Inti 召喚他回到天上執行太陽的日常運行職責時，他不得不在某個傍晚向 Yaravilla 透露了真相。他告訴她：「我將在每天日出時從東方升起，在日落時從西方沉入地下——但當你最需要時，你可以在晨光中看見我的光芒。黎明與黃昏我是最近的——那時你對我的呼喊，我會聽得最清楚。」
+## 詩人與情歌
 
-### 第三幕：分離與 Yaraví 的誕生
+加西拉索說，印加的詩有長短不同的句式，講究音節，不押韻。君王與貴族的事蹟也編成詩句教給子孫，詩句很少，方便記住。他憑記憶錄下一首四行情歌，作為情詩簡短而意思完整的例子：
 
-Wayna Inti 離開的那個傍晚，Yaravilla 站在她與他第一次相遇的溪流邊。她看著太陽沉入西方的山脈——現在她知道那是她丈夫穿越 Supay 的冥界進行日夜鬥爭的開始。她絕望地伸出手，但太陽的光芒完全消逝在黑暗中。
+> Caylla llapi（聽著這支歌）
+> Puñunqui（你會入睡）
+> Chaupi tuta（夜半時分）
+> Hamusac（我就到來）
 
-在那一刻，Yaravilla 跪下，將她的臉轉向天空——她的喉嚨中湧出了一段旋律。那不是一般的歌聲——那是一種帶著撕裂般的悲傷、卻又溫柔如母親搖籃曲的聲音。歌詞非常簡單——只有兩句克丘亞語：
+他說情歌寫得短，是為了容易用笛子吹奏。
 
-「Runa ñanpi tiyanki, inti tayta apaway」（你在人類的道路上，太陽父親帶你遠去）
-「Kutimuwaqña, wayra apamuwaqña」（你將歸來嗎？風將你帶回嗎？）
+詩歌也和收成儀式有關。莫利納 (Cristóbal de Molina) 記述庫斯科的 Ayrihuay 月（約四月）時說，人們穿著鮮豔的衣服，用小籃子把收下的玉米運回，一路唱著稱為 yaravi 的歌；運回的依序有造物主、太陽、月亮、雷、印加王、瓦納考里與已故諸王名下田地的收成。在這段記載裡，yaravi 是慶收時唱的歌。
 
-這段旋律的節奏緩慢而規律——如同母親搖晃嬰兒的韻律、如同人類心臟的跳動、如同安地斯山區晝夜交替的永恆節奏。Yaraví 誕生了。
+## 結繩與詩的保存
 
-### 第四幕：Yaraví 的傳播
+瓦雷拉說，這則故事和詩是他在記錄古代史事的彩色結繩（quipu）中找到的，由保管結繩史料的人向他解說含義，他寫下詩句，也背了起來。加西拉索在第 6 卷第 8、9 章的說明則劃出界線：結繩的顏色與繩結能記數目，卻不能直接表達話語和事件；保管者靠記住配合繩結的簡短語句傳承內容，詩人（haravicus）再把史事濃縮成短詩，在慶典上歌唱。謝薩 (Cieza de León)《編年史》第二部第 11、12 章同樣記載，君王的事蹟編成歌謠傳誦，貢賦與支出則記在結繩上。因此瓦雷拉所說的「在結繩中找到」，宜理解為結繩配合口頭記憶，不能據此認定繩結逐字寫下了這首詩。
 
-Yaravilla 的女兒繼承了母親的音樂天賦——她將母親在溪流邊唱出的旋律記錄下來，並在庫斯科山谷中傳唱。隨著時間的推移，不同的村莊加入了不同的歌詞——有些敘述戰士的遠征與死亡、有些敘述母親失去孩子、有些敘述戀人的分離——但旋律的基礎結構與那緩慢而憂傷的節奏始終不變。
+本頁沒有查到解釋哈拉威或結繩如何起源的神話。
 
-Yaraví 在印加帝國中獲得了特殊的社會地位——它不僅僅是音樂，更是一種集體治療的形式。在戰爭英雄的葬禮上，Yaraví 被演奏以幫助靈魂穿越 Uku Pacha；在 Inti Raymi 的前夜，Yaraví 被用來向離開人間即將回歸的 Wayna Inti 呼喚；在乾旱時期，Yaraví 的歌詞被改編為對 Inti 與 Illapa 的祈求——因為它來自一位深愛太陽的人類女性的靈魂，所以被認為最能打動 Inti 的心弦。
+## 參考文獻
 
-西班牙殖民時期，天主教傳教士試圖禁止 Yaraví 的演奏——他們認為這些哀歌中實在太深刻地保留了前西班牙時期的宗教情感。但 Yaraví 的旋律如此深入地嵌入安地斯人的集體無意識，以至於殖民當局最終放棄了取締。直至今日，在秘魯、玻利維亞與厄瓜多爾的安地斯社區中，Yaraví 仍然在節慶與葬禮中被演奏——每一段旋律都承載著 Yaravilla 跨越千年的分離之痛。
-
-## 跨文化平行
-
-Yaraví 的起源神話與全球多個文化中的音樂起源傳說有深刻的對應：
-- **希臘：** 奧菲斯（Orpheus）——他的音樂能夠感動石頭與河流，在他失去尤麗狄刻（Eurydice）後，他的琴聲變為永恆的哀歌。Yaravilla 與 Orpheus 都是因愛侶分離而創造不朽音樂的人物
-- **芬蘭：** Väinämöinen 以歌聲創造世界——《卡勒瓦拉》中吟唱者的歌曲具有創世力量，與 Yaraví 的療癒功能在「歌曲即存在」的信念上一致
-- **印度：** 拉達（Radha）對奎師那（Krishna）的分離之愛（Viraha）——印度傳統中因分離而產生的音樂與詩歌，與 Yaraví 的情感結構完全相同
-- **日本：** 小町（Ono no Komachi）的和歌——女性詩人對遠去愛人的思念
-
-## 相關主題
-
-- 音樂與神話、分離之愛、集體記憶與創傷、安地斯傳統音樂、月亮與太陽的隱喻
-
-## 參考來源
-
-- D'Harcourt, R. & D'Harcourt, M. (1925). *La Musique des Incas et ses Survivances*. P. Geuthner.
-- Stevenson, R. (1968). *Music in Aztec and Inca Territory*. University of California Press.
-- Olsen, D. A. (1996). *Music of the Warao of Venezuela: Song People of the Rain Forest*. University of Florida Press. ——安地斯音樂沿革對照。
-- Turino, T. (1993). *Moving Away from Silence: Music of the Peruvian Altiplano and the Experiment of Urban Migration*. University of Chicago Press.
-- 庫斯科地區口傳記錄，收錄於 Gary Urton 的田野筆記（Harvard University Archive, 1982）。
+- Garcilaso de la Vega. *Comentarios reales de los Incas* (1609), lib. II, cap. XXVII; lib. VI, caps. VIII–IX. 本頁據 *First Part of the Royal Commentaries of the Yncas*, trans. Clements R. Markham, Hakluyt Society, 1869–1871.
+- Molina, Cristóbal de. "The Fables and Rites of the Yncas", in *Narratives of the Rites and Laws of the Yncas*, trans. Clements R. Markham. Hakluyt Society, 1873, p. 52.
+- Cieza de León, Pedro. *The Second Part of the Chronicle of Peru*, trans. Clements R. Markham. Hakluyt Society, 1883, chs. XI–XII.

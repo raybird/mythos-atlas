@@ -2,55 +2,49 @@
 type: god
 culture: incan
 layer: sourced
-verification: suspect
+verification: partial
+verified_on: 2027-01-01
 ---
 # 瑪瑪·科卡 (Mama Coca)
 
-- **文化：** 印加神話 (Incan Mythology)
-- **職掌：** 古柯女神、醫療、占卜、生命力
+- **文化：** 安地斯傳統（印加及殖民時代初期的紀錄）
+- **相關事物：** 古柯葉、供獻、占卜
 
 ## 概述
 
-瑪瑪·科卡（Mama Coca，克丘亞語「古柯之母」）是印加神話中掌管古柯葉的女神。古柯（Erythroxylum coca）在安地斯文明中被視為神聖植物——其葉片用於醫療、宗教祭祀、占卜預言以及日常體力維持。Mama Coca 被描繪為一位擁有翠綠色肌膚的女性，象徵古柯葉的鮮活生命力。她的地位在印加民間信仰中極為崇高，被認為是從 Inti 與 Pachamama 的神聖結合同時誕生——她的左半邊身體來自太陽的光芒，右半邊身體來自大地的養分。
+「科卡媽媽」(cocamama) 這個名稱見於殖民時代的西班牙文紀錄，但指的不只一件事。1571 年在庫斯科一帶取得的一段供詞裡，它是由一名女子變成的古柯樹；耶穌會士阿里亞加 (Pablo José de Arriaga) 1621 年的書中，它是人們為了讓古柯增產而保有的聖物。本頁查到的早期紀錄，沒有把她寫成有固定神廟、節慶與系譜的國家女神。
 
-## 神話事蹟
+## 女子化為古柯的故事
 
-### 古柯的起源神話
+秘魯總督托雷多 (Francisco de Toledo) 在 1570 年代初向當地人取證，調查印加的歷史與習俗。其中一份 1571 年始於尤卡伊 (Yucay) 谷地的調查記下庫斯科印地安人的說法：古柯在長成今天這樣的樹以前，是一位非常美麗的女子；因為她行為放蕩（原文 mala de su cuerpo），人們殺了她，把她剖成兩半種下，從中長出一棵樹，稱為 macoca（轉引文作 /ma/macoca，或即 mamacoca）與 cocamama，人們從此開始食用。
 
-關於古柯的起源，最具代表性的印加神話如下：太古時代人類生活困苦，飢餓與疾病折磨著人民。Inti 看到人類的苦難，決定贈與一項特別的禮物。他從天上降下一片光芒，觸及 Pachamama 的胸口——從光芒與大地交會之處長出了第一株古柯灌木，灌木中走出了 Mama Coca。Mama Coca 摘下葉片分給人民，人類咀嚼後立即消除疲勞、驅散飢餓與憂傷。Inti 向人類昭示：「這是我的禮物——古柯將賜予你們力量，但必須以敬畏之心使用。不得浪費、不得貪婪。」
+供詞又說，古柯葉裝在袋子裡，男子與女子交合之後才可打開食用，以紀念那名女子；許多貴族婦女 (pallas) 也因此以 coca 為名。供述者說這是從前人那裡聽來的故事。
 
-### 占卜與祭祀
+這段文字出自 Roberto Levillier 刊布的托雷多調查紀錄。本頁未見原書，據 Santoni 與 Torres 文中轉引（該文又轉引自 Rostworowski 1973）。故事裡沒有太陽神，也沒有為人類自願犧牲的情節。托雷多的調查有替西班牙統治辯護的目的，引用時宜記得這個背景。
 
-Mama Coca 是祭司與薩滿（curandero）進行占卜時召喚的核心神靈。安地斯薩滿將古柯葉（稱為「coca acullico」）含入口中，透過葉片的形狀、紋理與落地方向解讀神意。重大決策——包括戰爭時機、繼承人選、農耕開始——都必須經由古柯葉占卜獲得 Mama Coca 的許可。在祭祀 Pachamama 與 Apus（山神）時，古柯葉是必不可少的供品——農民在耕種前將古柯葉埋入土壤，礦工在進入坑道前將其置於洞口。
+## 阿里亞加筆下的 Cocamama
 
-### 印加皇室的古柯儀式
+阿里亞加參與根除「偶像崇拜」的工作。他在第二章描述「玉米媽媽」(Zaramama)：一種是用玉米稈紮成、穿上女裝的偶人，人們相信它身為母親，能生出許多玉米；接著他寫道，人們同樣也有使古柯增產的 Cocamama。這裡的 Cocamama 是村落與家戶保有的物件，作用在於作物的繁殖。
 
-在印加宮廷中，古柯的使用受到嚴格規範。Sapa Inca（皇帝）在 Inti Raymi（太陽祭）期間親自咀嚼第一片古柯葉，作為與太陽神溝通的媒介。貴族與祭司在儀式中佩戴「chuspa」（裝古柯葉的刺繡小袋），象徵其社會地位。Mama Coca 的節慶在每年九月——古柯葉第一次採收的時節舉行，此時人們以古柯葉鋪成道路，讓 Sunta（皇室信使）以接力奔跑的方式將供品送達庫斯科。
+## 作為供品與占卜媒介的古柯
 
-### 現代延續
+阿里亞加在第四章說，古柯是給一切瓦卡 (huaca)、在一切場合都通用的供品；有些供神用的古柯來自專為瓦卡耕作的小田地，他提到的一處有十四塊，後來下令燒毀。
 
-即使在今日的安地斯山區，Mama Coca 的信仰仍然深植於民間。祕魯與玻利維亞的市場中仍可見銷售供占卜使用的精選古柯葉，礦工與農民在每日工作前仍以古柯葉向大地致意。Mama Coca 的天主教融合版本常以聖母的形像出現，手持古柯枝葉而非玫瑰。
+耶穌會士科博 (Bernabé Cobo) 的記載可以互相參照：
 
-## 跨文化對應
+- 古柯或整把焚燒，或嚼過之後獻上。
+- 犁地、播種、收成時，向大地灑古柯、玉米酒等物。
+- 經過山口的石堆 (apacheta) 與某些瓦卡時，投上嚼過的古柯。
+- 占卜者嚼古柯，把汁液吐在掌上，伸出兩指，看汁液是否均勻流過兩指，以判斷吉凶。
+- 印加王曾想在的的喀喀湖的太陽島上種古柯獻神，因氣候寒冷而失敗。
 
-| 文化 | 對應神靈 | 共通點 |
-|------|----------|--------|
-| 希臘神話 | 阿斯克勒庇俄斯（Asclepius） | 醫療之神、神聖植物 |
-| 希臘神話 | 狄奧尼索斯（Dionysus） | 神聖植物、迷狂儀式 |
-| 埃及神話 | 塞赫麥特（Sekhmet） | 醫療與破壞雙面 |
-| 中國神話 | 神農氏 | 嚐百草、醫藥之神 |
-| 美洲原住民 | 佩約特仙人掌（Peyote）之神 | 神聖植物、薩滿儀式 |
+## 日常與藥用
 
-## 相關神祇
-
-- **Inti（太陽神）**——Mama Coca 之父般的創造者
-- **Pachamama（大地之母）**——Mama Coca 的養分來源
-- **Mama Sara（玉米之母）**——姐妹神靈，同為農業生命力之神
-- **Apus（山神）**——古柯種植於山坡，Apus 守護古柯田
+加西拉索 (Garcilaso de la Vega) 在《王家述評》(Comentarios reales) 第八卷第十五章引述神父 Blas Valera 的描述：嚼古柯的人更有力氣，能整天勞動而不進食；葉子搗碎後也用來敷治傷口與骨折。這是十六世紀作者對古柯效用的看法，不是現代醫學結論。
 
 ## 參考來源
 
-- De la Vega, G. (1609). *Comentarios Reales de los Incas*.
-- Allen, C.J. (1988). *The Hold Life Has: Coca and Cultural Identity in an Andean Community*. Smithsonian Institution Press.
-- Plowman, T. (1984). "The Ethnobotany of Coca". *Journal of Ethnopharmacology*.
-- 安地斯民族植物學記錄
+- Arriaga, Pablo José de. *La extirpación de la idolatría del Pirú*. Lima, 1621, caps. II, IV.
+- Cobo, Bernabé. *Historia del Nuevo Mundo*. Ed. Marcos Jiménez de la Espada. Sevilla, 1890–1895, lib. XIII, caps. XVIII, XXII, XXXIV.
+- Garcilaso de la Vega. *First Part of the Royal Commentaries of the Yncas*. Trans. Clements R. Markham. Hakluyt Society, 1869–1871, book VIII, ch. XV.
+- Santoni, Mirta E. and Torres, Graciela. "La coca (Erythroxylum coca). Masticando su historia." https://www.edisalta.ar/ANTROPO/coca.pdf

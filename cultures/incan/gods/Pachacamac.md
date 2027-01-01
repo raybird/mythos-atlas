@@ -2,63 +2,49 @@
 type: god
 culture: incan
 layer: sourced
-verification: unverified
+verification: partial
+verified_on: 2027-01-01
 ---
-# Pachacámac（帕查卡馬克）— 安地斯地震與創造之神
+# 帕查卡馬克 (Pachacamac)
 
-- **文化：** 印加神話 (Incan Mythology) / 前印加沿海神話
-- **職掌：** 地震、豐收、創造、神諭
-- **象徵：** 地震的搖撼、魚群、聖地
-- **聖地：** 帕查卡馬克神廟（利馬以南約40公里）
-- **別名：** Pachakamaq（克丘亞語「世界之支撐者」或「賦予大地生命者」）
+- **文化：** 秘魯中部海岸（利馬南方盧林河谷）的神祇，印加征服後納入帝國祭祀
+- **職掌：** 神諭、地震；名字有「造世者／賦予世界生命者」之意
+- **聖地：** 帕查卡馬克遺址（今利馬以南約 31 公里，盧林河口）
 
 ## 概述
 
-Pachacámac（帕查卡馬克）是安地斯地區最古老且持續最久的崇拜神祇之一，其信仰早在印加帝國崛起前數百年已經存在。他的名字在克丘亞語中意為「賦予大地生命者」或「世界之支撐者」——「Pacha」指世界/時間，「Kamaq」指賦予生命或創造。他是沿海文明（如利馬文化、瓦里文化）的主要神祇，印加人後來將其納入自己的萬神殿中，但從未完全征服或取代他的地位。Pachacámac 的聖地位於今利馬南部的魯林（Lurín）河谷，是安地斯地區最大的前哥倫布時期神廟群之一，包含了至少七個不同時期的建築層。
-
-與 Viracocha 有所不同——Viracocha 是超越的、不可見的至高創世者——Pachacámac 是內在於大地之中的力量。他不是從外部創造世界，而是從內部支撐世界。他賦予大地生命能量的方式是以地震搖撼大地——這些地震不是毀滅的憤怒，而是 Pachacámac 的呼吸節奏。對印加人與前印加人而言，地震是 Pachacámac 存在本身的證明。
+帕查卡馬克同時是神名、聖地名和河谷名。名字是克丘亞語，埃克豪特依桑蒂利安（Santillán）的記載指出，河谷原名伊爾瑪（Irma，研究者多寫作 Ychsma），印加征服後才改稱帕查卡馬克。遺址的使用可追溯到西元前後，歷經利馬、瓦里、伊奇斯瑪與印加時期。加西拉索把帕查卡馬克說成印加人心中不可見的最高真神，這是他美化印加、比附一神信仰的寫法，不能當作海岸信仰的原貌。
 
 ## 神話事蹟
 
-### Pachacámac 與 Kon 的鬥爭
+### 取代康
 
-根據沿海神話傳說，Pachacámac 並非最初的創造者——在他之前，Kon（康神，無骨之神）創造了第一代人類。Kon 是一個輕盈而快速的神——他沒有骨頭與肌肉，但能以風暴的型態穿越沙漠。Kon 創造的人類不敬神靈，因此 Kon 以乾旱懲罰他們——他停止了降雨，使沿海河谷變成沙漠。
+戈馬拉與薩拉特記載，先前的創造者康（Con）被帕查卡馬克趕走，帕查卡馬克把康造的人變成動物，另造今日的人類。詳見[康與帕查卡馬克](../stories/kon-vs-pachacamac.md)。
 
-此時 Pachacámac 出現了。他與 Kon 展開了激烈的鬥爭——Kon 以風沙攻擊，Pachacámac 以地震回應。最終 Pachacámac 擊敗了 Kon，將他放逐到北方。Pachacámac 隨後將 Kon 創造的人類轉化為新的形式——有些變成了狐狸、有些變成禿鷹，並以新的泥土創造了第二代人類。然而當 Pachacámac 離去後，他憤怒地將他的妻子（一說為他的姊妹）撕裂成碎片——她的身體化為太平洋沿岸的魚群與海洋生物，以懲罰她未能生下子嗣。這個看似暴力的行為在神話邏輯中具有深刻的象徵意義：死亡轉化為生命，女性的犧牲使海洋充滿魚類，養活了人類。
+### 與太陽之子的衝突
 
-### 帕查卡馬克神廟——安地斯的德爾斐
+卡蘭查記的海岸版本中，帕查卡馬克是太陽之子，撕碎了太陽的另一個兒子，屍身長出玉米等作物；後來又殺其母，被[維查馬](Vichama.md)追討，最後沉入海中，即神廟所在處。
 
-Pachacámac 的神廟群是安地斯地區最著名的神諭中心之一，其地位堪比希臘的德爾斐（Delphi）神諭。神廟由泥磚（adobe）與石塊分層建造，包含了太陽神廟、月神廟以及一個專門用於神諭的地下密室。在密室中，一位專門的祭司（以齋戒與古柯葉進入恍惚狀態）接收 Pachacámac 的訊息——地震的細微震動、風的聲響、火焰的跳動被解讀為神的回應。
+### 地震
 
-印加皇帝帕查庫蒂（Pachacuti，巧合地與神同名）在征服沿海地區後，親自前往 Pachacámac 神廟諮詢神諭。傳說當他進入神廟時，一場強烈的震撼襲擊了整個建築——帕查庫蒂認為這是 Pachacámac 對他權力的警告，而非歡迎。他決定不摧毀神廟，而是將其納入帝國的官方宗教體系中，在原本的建築上加蓋了一層印加風格的太陽神廟。這種宗教疊加——將地方神諭保留在底層，國家崇拜設置在上層——是印加帝國宗教政策的典型範例。
+《瓦羅奇里手稿》第 22 章說，帕查卡馬克被稱為「使大地震動的」：他發怒時大地搖晃，把臉轉向一邊也會地震，所以他保持不動；如果整個身體翻轉，世界就會毀滅。同章說印加王以太陽與帕查卡馬克為最尊的兩個瓦卡，海岸低地的人奉印加之命祭拜後者，每年有男女被當作卡帕科查（capac hucha）祭品被活埋。
 
-### 地震的雙重意義
+手稿第 2 章另記，帕查卡馬克的妻子烏爾帕伊瓦查克（Urpayhuachac）下海探望卡維雅卡（Cavillaca）時，[科尼拉雅](Coniraya.md)惱怒她去見對方，把她養在小池裡的魚倒進海中。
 
-在 Pachacámac 的信仰體系中，地震具有雙重意義。輕微的震動（rijchariy）被視為神給人類的提醒——類似於敲門聲，告訴人類他們忘記了對地球的義務。強烈的地震（pachacuti，字面意義為「世界翻轉」）則象徵一個時代的終結與新時代的開始。
+## 神廟與神諭
 
-印加祭司發展出一套地震占卜的系統：地震發生的時間（白天或夜晚）、方向（從山脈方向或海洋方向）與伴隨的天氣現象（雨後地震的含義與乾旱後地震不同）構成了一套複雜的解釋框架。1533年，西班牙征服者佔領 Pachacámac 神廟後，一場強烈地震摧毀了部分建築——當地祭司認為這是 Pachacámac 對入侵者的憤怒。但西班牙人將其解讀為基督教上帝對偶像崇拜的懲罰，雙方的神學解釋在此形成了一個無法妥協的對抗點。
+謝薩記圖帕克·印卡·尤潘基到達河谷時，見當地古老神廟極受敬重，不敢改動，只另建一座太陽神殿；也有許多印第安人說印加王親自向神像問話。加西拉索的說法不同：河谷首領是經談判歸順，印加人撤去了神廟中的偶像。兩書對征服者是哪一位印加王、如何處置神廟的敘述並不一致。
 
-## 跨文化對應
+1533 年初，埃爾南多·皮薩羅（Hernando Pizarro）率人到此搜刮黃金。他在信中說，沿海各地的貢物不送庫斯科而送到這裡；朝拜者要先齋戒二十天才能進第一進院落，要上到更高的院落得齋戒一年；神像在一間很暗的小室裡，由專人代傳神意，他認為印第安人侍奉它是出於恐懼，不是虔敬。這是征服者的看法。同行的埃斯特特（Miguel de Estete）記皮薩羅下令拆掉供奉神像的拱室，當眾把神像打碎（據塞普爾韋達等人引述）。
 
-| 印加 Pachacámac | 對應神祇 | 文化 | 共通點 |
-|----------------|---------|------|--------|
-| 地震之神、大地內在力量 | 納古（Näku）／地震神 | 日本 | 地震被視為神靈活動的表現 |
-| 神諭中心 | 阿波羅（Apollo，德爾斐） | 希臘 | 主要神諭地點，神透過祭司傳達訊息 |
-| 內在於大地的創造者 | 蓋亞（Gaia） | 希臘 | 大地本身即為神聖存在 |
-| 旺季與毀滅的雙重面向 | 濕婆（Shiva，納塔拉賈） | 印度 | 宇宙的創造與毀滅是同一本質的兩面 |
-| 被征服者的神納入官方崇拜 | 雅威（Yahweh）被納入羅馬萬神殿？ | 一般比較 | 征服者吸收被征服者神的宗教政治學 |
-
-## 相關神祇
-
-- **Kon（康神）**：Pachacámac 的前任與對手，無骨的風之神，被 Pachacámac 放逐
-- **Viracocha（創世神）**：在印加解釋中，Pachacámac 有時被視為 Viracocha 的沿海化身
-- **Inti（太陽神）**：Pachacámac 神廟的上層建築奉獻給 Inti，象徵帝國宗教對地方信仰的疊加
-- **Pachamama（大地之母）**：Pachacámac 的相輔面向——Pachamama 是大地的人格化，Pachacámac 是賦予大地生命的力量
+1938 年遺址出土一尊木雕，俗稱「帕查卡馬克神像」。塞普爾韋達（Marcela Sepúlveda）等人 2020 年的研究以放射性碳定年指出它製作於中期地平線（約八至九世紀），原本施有黃、白、紅色顏料。它是否就是當年那一尊神像，一直有爭議。
 
 ## 參考文獻
 
-- Cieza de León, P. (1553). *Crónica del Perú*（Pachacámac 神廟的詳細描寫）。
-- De la Vega, G. (1609). *Comentarios Reales de los Incas*（論前印加沿海信仰）。
-- Rostworowski, M. (1969). *Los Ayarmaca*. UNMSM.
-- Eeckhout, P. (1999). *Pachacamac durant l'Intermédiaire Récent: étude d'un site monumental préhispanique de la côte centrale du Pérou*. BAR Publishing.
-- Shimada, I. (1991). *Pachacamac: A Reprint of the 1903 Edition by Max Uhle*. University of Pennsylvania Museum.
+- Cieza de León, Pedro. *Crónica del Perú*, 第二部第 58 章（英譯：Markham, *The Second Part of the Chronicle of Peru*. London: Hakluyt Society, 1883）。
+- Garcilaso de la Vega. *Comentarios reales de los Incas*, 第 6 卷第 30–31 章。
+- Pizarro, Hernando. 致聖多明哥皇家檢審庭書信（1533）。英譯收於 Markham, C. R. (ed.). *Reports on the Discovery of Peru*. London: Hakluyt Society, 1872。
+- *Dioses y hombres de Huarochirí*，José María Arguedas 西譯。Lima, 1966，第 2、22 章。
+- Calancha, Antonio de la. *Coronica moralizada del Orden de San Augustin en el Perú*. Barcelona, 1638，第 2 卷第 19 章。
+- Eeckhout, Peter. "Relatos míticos y prácticas rituales en Pachacamac." *Bulletin de l'Institut français d'études andines* 33(1), 2004. https://journals.openedition.org/bifea/5786
+- Sepúlveda, M. et al. "Unraveling the polychromy and antiquity of the Pachacamac Idol, Pacific coast, Peru." *PLOS ONE* 15(1), 2020. https://doi.org/10.1371/journal.pone.0226244
