@@ -4,7 +4,7 @@ layer: synthesis
 ---
 # 神龜：跨文化神話中的宇宙載體與智慧象徵
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -89,7 +89,7 @@ layer: synthesis
 - [攪乳海](cosmic-churning-ocean-mining-myths.md)
 - [甲骨灼卜](oracle-bone-scapulimancy-fire-crack-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - *Śatapatha Brāhmaṇa* 7.5.1.5；*Mahābhārata*, Ādiparvan；*Bhāgavata Purāṇa* 8.7.
 - 《淮南子·覽冥訓》；《列子·湯問》；《禮記·禮運》。

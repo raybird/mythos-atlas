@@ -2,7 +2,7 @@
 type: god
 culture: philippine
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 阿曼．西納亞 (Aman Sinaya)

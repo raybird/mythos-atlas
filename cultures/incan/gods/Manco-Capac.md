@@ -2,7 +2,7 @@
 type: god
 culture: incan
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 曼科·卡帕克 (Manco Cápac)

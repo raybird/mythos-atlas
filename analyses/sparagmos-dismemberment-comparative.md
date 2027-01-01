@@ -4,7 +4,7 @@ layer: synthesis
 ---
 # 撕裂祭神——神聖肢解神話跨文化比較
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -84,7 +84,7 @@ layer: synthesis
 - [犧牲創世](../themes/cosmic-sacrifice.md)
 - [植物生於死亡](plants-born-of-death-grave-vegetation-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Plutarch. *De Iside et Osiride* 18, 35; *De E apud Delphos* 9.
 - Graf, Fritz, and Sarah Iles Johnston. *Ritual Texts for the Afterlife: Orpheus and the Bacchic Gold Tablets*. Routledge, 2007.

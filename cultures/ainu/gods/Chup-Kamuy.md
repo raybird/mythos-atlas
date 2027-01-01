@@ -2,7 +2,7 @@
 type: god
 culture: ainu
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Chup Kamuy（日神與月神）

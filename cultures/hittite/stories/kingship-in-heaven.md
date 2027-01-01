@@ -2,7 +2,7 @@
 type: story
 culture: hittite
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # 天廷王權（Kingship in Heaven）— 赫梯神王更替史詩

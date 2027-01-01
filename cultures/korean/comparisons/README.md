@@ -1,5 +1,6 @@
 # 韓國神話 — 跨文化比較
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 |
 |------|------|
 | [korean-rain-rituals-comparative](korean-rain-rituals-comparative.md) | 韓國祈雨儀式跨文化比較：移市、畫龍與聚巫 |
@@ -27,3 +28,4 @@
 | [韓國門神與跨文化門神比較](韓國門神與跨文化門神比較.md) | 韓國門神與跨文化門神比較 (Korean Munshin and Cross-Cultural Door Gods) |
 | [韓國龍神信仰與東亞龍崇拜跨文化比較](韓國龍神信仰與東亞龍崇拜跨文化比較.md) | 韓國龍神信仰與東亞龍崇拜跨文化比較 |
 | [도깨비vs東亞妖怪比較](도깨비vs東亞妖怪比較.md) | 한국 도깨비 vs 동아시아 요괴·요怪 비교（Korean Dokkaebi vs East Asian Supernatural Beings） |
+<!-- INDEX_END -->

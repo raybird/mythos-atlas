@@ -2,7 +2,7 @@
 type: god
 culture: mayan
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 基尼奇·阿豪 (Kinich Ahau)

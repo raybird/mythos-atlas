@@ -1,5 +1,6 @@
 # 波利尼西亞神話 — 故事
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 | 查證 |
 |------|------|------|
 | [hiiaka-and-lohiau](hiiaka-and-lohiau.md) | 希伊阿卡與洛希奧 — 越過生死與嫉妒的旅程 | 未查證 |
@@ -26,3 +27,4 @@
 | [tumatauenga-revenge](tumatauenga-revenge.md) | 圖馬圖恩加的復仇 — 人類為何吃肉、魚與甘藷 | 未查證 |
 | [半神英雄傳奇](半神英雄傳奇.md) | 半神英雄傳奇：Māui、Tāwhaki 與波利尼西亞的 liminal 英雄 | 未查證 |
 | [霍圖・馬圖阿的遷徙與建國](霍圖・馬圖阿的遷徙與建國.md) | 霍圖・馬圖阿的遷徙與建國（Hōtū Matuʻa） | 未查證 |
+<!-- INDEX_END -->

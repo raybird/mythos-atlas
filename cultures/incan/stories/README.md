@@ -1,5 +1,6 @@
 # 印加神話 — 故事
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 | 查證 |
 |------|------|------|
 | [Ayar-siblings](Ayar-siblings.md) | 阿亞爾四兄弟——印加人的洞穴起源 | 未查證 |
@@ -11,7 +12,7 @@
 | [Mama-Huaco-foundation](Mama-Huaco-foundation.md) | 瑪瑪·瓦科與庫斯科的建立 (Mama Huaco) | 未查證 |
 | [Manco-Capac-mama-ocllo](Manco-Capac-mama-ocllo.md) | Manco Cápac 與 Mama Ocllo — 印加建國神話 | 未查證 |
 | [Pachamama與人類的契約](Pachamama與人類的契約.md) | Pachamama 與人類的契約——安地斯大地守護的起源 | 未查證 |
-| [Viracocha-wanderings](Viracocha-wanderings.md) | Viracocha 的流浪——創世神的旅程 | 已查證 |
+| [Viracocha-wanderings](Viracocha-wanderings.md) | Viracocha 的流浪——創世神的旅程 | 部分查證 |
 | [ahuaqasa-tunupa-four-day-voyage](ahuaqasa-tunupa-four-day-voyage.md) | 阿瓦卡薩召風與圖納帕的四夜航程：Desaguadero 河的開鑿與南安地斯水系軸線的生成 | 未查證 |
 | [condor-and-shepherdess](condor-and-shepherdess.md) | 神鷹與牧羊女：安地斯天鷹擄妻傳說 | 未查證 |
 | [cuniraya-cavillaca](cuniraya-cavillaca.md) | 庫尼拉亞·維拉科查與卡維拉恰：騙子創世神的偽裝與女神的追逐 | 未查證 |
@@ -27,3 +28,4 @@
 | [yaravi-cradle-song](yaravi-cradle-song.md) | Yaraví 的起源——哀歌中的印加靈魂 | 未查證 |
 | [圖帕克尤潘基的遠航](圖帕克尤潘基的遠航.md) | 圖帕克尤潘基的遠航：太平洋上的黃金群島 | 未查證 |
 | [會說話的羊駝與洪水](會說話的羊駝與洪水.md) | 會說話的羊駝與洪水預警 (The Talking Llama and the Flood) | 未查證 |
+<!-- INDEX_END -->

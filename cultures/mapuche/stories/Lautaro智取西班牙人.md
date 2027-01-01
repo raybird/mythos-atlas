@@ -2,7 +2,7 @@
 type: story
 culture: mapuche
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Lautaro 智取西班牙人

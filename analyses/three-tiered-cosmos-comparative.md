@@ -4,7 +4,7 @@ layer: synthesis
 ---
 # 三界宇宙：天、地、下界的跨文化結構比較
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、一個看似普遍的模型
 
@@ -90,7 +90,7 @@ Mircea Eliade 的《Shamanism》把天、地、下界由中央軸線貫通，視
 
 三界模型適合作為提問的起點：有幾層、誰住哪裡、如何往來、死者往何處。答案的參差正是比較研究的材料。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Horowitz, Wayne. *Mesopotamian Cosmic Geography*. Eisenbrauns, 1998.
 2. Wright, J. Edward. *The Early History of Heaven*. Oxford University Press, 2000.

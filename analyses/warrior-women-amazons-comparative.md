@@ -4,7 +4,7 @@ layer: synthesis
 ---
 # 女戰士與亞馬遜：跨文化比較神話分析
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 摘要
 
@@ -80,7 +80,7 @@ layer: synthesis
 - [性別轉換神話](gender-transformation-myths-comparative.md)
 - [童貞女神](virgin-goddess-parthenos-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Apollodorus. *Bibliotheca* 2.5.9；Herodotus. *Histories* 4.110–117.
 - Mayor, Adrienne. *The Amazons: Lives and Legends of Warrior Women across the Ancient World*. Princeton University Press, 2014.

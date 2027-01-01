@@ -1,5 +1,6 @@
 # 蘇美神話 — 故事
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 | 查證 |
 |------|------|------|
 | [adapa-legend](adapa-legend.md) | 阿達帕——失落永生的一日之隔 | 未查證 |
@@ -16,8 +17,8 @@
 | [enki-and-world-order](enki-and-world-order.md) | 恩基與世界秩序 (Enki and the World Order) | 未查證 |
 | [enki-enlil-divine-lottery](enki-enlil-divine-lottery.md) | 恩基與恩利爾的神聖抽籤 | 未查證 |
 | [enki-journey-to-nippur](enki-journey-to-nippur.md) | 恩基前往尼普爾 (Enki's Journey to Nippur) | 未查證 |
-| [enki-ninhursag](enki-ninhursag.md) | 恩基與寧胡爾薩格 (Enki and Ninḫursaĝa) | 已查證 |
-| [enki-ninmah-creation](enki-ninmah-creation.md) | 恩基與寧瑪赫造人 (Enki and Ninmah Create Humanity) | 已查證 |
+| [enki-ninhursag](enki-ninhursag.md) | 恩基與寧胡爾薩格 (Enki and Ninḫursaĝa) | 部分查證 |
+| [enki-ninmah-creation](enki-ninmah-creation.md) | 恩基與寧瑪赫造人 (Enki and Ninmah Create Humanity) | 部分查證 |
 | [enlil-and-ninlil](enlil-and-ninlil.md) | 恩利爾與寧利爾：冥界之旅 (Enlil and Ninlil: The Journey to the Underworld) | 未查證 |
 | [enlil-pickaxe](enlil-pickaxe.md) | 恩利爾與鋤頭：工具的創造 (Enlil and the Pickaxe) | 未查證 |
 | [enmerkar-aratta](enmerkar-aratta.md) | 恩麥卡爾與阿拉塔之王 (Enmerkar and the Lord of Aratta) | 未查證 |
@@ -37,11 +38,11 @@
 | [hoe-plow-debate](hoe-plow-debate.md) | 鋤頭與犁的辯論 (The Hoe and the Plow) | 未查證 |
 | [inanna-and-bilulu](inanna-and-bilulu.md) | 伊南娜與比盧盧 (Inanna and Bilulu) | 未查證 |
 | [inanna-and-shukaletuda](inanna-and-shukaletuda.md) | 伊南娜與舒卡勒圖達：花園與復仇 (Inanna and Shukaletuda: The Garden of Revenge) | 未查證 |
-| [inanna-and-the-huluppu-tree](inanna-and-the-huluppu-tree.md) | 伊南娜與胡盧普樹 (Inana and the Ḫuluppu Tree) | 已查證 |
+| [inanna-and-the-huluppu-tree](inanna-and-the-huluppu-tree.md) | 伊南娜與胡盧普樹 (Inana and the Ḫuluppu Tree) | 部分查證 |
 | [inanna-courtship](inanna-courtship.md) | Inanna 的求愛 — 蘇美神聖婚姻詩篇 | 未查證 |
 | [inanna-descent-to-underworld](inanna-descent-to-underworld.md) | 伊南娜下冥界 (Inanna's Descent to the Underworld) | 未查證 |
 | [inanna-dumuzi](inanna-dumuzi.md) | 伊南娜與杜姆茲 (Inanna and Dumuzi) | 未查證 |
-| [inanna-ebih](inanna-ebih.md) | 伊南娜與埃比赫山 (Inana and Ebih) | 已查證 |
+| [inanna-ebih](inanna-ebih.md) | 伊南娜與埃比赫山 (Inana and Ebih) | 部分查證 |
 | [inanna-enki-theft-of-me](inanna-enki-theft-of-me.md) | 伊南娜與恩基：Me 的盜取 (Inanna and Enki: The Theft of the Me) | 未查證 |
 | [inanna-sacred-marriage](inanna-sacred-marriage.md) | 伊南娜與杜姆茲的神聖婚姻 (The Sacred Marriage of Inanna and Dumuzi) | 未查證 |
 | [journey-of-nanna-to-nippur](journey-of-nanna-to-nippur.md) | 南那赴尼普爾——月亮神的求婚之旅 | 未查證 |
@@ -73,5 +74,6 @@
 | [ur-nammu-code](ur-nammu-code.md) | 烏爾那姆法典 (Code of Ur-Nammu) — 最早的成文法典與天上律法 | 未查證 |
 | [uruk-lament](uruk-lament.md) | 烏魯克哀歌 (Lament for Uruk) | 未查證 |
 | [venus-tablet-ammisaduqa](venus-tablet-ammisaduqa.md) | 阿米薩杜卡金星泥板 (The Venus Tablet of Ammisaduqa) | 未查證 |
-| [ziusudra-flood-narrative](ziusudra-flood-narrative.md) | 齊烏蘇德拉洪水：蘇美語的滅世與重生 (Ziusudra: The Sumerian Flood Story) | 已查證 |
+| [ziusudra-flood-narrative](ziusudra-flood-narrative.md) | 齊烏蘇德拉洪水：蘇美語的滅世與重生 (Ziusudra: The Sumerian Flood Story) | 部分查證 |
 | [新年節的命運銘刻Nabu與akitu](新年節的命運銘刻Nabu與akitu.md) | 新年節的命運銘刻：Nabu 與巴比倫的 akitu | 未查證 |
+<!-- INDEX_END -->

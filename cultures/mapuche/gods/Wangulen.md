@@ -2,7 +2,7 @@
 type: god
 culture: mapuche
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # 旺古倫（Wangulén）— 馬普切的星辰精靈

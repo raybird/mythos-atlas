@@ -2,7 +2,7 @@
 type: god
 culture: mayan
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 伊莎·阿薩爾·沃 (Ix Azal Uoh)

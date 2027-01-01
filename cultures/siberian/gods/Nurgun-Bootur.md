@@ -2,7 +2,7 @@
 type: god
 culture: siberian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 紐爾貢·博圖爾 (Nurgun Bootur)

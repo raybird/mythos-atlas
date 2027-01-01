@@ -1,7 +1,7 @@
 ---
 type: theme
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 冥界之旅與死後世界

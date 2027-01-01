@@ -2,7 +2,7 @@
 type: god
 culture: mongolian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 埃瑟格·馬蘭 (Esege Malan Tengri)

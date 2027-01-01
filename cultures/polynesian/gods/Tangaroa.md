@@ -2,7 +2,7 @@
 type: god
 culture: polynesian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Tangaroa：海洋之神與造物者

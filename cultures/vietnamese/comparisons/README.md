@@ -1,5 +1,6 @@
 # 越南神話 — 跨文化比較
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 |
 |------|------|
 | [afterlife-underworld-cross-cultural](afterlife-underworld-cross-cultural.md) | 冥界與來世信仰的跨文化比較 |
@@ -24,3 +25,4 @@
 | [turtle-deities-comparison](turtle-deities-comparison.md) | 跨文化比較：神龜——撐天、背地與授劍的宇宙靈獸 |
 | [vietnamese-mother-goddess-global-comparative](vietnamese-mother-goddess-global-comparative.md) | 越南母道教與世界聖母信仰比較 |
 | [water-deities-comparative](water-deities-comparative.md) | 水神信仰跨文化比較：越南水域神靈與世界水神 |
+<!-- INDEX_END -->

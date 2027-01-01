@@ -2,7 +2,7 @@
 type: story
 culture: korean
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 天花神「客人」與送神儀式（손님굿／마마배송굿）

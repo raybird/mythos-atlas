@@ -2,7 +2,7 @@
 type: story
 culture: mayan
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Wakah Chan — 世界樹的升起 (The Raising of the World Tree)

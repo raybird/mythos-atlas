@@ -2,7 +2,7 @@
 type: story
 culture: pre-islamic-arabian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 詩人與精靈：阿拉伯詩歌的靈感傳說 (Poets and Their Jinn)

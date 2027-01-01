@@ -1,5 +1,6 @@
 # 伊特魯里亞神話 — 跨文化比較
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 |
 |------|------|
 | [Apulu-預言之神跨文化比較](Apulu-預言之神跨文化比較.md) | Apulu（Aplu）與跨文化預言之神比較 |
@@ -26,3 +27,4 @@
 | [voltumna-federal-sanctuary-cross-cultural](voltumna-federal-sanctuary-cross-cultural.md) | 聯邦的聖所：沃爾圖姆納、伊特魯里亞十二民族與聖地共同體的跨文化比較 |
 | [伊特魯里亞冥界之旅與跨文化死後世界](伊特魯里亞冥界之旅與跨文化死後世界.md) | 伊特魯里亞冥界之旅——跨文化比較 |
 | [水中甦生的不死儀式跨文化比較](水中甦生的不死儀式跨文化比較.md) | 水中甦生的不死儀式：以伊特魯里亞 Mariś Husrnana 為軸的跨文化比較 |
+<!-- INDEX_END -->

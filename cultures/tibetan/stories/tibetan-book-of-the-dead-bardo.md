@@ -2,7 +2,7 @@
 type: story
 culture: tibetan
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 《中陰聞教得度》：四十九日的亡者旅程 (Bardo Thödol)

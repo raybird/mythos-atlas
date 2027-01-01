@@ -2,7 +2,7 @@
 type: god
 culture: etruscan
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # Selvans（塞爾凡斯）— 林野與邊界之神

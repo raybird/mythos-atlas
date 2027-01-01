@@ -1,5 +1,6 @@
 # 斯基泰神話 — 故事
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 | 查證 |
 |------|------|------|
 | [Anacharsis的悲劇](Anacharsis的悲劇.md) | Anacharsis 的悲劇 | 未查證 |
@@ -24,3 +25,4 @@
 | [金器天降與三兄弟](金器天降與三兄弟.md) | 金器天降與三兄弟 | 未查證 |
 | [頭骨杯](頭骨杯.md) | 頭骨杯：斯基泰戰士的戰利品飲宴 (Skull-Cups of the Scythians) | 未查證 |
 | [飲血誓盟](飲血誓盟.md) | 飲血誓盟：斯基泰人的結義之誓 (The Scythian Blood-Oath) | 未查證 |
+<!-- INDEX_END -->

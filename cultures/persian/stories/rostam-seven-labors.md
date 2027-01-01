@@ -2,7 +2,7 @@
 type: story
 culture: persian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 羅斯坦七道關 (Haft Khān-e Rostam)

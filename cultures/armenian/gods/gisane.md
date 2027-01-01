@@ -2,7 +2,7 @@
 type: god
 culture: armenian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 吉薩涅與德墨特爾（Gisane／Գիսանե、Demetr）

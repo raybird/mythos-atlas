@@ -1,5 +1,6 @@
 # 芬蘭-烏戈爾神話 — 故事
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 | 查證 |
 |------|------|------|
 | [Aino的悲劇](Aino的悲劇.md) | Aino的悲劇 (Ainon tarina) | 未查證 |
@@ -17,7 +18,7 @@
 | [hiisi-ox](hiisi-ox.md) | Hiisi 的巨牛：卡勒瓦拉第二十歌的慶典祭牲（The Great Ox of Pohjola） | 未查證 |
 | [kalevipoeg-hell-journey](kalevipoeg-hell-journey.md) | 卡勒維波格的地獄之行（Kalevipoeg ja Põrgu）— 愛沙尼亞民族英雄的地獄征途 | 未查證 |
 | [kantele-pike-origin](kantele-pike-origin.md) | 坎特雷的誕生：巨梭魚的琴 (Kanteleen Synty: Haugin Hampaat) | 未查證 |
-| [otso-bear-forest-king](otso-bear-forest-king.md) | 奧特索：森林之王的誕生與歸返（Otso） | 已查證 |
+| [otso-bear-forest-king](otso-bear-forest-king.md) | 奧特索：森林之王的誕生與歸返（Otso） | 部分查證 |
 | [vainamoinen-tuonela-journey](vainamoinen-tuonela-journey.md) | 維納莫寧的圖奧內拉之行：三句咒語、冥河羅網與蛇形逃脫（Väinämöinen in Tuonela） | 未查證 |
 | [vainamoinen-vs-youkahainen](vainamoinen-vs-youkahainen.md) | 維納莫伊寧與尤卡海寧的魔法之戰 | 未查證 |
 | [啤酒的起源](啤酒的起源.md) | 啤酒的起源 (The Origin of Beer) | 未查證 |
@@ -26,3 +27,4 @@
 | [波赫尤拉的遠征](波赫尤拉的遠征.md) | 波赫尤拉的遠征 (Pohjolan retki) | 未查證 |
 | [火的起源](火的起源.md) | 火的起源 (Tulen synty) | 未查證 |
 | [鐵的起源](鐵的起源.md) | 鐵的起源 (Raudan synty) | 未查證 |
+<!-- INDEX_END -->

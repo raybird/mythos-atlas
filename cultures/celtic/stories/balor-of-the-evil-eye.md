@@ -2,7 +2,7 @@
 type: story
 culture: celtic
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Balor 的邪眼 (Balor of the Evil Eye)

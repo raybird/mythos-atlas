@@ -2,7 +2,7 @@
 type: god
 culture: caucasian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 巴拉斯提爾（Barastyr）：奧塞提亞的冥界之主

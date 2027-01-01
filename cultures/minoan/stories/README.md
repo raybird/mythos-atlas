@@ -1,5 +1,6 @@
 # 米諾斯神話 — 故事
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 | 查證 |
 |------|------|------|
 | [ariadne-dionysus](ariadne-dionysus.md) | 阿里阿德涅與狄奧尼索斯 (Ariadne and Dionysus) | 未查證 |
@@ -23,5 +24,6 @@
 | [pasiphae-bull](pasiphae-bull.md) | 帕西法厄與公牛——米諾陶洛斯的起源 | 未查證 |
 | [rhadamanthys-judge](rhadamanthys-judge.md) | 拉達曼提斯：米諾斯王弟與冥界的公正審判者 (Rhadamanthys) | 未查證 |
 | [talos-medea-argonauts](talos-medea-argonauts.md) | 塔洛斯與阿爾戈英雄——青銅巨人的終結 | 未查證 |
-| [the-priestess-of-the-winds](the-priestess-of-the-winds.md) | 風之女祭司 (The Priestess of the Winds) — 克諾索斯油料泥板上的一個職稱 | 已查證 |
+| [the-priestess-of-the-winds](the-priestess-of-the-winds.md) | 風之女祭司 (The Priestess of the Winds) — 克諾索斯油料泥板上的一個職稱 | 部分查證 |
 | [theseus-minotaur](theseus-minotaur.md) | 忒修斯斬彌諾陶洛斯 (Theseus and the Minotaur) | 未查證 |
+<!-- INDEX_END -->

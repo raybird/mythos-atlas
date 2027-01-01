@@ -2,7 +2,7 @@
 type: story
 culture: maori
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Ngātoroirangi 與來自 Hawaiki 之火

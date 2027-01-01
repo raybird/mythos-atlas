@@ -2,7 +2,7 @@
 type: god
 culture: ainu
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # Ae-oyna-kamuy（阿伊努的文化英雄）

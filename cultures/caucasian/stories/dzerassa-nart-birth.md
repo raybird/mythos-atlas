@@ -2,7 +2,7 @@
 type: story
 culture: caucasian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 德澤拉莎與納爾特名門的誕生 (Dzerassa and the Birth of the Akhsartagkata)

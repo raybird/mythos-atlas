@@ -2,7 +2,7 @@
 type: god
 culture: scythian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 戈伊托敘羅斯 (Goitosyros / Oitosyros)

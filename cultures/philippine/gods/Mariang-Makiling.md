@@ -2,7 +2,7 @@
 type: god
 culture: philippine
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 瑪麗安·馬基林 (Mariang Makiling)

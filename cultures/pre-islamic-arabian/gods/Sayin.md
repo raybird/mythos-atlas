@@ -2,7 +2,7 @@
 type: god
 culture: pre-islamic-arabian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # Sayin (S¹yn / Sīn)

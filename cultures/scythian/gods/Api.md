@@ -2,7 +2,7 @@
 type: god
 culture: scythian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Api（阿庇）— 斯基泰的大地女神

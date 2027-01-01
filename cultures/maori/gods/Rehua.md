@@ -2,7 +2,7 @@
 type: god
 culture: maori
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # Rehua — 高天與星辰之神

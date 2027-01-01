@@ -2,7 +2,7 @@
 type: god
 culture: basque
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # 蘇加爾 (Sugaar) — 雷蛇與地下之主

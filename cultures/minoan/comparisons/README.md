@@ -1,5 +1,6 @@
 # 米諾斯神話 — 跨文化比較
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 |
 |------|------|
 | [apotropaic-armed-dance-comparative](apotropaic-armed-dance-comparative.md) | 跨文化比較：驅邪武裝舞——以兵器、噪音與面具護衛神聖秩序 |
@@ -23,3 +24,4 @@
 | [thalassocracy-sea-myths](thalassocracy-sea-myths.md) | 跨文化比較：海洋霸權與海權神話——米諾斯海上帝國與全球海事文明 |
 | [thera-eruption-myth](thera-eruption-myth.md) | 聖托里尼火山爆發與文明毀滅神話的跨文化比較 |
 | [雙斧聖器跨文化比較](雙斧聖器跨文化比較.md) | 雙斧（Labrys）聖器與跨文化神聖武器比較 (The Labrys as Sacred Symbol in Cross-Cultural Perspective) |
+<!-- INDEX_END -->

@@ -1,10 +1,11 @@
 # 菲律賓神話 — 故事
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 | 查證 |
 |------|------|------|
-| [Bakunawa吞月傳說](Bakunawa吞月傳說.md) | Bakunawa 吞月：月食的由來 | 已查證 |
-| [Malakas與Maganda竹中誕生](Malakas與Maganda竹中誕生.md) | Malakas 與 Maganda：從竹中誕生的人類始祖 | 已查證 |
-| [MariangMakiling山靈傳說](MariangMakiling山靈傳說.md) | Mariang Makiling：山靈的守護傳說 | 已查證 |
+| [Bakunawa吞月傳說](Bakunawa吞月傳說.md) | Bakunawa 吞月：月食的由來 | 部分查證 |
+| [Malakas與Maganda竹中誕生](Malakas與Maganda竹中誕生.md) | Malakas 與 Maganda：從竹中誕生的人類始祖 | 部分查證 |
+| [MariangMakiling山靈傳說](MariangMakiling山靈傳說.md) | Mariang Makiling：山靈的守護傳說 | 部分查證 |
 | [Sarimanok](Sarimanok.md) | Sarimanok——_maranao 神鳥傳說 | 未查證 |
 | [aswang-night](aswang-night.md) | Aswang 之夜：菲律賓群島的鬼怪傳說 | 未查證 |
 | [biag-ni-lam-ang](biag-ni-lam-ang.md) | 藍昂史詩：拿蘭干 (Biag ni Lam-ang) | 未查證 |
@@ -19,8 +20,9 @@
 | [origin-of-coconut-grave-and-eel](origin-of-coconut-grave-and-eel.md) | 椰子樹的由來——被埋葬的戀人、鰻魚與果實的臉 (The Origin of the Coconut in Philippine Legend) | 未查證 |
 | [origin-of-fire-philippine](origin-of-fire-philippine.md) | 火的起源：菲律賓神話的火之謎 | 未查證 |
 | [origin-of-rice-ibaloi](origin-of-rice-ibaloi.md) | 稻米的起源：達克邦干的天空世界之旅 (The Origin of Rice: Dackbongan's Journey to the Skyworld) | 未查證 |
-| [philippine-creation](philippine-creation.md) | 菲律賓創世神話：世界從何而來 (The Creation of the Philippines) | 已查證 |
+| [philippine-creation](philippine-creation.md) | 菲律賓創世神話：世界從何而來 (The Creation of the Philippines) | 部分查證 |
 | [pineapple-origin](pineapple-origin.md) | 鳳梨的由來——懶惰少女的故事 | 未查證 |
 | [sun-moon-brightness](sun-moon-brightness.md) | 阿波拉基與瑪雅莉——太陽與月亮的光輝之爭 | 未查證 |
 | [tikbalang-misleader-forest](tikbalang-misleader-forest.md) | 提克巴朗：林間迷途之妖（Tikbalang, the Misleader of the Forest） | 未查證 |
 | [貝納多卡皮歐](貝納多卡皮歐.md) | 貝納多・卡皮歐——山中的巨人英雄 | 未查證 |
+<!-- INDEX_END -->

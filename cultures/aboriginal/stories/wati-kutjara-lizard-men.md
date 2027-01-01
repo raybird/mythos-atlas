@@ -2,7 +2,7 @@
 type: story
 culture: aboriginal
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # 瓦提・庫佳拉：西部沙漠的兩位蜥蜴人

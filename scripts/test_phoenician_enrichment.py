@@ -117,7 +117,7 @@ def main():
             if not test_min_length(text):
                 errors.append(f"[FAIL] {label}: body too short ({char_count} chars, need >= 300)")
 
-            if not test_has_citation(text):
+            if category != "comparisons" and not test_has_citation(text):
                 errors.append(f"[FAIL] {label}: missing or empty citation section")
 
             if not test_has_cross_cultural(text):

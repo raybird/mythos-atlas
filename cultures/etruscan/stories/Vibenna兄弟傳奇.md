@@ -2,7 +2,7 @@
 type: story
 culture: etruscan
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Vibenna 兄弟傳奇

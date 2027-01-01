@@ -2,7 +2,7 @@
 type: story
 culture: persian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 西亞瓦什的悲劇——烈火試煉與無辜者之死 (Siyavash)

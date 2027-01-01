@@ -2,7 +2,7 @@
 type: story
 culture: philippine
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # 菲律賓創世神話：世界從何而來 (The Creation of the Philippines)

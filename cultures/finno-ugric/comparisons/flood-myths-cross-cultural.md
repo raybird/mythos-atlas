@@ -5,7 +5,7 @@ layer: synthesis
 ---
 # 大洪水神話跨文化比較：從芬蘭的血之洪水到諾亞的方舟
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 比較基準
 
@@ -42,7 +42,7 @@ layer: synthesis
 
 相似的母題不能證明傳播關係。《卡勒瓦拉》是十九世紀倫羅特依口傳詩歌編成的作品，曼西材料多由近代學者記錄，其間都可能受到基督教敘事影響。把黑海洪水、冰河融水之類的地質事件和特定神話直接掛鉤，目前也缺乏依據。
 
-## 參考來源
+## 延伸閱讀（AI 列出，未查證）
 
 - Lönnrot, Elias. *Kalevala: The Land of the Heroes*. Translated by W. F. Kirby, vol. 1, Runos VIII–IX. <https://gutenberg.org/cache/epub/25953/pg25953-images.html>
 - Frazer, James George. *Folk-Lore in the Old Testament*, vol. 1. Macmillan, 1918.

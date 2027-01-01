@@ -2,7 +2,7 @@
 type: god
 culture: sami
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # Leaibolmmái — 薩米的榿木之人與熊的守護者

@@ -5,7 +5,7 @@ layer: synthesis
 ---
 # 納爾特史詩與希臘史詩的平行比較 (Nart Sagas and Greek Epic Parallels)
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 高加索神話 (Caucasian Mythology)
 
@@ -46,7 +46,7 @@ layer: synthesis
 
 可能的解釋至少有三種：印歐語族的共同遺產（奧塞提亞語屬伊朗語支）、高加索與希臘世界的長期接觸，以及各自獨立的發展。阿迪格語和阿布哈茲語並非印歐語言，卻同樣講述納爾特故事，所以不能把整個傳統直接當成原始印歐史詩的遺存。個別母題要逐一判斷。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Colarusso, John. *Nart Sagas from the Caucasus: Myths and Legends from the Circassians, Abazas, Abkhaz, and Ubykhs*. Princeton University Press, 2002.
 - Salbiev, Tamerlan. "Šošlan." *Encyclopaedia Iranica*. <https://www.iranicaonline.org/articles/soslan/>

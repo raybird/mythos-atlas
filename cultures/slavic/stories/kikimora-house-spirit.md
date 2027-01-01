@@ -2,7 +2,7 @@
 type: story
 culture: slavic
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 基基莫拉：夜裡紡紗的家中惡靈 (Kikimora)

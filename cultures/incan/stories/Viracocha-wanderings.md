@@ -2,7 +2,7 @@
 type: story
 culture: incan
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # Viracocha 的流浪——創世神的旅程

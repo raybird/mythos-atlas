@@ -2,7 +2,7 @@
 type: story
 culture: sami
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # 北極光的傳說 — 亡靈之光與禁忌

@@ -2,6 +2,7 @@
 
 > 跨文化比較神話學分析文章，探討各文明之間的深層連結。
 
+<!-- INDEX_START -->
 | 檔案 | 標題 |
 |------|------|
 | [abduction-myths-comparative](abduction-myths-comparative.md) | 跨文化比較：神話中的擄掠母題——被奪走的女性 |
@@ -660,3 +661,4 @@
 | [youngest-child-hero-comparative](youngest-child-hero-comparative.md) | 末子之選：么子英雄與幼子繼承的跨文化神話比較 |
 | [zodiac-astrology-myths-comparative](zodiac-astrology-myths-comparative.md) | 天穹之獸：跨文化神話中的黃道與星宿體系 |
 | [聖林跨文化神聖樹林崇拜比較分析](聖林跨文化神聖樹林崇拜比較分析.md) | 聖林：跨文化神聖樹林崇拜比較分析 |
+<!-- INDEX_END -->

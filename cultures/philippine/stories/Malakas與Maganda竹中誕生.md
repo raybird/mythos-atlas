@@ -2,7 +2,7 @@
 type: story
 culture: philippine
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Malakas 與 Maganda：從竹中誕生的人類始祖

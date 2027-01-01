@@ -2,7 +2,7 @@
 type: story
 culture: sumerian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 恩基與寧胡爾薩格 (Enki and Ninḫursaĝa)

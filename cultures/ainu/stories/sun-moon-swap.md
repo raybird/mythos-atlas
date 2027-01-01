@@ -2,7 +2,7 @@
 type: story
 culture: ainu
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # 日月交換——女性與男性天體的換班

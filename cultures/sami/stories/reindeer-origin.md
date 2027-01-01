@@ -2,7 +2,7 @@
 type: story
 culture: sami
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # 馴鹿的起源 — 太陽之女的禮物

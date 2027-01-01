@@ -1,7 +1,7 @@
 ---
 type: theme
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 大地潛水者：創世神話的跨文化類型

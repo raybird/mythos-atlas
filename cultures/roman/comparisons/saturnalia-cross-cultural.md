@@ -5,7 +5,7 @@ layer: synthesis
 ---
 # 農神節與身分倒置節慶比較 (Saturnalia and Festivals of Role Reversal)
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 羅馬神話 (Roman Mythology)
 - **比較範圍：** 羅馬農神節、希臘克羅尼亞節 (Kronia)、色薩利佩洛里亞節 (Peloria)、巴比倫薩凱亞節 (Sacaea)
@@ -75,7 +75,7 @@ layer: synthesis
 - [奧維德的四個時代](../stories/ovid-four-ages.md)
 - [新年與宇宙更新神話](../../../analyses/new-year-cosmic-renewal-myths-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Macrobius. *Saturnalia* 1.7–1.11。http://penelope.uchicago.edu/Thayer/L/Roman/Texts/Macrobius/Saturnalia/1*.html
 - Livy. *Ab urbe condita* 2.21；22.1.19–20。

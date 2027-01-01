@@ -1,5 +1,6 @@
 # 印度神話 — 跨文化比較
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 |
 |------|------|
 | [Purusha化身宇宙](Purusha化身宇宙.md) | Purusha 化身宇宙 — 跨文化比較 |
@@ -27,3 +28,4 @@
 | [迦樓羅與全球神鳥比較](迦樓羅與全球神鳥比較.md) | 迦樓羅與全球神鳥跨文化比較 |
 | [雪山女神跨文化比較](雪山女神跨文化比較.md) | 雪山女神跨文化比較 (Cross-Cultural Comparison of Mountain Goddesses) |
 | [須彌山Meru](須彌山Meru.md) | 須彌山 (Mount Meru) — 跨文化比較 |
+<!-- INDEX_END -->

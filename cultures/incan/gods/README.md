@@ -1,5 +1,6 @@
 # 印加神話 — 神祇
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 | 查證 |
 |------|------|------|
 | [Apus](Apus.md) | Apus — 安地斯山神 | 未查證 |
@@ -18,14 +19,15 @@
 | [Mama-Ocllo](Mama-Ocllo.md) | Mama Ocllo (瑪瑪奧克約) | 未查證 |
 | [Mama-Quilla](Mama-Quilla.md) | 瑪瑪·基利亞 (Mama Quilla) — 印加月亮女神 | 未查證 |
 | [Mama-Sara](Mama-Sara.md) | 瑪瑪·薩拉 (Mama Sara / Mama Zara) | 未查證 |
-| [Manco-Capac](Manco-Capac.md) | 曼科·卡帕克 (Manco Cápac) | 已查證 |
+| [Manco-Capac](Manco-Capac.md) | 曼科·卡帕克 (Manco Cápac) | 部分查證 |
 | [Pachacamac](Pachacamac.md) | Pachacámac（帕查卡馬克）— 安地斯地震與創造之神 | 未查證 |
-| [Pachamama](Pachamama.md) | Pachamama — 安地斯的大地之母 | 已查證 |
+| [Pachamama](Pachamama.md) | Pachamama — 安地斯的大地之母 | 部分查證 |
 | [Pariacaca](Pariacaca.md) | 帕里亞卡卡 (Pariacaca) — 印加創世洪水與水源之神 | 未查證 |
-| [Supay](Supay.md) | 蘇帕伊 (Supay) | 已查證 |
+| [Supay](Supay.md) | 蘇帕伊 (Supay) | 部分查證 |
 | [Tunupa](Tunupa.md) | 圖納帕 (Tunupa) — 的的喀喀湖、火山與南安地斯的秩序女神 | 未查證 |
 | [Urcaguary](Urcaguary.md) | 烏爾卡瓜里 (Urcaguary / Urcaguay) | 未查證 |
 | [Urcuchillay](Urcuchillay.md) | Urcuchillay（烏爾庫奇拉亞） | 未查證 |
 | [Vichama](Vichama.md) | 維查馬 (Vichama) | 未查證 |
-| [Viracocha](Viracocha.md) | 維拉科查 (Viracocha) — 印加創世神 | 已查證 |
+| [Viracocha](Viracocha.md) | 維拉科查 (Viracocha) — 印加創世神 | 部分查證 |
 | [阿馬魯](阿馬魯.md) | 阿馬魯 (Amaru / Amaro / Katari) | 未查證 |
+<!-- INDEX_END -->

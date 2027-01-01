@@ -2,7 +2,7 @@
 type: god
 culture: african
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 奧巴塔拉 (Obatala)

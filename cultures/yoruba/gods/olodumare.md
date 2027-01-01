@@ -2,7 +2,7 @@
 type: god
 culture: yoruba
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 奧洛杜馬雷 (Olodumare / Olorun)

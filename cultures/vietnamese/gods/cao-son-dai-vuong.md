@@ -2,7 +2,7 @@
 type: god
 culture: vietnamese
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Cao Sơn Đại Vương（高山大王）

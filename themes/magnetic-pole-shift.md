@@ -1,7 +1,7 @@
 ---
 type: theme
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 天傾地陷：地磁極移的神話線索

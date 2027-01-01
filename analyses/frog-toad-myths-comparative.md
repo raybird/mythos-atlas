@@ -4,7 +4,7 @@ layer: synthesis
 ---
 # 蛙與蟾蜍的神話象徵：雨水、月亮與變形
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、兩棲動物為什麼進入神話
 
@@ -90,7 +90,7 @@ layer: synthesis
 
 蛙與蟾蜍沒有一個固定的「神話含義」。雨、月、誕生、災禍與婚約各自成立於特定文本。比較的起點是牠們可觀察的習性，終點則是各社會怎樣評價那些習性。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Crump, Marty. *Eye of Newt and Toe of Frog, Adder's Fork and Lizard's Leg: The Lore and Mythology of Amphibians and Reptiles*. University of Chicago Press, 2015.
 2. O'Flaherty, Wendy Doniger. *The Rig Veda: An Anthology*. Penguin, 1981.

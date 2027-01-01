@@ -2,7 +2,7 @@
 type: god
 culture: slavic
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # Chernobog — 斯拉夫黑暗之神

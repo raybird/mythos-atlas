@@ -4,7 +4,7 @@ layer: synthesis
 ---
 # 潛伏於深淵之口：鱷魚神話的跨文化比較
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、水邊的掠食者
 
@@ -84,7 +84,7 @@ layer: synthesis
 
 鱷魚神話沒有單一的原型意義。它們共同處理的是一個與危險為鄰的問題，答案從神廟供養到限期驅逐都有。分清真鱷、複合獸與有爭議的名物，比較才站得住。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Ikram, Salima, ed. *Divine Creatures: Animal Mummies in Ancient Egypt*. American University in Cairo Press, 2005.
 2. Herodotus. *Histories* 2.68–70.

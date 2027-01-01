@@ -2,7 +2,7 @@
 type: god
 culture: tupi-guarani
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Caipora（卡伊波拉）— 林中獵物的主人

@@ -2,7 +2,7 @@
 type: god
 culture: phoenician
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Shahar 與 Shalim（沙哈爾與沙利姆）— 烏加里特的黎明與黃昏

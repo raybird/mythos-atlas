@@ -2,7 +2,7 @@
 type: god
 culture: hittite
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Tarḫunna — 西臺風暴之神

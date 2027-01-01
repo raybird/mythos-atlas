@@ -4,7 +4,7 @@ layer: synthesis
 ---
 # 海神神話：跨文化海洋信仰的比較研究
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Sea Deities: A Comparative Study of Ocean Faith Across Cultures
 
@@ -106,7 +106,7 @@ layer: synthesis
 
 ---
 
-### 參考文獻
+### 延伸閱讀（AI 列出，未查證）
 
 1. Burkert, W. (1985). *Greek Religion*. Harvard University Press.
 2. Davidson, H. R. E. (1964). *Gods and Myths of Northern Europe*. Penguin Books.

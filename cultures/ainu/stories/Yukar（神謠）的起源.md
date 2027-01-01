@@ -2,7 +2,7 @@
 type: story
 culture: ainu
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Yukar（神謠）與口傳敘事

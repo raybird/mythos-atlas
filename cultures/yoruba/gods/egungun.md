@@ -2,7 +2,7 @@
 type: god
 culture: yoruba
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Egungun（埃貢貢）— 祖靈面具

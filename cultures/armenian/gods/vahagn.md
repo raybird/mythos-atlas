@@ -2,7 +2,7 @@
 type: god
 culture: armenian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 瓦哈格恩（Vahagn／Վահագն）

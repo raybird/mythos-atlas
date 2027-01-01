@@ -1,7 +1,7 @@
 ---
 type: theme
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 混沌之戰：秩序對抗混亂的宇宙鬥爭

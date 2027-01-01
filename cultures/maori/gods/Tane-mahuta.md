@@ -2,7 +2,7 @@
 type: god
 culture: maori
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Tāne-mahuta — 毛利森林之神

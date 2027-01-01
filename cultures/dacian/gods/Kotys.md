@@ -2,7 +2,7 @@
 type: god
 culture: dacian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # Kotys（科提斯）

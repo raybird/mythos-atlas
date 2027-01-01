@@ -1,5 +1,6 @@
 # 羅馬神話 — 跨文化比較
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 |
 |------|------|
 | [Apollo-greek-roman-comparative](Apollo-greek-roman-comparative.md) | 跨文化比較：Apollo 在羅馬與希臘神話中的異同 |
@@ -24,3 +25,4 @@
 | [太陽神與王權跨文化比較](太陽神與王權跨文化比較.md) | 太陽神與王權神聖化跨文化比較 (Solar Deity & Imperial Sacralization) |
 | [火與鍛造之神跨文化比較](火與鍛造之神跨文化比較.md) | 火與鍛造之神跨文化比較：從武爾坎努斯到奧貢 |
 | [羅馬獻身咒devotio與代贖犧牲跨文化比較](羅馬獻身咒devotio與代贖犧牲跨文化比較.md) | 羅馬獻身咒（devotio）與代贖犧牲跨文化比較 |
+<!-- INDEX_END -->

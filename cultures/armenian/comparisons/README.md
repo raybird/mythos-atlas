@@ -1,5 +1,6 @@
 # 亞美尼亞神話 — 跨文化比較
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 |
 |------|------|
 | [anahit-ishtar-lakshmi-venus](anahit-ishtar-lakshmi-venus.md) | 愛與豐饒女神比較：Anahit、Ishtar、Lakshmi 與 Venus |
@@ -24,3 +25,4 @@
 | [urartu-storm-god-comparative](urartu-storm-god-comparative.md) | 烏拉爾圖風暴戰神泰斯帕斯：與 Teshub、Hadad、Indra 的比較 |
 | [vardavar-water-festivals-comparative](vardavar-water-festivals-comparative.md) | 瓦爾達瓦與全球潑水節：水的淨化、祈福與狂歡跨文化比較 |
 | [vishap-dragon-slayer](vishap-dragon-slayer.md) | 屠龍雷神：Vahagn 與 Indra、Thor、Marduk |
+<!-- INDEX_END -->

@@ -2,7 +2,7 @@
 type: story
 culture: armenian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 巨力的托爾克·安格（Տորք Անգեղ）

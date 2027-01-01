@@ -2,7 +2,7 @@
 type: god
 culture: mongolian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 火母（Od Ana／蒙古與突厥的爐火之靈）

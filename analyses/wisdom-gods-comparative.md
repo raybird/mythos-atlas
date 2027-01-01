@@ -4,7 +4,7 @@ layer: synthesis
 ---
 # 智慧之神的跨文化比較分析
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -85,7 +85,7 @@ layer: synthesis
 - [神諭、預言與占卜](oracle-prophecy-divination-myths.md)
 - [謎語對決](riddle-duels-wisdom-contests-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Hesiod. *Theogony* 886–900, 924–926.
 - Plato. *Phaedrus* 274c–275b.

@@ -1,5 +1,6 @@
 # 蘇美神話 — 神祇
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 | 查證 |
 |------|------|------|
 | [Anu](Anu.md) | Anu（安）— 天空之神 | 已查證 |
@@ -29,7 +30,7 @@
 | [Gula](Gula.md) | Gula（古拉）——治癒與醫藥女神 | 未查證 |
 | [Haya](Haya.md) | 哈亞 (Haya) — 書吏之神與神之檔案庫 | 未查證 |
 | [Hendursag](Hendursag.md) | 亨杜薩格 (Hendursag) | 未查證 |
-| [Inanna](Inanna.md) | Inanna（伊南娜）— 愛與戰爭的女神 | 已查證 |
+| [Inanna](Inanna.md) | Inanna（伊南娜）— 愛與戰爭的女神 | 部分查證 |
 | [Ishkur](Ishkur.md) | 伊什庫爾（Ishkur / 阿達德 Adad） | 未查證 |
 | [Isimud](Isimud.md) | Isimud（伊西穆德）— 兩面使者與恩基的參謀長 | 未查證 |
 | [Ištaran](Ištaran.md) | 伊什塔蘭 (Ištaran / Ishtaran) | 未查證 |
@@ -41,15 +42,15 @@
 | [Nabu](Nabu.md) | Nabu（那布） | 未查證 |
 | [Nammu](Nammu.md) | 納穆 (Nammu / Namma) | 未查證 |
 | [Namtar](Namtar.md) | 納姆塔 (Namtar) — 命運與死亡之神 | 未查證 |
-| [Nanaya](Nanaya.md) | Nanaya（娜娜雅）— 愛欲女神 | 已查證 |
-| [Nanna](Nanna.md) | Nanna — 月神 | 已查證 |
+| [Nanaya](Nanaya.md) | Nanaya（娜娜雅）— 愛欲女神 | 部分查證 |
+| [Nanna](Nanna.md) | Nanna — 月神 | 部分查證 |
 | [Nergal](Nergal.md) | 尼爾加爾 (Nergal / Erra / Meslamtaea) | 未查證 |
 | [Neti](Neti.md) | 內提 (Neti) — 冥界首席守門人 | 未查證 |
 | [Nidaba](Nidaba.md) | Nidaba — 蘇美文字與穀物女神 | 未查證 |
 | [Ninazu](Ninazu.md) | 寧阿蘇 (Ninazu) — 冥界治癒與蛇之神 | 未查證 |
 | [Ningal](Ningal.md) | Ningal — 蘆葦女神與月神之妻 | 未查證 |
 | [Ningirsu](Ningirsu.md) | 寧吉爾蘇 (Ningirsu / Ninĝirsu) | 未查證 |
-| [Ningishzida](Ningishzida.md) | Ningishzida（寧吉什齊達）— 冥界與蛇之神 | 已查證 |
+| [Ningishzida](Ningishzida.md) | Ningishzida（寧吉什齊達）— 冥界與蛇之神 | 部分查證 |
 | [Ninhursag](Ninhursag.md) | Ninhursag — 大地之母 | 已查證 |
 | [Nininsina](Nininsina.md) | Nininsina（妮妮西娜）— 治療女神與伊辛城守護者 | 未查證 |
 | [Ninisina](Ninisina.md) | 妮妮西娜 (Ninisina / Ninisinna) | 未查證 |
@@ -83,3 +84,4 @@
 | [uttu](uttu.md) | Uttu (烏都) — 織布與紡織女神 | 未查證 |
 | [utukku](utukku.md) | Utukku — 蘇美護靈與惡靈體系 | 未查證 |
 | [Šara](Šara.md) | 沙拉（Šara） | 未查證 |
+<!-- INDEX_END -->

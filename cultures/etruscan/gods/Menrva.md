@@ -2,7 +2,7 @@
 type: god
 culture: etruscan
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Menrva（智慧與戰爭女神）

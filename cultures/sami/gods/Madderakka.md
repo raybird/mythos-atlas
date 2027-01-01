@@ -2,7 +2,7 @@
 type: god
 culture: sami
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Madderakka（Máttaráhkká）— 薩米的生育女神與三個女兒

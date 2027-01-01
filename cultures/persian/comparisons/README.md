@@ -1,5 +1,6 @@
 # 波斯神話 — 跨文化比較
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 |
 |------|------|
 | [ahura-mazda-supreme-deities](ahura-mazda-supreme-deities.md) | 至高神的兩副面孔：阿胡拉·馬茲達與跨文化至高神的對比分析 |
@@ -68,3 +69,4 @@
 | [zurvanism-eternal-time](zurvanism-eternal-time.md) | 瑣羅亞斯德教 Zurvanism 與永恆時間觀——跨文化比較 |
 | [波斯火祭與全球聖火崇拜比較](波斯火祭與全球聖火崇拜比較.md) | 波斯火祭與全球聖火崇拜比較 |
 | [波斯與美索不達米亞創世比較](波斯與美索不達米亞創世比較.md) | 波斯與美索不達米亞創世神話比較——Bundahishn 與 Enuma Elish |
+<!-- INDEX_END -->

@@ -2,7 +2,7 @@
 type: god
 culture: tupi-guarani
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 庫魯皮拉與薩西 (Curupira and Saci-Pererê)

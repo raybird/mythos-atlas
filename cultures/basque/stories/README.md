@@ -1,5 +1,6 @@
 # 巴斯克神話 — 故事
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 | 查證 |
 |------|------|------|
 | [akelarre-witches](akelarre-witches.md) | 阿克拉雷：巴斯克女巫集會 (Akelarre: The Witches' Sabbath) | 未查證 |
@@ -23,3 +24,4 @@
 | [scottish-princess-sea-serpent](scottish-princess-sea-serpent.md) | 蘇格蘭公主與海蛇：白色領主的誕生 (The Scottish Princess and the Sea Serpent) | 未查證 |
 | [sugaar-first-council](sugaar-first-council.md) | 蘇加爾的第一次議會：巴斯克律法的神聖起源 | 未查證 |
 | [tartalo-shepherd](tartalo-shepherd.md) | 塔塔洛與牧羊人：巴斯克的獨眼巨人傳說 | 未查證 |
+<!-- INDEX_END -->

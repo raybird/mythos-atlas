@@ -5,7 +5,7 @@ layer: synthesis
 ---
 # 高加索的雷神與祈雨：跨文化比較
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 主題說明
 
@@ -64,7 +64,7 @@ layer: synthesis
 - [巴特拉茲的鋼鐵之身](../stories/batradz-steel-body.md)
 - [誓約與偽誓比較](oath-perjury-cross-cultural.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Tuite, Kevin. "Lightning, Sacrifice, and Possession in the Traditional Religions of the Caucasus." *Anthropos* 99 (2004): 143–159, 481–497.
 - Colarusso, John, trans. *Nart Sagas from the Caucasus: Myths and Legends from the Circassians, Abazas, Abkhaz, and Ubykhs*. Princeton University Press, 2002.

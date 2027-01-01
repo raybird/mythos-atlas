@@ -2,7 +2,7 @@
 type: god
 culture: hittite
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Arinna — 阿林納的太陽女神

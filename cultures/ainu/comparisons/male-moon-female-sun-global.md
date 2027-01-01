@@ -5,7 +5,7 @@ layer: synthesis
 ---
 # 男性月神與女性太陽：阿伊努與其他傳統的比較
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 阿伊努神話 (Ainu Mythology)
 
@@ -41,7 +41,7 @@ layer: synthesis
 
 相關頁面：[Chup Kamuy](../gods/Chup-Kamuy.md)、[Kunnecup-kamuy](../gods/Kunnecup-kamuy.md)。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Batchelor, John. *The Ainu and Their Folk-Lore*. Religious Tract Society, 1901.
 - Chamberlain, Basil Hall. *Aino Folk-Tales*. Folk-Lore Society, 1888, no. xx, "The Sex of the Two Luminaries".

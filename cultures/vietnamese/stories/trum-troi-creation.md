@@ -2,7 +2,7 @@
 type: story
 culture: vietnamese
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # 撐天神分天地：越南創世神話

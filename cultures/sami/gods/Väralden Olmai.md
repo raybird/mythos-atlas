@@ -2,7 +2,7 @@
 type: god
 culture: sami
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Väralden Olmai（韋拉爾登奧爾邁）— 薩米的豐饒之神

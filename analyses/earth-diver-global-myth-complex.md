@@ -4,7 +4,7 @@ layer: synthesis
 ---
 # 潛水取土：Earth-Diver 創世神話的跨文化比較
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、類型的定義
 
@@ -89,7 +89,7 @@ Alan Dundes 1962 年在《American Anthropologist》發表〈Earth-Diver: Creati
 
 潛水取土是少數形式特徵明確、分布可以具體描繪的創世類型。比較它時最重要的是守住定義，並分清三種陳述：記錄到什麼、分布暗示什麼、解釋者主張什麼。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Dundes, Alan. "Earth-Diver: Creation of the Mythopoeic Male." *American Anthropologist* 64.5, 1962, pp. 1032–1051.
 2. Köngäs, Elli Kaija. "The Earth-Diver (Th. A 812)." *Ethnohistory* 7.2, 1960, pp. 151–180.

@@ -4,7 +4,7 @@ layer: synthesis
 ---
 # 混沌之戰：神與怪物的宇宙鬥爭（Chaoskampf）
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、一個術語的來歷
 
@@ -79,7 +79,7 @@ Calvert Watkins 的《How to Kill a Dragon》從詩歌語言入手，比較印�
 
 Chaoskampf 適合當作一個比較的問題，而非現成答案：誰被稱為混沌、誰因勝利得益、世界是一次造成還是需要反覆守護。帶著這三個問題讀，各傳統的差別比相似更有內容。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Gunkel, Hermann. *Creation and Chaos in the Primeval Era and the Eschaton*. Trans. K. William Whitney. Eerdmans, 2006.
 2. Day, John. *God's Conflict with the Dragon and the Sea: Echoes of a Canaanite Myth in the Old Testament*. Cambridge University Press, 1985.

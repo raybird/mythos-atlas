@@ -5,7 +5,7 @@ layer: synthesis
 ---
 # 死而復生之神：腓尼基的麥勒卡特、阿多尼斯、艾什穆恩及其比較
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 腓尼基/迦南神話 (Phoenician/Canaanite Mythology)
 
@@ -48,7 +48,7 @@ layer: synthesis
 
 相關頁面：[麥勒卡特](../gods/麥勒卡特.md)、[艾什穆恩](../gods/eshmun.md)、[死而復生主題](../../../themes/resurrection-myths.md)。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Josephus. *Antiquitates Judaicae* 8.146 (8.5.3).
 - Athenaeus. *Deipnosophistae* 9.392d–e.

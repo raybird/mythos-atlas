@@ -4,7 +4,7 @@ layer: synthesis
 ---
 # 二分二至的神話儀式編碼
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 摘要
 
@@ -77,7 +77,7 @@ layer: synthesis
 - [置閏與新火儀式](calendar-repair-intercalation-new-fire-comparative.md)
 - [太陽捕捉神話](sun-snaring-myths-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Ruggles, Clive L. N. *Ancient Astronomy: An Encyclopedia of Cosmologies and Myth*. ABC-CLIO, 2005.
 - Bede. *De temporum ratione*, ch. 15.

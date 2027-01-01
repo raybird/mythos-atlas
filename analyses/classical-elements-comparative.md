@@ -4,7 +4,7 @@ layer: synthesis
 ---
 # 跨文化元素論比較：從希臘四根到印度五大、中國五行與日本五大
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## Classical Elements Comparative: From Greek Four Roots to Indian Pañca Mahābhūta, Chinese Wǔxíng and Japanese Godai
 
@@ -151,7 +151,7 @@ layer: synthesis
 
 這些元素體系不僅是物理學的前身，更是分類學、醫學、占星術、宗教修行與藝術表現的共同基礎，體現了人類對於宇宙秩序永恆的追問。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Kirk, G. S., J. E. Raven, and M. Schofield. *The Presocratic Philosophers*. 2nd ed. Cambridge University Press, 1983.
 2. Kingsley, Peter. *Ancient Philosophy, Mystery, and Magic: Empedocles and Pythagorean Tradition*. Oxford University Press, 1995.

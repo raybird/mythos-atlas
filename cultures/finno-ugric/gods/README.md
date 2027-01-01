@@ -1,12 +1,13 @@
 # 芬蘭-烏戈爾神話 — 神祇
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 | 查證 |
 |------|------|------|
 | [Ahti](Ahti.md) | 阿赫蒂（Ahti）— 芬蘭的海洋之王 | 未查證 |
 | [Akka](Akka.md) | Akka（阿卡） | 未查證 |
 | [Hiisi](Hiisi.md) | Hiisi（希息） | 已查證 |
 | [Iku-Turso](Iku-Turso.md) | 伊庫-圖爾索 (Iku-Turso) | 未查證 |
-| [Ilmatar](Ilmatar.md) | Ilmatar（伊爾瑪塔） | 已查證 |
+| [Ilmatar](Ilmatar.md) | Ilmatar（伊爾瑪塔） | 部分查證 |
 | [Joukahainen](Joukahainen.md) | Joukahainen（尤卡哈寧） | 未查證 |
 | [Kaleva](Kaleva.md) | 卡勒夫（Kaleva）— 芬蘭與愛沙尼亞的始祖巨人 | 未查證 |
 | [Kuu](Kuu.md) | Kuu（庫） | 未查證 |
@@ -23,7 +24,8 @@
 | [Surma](Surma.md) | 蘇爾瑪 (Surma) | 未查證 |
 | [Tapio](Tapio.md) | Tapio（塔皮奧） | 未查證 |
 | [Tuoni](Tuoni.md) | Tuoni（圖奧尼）與 Tuonetar（圖奧內塔爾） | 已查證 |
-| [Ukko](Ukko.md) | Ukko（烏科） | 已查證 |
+| [Ukko](Ukko.md) | Ukko（烏科） | 部分查證 |
 | [Vellamo](Vellamo.md) | Vellamo（維拉莫） | 未查證 |
 | [Väinämöinen](Väinämöinen.md) | Väinämöinen（維內莫伊寧） | 已查證 |
 | [turisas](turisas.md) | 圖里薩斯（Turisas）——芬蘭的戰爭之神（The Karelian God of War） | 未查證 |
+<!-- INDEX_END -->

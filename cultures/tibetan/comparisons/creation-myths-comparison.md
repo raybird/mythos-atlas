@@ -5,7 +5,7 @@ layer: synthesis
 ---
 # 跨文化比較：西藏創世神話的世界視角
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 西藏神話 — 跨文化比較
 
@@ -47,7 +47,7 @@ layer: synthesis
 
 苯教的起源敘事有自己的特色，尤其是黑白兩卵的對照；同時苯教的系統宇宙論又明顯吸收了佛教架構。兩件事並存，說明「本土苯教」與「外來佛教」不能當成彼此隔絕的兩層。至於苯教兩卵說是否受波斯、印度或漢地影響，本頁查閱的資料不足以下判斷。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Mimaki, Katsumi. "A Preliminary Comparison of Bonpo and Buddhist Cosmology." In Samten G. Karmay and Yasuhiko Nagano, eds., *New Horizons in Bon Studies*, Senri Ethnological Reports 15. Osaka: National Museum of Ethnology, 2000, pp. 89–115.
 - Blezer, Henk. "The 'Bon' dBal-mo Nyer-bdun (/brgyad) and the Buddhist dBang-phyug-ma Nyer-brgyad: A Brief Comparison." In Karmay and Nagano, eds., *New Horizons in Bon Studies*, pp. 117–178.

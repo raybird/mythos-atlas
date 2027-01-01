@@ -1,5 +1,6 @@
 # 達基亞/羅馬尼亞神話 — 跨文化比較
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 |
 |------|------|
 | [dacian-serpent-mythology](dacian-serpent-mythology.md) | 達基亞蛇龍神話與跨文化比較 (Dacian Serpent Mythology in Cross-Cultural Perspective) |
@@ -24,3 +25,4 @@
 | [達基亞雷神Gebeleizis與印歐雷神比較](達基亞雷神Gebeleizis與印歐雷神比較.md) | 達基亞雷神 Gebeleizis 與印歐雷神比較 (Gebeleizis and the Indo-European Thunder Gods) |
 | [達基亞靈魂旅程跨文化比較](達基亞靈魂旅程跨文化比較.md) | 達基亞靈魂旅程與跨文化靈魂觀比較 (Dacian Soul Journey in Cross-Cultural Perspective) |
 | [金蘋果與不死果實跨文化比較](金蘋果與不死果實跨文化比較.md) | 金蘋果與不死果實跨文化比較 (Golden Apples and Immortality Fruits Across Cultures) |
+<!-- INDEX_END -->

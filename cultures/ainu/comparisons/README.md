@@ -1,5 +1,6 @@
 # 愛努神話 — 跨文化比較
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 |
 |------|------|
 | [ainu-animal-master-hunt-cross-cultural](ainu-animal-master-hunt-cross-cultural.md) | 阿伊努的動物之主與狩獵倫理：跨文化比較 |
@@ -18,3 +19,4 @@
 | [spider-goddess-global](spider-goddess-global.md) | 蜘蛛女神跨文化比較 (Cross-Cultural Comparison of Spider Goddesses) |
 | [vegetation-grain-gods-global](vegetation-grain-gods-global.md) | 植被與穀物之神跨文化比較 (Cross-Cultural Comparison of Vegetation & Grain Deities) |
 | [地震與世界負載者跨文化比較](地震與世界負載者跨文化比較.md) | 地震與世界負載者：跨文化比較 |
+<!-- INDEX_END -->

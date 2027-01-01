@@ -4,7 +4,7 @@ layer: synthesis
 ---
 # 火山神話：跨文化的火山想像
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -84,7 +84,7 @@ layer: synthesis
 - [神聖鍛造與冶金](cosmic-forge-sacred-metalworking-comparative.md)
 - [地熱溫泉](hot-springs-geothermal-waters-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Emerson, Nathaniel B. *Pele and Hiiaka: A Myth from Hawaii*. Honolulu Star-Bulletin, 1915.
 - Nimmo, H. Arlo. *Pele, Volcano Goddess of Hawai'i: A History*. McFarland, 2011.

@@ -2,7 +2,7 @@
 type: god
 culture: caucasian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # 薩塔娜 — 納爾特史詩的智慧女主人

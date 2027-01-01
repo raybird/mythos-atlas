@@ -4,7 +4,7 @@ layer: synthesis
 ---
 # 神聖鍛造：跨文化神話中的鍛造神與冶金
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、火與形體
 
@@ -91,7 +91,7 @@ Eugenia Herbert 的《Iron, Gender, and Power》研究撒哈拉以南非洲的�
 
 鍛造神話把一門手藝變成思考創造的語言：好的作品需要火候、試錯與代價，而做出強大工具的人，不一定能控制它落在誰手中。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Eliade, Mircea. *The Forge and the Crucible*. 2nd ed. University of Chicago Press, 1979.
 2. Herbert, Eugenia W. *Iron, Gender, and Power: Rituals of Transformation in African Societies*. Indiana University Press, 1993.

@@ -2,7 +2,7 @@
 type: god
 culture: armenian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 佐維納爾（Tsovinar／Ծովինար）

@@ -2,7 +2,7 @@
 type: story
 culture: yoruba
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 奧倫米拉與 Ifá 占卜的起源 (Orunmila and the Origin of Ifá)

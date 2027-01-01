@@ -1,5 +1,6 @@
 # 澳洲原住民神話 — 故事
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 | 查證 |
 |------|------|------|
 | [Seven-Sisters](Seven-Sisters.md) | 七星姊妹 — 昴宿星團的起源 | 未查證 |
@@ -22,8 +23,9 @@
 | [rainbow-serpent](rainbow-serpent.md) | 彩虹蛇的行走 — 澳洲地形的創造 | 未查證 |
 | [the-bunyip](the-bunyip.md) | 邦伊普之謎 — 沼澤中的水怪傳說 | 未查證 |
 | [uluru-mala-kuniya](uluru-mala-kuniya.md) | 烏魯魯的兩個傳說：庫尼亞之戰與瑪拉人的逃離 | 未查證 |
-| [wati-kutjara-lizard-men](wati-kutjara-lizard-men.md) | 瓦提・庫佳拉：西部沙漠的兩位蜥蜴人 | 已查證 |
+| [wati-kutjara-lizard-men](wati-kutjara-lizard-men.md) | 瓦提・庫佳拉：西部沙漠的兩位蜥蜴人 | 部分查證 |
 | [wawalag-sisters](wawalag-sisters.md) | 瓦瓦拉格姊妹 — 彩虹蛇與生命循環 | 未查證 |
 | [wayamba-turtle-shell](wayamba-turtle-shell.md) | 威亞姆巴（Wayamba）— 烏龜如何取得龜殼 | 未查證 |
 | [why-crow-is-black](why-crow-is-black.md) | 烏鴉為何是黑色的 — 夢境時間的道德寓言 | 未查證 |
 | [yidaki-origin-of-sound](yidaki-origin-of-sound.md) | 尤達基的空洞：白蟻、祖先之聲與澳洲聖號角的起源 | 未查證 |
+<!-- INDEX_END -->

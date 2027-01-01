@@ -5,7 +5,7 @@ layer: synthesis
 ---
 # 西伯利亞與因紐特的薩滿旅程
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 西伯利亞各民族、因紐特
 - **比較對象：** 楚科奇、布里亞特、阿爾泰、埃文基；伊格魯利克因紐特
@@ -57,7 +57,7 @@ layer: synthesis
 - [塞德娜與薩滿下潛](../../inuit/stories/sedna-shamanic-descent.md)
 - [極地薩滿跨文化比較](../../inuit/comparisons/極地薩滿跨文化比較.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Rasmussen, Knud. *Intellectual Culture of the Iglulik Eskimos*. Report of the Fifth Thule Expedition 1921–24, vol. 7, no. 1. Gyldendal, 1929.（頁 123–129；探訪白晝之民，頁 94–95）
 - Bogoras, Waldemar. *The Chukchee*. Memoirs of the American Museum of Natural History 11 (Jesup North Pacific Expedition 7). E. J. Brill / G. E. Stechert, 1904–1909.（頁 333、463–465）

@@ -1,5 +1,6 @@
 # 高加索神話 — 跨文化比較
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 |
 |------|------|
 | [animal-bride-at402](animal-bride-at402.md) | 動物新娘母題（ATU 402）跨文化比較 — 從納爾特青蛙新娘說起 |
@@ -22,3 +23,4 @@
 | [talking-horse-cross-cultural](talking-horse-cross-cultural.md) | 會說話的神馬跨文化比較：納爾特天馬與歐亞戰馬的平行 |
 | [trickster-cross-cultural](trickster-cross-cultural.md) | 搗蛋神跨文化比較：Syrdon、Loki、Eshu、Coyote 與 Hermes |
 | [twin-fratricide-comparative](twin-fratricide-comparative.md) | 跨文化比較：雙子相殘——建國神話的原罪 |
+<!-- INDEX_END -->

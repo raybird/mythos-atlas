@@ -4,7 +4,7 @@ layer: synthesis
 ---
 # 天鵝處女與天女羽衣：跨文化「天婚」母題
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、故事的骨架
 
@@ -86,7 +86,7 @@ Barbara Fass Leavy 的《In Search of the Swan Maiden》從民俗與性別角度
 
 天鵝處女故事最有力之處，是讓一段婚姻建立在一件被藏起的衣服上。各版本對此的態度不同，有的視為氏族光榮，有的以歸還取代佔有，有的讓丈夫付出長途尋找的代價。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Hatto, A. T. "The Swan Maiden: A Folk-Tale of North Eurasian Origin?" *Bulletin of the School of Oriental and African Studies* 24.2, 1961.
 2. Leavy, Barbara Fass. *In Search of the Swan Maiden: A Narrative on Folklore and Gender*. NYU Press, 1994.

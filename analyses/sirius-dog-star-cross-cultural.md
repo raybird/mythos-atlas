@@ -4,7 +4,7 @@ layer: synthesis
 ---
 # 天狼星的跨文化神話：氾濫、犬日、射狼與降雨
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、最亮的恆星
 
@@ -86,7 +86,7 @@ Walter van Beek 1991 年在《Current Anthropology》發表〈Dogon Restudied〉
 
 天狼星提供了一個乾淨的比較案例：觀測對象固定，意義卻在復甦、疫熱、兵災與甘雨之間游移。解讀時應同時看曆法季節、政治制度與祭儀需要。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Holberg, Jay B. *Sirius: Brightest Diamond in the Night Sky*. Springer/Praxis, 2007.
 2. Ceragioli, R. C. "The Debate Concerning 'Red' Sirius." *Journal for the History of Astronomy* 26.3, 1995, pp. 187–226.

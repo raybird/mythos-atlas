@@ -5,7 +5,7 @@ layer: synthesis
 ---
 # 塔普與諾亞：波利尼西亞的神聖禁制與解禁 (Tapu, Noa, Kapu)
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 - **文化：** 波利尼西亞神話 (Polynesian Mythology)
 - **比較範圍：** 毛利 (Māori)、夏威夷 (Hawaiʻi)、東加 (Tonga)
@@ -89,7 +89,7 @@ hale noa 這個名稱說明，夏威夷人同樣用 noa 指沒有限制的空間
 - [蘭吉與帕帕](../gods/Rangi-and-Papa.md)
 - [波利尼西亞文化總覽](../index.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Malo, David. *Hawaiian Antiquities (Moolelo Hawaii)*. Translated by Nathaniel B. Emerson. Hawaiian Gazette Co., 1903.
 - Shirres, M. P. "Tapu." *Journal of the Polynesian Society* 91, no. 1 (1982): 29–51.

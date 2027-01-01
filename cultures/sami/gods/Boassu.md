@@ -2,7 +2,7 @@
 type: god
 culture: sami
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Boaššu：帳屋深處的神聖空間

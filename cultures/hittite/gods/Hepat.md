@@ -2,7 +2,7 @@
 type: god
 culture: hittite
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # 赫帕特 (Ḫepat) — 胡里安的天后

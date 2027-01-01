@@ -1,5 +1,6 @@
 # 蘇美神話 — 跨文化比較
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 |
 |------|------|
 | [agriculture-cattle-deities](agriculture-cattle-deities.md) | 跨文化比較：農牧神祇與文明起源 |
@@ -76,3 +77,4 @@
 | [yoruba-norse-fate-weavers](yoruba-norse-fate-weavers.md) | 約魯巴 Ori 與北歐命運紡織：跨文化命運觀念比較 (Yoruba Ori and Norse Fate-Weaving: A Cross-Cultural Comparison of Destiny Concepts) |
 | [冥界守門人跨文化比較](冥界守門人跨文化比較.md) | 跨文化比較：冥界守門人 (Underworld Gatekeepers Comparison) |
 | [命運銘刻之神跨文化比較](命運銘刻之神跨文化比較.md) | 命運銘刻之神跨文化比較：Nabu、托特、閻羅與書寫命運者 |
+<!-- INDEX_END -->

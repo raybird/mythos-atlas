@@ -4,7 +4,7 @@ layer: synthesis
 ---
 # 遺棄之子：棄嬰英雄母題的跨文化比較
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、問題
 
@@ -91,7 +91,7 @@ Otto Rank 於 1909 年出版《英雄誕生的神話》，歸納出典型情節�
 
 棄嬰英雄的故事把「沒有位置的人」放到起點。有的用它為新王取得正當性，有的用它解釋族群始祖的神聖，有的用它展示人無法逃避命運。相同的籃子、山野與母獸，承載的問題並不一樣；比較時讓差異保留下來，母題本身反而看得更清楚。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Rank, Otto. *The Myth of the Birth of the Hero*.（德文原版 1909）
 2. Lewis, Brian. *The Sargon Legend: A Study of the Akkadian Text and the Tale of the Hero Who Was Exposed at Birth*. American Schools of Oriental Research, 1980.

@@ -2,7 +2,7 @@
 type: story
 culture: sumerian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # 齊烏蘇德拉洪水：蘇美語的滅世與重生 (Ziusudra: The Sumerian Flood Story)

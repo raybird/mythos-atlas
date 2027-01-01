@@ -2,7 +2,7 @@
 type: god
 culture: caucasian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 法爾瓦拉（Fælværa）— 奧塞提亞的羊群守護者

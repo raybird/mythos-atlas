@@ -1,5 +1,6 @@
 # 美洲原住民神話 — 跨文化比較
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 |
 |------|------|
 | [clay-creation-cross-cultural](clay-creation-cross-cultural.md) | 以土造人跨文化比較——黏土、泥土與生命的原質 |
@@ -23,3 +24,4 @@
 | [美洲原住民騙子神比較](美洲原住民騙子神比較.md) | 美洲原住民騙子神四大體系比較——Coyote、Iktomi、Raven 與 Nanabozho |
 | [食人惡靈跨文化比較](食人惡靈跨文化比較.md) | 食人惡靈跨文化比較：Wendigo、餓鬼與變形的禁忌 |
 | [騙子神跨文化比較](騙子神跨文化比較.md) | 騙子神跨文化比較 — 從 Coyote 到 Anansi 的全球欺騙者原型 |
+<!-- INDEX_END -->

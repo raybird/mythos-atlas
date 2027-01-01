@@ -4,7 +4,7 @@ layer: synthesis
 ---
 # 昴宿星團的跨文化神話：七姊妹、六顆星與歲首
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、天上的一小簇
 
@@ -82,7 +82,7 @@ Ray Norris 與 Barnaby Norris 在〈Why Are There Seven Sisters?〉（2021）中
 
 昴宿是研究天文神話的好樣本，因為觀測對象相同，差異便清楚歸於人的選擇。同一簇星可以是逃亡的女子、貪玩的男孩、新年的信號或降雨的量表。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Norris, Ray P., and Barnaby R. M. Norris. "Why Are There Seven Sisters?" In *Advancing Cultural Astronomy*. Springer, 2021, pp. 223–235.
 2. Mooney, James. *Myths of the Cherokee*. Bureau of American Ethnology, 1900.

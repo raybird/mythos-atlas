@@ -4,7 +4,7 @@ layer: synthesis
 ---
 # 餐桌上的邊界：進食方式如何劃分人、野獸、異族與國王
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、怎麼吃，比吃什麼更說明問題
 
@@ -102,7 +102,7 @@ layer: synthesis
 
 因此，餐桌既能使陌生人變成同伴，也能使一個人與所有同伴隔開。決定結果的不是食物，而是誰被允許坐下，以及誰被允許觀看。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - *Gilgamesh*, Old Babylonian Version, Tablet II, ll. 85–111. 原文與英譯：https://www.soas.ac.uk/baplar/recordings/epic-gilgames-old-babylonian-version-tablet-ii-lines-85-111-read-michael-streck
 - Homer. *Odyssey* 9.105–115, 9.196–215, 9.250–370. Trans. Samuel Butler. https://www.gutenberg.org/ebooks/1727

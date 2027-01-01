@@ -2,7 +2,7 @@
 type: story
 culture: hittite
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Tarḫunna 與 Illuyanka 之戰

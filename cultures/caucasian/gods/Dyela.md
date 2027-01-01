@@ -2,7 +2,7 @@
 type: god
 culture: caucasian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # Dyela — 車臣-印古什的至高神

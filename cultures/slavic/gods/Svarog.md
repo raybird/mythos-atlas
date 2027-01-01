@@ -2,7 +2,7 @@
 type: god
 culture: slavic
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Svarog（斯瓦羅格）— 與火和鍛造相關的神

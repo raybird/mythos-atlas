@@ -2,7 +2,7 @@
 type: story
 culture: celtic
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 普伊爾，達費德的王子（Pwyll Pendefig Dyfed）

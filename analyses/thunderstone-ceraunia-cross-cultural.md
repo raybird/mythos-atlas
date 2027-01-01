@@ -4,7 +4,7 @@ layer: synthesis
 ---
 # 雷石跨文化神話比較分析
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -79,7 +79,7 @@ layer: synthesis
 - [聖石與隕石](sacred-stones-meteorites-mythology.md)
 - [聖斧](sacred-axe-labrys-cross-cultural.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Pliny the Elder. *Naturalis Historia* 37.51.
 - Suetonius. *Galba* 8.

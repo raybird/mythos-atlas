@@ -1,9 +1,10 @@
 # 波羅的神話 — 神祇
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 | 查證 |
 |------|------|------|
 | [Austēja](Austēja.md) | 奧絲泰亞 (Austēja) | 未查證 |
-| [Aušrinė](Aušrinė.md) | 奧什琳涅 (Aušrinė) | 已查證 |
+| [Aušrinė](Aušrinė.md) | 奧什琳涅 (Aušrinė) | 部分查證 |
 | [Ašvieniai](Ašvieniai.md) | Ašvieniai (阿什維尼雙子) | 未查證 |
 | [Dievas](Dievas.md) | Dievas (迪耶瓦斯) | 未查證 |
 | [Gabija](Gabija.md) | Gabija（加比亞） | 未查證 |
@@ -28,3 +29,4 @@
 | [Ūsiņš](Ūsiņš.md) | 烏辛什 (Ūsiņš) | 未查證 |
 | [Žemyna](Žemyna.md) | Žemyna (熱米娜) | 未查證 |
 | [波特里姆波](波特里姆波.md) | 波特里姆波 (Potrimpo) | 未查證 |
+<!-- INDEX_END -->

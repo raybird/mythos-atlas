@@ -2,7 +2,7 @@
 type: story
 culture: african
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 瑪巫—麗莎創世：葫蘆宇宙與彩虹巨蛇

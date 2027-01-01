@@ -4,7 +4,7 @@ layer: synthesis
 ---
 # 沉睡君王——山中英雄歸來母題跨文化比較
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 概述
 
@@ -78,7 +78,7 @@ layer: synthesis
 - [時間扭曲與異界時間流速](time-distortion-otherworld-comparative.md)：仙境停留與人間世代的落差
 - [神聖王權比較](sacred-kingship-comparative.md)：王權與宇宙秩序的關係
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Grimm, Jacob and Wilhelm. *Deutsche Sagen*, vol. 1, 1816, Nos. 23, 24, 28.
 - Hartland, Edwin Sidney. *The Science of Fairy Tales*. Walter Scott, 1891, ch. 9.

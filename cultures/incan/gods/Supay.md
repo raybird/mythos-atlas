@@ -2,7 +2,7 @@
 type: god
 culture: incan
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # 蘇帕伊 (Supay)

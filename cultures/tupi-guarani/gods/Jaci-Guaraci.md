@@ -2,7 +2,7 @@
 type: god
 culture: tupi-guarani
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 日與月：瓜拉西與雅西 (Guaraci and Jaci)

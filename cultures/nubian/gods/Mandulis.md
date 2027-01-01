@@ -2,7 +2,7 @@
 type: god
 culture: nubian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # 曼杜里斯（Mandulis）— 下努比亞的太陽神

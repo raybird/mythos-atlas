@@ -1,8 +1,9 @@
 # 波斯神話 — 故事
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 | 查證 |
 |------|------|------|
-| [Alexander-book-burning](Alexander-book-burning.md) | 亞歷山大焚書傳奇 (Alexander's Burning of the Avesta) | 已查證 |
+| [Alexander-book-burning](Alexander-book-burning.md) | 亞歷山大焚書傳奇 (Alexander's Burning of the Avesta) | 部分查證 |
 | [Gordafarid](Gordafarid.md) | 戈爾達法里德 — 波斯女戰士的智勇之役 | 未查證 |
 | [Keresaspa-dragon](Keresaspa-dragon.md) | 克雷薩斯帕斬蛇 (Keresaspa Slays the Horned Serpent) | 未查證 |
 | [Yima-Vara](Yima-Vara.md) | 伊瑪的黃金時代與地下堡壘 (Yima's Golden Age and the Vara) | 未查證 |
@@ -40,7 +41,7 @@
 | [nush-zad](nush-zad.md) | 努什扎德 (Nush-Zād) — 國王的半魔之子 | 未查證 |
 | [rostam-akvan-demon](rostam-akvan-demon.md) | 魯斯塔姆與惡魔阿克萬——波斯英雄的深海試煉 | 未查證 |
 | [rostam-esfandiyar](rostam-esfandiyar.md) | 羅斯坦姆與埃斯凡迪亞爾——波斯史詩中最壯烈的英雄對決 | 未查證 |
-| [rostam-seven-labors](rostam-seven-labors.md) | 羅斯坦七道關 (Haft Khān-e Rostam) | 已查證 |
+| [rostam-seven-labors](rostam-seven-labors.md) | 羅斯坦七道關 (Haft Khān-e Rostam) | 部分查證 |
 | [rostam-shaghad-betrayal](rostam-shaghad-betrayal.md) | 羅斯坦之死——沙加德的背叛 | 未查證 |
 | [rostam-sohrab-tragedy](rostam-sohrab-tragedy.md) | 蘇赫拉布之死 (Sohrāb's Death) | 未查證 |
 | [rostam-sohrab](rostam-sohrab.md) | 魯斯塔姆與蘇赫拉布——波斯史詩中最悲壯的父子對決 | 未查證 |
@@ -50,7 +51,7 @@
 | [siamak-death](siamak-death.md) | 西亞馬克之死（Death of Siamak）—— 費雷敦復仇的神話起源 | 未查證 |
 | [simurgh-covenant](simurgh-covenant.md) | 西莫夫的盟約：神鳥與人間英雄 (Simurgh's Covenant / عهد سیمرغ) | 未查證 |
 | [simurgh-king-sinuhe](simurgh-king-sinuhe.md) | 西穆爾格與辛努赫：不死鳥的智慧與人間王者的流浪 | 未查證 |
-| [siyavash](siyavash.md) | 西亞瓦什的悲劇——烈火試煉與無辜者之死 (Siyavash) | 已查證 |
+| [siyavash](siyavash.md) | 西亞瓦什的悲劇——烈火試煉與無辜者之死 (Siyavash) | 部分查證 |
 | [spenta-amesha-revelation](spenta-amesha-revelation.md) | 斯彭塔·曼紐與七聖者的降臨 (The Revelation of Spenta Mainyu and the Amesha Spentas) | 未查證 |
 | [tahmuras-daeva-binder](tahmuras-daeva-binder.md) | 塔赫穆拉斯——縛魔者的七項考驗 | 未查證 |
 | [thrita-first-physician](thrita-first-physician.md) | 思里塔——第一位醫者 (Thrita, the First Physician) | 未查證 |
@@ -65,3 +66,4 @@
 | [zarir-bastwar-vengeance](zarir-bastwar-vengeance.md) | 七歲的復仇——扎里爾之死、巴斯瓦爾與《扎里爾紀念》 | 未查證 |
 | [卡韋鐵匠起義](卡韋鐵匠起義.md) | 卡韋鐵匠起義 (Kaveh the Blacksmith's Uprising) | 未查證 |
 | [費里敦與佐哈克的傳說](費里敦與佐哈克的傳說.md) | 費里敦與佐哈克的傳說 | 未查證 |
+<!-- INDEX_END -->

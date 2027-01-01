@@ -1,5 +1,6 @@
 # 菲律賓神話 — 跨文化比較
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 |
 |------|------|
 | [aswang-global-vampire-comparison](aswang-global-vampire-comparison.md) | Aswang 與全球變形食人怪物跨文化比較 |
@@ -25,3 +26,4 @@
 | [月食神話的跨文化比較](月食神話的跨文化比較.md) | 月食神話的跨文化比較——Bakunawa 與全球吞月傳說 |
 | [東南亞至高神比較](東南亞至高神比較.md) | 東南亞至高神比較——Bathala、Phra Phrom 與 Yang di-Pertuan |
 | [竹生人神話的跨文化比較](竹生人神話的跨文化比較.md) | 竹生人神話的跨文化比較——從菲律賓看南島語系的共同根源 |
+<!-- INDEX_END -->

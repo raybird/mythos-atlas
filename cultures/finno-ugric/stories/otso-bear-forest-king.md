@@ -2,7 +2,7 @@
 type: story
 culture: finno-ugric
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 奧特索：森林之王的誕生與歸返（Otso）

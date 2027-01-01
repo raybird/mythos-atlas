@@ -2,7 +2,7 @@
 type: god
 culture: tupi-guarani
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 尼亞曼杜 (Ñamandú Ru Ete)

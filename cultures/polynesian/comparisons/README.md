@@ -1,5 +1,6 @@
 # 波利尼西亞神話 — 跨文化比較
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 |
 |------|------|
 | [boar-gods-shape-shifters-global](boar-gods-shape-shifters-global.md) | 跨文化比較：豬形神與變形神——以夏威夷 Kamapuaʻa 為中心 |
@@ -26,3 +27,4 @@
 | [world-parent-separation-global](world-parent-separation-global.md) | 跨文化比較：天父地母分離——世界父母神話的全球變奏 |
 | [波利尼西亞風神跨文化比較](波利尼西亞風神跨文化比較.md) | 波利尼西亞風神與跨文化風暴神比較 (Polynesian Wind Deities in Cross-Cultural Perspective) |
 | [蚯蚓、鳥蛋與黏土：波利尼西亞與全球的原初物質比較](蚯蚓、鳥蛋與黏土：波利尼西亞與全球的原初物質比較.md) | 蚯蚓、鳥蛋與黏土：波利尼西亞與全球的原初物質比較 |
+<!-- INDEX_END -->

@@ -2,7 +2,7 @@
 type: god
 culture: armenian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # Tir (Տիր)

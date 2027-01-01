@@ -2,7 +2,7 @@
 type: god
 culture: armenian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 瓦納圖爾與阿馬諾爾（Vanatur／Վանատուր、Amanor／Ամանոր）

@@ -2,7 +2,7 @@
 type: god
 culture: inuit
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # Pinga — 看顧生靈的天上女靈

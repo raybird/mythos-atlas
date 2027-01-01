@@ -2,7 +2,7 @@
 type: god
 culture: ainu
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Wakka-us-kamuy（水之女神）

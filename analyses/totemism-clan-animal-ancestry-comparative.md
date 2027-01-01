@@ -4,7 +4,7 @@ layer: synthesis
 ---
 # 圖騰制度：氏族動物祖先與分類邏輯的跨文化比較
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 摘要
 
@@ -79,7 +79,7 @@ layer: synthesis
 - [動物婚](animal-marriage-theriogamy-comparative.md)
 - [熊的神話](bear-myths-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Frazer, James George. *Totemism and Exogamy*, 4 vols. Macmillan, 1910.
 - Goldenweiser, A. A. "Totemism: An Analytical Study." *Journal of American Folklore* 23, no. 88 (1910): 179–293.

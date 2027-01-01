@@ -4,7 +4,7 @@ layer: synthesis
 ---
 # 人面獅身獸（Sphinx）跨文化神話比較分析
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 摘要
 
@@ -81,7 +81,7 @@ layer: synthesis
 - [複合怪物](composite-monsters-hybrid-beings.md)
 - [謎語對決](riddle-duels-wisdom-contests-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Demisch, Heinz. *Die Sphinx: Geschichte ihrer Darstellung von den Anfängen bis zur Gegenwart*. Urachhaus, 1977.
 - Hesiod. *Theogony* 326–327.

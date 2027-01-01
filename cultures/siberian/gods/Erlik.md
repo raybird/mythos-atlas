@@ -2,7 +2,7 @@
 type: god
 culture: siberian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 埃爾利克 (Erlik)

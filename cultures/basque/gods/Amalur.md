@@ -2,7 +2,7 @@
 type: god
 culture: basque
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # Amalur — 巴斯克傳統中的大地母親

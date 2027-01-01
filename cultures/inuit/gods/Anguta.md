@@ -2,7 +2,7 @@
 type: god
 culture: inuit
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # 安古塔 (Anguta)

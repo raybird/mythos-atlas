@@ -1,5 +1,6 @@
 # 澳洲原住民神話 — 跨文化比較
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 |
 |------|------|
 | [aboriginal-afterlife-soul-comparative](aboriginal-afterlife-soul-comparative.md) | 澳洲原住民靈魂觀與冥界跨文化比較 |
@@ -27,3 +28,4 @@
 | [thunder-gods-comparative](thunder-gods-comparative.md) | 跨文化比較：雷電神祇的全球譜系 |
 | [totemism-cross-cultural](totemism-cross-cultural.md) | 圖騰的網絡——澳洲、印第安、非洲與西伯利亞的氏族動物靈比較 |
 | [trickster-figures](trickster-figures.md) | 跨文化比較：騙子神靈 — 混亂中的創造力量 |
+<!-- INDEX_END -->

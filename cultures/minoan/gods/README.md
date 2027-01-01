@@ -1,5 +1,6 @@
 # 米諾斯神話 — 神祇
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 | 查證 |
 |------|------|------|
 | [Aphaia](Aphaia.md) | Aphaia（阿法埃亞）— 埃伊納島的青銅時代女神 | 未查證 |
@@ -27,3 +28,4 @@
 | [Zagreus](Zagreus.md) | Zagreus（查格柔斯）— 以蛇受孕的克里特神子 | 未查證 |
 | [diktynna](diktynna.md) | 狄克廷娜 (Diktynna)：克里特的狩獵女神 | 已查證 |
 | [kouretes](kouretes.md) | 庫雷特斯 (Kouretes)：武裝盾舞的護嬰神靈 | 未查證 |
+<!-- INDEX_END -->

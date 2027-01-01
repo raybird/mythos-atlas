@@ -2,7 +2,7 @@
 type: god
 culture: tupi-guarani
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # Rudá — 雲中的愛神

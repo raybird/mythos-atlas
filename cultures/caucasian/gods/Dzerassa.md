@@ -2,7 +2,7 @@
 type: god
 culture: caucasian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Dzerassa（德澤拉莎）

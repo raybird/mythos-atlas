@@ -2,7 +2,7 @@
 type: story
 culture: mayan
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Popol Vuh — 基切馬雅的創世敘事

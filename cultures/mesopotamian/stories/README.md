@@ -1,11 +1,12 @@
 # 美索不達米亞神話 — 故事
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 | 查證 |
 |------|------|------|
-| [伊南娜下冥界](伊南娜下冥界.md) | 伊南娜下冥界 (Inana's Descent to the Nether World) | 已查證 |
+| [伊南娜下冥界](伊南娜下冥界.md) | 伊南娜下冥界 (Inana's Descent to the Nether World) | 部分查證 |
 | [伊南娜與杜姆茲神聖婚禮](伊南娜與杜姆茲神聖婚禮.md) | 伊南娜與杜姆茲的神聖婚禮 (Hieros Gamos of Inanna and Dumuzi) | 未查證 |
 | [伊南娜與舒卡勒圖達](伊南娜與舒卡勒圖達.md) | 伊南娜與舒卡勒圖達 | 已查證 |
-| [伊拉史詩戰神降災](伊拉史詩戰神降災.md) | 《伊拉史詩》：戰神降災與伊舒姆的安撫 | 已查證 |
+| [伊拉史詩戰神降災](伊拉史詩戰神降災.md) | 《伊拉史詩》：戰神降災與伊舒姆的安撫 | 部分查證 |
 | [吉爾伽美什求永生](吉爾伽美什求永生.md) | 吉爾伽美什求永生 (Gilgamesh's Quest for Immortality) | 未查證 |
 | [吉爾伽美什與天牛](吉爾伽美什與天牛.md) | 吉爾伽美什與天牛 (Gilgamesh and the Bull of Heaven) | 未查證 |
 | [吉爾伽美什與恩奇都](吉爾伽美什與恩奇都.md) | 吉爾伽美什與恩奇都 (Gilgamesh and Enkidu) | 未查證 |
@@ -25,3 +26,4 @@
 | [阿特拉哈西斯洪水史詩](阿特拉哈西斯洪水史詩.md) | 阿特拉哈西斯洪水史詩 (Atrahasis — The Flood Epic) | 未查證 |
 | [阿達帕破翼神話](阿達帕破翼神話.md) | 阿達帕破翼神話 (Adapa and the Southwind) | 未查證 |
 | [馬爾杜克戰提亞瑪特](馬爾杜克戰提亞瑪特.md) | 馬爾杜克戰提亞瑪特 (Marduk vs. Tiamat) | 未查證 |
+<!-- INDEX_END -->

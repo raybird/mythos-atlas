@@ -2,7 +2,7 @@
 type: god
 culture: hittite
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Inara — 西臺的野地女神

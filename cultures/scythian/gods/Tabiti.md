@@ -2,7 +2,7 @@
 type: god
 culture: scythian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Tabiti（塔比提）— 斯基泰的爐灶女神

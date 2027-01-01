@@ -4,7 +4,7 @@ layer: synthesis
 ---
 # 三一神／三元神祇的跨文化比較分析
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -83,7 +83,7 @@ layer: synthesis
 - [神聖數字與宇宙秩序](sacred-numbers-cosmic-order.md)
 - [三層宇宙](three-tiered-cosmos-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Adam of Bremen. *Gesta Hammaburgensis ecclesiae pontificum* 4.26–27.
 - Hesiod. *Theogony* 901–906；*Vǫluspá* 20.

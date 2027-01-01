@@ -2,7 +2,7 @@
 type: story
 culture: mongolian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 江格爾史詩 (Jangar Epic)

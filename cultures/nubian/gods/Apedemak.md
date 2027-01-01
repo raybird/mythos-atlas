@@ -2,7 +2,7 @@
 type: god
 culture: nubian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 阿佩德馬克 (Apedemak)：庫施的獅神

@@ -4,7 +4,7 @@ layer: synthesis
 ---
 # 宇宙卵：創世原型的跨文化比較
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、問題：為什麼是蛋
 
@@ -87,7 +87,7 @@ layer: synthesis
 
 宇宙卵的力量在於它同時回答了兩個問題：世界之前有什麼，以及有差別的世界如何從沒有差別之中出來。各傳統借它表達的內容卻不相同，有祭儀上的生育熱力、哲學上的有無之辨、喜劇裡的鳥類優越論，也有渾天家的幾何模型。比較的價值正在於看出同一個物件能承載多少種不同的思考。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. West, M. L. *The Orphic Poems*. Clarendon Press, 1983.
 2. Newall, Venetia. *An Egg at Easter: A Folklore Study*. Indiana University Press, 1971.

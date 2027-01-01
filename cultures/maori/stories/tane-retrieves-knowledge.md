@@ -2,7 +2,7 @@
 type: story
 culture: maori
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # Tāne 取回三籃知識 — 毛利知識起源神話

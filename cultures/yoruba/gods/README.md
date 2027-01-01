@@ -1,10 +1,11 @@
 # 約魯巴神話 — 神祇
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 | 查證 |
 |------|------|------|
 | [Agemo](Agemo.md) | 阿格莫 (Agèmò / The Chameleon Trickster Fly) | 未查證 |
-| [Obalufon（歐巴魯馮）](Obalufon（歐巴魯馮）.md) | Obalufon（歐巴魯馮）— Ife 的早期君王與神化祖先 | 已查證 |
-| [Oramfe](Oramfe.md) | 奧蘭菲 (Ọ̀ràmfẹ̀ / Ọ̀rànfẹ̀) | 已查證 |
+| [Obalufon（歐巴魯馮）](Obalufon（歐巴魯馮）.md) | Obalufon（歐巴魯馮）— Ife 的早期君王與神化祖先 | 部分查證 |
+| [Oramfe](Oramfe.md) | 奧蘭菲 (Ọ̀ràmfẹ̀ / Ọ̀rànfẹ̀) | 部分查證 |
 | [Oshumare](Oshumare.md) | 奧順馬雷 (Oshumare / Òṣùmàrè) | 未查證 |
 | [abiku](abiku.md) | 阿比庫 (Abíkú) | 未查證 |
 | [aganju](aganju.md) | 阿甘居 (Aganju) | 未查證 |
@@ -21,7 +22,7 @@
 | [babalu-aye](babalu-aye.md) | 巴巴魯・艾耶 (Babalú-Ayé / Omolu / Ṣọpọna) | 未查證 |
 | [dada](dada.md) | 達達 (Dada) | 未查證 |
 | [egbe](egbe.md) | 厄格貝 (Egbe / Ẹgbẹ́) | 未查證 |
-| [egungun](egungun.md) | Egungun（埃貢貢）— 祖靈面具 | 已查證 |
+| [egungun](egungun.md) | Egungun（埃貢貢）— 祖靈面具 | 部分查證 |
 | [ela](ela.md) | 埃拉 (Èlà / Ela) | 未查證 |
 | [erinle](erinle.md) | 埃林萊 (Erinlẹ) — 約魯巴自然與狩獵之神 | 未查證 |
 | [eshu](eshu.md) | 埃舒 (Eṣu / Elegba) | 未查證 |
@@ -40,11 +41,11 @@
 | [oba](oba.md) | 奧芭 (Oba / Ọbà) | 未查證 |
 | [obatala](obatala.md) | 奧巴塔拉 (Obatala / Òrìṣànlá) | 未查證 |
 | [odu](odu.md) | 奧杜 (Odu / Òdu) | 未查證 |
-| [oduduwa](oduduwa.md) | 奧杜杜瓦 (Odùduwà) | 已查證 |
+| [oduduwa](oduduwa.md) | 奧杜杜瓦 (Odùduwà) | 部分查證 |
 | [ogun](ogun.md) | 奧貢 (Ògún / Ogun) | 未查證 |
 | [okanran](okanran.md) | 奧坎蘭 (Ọkànràn / The God of Plain Speech) | 未查證 |
 | [oke](oke.md) | 奧凱 (Oke) | 未查證 |
-| [olodumare](olodumare.md) | 奧洛杜馬雷 (Olodumare / Olorun) | 已查證 |
+| [olodumare](olodumare.md) | 奧洛杜馬雷 (Olodumare / Olorun) | 部分查證 |
 | [olokun](olokun.md) | 奧洛坤 (Olókun) | 未查證 |
 | [olosa](olosa.md) | 奧洛薩 (Olosa) | 未查證 |
 | [oranmiyan](oranmiyan.md) | 奧朗米揚 (Ọ̀rànmíyàn / Oranmiyan) | 未查證 |
@@ -65,3 +66,4 @@
 | [yemaya](yemaya.md) | 葉瑪雅 (Yemoja / Yemaya) | 未查證 |
 | [yewa](yewa.md) | 耶瓦 (Yewa / Yegbá) | 未查證 |
 | [ìyà-àgbà-seven-mothers](ìyà-àgbà-seven-mothers.md) | 伊亞阿格巴：七位太母 (Ìyà Àgbà / Àwọn Ìyá Méje) | 未查證 |
+<!-- INDEX_END -->

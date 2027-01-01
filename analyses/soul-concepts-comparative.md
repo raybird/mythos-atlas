@@ -4,7 +4,7 @@ layer: synthesis
 ---
 # 魂與靈：跨文化靈魂概念比較分析
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 引言
 
@@ -79,7 +79,7 @@ layer: synthesis
 - [體外靈魂與生命信物](external-soul-life-token-comparative.md)
 - [薩滿招魂療癒](soul-retrieval-shamanic-healing-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Žabkar, Louis V. *A Study of the Ba Concept in Ancient Egyptian Texts*. University of Chicago Press, 1968.
 - Bremmer, Jan N. *The Early Greek Concept of the Soul*. Princeton University Press, 1983.

@@ -2,7 +2,7 @@
 type: story
 culture: sumerian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # 恩基與寧瑪赫造人 (Enki and Ninmah Create Humanity)

@@ -1,5 +1,6 @@
 # 努比亞/庫什神話 — 跨文化比較
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 |
 |------|------|
 | [divine-consort-alliance-comparative](divine-consort-alliance-comparative.md) | 跨文化比較：神聖伴侶同盟——從努比亞的阿梅塞米看全球戰神配偶模式 |
@@ -24,3 +25,4 @@
 | [two-faced-gatekeepers-threshold-guardians](two-faced-gatekeepers-threshold-guardians.md) | 雙面守門神與門檻守護 跨文化比較 (Two-Faced Gatekeepers & Threshold Guardians: Cross-Cultural Comparison) |
 | [war-goddesses-comparative](war-goddesses-comparative.md) | 戰女神跨文化比較：Menhit、Sekhmet、Athena、Durga 與 Morrigan |
 | [warrior-queens-global](warrior-queens-global.md) | 戰士女王的跨文化比較：庫什坎達凱與全球女王神話 |
+<!-- INDEX_END -->

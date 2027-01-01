@@ -1,5 +1,6 @@
 # 斯拉夫神話 — 跨文化比較
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 |
 |------|------|
 | [belobog-chernobog-dualism](belobog-chernobog-dualism.md) | 斯拉夫白神與黑神：Belobog-Chernobog 二元論的跨文化比較 |
@@ -24,3 +25,4 @@
 | [斯拉夫世界樹比較](斯拉夫世界樹比較.md) | 斯拉夫世界樹比較：宇宙樺樹 vs Yggdrasil vs 建木 |
 | [斯拉夫女性三聯神比較](斯拉夫女性三聯神比較.md) | 斯拉夫女性三聯神比較：Marzanna vs Mokosh vs Zorya |
 | [斯拉夫波羅的海北歐比較](斯拉夫波羅的海北歐比較.md) | 斯拉夫神話 vs 波羅的海神話 vs 北歐神話 |
+<!-- INDEX_END -->

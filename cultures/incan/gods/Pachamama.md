@@ -2,7 +2,7 @@
 type: god
 culture: incan
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Pachamama — 安地斯的大地之母

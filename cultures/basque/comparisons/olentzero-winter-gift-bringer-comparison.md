@@ -5,7 +5,7 @@ layer: synthesis
 ---
 # 奧倫策羅與歐洲冬季來訪者比較（Olentzero）
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 主題說明
 
@@ -68,7 +68,7 @@ layer: synthesis
 - [奧倫策羅與最後的異教巨人](../stories/olentzero-last-jentil.md)
 - [異教巨人的消失](../stories/jentilak-disappearance.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Isasti, Lope Martínez de. *Compendio historial de la M. N. y M. L. Provincia de Guipúzcoa*（1625 年完稿）. Ignacio Ramón Baroja, 1850.
 - Caro Baroja, Julio. "Olentzaro. La fiesta del solsticio de invierno en Guipúzcoa oriental y algunas localidades de la Montaña navarra." *Revista de Dialectología y Tradiciones Populares* II (1946): 42–68.

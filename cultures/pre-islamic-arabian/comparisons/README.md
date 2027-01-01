@@ -1,5 +1,6 @@
 # 前伊斯蘭阿拉伯神話 — 跨文化比較
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 |
 |------|------|
 | [flood-refuge-cave-origins-comparative](flood-refuge-cave-origins-comparative.md) | 洪水避難洞穴與岩洞起源：Qaynu 洞穴與全球岩洞母題跨文化比較 |
@@ -20,3 +21,4 @@
 | [詩人靈感神靈跨文化比較](詩人靈感神靈跨文化比較.md) | 跨文化詩人靈感神靈比較 (Poetic Inspiration Spirits Across Cultures) |
 | [阿拉伯日月金星三一崇拜與跨文化比較](阿拉伯日月金星三一崇拜與跨文化比較.md) | 阿拉伯日月金星三位一體崇拜與跨文化天文宗教比較 (The Sun-Moon-Venus Trinity in Pre-Islamic Arabia and Global Parallels) |
 | [阿拉伯部落盟誓與跨文化神聖契約](阿拉伯部落盟誓與跨文化神聖契約.md) | 阿拉伯部落盟誓與跨文化神聖契約 (Arabian Tribal Oaths and Cross-Cultural Sacred Covenants) |
+<!-- INDEX_END -->

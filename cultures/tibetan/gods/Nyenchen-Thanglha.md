@@ -2,7 +2,7 @@
 type: god
 culture: tibetan
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 念青唐古拉（gNyan chen Thang lha）

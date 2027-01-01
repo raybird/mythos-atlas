@@ -1,5 +1,6 @@
 # 巴斯克神話 — 跨文化比較
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 |
 |------|------|
 | [basque-dualism-comparative](basque-dualism-comparative.md) | 巴斯克神話中的二元結構與跨文化比較 |
@@ -23,3 +24,4 @@
 | [tartalo-cyclops](tartalo-cyclops.md) | 獨眼巨人：巴斯克的 Tartaro 與荷馬的波呂斐摩斯 |
 | [wild-man-forest-guardian-comparison](wild-man-forest-guardian-comparison.md) | 森林主人：Basajaun 與全球野人／森林守護者比較 |
 | [witch-figures-european](witch-figures-european.md) | 歐洲神話中的女巫形象比較——從巴斯克 Sorgin 出發 |
+<!-- INDEX_END -->

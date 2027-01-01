@@ -2,7 +2,7 @@
 type: story
 culture: mayan
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 英雄雙子與冥界試煉

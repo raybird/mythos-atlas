@@ -2,7 +2,7 @@
 type: god
 culture: inuit
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 因紐特的神靈觀念

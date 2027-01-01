@@ -2,7 +2,7 @@
 type: god
 culture: yoruba
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 奧蘭菲 (Ọ̀ràmfẹ̀ / Ọ̀rànfẹ̀)

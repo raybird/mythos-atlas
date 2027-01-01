@@ -2,7 +2,7 @@
 type: story
 culture: celtic
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 莫伊圖拉之戰 (Cath Maige Tuired)

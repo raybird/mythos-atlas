@@ -5,7 +5,7 @@ layer: synthesis
 ---
 # 阿耆尼與世界火神：跨文化比較（Agni）
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 主題說明
 
@@ -85,7 +85,7 @@ layer: synthesis
 - [阿塔爾](../../persian/gods/Atar.md)
 - [永恆聖火](../../../analyses/sacred-fire-eternal-flame.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Jamison, Stephanie W., and Joel P. Brereton, trans. *The Rigveda: The Earliest Religious Poetry of India*. 3 vols. Oxford University Press, 2014.（1.1、10.16、10.45、10.51、10.79）
 - Macdonell, A. A. *Vedic Mythology*. Trübner, 1897, §§ 25, 35.

@@ -2,7 +2,7 @@
 type: god
 culture: maori
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # Whiro — 毛利黑暗與災厄之神

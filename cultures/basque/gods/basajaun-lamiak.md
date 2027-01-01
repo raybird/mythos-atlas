@@ -2,7 +2,7 @@
 type: god
 culture: basque
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 巴薩豪恩與拉米亞克 (Basajaun & Lamiak)

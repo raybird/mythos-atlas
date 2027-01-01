@@ -2,7 +2,7 @@
 type: story
 culture: nubian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # 傑貝勒巴爾卡爾的阿蒙聖山——努比亞的聖山起源

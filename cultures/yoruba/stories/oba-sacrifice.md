@@ -2,7 +2,7 @@
 type: story
 culture: yoruba
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 奧巴的犧牲 (Oba's Sacrifice)

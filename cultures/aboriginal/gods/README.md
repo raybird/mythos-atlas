@@ -1,5 +1,6 @@
 # 澳洲原住民神話 — 神祇
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 | 查證 |
 |------|------|------|
 | [Altjira](Altjira.md) | Altjira — 阿倫特人的天空創造神 | 未查證 |
@@ -25,3 +26,4 @@
 | [Wandjina](Wandjina.md) | 旺吉納 — 雲靈與雨水祖先 | 未查證 |
 | [Wuradilagu](Wuradilagu.md) | 武拉迪拉古 (Wuradilagu) — 孤獨行走大地的女祖靈 | 未查證 |
 | [Yhi-Sun-Goddess](Yhi-Sun-Goddess.md) | 太陽女神 Yhi — 光與生命的喚醒者 | 可疑 |
+<!-- INDEX_END -->

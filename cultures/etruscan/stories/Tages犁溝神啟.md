@@ -2,7 +2,7 @@
 type: story
 culture: etruscan
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Tages 從犁溝中現身：占卜的起源

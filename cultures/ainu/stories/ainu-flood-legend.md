@@ -2,7 +2,7 @@
 type: story
 culture: ainu
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # 洪水與世界重建——阿伊努的災難記憶

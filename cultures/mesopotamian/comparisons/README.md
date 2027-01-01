@@ -1,5 +1,6 @@
 # 美索不達米亞神話 — 跨文化比較
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 |
 |------|------|
 | [irrigation-water-order-cross-cultural](irrigation-water-order-cross-cultural.md) | 跨文化比較：馴水為秩序——美索不達米亞灌溉、恩基的運河與水利責任 |
@@ -22,3 +23,4 @@
 | [語言變亂(Enmerkar)](語言變亂(Enmerkar).md) | 語言變亂——Enmerkar 與巴別塔，跨文化語言分散神話比較 |
 | [醫療女神與動物醫療跨文化比較](醫療女神與動物醫療跨文化比較.md) | 醫療女神與動物醫療跨文化比較 (Healing Goddesses and Animal-Mediated Healing) |
 | [風暴之神比較](風暴之神比較.md) | 風暴之神比較——Adad、Zeus、Thor、Indra 與 Baal-Hadad |
+<!-- INDEX_END -->

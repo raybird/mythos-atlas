@@ -2,7 +2,7 @@
 type: story
 culture: armenian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 被囚於馬西斯山的阿爾塔瓦茲德（Արտավազդ）

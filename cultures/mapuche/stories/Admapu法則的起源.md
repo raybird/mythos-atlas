@@ -2,7 +2,7 @@
 type: story
 culture: mapuche
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # Admapu 法則的起源 (Origen de la Ley Admapu)

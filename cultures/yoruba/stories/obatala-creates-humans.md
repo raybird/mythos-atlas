@@ -2,7 +2,7 @@
 type: story
 culture: yoruba
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Obatala 造人與醉酒 (Obatala Creates Humanity)

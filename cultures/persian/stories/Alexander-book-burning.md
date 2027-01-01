@@ -2,7 +2,7 @@
 type: story
 culture: persian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 亞歷山大焚書傳奇 (Alexander's Burning of the Avesta)

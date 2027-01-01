@@ -2,7 +2,7 @@
 type: god
 culture: nubian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # 塞比烏梅克（Sebiumeker）與德敦（Dedun）— 兩位努比亞男神

@@ -4,7 +4,7 @@ layer: synthesis
 ---
 # 吸血神話：跨文化吸血鬼類精怪比較研究
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 摘要
 
@@ -86,7 +86,7 @@ layer: synthesis
 - [夢魘、夢淫妖](nightmare-incubus-succubus-cross-cultural.md)
 - [不朽屍身](incorrupt-corpse-undying-body-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Barber, Paul. *Vampires, Burial, and Death: Folklore and Reality*. Yale University Press, 1988.
 - Perkowski, Jan L. *The Darkling: A Treatise on Slavic Vampirism*. Slavica Publishers, 1989.

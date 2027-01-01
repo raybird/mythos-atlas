@@ -1,5 +1,6 @@
 # 波利尼西亞神話 — 神祇
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 | 查證 |
 |------|------|------|
 | [Haumea](Haumea.md) | Haumea — 大地之母與生育女神 | 未查證 |
@@ -23,9 +24,10 @@
 | [Ruaumoko](Ruaumoko.md) | 魯奧莫科 (Ruaumoko) | 未查證 |
 | [Tane](Tane.md) | Tāne：森林之神與天地的分隔者 | 已查證 |
 | [Tangaloa（湯加洛阿）](Tangaloa（湯加洛阿）.md) | 湯加洛阿（Tangaloa） | 未查證 |
-| [Tangaroa](Tangaroa.md) | Tangaroa：海洋之神與造物者 | 已查證 |
+| [Tangaroa](Tangaroa.md) | Tangaroa：海洋之神與造物者 | 部分查證 |
 | [Tumatauenga](Tumatauenga.md) | Tūmatauenga — 圖馬圖恩加，毛利戰爭之神 | 未查證 |
 | [Tāwhiri-mātea](Tāwhiri-mātea.md) | 塔維里—馬提亞 (Tāwhiri-mātea) | 未查證 |
 | [Uenuku](Uenuku.md) | 維努庫 (Uenuku) | 未查證 |
 | [Whaitiri](Whaitiri.md) | 懷提里 (Whaitiri) — 雷母與食人女神 | 未查證 |
 | [Whiro](Whiro.md) | 威羅（Whiro-te-tipua）— 黑暗與邪惡之神 | 未查證 |
+<!-- INDEX_END -->

@@ -2,7 +2,7 @@
 type: god
 culture: slavic
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Veles / Volos（韋萊斯／沃洛斯）— 牲畜之神

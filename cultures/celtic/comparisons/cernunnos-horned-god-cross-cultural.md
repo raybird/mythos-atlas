@@ -5,7 +5,7 @@ layer: synthesis
 ---
 # 科爾努諾斯與有角神祇：跨文化比較（Cernunnos）
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 主題說明
 
@@ -67,7 +67,7 @@ layer: synthesis
 - [角的神話比較](../../../analyses/horn-myths-comparative.md)
 - [鹿的神話比較](../../../analyses/deer-stag-myths-comparative.md)
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 - Caesar. *Commentarii de Bello Gallico* 6.18.
 - Bober, Phyllis Fray. "Cernunnos: Origin and Transformation of a Celtic Divinity." *American Journal of Archaeology* 55, no. 1 (1951): 13–51.

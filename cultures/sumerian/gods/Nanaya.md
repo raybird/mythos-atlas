@@ -2,7 +2,7 @@
 type: god
 culture: sumerian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Nanaya（娜娜雅）— 愛欲女神

@@ -2,7 +2,7 @@
 type: story
 culture: african
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 前往亡者之國：非洲的奧菲斯式故事

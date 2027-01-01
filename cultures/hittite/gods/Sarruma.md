@@ -2,7 +2,7 @@
 type: god
 culture: hittite
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Šarruma — 西臺—胡里安的山神

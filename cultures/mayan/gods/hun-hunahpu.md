@@ -2,7 +2,7 @@
 type: god
 culture: mayan
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 渾·胡納普 (Hun Hunahpu / Jun Junajpu)

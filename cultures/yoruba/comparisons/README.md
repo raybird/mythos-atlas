@@ -1,5 +1,6 @@
 # 約魯巴神話 — 跨文化比較
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 |
 |------|------|
 | [aiye-oja-sacred-market-comparative](aiye-oja-sacred-market-comparative.md) | 世界即市集：約魯巴 Ọ̀jà 神聖市場與活人亡者交界跨文化比較 |
@@ -67,3 +68,4 @@
 | [yoruba-water-deities](yoruba-water-deities.md) | 約魯巴水域神祇跨文化比較 (Water Deities in Yoruba and World Mythologies) |
 | [yoruba-west-african-comparison](yoruba-west-african-comparison.md) | 約魯巴與西非鄰近民族神話比較 (Yoruba and West African Mythology: A Comparative Study) |
 | [工匠神跨文化比較-Obalufon-赫菲斯托斯-與-全球工藝之神](工匠神跨文化比較-Obalufon-赫菲斯托斯-與-全球工藝之神.md) | 工匠神跨文化比較：Obalufon、赫菲斯托斯與全球工藝之神 |
+<!-- INDEX_END -->

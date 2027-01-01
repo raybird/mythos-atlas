@@ -2,7 +2,7 @@
 type: god
 culture: siberian
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 卡拉 (Kala，複數 Kalau)

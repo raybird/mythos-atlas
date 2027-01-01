@@ -2,7 +2,7 @@
 type: god
 culture: finno-ugric
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Ukko（烏科）

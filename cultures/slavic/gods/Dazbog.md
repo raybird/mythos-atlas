@@ -2,7 +2,7 @@
 type: god
 culture: slavic
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # Dazhbog（達日博格）— 東斯拉夫的太陽神

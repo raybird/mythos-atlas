@@ -2,7 +2,7 @@
 type: god
 culture: hindu
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 伐樓拿 (Varuna)

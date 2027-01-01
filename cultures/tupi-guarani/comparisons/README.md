@@ -1,5 +1,6 @@
 # 圖皮-瓜拉尼神話 — 跨文化比較
 
+<!-- INDEX_START -->
 | 檔案 | 名稱 |
 |------|------|
 | [americas-earth-diver](americas-earth-diver.md) | 美洲大地潛水者神話比較 (Earth Diver Myths of the Americas: A Comparative Study) |
@@ -25,3 +26,4 @@
 | [洪水攀樹逃生母題跨文化比較](洪水攀樹逃生母題跨文化比較.md) | 洪水攀樹逃生母題跨文化比較 |
 | [跛足神與單足神跨文化比較](跛足神與單足神跨文化比較.md) | 跛足神與單足神：受損之神跨文化比較 |
 | [食人宇宙論跨文化比較](食人宇宙論跨文化比較.md) | 食人宇宙論跨文化比較 (Cannibal Cosmology in Cross-Cultural Perspective) |
+<!-- INDEX_END -->

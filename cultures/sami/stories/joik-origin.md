@@ -2,7 +2,7 @@
 type: story
 culture: sami
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # Joik 的由來 — 薩米吟唱的起源傳說

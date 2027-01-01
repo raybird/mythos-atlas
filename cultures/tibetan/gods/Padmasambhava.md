@@ -2,7 +2,7 @@
 type: god
 culture: tibetan
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2026-12-31
 ---
 # 蓮花生大士（Padmasambhava）

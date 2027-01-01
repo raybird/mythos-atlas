@@ -4,7 +4,7 @@ layer: synthesis
 ---
 # 極光神話的跨文化比較：狐火、亡靈的球戲與天上的赤氣
 
-> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，書目曾經核對，論點不是學術定論。
+> **AI 彙整發想：** 本文由 AI 模型歸納撰寫，未經來源查證，不是學術文獻。
 
 ## 一、比較之前
 
@@ -97,7 +97,7 @@ Ernest W. Hawkes 在 1916 年出版的《The Labrador Eskimo》記錄拉布拉�
 
 研究極光神話最需要的是節制。可靠材料比流行清單少得多，卻已足夠呈現人類面對同一道光的幾種態度：講故事、定規矩、記日期、問原因。
 
-## 參考文獻
+## 延伸閱讀（AI 列出，未查證）
 
 1. Brekke, Asgeir, and Alv Egeland. *The Northern Light: From Mythology to Space Research*. Springer, 1983.
 2. Falck-Ytter, Harald. *Aurora: The Northern Lights in Mythology, History and Science*. Floris Books, 1999.

@@ -2,7 +2,7 @@
 type: god
 culture: incan
 layer: sourced
-verification: reviewed
+verification: partial
 verified_on: 2027-01-01
 ---
 # 維拉科查 (Viracocha) — 印加創世神
