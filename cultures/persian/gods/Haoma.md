@@ -2,47 +2,72 @@
 type: god
 culture: persian
 layer: sourced
-verification: unverified
+verification: partial
+verified_on: 2027-01-01
 ---
 # 豪麻 (Haoma)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)
-- **職掌：** 神聖植物、醫藥、啟示、宇宙秩序、祭司守護
-- **象徵：** 豪麻枝條、綠眼、搗碎器皿、白色汁液
-- **對應星辰：** 天狼星 (Tishtrya 關聯)
+- **身分：** 聖植物、由它榨出的祭飲，以及值得崇拜的神格 (yazata)
+- **對應：** 印度吠陀的蘇摩 (Soma)
 
 ## 概述
 
-豪麻在波斯神話中兼具神性與植物性，是瑣羅亞斯德教最重要的亞扎塔（Yazata，值得崇拜者）之一。豪麻同時指涉一種生長於山區的黃色植物及與之對應的神聖存在。在《阿維斯塔》的〈豪麻·亞什特〉（Yasht 20）與〈豪麻·尼亞伊什〉（Haoma Niyayishn）中，豪麻被描述為「遠離死亡的綠眼之神」，其祭司手持豪麻枝條進行祭祀。豪麻在獻祭時被搗碎，汁液與牛奶混合，成為飲用後帶來啟示、醫治與短暫不朽的神聖飲料。此儀式與吠陀傳統中的蘇摩（Soma）祭祀高度平行，顯示印度-伊朗時期共有的宗教實踐。
+豪麻一詞同時指一種植物、它榨出的汁液，以及人格化的神。蘇摩與豪麻出自同一個印度伊朗語詞 \*sauma。《亞斯納》第 9 至 11 章合稱〈豪麻頌〉(Hōm Yašt)，是認識這位神最主要的原典，在亞斯納祭儀中誦讀。
 
 ## 神話事蹟
 
-根據《阿維斯塔》，豪麻是第一位在祭壇前以聖火燃燒豪麻枝的祭司，因此被視為世間祭司制度的創立者。傳說中，豪麻降臨世間時吟唱詩句，指示祭祀的正確方式——這些詩句被認為是《阿維斯塔》最古老層次的來源之一。豪麻賦予祭者力量、健康與長壽；在宇宙最終更新（Frashokereti）之時，豪麻將使人類復活並獲得永生。
+### 向瑣羅亞斯德現身
 
-在古代伊朗傳說中，豪麻的出現與傳奇國王賈姆希德（Jamshid / Yima）的黃金時代相聯繫。賈姆希德治下人民無病無災，豪麻年年豐收。但當賈姆希德墮入驕傲、失去神聖榮耀（Farr / Xvarenah）之後，豪麻亦隱藏於世間高山之上，僅在特定祭典中由純潔的祭司召喚其力量。豪麻被認為生長在阿爾布爾茲山脈（Alborz）的秘密山谷中，由聖鳥守護——這與印度神話中蘇摩被金箭守護的傳說如出一轍。
+《亞斯納》9 開頭，瑣羅亞斯德在晨間照料聖火、吟誦伽薩，豪麻現身，自稱是「驅走死亡」的聖者，要瑣羅亞斯德榨取他、讚頌他。瑣羅亞斯德問起歷代榨汁者，豪麻舉出四人與各自得到的兒子：
 
-豪麻的醫藥力量尤為顯著。《阿維斯塔》記載豪麻為「祛除死亡的綠眼者」，其汁液可治百病，驅逐惡魔（Daēvas）。在葬禮儀式中，豪麻汁被灑在屍體上以淨化死者，保護靈魂渡過Chinvat橋的審判。
+1. [維萬漢](Vivanhan.md)：生伊瑪 (Yima)；
+2. 阿特維亞 (Athwya)：生特雷陶納 (Thraetaona)，即擊敗三頭龍阿日·達哈卡者；
+3. 特里塔 (Thrita)：生烏爾瓦赫沙亞與克雷薩斯帕 (Keresaspa)；
+4. 普魯沙斯帕 (Pourushaspa)：生瑣羅亞斯德。
+
+可見在這段敘事裡，瑣羅亞斯德並不是第一個榨豪麻的人（Yasna 9.1–13）。
+
+### 恩賜與武器
+
+信徒向豪麻祈求健康、長壽、力量與勝利。他賜產婦佳兒、賜讀經者知識、賜未婚女子良配（Yasna 9.19–23），並廢黜了妄圖禁止祭司巡行的王者凱雷薩尼 (Keresani)（9.24）。頌詞請「黃色的豪麻」揮棒打擊毒龍、暴君與惡人（9.30–32）。
+
+### 山上的植物
+
+豪麻由善巧的神創造，種在哈拉山 (Haraiti) 上，再由鳥帶往各處高峰與山谷；它有乳白色的，也有金黃色的（Yasna 10.10–12）。經文說其他迷醉物伴隨兇暴，唯有豪麻的興奮伴隨友善（10.8）。
+
+### 祭品的份額
+
+《亞斯納》11 說牛、馬與豪麻會詛咒虧待自己的人。祭牲的舌與左眼是豪麻應得的份；他曾把圖蘭的弗蘭格拉斯揚（Frangrasyan，即阿弗拉西亞布）用鐵鏈捆住（Yasna 11.1–7）。
+
+### 天上的祭司
+
+《亞什特》10.88–90 寫金眼的豪麻在哈拉山最高處向密特拉獻祭，阿胡拉·馬茲達立他為祭司。
+
+## 豪麻與瑣羅亞斯德的態度
+
+年代較早的伽薩有兩處常被拿來討論。《亞斯納》32.14 提到與宰牛相連的 dūraoša（後來是豪麻的固定稱號），48.10 責難某種令人迷醉之物。格拉多·尼奧利 (Gherardo Gnoli) 認為瑣羅亞斯德確實斥責過豪麻，後來它才重新被接納；另一些學者不同意：尼奧利自己點名扎納 (R. C. Zaehner)、莫萊 (Marijan Molé) 與博伊斯 (Mary Boyce) 主張先知從未斥責過獻牲或豪麻（他認為這些論證不足）；馬丁·施瓦茨則認為 48.10 根本沒有談到迷醉物。
+
+## 儀式與植物認定
+
+瑣羅亞斯德教徒長期以麻黃 (Ephedra) 作為祭儀用的豪麻。古代的原植物是什麼則無定論：弗拉特里與施瓦茨主張是駱駝蓬 (Peganum harmala)，法爾克認為古人追求的是麻黃鹼式的提神效果，不必另找麻黃以外的植物，也有人提出毒蠅傘等菌類。經文本身提到豪麻可以和奶一起飲用（Yasna 10.13），也提到從銀杯倒入金杯（10.17）。依《伊朗百科全書》的〈Haoma ii. The Rituals〉條（本頁僅見搜尋摘要），祝聖過的豪麻汁有時會留少許給新生兒或臨終者。
+
+## 末世中的白豪麻
+
+中古波斯語書另記一種「白豪麻」，又稱高卡爾納樹，末世時用來製作不死之飲，詳見[加奧克雷納聖樹傳說](../stories/gaokerena-saga.md)。
 
 ## 跨文化對應
 
-| 文化 | 對應存在 | 共通點 |
-|------|---------|--------|
-| 印度吠陀 | 蘇摩 (Soma) | 語源一致（Avestan haoma = Vedic soma），同為神聖植物，在儀式中榨汁飲用賦予神性 |
-| 希臘 | 安布羅西亞 (Ambrosia) | 眾神飲用後不朽的神聖飲料，與豪麻賦予永生的功能對應 |
-| 北歐 | 詩之蜜酒 (Mead of Poetry) | 奧丁盜取的神聖蜜酒，飲用後獲得智慧與靈感 |
-| 中國 | 不死藥 / 甘露 | 西王母的不死藥與仙露，同樣藉由植物／液體形式傳遞超越死亡的力量 |
-| 西伯利亞薩滿 | 飛傘菌 (Amanita muscaria) | 薩滿在儀式中使用的致幻菌類，用於通靈與治療，部分學者認為其與蘇摩／豪麻有植物學關聯 |
-
-## 相關神祇
-
-- Ahura Mazda（阿胡拉·馬茲達）：豪麻的獻祭對象
-- Mithra（密特拉）：契約與光明之神，與豪麻同受亞扎塔崇拜
-- Tishtrya（提什特里亞）：天狼星之神，與豪麻共享降雨與治療的關聯
-- Daēnas（靈魂引導神）：引導靈魂，豪麻汁在葬禮中用於淨化靈魂
+| 文化 | 對應 | 具體相似處 |
+|------|------|-----------|
+| 印度吠陀 | 蘇摩 (Soma) | 名稱同源；都是榨汁獻祭的植物，也都是受讚頌的神格 |
 
 ## 參考來源
 
-- 《阿維斯塔》：〈豪麻·亞什特〉Yasht 20、〈豪麻·尼亞伊什〉Haoma Niyayishn
-- Boyce, M. *A History of Zoroastrianism*. Vol. 1. Leiden: Brill, 1975.
-- Flattery, D. S. & Schwartz, M. *Haoma and Harmaline: The Botanical Identity of the Indo-Iranian Sacred Hallucinogen*. Berkeley: University of California Press, 1989.
-- Wasson, R. G. *Soma: Divine Mushroom of Immortality*. New York: Harcourt Brace, 1968.
+- 《阿維斯陀》〈亞斯納〉Yasna 9–11、32.14、48.10：https://avesta.org/yasna/yasna.htm
+- 《阿維斯陀》〈亞什特〉Yašt 10.88–90。Darmesteter 英譯：https://avesta.org/ka/yt10sbe.htm
+- Gnoli, Gherardo. "Haoma." *Encyclopedia of Religion*, 1987：https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/haoma
+- Flattery, David Stophlet, and Martin Schwartz. *Haoma and Harmaline*. University of California Press, 1989.（未見原書，據書目與百科摘要轉述）
+- Falk, Harry. "Soma I and II." *Bulletin of the School of Oriental and African Studies* 52 (1989), pp. 77–90（未讀內文，據百科摘要轉述）：https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/soma-i-and-ii1/2EB3957CA859067D909494069B7FCFB9
+- "Haoma i. Botany." *Encyclopaedia Iranica*（未讀全文，據搜尋摘要）：https://iranicaonline.org/articles/haoma-i
+- "Haoma ii. The Rituals." *Encyclopaedia Iranica*（未讀全文，據搜尋摘要）：https://www.iranicaonline.org/articles/haoma-ii/

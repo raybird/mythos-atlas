@@ -126,3 +126,15 @@
 - stories/hero-twins-ballgame-xibalba（球內灌鉛、三天後復活等與原典不合，且與 stories/hero-twins-xibalba 重複）、stories/the-thirteen-baktun（把阿茲特克的五太陽當成馬雅紀元，有沒註明出處的長引文）
 
 待補主題：猶加敦守護天然井的大蛇 Tsukán，可查 Evia Cervantes 2007（只確認書目）。發想層 comparisons/maize-deities 通篇把 Yum Kaax 當玉米神，comparisons/black-deities-sacred-darkness-cross-cultural 仍把 Xaman Ek 當北極星神，改寫時一併修正。
+
+## 2027-01-01 波斯可疑頁查證結果
+
+波斯的 31 個可疑頁與 11 個重複或可能保留的頁面，共 42 頁已處理：改寫 36、撤下 6，紀錄在 `ledger.json`（batch `AE-persian-2027-01-01`）。《王書》《功績》《亞斯納》《亞什特》《班達希申》《丹卡德》都對過舊英譯全文；《伊朗百科全書》網站擋自動讀取，相關說法多只讀到搜尋摘要，逐頁限度見 `unsure`。
+
+查證時又看到、尚未查證的資料頁，已標 `suspect`（路徑省略 `cultures/persian/`）：
+
+- stories/bahram-gur-haft-paykar（稱《王書》寫巴赫拉姆墜坑而死，《王書》裡他在睡夢中過世；又稱他滅馬茲達克教團，年代不合）
+- stories/Yima-Vara（「七環金杯」、風暴中被鋸成兩半，與 gods/jamshid 矛盾；另與 stories/yima-golden-age 重複）
+- stories/frashokereti-final-renovation（湖水沸騰成熔金屬河等情節可疑）
+
+還沒統一的譯名：資料層其他波斯頁仍有「羅斯坦」「羅斯坦姆」「羅斯塔姆」（魯斯塔姆）、「斯拉奧沙」（斯勞沙），查到那些頁時一併改。

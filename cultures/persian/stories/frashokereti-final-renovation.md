@@ -2,7 +2,7 @@
 type: story
 culture: persian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 世界的新生 (Frashokereti) — 瑣羅亞斯德教的終末與復興
 

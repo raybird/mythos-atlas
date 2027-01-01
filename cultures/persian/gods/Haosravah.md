@@ -2,67 +2,61 @@
 type: god
 culture: persian
 layer: sourced
-verification: suspect
+verification: reviewed
+verified_on: 2027-01-01
 ---
 # 哈奧斯拉瓦 (Haosravah / Kavi Husravah)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)
-- **職掌：** 卡伊安王朝英雄王、神聖光輝（Khvarenah）持有者、屠龍戰士
-- **象徵：** 王權光環、寶劍、龍血、勝利旌旗
-- **地位：** 卡伊安（Kayanian）王朝傳奇國王，與色萊塔歐納（Thraētaona）並列為屠龍英雄
+- **身分：** 凱揚（Kayanian）王朝的英雄王，不是神祇
+- **事蹟：** 統一雅利安諸國、持有王者榮光、擒住阿弗拉西亞布為父報仇
 
 ## 概述
 
-哈奧斯拉瓦（阿維斯塔語 Haosrauuah，中古波斯語 Xusrōy / Khosrow）是瑣羅亞斯德教神話中卡伊安（Kayanian）王朝的重要傳奇國王。其名字在阿維斯塔語中意為「迅捷的、光輝的」，由詞根 *hū-（善、美）與 *srauuah（聲譽、光輝）組成，暗示其為「享有善譽與光輝的統治者」。他是伊朗民族神話中「神聖王權」概念的核心載體之一——在《扎米亞德·耶什特》（Zamyad Yasht，即阿維斯塔第十九首讚歌）中，他被描述為神聖光輝（Khvarenah / Farrah）的持有者，這道光環是阿胡拉·馬茲達賜予伊朗正統國王的神聖標記。
+哈奧斯拉瓦（《阿維斯陀》作 Haosravah，Darmesteter 譯本寫作 Husravah）就是中古波斯語的 Kay Khosraw、《王書》的凱·霍斯羅（Kay Khosrow）。名字的意思是「有好名聲的」。他的父親是 Syavarshan（即西亞瓦什）。《阿維斯陀》稱他為把雅利安各國聯合成一個王國的英勇君王。
 
-哈奧斯拉瓦最獨特的身分是他的「神話原型」（mythological prototype）功能——他既是阿維斯塔文獻中的神話英雄，也是後來薩珊王朝（Sasanian Empire，西元224–651年）歷代國王取名「Khosrow」的直接來源。從神話學角度看，一個名字能跨越兩千年（從阿維斯塔時期到伊斯蘭化時期的波斯）持續使用，這在世界神話史上極為罕見。
+《阿維斯陀》沒有完整敘述他的生平，只在多首讚歌裡提到同一件大事：在切恰斯塔（Chaechasta）湖畔向圖蘭的弗蘭格拉斯揚（Frangrasyan，即阿弗拉西亞布）復仇。
 
 ## 神話事蹟
 
-### 屠龍英雄的同伴
+### 向神祇求勝
 
-在《扎米亞德·耶什特》（Yasht 19）的英雄譜系中，哈奧斯拉瓦與色萊塔歐納（Thraētaona，即《王書》中的 Fereydun）並列，共同對抗龍蛇惡魔阿吉·達哈卡（Aži Dahāka）。《耶什特》的敘述表明，哈奧斯拉瓦是色萊塔歐納征討龍巢時的重要盟友。在阿維斯塔原文中，他的事蹟被歸入「伊朗英雄的神聖事蹟」序列——這個序列不僅是功績的記錄，更是「神聖光輝如何在不同英雄之間傳遞」的神學敘事。
+- 〈亞什特〉5.49–51：他在切恰斯塔湖後方向阿娜希塔（Anahita）獻上百匹公馬、千頭牛、萬隻羊，求作各國之主、跑在所有車隊之前，不讓在馬上追逐他的兇手穿過森林。女神應允。
+- 〈亞什特〉9.21–23：他向德爾瓦斯帕（Drvaspa）獻祭，求能殺死弗蘭格拉斯揚，為父親和阿格賴拉塔（Aghraeratha）報仇。
+- 〈亞什特〉17.41–43：他又向阿希·萬古希（Ashi Vanguhi）祈求同樣的事。
 
-在《巴赫拉姆·耶什特》（Bahram Yasht，即第十四首讚歌）中，勝利之神伐倫納（Verethragna）以多種形態顯現，其中一次便是在哈奧斯拉瓦面前以「持弓戰士」的形態出現。這表明哈奧斯拉瓦是受神庇佑的戰爭英雄——他的勝利不來自個人武力，而是來自神聖力量的直接介入。
+豪麻（Haoma）也向德爾瓦斯帕和阿希祈求能捆住弗蘭格拉斯揚，拖到哈奧斯拉瓦面前讓他處決（〈亞什特〉9.17–18、17.37–38）。
 
-### 神聖光輝的傳承
+另一方面，〈亞什特〉15.31–33 記一位叫奧爾瓦薩拉（Aurvasara）的領主向風神瓦尤（Vayu）祈求逃過哈奧斯拉瓦的追擊。
 
-《扎米亞德·耶什特》的核心主題之一是「卡瓦伊姆·赫瓦雷諾」（Kavaem Hvareno，即「王者光輝」）的流轉。這道光輝最初由阿胡拉·馬茲達賜予耶瑪（Yima / Jamshid），耶瑪因驕傲失去光輝後，光輝依次傳遞給多位英雄與國王。哈奧斯拉瓦是光輝傳承鏈中的關鍵環節——他的統治被認為是伊朗黃金時代的延續，其王權的合法性直接來自光輝的神聖傳承。
+### 王者榮光
 
-這種「光輝傳承」模式在波斯神話中具有深遠意義：它將王權的合法性與宇宙秩序（Asha）綁定，國王不是靠武力奪權，而是靠神聖光輝的「選擇」成為統治者。這與後來中國的「天命觀」（Mandate of Heaven）和日本的「天照大神授權」具有驚人的結構平行。
+〈亞什特〉19 歌頌王者榮光（kavaēm xvarənah）的傳承。19.71–72 先列 Kavata 到 Syavarshan 等諸王，19.74–77 專述哈奧斯拉瓦：榮光附在他身上，使他得到力量、勝利、健康、後嗣與長久的統治，最終擒縛弗蘭格拉斯揚與克雷薩瓦茲達（Keresavazda），為父親與阿格賴拉塔復仇。19.92–93 又把他列為曾攜帶這道榮光的人物之一，前有殺阿日·達哈卡的色萊塔歐納（Thraētaona），後有維什塔斯帕王。他和色萊塔歐納是榮光先後的持有者，經文沒有說兩人並肩作戰。
 
-## 跨文化對應
+### 中古波斯語書
 
-| 文化 | 對應英雄王/概念 | 共通點 |
-|------|----------------|--------|
-| 中國 | 周武王（天命所歸） | 王權來自神聖授權，非武力奪取；征伐暴君的正義戰爭 |
-| 日本 | 神武天皇（天照授權） | 神聖血脈的王權合法性，建國英雄的神性光環 |
-| 希臘 | 赫拉克勒斯（半神英雄） | 與龍蛇戰鬥、完成神聖使命、最終被接納為神 |
-| 印度 | 阿周那（因陀羅之子） | 被神選中的戰士、在神聖戰爭中代表正義一方 |
-| 北歐 | 西格德（Sigurd） | 屠龍英雄、獲得龍血的力量與智慧 |
-| 埃及 | 法老（荷魯斯的化身） | 王權為神的地上代理、神聖光環賦予統治合法性 |
-| 美索不達米亞 | 吉爾伽美什（三分之二神） | 半神英雄的屠龍冒險、對永生的追求 |
+- 《班達希申》（*Bundahišn*）17章說他搗毀切恰斯特湖的偶像廟時，古什納斯普聖火（Ādur Gušnasp）停在他的馬鬃上，驅散黑暗，此火後來安置在阿斯納萬德山。
+- 《丹卡德》第7卷第1章說他憑榮光擊敗巫者弗蘭格拉西亞克與其同黨，之後身體保存在祕密之處直到世界更新。
+- 《宗教裁決書》（*Dādestān ī Dēnīg*）36.3 把他列為協助世界更新的人物。
+
+他活著離開人世的故事見[凱·霍斯羅升天](../stories/kay-khosrow-ascension.md)。
 
 ## 在文獻中的位置
 
-哈奧斯拉瓦主要出現在以下文獻中：
-- **《阿維斯塔》〈扎米亞德·耶什特〉（Yasht 19）**：作為神聖光輝的持有者之一被列入英雄譜系
-- **《阿維斯塔》〈巴赫拉姆·耶什特〉（Yasht 14）**：伐倫納神以戰士形態顯現在他面前
-- **《班達希申》（Bundahishn）**：在宇宙論敘述中作為伊朗正統國王序列的一員
-- **《丁卡德》（Denkard）**：作為瑣羅亞斯德教傳說中的理想統治者典範
+〈亞什特〉13.132 禮敬義王哈奧斯拉瓦的靈體（fravaši），名列凱揚諸王之末。《阿維斯陀》中的形象是求勝、復仇、受榮光加持的君王；《王書》擴展出完整的生平；中古波斯語書則強調他在宗教上的功績和末世角色。
 
 ## 相關神祇與人物
 
-- **色萊塔歐納（Thraētaona / Fereydun）**：屠龍英雄，哈奧斯拉瓦的戰友
-- **耶瑪（Yima / Jamshid）**：黃金時代之王，神聖光輝的最初持有者
-- **凱·卡烏斯（Kay Kavus）**：卡伊安王朝另一位重要國王
-- **凱·霍斯魯（Kay Khosrow）**：卡伊安王朝最偉大的國王，名字直接源自哈奧斯拉瓦
-- **伐倫納（Verethragna）**：勝利之神，曾以戰士形態在哈奧斯拉瓦面前顯現
+- [阿娜希塔](Anahita.md)、[德爾瓦斯帕](Drvaspa.md)、[阿希](Ashi.md)：他獻祭祈求的對象
+- [豪麻](Haoma.md)：助他擒敵
+- [赫瓦雷納](xvarenah.md)：王者榮光
+- [瑟萊塔歐納](Thraetaona.md)：榮光的前代持有者
 
 ## 參考文獻
 
-- Humbach, Helmut & Ichaporia, Pallan R. (1998). *Zamyad Yasht: Yasht 19 of the Younger Avesta. Text, Translation, Commentary*. Wiesbaden: Harrassowitz Verlag.
-- Hintze, Almut (1994). *Der Zamyad Yast - Edition, Übersetzung, Kommentar*. Wiesbaden: Dr. Ludwig Reichert Verlag.
-- Darmesteter, James (1892). *Le Zend-Avesta, Vol. 2*. Paris: E. Leroux.
-- Gnoli, Gherardo (1989). "FARR(AH)". *Encyclopædia Iranica*. New York: Routledge.
-- Yarshater, Ehsan (1983). "Iranian National History". In *The Cambridge History of Iran*, Vol. 3(1). Cambridge University Press.
+- 《阿維斯陀》〈亞什特〉19.71–77、19.92–93。Darmesteter, James (trans.). *The Zend-Avesta*, Part II (SBE 23), 1883。https://avesta.org/ka/yt19sbe.htm
+- 《阿維斯陀》〈亞什特〉13.132。Darmesteter, James (trans.). 同上譯本。https://avesta.org/ka/yt13sbe.htm
+- 《阿維斯陀》〈亞什特〉5.49–51、9.17–23、15.31–33、17.37–43。同上譯本。https://avesta.org/ka/yt5sbe.htm、https://avesta.org/ka/yt9sbe.htm、https://avesta.org/ka/yt15sbe.htm、https://avesta.org/ka/yt17sbe.htm
+- *Bundahišn*（印度本）第17章。West, E. W. (trans.). *Pahlavi Texts*, Part I (SBE 5), 1880。https://avesta.org/mp/bundahis.html
+- *Dādestān ī Dēnīg* 36.3。West, E. W. (trans.). *Pahlavi Texts*, Part II (SBE 18), 1882。https://avesta.org/mp/dd.htm
+- *Dēnkard* 第7卷第1章。West, E. W. (trans.). *Pahlavi Texts*, Part V (SBE 47), 1897。https://avesta.org/denkard/dk7.html

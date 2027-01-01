@@ -26428,7 +26428,7 @@
  {
   "file": "cultures/persian/stories/rostam-seven-labors.md",
   "verdict": "fixed",
-  "reason": "依 Iranica Haft Ḵᵛān 條目重寫",
+  "reason": "依 Iranica Haft Ḵᵛān 條目重寫　2027-01-01 依華納譯本改正近路的路程，統一譯名。",
   "replacement": "",
   "errors_found": [
    "鳳凰羽毛治眼",
@@ -26452,6 +26452,11 @@
     "ref": "Omidsalar 2001 (經 Iranica 書目)",
     "status": "added",
     "url": "https://www.iranicaonline.org/articles/haft-kan/"
+   },
+   {
+    "ref": "Firdausí. The Sháhnáma of Firdausí. A. G. Warner 與 E. Warner 英譯，第 2 卷（近路的路程）",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/shahnama02firduoft"
    }
   ],
   "unsure": [
@@ -45428,5 +45433,2015 @@
    "齊普月七日與各行日序的關係，蘭達原文簡略"
   ],
   "batch": "AD-mayan-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/gods/Atar.md",
+  "verdict": "fixed",
+  "reason": "改寫：依 Yt 19.46–50、Y 17／51／62、Vd 18、Bundahišn 17／30",
+  "replacement": "",
+  "errors_found": [
+   "旱魔阿帕奧沙之戰屬提什特里亞，非阿塔爾",
+   "《加薩》31 章引文與「Ahurahe Mazdā Mathra」為虛構",
+   "16 名祭司、Atropat 等聖火段落無依據",
+   "末日牛脂倒入宇宙之湖使湖水沸騰為誤",
+   "跨文化表的北歐索爾之火、治麻祭壇、Mahdi 等無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Yašt 19",
+    "status": "開頁確認內容",
+    "url": "https://www.avesta.org/ka/yt19sbe.htm"
+   },
+   {
+    "ref": "《亞斯納》英譯",
+    "status": "開頁確認內容",
+    "url": "https://www.avesta.org/yasna/yasna.htm"
+   },
+   {
+    "ref": "Vendīdād 18",
+    "status": "開頁確認內容",
+    "url": "https://www.avesta.org/vendidad/vd18sbe.htm"
+   },
+   {
+    "ref": "West, Bundahišn（印度本）",
+    "status": "開頁確認內容",
+    "url": "https://www.avesta.org/mp/bundahis.html"
+   },
+   {
+    "ref": "Boyce, \"Ātaš\", Encyclopaedia Iranica",
+    "status": "搜尋確認書目，未讀內文（僅搜尋摘要；iranicaonline.org 對自動擷取回 403）",
+    "url": "https://iranicaonline.org/articles/atas-fire"
+   },
+   {
+    "ref": "Wikipedia, Atar",
+    "status": "搜尋摘要",
+    "url": "https://en.wikipedia.org/wiki/Atar"
+   },
+   {
+    "ref": "Boyce, History of Zoroastrianism I: 66–91",
+    "status": "removed：未能確認支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Hinnells, Persian Mythology",
+    "status": "removed：未能確認支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Kellens, Essays on Zarathustra",
+    "status": "removed：未能確認支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Kotwal & Kreyenbroek 注疏",
+    "status": "removed：疑為虛構書目",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Iranica〈Ātaš〉〈Āθravan〉〈Ādur〉僅讀搜尋摘要",
+   "ātar 與 agni 名稱比較另靠英文維基百科"
+  ],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/stories/adur-burzin-mihr.md",
+  "verdict": "fixed",
+  "reason": "改寫：依 Bundahišn 17、Zadspram 11、王書（達基基部分）、Kārnāmag 1",
+  "replacement": "",
+  "errors_found": [
+   "聖火不在雷伊，文獻置於呼羅珊雷萬德山",
+   "羅望子樹牧羊人、沙普爾二世術士被灼盲為編造",
+   "Iranshah 並非其後裔",
+   "引伊本·法基赫、《世界境域志》支廟分布無依據"
+  ],
+  "refs": [
+   {
+    "ref": "West, Bundahišn（印度本）",
+    "status": "開頁確認內容",
+    "url": "https://www.avesta.org/mp/bundahis.html"
+   },
+   {
+    "ref": "Anklesaria, Greater Bundahišn",
+    "status": "開頁確認內容",
+    "url": "https://www.avesta.org/mp/grb.htm"
+   },
+   {
+    "ref": "West, Selections of Zadspram",
+    "status": "開頁確認內容",
+    "url": "https://www.avesta.org/mp/zadspram.html"
+   },
+   {
+    "ref": "Kārnāmag",
+    "status": "開頁確認內容",
+    "url": "https://www.avesta.org/mp/karname.htm"
+   },
+   {
+    "ref": "Warner, Shahnama V（本機 OCR 全文查證）",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/shahnama05firduoft"
+   },
+   {
+    "ref": "Boyce, \"Ādur Burzēn-Mihr\"",
+    "status": "搜尋確認書目，未讀內文（僅搜尋摘要；iranicaonline.org 對自動擷取回 403）",
+    "url": "https://www.iranicaonline.org/articles/adur-burzen-mihr-an-atas-bahram-see-atas-i/"
+   },
+   {
+    "ref": "Wikipedia, Adur Burzen-Mihr",
+    "status": "開頁確認內容",
+    "url": "https://en.wikipedia.org/wiki/Adur_Burzen-Mihr"
+   },
+   {
+    "ref": "Tabari 編年史",
+    "status": "removed：未能確認支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Boyce, Zoroastrians pp.84–92",
+    "status": "removed：未讀，頁碼未確認",
+    "url": ""
+   },
+   {
+    "ref": "Ibn al-Faqih",
+    "status": "removed：未能確認支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Stausberg, Zarathustra and Zoroastrianism 112–120",
+    "status": "removed：未能確認支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "烏德維達聖火廟簡史",
+    "status": "removed：未能確認支持本頁內容",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "博伊斯條目僅讀搜尋摘要",
+   "Khāne-ye Div 只有維基百科圖說"
+  ],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/gods/Nairyosangha.md",
+  "verdict": "fixed",
+  "reason": "改寫：傳令者與火的名稱，依 Vd、Yt、Bundahišn、Dēnkard 原典",
+  "replacement": "",
+  "errors_found": [
+   "三十歲啟示與對白為虛構",
+   "Yašt 13 非 Zamyād Yašt（19）",
+   "《班達希申》第1章引文虛構",
+   "祈禱公式引文虛構",
+   "基督教、埃及、希臘等對應無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Vendīdād 19, Darmesteter",
+    "status": "開頁確認內容",
+    "url": "https://www.avesta.org/vendidad/vd19sbe.htm"
+   },
+   {
+    "ref": "Vendīdād 22",
+    "status": "開頁確認內容",
+    "url": "https://www.avesta.org/vendidad/vd22sbe.htm"
+   },
+   {
+    "ref": "Yašt 10",
+    "status": "開頁確認內容",
+    "url": "https://www.avesta.org/ka/yt10sbe.htm"
+   },
+   {
+    "ref": "Yašt 13",
+    "status": "開頁確認內容",
+    "url": "https://www.avesta.org/ka/yt13sbe.htm"
+   },
+   {
+    "ref": "《亞斯納》英譯",
+    "status": "開頁確認內容",
+    "url": "https://www.avesta.org/yasna/yasna.htm"
+   },
+   {
+    "ref": "West, Bundahišn（印度本）",
+    "status": "開頁確認內容",
+    "url": "https://www.avesta.org/mp/bundahis.html"
+   },
+   {
+    "ref": "West, Selections of Zadspram",
+    "status": "開頁確認內容",
+    "url": "https://www.avesta.org/mp/zadspram.html"
+   },
+   {
+    "ref": "Anklesaria, Greater Bundahišn",
+    "status": "開頁確認內容",
+    "url": "https://www.avesta.org/mp/grb.htm"
+   },
+   {
+    "ref": "Warner, Shahnama II 導言（本機 OCR 查證）",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/shahnama02firduoft"
+   },
+   {
+    "ref": "《丹卡德》第7書（本機 avesta.org 文字檔查證）",
+    "status": "本機原典確認內容",
+    "url": "https://www.avesta.org/denkard/dk7.html"
+   },
+   {
+    "ref": "Boyce, History I: 82–85",
+    "status": "removed：未能確認支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Duchesne-Guillemin, Hymns",
+    "status": "removed：未能確認支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "West, Indo-European Poetry and Myth 226–228",
+    "status": "removed：未能確認支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Hintze 2004",
+    "status": "removed：未能確認支持本頁內容",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "《丹卡德》9.22 依 West 舊譯，追趕與放過的動作關係在譯文中不甚明確"
+  ],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/gods/Vizaresha.md",
+  "verdict": "fixed",
+  "reason": "改寫：Vizaresh 是以繩索捆走惡人靈魂的魔，依 Vd 19、Bundahišn 28、MX 2、DD 32",
+  "replacement": "",
+  "errors_found": [
+   "張巨口吞噬靈魂的橋下怪物為虛構",
+   "Yasht 22 與 Yasna 46 的引文虛構",
+   "黑色巨犬、九十個死亡之嘴無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Vendīdād 19, Darmesteter",
+    "status": "開頁確認內容",
+    "url": "https://www.avesta.org/vendidad/vd19sbe.htm"
+   },
+   {
+    "ref": "West, Bundahišn（印度本）",
+    "status": "開頁確認內容",
+    "url": "https://www.avesta.org/mp/bundahis.html"
+   },
+   {
+    "ref": "Mēnōg ī Xrad",
+    "status": "開頁確認內容",
+    "url": "https://www.avesta.org/mp/mx.html"
+   },
+   {
+    "ref": "Dādestān ī Dēnīg",
+    "status": "開頁確認內容",
+    "url": "https://www.avesta.org/mp/dd.htm"
+   },
+   {
+    "ref": "Boyce, History I: 30–33",
+    "status": "removed：未能確認支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Hinnells 1985",
+    "status": "removed：疑為虛構",
+    "url": ""
+   },
+   {
+    "ref": "Iranica Čīnwar Puhl",
+    "status": "removed：未讀",
+    "url": ""
+   },
+   {
+    "ref": "Nyberg 1938",
+    "status": "removed：未能確認支持本頁內容",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/gods/chista.md",
+  "verdict": "fixed",
+  "reason": "改寫：依 Yašt 16、10.126；移除欽瓦特橋引路情節",
+  "replacement": "",
+  "errors_found": [
+   "把 Daēnā 迎靈情節套給奇斯塔",
+   "《奇斯塔·耶什特》引文虛構",
+   "治療精神疾病咒語無依據",
+   "多項跨文化對應無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Yašt 16",
+    "status": "開頁確認內容",
+    "url": "https://www.avesta.org/ka/yt16sbe.htm"
+   },
+   {
+    "ref": "Yašt 10",
+    "status": "開頁確認內容",
+    "url": "https://www.avesta.org/ka/yt10sbe.htm"
+   },
+   {
+    "ref": "《亞斯納》英譯",
+    "status": "開頁確認內容",
+    "url": "https://www.avesta.org/yasna/yasna.htm"
+   },
+   {
+    "ref": "Kellens, \"Čistā\"",
+    "status": "搜尋確認書目，未讀內文（僅搜尋摘要；iranicaonline.org 對自動擷取回 403）",
+    "url": "https://www.iranicaonline.org/articles/cista-and-cisti-avestan-derivatives-of-the-verb-cit-to-notice-to-understand"
+   },
+   {
+    "ref": "Boyce, History I",
+    "status": "removed：未能確認支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "de Jong, Traditions of the Magi",
+    "status": "removed：未能確認支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "伊藤義教《ゾロアスター教の神々》",
+    "status": "removed：未能確認",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Kellens 兩條目僅讀搜尋摘要",
+   "Shafiei 等人論文僅讀摘要"
+  ],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/gods/Geush-Urvan.md",
+  "verdict": "fixed",
+  "reason": "改寫：Y 29 回應是指定查拉圖斯特拉，原牛敘事依 Bundahišn 4、Zadspram 3",
+  "replacement": "",
+  "errors_found": [
+   "Yasna 29 答覆被寫成原牛犧牲是創造計畫",
+   "春耕塗犁、喊名三次為虛構",
+   "與 Khshatra Vairya 特殊聯繫無依據",
+   "太牢、哈索爾、格什蒂南娜等對應無依據"
+  ],
+  "refs": [
+   {
+    "ref": "《亞斯納》英譯",
+    "status": "開頁確認內容",
+    "url": "https://www.avesta.org/yasna/yasna.htm"
+   },
+   {
+    "ref": "West, Bundahišn（印度本）",
+    "status": "開頁確認內容",
+    "url": "https://www.avesta.org/mp/bundahis.html"
+   },
+   {
+    "ref": "West, Selections of Zadspram",
+    "status": "開頁確認內容",
+    "url": "https://www.avesta.org/mp/zadspram.html"
+   },
+   {
+    "ref": "Anklesaria, Greater Bundahišn",
+    "status": "開頁確認內容",
+    "url": "https://www.avesta.org/mp/grb.htm"
+   },
+   {
+    "ref": "Yašt 9",
+    "status": "開頁確認內容",
+    "url": "https://www.avesta.org/ka/yt9sbe.htm"
+   },
+   {
+    "ref": "Malandra, \"Gəuš Uruuan\"",
+    "status": "搜尋確認書目，未讀內文（僅搜尋摘要；iranicaonline.org 對自動擷取回 403）",
+    "url": "https://www.iranicaonline.org/articles/geus-uruuan/"
+   },
+   {
+    "ref": "Boyce《瑣羅亞斯德教中的動物》",
+    "status": "removed：疑為虛構",
+    "url": ""
+   },
+   {
+    "ref": "Malandra《Yasna 29 的儀式與神話詮釋》",
+    "status": "removed：疑為虛構",
+    "url": ""
+   },
+   {
+    "ref": "Frye《古代伊朗的畜牧文化與宗教》",
+    "status": "removed：疑為虛構",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Malandra 條目僅讀搜尋摘要"
+  ],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/gods/Vivanhan.md",
+  "verdict": "fixed",
+  "reason": "維萬漢有原典依據（Yasna 9.3–4 等），是凡人不是黎明神；改寫全頁，H1 不變。",
+  "replacement": "",
+  "errors_found": [
+   "黎明之神、火之父等職掌無依據",
+   "黎明女神 Eresh-keeva 與日夜機制為虛構",
+   "Vendidad 1.8「火之父」不實",
+   "Yašt 13.129 譜系「太陽神之子」不實",
+   "跨文化對應表（Uṣas、Eos、Dagr、Khepri、句芒、Hauron）無依據"
+  ],
+  "refs": [
+   {
+    "ref": "《阿維斯陀》Yasna（avesta.org 英譯）",
+    "status": "開頁確認內容（本機全文）",
+    "url": "https://avesta.org/yasna/yasna.htm"
+   },
+   {
+    "ref": "Vendīdād 2",
+    "status": "開頁確認內容（本機全文）",
+    "url": "https://avesta.org/vendidad/vd2sbe.htm"
+   },
+   {
+    "ref": "Yašt 19／13（Darmesteter）",
+    "status": "開頁確認內容（本機全文）",
+    "url": "https://avesta.org/ka/yt19sbe.htm"
+   },
+   {
+    "ref": "《班達希申》印度本 (West SBE 5)",
+    "status": "開頁確認內容（本機全文）",
+    "url": "https://avesta.org/mp/bundahis.html"
+   },
+   {
+    "ref": "Warner, Sháhnáma vol.1, 1905",
+    "status": "開頁確認內容（本機 OCR 導言）",
+    "url": ""
+   },
+   {
+    "ref": "Iranica \"Jamšid i\"",
+    "status": "搜尋確認書目，未讀內文（開頁 403 類，僅搜尋摘要）",
+    "url": "https://iranicaonline.org/articles/jamsid-i"
+   },
+   {
+    "ref": "Boyce HZ1 pp.45–67 黎明崇拜",
+    "status": "removed：未核對且支持的是虛構論點",
+    "url": ""
+   },
+   {
+    "ref": "Lommel 1927",
+    "status": "removed：同上",
+    "url": ""
+   },
+   {
+    "ref": "Hinnells 1973 pp.28–30",
+    "status": "removed：同上",
+    "url": ""
+   },
+   {
+    "ref": "Mayrhofer",
+    "status": "removed：同上",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "《梨俱吠陀》10.14.5 與 Iranica〈Jamšid〉僅據搜尋摘要"
+  ],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/gods/Haoma.md",
+  "verdict": "fixed",
+  "reason": "保留為豪麻主頁，併入 haoma-discovery 的可查內容（四位榨汁者）。",
+  "replacement": "",
+  "errors_found": [
+   "〈豪麻亞什特〉Yasht 20 錯誤（實為 Yasna 9–11）",
+   "葬禮以豪麻灑屍無依據",
+   "豪麻隨賈姆希德失靈光而隱藏的情節虛構",
+   "「第一位以聖火燃燒豪麻枝的祭司」「吟詩成為阿維斯陀古層」無依據",
+   "希臘、北歐、中國、飛傘菌薩滿對應無具體依據"
+  ],
+  "refs": [
+   {
+    "ref": "《阿維斯陀》Yasna（avesta.org 英譯）",
+    "status": "開頁確認內容（本機全文）",
+    "url": "https://avesta.org/yasna/yasna.htm"
+   },
+   {
+    "ref": "Yašt 10（Darmesteter）",
+    "status": "開頁確認內容（本機全文）",
+    "url": "https://avesta.org/ka/yt10sbe.htm"
+   },
+   {
+    "ref": "Gnoli \"Haoma\", Encyclopedia of Religion 1987",
+    "status": "開頁確認內容",
+    "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/haoma"
+   },
+   {
+    "ref": "Flattery & Schwartz 1989",
+    "status": "搜尋確認書目，未讀內文",
+    "url": ""
+   },
+   {
+    "ref": "Iranica \"Haoma i/ii\"",
+    "status": "搜尋確認書目，未讀內文（WebFetch 回 403）",
+    "url": "https://iranicaonline.org/articles/haoma-i"
+   },
+   {
+    "ref": "Boyce HZ1",
+    "status": "removed：未核對內文",
+    "url": ""
+   },
+   {
+    "ref": "Wasson 1968",
+    "status": "removed：未核對，菌類說改由 Gnoli 轉述",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Flattery／Schwartz、Falk 未見原書，據百科轉述",
+   "Iranica〈Haoma〉兩條僅讀搜尋摘要",
+   "麻黃為現行祭儀用植物一語沿用原頁，出處為百科摘要"
+  ],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/stories/haoma-discovery.md",
+  "verdict": "withdraw",
+  "reason": "與 gods/Haoma.md 重複；所謂「發現」即 Yasna 9 的歷代榨汁者，已寫入主頁。",
+  "replacement": "cultures/persian/gods/Haoma.md",
+  "errors_found": [
+   "聖樹 Gaokerena 誤作「伽玉瑪特山」",
+   "瑣羅亞斯德並非首位榨豪麻者",
+   "〈豪麻頌〉誤作 Yašt 9",
+   "蘇摩卷次誤作第十卷（主要在第九卷）",
+   "「哈扎爾·格拉姆」永生豪麻、三十種力量引文虛構"
+  ],
+  "refs": [
+   {
+    "ref": "Hintze 2004、Hock 1991、West 2007、RV 10.121–126",
+    "status": "removed：未能支持本頁內容或疑為虛構",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/stories/gaokerena-saga.md",
+  "verdict": "fixed",
+  "reason": "保留為白豪麻聖樹專頁，依 Vd 20、班達希申、扎德斯普拉姆、智慧之靈改寫。",
+  "replacement": "",
+  "errors_found": [
+   "蛙是害樹者而非守衛；守衛是卡爾魚",
+   "阿日·阿什瑪、十匹神馬虛構",
+   "阿維斯陀名 Wašaŋ Haēčinō 與神諭引文虛構",
+   "永恆之水 Zarrin-Ab、Haoma-e Amanash 虛構",
+   "北歐、希臘、基督教等平行無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Vendīdād 20",
+    "status": "開頁確認內容",
+    "url": "https://avesta.org/vendidad/vd20sbe.htm"
+   },
+   {
+    "ref": "《班達希申》印度本 (West SBE 5)",
+    "status": "開頁確認內容（本機全文）",
+    "url": "https://avesta.org/mp/bundahis.html"
+   },
+   {
+    "ref": "扎德斯普拉姆選集 8",
+    "status": "開頁確認內容（本機全文）",
+    "url": "https://avesta.org/mp/zadspram.html"
+   },
+   {
+    "ref": "《智慧之靈》(West SBE 24)",
+    "status": "開頁確認內容（本機全文）",
+    "url": "https://avesta.org/mp/mx.html"
+   },
+   {
+    "ref": "Iranica \"Frāxkard\"",
+    "status": "搜尋確認書目，未讀內文",
+    "url": "https://www.iranicaonline.org/articles/fraxkard/"
+   },
+   {
+    "ref": "Denkard 8、9",
+    "status": "removed：未查到支持",
+    "url": ""
+   },
+   {
+    "ref": "Boyce 1975–1991、Hinnells 1970、Zaehner 1961、Duchesne-Guillemin 1973",
+    "status": "removed：未核對或疑為虛構",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "《智慧之靈》中「蛙」的中古波斯語原詞未核對",
+   "Iranica〈Frāxkard〉僅讀搜尋摘要"
+  ],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/gods/Mithra.md",
+  "verdict": "fixed",
+  "reason": "保留為密特拉主頁，併入契約與末世兩頁中可查的內容。",
+  "replacement": "",
+  "errors_found": [
+   "「聖數 365」、權杖匕首、哈拉山「太陽之門」等無依據",
+   "「密特拉的右手」立約無依據",
+   "羅馬屠牛與班達希申原牛「如出一轍」不成立",
+   "赫利俄斯、巴德爾、荷魯斯、東君等對應刪除"
+  ],
+  "refs": [
+   {
+    "ref": "Yašt 10（Darmesteter）",
+    "status": "開頁確認內容（本機全文）",
+    "url": "https://avesta.org/ka/yt10sbe.htm"
+   },
+   {
+    "ref": "Yašt 19／13（Darmesteter）",
+    "status": "開頁確認內容（本機全文）",
+    "url": "https://avesta.org/ka/yt19sbe.htm"
+   },
+   {
+    "ref": "《智慧之靈》(West SBE 24)",
+    "status": "開頁確認內容（本機全文）",
+    "url": "https://avesta.org/mp/mx.html"
+   },
+   {
+    "ref": "Dādestān ī Dēnīg 14、31",
+    "status": "開頁確認內容（本機全文）",
+    "url": "https://avesta.org/mp/dd.htm"
+   },
+   {
+    "ref": "A2Ha",
+    "status": "開頁確認內容",
+    "url": "https://www.livius.org/sources/content/achaemenid-royal-inscriptions/a2ha/"
+   },
+   {
+    "ref": "Gnoli \"Mithra\"",
+    "status": "開頁確認內容",
+    "url": "https://www.encyclopedia.com/philosophy-and-religion/ancient-religions/ancient-religion/mithra"
+   },
+   {
+    "ref": "Gershevitch 1959",
+    "status": "搜尋確認書目，未讀內文",
+    "url": ""
+   },
+   {
+    "ref": "Beck \"Mithraism\", Iranica 2002",
+    "status": "搜尋確認書目，未讀內文",
+    "url": "https://iranicaonline.org/articles/mithraism"
+   },
+   {
+    "ref": "Boyce 1975、Cumont 1903、Ulansey 1989、Malandra 1983",
+    "status": "removed：未核對內文；庫蒙觀點改由搜尋摘要轉述",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Gershevitch 1959 未見原書（延伸書目）",
+   "Beck〈Mithraism〉僅讀搜尋摘要"
+  ],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/stories/mithra-covenant.md",
+  "verdict": "withdraw",
+  "reason": "「造人前的原初契約」情節原典沒有；真實的契約內容（Yašt 10）與審判已在 gods/Mithra.md。",
+  "replacement": "cultures/persian/gods/Mithra.md",
+  "errors_found": [
+   "原初契約情節虛構",
+   "druj-āraoštō＝密特拉右手、村莊密特拉聖所虛構",
+   "普魯塔克記羅馬士兵立約不實",
+   "七等級缺 Leo",
+   "寧利爾誓約等平行錯誤"
+  ],
+  "refs": [
+   {
+    "ref": "班達希申 28、Hinnells \"Mithra and Heraclitus\"",
+    "status": "removed：不支持或疑為虛構",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/stories/mithra-frashokereti.md",
+  "verdict": "withdraw",
+  "reason": "密特拉在最終更新中只有零星提及，撐不起一頁；可查部分（智慧之靈 8、宗教裁決書 14/31）已寫入 gods/Mithra.md，復活與熔金屬另見 stories/frashokereti-final-renovation.md（清單外、未查證）。",
+  "replacement": "cultures/persian/gods/Mithra.md",
+  "errors_found": [
+   "密特拉率軍總攻、守護熔爐引導靈魂虛構",
+   "〈查爾·帕格·耶什特〉虛構",
+   "Yt 10.134 引文虛構（原文是惡魔逃離）",
+   "索魯什吹號角無依據",
+   "熔金屬影響啟示錄之說掛名 Boyce 無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Hinnells 1973 JRAS、de Jong 2015、Skjærvø 2011 頁碼",
+    "status": "removed：未核對或疑為虛構",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/gods/Zarathustra.md",
+  "verdict": "fixed",
+  "reason": "改寫為人物總頁：分《加薩》、晚期《阿維斯陀》、中古波斯語書與《Zarātušt-nāma》各層；刪去編造情節。移除「象徵」欄（公牛角冠等無依據），「職掌」改「身分」。H1 不變。",
+  "replacement": "",
+  "errors_found": [
+   "七重天見聞、阿梅沙名單混入 Vanant",
+   "金劍／白氈袍／豪麻杯三物賜贈",
+   "毒酒潑達哈卡、圖魯納火刑無依據",
+   "Yašt 19 載先知死前與處女在河中交合生救世主（不符；見 Yašt 13.62、13.142、19.92 與 Bundahišn 32.8–9）",
+   "《加薩》自述出身貴族、三十歲在河畔（《加薩》無此內容）",
+   "跨文化表的摩奴、伊姆霍特普、老莊等泛泛對應"
+  ],
+  "refs": [
+   {
+    "ref": "Yasna 30、43–46、51、53，Mills／Bartholomae 譯",
+    "status": "開頁確認內容（本機轉錄本）",
+    "url": "https://avesta.org/yasna/yasna.htm"
+   },
+   {
+    "ref": "Yašt 13、19",
+    "status": "開頁確認內容（本機轉錄本）",
+    "url": "https://avesta.org/ka/yt13sbe.htm"
+   },
+   {
+    "ref": "West, E. W., trans. Pahlavi Texts, Part V (SBE 47), 1897：Dēnkard 5、7，Zadspram",
+    "status": "開頁確認內容（本機 per/src 的 avesta.org 轉錄本；書目另以搜尋確認，sacred-texts.com/zor/sbe47）",
+    "url": "https://avesta.org/denkard/dk7.html"
+   },
+   {
+    "ref": "Bundahišn（印度本）32 章",
+    "status": "開頁確認內容（本機轉錄本）",
+    "url": "https://avesta.org/mp/bundahis.html"
+   },
+   {
+    "ref": "Boyce, Zoroastrians, 1979",
+    "status": "搜尋確認書目，未讀內文（頁面標為延伸閱讀）",
+    "url": "https://www.routledge.com/Zoroastrians-Their-Religious-Beliefs-and-Practices/Boyce/p/book/9780415239035"
+   },
+   {
+    "ref": "Iranica, Zoroaster ii",
+    "status": "搜尋摘要確認年代爭議，未讀全文（直接抓取回 403）",
+    "url": "https://www.iranicaonline.org/articles/zoroaster-ii-general-survey/"
+   },
+   {
+    "ref": "Kellens, Essays on Zarathustra and Zoroastrianism (Mazda, 2000)",
+    "status": "removed：未能確認支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Hintze, in Oxford Handbook of Ancient Iran",
+    "status": "removed：未確認",
+    "url": ""
+   },
+   {
+    "ref": "《王書》瑣羅亞斯德章節",
+    "status": "removed：本頁未使用",
+    "url": ""
+   },
+   {
+    "ref": "Dhalla 1938",
+    "status": "removed：本頁未使用",
+    "url": ""
+   },
+   {
+    "ref": "Vendidad 1–5「傳道記述」、Yasht 13〈Wispō-kvadh〉",
+    "status": "removed：篇目描述錯誤",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "年代爭議僅見 Iranica 搜尋摘要",
+   "Boyce 一書僅列延伸閱讀，未讀內文"
+  ],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/stories/zarathustra-birth.md",
+  "verdict": "fixed",
+  "reason": "依 Dēnkard 7.2–3、Zadspram 13–20 改寫；H1 依統一譯名改為「瑣羅亞斯德的誕生——光明之子的降臨」。只寫受孕、出生與童年，天啟移交天啟頁。",
+  "replacement": "",
+  "errors_found": [
+   "精子存銀瓶沉湖三百年",
+   "母親浴時接住湖中嬰靈",
+   "Yašt 19 記其誕生（該篇主題是靈光 xvarənah）",
+   "Bundahišn 32 章記誕生早期生活（僅系譜與子女）",
+   "七歲入神殿、十五歲被逐等",
+   "靈魂在天界等三千年、馬茲達每千年問曼紐"
+  ],
+  "refs": [
+   {
+    "ref": "West, E. W., trans. Pahlavi Texts, Part V (SBE 47), 1897：Dēnkard 5、7，Zadspram",
+    "status": "開頁確認內容（本機 per/src 的 avesta.org 轉錄本；書目另以搜尋確認，sacred-texts.com/zor/sbe47）",
+    "url": "https://avesta.org/denkard/dk7.html"
+   },
+   {
+    "ref": "Zarātušt-nāma, Eastwick 譯（Wilson, The Parsi Religion, 1843, pp.477ff）",
+    "status": "開頁確認內容",
+    "url": "https://avesta.org/other/zartusht-nameh.htm"
+   },
+   {
+    "ref": "Pliny, Natural History 7.72",
+    "status": "開頁確認內容（attalus.org 譯文）",
+    "url": "https://www.attalus.org/translate/pliny_hn7a.html"
+   },
+   {
+    "ref": "Boyce 1979 pp.27–29、Kellens in Cambridge History of Religions、Hinnells pp.114–119、de Jong 1997",
+    "status": "removed：頁碼或篇目未能確認，本頁未使用",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/stories/Zarathustra-revelation.md",
+  "verdict": "fixed",
+  "reason": "原頁前半與誕生頁重複，保留並聚焦天啟本身（清單內沒有別頁寫河畔遇沃胡·瑪納與七次會談）。H1 改為「瑣羅亞斯德的天啟 (Zarathustra's Revelation)」。依 Yasna 43、Dēnkard 7.3、Zadspram 21–23 改寫。",
+  "replacement": "",
+  "errors_found": [
+   "山頂冥想七天、阿胡拉率六聖者現身",
+   "希爾卡尼亞王庭、三天三夜辯論",
+   "出生遭黑巫師窒息、野狼馴服等混寫"
+  ],
+  "refs": [
+   {
+    "ref": "Yasna 30、43–46、51、53，Mills／Bartholomae 譯",
+    "status": "開頁確認內容（本機轉錄本）",
+    "url": "https://avesta.org/yasna/yasna.htm"
+   },
+   {
+    "ref": "West, E. W., trans. Pahlavi Texts, Part V (SBE 47), 1897：Dēnkard 5、7，Zadspram",
+    "status": "開頁確認內容（本機 per/src 的 avesta.org 轉錄本；書目另以搜尋確認，sacred-texts.com/zor/sbe47）",
+    "url": "https://avesta.org/denkard/dk7.html"
+   },
+   {
+    "ref": "Zarātušt-nāma, Eastwick 譯（Wilson, The Parsi Religion, 1843, pp.477ff）",
+    "status": "開頁確認內容",
+    "url": "https://avesta.org/other/zartusht-nameh.htm"
+   },
+   {
+    "ref": "Vishtasp Yasht、Boyce 1979、Skjærvø 2011、West, The East Face of Helicon",
+    "status": "removed：未支持本頁內容或未使用",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/stories/zarathustra-temptation.md",
+  "verdict": "fixed",
+  "reason": "依 Vendīdād 19.1–10、Dēnkard 7.4、Mēnōg ī Xrad 57.24–29 全面改寫；H1 不變。",
+  "replacement": "",
+  "errors_found": [
+   "鞠躬一次換天下、以永生換放棄使命",
+   "堂兄誤置、Nasu 與 Astovidhotu 致病試煉",
+   "授予二十七章 Ahuna Vairya（實為一節短禱）",
+   "佛陀、摩西等泛泛對應"
+  ],
+  "refs": [
+   {
+    "ref": "Vendīdād 19.1–10, Darmesteter 譯",
+    "status": "開頁確認內容（本機轉錄本）",
+    "url": "https://avesta.org/vendidad/vd19sbe.htm"
+   },
+   {
+    "ref": "West, E. W., trans. Pahlavi Texts, Part V (SBE 47), 1897：Dēnkard 5、7，Zadspram",
+    "status": "開頁確認內容（本機 per/src 的 avesta.org 轉錄本；書目另以搜尋確認，sacred-texts.com/zor/sbe47）",
+    "url": "https://avesta.org/denkard/dk7.html"
+   },
+   {
+    "ref": "Mēnōg ī Xrad 57.24–29, West 譯",
+    "status": "開頁確認內容（本機轉錄本）",
+    "url": "https://avesta.org/mp/mx.html"
+   },
+   {
+    "ref": "Yasht 5、Skjærvø 2011、Boyce 2001",
+    "status": "removed：本頁未使用",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/stories/zarathustra-good-evil.md",
+  "verdict": "fixed",
+  "reason": "改為專寫 Yasna 30（及 45.2）的兩靈與抉擇，與天啟、皈依頁分工。H1 改為「善惡的原始抉擇：〈加薩〉的兩靈 (The Two Spirits and the Choice)」。",
+  "replacement": "",
+  "errors_found": [
+   "馬癱瘓為先知預言、七日應驗",
+   "手入火不傷以服巫師（近似的神裁見 Zadspram 21.24–27，是在神前，已寫入天啟頁）",
+   "偽引文「最初有兩個孿生之靈……」",
+   "Mashya 與 Mashyana 由阿胡拉告誡自由選擇（無依據）"
+  ],
+  "refs": [
+   {
+    "ref": "Yasna 30、43–46、51、53，Mills／Bartholomae 譯",
+    "status": "開頁確認內容（本機轉錄本）",
+    "url": "https://avesta.org/yasna/yasna.htm"
+   },
+   {
+    "ref": "West, E. W., trans. Pahlavi Texts, Part V (SBE 47), 1897：Dēnkard 5、7，Zadspram",
+    "status": "開頁確認內容（本機 per/src 的 avesta.org 轉錄本；書目另以搜尋確認，sacred-texts.com/zor/sbe47）",
+    "url": "https://avesta.org/denkard/dk7.html"
+   },
+   {
+    "ref": "Skjærvø, The Spirit of Zoroastrianism, 2011",
+    "status": "搜尋確認書目，未讀內文（頁面標明）",
+    "url": "https://libcat.library.tamu.edu/Record/in00002735314/TOC"
+   },
+   {
+    "ref": "Iranica, Dualism",
+    "status": "搜尋摘要，未讀全文",
+    "url": "https://www.iranicaonline.org/articles/dualism/"
+   },
+   {
+    "ref": "Boyce HoZ I: 15–69、Schwartz in Wiley Blackwell Companion",
+    "status": "removed：頁碼或篇目未確認",
+    "url": ""
+   },
+   {
+    "ref": "Vendīdād 19",
+    "status": "removed：移由誘惑頁使用",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Angra Mainyu 在〈加薩〉僅見於 45.2：只讀到 Iranica 搜尋摘要",
+   "兩靈性質的學者分歧僅見 Iranica 搜尋摘要",
+   "其他譯本有不同解釋：未逐一核對其他譯本",
+   "Skjærvø 一書未讀內文"
+  ],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/stories/ardashir-divine-origin.md",
+  "verdict": "withdraw",
+  "reason": "與 ardashir-sassanian-rise.md 重複；父親達拉拒交聖火被殺、聖火自行飛回、牧羊人家隱身均與《功績》《王書》矛盾。本頁未改動。",
+  "replacement": "cultures/persian/stories/ardashir-sassanian-rise.md",
+  "errors_found": [
+   "阿爾達希爾之父寫成達拉並被阿爾達班殺害",
+   "聖火被奪後自行返回",
+   "稱薩珊追溯至賈姆希德、皮什達德聖火",
+   "Āzār Ādurbād-i Mahraspān 當成聖火名（是人名）"
+  ],
+  "refs": [
+   {
+    "ref": "原頁書目（功績、王書、丹卡德第8卷、Pourshariati、Iranica、Wiesehöfer）",
+    "status": "removed：撤下頁，未逐筆查證",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/stories/ardashir-sassanian-rise.md",
+  "verdict": "fixed",
+  "reason": "依《功績》第1-4章與華納譯《王書》第6卷全面改寫，並分列塔巴里說法。H1 不變。",
+  "replacement": "",
+  "errors_found": [
+   "七頭母狼、扮商人潛入帕提亞首都、彗星預言、搜捕男童均無出處",
+   "戰前阿胡拉·馬茲達授劍、密特拉沙塵暴無出處",
+   "阿爾達萬之女偷告軍情（原典是侍女出逃）",
+   "「王權與宗教是孿生兄弟」等引文與修訂《阿維斯陀》段落無查證，已刪"
+  ],
+  "refs": [
+   {
+    "ref": "Karnamag 1-4, Sanjana 1896",
+    "status": "開頁確認內容（本機全文；avesta.org 網址開頁確認）",
+    "url": "https://www.avesta.org/pahlavi/karname.htm"
+   },
+   {
+    "ref": "Warner vol. VI",
+    "status": "開頁確認內容（本機 OCR 全文）",
+    "url": "https://archive.org/details/shahnama06firduoft"
+   },
+   {
+    "ref": "Wiesehöfer, Ardašīr I, Iranica",
+    "status": "搜尋確認書目，未讀內文（網站回 403）",
+    "url": "https://www.iranicaonline.org/articles/ardasir-i/"
+   },
+   {
+    "ref": "Cereti, Kār-nāmag, Iranica",
+    "status": "搜尋確認書目，未讀內文",
+    "url": "https://www.iranicaonline.org/articles/karnamag-i-ardasir/"
+   },
+   {
+    "ref": "原頁 Daryaee 2009、Yarshater 1983、Boyce 1975 中譯書名",
+    "status": "removed：自創中譯書名，查無對應著作",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "伊朗百科兩條目（Wiesehöfer、Cereti）僅據搜尋摘要，未讀全文：編定甚晚與底本、公羊解、居魯士傳說母題",
+   "古特施密德的比較只據華納第 6 卷導言轉述，未見原文",
+   "霍爾木茲甘之戰 224／226 年兩說"
+  ],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/stories/haftvad-apple-worm.md",
+  "verdict": "fixed",
+  "reason": "朝代由霍斯陸一世改為阿爾達希爾；依《功績》6-8章與《王書》第6卷改寫，刪跨文化大表與長篇比較。H1 不變。",
+  "replacement": "",
+  "errors_found": [
+   "置於霍斯陸一世朝",
+   "密探下毒（原典是阿爾達希爾扮商人灌熔金屬）",
+   "桑葉餵養、紡成絲、停貢稱王等情節",
+   "嫘祖、蠶馬、于闐公主、阿伊努熊祭等無依據對應"
+  ],
+  "refs": [
+   {
+    "ref": "Warner vol. VI",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/shahnama06firduoft"
+   },
+   {
+    "ref": "Karnamag 6-8",
+    "status": "開頁確認內容",
+    "url": "https://www.avesta.org/pahlavi/karname.htm"
+   },
+   {
+    "ref": "Haftvād, Iranica",
+    "status": "搜尋確認書目，未讀內文",
+    "url": "https://www.iranicaonline.org/articles/haftvad-haftwad/"
+   },
+   {
+    "ref": "Davis 2004、Yarshater 泛指、Procopius、Theophanes、史記、搜神記、西域記、日本書紀、Gimbutas、Munro、Larrington、約拿書、Shahbazi",
+    "status": "removed：支持的內容已刪",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "達梅斯泰特、諾德克、莫爾的看法只據華納導言轉述，未見原著",
+   "伊朗百科 Haftvād 僅據搜尋摘要"
+  ],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/stories/bahram-gur-final-hunt.md",
+  "verdict": "fixed",
+  "reason": "分開《王書》善終與史家的陷沼/墜坑說法。H1 不變（「最後狩獵」屬史家系統，頁面已寫明）。",
+  "replacement": "",
+  "errors_found": [
+   "稱《王書》記其溺死湖中",
+   "巴爾巴德置於其朝並創七調式",
+   "二次流亡印度、智者努扎曼",
+   "孟齊爾稱為舅舅、父王被貴族暗殺",
+   "尼扎米「Bahrām o Fīrūz」、末世論復活、跨文化對應（含虛構的 Trasaudāys）"
+  ],
+  "refs": [
+   {
+    "ref": "Warner vol. VI、VII",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/shahnama07firduoft"
+   },
+   {
+    "ref": "Hanaway, Iranica",
+    "status": "搜尋確認書目，未讀內文",
+    "url": "https://iranicaonline.org/articles/bahram-05-lit"
+   },
+   {
+    "ref": "Klíma, Iranica",
+    "status": "搜尋確認書目，未讀內文",
+    "url": "https://www.iranicaonline.org/articles/bahram-05/"
+   },
+   {
+    "ref": "Christensen、Davis、Khaleghi-Motlagh〈Bahrām V Gōr〉、Grabar、Nizami",
+    "status": "removed：未支持改寫後內容（Khaleghi-Motlagh 條目作者不符）",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "《七美圖》《八重天園》結局與史家諸版本只據伊朗百科搜尋摘要，未讀全文、未見原詩",
+   "諾德克解綽號之說為轉述，未見原著"
+  ],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/stories/nush-zad.md",
+  "verdict": "fixed",
+  "reason": "全頁虛構，依《王書》第7卷改寫。H1 錯誤，改為「努什扎德 (Nūshzād) — 霍斯陸一世的基督徒王子」，需重建索引。",
+  "replacement": "",
+  "errors_found": [
+   "卡烏斯與阿弗拉西亞布之妹所生",
+   "通敵圖蘭、火刑、母親行刺",
+   "全部跨文化對應",
+   "虛構書目與頁碼"
+  ],
+  "refs": [
+   {
+    "ref": "Warner vol. VII",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/shahnama07firduoft"
+   },
+   {
+    "ref": "Jackson Bonner 2016",
+    "status": "開頁確認內容",
+    "url": "https://czasopisma.uph.edu.pl/historiaswiat/article/view/836"
+   },
+   {
+    "ref": "Khaleghi-Motlagh, Anōšazād, Iranica",
+    "status": "搜尋確認書目，未讀內文",
+    "url": "https://www.iranicaonline.org/articles/anosazad/"
+   },
+   {
+    "ref": "Davis 2006 頁碼、Yarshater CHI、de Blois",
+    "status": "removed：不支持本頁",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "迪納瓦里、《塞爾特編年史》據 Bonner 轉述，未見原書",
+   "諾德克看法據華納導言轉述",
+   "Khaleghi-Motlagh 條目僅據搜尋摘要"
+  ],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/stories/siamak-death.md",
+  "verdict": "fixed",
+  "reason": "整頁改寫；H1 去掉錯誤副題「費雷敦復仇的神話起源」。",
+  "replacement": "",
+  "errors_found": [
+   "西亞馬克是伽約馬特之子（《王書》）或後代（《創世記》），不是費雷敦之子",
+   "毒箭、頭骨酒杯、弗蘭納克索屍等情節全屬虛構",
+   "Yt 19.34–54 沒有此事",
+   "跨文化表與 Dumézil 頁碼、多筆書目無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Warner 譯《王書》vol.1（1905）",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/shahnama01firduoft"
+   },
+   {
+    "ref": "Bundahišn（West, SBE 5）",
+    "status": "開頁確認內容",
+    "url": "https://avesta.org/mp/bundahis.html"
+   },
+   {
+    "ref": "Christensen 1917、Dumézil 1973、Boyce 1975、Iranica 'Siamak'、Yt 19.34–54",
+    "status": "removed：不支持本頁內容或無法確認",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/stories/manuchehr-revenge.md",
+  "verdict": "fixed",
+  "reason": "整頁改寫。本頁寫出生、復仇戰與瑪努切赫爾本人；分地與伊拉治之死留在 fereydun-three-sons。",
+  "replacement": "",
+  "errors_found": [
+   "瑪努切赫爾不是努扎爾之子、賈姆希德之孫；是伊拉治後代，努扎爾是他兒子",
+   "扎哈克由費雷敦擊敗",
+   "帕山兄弟之爭虛構",
+   "卡韋「十七子中十六子」等細節刪除",
+   "期刊論文 Ziporri、Melville 與希羅多德「扎哈克口傳」疑為編造"
+  ],
+  "refs": [
+   {
+    "ref": "Warner 譯《王書》vol.1（1905）",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/shahnama01firduoft"
+   },
+   {
+    "ref": "Bundahišn（West, SBE 5）",
+    "status": "開頁確認內容",
+    "url": "https://avesta.org/mp/bundahis.html"
+   },
+   {
+    "ref": "Dēnkard 7（West, SBE 47）",
+    "status": "開頁確認內容",
+    "url": "https://avesta.org/denkard/dk7.html"
+   },
+   {
+    "ref": "Yašt 13.131",
+    "status": "開頁確認內容",
+    "url": "https://avesta.org/ka/yt13sbe.htm"
+   },
+   {
+    "ref": "Ziporri 2009、Melville 2005、Herodotus 卷三、Davis 2006",
+    "status": "removed：無法確認或不支持",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/stories/fereydun-three-sons.md",
+  "verdict": "fixed",
+  "reason": "整頁改寫，作為分封與伊拉治之死的主頁；復仇只留一句並連到 manuchehr-revenge。",
+  "replacement": "",
+  "errors_found": [
+   "試探是費雷敦化龍，且命名在其後",
+   "伊拉治親赴兄營，圖爾以金椅擊打後用匕首刺死",
+   "「世界的輝煌之心」引文為編造",
+   "圖爾、薩勒姆都被殺，並非逃往草原",
+   "三功能對應表無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Warner 譯《王書》vol.1（1905）",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/shahnama01firduoft"
+   },
+   {
+    "ref": "Bundahišn（West, SBE 5）",
+    "status": "開頁確認內容",
+    "url": "https://avesta.org/mp/bundahis.html"
+   },
+   {
+    "ref": "Herodotus 4.5–6（Macaulay）",
+    "status": "開頁確認內容",
+    "url": "https://www.gutenberg.org/files/2707/2707-h/2707-h.htm"
+   },
+   {
+    "ref": "Molé, JA 1952",
+    "status": "搜尋確認書目，未讀內文",
+    "url": "https://iranicaonline.org/articles/iraj"
+   },
+   {
+    "ref": "Dumézil 1971、Christensen 1917、德黑蘭大學《王書註疏》2005、Iranica 條目",
+    "status": "removed：無法確認或 Iranica 拒絕抓取（403）",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Molé 論文未見原文，內容據伊朗百科搜尋摘要；年份書目作 1952、伊朗百科作 1953"
+  ],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/stories/kay-qobad-ascension.md",
+  "verdict": "fixed",
+  "reason": "整頁改寫；H1 改為「凱·科巴德登基與凱揚王朝的建立」。",
+  "replacement": "",
+  "errors_found": [
+   "由扎爾派魯斯塔姆迎接，沒有德魯伊預言者",
+   "王朝不延續到耶茲德格德三世",
+   "漏諾扎爾、扎夫、加爾沙斯普",
+   "法里東預言、聖火廟、達馬萬德光柱為虛構",
+   "《創世記》的棄嬰身世與《王書》不同"
+  ],
+  "refs": [
+   {
+    "ref": "Warner 譯《王書》vol.1（1905）",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/shahnama01firduoft"
+   },
+   {
+    "ref": "Warner vol.2（1906）",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/shahnama02firduoft"
+   },
+   {
+    "ref": "Bundahišn（West, SBE 5）",
+    "status": "開頁確認內容",
+    "url": "https://avesta.org/mp/bundahis.html"
+   },
+   {
+    "ref": "Yašt 19（Darmesteter, SBE 23）",
+    "status": "開頁確認內容",
+    "url": "https://avesta.org/ka/yt19sbe.htm"
+   },
+   {
+    "ref": "Yarshater 'Persian Myths' 1987、Davis 2006、摩尼教殘片",
+    "status": "removed：無法確認",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/stories/kay-kavus-demons.md",
+  "verdict": "fixed",
+  "reason": "整頁改寫；H1 改為「凱·卡烏斯升天」（載他上天的是鷹，惡魔只是誘惑者）。",
+  "replacement": "",
+  "errors_found": [
+   "卡烏斯之子是西亞瓦什，與薩姆、扎爾、魯斯塔姆無上述親屬關係",
+   "「薩姆的哀嘆」虛構",
+   "《王書》無摔斷脊椎",
+   "跨文化表無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Warner vol.2",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/shahnama02firduoft"
+   },
+   {
+    "ref": "Dēnkard 9.22–23（West, SBE 37）",
+    "status": "開頁確認內容",
+    "url": "https://avesta.org/denkard/dk9sbe22.html"
+   },
+   {
+    "ref": "Yašt 5.45–47",
+    "status": "開頁確認內容",
+    "url": "https://avesta.org/ka/yt5sbe.htm"
+   },
+   {
+    "ref": "Bundahišn（West, SBE 5）",
+    "status": "開頁確認內容",
+    "url": "https://avesta.org/mp/bundahis.html"
+   },
+   {
+    "ref": "Davis 2006 頁碼、Levy 1967、Khaleghi-Motlagh 'Kāvūs'",
+    "status": "removed：無法確認",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/gods/Haosravah.md",
+  "verdict": "fixed",
+  "reason": "整頁改寫為《阿維斯陀》與中古波斯語書中的人物頁；生平與升天交給 kay-khosrow-ascension。",
+  "replacement": "",
+  "errors_found": [
+   "沒有和 Thraētaona 並肩討伐阿日·達哈卡",
+   "Yt 14 沒有向他顯現持弓戰士",
+   "名字釋義「迅捷的」錯誤",
+   "跨文化表無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Yašt 19（Darmesteter, SBE 23）",
+    "status": "開頁確認內容",
+    "url": "https://avesta.org/ka/yt19sbe.htm"
+   },
+   {
+    "ref": "Yašt 5／9／15／17",
+    "status": "開頁確認內容",
+    "url": "https://avesta.org/ka/yt9sbe.htm"
+   },
+   {
+    "ref": "Bundahišn（West, SBE 5）",
+    "status": "開頁確認內容",
+    "url": "https://avesta.org/mp/bundahis.html"
+   },
+   {
+    "ref": "Dēnkard 7（West, SBE 47）",
+    "status": "開頁確認內容",
+    "url": "https://avesta.org/denkard/dk7.html"
+   },
+   {
+    "ref": "Humbach & Ichaporia 1998、Hintze 1994、Darmesteter 1892、Gnoli 'FARR(AH)'、Yarshater 1983",
+    "status": "removed：未讀內文",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/stories/kay-khosrow-ascension.md",
+  "verdict": "fixed",
+  "reason": "整頁改寫；H1「霍斯羅夫」改「霍斯羅」。",
+  "replacement": "",
+  "errors_found": [
+   "魯斯塔姆、扎爾、古達爾茲先折返，沒有隨行到最後",
+   "漏掉圖斯等五人葬身大雪",
+   "沒有光中融化、金屬門戶等描寫",
+   "蘇赫拉瓦爾迪稱號與 fanā 詮釋未查實，已刪",
+   "跨文化表無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Warner vol.4（1909）",
+    "status": "開頁確認內容",
+    "url": "https://archive.org/details/shahnama04firduoft"
+   },
+   {
+    "ref": "Dādestān ī Dēnīg 36.3",
+    "status": "讀本機全文，網址確認可開",
+    "url": "https://avesta.org/mp/dd.htm"
+   },
+   {
+    "ref": "Dēnkard 9.22–23（West, SBE 37）",
+    "status": "開頁確認內容",
+    "url": "https://avesta.org/denkard/dk9sbe22.html"
+   },
+   {
+    "ref": "Dēnkard 7（West, SBE 47）",
+    "status": "開頁確認內容",
+    "url": "https://avesta.org/denkard/dk7.html"
+   },
+   {
+    "ref": "Mēnōg ī Xrad 27.59–63",
+    "status": "讀本機全文，網址確認可開",
+    "url": "https://avesta.org/mp/mx.html"
+   },
+   {
+    "ref": "Bundahišn 33、Yašt 19.77、Suhrawardi、Davidson 1994、Yarshater 1983、Gnoli 1980",
+    "status": "removed：不支持或未讀內文",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/stories/birth-of-rostam.md",
+  "verdict": "fixed",
+  "reason": "依華納譯本第 1 卷 §29 起重寫。H1 由「羅斯誕的誕生——神鳥養育的英雄」改為「魯斯塔姆的誕生」（神鳥養育的是扎爾）。刪掉整張跨文化平行表。",
+  "replacement": "",
+  "errors_found": [
+   "白髮棄嬰、西摩格撫養安到魯斯塔姆身上",
+   "薩姆之妻瑪瑪里亞、馬贊德蘭魔法師預言查無依據",
+   "漏掉剖腹出生",
+   "羽毛屢次拯救等泛述與原典不符"
+  ],
+  "refs": [
+   {
+    "ref": "Warner 英譯《王書》第 1 卷",
+    "status": "讀本機全文確認內容",
+    "url": "https://archive.org/details/shahnama01firduoft"
+   },
+   {
+    "ref": "Shahbazi, Rudāba, Encyclopaedia Iranica",
+    "status": "搜尋確認條目，開頁 403，未讀內文",
+    "url": "https://iranicaonline.org/articles/rudaba"
+   },
+   {
+    "ref": "Davis 譯本",
+    "status": "removed：未讀內文",
+    "url": ""
+   },
+   {
+    "ref": "Yasht 8 談西摩格",
+    "status": "removed：不支持",
+    "url": ""
+   },
+   {
+    "ref": "Hinnells 1985",
+    "status": "removed：未讀，無法確認支持本頁",
+    "url": ""
+   },
+   {
+    "ref": "Boyce Vol.1",
+    "status": "removed：未讀，不支持",
+    "url": ""
+   },
+   {
+    "ref": "Campbell 1949",
+    "status": "removed：比較母題段落已刪",
+    "url": ""
+   },
+   {
+    "ref": "種山恭敬 1998",
+    "status": "removed：查無依據，疑虛構",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Iranica Rudāba 條未讀全文"
+  ],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/stories/zal-rudabeh.md",
+  "verdict": "fixed",
+  "reason": "依第 1 卷 §2–28 重寫；刪掉跨文化平行表。含扎爾養育、達斯坦之名與成婚全程，難產只以連結交給誕生頁。",
+  "replacement": "",
+  "errors_found": [
+   "稱扎爾攀髮辮登樓（實為拒攀、改用套索）",
+   "稱喀布爾王出謎題（實為瑪努切赫爾的祭司）",
+   "商隊與畫像情節虛構",
+   "稱薩姆反對婚事並親赴喀布爾締約等順序錯誤"
+  ],
+  "refs": [
+   {
+    "ref": "Warner 英譯《王書》第 1 卷",
+    "status": "讀本機全文確認內容",
+    "url": "https://archive.org/details/shahnama01firduoft"
+   },
+   {
+    "ref": "Shahbazi, Rudāba, Encyclopaedia Iranica",
+    "status": "搜尋確認條目，開頁 403，未讀內文",
+    "url": "https://iranicaonline.org/articles/rudaba"
+   },
+   {
+    "ref": "Davis 2006",
+    "status": "removed：未讀內文",
+    "url": ""
+   },
+   {
+    "ref": "Khaleghi-Motlagh 1988 Zāl",
+    "status": "removed：Iranica 的 ZĀL 條目搜尋顯示作者為 Shahbazi 與 Cristoforetti，此筆查無依據",
+    "url": ""
+   },
+   {
+    "ref": "Yarshater 1983 CHI 3(1)",
+    "status": "removed：未讀內文",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Iranica Rudāba 條未讀全文"
+  ],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/stories/simurgh-covenant.md",
+  "verdict": "withdraw",
+  "reason": "與已查證的 gods/Simurgh.md 重複（養育、羽毛、接生、檉柳箭皆有）；養育段另由改寫後的 zal-rudabeh 詳述。",
+  "replacement": "cultures/persian/gods/Simurgh.md",
+  "errors_found": [
+   "稱第一次召喚解決魯達貝婚事",
+   "「限三次」「最後一次消失」編造",
+   "阿胡拉·馬茲達託夢、七年、西摩格對雛鳥的話等查無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Schmidt 1980 專書名",
+    "status": "removed：查無此書，Schmidt 實為 Iranica Simorḡ 條作者",
+    "url": ""
+   },
+   {
+    "ref": "Gerow 1994",
+    "status": "removed：查無依據",
+    "url": ""
+   },
+   {
+    "ref": "Hinnells 1975《神鳥的跨文化比較》",
+    "status": "removed：查無依據",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/stories/simurgh-king-sinuhe.md",
+  "verdict": "withdraw",
+  "reason": "標題主角辛努赫與波斯無關，核心內容編造，其餘與 gods/Simurgh.md 重複。",
+  "replacement": "cultures/persian/gods/Simurgh.md",
+  "errors_found": [
+   "辛努赫是古埃及故事人物",
+   "扎爾是薩曼帝國創建者",
+   "白魔洞中召喚西摩格、神鳥使魯斯塔姆復活",
+   "稱魯達貝為圖蘭公主",
+   "三個宇宙週期掛在《班達希申》第 18 章，未見依據"
+  ],
+  "refs": [
+   {
+    "ref": "顏海英 2003",
+    "status": "removed：查無依據，疑虛構",
+    "url": ""
+   },
+   {
+    "ref": "其餘書目",
+    "status": "removed：隨頁撤下，未逐筆查證",
+    "url": ""
+   }
+  ],
+  "unsure": [],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/stories/rostam-akvan-demon.md",
+  "verdict": "fixed",
+  "reason": "依第 3 卷重寫。H1 去掉「波斯英雄的深海試煉」。刪掉跨文化平行表與相關主題。",
+  "replacement": "",
+  "errors_found": [
+   "阿克萬化牧羊人、野豬",
+   "誤列為七道關",
+   "海島流放、木筏、洞中斬首、首級獻給凱·卡烏斯、結尾引文均編造",
+   "米赫里甘神劍無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Warner 英譯《王書》第 3 卷",
+    "status": "讀本機全文確認內容",
+    "url": "https://archive.org/details/shahnama03firduoft"
+   },
+   {
+    "ref": "Khaleghi-Motlagh, Akvān-e Dīv, Iranica",
+    "status": "搜尋摘要確認內容大要，開頁 403",
+    "url": "https://iranicaonline.org/articles/akvan-e-div-the-demon-akvan-who-was-killed-by-rostam"
+   },
+   {
+    "ref": "Davis 2006",
+    "status": "removed：未讀內文",
+    "url": ""
+   },
+   {
+    "ref": "張鴻年譯 1999",
+    "status": "removed：未確認版本與內容",
+    "url": ""
+   },
+   {
+    "ref": "Olmstead 1948",
+    "status": "removed：阿契美尼德史，不支持",
+    "url": ""
+   },
+   {
+    "ref": "Nöldeke 專書",
+    "status": "removed：未讀原書；其推測改由華納譯者注轉引",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Iranica Akvān 條僅由搜尋摘要確認"
+  ],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/stories/rostam-white-demon.md",
+  "verdict": "fixed",
+  "reason": "依第 2 卷重寫；與七道關頁分工：本頁寫起因、決戰細節與收場。刪掉跨文化平行表與相關主題。",
+  "replacement": "",
+  "errors_found": [
+   "夢中少女、殺豹、枕下匕首、睡中刺殺",
+   "阿拉什之弓解石化（實為肝血治盲；石化是馬贊德蘭王自己變石）",
+   "「曼努切赫里版本第七卷」虛構",
+   "稱薩姆為魯斯塔姆之父"
+  ],
+  "refs": [
+   {
+    "ref": "Warner 英譯《王書》第 2 卷",
+    "status": "讀本機全文確認內容",
+    "url": "https://archive.org/details/shahnama02firduoft"
+   },
+   {
+    "ref": "Yašt 5.22、19.26（SBE 23）",
+    "status": "讀本機全文確認內容",
+    "url": "https://www.avesta.org/"
+   },
+   {
+    "ref": "Omidsalar 2001",
+    "status": "搜尋摘要確認論點，未讀全文",
+    "url": "https://asianethnology.org/articles/623"
+   },
+   {
+    "ref": "Davis 2006",
+    "status": "removed：未讀內文",
+    "url": ""
+   },
+   {
+    "ref": "Olmstead 1948",
+    "status": "removed：不支持",
+    "url": ""
+   },
+   {
+    "ref": "Ziporeski 2022",
+    "status": "removed：查無依據，疑虛構",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "奧米德薩拉爾的解讀僅據搜尋摘錄，未讀全文",
+   "馬贊德蘭是否原指別處：僅查到維基百科與一篇期刊摘要"
+  ],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/stories/esfandiyar-seven-labors.md",
+  "verdict": "fixed",
+  "reason": "七關依華納譯本重寫，另補攻銅堡；H1 不變",
+  "replacement": "",
+  "errors_found": [
+   "七關內容大半編造（雙頭龍、血河白骨橋三頭巨人、西摩格考問與預言、銅鏡幻象城）",
+   "《王書》中埃斯凡迪亞爾是殺死西摩格",
+   "漏掉暴風雪、渡河殺嚮導、扮商人攻銅堡",
+   "與赫拉克勒斯、阿周那、后羿的對應無依據",
+   "多個不存在的 themes 連結"
+  ],
+  "refs": [
+   {
+    "ref": "Warner 譯《王書》Vol. V",
+    "status": "本機全文確認內容",
+    "url": "https://archive.org/details/shahnama05firduoft"
+   },
+   {
+    "ref": "Iranica ESFANDĪĀR",
+    "status": "搜尋確認條目，僅讀搜尋摘要（iranicaonline 開頁回 403），未讀全文",
+    "url": ""
+   },
+   {
+    "ref": "Iranica HAFT ḴᵛĀN",
+    "status": "搜尋確認條目，僅讀搜尋摘要（iranicaonline 開頁回 403），未讀全文",
+    "url": "https://www.iranicaonline.org/articles/haft-kan/"
+   },
+   {
+    "ref": "《波斯神話中的英雄試煉結構》Davidson 1994",
+    "status": "removed：自創中譯書名，查不到支持",
+    "url": ""
+   },
+   {
+    "ref": "《埃斯凡迪亞爾與羅斯坦姆：波斯史詩的悲劇核心》Davis 2000",
+    "status": "removed：查不到此書",
+    "url": ""
+   },
+   {
+    "ref": "《伊朗史詩傳統》Yarshater 1983",
+    "status": "removed：書名無法對應，未查到支持",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Spiegel、Nöldeke 的看法只靠 Iranica 搜尋摘要與 CAIS 轉述",
+   "《阿維斯陀》中分量較少一句依 Iranica ESFANDĪĀR 搜尋摘要"
+  ],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/gods/zarir.md",
+  "verdict": "fixed",
+  "reason": "保留為人物頁（《阿維斯陀》記載、《王書》身世、扎里亞德列斯傳統為故事頁所無）；戰死與復仇情節以故事頁為主",
+  "replacement": "",
+  "errors_found": [
+   "Yašt 14 是巴赫拉姆頌，沒有〈扎爾頌〉",
+   "扎里爾死於對阿爾賈斯普之戰，非阿弗拉西亞布",
+   "非努扎爾之子；《王書》作洛赫拉斯普之子",
+   "詞源、末世復活、諾魯茲祈禱、魯斯塔姆承矛、跨文化表均無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Yašt 5.112–117、13.101",
+    "status": "本機全文確認",
+    "url": "https://avesta.org/ka/yt5sbe.htm"
+   },
+   {
+    "ref": "Modi 譯 Yatkar-i-Zariran",
+    "status": "本機全文確認",
+    "url": "https://avesta.org/pahlavi/zarir.htm"
+   },
+   {
+    "ref": "Warner 譯《王書》Vol. V",
+    "status": "本機全文確認內容",
+    "url": "https://archive.org/details/shahnama05firduoft"
+   },
+   {
+    "ref": "Athenaeus 13.575",
+    "status": "開頁確認內容（Yonge 譯）",
+    "url": "https://www.attalus.org/old/athenaeus13b.html"
+   },
+   {
+    "ref": "Boyce, Zariadres and Zarēr, BSOAS 17.3",
+    "status": "搜尋確認書目，未讀內文",
+    "url": ""
+   },
+   {
+    "ref": "Dick Davis 2006: 410–435",
+    "status": "removed：頁碼未核對",
+    "url": ""
+   },
+   {
+    "ref": "Yarshater, CHI 3(2): 420–467",
+    "status": "removed：未核對",
+    "url": ""
+   },
+   {
+    "ref": "Gnoli, Zoroaster in History: 65–78",
+    "status": "removed：未查到支持",
+    "url": ""
+   },
+   {
+    "ref": "Hinnells, Parsi Traditions 2016",
+    "status": "removed：查無依據，與主題無關",
+    "url": ""
+   },
+   {
+    "ref": "Zardosht-nāmag",
+    "status": "removed：未查到其中有扎里爾內容",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Boyce 1955 只確認書目，未讀內文"
+  ],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/stories/zarir-bastwar-vengeance.md",
+  "verdict": "fixed",
+  "reason": "依 Modi 譯本重寫；H1 不變",
+  "replacement": "",
+  "errors_found": [
+   "稱巴斯瓦爾私下說服掌馬人騎父親生前坐騎：原文是假傳王命取扎里爾幼時坐騎",
+   "《王書》版本段落混亂（納斯圖爾與埃斯凡迪亞爾的功勞）",
+   "「咽喉中箭」比較已過時",
+   "稱《亞什特》14 有戰役暗示",
+   "跨文化表十列牽強，刪去",
+   "段落號 69–113 改為全篇 1–114"
+  ],
+  "refs": [
+   {
+    "ref": "Modi 譯 Yatkar-i-Zariran",
+    "status": "本機全文確認",
+    "url": "https://avesta.org/pahlavi/zarir.htm"
+   },
+   {
+    "ref": "Boyce, AYĀDGĀR Ī ZARĒRĀN",
+    "status": "搜尋確認條目，僅讀搜尋摘要（iranicaonline 開頁回 403），未讀全文",
+    "url": ""
+   },
+   {
+    "ref": "Yašt 5、13",
+    "status": "本機全文確認",
+    "url": "https://avesta.org/ka/yt5sbe.htm"
+   },
+   {
+    "ref": "Warner 譯《王書》Vol. V",
+    "status": "本機全文確認內容",
+    "url": "https://archive.org/details/shahnama05firduoft"
+   },
+   {
+    "ref": "Monchi-Zadeh 1981、Pagliaro 1925、Jamasp-Asana 1913、MacKenzie 書評",
+    "status": "removed：未讀、未核對",
+    "url": ""
+   },
+   {
+    "ref": "Davis 2006、CHI 3(2)、Gnoli 2000",
+    "status": "removed：未核對支持內容",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Ayādgār 的安息語來源與 Boyce 評語只靠 Iranica 搜尋摘要"
+  ],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/stories/gushtasp-conversion.md",
+  "verdict": "fixed",
+  "reason": "依《阿維斯陀》《丹卡德》7《扎拉圖什特傳》《王書》分層重寫；黑馬情節已寫入；H1 不變",
+  "replacement": "",
+  "errors_found": [
+   "「前腿被惡魔所傷、獄中四十天」與原典不符",
+   "三日辯論三論點、王后夜間進言、金墨牛皮寫經等敘事無依據",
+   "《王書》中埃斯凡迪亞爾之母是卡塔雍，非胡瑪",
+   "《萬迪達德》導言無此故事",
+   "阿育王、君士坦丁等跨文化表刪除"
+  ],
+  "refs": [
+   {
+    "ref": "Yasna 46.14、51.16、53.2；Yašt 9.26、13.99–100、17.46",
+    "status": "本機全文確認（9.26 依 17.46 及其註）",
+    "url": "https://avesta.org/yasna/index.html"
+   },
+   {
+    "ref": "Dēnkard 7.4（West）",
+    "status": "本機全文確認",
+    "url": "https://avesta.org/denkard/dk7.html"
+   },
+   {
+    "ref": "Zarthusht-nameh（Eastwick）",
+    "status": "開頁確認內容",
+    "url": "https://avesta.org/other/zartusht-nameh.htm"
+   },
+   {
+    "ref": "Warner 譯《王書》Vol. V",
+    "status": "本機全文確認內容",
+    "url": "https://archive.org/details/shahnama05firduoft"
+   },
+   {
+    "ref": "Boyce HZ 1: 268–285、Gnoli 1980: 155–170、Moulton 1913: 142–168",
+    "status": "removed：頁碼與支持內容未核對",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Rempis、ʿAfīfī 的考定據 Yastrebova 轉述，未見原書",
+   "〈亞什特〉9.26 審查未直接讀到原文（依 17.46 譯註相應）"
+  ],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/stories/jamshid-cup.md",
+  "verdict": "fixed",
+  "reason": "改寫為杯的來歷；H1 由「賈姆希德的七環金杯」改為「賈姆希德之杯 (Jām-e Jam)」（七環說無依據）",
+  "replacement": "",
+  "errors_found": [
+   "七環王座金杯、觀杯見扎哈克、杯被奪藏寶庫等均無原典",
+   "《王書》觀世界杯屬凱·霍斯羅",
+   "賈姆希德非繼承維萬格漢特王位（《王書》）",
+   "哈菲茲英文引詩查無原文",
+   "聖杯受其影響說與器物對照表無依據"
+  ],
+  "refs": [
+   {
+    "ref": "Warner 譯《王書》Vol. III",
+    "status": "本機全文確認",
+    "url": "https://archive.org/details/shahnama03firduoft"
+   },
+   {
+    "ref": "Iranica JĀM-E JAM",
+    "status": "搜尋確認條目，僅讀搜尋摘要（iranicaonline 開頁回 403），未讀全文",
+    "url": "https://www.iranicaonline.org/articles/jam-e-jam/"
+   },
+   {
+    "ref": "Omidsalar, JAMŠID ii",
+    "status": "搜尋確認條目，僅讀搜尋摘要（iranicaonline 開頁回 403），未讀全文",
+    "url": "https://www.iranicaonline.org/articles/jamsid-ii/"
+   },
+   {
+    "ref": "Kuroyanagi 1974",
+    "status": "開頁確認摘要",
+    "url": "https://www.jstage.jst.go.jp/article/jorient1962/17/2/17_2_87/_article"
+   },
+   {
+    "ref": "哈菲茲抒情詩 143",
+    "status": "開頁確認原文",
+    "url": "https://ganjoor.net/hafez/ghazal/sh143"
+   },
+   {
+    "ref": "塔巴里、魯米《瑪斯納維》",
+    "status": "removed：未查到支持本頁內容",
+    "url": ""
+   },
+   {
+    "ref": "Shahbazi, Jamshid, EIr 2008",
+    "status": "removed：查不到此署名條目",
+    "url": ""
+   },
+   {
+    "ref": "《阿維斯陀》中 Yima 的原始版本",
+    "status": "removed：改引〈萬迪達德〉2",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Monjik、Qaṭrān、Moʿezzi 詩句依 Azamian 引述，未查詩集原本；標為 Monjik 的詩句歸屬未獨立核對",
+   "七線名稱與 Farhang-e Neẓām 的說法為轉引",
+   "Iranica JĀM-E JAM、JAMŠID ii 只讀搜尋摘要",
+   "Utas 校勘本只確認書目",
+   "黑柳論文只讀摘要"
+  ],
+  "batch": "AE-persian-2027-01-01"
+ },
+ {
+  "file": "cultures/persian/gods/jamshid.md",
+  "verdict": "fixed",
+  "reason": "依《阿維斯陀》《班達希申》《王書》分層重寫；H1 不變",
+  "replacement": "",
+  "errors_found": [
+   "靈光是以 Vāraγna 鳥形離去、分由密特拉等取得，非化鴿轉歸扎哈克",
+   "〈萬迪達德〉是嚴冬大雪，非洪水；瓦拉三區非三層逐層縮小",
+   "七環王座、盛甘露 Hōm 的杯無依據",
+   "《班達希申》章次 15 改為 31、34",
+   "跨文化對應大部分刪除"
+  ],
+  "refs": [
+   {
+    "ref": "Yasna 9、32.8；Vd 2；Yašt 19",
+    "status": "本機全文確認",
+    "url": "https://avesta.org/vendidad/vd2sbe.htm"
+   },
+   {
+    "ref": "Bundahišn 31、34",
+    "status": "本機全文確認",
+    "url": "https://avesta.org/mp/bundahis.html"
+   },
+   {
+    "ref": "Warner 譯《王書》Vol. I",
+    "status": "本機全文確認",
+    "url": "https://archive.org/details/shahnama01firduoft"
+   },
+   {
+    "ref": "Iranica JAMŠID i",
+    "status": "搜尋確認條目，僅讀搜尋摘要（iranicaonline 開頁回 403），未讀全文",
+    "url": "https://www.iranicaonline.org/articles/jamsid-i/"
+   },
+   {
+    "ref": "Boyce, A History of Zoroastrianism",
+    "status": "removed：未指明卷頁，未核對",
+    "url": ""
+   },
+   {
+    "ref": "Skjærvø, The Spirit of Zoroastrianism",
+    "status": "removed：未核對",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "Iranica JAMŠID i 只讀搜尋摘要",
+   "十世紀酒杯詩例依 Azamian 引述"
+  ],
+  "batch": "AE-persian-2027-01-01"
  }
 ]

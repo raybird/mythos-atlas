@@ -2,7 +2,7 @@
 type: story
 culture: persian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 伊瑪的黃金時代與地下堡壘 (Yima's Golden Age and the Vara)
 

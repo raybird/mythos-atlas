@@ -13,7 +13,7 @@ verified_on: 2026-12-31
 
 ## 概述
 
-西摩格是伊朗傳統中的巨鳥。牠在阿維斯塔裡只有寥寥數語，在中古波斯語的宇宙論裡成為散布植物種子的神鳥，到菲爾多西 (Ferdowsi) 的《列王紀》(Shahnameh) 才成為有言語、有感情的角色。牠嚴格說來不是受祭祀的神，卻會預言、治病、養育英雄，還知道命運的秘密。
+西摩格是伊朗傳統中的巨鳥。牠在阿維斯塔裡只有寥寥數語，在中古波斯語的宇宙論裡成為散布植物種子的神鳥，到菲爾多西 (Ferdowsi) 的《王書》(Shāhnāma) 才成為有言語、有感情的角色。牠嚴格說來不是受祭祀的神，卻會預言、治病、養育英雄，還知道命運的秘密。
 
 名稱的來歷很清楚。阿維斯塔語 saēna 與梵語 śyená 同源，指鷹、隼一類的猛禽，前面加上 mərəγa（鳥）便是「賽納鳥」，後來縮合成巴列維語的 Sēnmurw 與波斯語的 Sīmorḡ。把名字拆成 si（三十）與 murgh（鳥）是後起的文字遊戲，不是真正的語源。
 
@@ -25,7 +25,7 @@ verified_on: 2026-12-31
 
 這棵樹常與另一棵神樹混為一談。海中還有能使人不死的白豪麻樹 (Gaokerena)，《阿維斯塔》的巴列維語注釋已經把兩者弄混，後世的介紹也常照抄。
 
-## 《列王紀》中的西摩格
+## 《王書》中的西摩格
 
 ### 養育扎爾
 
@@ -37,13 +37,13 @@ verified_on: 2026-12-31
 
 ### 檉柳箭
 
-魯斯塔姆晚年被迫與王子伊斯凡迪亞爾 (Esfandiyār) 交戰。對手刀槍不入，魯斯塔姆與坐騎拉赫什都身中多箭。扎爾帶著三個香爐登上高處，再次燃燒羽毛。西摩格用喙吸出傷口的血，從魯斯塔姆身上拔出八個箭頭，從拉赫什頸上拔出六個，用羽毛撫平傷口。
+魯斯塔姆晚年被迫與王子埃斯凡迪亞爾 (Esfandiyār) 交戰。對手刀槍不入，魯斯塔姆與坐騎拉赫什都身中多箭。扎爾帶著三個香爐登上高處，再次燃燒羽毛。西摩格用喙吸出傷口的血，從魯斯塔姆身上拔出八個箭頭，從拉赫什頸上拔出六個，用羽毛撫平傷口。
 
-牠先勸魯斯塔姆向王子低頭，並說出天意：誰讓伊斯凡迪亞爾流血，誰就終生不得安寧，死後也要受苦。魯斯塔姆寧可保全名聲，西摩格便帶他到水邊，指出一棵檉柳，教他削枝為箭，瞄準對手的雙眼。箭射中了，預言也隨之生效，魯斯塔姆不久後死於兄弟的陷阱。
+牠先勸魯斯塔姆向王子低頭，並說出天意：誰讓埃斯凡迪亞爾流血，誰就終生不得安寧，死後也要受苦。魯斯塔姆寧可保全名聲，西摩格便帶他到水邊，指出一棵檉柳，教他削枝為箭，瞄準對手的雙眼。箭射中了，預言也隨之生效，魯斯塔姆不久後死於兄弟的陷阱。
 
 ### 另一隻西摩格
 
-同一部史詩裡還有一隻凶惡的西摩格。伊斯凡迪亞爾的七道難關中，第五關就是用裝滿利刃的戰車殺死一隻巨鳥。菲爾多西沒有說明兩隻鳥的關係。這一關讓伊斯凡迪亞爾早已與西摩格結怨，也讓後來的檉柳箭多了一層報應的意味。
+同一部史詩裡還有一隻凶惡的西摩格。埃斯凡迪亞爾的七道難關中，第五關就是用裝滿利刃的戰車殺死一隻巨鳥。菲爾多西沒有說明兩隻鳥的關係。這一關讓埃斯凡迪亞爾早已與西摩格結怨，也讓後來的檉柳箭多了一層報應的意味。
 
 ## 蘇菲文學：三十隻鳥
 
@@ -56,10 +56,10 @@ verified_on: 2026-12-31
 ## 相關頁面
 
 - [西摩格跨文化比較](../comparisons/simurgh-cross-cultural.md)
-- [西摩格與扎爾的盟約](../stories/simurgh-covenant.md)
+- [扎爾與魯達貝](../stories/zal-rudabeh.md)
 - [魯斯塔姆的誕生](../stories/birth-of-rostam.md)
-- [魯斯塔姆與伊斯凡迪亞爾](../stories/rostam-esfandiyar.md)
-- [伊斯凡迪亞爾的七道難關](../stories/esfandiyar-seven-labors.md)
+- [魯斯塔姆與埃斯凡迪亞爾](../stories/rostam-esfandiyar.md)
+- [埃斯凡迪亞爾的七道難關](../stories/esfandiyar-seven-labors.md)
 - [韋雷特拉格納](Verethragna.md)
 - [蒂什特里亞](Tishtrya.md)
 
@@ -68,6 +68,6 @@ verified_on: 2026-12-31
 - Schmidt, Hanns-Peter. "Simorḡ." *Encyclopaedia Iranica*. https://iranicaonline.org/articles/simorg
 - *Avesta*, Yašt 12.17；Yašt 14.41。James Darmesteter 英譯，*The Zend-Avesta, Part II* (Sacred Books of the East 23). Clarendon Press, 1883.
 - *Mēnōg ī Xrad* 62.37–42。E. W. West 英譯，*Pahlavi Texts, Part III* (Sacred Books of the East 24). Clarendon Press, 1885.
-- Firdausí. *The Sháhnáma of Firdausí*. Arthur George Warner 與 Edmond Warner 英譯，第 1 卷（扎爾與魯斯塔姆的誕生）、第 5 卷（伊斯凡迪亞爾）。Kegan Paul, Trench, Trübner, 1905–1925.
+- Firdausí. *The Sháhnáma of Firdausí*. Arthur George Warner 與 Edmond Warner 英譯，第 1 卷（扎爾與魯斯塔姆的誕生）、第 5 卷（埃斯凡迪亞爾）。Kegan Paul, Trench, Trübner, 1905–1925.
 - Attar, Farid ud-Din. *The Conference of the Birds*. Afkham Darbandi 與 Dick Davis 英譯。Penguin Classics, 1984.
 - Compareti, Matteo. "The So-Called Senmurv in Iranian Art: A Reconsideration of an Old Theory." In *Loquentes linguis: Studi linguistici e orientali in onore di Fabrizio A. Pennacchietti*, edited by P. G. Borbone, A. Mengozzi and M. Tosco. Harrassowitz, 2006, pp. 185–200.

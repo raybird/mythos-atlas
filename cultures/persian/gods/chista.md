@@ -2,64 +2,66 @@
 type: god
 culture: persian
 layer: sourced
-verification: suspect
+verification: partial
+verified_on: 2027-01-01
 ---
 # 奇斯塔 (Chista / Čistā)
 
 - **文化：** 波斯神話 (Persian / Zoroastrian Mythology)
-- **職掌：** 智慧、知識、宗教道路、引導靈魂、治療
-- **象徵：** 光輝、真理之徑、白色長袍
+- **職掌：** 明察、宗教的洞見、行路平安
+- **象徵：** 白衣、正直的道路
 
 ## 概述
 
-奇斯塔（Čistā，中古波斯語 Čistag）是瑣羅亞斯德教中的雅札塔（yazata，值得崇敬的神聖存在），掌管智慧、神聖知識與正確的宗教道路。她的名字在阿維斯塔語中意為「知識」或「認知」，是引導人類分辨善惡、選擇正確行動的神聖力量。不同於阿梅沙·斯彭塔（Amesha Spenta）七大神聖存在，奇斯塔屬於第二階層的雅札塔，但在宗教文獻中具有重要的引導功能——她是靈魂在穿越欽瓦特橋（Činvat Peretum）時的指引者，幫助義人走向光明的國度。
-
-奇斯塔在《阿維斯塔》中與祈禱文〈奇斯塔·耶什特〉（Čistā Yašt，Yašt 16）直接相關。她經常與斯羅沙（Sraosha，聽從之神）和拉什努（Rashnu，公正之神）並列出現，三者共同構成了人類死後審判的「神聖三位一體」。如果說斯羅沙是對神聖律法的聽從、拉什努是對行為的公正權衡，那麼奇斯塔就是引導靈魂選擇正確道路的智慧之光。
+奇斯塔是《阿維斯陀》中的女性雅札塔。名字出自動詞詞根 cit-（察知、理解），另有相關的抽象名詞 Čisti。《亞什特》第16篇通稱〈丹·亞什特〉(Dēn Yašt)，Dēn 指宗教或良知 (Daēnā)，實際呼請的對象卻是奇斯塔。《伊朗百科全書》中 Kellens 的條目指出，除了若干套語重複之外，她只見於這篇與《亞什特》10.126，似乎是偶爾受祭的小神。
 
 ## 神話事蹟
 
-### 引導死者通過欽瓦特橋
+### 瑣羅亞斯德的祈求
 
-奇斯塔最重要的神話職責是引導死者的靈魂。當一個人的生命終結後，靈魂在四天內徘徊於身體附近，第四日黎明抵達欽瓦特橋（「審判之橋」）。奇斯塔在此時出現：對於義人，她以「美麗、芬芳的少女」形象出現，引導靈魂安全過橋，邁向光明的樂園（Garōdmāna）；對於惡人，她展現為「醜陋、惡臭的老嫗」，使靈魂心生恐懼而墜入橋下的深淵（Druj-demana，謊言之巢）。
+《亞什特》16 稱她為「最正直的奇斯塔，馬茲達所造、神聖的」，並與馬茲達崇拜者的善教並提。瑣羅亞斯德向她祈求：請起身離座前來；若在我前面就等我，若在我後面就趕上我；願我們在道路上順行，在山中找到好路，穿過森林、渡過河流都平安。
 
-在《奇斯塔·耶什特》中，對她的描述是：「被祈求的奇斯塔，良好的奇斯塔，按照阿莎（Asha）的奇斯塔，她走向正義者的靈魂……她以友好的方式歡迎通過橋樑的義人。」這段文字揭示她不是被動的審判者，而是主動引導靈魂的伴行者。
+接著他向她求思想、言語、行為上的正直，以及腳的迅捷、耳的靈敏、臂力與全身健康，還要三種眼力：像水中卡拉 (Kara) 魚那樣，能看出細如髮絲的水波；像公馬那樣，在雨雪黑夜裡隔著很遠辨認出土中的一根馬毛；像金頸鷲那樣，遠遠望見拳頭大小的一塊肉。
 
-### 知識與治療
+### 其他祈求者
 
-奇斯塔也掌管治療的知識。瑣羅亞斯德教的傳統醫學文獻中，提到以奇斯塔之名誦讀的咒語可用於治療精神疾病——尤其是靈魂因不潔而產生的「黑暗思維」。祭司通過召喚奇斯塔的智慧，幫助患者重新辨別善惡、恢復心靈的秩序。
+同篇列舉向她獻祭的人：赫沃薇 (Hvōvī) 祈求能依照教法思、言、行；派往遠方的祭司祈求傳教所需的好記性與體力；一國之主祈求國家安寧與自身強健。
 
-### 隱含的神話敘事
+### 密特拉的隨行者
 
-不同於密特拉或阿娜希塔，奇斯塔沒有獨立的神話傳奇。她的存在更多是功能性的——她是智慧與選擇的抽象化身。然而這恰恰是波斯神話的獨特之處：抽象的倫理概念（真諦、正直、智慧）被賦予了人格化的神聖存在，直接參與人類的靈魂旅程。
+《亞什特》10.126 描寫密特拉出行：拉什努在右側驅車，最正直的奇斯塔在左側，身穿白衣、通體潔白，手持奠酒；同行的還有馬茲達教法的 upamana（Darmesteter 譯作「詛咒之思」）。
 
-## 跨文化對應
+## 奇斯塔與達埃納
 
-| 波斯 Čistā | 對應神祇 | 文化 | 備註 |
-|-----------|---------|------|------|
-| 智慧之神、引導靈魂 | 索菲亞（Sophia） | 希臘（諾斯替） | 神聖智慧的擬人化 |
-| 知識之神 | 薩拉斯瓦蒂（Saraswati） | 印度 | 智慧、知識、藝術女神 |
-| 靈魂引導者 | 赫爾墨斯·普緒科蓬波斯（Hermes Psychopompos） | 希臘 | 引導死者前往冥界 |
-| 分辨善惡的智慧 | 曼達伊（Maat） | 埃及 | 真理／正義／秩序的人格化 |
-| 智慧的女性化身 | 文殊菩薩（Mañjuśrī） | 佛教 | 智慧的覺悟 |
-| 通往正義之路 | 太一（Tao）的「德」 | 中國道家 | 內在道德力量引導行為 |
+《亞什特》16 開頭把奇斯塔和善教 (Daēnā) 放在一起呼請，兩者究竟是什麼關係，學者看法不一。以下據 Kellens 在《伊朗百科全書》的〈Dēn Yašt〉條目（本頁僅見搜尋摘要）：16.1 可讀作兩個名字指同一位神，Benveniste 不採信這條證據，Gershevitch 接受。至於《亞什特》10.126，Kellens 讀作稱奇斯塔為達埃納的 upamana；這個詞在此類用法中意義不清楚，大致近似「另一個自我」。他的看法是，Čistā 是以借代方式指稱 Daēnā。另一篇由 Fahimeh Shafiei Mohamadabadi 等人合寫的論文〈Examining the position and function of the daēnā- in Avesta and its connection with cistā-〉（本頁僅見摘要）則認為奇斯塔並非達埃納的分身，只是兩者功能重疊。
+
+死後迎接義人靈魂的少女是達埃納：《阿維斯陀》的〈哈多赫特·納斯克〉第2章裡，她自稱是義人自己的良知 (daēnā)；《萬迪達德》19.30 寫一位少女帶義人靈魂過欽瓦特橋，Darmesteter 註明她就是 Daēnā。中古波斯語書再加以鋪陳。本頁查到的奇斯塔文獻沒有這樣的情節。
+
+## 禱文中的位置
+
+《亞斯納》的呼請名單中，Chisti（善的宗教知識）與報償女神阿希 (Ashi)、正直 (Erethe) 等抽象神格排在一起。可見她屬於一組把德行與恩賜人格化的神靈。《萬迪達德》19.39 的呼請中，Chisti 與最純淨的 Chista 前後並列（英譯把 Chisti 一句放在方括號內）。
 
 ## 相關神祇
 
-- **Sraosha（斯羅沙）：** 聽從之神，奇斯塔在欽瓦特橋審判中的同伴
-- **Rashnu（拉什努）：** 公正之神，在天平上衡量死者行為
-- **Daena（黛娜）：** 類似奇斯塔的靈魂引導者，死後以女性形象向靈魂顯現
-- **Mithra（密特拉）：** 契約與光明之神，主管冥界審判的全過程
+- **達埃納：** 宗教與良知的神格，與奇斯塔關係最密切
+- **阿希：** 報償與福祿女神，禱文中並列
+- **密特拉：** 《亞什特》10 中由奇斯塔伴行
+- **拉什努：** 公正之神，在密特拉車駕另一側
 
 ## 出現在
 
-- Čistā Yašt（Yasht 16，《奇斯塔·耶什特》）
-- 《維迪夫達特》（Videvdad）——有關靈魂審判的章節
-- 瑣羅亞斯德教葬禮儀式經文
-- 《阿爾達維拉夫之書》（Ardā Wirāz Nāmag）中關於靈魂旅程的描述
+- 《亞什特》16
+- 《亞什特》10.126
+- 《亞斯納》的呼請禱文
+- 《萬迪達德》19.39
 
 ## 參考文獻
 
-- *Čistā Yašt*（Yasht 16），阿維斯塔語原文與英譯，J. Darmesteter 譯，Sacred Books of the East 系列
-- Mary Boyce, *A History of Zoroastrianism*, Vol. I: The Early Period, Brill, 1975
-- Albert F. de Jong, *Traditions of the Magi: Zoroastrianism in Greek and Latin Literature*, Brill, 1997
-- 伊藤義教《ゾロアスター教の神々》，筑摩書房
+- Darmesteter, James (trans.). Yašt 16 (Dēn Yašt)。[avesta.org](https://www.avesta.org/ka/yt16sbe.htm)
+- Darmesteter, James (trans.). Yašt 10.126。[avesta.org](https://www.avesta.org/ka/yt10sbe.htm)
+- 《亞斯納》英譯，[avesta.org](https://www.avesta.org/yasna/yasna.htm)
+- Kellens, Jean. "Čistā." *Encyclopaedia Iranica*。[條目](https://www.iranicaonline.org/articles/cista-and-cisti-avestan-derivatives-of-the-verb-cit-to-notice-to-understand)（僅見搜尋摘要，未讀全文）
+- Kellens, Jean. "Dēn Yašt." *Encyclopaedia Iranica*。[條目](https://www.iranicaonline.org/?p=8261)（僅見搜尋摘要，未讀全文）
+- Shafiei Mohamadabadi, Fahimeh, Zohreh Zarshenas and Farzaneh Goshtasb. "Examining the position and function of the daēnā- in Avesta and its connection with cistā-." *Language Studies* 17, no. 2。[摘要頁](https://languagestudy.ihcs.ac.ir/article_9523_en.html)（僅見摘要，未讀全文）
+- 《哈多赫特·納斯克》(Hādōkht Nask) 第2章英譯，[avesta.org](https://avesta.org/fragment/hsbe.htm)
+- 《萬迪達德》19.30、19.39，Darmesteter 譯及注，[avesta.org](https://www.avesta.org/vendidad/vd19sbe.htm)
