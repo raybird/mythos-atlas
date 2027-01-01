@@ -3,6 +3,7 @@
 
 Usage（在主目錄執行）:
   python3 scripts/auto_branch.py start  enrich|analysis
+  python3 scripts/auto_branch.py check  enrich             只核對查證紀錄，不提交
   python3 scripts/auto_branch.py submit enrich|analysis
   python3 scripts/auto_branch.py finish enrich|analysis
 
@@ -11,13 +12,21 @@ Usage（在主目錄執行）:
 """
 
 import datetime
+import html
+import http.client
 import json
 import os
 import re
 import subprocess
 import sys
 import time
+import unicodedata
+import urllib.parse
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+
+from page_meta import REF_HEADING, split_frontmatter
 
 ROOT = Path(__file__).resolve().parent.parent
 SPACE = Path(os.environ.get('MYTHOS_WORKSPACE') or ROOT.parent.parent)
@@ -29,6 +38,10 @@ MAX_ATTEMPTS = 2      # 同一頁沒有結論時最多試幾次
 MAX_MINUTES = 50      # Wukong 在 60 分鐘強制中止回合，留時間收尾
 MIN_SOURCES = 2
 MIN_CHECKS = 5
+MAX_SENTENCES = 3     # 一項查證最多涵蓋幾句，避免整段貼上充數
+MAX_NOTES = 3         # 不需要來源的說明句上限，一項一句
+# 搜尋結果頁會回顯查詢字，本庫的舊頁也不能當自己的來源
+NOT_SOURCE = re.compile(r'[?&](q|query|search|s)=|raybird/mythos-atlas', re.I)
 MIN_ADDED = 300       # 加深既有文章至少新增的中文字數
 # build_indexes 會改寫的檔案；執行者自己先跑過也沒關係，submit 一律還原後重產
 GENERATED = re.compile(r'(?:.+/)?README\.md|analysis-index\.md|metadata\.json|stats/verification\.md')
@@ -145,16 +158,135 @@ def check_record(state):
     checks = rec.get('checks')
     if not isinstance(checks, list) or not all(isinstance(c, dict) for c in checks):
         raise Stop('擋下：checks 要是清單，每一項是含 claim／url／quote／ok 的物件')
+    for c in checks:      # null、數字、清單一律當成沒填
+        for k in ('claim', 'url', 'quote', 'note'):
+            c[k] = c[k].strip() if isinstance(c.get(k), str) else ''
+    notes = [c for c in checks if c['note'] and not c['url'] and not c['quote']]
+    sourced = [c for c in checks if c not in notes]
     for i, c in enumerate(checks, 1):
-        if c.get('ok') is not True or not str(c.get('claim', '')).strip() or not str(c.get('quote', '')).strip() \
-                or not re.match(r'https?://', str(c.get('url', ''))):
-            bad.append(f'checks 第 {i} 項不符，或缺 claim／url／quote')
-    if len(checks) < MIN_CHECKS:
-        bad.append(f'checks 至少要 {MIN_CHECKS} 項')
-    if len({str(c.get('url')) for c in checks}) < MIN_SOURCES:
-        bad.append(f'checks 要有至少 {MIN_SOURCES} 個開到內文的網址')
+        if c.get('ok') is not True or not str(c.get('claim', '')).strip():
+            bad.append(f'checks 第 {i} 項不符，或缺 claim')
+        elif c in sourced and (not str(c.get('quote', '')).strip() or not re.match(r'https?://', str(c.get('url', '')))):
+            bad.append(f'checks 第 {i} 項缺 url 或 quote')
+        elif c in sourced and NOT_SOURCE.search(c['url']):
+            bad.append(f'checks 第 {i} 項的網址是搜尋結果頁或本庫自己，要換成來源頁')
+    if len(notes) > MAX_NOTES:
+        bad.append(f'note 項最多 {MAX_NOTES} 項，其餘要有來源')
     if bad:
         raise Stop('擋下：' + '；'.join(bad))
+    page = (Path(state['worktree']) / state['page']).read_text(encoding='utf-8')
+    bad += check_coverage(page, checks)
+    if any(sum(squash(s) in squash(c['claim']) for s in sentences(page)) > 1 for c in notes):
+        bad.append('note 項一項只能有一句')
+    check_sources(sourced)
+    Path(state['record']).write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding='utf-8')
+    for i, c in enumerate(checks, 1):
+        if c.get('quote_found') is False:
+            bad.append(f'checks 第 {i} 項的原句不在 {c["url"]}：「{c["quote"][:80]}」')
+        elif c in sourced and c['quote_found'] is None:
+            print(f'注意：腳本打不開 {c["url"]}，第 {i} 項由人核對')
+    confirmed = [c for c in sourced if c['quote_found']]
+    unread = [c for c in sourced if c['quote_found'] is None]
+    if len(unread) * 3 > len(sourced):
+        bad.append(f'腳本打不開的項目有 {len(unread)} 項，超過三分之一，要換來源')
+    if len(confirmed) < MIN_CHECKS:
+        bad.append(f'腳本核對得到原句的項目至少要 {MIN_CHECKS} 項，目前 {len(confirmed)}')
+    if len({c['url'] for c in confirmed}) < MIN_SOURCES:
+        bad.append(f'腳本核對得到原句的網址至少要 {MIN_SOURCES} 個')
+    if bad:
+        raise Stop('擋下：\n' + '\n'.join(bad))
+
+
+def squash(text):
+    """去掉標點、空白與大小寫差異，只比文字。"""
+    text = re.sub(r'\]\((?:[^()\n]|\([^()\n]*\))*\)', ']', text.replace('\\', ''))      # Markdown 連結只留文字
+    text = re.sub(r'\[\s*\d{1,3}\s*\]', '', text)      # 註腳編號
+    return re.sub(r'[\W_]+', '', unicodedata.normalize('NFKC', text).lower())
+
+
+def sentences(page):
+    """正文要逐句查證的句子：不含 frontmatter、標題、書目與太短的片段。"""
+    body = split_frontmatter(page)[1]
+    out, skip = [], 0      # skip：書目標題的層級，底下的小標題也算書目
+    for line in body.splitlines():
+        if line.startswith('#'):
+            level = len(line) - len(line.lstrip('#'))
+            if REF_HEADING.match(line) or '延伸閱讀' in line:
+                skip = level
+            elif level <= skip:
+                skip = 0
+            continue
+        if skip:
+            continue
+        out += [s.strip() for s in re.split(r'(?<=[。！？])|\|', line) if count_han(s) >= 8]
+    return out
+
+
+def fetch(url):
+    """回傳 (網頁文字, 是否完整)；打不開或不是文字頁時文字為 None。"""
+    try:
+        safe = urllib.parse.quote(url, safe="%/:=&?~#+!$,;'@()*[]")
+        req = urllib.request.Request(safe, headers={'User-Agent': 'quote-check/1.0'})
+        raw, whole, limit = b'', False, time.monotonic() + 40
+        with urllib.request.urlopen(req, timeout=20) as r:
+            if r.status != 200 or not re.match(r'text/|application/xhtml', r.headers.get_content_type()):
+                return None, False
+            while len(raw) < 5_000_000 and time.monotonic() < limit:
+                part = r.read1(65536)
+                if not part:
+                    whole = True
+                    break
+                raw += part
+            meta = re.search(rb'<meta[^>]+charset=["\']?([\w-]+)', raw[:4096], re.I)
+            charset = r.headers.get_content_charset() or (meta and meta.group(1).decode()) or 'utf-8'
+        text = raw.decode(charset, 'replace')
+    except (OSError, ValueError, LookupError, http.client.HTTPException):
+        return None, False
+    text = re.sub(r'<(script|style)\b.*?</\1\s*>', ' ', text, flags=re.S | re.I)
+    return squash(html.unescape(re.sub(r'<[^>]+>', ' ', text))), whole
+
+
+def weight(text):
+    """中日韓一個字約抵三個字母。"""
+    return sum(3 if c >= '\u2e80' else 1 for c in text)
+
+
+def quote_found(quote, text):
+    """省略號隔開的每一段都要夠長，而且都在網頁上。"""
+    parts = [p for p in (squash(x) for x in re.split(r'\.(?:\s*\.){2,}|[…⋯]+', quote)) if p]
+    if sum(map(weight, parts)) < 12 or any(weight(p) < 10 for p in parts):
+        return False
+    return all(p in text for p in parts)
+
+
+def check_sources(checks):
+    """自己打開網址比對原句，結果寫回各項的 quote_found：true／false／null（打不開或沒拿到完整內文）。"""
+    urls = sorted({c['url'] for c in checks})
+    with ThreadPoolExecutor(8) as pool:
+        pages = dict(zip(urls, pool.map(fetch, urls)))
+    for c in checks:
+        text, whole = pages[c['url']]
+        found = text is not None and quote_found(c['quote'], text)
+        # 驗證頁、空白頁、只讀到一半的長頁：找不到不代表原句是編的
+        c['quote_found'] = True if found else None if text is None or not whole or len(text) < 400 else False
+
+
+def check_coverage(page, checks):
+    """正文每一句都要原樣出現在某一項的 claim。"""
+    wanted = sentences(page)
+    claims = [squash(c['claim']) for c in checks]
+    bad = [f'正文沒有對應的查證項目：「{s}」' for s in wanted if not any(squash(s) in c for c in claims)]
+    for i, c in enumerate(claims, 1):
+        if sum(squash(s) in c for s in wanted) > MAX_SENTENCES:
+            bad.append(f'checks 第 {i} 項涵蓋超過 {MAX_SENTENCES} 句，要拆開')
+    return bad
+
+
+def check(kind):
+    if kind != 'enrich':
+        raise Stop('分析文章沒有查證紀錄，不需要 check')
+    check_record(load_state(kind))
+    print('OK 每一句都有查證項目，打得開的網頁都找得到原句')
 
 
 def count_han(text):
@@ -263,11 +395,11 @@ def remote_sha(branch):
 
 
 def main(argv):
-    if len(argv) != 2 or argv[0] not in ('start', 'submit', 'finish') or argv[1] not in ('enrich', 'analysis'):
+    if len(argv) != 2 or argv[0] not in ('start', 'check', 'submit', 'finish') or argv[1] not in ('enrich', 'analysis'):
         print(__doc__)
         return 2
     try:
-        {'start': start, 'submit': submit, 'finish': finish}[argv[0]](argv[1])
+        {'start': start, 'check': check, 'submit': submit, 'finish': finish}[argv[0]](argv[1])
     except Stop as e:
         print(e)
         return 1
