@@ -48606,5 +48606,56 @@
    "埃克豪特關於 Con 詞根只是名稱觀察（頁面已註明）"
   ],
   "batch": "AF-incan-2027-01-01"
+ },
+ {
+  "file": "cultures/hittite/stories/elkunirsa-ashertu.md",
+  "verdict": "fixed",
+  "reason": "Wukong 深化試跑（auto/enrich-20270101-165023）的改寫把 Hoffner 前後兩版譯文混用，另有無關的對應與未讀書目；依 Hoffner 1965 全文與 Ayali-Darshan 2026 重寫。H1 原稱「迦南－西臺神話三角」無依據，改為兩位主角名。",
+  "replacement": "",
+  "errors_found": [
+   "阿舍爾圖化為貓頭鷹追擊風暴神",
+   "「atšašu」為胡里安語貓頭鷹",
+   "艾爾庫尼爾沙召來風暴神質問、阿舍爾圖偽造攻擊",
+   "風暴神拒絕時的道德宣言（無此引文）",
+   "漏掉艾爾庫尼爾沙要風暴神羞辱阿舍爾圖、女神偷聽示警、冥界與復原",
+   "泥板編號 KBo 12.2",
+   "希拉、赫拉克勒斯、雅典娜等對應"
+  ],
+  "refs": [
+   {
+    "ref": "Hoffner 1965, The Elkunirsa Myth Reconsidered, RHA 23/76, 5–16",
+    "status": "開頁確認內容",
+    "url": "https://www.persee.fr/doc/rhita_0080-2603_1965_num_23_76_1194"
+   },
+   {
+    "ref": "Ayali-Darshan 2026, Religions 17, 675",
+    "status": "開頁確認內容",
+    "url": "https://doi.org/10.3390/rel17060675"
+   },
+   {
+    "ref": "Hoffner, Hittite Myths, 1990",
+    "status": "未見原書，譯文據網站摘錄",
+    "url": "https://sapiru.wordpress.com/2023/06/18/the-elkunirsa-myth/"
+   },
+   {
+    "ref": "Beckman, Hittite Myths, 1991",
+    "status": "removed：作者應為 Hoffner，Beckman 是編者",
+    "url": ""
+   },
+   {
+    "ref": "Haas, Geschichte der hethitischen Religion, 1994",
+    "status": "removed：未讀",
+    "url": ""
+   },
+   {
+    "ref": "Smith, The Ugaritic Baal Cycle, 1994",
+    "status": "removed：未讀",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "情節五與警告的內容依網站摘錄的《Hittite Myths》譯文，未與原書核對"
+  ],
+  "batch": "AG-hittite-2027-01-02"
  }
 ]

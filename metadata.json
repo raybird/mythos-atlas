@@ -1758,7 +1758,7 @@
 {"path": "cultures/hittite/index.md", "title": "赫梯神話 (Hittite/Hurrian Mythology)", "type": "culture", "culture": "hittite", "layer": "sourced", "verification": "partial", "verified_on": "2027-01-01"},
 {"path": "cultures/hittite/stories/anitta-hattusa-curse.md", "title": "安尼塔與哈圖沙的詛咒：毀城者的誓言與城市的復活", "type": "story", "culture": "hittite", "layer": "sourced", "verification": "unverified"},
 {"path": "cultures/hittite/stories/appu-and-sons.md", "title": "阿普的兩個兒子：西臺的約伯記", "type": "story", "culture": "hittite", "layer": "sourced", "verification": "unverified"},
-{"path": "cultures/hittite/stories/elkunirsa-ashertu.md", "title": "艾爾庫尼爾沙與阿舍爾圖——迦南－西臺神話三角", "type": "story", "culture": "hittite", "layer": "sourced", "verification": "suspect"},
+{"path": "cultures/hittite/stories/elkunirsa-ashertu.md", "title": "艾爾庫尼爾沙與阿舍爾圖（Elkunirša and Ašertu）", "type": "story", "culture": "hittite", "layer": "sourced", "verification": "partial", "verified_on": "2027-01-02"},
 {"path": "cultures/hittite/stories/golden-egg-hupasiyas.md", "title": "太陽女神的金牛之夢（CTH 264）— 西臺農業占卜神話", "type": "story", "culture": "hittite", "layer": "sourced", "verification": "suspect"},
 {"path": "cultures/hittite/stories/gurparanzahu-archery-tale.md", "title": "古爾帕蘭扎胡的箭術試煉", "type": "story", "culture": "hittite", "layer": "sourced", "verification": "unverified"},
 {"path": "cultures/hittite/stories/hattusili-iii-apology.md", "title": "哈圖西里三世自辯書：伊什塔爾的夢與王權的神聖裁決（The Apology of Ḫattušili III）", "type": "story", "culture": "hittite", "layer": "sourced", "verification": "unverified"},

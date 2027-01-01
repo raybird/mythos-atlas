@@ -5,7 +5,7 @@
 |------|------|------|
 | [anitta-hattusa-curse](anitta-hattusa-curse.md) | 安尼塔與哈圖沙的詛咒：毀城者的誓言與城市的復活 | 未查證 |
 | [appu-and-sons](appu-and-sons.md) | 阿普的兩個兒子：西臺的約伯記 | 未查證 |
-| [elkunirsa-ashertu](elkunirsa-ashertu.md) | 艾爾庫尼爾沙與阿舍爾圖——迦南－西臺神話三角 | 可疑 |
+| [elkunirsa-ashertu](elkunirsa-ashertu.md) | 艾爾庫尼爾沙與阿舍爾圖（Elkunirša and Ašertu） | 部分查證 |
 | [golden-egg-hupasiyas](golden-egg-hupasiyas.md) | 太陽女神的金牛之夢（CTH 264）— 西臺農業占卜神話 | 可疑 |
 | [gurparanzahu-archery-tale](gurparanzahu-archery-tale.md) | 古爾帕蘭扎胡的箭術試煉 | 未查證 |
 | [hattusili-iii-apology](hattusili-iii-apology.md) | 哈圖西里三世自辯書：伊什塔爾的夢與王權的神聖裁決（The Apology of Ḫattušili III） | 未查證 |
