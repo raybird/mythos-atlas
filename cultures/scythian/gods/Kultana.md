@@ -2,7 +2,7 @@
 type: god
 culture: scythian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Kultana — 斯基泰月神
 

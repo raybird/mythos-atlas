@@ -2,7 +2,7 @@
 type: story
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Ogun 與棕櫚酒 (Ogun and the Palm Wine)
 

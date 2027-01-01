@@ -2,7 +2,7 @@
 type: story
 culture: mongolian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Erlik 的審判 — 靈魂死後的地下之旅
 

@@ -2,7 +2,7 @@
 type: story
 culture: aboriginal
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Kirrkirr 與月亮——丁狗與天體之爭
 

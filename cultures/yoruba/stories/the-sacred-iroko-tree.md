@@ -2,7 +2,7 @@
 type: story
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 聖伊羅科樹的傳說 (Itàn Igbo Iroko)
 

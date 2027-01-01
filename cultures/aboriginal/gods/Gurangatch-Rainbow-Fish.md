@@ -2,7 +2,7 @@
 type: god
 culture: aboriginal
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Gurangatch — 彩虹魚與水界祖先
 

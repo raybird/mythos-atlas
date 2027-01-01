@@ -2,7 +2,7 @@
 type: god
 culture: nubian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Anuket（阿努凱特）— 尼羅河急流的守護者
 

@@ -2,7 +2,7 @@
 type: story
 culture: mongolian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 不兒罕山的誓言 — 成吉思汗與 Tengri 的神聖締約
 

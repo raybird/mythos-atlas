@@ -2,7 +2,7 @@
 type: story
 culture: mapuche
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 科皮烏埃花——馬普切的永恆之戀
 

@@ -2,7 +2,7 @@
 type: god
 culture: tibetan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 辛饒米沃 — 苯教的創始人與覺者
 

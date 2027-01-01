@@ -2,7 +2,7 @@
 type: story
 culture: mapuche
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 第一位馬奇——馬普切薩滿的起源
 

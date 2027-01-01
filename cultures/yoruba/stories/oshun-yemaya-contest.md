@@ -2,7 +2,7 @@
 type: story
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 奧順與葉瑪雅的競賽 (Oshun and Yemaya's Contest)
 

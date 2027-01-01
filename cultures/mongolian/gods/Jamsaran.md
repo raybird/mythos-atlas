@@ -2,7 +2,7 @@
 type: god
 culture: mongolian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Jamsaran（賈姆薩蘭）— 蒙古瘟疫與疾病之神
 

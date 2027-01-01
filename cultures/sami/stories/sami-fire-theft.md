@@ -2,7 +2,7 @@
 type: story
 culture: sami
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 薩米盜火傳說 — 弱小少年與巨人的火種
 

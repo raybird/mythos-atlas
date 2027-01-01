@@ -2,7 +2,7 @@
 type: story
 culture: indigenous-americas
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 雷夢之人：嘿約卡的反向智慧
 

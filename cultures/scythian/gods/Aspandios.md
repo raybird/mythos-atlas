@@ -2,7 +2,7 @@
 type: god
 culture: scythian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Aspandios — 雷電戰神
 

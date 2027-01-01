@@ -2,7 +2,7 @@
 type: story
 culture: tupi-guarani
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 金屬之主 Kandire 的誤會 (The Kandire Misunderstanding) — 「會煉鐵的祖先」如何變成一個神話
 

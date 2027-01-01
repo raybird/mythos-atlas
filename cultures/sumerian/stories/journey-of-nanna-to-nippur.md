@@ -2,7 +2,7 @@
 type: story
 culture: sumerian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 南那赴尼普爾——月亮神的求婚之旅
 

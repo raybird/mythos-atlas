@@ -2,7 +2,7 @@
 type: god
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 奧里沙・奧納 (Ọ̀rìṣà Ọ̀nà)
 

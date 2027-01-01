@@ -2,7 +2,7 @@
 type: god
 culture: mayan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Itzamna (伊薩姆納) — 瑪雅至高創世神
 

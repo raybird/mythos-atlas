@@ -2,7 +2,7 @@
 type: story
 culture: caucasian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 薩法的爐灶與誓言 — 納爾特的契約之神
 

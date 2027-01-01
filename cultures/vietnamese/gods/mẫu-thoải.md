@@ -2,7 +2,7 @@
 type: god
 culture: vietnamese
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Mẫu Thoải（水母／河川之母）
 

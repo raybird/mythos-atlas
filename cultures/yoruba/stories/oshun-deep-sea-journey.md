@@ -2,7 +2,7 @@
 type: story
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 奧順的深海之旅 (Oshun's Journey to the Bottom of the Sea)
 

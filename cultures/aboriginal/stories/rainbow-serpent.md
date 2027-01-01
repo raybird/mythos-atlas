@@ -2,7 +2,7 @@
 type: story
 culture: aboriginal
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 彩虹蛇的行走 — 澳洲地形的創造
 

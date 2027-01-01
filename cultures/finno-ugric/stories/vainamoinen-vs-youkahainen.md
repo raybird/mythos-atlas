@@ -2,7 +2,7 @@
 type: story
 culture: finno-ugric
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 維納莫伊寧與尤卡海寧的魔法之戰
 

@@ -2,7 +2,7 @@
 type: story
 culture: dacian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Kogaionon 聖山的奧秘 (The Mystery of Mount Kogaionon)
 

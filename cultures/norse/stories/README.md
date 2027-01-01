@@ -12,7 +12,7 @@
 | [sigyn-loki-punishment](sigyn-loki-punishment.md) | 洛基的懲罰與西格恩的堅守 (Loki's Punishment and Sigyn) | 未查證 |
 | [skirnir-gerd-freyr-love](skirnir-gerd-freyr-love.md) | 斯基爾尼爾的使命——弗雷與蓋爾德的婚戀 | 未查證 |
 | [thrymskvida](thrymskvida.md) | 索爾的婚禮——巨人斯瑞姆偷走妙爾尼爾 | 未查證 |
-| [vafthrudnir-wisdom-contest](vafthrudnir-wisdom-contest.md) | 瓦夫蘇魯尼爾的智慧賭局 (The Lay of Vafþrúðnir) | 未查證 |
+| [vafthrudnir-wisdom-contest](vafthrudnir-wisdom-contest.md) | 瓦夫蘇魯尼爾的智慧賭局 (The Lay of Vafþrúðnir) | 可疑 |
 | [亞薩與華納眾神之戰](亞薩與華納眾神之戰.md) | 亞薩與華納眾神之戰 (The Æsir–Vanir War) | 未查證 |
 | [伊登的蘋果與夏基的綁架](伊登的蘋果與夏基的綁架.md) | 伊登的蘋果與夏基的綁架 (The Abduction of Iðunn) | 部分查證 |
 | [吉爾菲的幻覺](吉爾菲的幻覺.md) | 吉爾菲的幻覺：阿斯嘉特宮殿中的宇宙問答 | 未查證 |

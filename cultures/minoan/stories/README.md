@@ -11,7 +11,7 @@
 | [cretan-tomb-of-zeus](cretan-tomb-of-zeus.md) | 克里特的宙斯之墓 — 一位會死的眾神之王 | 未查證 |
 | [daedalus-and-icarus](daedalus-and-icarus.md) | 代達洛斯與伊卡洛斯——迷宮的建造與逃脫 | 未查證 |
 | [daedalus-labyrinth](daedalus-labyrinth.md) | 代達羅斯與迷宮的建造 (Daedalus and the Construction of the Labyrinth) | 未查證 |
-| [dionysus-honey-crete](dionysus-honey-crete.md) | 狄俄尼索斯在克里特的蜜之發現 (Dionysus and the Discovery of Honey on Crete) | 未查證 |
+| [dionysus-honey-crete](dionysus-honey-crete.md) | 狄俄尼索斯在克里特的蜜之發現 (Dionysus and the Discovery of Honey on Crete) | 可疑 |
 | [epimenides-sleep-cretan-lie](epimenides-sleep-cretan-lie.md) | 厄庇美尼德斯的長眠——克里特洞穴、說謊者悖論與時間的異鄉 | 未查證 |
 | [europa-and-the-bull](europa-and-the-bull.md) | 歐羅巴與公牛——從腓尼基到克里特的文明轉移 | 未查證 |
 | [geranos-crane-dance](geranos-crane-dance.md) | 起鶴之舞：忒修斯在提洛島重演迷宮 (The Geranos: The Crane Dance at Delos) | 未查證 |

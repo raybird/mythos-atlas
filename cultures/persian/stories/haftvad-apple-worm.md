@@ -2,7 +2,7 @@
 type: story
 culture: persian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 哈夫瓦德與蘋果蟲：國運之蟲的興亡 (Haftvād and the Apple Worm / The Rise and Fall of the Fortune-Worm)
 

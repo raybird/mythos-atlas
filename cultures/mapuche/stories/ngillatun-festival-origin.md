@@ -2,7 +2,7 @@
 type: story
 culture: mapuche
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Ngillatun 的起源：自天而降的大祈願祭
 

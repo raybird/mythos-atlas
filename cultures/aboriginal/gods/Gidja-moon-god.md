@@ -2,7 +2,7 @@
 type: god
 culture: aboriginal
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Gidja（吉賈）— 月之男神：死而復生的夜燈
 

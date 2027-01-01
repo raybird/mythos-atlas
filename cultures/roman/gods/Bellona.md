@@ -2,7 +2,7 @@
 type: god
 culture: roman
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Bellona — 羅馬戰爭女神
 

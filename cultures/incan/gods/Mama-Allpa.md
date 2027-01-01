@@ -2,7 +2,7 @@
 type: god
 culture: incan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 瑪瑪·阿爾帕 (Mama Allpa) — 印加大地耕作女神
 

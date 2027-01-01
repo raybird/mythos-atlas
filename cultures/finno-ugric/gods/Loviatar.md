@@ -2,7 +2,7 @@
 type: god
 culture: finno-ugric
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Loviatar（洛薇亞塔爾）
 

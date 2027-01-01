@@ -2,7 +2,7 @@
 type: god
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Ìyámi Àgbá (Ìyá Mọjága / The Great Mother)
 

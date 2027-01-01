@@ -2,7 +2,7 @@
 type: god
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 阿格莫 (Agèmò / The Chameleon Trickster Fly)
 

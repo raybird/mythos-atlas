@@ -2,7 +2,7 @@
 type: story
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 奧順帶眾神降臨人間 (Oshun Brings the Orishas to Earth)
 

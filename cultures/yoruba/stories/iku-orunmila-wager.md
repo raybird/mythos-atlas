@@ -2,7 +2,7 @@
 type: story
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Iku 與 Orunmila 的賭約 (Iku and Orunmila's Wager)
 

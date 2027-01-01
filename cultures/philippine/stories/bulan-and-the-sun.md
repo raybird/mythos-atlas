@@ -2,7 +2,7 @@
 type: story
 culture: philippine
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Bulan 與太陽神的追逐：晝夜與月相的起源 (Bulan and the Sun God: The Origin of Day, Night and the Moon)
 

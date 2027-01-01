@@ -2,7 +2,7 @@
 type: story
 culture: slavic
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 庫帕拉與科斯特羅馬：溺亡雙生的禁忌之愛
 

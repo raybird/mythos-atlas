@@ -2,7 +2,7 @@
 type: story
 culture: incan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Inti Raymi 的起源——太陽歸來的儀式
 

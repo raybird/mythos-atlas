@@ -7,7 +7,7 @@
 | [Gesar](Gesar.md) | 格薩爾王 — 西藏史詩英雄與戰神 | 未查證 |
 | [Nyenchen-Thanglha](Nyenchen-Thanglha.md) | 念青唐古拉（gNyan chen Thang lha） | 部分查證 |
 | [Padmasambhava](Padmasambhava.md) | 蓮花生大士（Padmasambhava） | 部分查證 |
-| [Shenrab-Miwo](Shenrab-Miwo.md) | 辛饒米沃 — 苯教的創始人與覺者 | 未查證 |
+| [Shenrab-Miwo](Shenrab-Miwo.md) | 辛饒米沃 — 苯教的創始人與覺者 | 可疑 |
 | [Tara](Tara.md) | 度母 — 西藏佛教的救度女神 | 未查證 |
 | [Tibetan-Pantheon](Tibetan-Pantheon.md) | 西藏神靈體系：本教與佛教融合 | 未查證 |
 | [Twelve-Tenma](Twelve-Tenma.md) | 十二丹瑪（Twelve Tenma / bstan-ma bcu-gnyis）— 西藏的地母護法女神 | 未查證 |

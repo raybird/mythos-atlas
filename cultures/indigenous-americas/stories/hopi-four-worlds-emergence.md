@@ -2,7 +2,7 @@
 type: story
 culture: indigenous-americas
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 霍皮四個世界的湧現 — 從黑暗到多彩世界
 

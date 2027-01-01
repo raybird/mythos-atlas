@@ -2,7 +2,7 @@
 type: story
 culture: philippine
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 火的起源：菲律賓神話的火之謎
 

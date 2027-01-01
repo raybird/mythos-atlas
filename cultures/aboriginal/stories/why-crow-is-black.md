@@ -2,7 +2,7 @@
 type: story
 culture: aboriginal
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 烏鴉為何是黑色的 — 夢境時間的道德寓言
 

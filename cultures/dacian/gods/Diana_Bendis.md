@@ -2,7 +2,7 @@
 type: god
 culture: dacian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Diana（戴安娜-本狄斯）
 

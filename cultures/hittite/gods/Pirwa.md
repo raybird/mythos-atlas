@@ -2,7 +2,7 @@
 type: god
 culture: hittite
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Pirwa (皮爾瓦) — 胡里安戰神與西臺軍事守護神
 

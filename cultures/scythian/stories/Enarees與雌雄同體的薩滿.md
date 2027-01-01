@@ -2,7 +2,7 @@
 type: story
 culture: scythian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Enarees 與雌雄同體的薩滿
 

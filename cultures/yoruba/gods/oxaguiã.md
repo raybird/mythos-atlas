@@ -2,7 +2,7 @@
 type: god
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 奧夏吉昂 (Ọ̀ṣángó / Oxaguiã)
 

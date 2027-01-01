@@ -2,7 +2,7 @@
 type: story
 culture: hittite
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 蛇與鷹（The Snake and the Eagle）
 

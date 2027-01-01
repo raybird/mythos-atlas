@@ -2,7 +2,7 @@
 type: story
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 奧博尼社的起源 (The Origin of the Ogboni Society)
 

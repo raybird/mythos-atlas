@@ -23,6 +23,6 @@
 | [rata-and-the-great-canoe](rata-and-the-great-canoe.md) | Rātā 與巨舟 — 森林之神的報恩與儀式之禮 | 未查證 |
 | [rona-moon](rona-moon.md) | Rona 與月亮——被綁架的女人與月蝕的起源 | 未查證 |
 | [tane-retrieves-knowledge](tane-retrieves-knowledge.md) | Tāne 取回三籃知識 — 毛利知識起源神話 | 部分查證 |
-| [tawhirimaea-aftermath](tawhirimaea-aftermath.md) | 天空之淚 — Tāwhirimātea 的風暴餘波 | 未查證 |
+| [tawhirimaea-aftermath](tawhirimaea-aftermath.md) | 天空之淚 — Tāwhirimātea 的風暴餘波 | 可疑 |
 | [te-kore-te-po-te-ao](te-kore-te-po-te-ao.md) | 從虛空到光明——Te Kore、Te Pō 與 Te Ao Mārama 的宇宙演化 | 未查證 |
 <!-- INDEX_END -->

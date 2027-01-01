@@ -2,7 +2,7 @@
 type: story
 culture: hittite
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 月神墜落——卡什庫的隕落神話
 

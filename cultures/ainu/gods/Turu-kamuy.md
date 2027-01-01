@@ -2,7 +2,7 @@
 type: god
 culture: ainu
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Turu-kamuy — 蛇神與疾病之主
 

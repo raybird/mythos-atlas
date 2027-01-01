@@ -2,7 +2,7 @@
 type: god
 culture: philippine
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Tala — 星辰之女神
 

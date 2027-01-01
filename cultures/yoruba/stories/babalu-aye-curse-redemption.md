@@ -2,7 +2,7 @@
 type: story
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 巴巴魯・艾耶：被遺棄者的詛咒與重生 (Babalú-Ayé: The Curse and Redemption of the Outcast)
 

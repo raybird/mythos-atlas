@@ -11,7 +11,7 @@
 | [Dhu-al-Shara](Dhu-al-Shara.md) | Dhu al-Shara（祖·沙拉／杜沙雷斯） | 未查證 |
 | [Hubal](Hubal.md) | 胡巴勒 (Hubal / هبل) | 部分查證 |
 | [Ilmaqah](Ilmaqah.md) | 伊勒瑪卡赫 (ʾAlmaqah / المقه) | 部分查證 |
-| [Jinn](Jinn.md) | 精靈 Jinn (جنّ) — 賈希利亞的沙漠神靈族群 | 未查證 |
+| [Jinn](Jinn.md) | 精靈 Jinn (جنّ) — 賈希利亞的沙漠神靈族群 | 可疑 |
 | [Manaf](Manaf.md) | 馬納夫 (Manaf / مناف) | 未查證 |
 | [Manat](Manat.md) | 瑪納特 (Manāt / مناة) | 已查證 |
 | [Nasr](Nasr.md) | 奈斯爾 (Nasr / نسر) | 已查證 |
@@ -24,6 +24,6 @@
 | [Wadd](Wadd.md) | 瓦德 (Wadd / ود) | 部分查證 |
 | [Yaghuth](Yaghuth.md) | 雅吾斯 (Yaghūth / يغوث) | 部分查證 |
 | [Yauq](Yauq.md) | Ya'uq (يَعُوق) | 已查證 |
-| [al-qaum](al-qaum.md) | Al-Qaum (阿爾·考姆) — 納巴泰的戰爭之夜神、商旅守護者 | 未查證 |
+| [al-qaum](al-qaum.md) | Al-Qaum (阿爾·考姆) — 納巴泰的戰爭之夜神、商旅守護者 | 可疑 |
 | [庫札Quzah](庫札Quzah.md) | 庫札 (Quzah／قُزَح) | 未查證 |
 <!-- INDEX_END -->

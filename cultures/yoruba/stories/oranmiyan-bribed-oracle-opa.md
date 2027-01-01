@@ -2,7 +2,7 @@
 type: story
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 被買通的神諭：Ọpá Ọ̀rànmíyàn 王杖與放逐之碑（The Suborned Oracle and the Staff of Ọ̀rànmíyàn）
 

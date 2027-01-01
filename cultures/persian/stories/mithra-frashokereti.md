@@ -2,7 +2,7 @@
 type: story
 culture: persian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 密特拉在最終更新中的角色 (Mithra and the Frashokereti)
 

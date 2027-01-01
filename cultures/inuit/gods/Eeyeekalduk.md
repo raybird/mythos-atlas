@@ -2,7 +2,7 @@
 type: god
 culture: inuit
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 伊伊卡爾德克 (Eeyeekalduk)
 

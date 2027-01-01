@@ -2,7 +2,7 @@
 type: story
 culture: sumerian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 宁加爾與監獄的起源 (Nungal and the Origin of the Prison)
 

@@ -2,7 +2,7 @@
 type: god
 culture: etruscan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Morta（莫爾塔）— 死亡與審判女神
 

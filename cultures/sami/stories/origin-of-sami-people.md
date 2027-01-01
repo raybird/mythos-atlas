@@ -2,7 +2,7 @@
 type: story
 culture: sami
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 薩米民族的起源 (Sámide árbedálki / The Origin of the Sami People)
 

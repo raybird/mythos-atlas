@@ -2,7 +2,7 @@
 type: story
 culture: sumerian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 恩基與恩利爾的神聖抽籤
 

@@ -2,7 +2,7 @@
 type: story
 culture: nubian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 阿佩德馬克選擇首位國王：庫什王權的神聖起源
 

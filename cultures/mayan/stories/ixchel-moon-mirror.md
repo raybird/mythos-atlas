@@ -2,7 +2,7 @@
 type: story
 culture: mayan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 伊希切爾的月光寶鏡 (Ix Chel's Moon Mirror)
 

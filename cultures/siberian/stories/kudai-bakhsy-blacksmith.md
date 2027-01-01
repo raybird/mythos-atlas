@@ -2,7 +2,7 @@
 type: story
 culture: siberian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 雅庫特第一位鐵匠：庫代巴赫西 (Kudai-bakhsy)
 

@@ -2,7 +2,7 @@
 type: story
 culture: mayan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 球戲之起源：眾神的競技場
 

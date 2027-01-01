@@ -2,7 +2,7 @@
 type: story
 culture: sami
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 霍拉加勒斯的雷鳴——春季的解放 (Horagalles' Thunder: Liberation of Spring)
 

@@ -2,7 +2,7 @@
 type: story
 culture: phoenician
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 巴力戰巨蛇洛坦 (Baal's Combat with the Serpent Lotan)
 

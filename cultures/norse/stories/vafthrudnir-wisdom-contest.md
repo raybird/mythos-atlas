@@ -2,7 +2,7 @@
 type: story
 culture: norse
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 瓦夫蘇魯尼爾的智慧賭局 (The Lay of Vafþrúðnir)
 

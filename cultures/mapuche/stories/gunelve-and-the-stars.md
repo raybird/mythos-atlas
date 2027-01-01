@@ -2,7 +2,7 @@
 type: story
 culture: mapuche
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 古涅爾維與獵人的黎明 (Güñelve and the Hunter's Dawn)
 

@@ -2,7 +2,7 @@
 type: god
 culture: mayan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 伊克斯·切爾 (Ix Chel / Ixchel)
 

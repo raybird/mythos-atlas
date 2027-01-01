@@ -2,7 +2,7 @@
 type: story
 culture: indigenous-americas
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 伊克托米與巨石——平原騙子神的傲慢教訓
 

@@ -2,7 +2,7 @@
 type: story
 culture: nubian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 阿佩德馬克與阿梅塞米的神聖婚禮：麥羅埃獅神與月神的結合
 

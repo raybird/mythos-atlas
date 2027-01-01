@@ -2,7 +2,7 @@
 type: god
 culture: sumerian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Lisin — 瘟疫、眼淚與疾病之神
 

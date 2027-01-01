@@ -2,7 +2,7 @@
 type: story
 culture: tibetan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 斯蓉瑪 — 獅面護法女的誕生
 

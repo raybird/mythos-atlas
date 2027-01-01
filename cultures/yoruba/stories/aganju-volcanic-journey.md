@@ -2,7 +2,7 @@
 type: story
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 阿甘朱的火山之旅 (Aganju's Volcanic Journey)
 

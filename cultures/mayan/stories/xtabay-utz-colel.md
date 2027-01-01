@@ -2,7 +2,7 @@
 type: story
 culture: mayan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 什塔拜與烏茲科萊爾的傳說 (Xtabay y Utz-Colel)
 

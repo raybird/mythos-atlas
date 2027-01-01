@@ -2,7 +2,7 @@
 type: story
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 奧雅與尚戈的分離 (Ọya's Separation from Ṣàngó)
 

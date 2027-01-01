@@ -2,7 +2,7 @@
 type: god
 culture: inuit
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Nootaikqq — 冰川之靈
 

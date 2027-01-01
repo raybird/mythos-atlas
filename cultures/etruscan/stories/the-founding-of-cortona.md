@@ -2,7 +2,7 @@
 type: story
 culture: etruscan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 科爾托納的建城神話 (The Founding of Cortona)
 

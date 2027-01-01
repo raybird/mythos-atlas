@@ -2,7 +2,7 @@
 type: story
 culture: persian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 布爾津·密爾聖火傳說 (The Sacred Fire of Adur Burzin-Mihr)
 

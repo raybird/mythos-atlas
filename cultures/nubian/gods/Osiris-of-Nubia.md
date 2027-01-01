@@ -2,7 +2,7 @@
 type: god
 culture: nubian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Osiris in Nubia — 努比亞語境下的歐西里斯
 

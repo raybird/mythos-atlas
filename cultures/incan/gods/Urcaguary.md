@@ -2,7 +2,7 @@
 type: god
 culture: incan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 烏爾卡瓜里 (Urcaguary / Urcaguay)
 

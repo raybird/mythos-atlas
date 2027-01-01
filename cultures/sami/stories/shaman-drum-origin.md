@@ -2,7 +2,7 @@
 type: story
 culture: sami
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 薩米薩滿鼓的起源：宇宙之聲
 

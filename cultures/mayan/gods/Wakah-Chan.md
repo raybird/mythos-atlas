@@ -2,7 +2,7 @@
 type: god
 culture: mayan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Wakah Chan（世界樹）— 馬雅宇宙之軸
 

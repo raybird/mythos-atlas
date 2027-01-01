@@ -2,7 +2,7 @@
 type: god
 culture: nubian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 卡瓦的荷魯斯 (Horus of Kawa)
 

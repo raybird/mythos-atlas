@@ -2,7 +2,7 @@
 type: story
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 奧貢與尚戈之爭 (Ogun and Shango: The War of Iron and Thunder)
 

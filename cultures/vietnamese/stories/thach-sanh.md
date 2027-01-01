@@ -2,7 +2,7 @@
 type: story
 culture: vietnamese
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Thạch Sanh（石山英雄）
 

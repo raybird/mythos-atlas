@@ -2,7 +2,7 @@
 type: story
 culture: polynesian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 卡瓦的起源：神聖飲料的誕生
 

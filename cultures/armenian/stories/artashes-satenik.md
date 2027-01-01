@@ -2,7 +2,7 @@
 type: story
 culture: armenian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Artashes 與 Satenik 的故事（Արdelays Շdelays）
 

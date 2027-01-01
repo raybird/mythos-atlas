@@ -2,7 +2,7 @@
 type: god
 culture: mongolian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 蒙古神馬（Sakia / 蒙古天馬）
 

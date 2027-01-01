@@ -2,7 +2,7 @@
 type: god
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 伊辣沃 (Ìráwọ̀ / Star Deities)
 

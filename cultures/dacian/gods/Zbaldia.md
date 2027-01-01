@@ -2,7 +2,7 @@
 type: god
 culture: dacian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Zbaldia（茲巴爾迪亞）
 

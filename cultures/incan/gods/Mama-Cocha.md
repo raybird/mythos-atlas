@@ -2,7 +2,7 @@
 type: god
 culture: incan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Mama Cocha（瑪瑪·科查）— 印加海洋之母
 

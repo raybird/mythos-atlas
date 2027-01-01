@@ -2,7 +2,7 @@
 type: god
 culture: dacian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Zibelthiurdos（齊貝爾蒂烏爾多斯）
 

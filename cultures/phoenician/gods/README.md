@@ -7,7 +7,7 @@
 | [Kotharat](Kotharat.md) | 科塔拉特 (Kotharat) | 未查證 |
 | [Tanit](Tanit.md) | 塔尼特（Tanit）— 迦太基的偉大女神 | 未查證 |
 | [eshmun](eshmun.md) | 艾什穆恩 (Eshmun) | 部分查證 |
-| [pumay](pumay.md) | 普瑪伊 (Pumay) | 未查證 |
+| [pumay](pumay.md) | 普瑪伊 (Pumay) | 可疑 |
 | [qetesh](qetesh.md) | 蓋緹什 (Qetesh / Qudshu) | 未查證 |
 | [shahar-shalim](shahar-shalim.md) | Shahar 與 Shalim（沙哈爾與沙利姆）— 烏加里特的黎明與黃昏 | 部分查證 |
 | [亞姆](亞姆.md) | 亞姆 (Yam) | 部分查證 |
@@ -20,7 +20,7 @@
 | [沙帕什](沙帕什.md) | 沙帕什 (Shapash) | 部分查證 |
 | [瑞舍夫](瑞舍夫.md) | 瑞舍夫 (Resheph) | 部分查證 |
 | [科薩爾](科薩爾.md) | 科薩爾·瓦·哈西斯 (Kothar-wa-Khasis) | 部分查證 |
-| [荷龍](荷龍.md) | 荷龍 (Horon) | 未查證 |
+| [荷龍](荷龍.md) | 荷龍 (Horon) | 可疑 |
 | [達岡](達岡.md) | 達岡 (Dagon) | 部分查證 |
 | [阿什塔爾](阿什塔爾.md) | 阿什塔爾 (Athtar) — 烏加里特的晨星之神 | 未查證 |
 | [阿娜特](阿娜特.md) | 阿娜特 (Anat) | 部分查證 |

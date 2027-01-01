@@ -2,7 +2,7 @@
 type: god
 culture: sumerian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Utukku — 蘇美護靈與惡靈體系
 

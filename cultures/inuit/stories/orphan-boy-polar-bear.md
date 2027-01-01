@@ -2,7 +2,7 @@
 type: story
 culture: inuit
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 孤兒與北極熊——復仇與友誼的極地傳奇
 

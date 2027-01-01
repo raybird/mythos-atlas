@@ -2,7 +2,7 @@
 type: god
 culture: persian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 格烏什·烏爾萬 (Geush Urvan / Gēuš Urvan)
 

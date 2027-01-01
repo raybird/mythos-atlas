@@ -2,7 +2,7 @@
 type: story
 culture: hittite
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 太陽女神的金牛之夢（CTH 264）— 西臺農業占卜神話
 

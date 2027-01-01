@@ -2,7 +2,7 @@
 type: story
 culture: armenian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 薩納薩與巴格達薩：薩松孿生建國英雄 (Sanasar and Baghdasar / Սանասար և Բաղդասար)
 

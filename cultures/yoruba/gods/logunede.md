@@ -2,7 +2,7 @@
 type: god
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 洛貢埃德 (Logunede / Logun Edẹ / Inle)
 

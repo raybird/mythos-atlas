@@ -2,7 +2,7 @@
 type: god
 culture: mapuche
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # El Coigüe（庫依格樹靈）
 

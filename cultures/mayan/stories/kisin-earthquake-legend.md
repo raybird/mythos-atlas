@@ -2,7 +2,7 @@
 type: story
 culture: mayan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 基辛的地震傳說 (Kisin the Earthquake God)
 

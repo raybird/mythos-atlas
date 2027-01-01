@@ -2,7 +2,7 @@
 type: god
 culture: philippine
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Idiyanale（伊迪亞納萊）
 

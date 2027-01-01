@@ -2,7 +2,7 @@
 type: story
 culture: mayan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 三爐創世 (Three Hearths of Creation) — 馬雅宇宙中心的建立
 

@@ -2,7 +2,7 @@
 type: story
 culture: mapuche
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Wünelfe 的贈火 (Wünelfe ta kütral)
 

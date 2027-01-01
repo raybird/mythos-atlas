@@ -2,7 +2,7 @@
 type: story
 culture: tupi-guarani
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 塞烏西—食人的星辰之妻 (Ceiuci, a Estrela Canibal)
 

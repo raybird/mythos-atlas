@@ -6,10 +6,10 @@
 | [Aphaia](Aphaia.md) | Aphaia（阿法埃亞）— 埃伊納島的青銅時代女神 | 未查證 |
 | [Ariadne](Ariadne.md) | 阿里阿德涅 (Ariadne) | 未查證 |
 | [Asterion](Asterion.md) | Asterion（阿斯特里翁）— 克里特的星之王 | 未查證 |
-| [Cres](Cres.md) | 克瑞斯 (Cres, Κρής) — 克里特的神聖始祖 | 未查證 |
+| [Cres](Cres.md) | 克瑞斯 (Cres, Κρής) — 克里特的神聖始祖 | 可疑 |
 | [Eileithyia](Eileithyia.md) | 厄勒提亞 (Eileithyia / Ἐλείθυια) — 米諾斯生育女神 | 未查證 |
 | [Europa](Europa.md) | 歐羅巴 (Europa) | 未查證 |
-| [Karmas](Karmas.md) | 卡爾瑪斯 (Karmas) — 米諾斯的冥界守護者 | 未查證 |
+| [Karmas](Karmas.md) | 卡爾瑪斯 (Karmas) — 米諾斯的冥界守護者 | 可疑 |
 | [Lady-of-the-Labyrinth](Lady-of-the-Labyrinth.md) | Lady of the Labyrinth — 米諾斯的迷宮夫人 | 未查證 |
 | [Minoan-Deities](Minoan-Deities.md) | 米諾斯神祇體系：我們能知道什麼 | 已查證 |
 | [Minoan-Genius](Minoan-Genius.md) | 米諾斯精靈 — 持壺的淨化半神 | 未查證 |

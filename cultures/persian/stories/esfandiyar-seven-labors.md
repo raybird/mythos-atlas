@@ -2,7 +2,7 @@
 type: story
 culture: persian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 埃斯凡迪亞爾的七項試煉 (Esfandiyar's Seven Labors / هفتخوان اسفندیار)
 

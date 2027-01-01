@@ -2,7 +2,7 @@
 type: story
 culture: caucasian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 阿特薩馬茲的魔笛：以音樂贏得天女 (Atsæmæz and the Magic Flute)
 

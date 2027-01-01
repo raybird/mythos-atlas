@@ -2,7 +2,7 @@
 type: god
 culture: finno-ugric
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 蘇爾瑪 (Surma)
 

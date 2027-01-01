@@ -2,7 +2,7 @@
 type: story
 culture: persian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 魯斯塔姆大戰白魔 (Rostam and the White Div)
 

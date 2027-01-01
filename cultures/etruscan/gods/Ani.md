@@ -2,7 +2,7 @@
 type: god
 culture: etruscan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 阿尼 (Ani) — 伊特魯里亞風神
 

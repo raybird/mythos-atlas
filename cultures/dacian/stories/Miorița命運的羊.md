@@ -2,7 +2,7 @@
 type: story
 culture: dacian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Miorița 命運的羊 (Miorița: The Doomed Sheep)
 

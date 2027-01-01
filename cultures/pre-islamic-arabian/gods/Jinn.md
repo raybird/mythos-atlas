@@ -2,7 +2,7 @@
 type: god
 culture: pre-islamic-arabian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 精靈 Jinn (جنّ) — 賈希利亞的沙漠神靈族群
 

@@ -2,7 +2,7 @@
 type: god
 culture: armenian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 扎提克 (Zatik / Զատիկ) — 春季復活與分離萬色之神
 

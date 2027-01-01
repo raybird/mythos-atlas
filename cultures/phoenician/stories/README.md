@@ -4,13 +4,13 @@
 | 檔案 | 名稱 | 查證 |
 |------|------|------|
 | [adonis-myth](adonis-myth.md) | 阿多尼斯神話 (The Myth of Adonis) | 未查證 |
-| [athirat-primordial-ocean](athirat-primordial-ocean.md) | 阿希拉特與原初之海 (Athirat and the Primordial Ocean) | 未查證 |
-| [baal-lotan-serpent-combat](baal-lotan-serpent-combat.md) | 巴力戰巨蛇洛坦 (Baal's Combat with the Serpent Lotan) | 未查證 |
+| [athirat-primordial-ocean](athirat-primordial-ocean.md) | 阿希拉特與原初之海 (Athirat and the Primordial Ocean) | 可疑 |
+| [baal-lotan-serpent-combat](baal-lotan-serpent-combat.md) | 巴力戰巨蛇洛坦 (Baal's Combat with the Serpent Lotan) | 可疑 |
 | [dido-carthage-foundation](dido-carthage-foundation.md) | 狄多與迦太基的建立：牛皮之計與女王之心 | 未查證 |
-| [el-banquet](el-banquet.md) | 埃爾的醉宴 (El's Drunken Banquet) | 未查證 |
-| [horon-vs-serpent](horon-vs-serpent.md) | 荷龍戰蛇神 (Horon vs. the Serpent) | 未查證 |
+| [el-banquet](el-banquet.md) | 埃爾的醉宴 (El's Drunken Banquet) | 可疑 |
+| [horon-vs-serpent](horon-vs-serpent.md) | 荷龍戰蛇神 (Horon vs. the Serpent) | 可疑 |
 | [melqart-geryon-cattle-pillars](melqart-geryon-cattle-pillars.md) | 金牛與石柱——梅爾卡特的西方遠征、革律翁與海格力斯之柱 | 未查證 |
-| [melqart-tyre-foundation](melqart-tyre-foundation.md) | 麥勒卡特創建泰爾（Melqart and the Foundation of Tyre） | 未查證 |
+| [melqart-tyre-foundation](melqart-tyre-foundation.md) | 麥勒卡特創建泰爾（Melqart and the Foundation of Tyre） | 可疑 |
 | [molek-child-sacrifice-tophet](molek-child-sacrifice-tophet.md) | 摩洛克與陀斐特：腓尼基世界的孩童獻祭爭議 (Molek and the Tophet) | 部分查證 |
 | [pygmalion-and-galatea](pygmalion-and-galatea.md) | 皮格馬利翁與伽拉忒亞 (Pygmalion and Galatea) | 未查證 |
 | [但尼爾獻祭求子](但尼爾獻祭求子.md) | 但尼爾獻祭求子 (Danel's Prayer for a Son) | 部分查證 |

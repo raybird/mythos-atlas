@@ -2,7 +2,7 @@
 type: story
 culture: ainu
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Okikurumi 英雄傳說 — 阿伊努文化奠基者
 

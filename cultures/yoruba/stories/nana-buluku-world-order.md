@@ -2,7 +2,7 @@
 type: story
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 納納·布魯庫與世界秩序的建立 (Nàná Bùlùkú and the Cosmic Order)
 

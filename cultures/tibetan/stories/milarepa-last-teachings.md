@@ -2,7 +2,7 @@
 type: story
 culture: tibetan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 十三法神與白山羊之歌 — 密勒日巴最後的教法
 

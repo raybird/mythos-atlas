@@ -2,7 +2,7 @@
 type: story
 culture: basque
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 拉米亞克的夜橋：巴斯克水精靈與魔鬼橋的契約
 

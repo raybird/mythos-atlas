@@ -2,7 +2,7 @@
 type: story
 culture: mayan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 紅雨神的黎明：查克·西布·查克與東方木棉樹 (The Red Rain God's Dawn: Chac Xib Chac and the Eastern Ceiba)
 

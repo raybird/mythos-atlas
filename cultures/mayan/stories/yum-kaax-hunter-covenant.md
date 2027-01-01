@@ -2,7 +2,7 @@
 type: story
 culture: mayan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 尤姆·卡克斯與獵人的契約 (Yum Kaax and the Hunter's Covenant)
 

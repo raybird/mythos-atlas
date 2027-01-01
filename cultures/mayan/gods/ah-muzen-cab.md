@@ -2,7 +2,7 @@
 type: god
 culture: mayan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Ah Muzen Cab (阿穆岑·卡布) — 馬雅蜜蜂之神
 

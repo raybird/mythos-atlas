@@ -2,7 +2,7 @@
 type: story
 culture: persian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 瑪努切赫爾的復仇 (Manuchehr's Revenge)
 

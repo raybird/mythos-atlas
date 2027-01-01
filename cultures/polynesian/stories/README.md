@@ -5,9 +5,9 @@
 |------|------|------|
 | [hiiaka-and-lohiau](hiiaka-and-lohiau.md) | 希伊阿卡與洛希奧 — 越過生死與嫉妒的旅程 | 未查證 |
 | [hina-moon](hina-moon.md) | Hina — 月亮女神與女性的保護者 | 未查證 |
-| [irawaru-dog-transformation](irawaru-dog-transformation.md) | 伊拉瓦魯：化狗的男人 (Irawaru: The Man Who Became a Dog) | 未查證 |
+| [irawaru-dog-transformation](irawaru-dog-transformation.md) | 伊拉瓦魯：化狗的男人 (Irawaru: The Man Who Became a Dog) | 可疑 |
 | [kamapuaa-and-pele](kamapuaa-and-pele.md) | 卡馬普阿與佩雷之戰 (Kamapuaʻa me Pele) | 未查證 |
-| [kava-origin](kava-origin.md) | 卡瓦的起源：神聖飲料的誕生 | 未查證 |
+| [kava-origin](kava-origin.md) | 卡瓦的起源：神聖飲料的誕生 | 可疑 |
 | [mataora-origin-of-tattoo](mataora-origin-of-tattoo.md) | 馬塔歐拉與刺青的起源 (Mataora and the Origin of Tattoo) | 未查證 |
 | [maui-challenges-death](maui-challenges-death.md) | Māui 與死亡女神的賭注 — 人類為何終須一死 | 未查證 |
 | [maui-fishes-island](maui-fishes-island.md) | Māui 釣起北島 | 未查證 |

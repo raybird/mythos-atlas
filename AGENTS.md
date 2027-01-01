@@ -39,7 +39,7 @@ verified_on: 2027-01-01
 | `verification` | `unverified`／`suspect`／`partial`／`reviewed` | 只有資料層，必填 |
 | `verified_on` | `YYYY-MM-DD` | 只有 `partial`、`reviewed`，必填 |
 
-`unverified` 沒查過；`suspect` 已知可疑、尚未查；`partial` 查證過主要內容，仍有未核對的部分；`reviewed` 逐頁查證過，查證紀錄沒有留下未解的疑點（部分書目可能只確認存在）。資料層各頁的限度見 `docs/content-quality/ledger.json`。
+`unverified` 沒查過；`suspect` 初篩或查證別頁時看出可疑、尚未查證（初篩的可疑之處見 `docs/content-quality/triage.json`）；`partial` 查證過主要內容，仍有未核對的部分；`reviewed` 逐頁查證過，查證紀錄沒有留下未解的疑點（部分書目可能只確認存在）。資料層各頁的限度見 `docs/content-quality/ledger.json`。
 
 標題一律取 H1；frontmatter 之後的第一個非空行必須是 H1。檔名不可含 `|`。
 

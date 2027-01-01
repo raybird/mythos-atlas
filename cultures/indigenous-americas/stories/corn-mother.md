@@ -2,7 +2,7 @@
 type: story
 culture: indigenous-americas
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 玉米之母——大地獻祭與穀物的起源
 

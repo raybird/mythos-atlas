@@ -2,7 +2,7 @@
 type: story
 culture: phoenician
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 埃爾的醉宴 (El's Drunken Banquet)
 

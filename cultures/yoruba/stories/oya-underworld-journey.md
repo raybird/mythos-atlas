@@ -2,7 +2,7 @@
 type: story
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 奧雅的冥界之旅 (Ọya's Journey to the Underworld)
 

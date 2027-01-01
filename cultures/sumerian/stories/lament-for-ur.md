@@ -2,7 +2,7 @@
 type: story
 culture: sumerian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 烏爾哀歌 (Lamentation over the Destruction of Ur)
 

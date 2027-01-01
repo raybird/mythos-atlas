@@ -2,7 +2,7 @@
 type: god
 culture: vietnamese
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Ông Táo — 越南灶神與家宅守護
 

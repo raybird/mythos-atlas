@@ -2,7 +2,7 @@
 type: story
 culture: baltic
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Ašvieniai神馬雙子傳說 (Ašvieniai / Dieva zirgi)
 

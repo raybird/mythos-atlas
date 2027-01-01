@@ -2,7 +2,7 @@
 type: story
 culture: finno-ugric
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 卡勒瓦拉的婚宴 (The Wedding Feast at Kalevala)
 

@@ -2,7 +2,7 @@
 type: story
 culture: pre-islamic-arabian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Al-Lat 的月神廟與塔伊夫聖地 (Al-Lat's Moon Temple and the Sanctuary of Ta'if)
 

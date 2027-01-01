@@ -2,7 +2,7 @@
 type: god
 culture: incan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 查斯卡 (Chasca) — 印加曙光與金星女神
 

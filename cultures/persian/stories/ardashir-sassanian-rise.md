@@ -2,7 +2,7 @@
 type: story
 culture: persian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 阿爾達希爾與薩珊帝國的崛起 (Ardashir and the Rise of the Sassanian Empire / اردشیر بابکان)
 

@@ -2,7 +2,7 @@
 type: story
 culture: vietnamese
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Sự Tích Hồ Gươm（還劍湖傳說）
 

@@ -4,7 +4,7 @@
 | 檔案 | 名稱 | 查證 |
 |------|------|------|
 | [Aita](Aita.md) | 阿伊塔 (Aita / Eita) | 未查證 |
-| [Ani](Ani.md) | 阿尼 (Ani) — 伊特魯里亞風神 | 未查證 |
+| [Ani](Ani.md) | 阿尼 (Ani) — 伊特魯里亞風神 | 可疑 |
 | [Aplu](Aplu.md) | Aplu（阿普盧）— 預言與光明之神 | 未查證 |
 | [Charun](Charun.md) | Charun（冥界守衛） | 部分查證 |
 | [Culsans](Culsans.md) | Culsans（庫爾桑斯）— 雙面門神 | 已查證 |
@@ -15,7 +15,7 @@
 | [Letham](Letham.md) | Letham（Lethn／Letha／Lethams，冥界與護佑之神） | 未查證 |
 | [Maris](Maris.md) | Maris（Mariś，嬰孩之神） | 未查證 |
 | [Menrva](Menrva.md) | Menrva（智慧與戰爭女神） | 部分查證 |
-| [Morta](Morta.md) | Morta（莫爾塔）— 死亡與審判女神 | 未查證 |
+| [Morta](Morta.md) | Morta（莫爾塔）— 死亡與審判女神 | 可疑 |
 | [Nortia](Nortia.md) | 諾爾提亞 (Nortia) — 伊特魯里亞命運女神 | 未查證 |
 | [Phersipnai](Phersipnai.md) | 佩爾西普奈 (Phersipnai / Persipnei) | 未查證 |
 | [Selvans](Selvans.md) | Selvans（塞爾凡斯）— 林野與邊界之神 | 部分查證 |

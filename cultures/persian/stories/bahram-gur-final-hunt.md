@@ -2,7 +2,7 @@
 type: story
 culture: persian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 巴赫拉姆·古爾的最後狩獵 (Bahrām Gūr's Final Hunt)
 

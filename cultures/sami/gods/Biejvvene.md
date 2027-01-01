@@ -2,7 +2,7 @@
 type: god
 culture: sami
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Biejvvene — 薩米春陽女神
 

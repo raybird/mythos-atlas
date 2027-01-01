@@ -2,7 +2,7 @@
 type: story
 culture: tibetan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 蓮花生大士八變化身 — 蓮師降伏西藏的神話敘事
 

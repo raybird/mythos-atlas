@@ -2,7 +2,7 @@
 type: story
 culture: indigenous-americas
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Coyote 與雷鳥之戰
 

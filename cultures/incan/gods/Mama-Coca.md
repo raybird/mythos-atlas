@@ -2,7 +2,7 @@
 type: god
 culture: incan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 瑪瑪·科卡 (Mama Coca)
 

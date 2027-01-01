@@ -2,7 +2,7 @@
 type: story
 culture: caucasian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 敘爾東偷太陽：光明為質的詭計
 

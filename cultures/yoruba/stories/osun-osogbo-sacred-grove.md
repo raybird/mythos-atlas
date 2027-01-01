@@ -2,7 +2,7 @@
 type: story
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 奧索博聖林的起源 (Itàn Igbo Ọ̀ṣun Ọ̀ṣọ̀bò)
 

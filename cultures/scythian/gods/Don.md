@@ -2,7 +2,7 @@
 type: god
 culture: scythian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Don — 河神與冥界守衛者
 

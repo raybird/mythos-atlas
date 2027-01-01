@@ -2,7 +2,7 @@
 type: story
 culture: dacian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 聖茲亞娜的禮物：仲夏夜之花的傳說 (The Gift of Sânziana)
 

@@ -2,7 +2,7 @@
 type: story
 culture: inuit
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Tupilak 的創造：薩滿的魔法造物
 

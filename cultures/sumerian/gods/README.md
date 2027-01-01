@@ -65,7 +65,7 @@
 | [Pabilsag](Pabilsag.md) | 帕比爾薩格 (Pabilsag / Pabilsaĝ) | 未查證 |
 | [Pazuzu](Pazuzu.md) | Pazuzu (帕祖祖) — 風魔之王與驅邪守護者 | 未查證 |
 | [Sakkan](Sakkan.md) | Sakkan（Sumugan）— 蘇美原野與牲畜之神 | 未查證 |
-| [Shul-pa-e](Shul-pa-e.md) | Šul-pa-è — 木星與光明之神 | 未查證 |
+| [Shul-pa-e](Shul-pa-e.md) | Šul-pa-è — 木星與光明之神 | 可疑 |
 | [Urash](Urash.md) | 烏拉什 (Urash / Uraš) | 未查證 |
 | [Utu](Utu.md) | 烏圖 (Utu) — 蘇美太陽神、正義與真理之主 | 未查證 |
 | [Zababa](Zababa.md) | Zababa — 戰爭之神 | 未查證 |
@@ -75,13 +75,13 @@
 | [dingir-personal-god](dingir-personal-god.md) | 丁吉爾（Diĝir/Dingir）— 蘇美個人守護神 | 未查證 |
 | [kabta](kabta.md) | 卡布塔 (Kabta) | 未查證 |
 | [ki](ki.md) | Ki — 蘇美大地母神 | 未查證 |
-| [lisin](lisin.md) | Lisin — 瘟疫、眼淚與疾病之神 | 未查證 |
+| [lisin](lisin.md) | Lisin — 瘟疫、眼淚與疾病之神 | 可疑 |
 | [lugalbanda](lugalbanda.md) | 盧加爾班達 (Lugalbanda) | 未查證 |
 | [nanshe](nanshe.md) | Nanshe (南舍) — 正義、預言與水域女神 | 未查證 |
 | [ninkasi](ninkasi.md) | Ninkasi — 蘇美啤酒女神 | 未查證 |
 | [nuska](nuska.md) | Nuska — 火焰、光明與神的宰相 | 未查證 |
 | [shulgi](shulgi.md) | 舒爾吉 (Shulgi) — 神王與書吏的守護者 | 未查證 |
 | [uttu](uttu.md) | Uttu (烏都) — 織布與紡織女神 | 未查證 |
-| [utukku](utukku.md) | Utukku — 蘇美護靈與惡靈體系 | 未查證 |
+| [utukku](utukku.md) | Utukku — 蘇美護靈與惡靈體系 | 可疑 |
 | [Šara](Šara.md) | 沙拉（Šara） | 未查證 |
 <!-- INDEX_END -->

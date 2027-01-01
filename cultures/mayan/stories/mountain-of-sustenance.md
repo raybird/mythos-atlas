@@ -2,7 +2,7 @@
 type: story
 culture: mayan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 豐盛之山 — 波波爾·烏中食物的發現 (The Mountain of Sustenance)
 

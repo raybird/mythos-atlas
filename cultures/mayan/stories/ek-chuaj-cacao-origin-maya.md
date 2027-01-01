@@ -2,7 +2,7 @@
 type: story
 culture: mayan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 艾克·楚亞與可可在人間的起源 (Ek Chuaj and the Origin of Cacao)
 

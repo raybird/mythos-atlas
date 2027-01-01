@@ -2,7 +2,7 @@
 type: story
 culture: persian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 查拉圖斯特拉的誕生——光明之子的降臨
 

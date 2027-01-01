@@ -2,7 +2,7 @@
 type: god
 culture: finno-ugric
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 阿赫蒂（Ahti）— 芬蘭的海洋之王
 

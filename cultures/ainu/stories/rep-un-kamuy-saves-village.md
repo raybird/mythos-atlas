@@ -2,7 +2,7 @@
 type: story
 culture: ainu
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Rep-un-kamuy 拯救飢荒村莊
 

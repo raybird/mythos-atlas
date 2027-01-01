@@ -2,7 +2,7 @@
 type: story
 culture: aboriginal
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 鴯鶓與鶴的翅膀之爭 (The Emu and the Crane)
 

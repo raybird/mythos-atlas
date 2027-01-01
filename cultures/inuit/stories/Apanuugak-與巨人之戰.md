@@ -2,7 +2,7 @@
 type: story
 culture: inuit
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Apanuugak 與巨人之戰 — 銅因紐特的文化英雄
 

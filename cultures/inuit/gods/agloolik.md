@@ -2,7 +2,7 @@
 type: god
 culture: inuit
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 阿格盧利克 (Agloolik / Agloolik)
 

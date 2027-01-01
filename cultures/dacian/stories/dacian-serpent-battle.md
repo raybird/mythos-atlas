@@ -2,7 +2,7 @@
 type: story
 culture: dacian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 達基亞蛇怪之戰 (The Dacian Serpent Battle)
 

@@ -2,7 +2,7 @@
 type: god
 culture: incan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 瓦里 (Huari / Wari) — 前印加創世神與戰神
 

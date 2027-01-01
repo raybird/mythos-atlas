@@ -2,7 +2,7 @@
 type: god
 culture: armenian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Sos (Սոս)
 

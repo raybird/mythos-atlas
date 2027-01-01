@@ -2,7 +2,7 @@
 type: story
 culture: finno-ugric
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Ilmarinen的遠征與失敗 (Ilmarisen retki Pohjolaan)
 

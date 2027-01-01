@@ -2,7 +2,7 @@
 type: story
 culture: sami
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Stállu 與馴鹿 (Stállu ja boazu / Stállu and the Reindeer)
 

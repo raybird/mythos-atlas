@@ -2,7 +2,7 @@
 type: story
 culture: tupi-guarani
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 菸草的起源：薩滿的煙霧與神靈的對話
 

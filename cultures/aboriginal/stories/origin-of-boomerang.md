@@ -2,7 +2,7 @@
 type: story
 culture: aboriginal
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 迴旋鏢的起源 (Origin of the Boomerang / Kylie)
 

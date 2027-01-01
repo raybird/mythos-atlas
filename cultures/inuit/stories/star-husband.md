@@ -2,7 +2,7 @@
 type: story
 culture: inuit
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 丈夫與星辰 — 因紐特的星婚神話
 

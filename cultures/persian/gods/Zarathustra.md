@@ -2,7 +2,7 @@
 type: god
 culture: persian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 瑣羅亞斯德 (Zarathustra / Zoroaster)
 

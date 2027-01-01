@@ -2,7 +2,7 @@
 type: story
 culture: phoenician
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 荷龍戰蛇神 (Horon vs. the Serpent)
 

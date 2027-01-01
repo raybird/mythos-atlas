@@ -2,7 +2,7 @@
 type: story
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 奧貢的復仇：伊雷城的毀滅 (Ogun's Wrath: The Destruction of Ire)
 

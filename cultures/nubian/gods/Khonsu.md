@@ -2,7 +2,7 @@
 type: god
 culture: nubian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 孔蘇 (Khonsu)
 

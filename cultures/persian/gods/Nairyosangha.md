@@ -2,7 +2,7 @@
 type: god
 culture: persian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 楠利奧桑哈 (Nairyōsangha)
 

@@ -2,7 +2,7 @@
 type: story
 culture: incan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Pachamama 與人類的契約——安地斯大地守護的起源
 

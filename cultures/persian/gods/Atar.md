@@ -2,7 +2,7 @@
 type: god
 culture: persian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 阿塔爾 (Atar) — 聖火之神
 

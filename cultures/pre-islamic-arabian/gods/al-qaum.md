@@ -2,7 +2,7 @@
 type: god
 culture: pre-islamic-arabian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Al-Qaum (阿爾·考姆) — 納巴泰的戰爭之夜神、商旅守護者
 

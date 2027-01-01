@@ -2,7 +2,7 @@
 type: story
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 奧順馬雷與天地之約 (Oshunmare and the Rainbow Covenant)
 

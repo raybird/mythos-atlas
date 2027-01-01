@@ -2,7 +2,7 @@
 type: god
 culture: mapuche
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Anchmalén（昴宿星團之靈）
 

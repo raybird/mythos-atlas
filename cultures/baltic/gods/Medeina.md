@@ -2,7 +2,7 @@
 type: god
 culture: baltic
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Medeina（梅黛娜）／Žvėrinė（日維林涅）
 

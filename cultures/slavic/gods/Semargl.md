@@ -2,7 +2,7 @@
 type: god
 culture: slavic
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Semargl (Семаргл) — 斯拉夫火與種子之神
 

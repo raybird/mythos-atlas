@@ -2,7 +2,7 @@
 type: god
 culture: sami
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 碧加瑪伊瑪 (Bieggamajmmá / Biegga-Májmmá)
 

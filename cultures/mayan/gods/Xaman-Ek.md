@@ -2,7 +2,7 @@
 type: god
 culture: mayan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 夏曼·埃克 (Xaman Ek / Chak Ek)
 

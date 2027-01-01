@@ -2,7 +2,7 @@
 type: story
 culture: incan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 古柯葉的神聖起源——Mama Coca 的犧牲與轉化
 

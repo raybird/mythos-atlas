@@ -2,7 +2,7 @@
 type: god
 culture: philippine
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 達利卡瑪塔 (Dalikamata)
 

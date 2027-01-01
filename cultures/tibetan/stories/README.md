@@ -6,16 +6,16 @@
 | [four-harmonious-friends](four-harmonious-friends.md) | 四和合友（Four Harmonious Friends）— 以年資為序的互助寓言 | 未查證 |
 | [gesar-epic](gesar-epic.md) | 格薩爾王降魔征戰史詩 | 未查證 |
 | [gesar-miraculous-birth-horse-race](gesar-miraculous-birth-horse-race.md) | 格薩爾王：天降神子與賽馬登位 | 未查證 |
-| [machik-labdron-chod-origin](machik-labdron-chod-origin.md) | 瑪姬·拉準與施身法起源：以身供魔的般若智慧 | 未查證 |
-| [milarepa-last-teachings](milarepa-last-teachings.md) | 十三法神與白山羊之歌 — 密勒日巴最後的教法 | 未查證 |
+| [machik-labdron-chod-origin](machik-labdron-chod-origin.md) | 瑪姬·拉準與施身法起源：以身供魔的般若智慧 | 可疑 |
+| [milarepa-last-teachings](milarepa-last-teachings.md) | 十三法神與白山羊之歌 — 密勒日巴最後的教法 | 可疑 |
 | [milarepa-song-contest](milarepa-song-contest.md) | 米拉日巴與那若本瓊的鬥法之歌 | 未查證 |
 | [monkey-and-rakshasi](monkey-and-rakshasi.md) | 獼猴與羅剎女 — 西藏人的起源神話 | 未查證 |
 | [mount-kailash](mount-kailash.md) | 岡仁波齊神山傳說 — 宇宙的中心 | 未查證 |
-| [padmasambhava-eight-manifestations](padmasambhava-eight-manifestations.md) | 蓮花生大士八變化身 — 蓮師降伏西藏的神話敘事 | 未查證 |
+| [padmasambhava-eight-manifestations](padmasambhava-eight-manifestations.md) | 蓮花生大士八變化身 — 蓮師降伏西藏的神話敘事 | 可疑 |
 | [padmasambhava-subdues-mountain-god](padmasambhava-subdues-mountain-god.md) | 蓮花生降伏念青唐古拉 | 部分查證 |
 | [padmasambhava-subdues-twelve-tenma](padmasambhava-subdues-twelve-tenma.md) | 蓮花生大士降伏十二丹瑪 | 未查證 |
-| [sengdongma-lioness-origin](sengdongma-lioness-origin.md) | 斯蓉瑪 — 獅面護法女的誕生 | 未查證 |
-| [the-thirty-three-gods](the-thirty-three-gods.md) | 三十三天聚會與帝釋天的考驗 | 未查證 |
+| [sengdongma-lioness-origin](sengdongma-lioness-origin.md) | 斯蓉瑪 — 獅面護法女的誕生 | 可疑 |
+| [the-thirty-three-gods](the-thirty-three-gods.md) | 三十三天聚會與帝釋天的考驗 | 可疑 |
 | [thonmi-sambhota-tibetan-writing](thonmi-sambhota-tibetan-writing.md) | 吞米·桑布札與藏文的創造 (Thonmi Sambhota and the Invention of Tibetan Writing) | 未查證 |
 | [tibetan-book-of-the-dead-bardo](tibetan-book-of-the-dead-bardo.md) | 《中陰聞教得度》：四十九日的亡者旅程 (Bardo Thödol) | 部分查證 |
 | [拉姆拉錯神諭之湖](拉姆拉錯神諭之湖.md) | 拉姆拉錯：神諭之湖與尋訪靈童 | 未查證 |

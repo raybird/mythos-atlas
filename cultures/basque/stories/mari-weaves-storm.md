@@ -2,7 +2,7 @@
 type: story
 culture: basque
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Mari 編織風暴：巴斯克女神的洞穴與巴斯克雷電的由來
 

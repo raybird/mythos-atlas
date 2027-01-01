@@ -2,7 +2,7 @@
 type: story
 culture: hittite
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 獵人凱西（Kessi）——胡里安—赫梯的悲劇獵人
 

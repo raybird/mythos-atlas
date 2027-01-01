@@ -2,7 +2,7 @@
 type: god
 culture: aboriginal
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 納貢 (Nargun) — 石皮女靈與暗夜綁架者
 

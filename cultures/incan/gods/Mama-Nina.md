@@ -2,7 +2,7 @@
 type: god
 culture: incan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Mama Nina（瑪瑪·妮娜）— 印加火之母
 

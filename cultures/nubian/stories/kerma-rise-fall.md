@@ -2,7 +2,7 @@
 type: story
 culture: nubian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 科爾馬王國的繁榮與衰落——尼羅河上流的黃金之城
 

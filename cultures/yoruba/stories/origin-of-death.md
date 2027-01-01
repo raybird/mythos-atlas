@@ -2,7 +2,7 @@
 type: story
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 死亡的起源 (Ìkú Àbíyè / Why Humans Must Die)
 

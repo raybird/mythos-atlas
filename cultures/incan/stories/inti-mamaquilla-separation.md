@@ -2,7 +2,7 @@
 type: story
 culture: incan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Inti 與 Mama Quilla 的離別——日月分離的神話
 

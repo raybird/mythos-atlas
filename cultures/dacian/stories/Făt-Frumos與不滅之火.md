@@ -2,7 +2,7 @@
 type: story
 culture: dacian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 菲特・弗魯摩斯與不滅之火 (Făt-Frumos și Focul Viu)
 

@@ -2,7 +2,7 @@
 type: story
 culture: nubian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 塔哈爾卡的獅身人面像之夢——努比亞法老的神聖使命
 

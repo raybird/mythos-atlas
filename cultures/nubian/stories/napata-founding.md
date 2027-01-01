@@ -2,7 +2,7 @@
 type: story
 culture: nubian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 納帕塔的誕生——庫什王國的建城神話
 

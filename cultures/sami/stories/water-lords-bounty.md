@@ -2,7 +2,7 @@
 type: story
 culture: sami
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 水人的報酬：雙底聖湖與漁獲的契約
 

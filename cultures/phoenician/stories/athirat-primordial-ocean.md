@@ -2,7 +2,7 @@
 type: story
 culture: phoenician
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 阿希拉特與原初之海 (Athirat and the Primordial Ocean)
 

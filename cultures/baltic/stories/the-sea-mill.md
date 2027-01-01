@@ -2,7 +2,7 @@
 type: story
 culture: baltic
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 波羅的海磨坊傳說：海的鹽與海底磨
 

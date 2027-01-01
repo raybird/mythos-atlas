@@ -2,7 +2,7 @@
 type: story
 culture: vietnamese
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Sự Tích Cây Nêu（神竹竿的傳說）
 

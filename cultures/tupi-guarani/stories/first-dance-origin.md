@@ -2,7 +2,7 @@
 type: story
 culture: tupi-guarani
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 第一支舞蹈 — 薩滿的腳步與天界的回響
 

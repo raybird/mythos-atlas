@@ -2,7 +2,7 @@
 type: god
 culture: hittite
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Zilipuri（西利普里）— 安尼塔的夜祭之杖與被征服者的神
 

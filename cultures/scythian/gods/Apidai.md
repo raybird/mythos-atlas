@@ -2,7 +2,7 @@
 type: god
 culture: scythian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Apidai（阿庇代）——斯基泰神聖馬群
 

@@ -2,7 +2,7 @@
 type: story
 culture: persian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 凱·阿巴德登基與卡尼亞王朝的建立
 

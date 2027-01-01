@@ -2,7 +2,7 @@
 type: god
 culture: minoan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 卡爾瑪斯 (Karmas) — 米諾斯的冥界守護者
 

@@ -2,7 +2,7 @@
 type: story
 culture: persian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 西穆爾格與辛努赫：不死鳥的智慧與人間王者的流浪
 

@@ -2,7 +2,7 @@
 type: god
 culture: hittite
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Ea（埃阿）— 赫梯智慧之神
 

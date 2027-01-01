@@ -8,16 +8,16 @@
 | [Chernobog](Chernobog.md) | Chernobog — 斯拉夫黑暗之神 | 部分查證 |
 | [Dazbog](Dazbog.md) | Dazhbog（達日博格）— 東斯拉夫的太陽神 | 部分查證 |
 | [Jarilo](Jarilo.md) | 雅里洛 (Jarilo) | 未查證 |
-| [Koliada](Koliada.md) | 科利亞達 (Koliada / Коляда) | 未查證 |
+| [Koliada](Koliada.md) | 科利亞達 (Koliada / Коляда) | 可疑 |
 | [Kupalo](Kupalo.md) | 庫帕拉（Kupalo／Kupala）— 斯拉夫夏至之火神 | 未查證 |
-| [Lada](Lada.md) | Lada（拉達） | 未查證 |
+| [Lada](Lada.md) | Lada（拉達） | 可疑 |
 | [Marzanna](Marzanna.md) | 瑪爾札娜 (Marzanna) | 未查證 |
 | [Mokosh](Mokosh.md) | 莫科什 (Mokosh) | 未查證 |
 | [Morana](Morana.md) | 莫拉娜 (Morana) | 未查證 |
 | [Perun](Perun.md) | Perun（佩倫）— 東斯拉夫的雷神 | 部分查證 |
 | [Radegast](Radegast.md) | 雷德加斯特 (Radegast) | 未查證 |
-| [Rod](Rod.md) | 羅德 (Rod) | 未查證 |
-| [Semargl](Semargl.md) | Semargl (Семаргл) — 斯拉夫火與種子之神 | 未查證 |
+| [Rod](Rod.md) | 羅德 (Rod) | 可疑 |
+| [Semargl](Semargl.md) | Semargl (Семаргл) — 斯拉夫火與種子之神 | 可疑 |
 | [Stribog](Stribog.md) | 斯特里博格 (Stribog) | 未查證 |
 | [Svarog](Svarog.md) | Svarog（斯瓦羅格）— 與火和鍛造相關的神 | 部分查證 |
 | [Svetovid](Svetovid.md) | 斯維亞托維德 (Svetovid / Svantevit) | 未查證 |

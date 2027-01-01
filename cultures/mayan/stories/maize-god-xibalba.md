@@ -2,7 +2,7 @@
 type: story
 culture: mayan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 玉米神的冥界之旅 (The Maize God's Journey Through Xibalba)
 

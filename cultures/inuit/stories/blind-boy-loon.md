@@ -2,7 +2,7 @@
 type: story
 culture: inuit
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 盲童與潛鳥——治癒與復仇的極地傳說 (The Blind Boy and the Loon)
 

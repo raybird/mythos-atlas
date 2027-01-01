@@ -2,7 +2,7 @@
 type: story
 culture: tupi-guarani
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 黑夜的起源 (A Origem da Noite / How Night Came to the World)
 

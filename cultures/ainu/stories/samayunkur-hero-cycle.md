@@ -2,7 +2,7 @@
 type: story
 culture: ainu
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 薩馬尤恩庫爾——英雄尤卡爾的巡禮
 

@@ -2,7 +2,7 @@
 type: story
 culture: tibetan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 瑪姬·拉準與施身法起源：以身供魔的般若智慧
 

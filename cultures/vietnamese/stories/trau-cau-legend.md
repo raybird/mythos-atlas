@@ -2,7 +2,7 @@
 type: story
 culture: vietnamese
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 槳與檳的傳說：越南婚姻習俗的神話起源
 

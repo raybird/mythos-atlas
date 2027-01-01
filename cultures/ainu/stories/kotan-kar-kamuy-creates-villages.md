@@ -2,7 +2,7 @@
 type: story
 culture: ainu
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 村落創造者——科坦卡爾卡穆伊教導人類定居
 

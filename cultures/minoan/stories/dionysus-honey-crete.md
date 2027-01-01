@@ -2,7 +2,7 @@
 type: story
 culture: minoan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 狄俄尼索斯在克里特的蜜之發現 (Dionysus and the Discovery of Honey on Crete)
 

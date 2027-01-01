@@ -2,7 +2,7 @@
 type: god
 culture: persian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 哈奧斯拉瓦 (Haosravah / Kavi Husravah)
 

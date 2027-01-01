@@ -2,7 +2,7 @@
 type: story
 culture: phoenician
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 麥勒卡特創建泰爾（Melqart and the Foundation of Tyre）
 

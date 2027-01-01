@@ -2,7 +2,7 @@
 type: story
 culture: sumerian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Timi of Ede — 蒂米變河馬 (The Legend of Timi of Ede)
 

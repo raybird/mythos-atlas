@@ -2,7 +2,7 @@
 type: story
 culture: incan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 藜麥的起源 (The Origin of Quinoa)
 

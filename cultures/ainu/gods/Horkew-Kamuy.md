@@ -2,7 +2,7 @@
 type: god
 culture: ainu
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Horkew-Kamuy — 神聖熊之使徒
 

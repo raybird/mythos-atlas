@@ -2,7 +2,7 @@
 type: god
 culture: mapuche
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Wünelfe（溫內爾菲）
 

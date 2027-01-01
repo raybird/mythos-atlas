@@ -2,7 +2,7 @@
 type: story
 culture: dacian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 德澤拉斯與聖蛇 (Derzelas and the Sacred Serpent)
 

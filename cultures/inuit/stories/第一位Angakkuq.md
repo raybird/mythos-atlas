@@ -2,7 +2,7 @@
 type: story
 culture: inuit
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 第一位 Angakkuq：Kumagdlak 的召喚
 

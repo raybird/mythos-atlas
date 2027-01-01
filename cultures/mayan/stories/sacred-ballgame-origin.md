@@ -2,7 +2,7 @@
 type: story
 culture: mayan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 神聖球賽的起源與宇宙秩序 (The Origin of the Sacred Ballgame)
 

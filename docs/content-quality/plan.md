@@ -33,7 +33,7 @@ verified_on: 2027-01-01
 | `verification` | `unverified`／`suspect`／`partial`／`reviewed` | 只有資料層，必填 |
 | `verified_on` | `YYYY-MM-DD` | 只有 `partial`、`reviewed`，必填 |
 
-- `unverified` 沒查過；`suspect` 已知可疑、尚未查；`partial` 查證過主要內容，仍有未核對的部分；`reviewed` 逐頁查證過，查證紀錄沒有留下未解的疑點，部分書目可能只確認存在。資料層各頁的限度見 `ledger.json`。
+- `unverified` 沒查過；`suspect` 初篩或查證別頁時看出可疑、尚未查證；`partial` 查證過主要內容，仍有未核對的部分；`reviewed` 逐頁查證過，查證紀錄沒有留下未解的疑點，部分書目可能只確認存在。資料層各頁的限度見 `ledger.json`。
 - 初次標示：`ledger.json` 判 fixed 的頁，`unsure` 為空標 `reviewed`，不為空標 `partial`；可疑清單優先標 `suspect`；其餘（含新的文化總覽）標 `unverified`。
 - 標題不放進 frontmatter，一律取 H1，避免兩處不一致。
 - 初次標示後，frontmatter 就是查證狀態的唯一依據；`ledger.json` 保留為歷次紀錄。
@@ -53,8 +53,8 @@ H1 下方加一行：
 1. 定規則：`AGENTS.md`、`references/citation-standard.md`、CI。
 2. 加標示：腳本替全部內容頁加 frontmatter 與提示行。
 3. 重做索引：清單、頁數、查證進度由 frontmatter 產生，CI 檢查是否過期；拿掉 `_catalog.json` 中沒人維護的 `gods`、`comparisons`、`_stories` 清單。
-4. 資料層初篩：不上網，把未查的頁面分成可疑、重複、看來正常。
-5. 分批查證：先查可疑頁，再查蘇美、波斯、約魯巴、馬雅。
+4. 資料層初篩：不上網，把未查的頁面分成核心可疑、細節可疑、看來正常，並列出重複。結果見 [triage.md](triage.md)。
+5. 分批查證：先查 439 個 `suspect` 頁，依文化分批，順序是約魯巴、馬雅、波斯、印加，其餘照 triage.md 的 A 頁數；同文化的重複頁一起處理。再查細節可疑的頁面。
 6. 調整 Wukong 排程：分析排程改走發想層規則，深化排程維持嚴格查證。
 
-第 1～3 步於 2027-01-01 開始；第 4 步之後另行決定。
+第 1～4 步於 2027-01-01 完成；第 5、6 步另行決定。

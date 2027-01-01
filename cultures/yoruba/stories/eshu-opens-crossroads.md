@@ -2,7 +2,7 @@
 type: story
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 埃舒打開世界之間的道路——埃舒的惡作劇與人類的誕生
 

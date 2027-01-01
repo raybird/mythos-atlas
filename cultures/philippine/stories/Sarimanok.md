@@ -2,7 +2,7 @@
 type: story
 culture: philippine
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Sarimanok——_maranao 神鳥傳說
 

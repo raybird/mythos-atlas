@@ -2,7 +2,7 @@
 type: story
 culture: nubian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 阿佩德馬克為庫什王國奪勝——獅神的軍事加冕
 

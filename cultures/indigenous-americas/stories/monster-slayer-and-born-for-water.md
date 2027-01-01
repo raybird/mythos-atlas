@@ -2,7 +2,7 @@
 type: story
 culture: indigenous-americas
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 怪物殺手與水中生者——納瓦荷英雄雙子的征途
 

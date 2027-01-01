@@ -2,7 +2,7 @@
 type: story
 culture: siberian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 太陽的女兒——薩滿升天尋妻
 

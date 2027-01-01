@@ -2,7 +2,7 @@
 type: story
 culture: dacian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 勇士 Prâslea 與金蘋果 (Prâslea the Brave and the Golden Apples)
 

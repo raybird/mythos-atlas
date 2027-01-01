@@ -2,7 +2,7 @@
 type: story
 culture: persian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 瑣羅亞斯德的誘惑 (Zarathustra's Temptation)
 

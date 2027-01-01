@@ -2,7 +2,7 @@
 type: story
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 聖約之力：Ìkìlọ̀ 的神話與實踐 (The Covenant of Ìkìlọ̀)
 

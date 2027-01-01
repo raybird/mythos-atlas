@@ -2,7 +2,7 @@
 type: god
 culture: basque
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 赫倫蘇格 (Herensuge) — 巴斯克巨龍
 

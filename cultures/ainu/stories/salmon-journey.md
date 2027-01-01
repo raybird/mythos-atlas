@@ -2,7 +2,7 @@
 type: story
 culture: ainu
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 鮭魚的旅程：Waka-ush Kamuy 的禮物
 

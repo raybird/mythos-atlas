@@ -2,7 +2,7 @@
 type: god
 culture: ainu
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Kamuy 宇宙 — 阿伊努神靈體系
 

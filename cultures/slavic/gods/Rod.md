@@ -2,7 +2,7 @@
 type: god
 culture: slavic
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 羅德 (Rod)
 

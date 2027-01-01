@@ -2,7 +2,7 @@
 type: god
 culture: minoan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 克瑞斯 (Cres, Κρής) — 克里特的神聖始祖
 

@@ -2,7 +2,7 @@
 type: god
 culture: mayan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 槳手雙神 (The Paddler Gods / Jun Ajaw & Yax Hal Chaak)
 

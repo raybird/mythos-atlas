@@ -2,7 +2,7 @@
 type: god
 culture: slavic
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Lada（拉達）
 

@@ -2,7 +2,7 @@
 type: story
 culture: aboriginal
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Mamaragan 與彩虹蛇之戰 — 雨季的起源
 

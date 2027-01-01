@@ -2,7 +2,7 @@
 type: god
 culture: finno-ugric
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Tapio（塔皮奧）
 

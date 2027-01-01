@@ -2,7 +2,7 @@
 type: story
 culture: ainu
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 貓頭鷹與人類的約定—阿伊努陸地守護神的契約
 

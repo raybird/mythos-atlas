@@ -2,7 +2,7 @@
 type: god
 culture: aboriginal
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Eingana — 夢蛇母神
 

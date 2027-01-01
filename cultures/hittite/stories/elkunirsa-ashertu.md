@@ -2,7 +2,7 @@
 type: story
 culture: hittite
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 艾爾庫尼爾沙與阿舍爾圖——迦南－西臺神話三角
 

@@ -2,7 +2,7 @@
 type: god
 culture: vietnamese
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Ông Địa／Thổ Địa — 越南土地神與家宅地祇：從門檻到村社的地方性神聖
 

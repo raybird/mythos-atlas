@@ -2,7 +2,7 @@
 type: story
 culture: philippine
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 坎拉翁的傳說：火山女神與霧中的王國 (The Legend of Kanlaon: The Volcano Goddess and the Kingdom in the Mist)
 

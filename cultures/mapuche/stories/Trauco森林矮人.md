@@ -2,7 +2,7 @@
 type: story
 culture: mapuche
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Trauco 森林矮人 (Trauco — El Duende del Bosque)
 

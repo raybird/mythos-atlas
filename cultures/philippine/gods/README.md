@@ -9,10 +9,10 @@
 | [Bakunawa](Bakunawa.md) | Bakunawa（月食巨蛇） | 部分查證 |
 | [Bathala](Bathala.md) | Bathala（至高神／造物主） | 部分查證 |
 | [Bulan](Bulan.md) | Bulan（米沙鄢月神） | 未查證 |
-| [Dalikamata](Dalikamata.md) | 達利卡瑪塔 (Dalikamata) | 未查證 |
+| [Dalikamata](Dalikamata.md) | 達利卡瑪塔 (Dalikamata) | 可疑 |
 | [Dian-Masalanta](Dian-Masalanta.md) | 迪安·瑪薩蘭塔（Dian Masalanta） | 部分查證 |
 | [Gugurang](Gugurang.md) | Gugurang（火山至高神） | 未查證 |
-| [Idiyanale](Idiyanale.md) | Idiyanale（伊迪亞納萊） | 未查證 |
+| [Idiyanale](Idiyanale.md) | Idiyanale（伊迪亞納萊） | 可疑 |
 | [Kaptan](Kaptan.md) | Kaptan — 米沙鄢的至高天神 | 未查證 |
 | [Lakambini](Lakambini.md) | 拉坎比尼 (Lakambini) | 未查證 |
 | [Lakapati](Lakapati.md) | Lakapati（豐收之神） | 部分查證 |
@@ -26,6 +26,6 @@
 | [Mayari](Mayari.md) | 瑪雅利 (Mayari / Bulan / Haliya) | 未查證 |
 | [Sidapa](Sidapa.md) | 西達帕 (Sidapa / Sidapa) | 未查證 |
 | [Sitan](Sitan.md) | 西坦 (Sitan) | 未查證 |
-| [Tala](Tala.md) | Tala — 星辰之女神 | 未查證 |
+| [Tala](Tala.md) | Tala — 星辰之女神 | 可疑 |
 | [haliya](haliya.md) | 哈莉亞 (Haliya) | 部分查證 |
 <!-- INDEX_END -->

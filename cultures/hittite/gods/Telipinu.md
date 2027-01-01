@@ -2,7 +2,7 @@
 type: god
 culture: hittite
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Telipinu（特利皮努）— 赫梯穀物與豐收之神
 

@@ -2,7 +2,7 @@
 type: story
 culture: incan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 結繩記事的起源：Quipu 與知識的織造 (The Origin of Quipu)
 

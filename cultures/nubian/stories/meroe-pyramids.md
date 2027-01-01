@@ -2,7 +2,7 @@
 type: story
 culture: nubian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 麥羅埃金字塔的建造神話——努比亞王室的永恆居所
 

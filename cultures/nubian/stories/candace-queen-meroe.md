@@ -2,7 +2,7 @@
 type: story
 culture: nubian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 坎蒂絲的復興——麥羅埃女王與亞歷山大大帝的衝突傳奇
 

@@ -2,7 +2,7 @@
 type: story
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 奧里沙·奧科與農業的起源 (Orisha Oko and the Gift of Farming)
 

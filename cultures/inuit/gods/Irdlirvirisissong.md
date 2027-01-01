@@ -2,7 +2,7 @@
 type: god
 culture: inuit
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Irdlirvirisissong — 月神之女與吞噬罪人的冥界存在
 

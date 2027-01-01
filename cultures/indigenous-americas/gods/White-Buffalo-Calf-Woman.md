@@ -2,7 +2,7 @@
 type: god
 culture: indigenous-americas
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # White Buffalo Calf Woman (Ptesáŋwiŋ) — 神聖女人、煙斗與七聖禮的贈予者
 

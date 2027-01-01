@@ -2,7 +2,7 @@
 type: story
 culture: etruscan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 伊特魯里亞的冥界之旅：靈魂的最後旅程
 

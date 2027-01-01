@@ -2,7 +2,7 @@
 type: story
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 奧索西與白色穿山甲的秘密 (Oshossi and the Secret of the White Pangolin)
 

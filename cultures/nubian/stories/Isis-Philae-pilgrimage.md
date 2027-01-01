@@ -2,7 +2,7 @@
 type: story
 culture: nubian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Isis 在菲萊島的朝聖——努比亞復活聖地的傳奇
 

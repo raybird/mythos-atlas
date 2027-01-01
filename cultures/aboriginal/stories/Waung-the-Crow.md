@@ -2,7 +2,7 @@
 type: story
 culture: aboriginal
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Waung 烏鴉 — 黑暗的盜取與永夜的降臨
 

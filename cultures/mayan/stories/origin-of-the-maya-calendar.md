@@ -2,7 +2,7 @@
 type: story
 culture: mayan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 曆法的誕生 — 馬雅神聖曆法起源神話
 

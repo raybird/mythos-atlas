@@ -2,7 +2,7 @@
 type: story
 culture: siberian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 第一位薩滿的鼓——宇宙之聲的起源
 

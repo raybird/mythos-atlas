@@ -2,7 +2,7 @@
 type: story
 culture: vietnamese
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 螺女 (Nàng Tiên Ốc)：從海螺中走出的妻子
 

@@ -2,7 +2,7 @@
 type: story
 culture: caucasian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 索斯魯科之死 — 納爾特最大英雄的隕落
 

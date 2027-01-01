@@ -2,7 +2,7 @@
 type: story
 culture: persian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 阿爾達希爾的神聖起源 (Ardashir's Divine Origin)
 

@@ -2,7 +2,7 @@
 type: story
 culture: caucasian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 納爾特的屠蛇之戰 — 高加索的混沌征伐
 

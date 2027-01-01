@@ -2,7 +2,7 @@
 type: story
 culture: basque
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 拉米亞克的黃金梳子：水精靈的誘惑與懲戒
 

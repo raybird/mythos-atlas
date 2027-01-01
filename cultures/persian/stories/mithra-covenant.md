@@ -2,7 +2,7 @@
 type: story
 culture: persian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 密特拉的原初契約 (Mithra's Primordial Covenant)
 

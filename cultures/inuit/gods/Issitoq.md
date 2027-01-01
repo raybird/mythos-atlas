@@ -2,7 +2,7 @@
 type: god
 culture: inuit
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Issitoq — 格陵蘭禁忌守護者
 

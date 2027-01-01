@@ -2,7 +2,7 @@
 type: story
 culture: sumerian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 凱什神廟讚美詩 (Kesh Temple Hymn)
 

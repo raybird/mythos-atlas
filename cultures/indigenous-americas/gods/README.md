@@ -15,7 +15,7 @@
 | [Kokopelli](Kokopelli.md) | Kokopelli（科科佩利／駝背吹笛者） | 部分查證 |
 | [Malsum](Malsum.md) | Malsum (Malsumis) — 格盧斯卡普的邪惡孿弟與北美二元創世 | 未查證 |
 | [Masauwu](Masauwu.md) | 莫索烏 (Masauwu / Maasaw) — 骨架人、死亡之神與第四世界之主 | 未查證 |
-| [Morning-Star](Morning-Star.md) | Morning Star（晨星神）— 黎明使者與戰士之星 | 未查證 |
+| [Morning-Star](Morning-Star.md) | Morning Star（晨星神）— 黎明使者與戰士之星 | 可疑 |
 | [Nanabozho](Nanabozho.md) | Nanabozho（納納博卓） | 部分查證 |
 | [Napi](Napi.md) | 納皮 (Napi) | 未查證 |
 | [Raven](Raven.md) | Raven（渡鴉） | 部分查證 |
@@ -24,9 +24,9 @@
 | [Tawa](Tawa.md) | 塔瓦（Tawa / Taiowa）— 霍皮人的太陽創造神 | 未查證 |
 | [Wakan-Tanka](Wakan-Tanka.md) | Wakan Tanka — 拉科塔至高神秘 | 未查證 |
 | [Wendigo](Wendigo.md) | Wendigo（溫迪戈） | 未查證 |
-| [White-Buffalo-Calf-Woman](White-Buffalo-Calf-Woman.md) | White Buffalo Calf Woman (Ptesáŋwiŋ) — 神聖女人、煙斗與七聖禮的贈予者 | 未查證 |
+| [White-Buffalo-Calf-Woman](White-Buffalo-Calf-Woman.md) | White Buffalo Calf Woman (Ptesáŋwiŋ) — 神聖女人、煙斗與七聖禮的贈予者 | 可疑 |
 | [玉米母神](玉米母神.md) | 玉米母神 Selu（塞盧）——切羅基族的生命之母 | 未查證 |
 | [米希佩舒](米希佩舒.md) | 米希佩舒 (Mishipeshu / Underwater Panther) — 銅與風浪的底界守護者 | 未查證 |
-| [蜘蛛祖母](蜘蛛祖母.md) | 蜘蛛祖母 (Spider Grandmother / Na'ashjé'ii Asdzáá) | 未查證 |
+| [蜘蛛祖母](蜘蛛祖母.md) | 蜘蛛祖母 (Spider Grandmother / Na'ashjé'ii Asdzáá) | 可疑 |
 | [雷鳥](雷鳥.md) | 雷鳥 (Thunderbird / Wakinyan Tanka) — 拍翅成雷的上界力量 | 未查證 |
 <!-- INDEX_END -->

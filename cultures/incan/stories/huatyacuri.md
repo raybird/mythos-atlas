@@ -2,7 +2,7 @@
 type: story
 culture: incan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 瓦提亞庫里的考驗 (Huatyacuri's Trials)
 

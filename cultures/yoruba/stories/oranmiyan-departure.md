@@ -2,7 +2,7 @@
 type: story
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 奧朗米揚出走的傳說 (The Departure of Ọ̀rànmíyàn)
 

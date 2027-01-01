@@ -2,7 +2,7 @@
 type: god
 culture: ainu
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Rera Kamuy — 風神雷拉·卡穆伊
 

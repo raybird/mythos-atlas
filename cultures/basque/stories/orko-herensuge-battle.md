@@ -2,7 +2,7 @@
 type: story
 culture: basque
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 奧爾科大戰赫倫蘇格：庇里牛斯山的雷龍之戰
 

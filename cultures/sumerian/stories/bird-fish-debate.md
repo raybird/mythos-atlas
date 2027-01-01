@@ -2,7 +2,7 @@
 type: story
 culture: sumerian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 鳥與魚之辯 (The Debate between Bird and Fish / 鳥魚論爭)
 

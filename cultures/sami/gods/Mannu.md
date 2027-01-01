@@ -2,7 +2,7 @@
 type: god
 culture: sami
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Mánnu — 薩米月神
 

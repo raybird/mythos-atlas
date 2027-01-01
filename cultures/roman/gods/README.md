@@ -5,7 +5,7 @@
 |------|------|------|
 | [Apollo](Apollo.md) | Apollo — 羅馬預言與醫藥之神 | 未查證 |
 | [Bacchus](Bacchus.md) | Bacchus — 羅馬酒神與狂喜之神 | 未查證 |
-| [Bellona](Bellona.md) | Bellona — 羅馬戰爭女神 | 未查證 |
+| [Bellona](Bellona.md) | Bellona — 羅馬戰爭女神 | 可疑 |
 | [Carmenta](Carmenta.md) | Carmenta (卡爾緬塔) | 未查證 |
 | [Ceres](Ceres.md) | Ceres — 羅馬農業與母親之愛女神 | 未查證 |
 | [Diana](Diana.md) | Diana — 羅馬狩獵與月亮女神 | 未查證 |

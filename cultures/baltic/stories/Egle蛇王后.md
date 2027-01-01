@@ -2,7 +2,7 @@
 type: story
 culture: baltic
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Egle蛇王后 (Eglė žalčių karalienė)
 

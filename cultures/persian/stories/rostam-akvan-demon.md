@@ -2,7 +2,7 @@
 type: story
 culture: persian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 魯斯塔姆與惡魔阿克萬——波斯英雄的深海試煉
 

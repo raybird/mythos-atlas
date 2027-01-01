@@ -2,7 +2,7 @@
 type: story
 culture: incan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Pachamama 與 Coropuna 聖山——大地之母的憤怒與和解
 

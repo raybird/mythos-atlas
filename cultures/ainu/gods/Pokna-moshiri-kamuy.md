@@ -2,7 +2,7 @@
 type: god
 culture: ainu
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Pokna-moshiri-kamuy（地下世界之神）
 

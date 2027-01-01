@@ -2,7 +2,7 @@
 type: god
 culture: sumerian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Šul-pa-è — 木星與光明之神
 

@@ -13,7 +13,7 @@
 | [Jūras-māte](Jūras-māte.md) | 尤拉斯．馬特（Jūras māte） | 未查證 |
 | [Laima](Laima.md) | Laima (萊瑪) | 未查證 |
 | [Laumė](Laumė.md) | 勞梅 (Laumė / Lauma) | 未查證 |
-| [Medeina](Medeina.md) | Medeina（梅黛娜）／Žvėrinė（日維林涅） | 未查證 |
+| [Medeina](Medeina.md) | Medeina（梅黛娜）／Žvėrinė（日維林涅） | 可疑 |
 | [Māra](Māra.md) | Māra (馬拉) | 未查證 |
 | [Mēness](Mēness.md) | Mēness (梅內斯) | 未查證 |
 | [Patollo（佩刻爾斯）](Patollo（佩刻爾斯）.md) | Patollo（佩刻爾斯） | 未查證 |
@@ -22,7 +22,7 @@
 | [Ragana](Ragana.md) | Ragana（拉格娜） | 未查證 |
 | [Saulė](Saulė.md) | Saulė (紹萊) | 未查證 |
 | [Teliavelis](Teliavelis.md) | Teliavelis (特勒雅韋利斯) | 未查證 |
-| [Teperūbas](Teperūbas.md) | Teperūbas (特佩魯巴斯) | 未查證 |
+| [Teperūbas](Teperūbas.md) | Teperūbas (特佩魯巴斯) | 可疑 |
 | [Vakarinė](Vakarinė.md) | 瓦卡琳涅 (Vakarinė) | 未查證 |
 | [Velnias](Velnias.md) | Velnias (維爾尼亞斯) | 未查證 |
 | [Vėjopatis（韋約帕蒂斯）](Vėjopatis（韋約帕蒂斯）.md) | Vėjopatis（韋約帕蒂斯）— 風神與樂土門衛 | 未查證 |

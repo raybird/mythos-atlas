@@ -2,7 +2,7 @@
 type: god
 culture: basque
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Mikelats（米凱拉茨）
 

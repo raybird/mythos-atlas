@@ -2,7 +2,7 @@
 type: story
 culture: sumerian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 銅與銀的辯論 (The Debate between Copper and Silver)
 

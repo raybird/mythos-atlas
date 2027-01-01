@@ -2,7 +2,7 @@
 type: story
 culture: etruscan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 富夫倫斯與葡萄藤——酒的起源
 

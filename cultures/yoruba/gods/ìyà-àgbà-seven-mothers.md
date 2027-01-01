@@ -2,7 +2,7 @@
 type: god
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 伊亞阿格巴：七位太母 (Ìyà Àgbà / Àwọn Ìyá Méje)
 

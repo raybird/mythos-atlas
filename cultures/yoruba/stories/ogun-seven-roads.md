@@ -2,7 +2,7 @@
 type: story
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 奧貢的七條道路 (Ògún Méje / Ògún's Seven Roads)
 

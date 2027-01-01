@@ -2,7 +2,7 @@
 type: story
 culture: sumerian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 羊與麥的辯論 (The Debate between Sheep and Grain)
 

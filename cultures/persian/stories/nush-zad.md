@@ -2,7 +2,7 @@
 type: story
 culture: persian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 努什扎德 (Nush-Zād) — 國王的半魔之子
 

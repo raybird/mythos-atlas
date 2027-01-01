@@ -100,3 +100,7 @@
 - hittite：stories/song-of-emergence（寫成末世論讚歌，與 CTH 344 的神王更替不符）、stories/ship-of-silver（冥界航行情節可疑）
 - maori：gods/Tanioro（查無此神的跡象，名字拆解與事蹟可疑）
 - mapuche：gods/Lituche（與已查證的 stories/lituche-first-man 矛盾）
+
+## 2027-01-01 初篩
+
+未查證的 1,859 個神祇與故事頁已初篩，分級、疑似重複與放錯目錄的頁面見 [triage.md](triage.md)。

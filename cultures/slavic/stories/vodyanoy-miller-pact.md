@@ -2,7 +2,7 @@
 type: story
 culture: slavic
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 磨坊主與水靈的契約：黑公雞的價碼
 

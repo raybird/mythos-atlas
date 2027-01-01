@@ -2,7 +2,7 @@
 type: story
 culture: yoruba
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 伊賈帕與野兔 (Ìjápá àti Ẹfùn / The Tortoise and the Hare)
 

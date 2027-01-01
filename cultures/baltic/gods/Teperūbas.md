@@ -2,7 +2,7 @@
 type: god
 culture: baltic
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Teperūbas (特佩魯巴斯)
 

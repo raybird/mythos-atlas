@@ -2,7 +2,7 @@
 type: story
 culture: persian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 卡烏斯王乘魔升天 (Kay Kavus's Flight to Heaven)
 

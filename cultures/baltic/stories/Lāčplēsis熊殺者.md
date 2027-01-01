@@ -2,7 +2,7 @@
 type: story
 culture: baltic
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 熊殺者拉奇普萊西斯 (Lāčplēsis)
 

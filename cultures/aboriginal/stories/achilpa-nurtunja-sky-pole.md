@@ -2,7 +2,7 @@
 type: story
 culture: aboriginal
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 阿奇爾帕與連天聖柱：斷裂的天軸 (The Achilpa and the Nurtunja: The Broken Sky-Pole)
 

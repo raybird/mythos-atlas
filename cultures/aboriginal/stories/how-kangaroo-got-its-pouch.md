@@ -2,7 +2,7 @@
 type: story
 culture: aboriginal
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 袋鼠育兒袋的由來 — 友誼與犧牲的傳說
 

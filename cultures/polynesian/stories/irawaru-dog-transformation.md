@@ -2,7 +2,7 @@
 type: story
 culture: polynesian
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 伊拉瓦魯：化狗的男人 (Irawaru: The Man Who Became a Dog)
 

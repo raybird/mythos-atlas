@@ -2,7 +2,7 @@
 type: god
 culture: indigenous-americas
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Morning Star（晨星神）— 黎明使者與戰士之星
 

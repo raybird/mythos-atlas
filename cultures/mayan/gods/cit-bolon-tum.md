@@ -2,7 +2,7 @@
 type: god
 culture: mayan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 西特·博隆·圖姆 (Cit Bolon Tum)：馬雅醫藥之神
 

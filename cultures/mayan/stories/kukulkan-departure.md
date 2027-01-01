@@ -2,7 +2,7 @@
 type: story
 culture: mayan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 庫庫爾坎的東去與歸來的承諾 (Kukulkan's Departure and the Promise of Return)
 

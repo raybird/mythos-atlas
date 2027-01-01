@@ -2,7 +2,7 @@
 type: story
 culture: tibetan
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # 三十三天聚會與帝釋天的考驗
 

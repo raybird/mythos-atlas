@@ -2,7 +2,7 @@
 type: story
 culture: inuit
 layer: sourced
-verification: unverified
+verification: suspect
 ---
 # Kiviuq 的史詩之旅 — 因紐特的奧德賽
 
