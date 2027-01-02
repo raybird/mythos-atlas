@@ -49382,5 +49382,222 @@
   "refs": [],
   "unsure": [],
   "batch": "AH-inuit-2027-01-02"
+ },
+ {
+  "file": "cultures/nubian/gods/Anuket.md",
+  "verdict": "fixed",
+  "reason": "依 Macadam、FHN I、Barguet、Hofmann、Strandberg 內文重寫，主軸改為卡瓦的阿努凱特；瞪羚寫明證據有限；不再談舊頁。",
+  "replacement": "",
+  "errors_found": [
+   "初稿把瞪羚寫成明確聖獸並自行詮釋其象徵",
+   "阿努凱特節、投金銀入河、解除魚禁只有未具來源的百科轉述，刪除",
+   "詞源 inq、Hestia/Vesta 對應只有百科依據，刪除",
+   "初稿漏掉卡瓦的大量材料"
+  ],
+  "refs": [
+   {
+    "ref": "Macadam, The Temples of Kawa II, 1955",
+    "status": "開頁確認內容（全文 OCR；頁碼依 OCR 頁眉推定）",
+    "url": "https://archive.org/details/Macadam_1955"
+   },
+   {
+    "ref": "Eide et al., eds., Fontes Historiae Nubiorum I, Bergen 1994",
+    "status": "開頁確認內容（archive.org 全文 OCR，nos. 2, 4, 11, 21, 24, 41）",
+    "url": "https://archive.org/details/romaindavid4_hotmail_FHNI"
+   },
+   {
+    "ref": "Barguet, La Stèle de la Famine à Séhel, 1953",
+    "status": "開頁確認內容（全文 OCR；只用浮雕題記、諸神名單與年代說明，未列頁碼）",
+    "url": "https://archive.org/details/BdE24"
+   },
+   {
+    "ref": "Hofmann, Die meroitische Religion, ANRW II.18.5, 1995",
+    "status": "開頁確認內容（de Gruyter 公開試閱）",
+    "url": "https://api.pageplace.de/preview/DT0400.9783110875720_A38197923/preview-9783110875720_A38197923.pdf"
+   },
+   {
+    "ref": "Strandberg, The Gazelle in Ancient Egyptian Art, 2009",
+    "status": "開頁確認內容（pp. 173–180）",
+    "url": "https://fundacionieae.es/wp-content/uploads/2024/08/GACELAS.pdf"
+   },
+   {
+    "ref": "Valbelle, Satis et Anoukis, 1981；Wilkinson 2003",
+    "status": "removed：未讀內文",
+    "url": ""
+   },
+   {
+    "ref": "Budka, Satet und Anuket, 2002",
+    "status": "未讀：PDF 有反機器人驗證頁，未繞過；未列入頁面",
+    "url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/3003/"
+   }
+  ],
+  "unsure": [
+   "親屬關係（女兒／姊妹／次要配偶）僅據維基百科轉述 Pinch 2004，頁面已註明",
+   "卡什塔殘碑第三神為 FHN 編者推定，頁面已寫推定"
+  ],
+  "batch": "AI-nubian-2027-01-02"
+ },
+ {
+  "file": "cultures/nubian/gods/Khonsu.md",
+  "verdict": "fixed",
+  "reason": "依 Lohwasser 2015、Macadam、Hofmann、Kendall 內文重寫；刪貝特雷什故事（埃及傳說、只讀過百科）、ROM 小像與詞源；Aqedise 改照 Hofmann 的論述。",
+  "replacement": "",
+  "errors_found": [
+   "初稿稱學界多視 Aqedise 為孔蘇的麥羅埃對應；Hofmann 認為不是孔蘇本名，較像阿蒙的一個面向",
+   "Xansa 查無依據，刪除",
+   "ROM 921.4.54 無法證實（審查者館方頁 403），刪除",
+   "御醫之誤隨貝特雷什段落一併刪除"
+  ],
+  "refs": [
+   {
+    "ref": "Lohwasser, Khonsu sitting IN Jebel Barkal, MittSAG 26, 2015",
+    "status": "開頁確認內容（全文）",
+    "url": "https://www.sag-online.de/wp-content/uploads/2017/01/Lohwasser2015_KhonsuSittungInJebelBarkal_MittSAG26.pdf"
+   },
+   {
+    "ref": "Macadam, The Temples of Kawa II, 1955",
+    "status": "開頁確認內容（全文 OCR；頁碼依 OCR 頁眉推定）",
+    "url": "https://archive.org/details/Macadam_1955"
+   },
+   {
+    "ref": "Hofmann, Die meroitische Religion, ANRW II.18.5, 1995",
+    "status": "開頁確認內容（de Gruyter 公開試閱）",
+    "url": "https://api.pageplace.de/preview/DT0400.9783110875720_A38197923/preview-9783110875720_A38197923.pdf"
+   },
+   {
+    "ref": "Kendall & Ahmed Mohamed, Sudan's Holy Mountain: Jebel Barkal and Its Temples, 2022",
+    "status": "開頁確認內容（全文）",
+    "url": "https://history.org.uk/files/download/28107/1704705744/Sudan_Holy_Mountain_Jebel_Barkal_and_its_Temples.pdf"
+   },
+   {
+    "ref": "Wilkinson 2003；Török 2002",
+    "status": "removed：未讀內文",
+    "url": ""
+   },
+   {
+    "ref": "ROM 921.4.54；Bentresh Stela",
+    "status": "removed：無法證實或只有百科依據",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "傑貝勒巴爾卡爾山中受祀為 Lohwasser 的推測，頁面已寫明",
+   "index.md 仍把 Khonsu 標為「月神/治療」，本頁已不寫治療（治療傳說是埃及本土的，未查反證）"
+  ],
+  "batch": "AI-nubian-2027-01-02"
+ },
+ {
+  "file": "cultures/nubian/gods/Osiris-of-Nubia.md",
+  "verdict": "fixed",
+  "reason": "依 Yellin 1995、Kendall 2022、Hofmann 內文重寫，三筆未讀專書全部移除；刪菲萊／比格島段與塔哈爾卡墓室比較。",
+  "replacement": "",
+  "errors_found": [
+   "初稿稱 B700 專門奉祀歐西里斯—德敦；Kendall 標題如此稱呼，正文則說神廟獻給阿蒙、聖所刻歐西里斯頌詩",
+   "初稿三筆書目都未讀且非主要段落依據",
+   "初稿談網路舊說並作絕對否定"
+  ],
+  "refs": [
+   {
+    "ref": "Yellin, Meroitic Funerary Religion, ANRW II.18.5, 1995, pp. 2869–2892",
+    "status": "開頁確認內容（公開試閱前段，約至 p. 2876；頁面書目已註明）",
+    "url": "https://api.pageplace.de/preview/DT0400.9783110875720_A38197923/preview-9783110875720_A38197923.pdf"
+   },
+   {
+    "ref": "Kendall & Ahmed Mohamed, Sudan's Holy Mountain: Jebel Barkal and Its Temples, 2022",
+    "status": "開頁確認內容（全文）",
+    "url": "https://history.org.uk/files/download/28107/1704705744/Sudan_Holy_Mountain_Jebel_Barkal_and_its_Temples.pdf"
+   },
+   {
+    "ref": "Hofmann, Die meroitische Religion, ANRW II.18.5, 1995",
+    "status": "開頁確認內容（de Gruyter 公開試閱）",
+    "url": "https://api.pageplace.de/preview/DT0400.9783110875720_A38197923/preview-9783110875720_A38197923.pdf"
+   },
+   {
+    "ref": "Welsby 1996；Morkot 2000；Welsby & Anderson 2004",
+    "status": "removed：未讀內文",
+    "url": ""
+   }
+  ],
+  "unsure": [
+   "B700 與歐西里斯—德敦的關係：2022 指南內文沒有解釋標題中的 Dedwen；維基百科 Atlanersa 轉引 2016 版 pp. 34, 94 稱奠基牌證明奉祀此複合神，2016 版本次未讀"
+  ],
+  "batch": "AI-nubian-2027-01-02"
+ },
+ {
+  "file": "cultures/nubian/stories/alara-legend.md",
+  "verdict": "fixed",
+  "reason": "改判改寫：卡瓦 IV、VI 的盟約敘事有全文英譯與註解，足以成頁。H1 原為「阿拉拉傳奇——庫什建國英雄」，改為「阿拉拉與阿蒙的盟約——庫什王朝的追憶」，需重建索引。",
+  "replacement": "",
+  "errors_found": [
+   "流亡王子、獅子不噬、金弓神諭、化獅等情節無依據，全部刪除",
+   "原稱生平見 Kashta、Piye 碑文；實際主要見塔比麗墓碑與塔哈爾卡卡瓦 IV、VI",
+   "跨文化平行建立在虛構情節上，刪除"
+  ],
+  "refs": [
+   {
+    "ref": "Eide et al., eds., Fontes Historiae Nubiorum I, Bergen 1994",
+    "status": "開頁確認內容（archive.org 全文 OCR，nos. 2, 4, 11, 21, 24, 41）",
+    "url": "https://archive.org/details/romaindavid4_hotmail_FHNI"
+   },
+   {
+    "ref": "Kendall & Ahmed Mohamed, Sudan's Holy Mountain: Jebel Barkal and Its Temples, 2022",
+    "status": "開頁確認內容（全文）",
+    "url": "https://history.org.uk/files/download/28107/1704705744/Sudan_Holy_Mountain_Jebel_Barkal_and_its_Temples.pdf"
+   },
+   {
+    "ref": "Welsby 1996；Török 1997；Kendall 1982",
+    "status": "removed：未支持原頁情節、本次未讀",
+    "url": ""
+   },
+   {
+    "ref": "Jansen-Winkeln, Alara und Taharka, 2003",
+    "status": "未讀：PDF 有反機器人驗證頁；未列入頁面",
+    "url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/2988/"
+   }
+  ],
+  "unsure": [
+   "伊里克—阿馬諾特（卡瓦 IX）與哈爾西奧特夫碑提及阿拉拉僅據 FHN I 說明，未讀 FHN II 原文",
+   "引文為 FHN I 英譯的中文轉譯，OCR 文字"
+  ],
+  "batch": "AI-nubian-2027-01-02"
+ },
+ {
+  "file": "cultures/nubian/stories/apedemak-victory.md",
+  "verdict": "withdraw",
+  "reason": "確認撤下：核心敘事（夢中授金弓三箭、apedemak-ms、白公牛血祭）無依據；可查的獅神材料已在 gods/Apedemak.md（partial）。",
+  "replacement": "cultures/nubian/gods/Apedemak.md",
+  "errors_found": [
+   "把卡瓦的阿蒙相關即位材料改寫成阿佩德馬克授弓",
+   "初稿 keep 的「南方之獅、臂力強健者」在所附網頁找不到，不保留",
+   "初稿 keep 的卡瓦 IX–XI 授弓說法本次無法讀原文（FHN II、Macadam I 限借閱），不保留"
+  ],
+  "refs": [],
+  "unsure": [],
+  "batch": "AI-nubian-2027-01-02"
+ },
+ {
+  "file": "cultures/nubian/stories/meroe-pyramids.md",
+  "verdict": "withdraw",
+  "reason": "確認撤下：沒有建造神話；王陵考古已由 gods/Royal-Cult.md（reviewed）涵蓋。",
+  "replacement": "cultures/nubian/gods/Royal-Cult.md",
+  "errors_found": [
+   "阿蒙託夢、夏至坡度、三神工班、獅靈守墓無依據",
+   "初稿 keep 稱人殉是科爾馬而非麥羅埃習俗，有反例",
+   "UNESCO 網頁本次回 403，初稿「超過 200 座」的 keep 未核對"
+  ],
+  "refs": [
+   {
+    "ref": "van Dijk, Retainer Sacrifice in Egypt and Nubia, 2007, pp. 135–155",
+    "status": "開頁確認內容（全文，pp. 147–149）",
+    "url": "https://www.jacobusvandijk.nl/docs/Retainer_Sacr.pdf"
+   },
+   {
+    "ref": "Yellin 1995, p. 2874",
+    "status": "開頁確認內容",
+    "url": "https://api.pageplace.de/preview/DT0400.9783110875720_A38197923/preview-9783110875720_A38197923.pdf"
+   }
+  ],
+  "unsure": [],
+  "batch": "AI-nubian-2027-01-02"
  }
 ]

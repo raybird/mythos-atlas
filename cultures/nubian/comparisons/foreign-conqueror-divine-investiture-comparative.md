@@ -74,7 +74,7 @@ layer: synthesis
 - 神權與王權的界面（[comparisons/sacred-kingship-global.md](../gods/Royal-Cult.md)）
 - 邊境神與邊境守護（[comparisons/frontier-fortress-gods-global.md](frontier-fortress-gods-global.md)）
 - 聖婚作為政治聯盟（[comparisons/divine-consort-alliance-comparative.md](divine-consort-alliance-comparative.md)）
-- 巡遊與節慶的神學（[stories/apedemak-victory.md](../stories/apedemak-victory.md)）
+- 巡遊與節慶的神學（[gods/Apedemak.md](../gods/Apedemak.md)）
 
 ## 延伸閱讀（AI 列出，未查證）
 

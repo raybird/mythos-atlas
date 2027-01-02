@@ -29,7 +29,7 @@ verified_on: 2027-01-01
 
 ## 神系
 
-Amun(王權/納帕塔主神)、Apedemak(獅頭戰神/王權授予/麥羅埃主神)、Amesemi(女神/Apedemak配偶)、Isis(伊西斯)、Osiris(歐西里斯/冥界)、Horus(荷魯斯/王權)、Sebiumeker(生殖/守門)、Dedun(香料與財富/亡故統治者的守護)、Arensnuphis(麥羅埃與下努比亞神祇)、Mandulis(下努比亞太陽神)、Anhur(埃及戰/狩獵神)、Mut(母神)、Khonsu(月神/治療)
+Amun(王權/納帕塔主神)、Apedemak(獅頭戰神/王權授予/麥羅埃主神)、Amesemi(女神/Apedemak配偶)、Isis(伊西斯)、Osiris(歐西里斯/冥界)、Horus(荷魯斯/王權)、Sebiumeker(生殖/守門)、Dedun(香料與財富/亡故統治者的守護)、Arensnuphis(麥羅埃與下努比亞神祇)、Mandulis(下努比亞太陽神)、Anhur(埃及戰/狩獵神)、Mut(母神)、Khonsu(月神)
 
 ## 核心母題
 

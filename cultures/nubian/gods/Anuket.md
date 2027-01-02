@@ -2,56 +2,54 @@
 type: god
 culture: nubian
 layer: sourced
-verification: suspect
+verification: partial
+verified_on: 2027-01-02
 ---
 # Anuket（阿努凱特）— 尼羅河急流的守護者
 
-Anuket（阿努凱特，努比亞語亦作 Anuket）是努比亞萬神殿中掌管尼羅河急流與第一瀑布下游水域的女神，為 Satis 之女、Khnum 之妻。她的名字源於努比亞語「Anuk」，意為「擁抱」或「環繞」——象徵河水環繞河岸、滋養萬物的力量。在庫什王國的宗教體系中，Anuket 是尼羅河灌溉系統的守護者，她的角色從單純的水神擴展為農業豐收與王國繁榮的保障。
+Anuket（阿努凱特，古埃及語作 *ˁnqt*，希臘化作 Anukis）是尼羅河第一瀑布一帶的女神，常與公羊首神庫努姆（Khnum）及女神薩蒂斯（Satis／Satet）並列。她的主要聖地在塞赫勒島（Sehel），崇拜也隨埃及人與庫什王室向南進入努比亞。
 
 ## 神格與屬性
 
-- **類別：** 河流女神、灌溉守護者、豐饒女神
-- **象徵：** 高羽冠（feathered headdress）、水壺、棕櫚葉
-- **聖獸：** 河馬、鱷魚
-- **聖城：** Elephantine（象島）、Aswan、Philae
-- **對應：** 埃及 Anuket、希走 Demeter、蘇美 Ninkasi
+- **類別：** 第一瀑布地區的女神
+- **裝束：** 高聳的羽毛冠（有些場合改戴雙冠）
+- **相關動物：** 瞪羚（證據有限，見下）
+- **常見稱號：** 塞赫勒女主人、象島女主人
 
 ## 神話與崇拜
 
-### 尼羅河的三神體系
+### 第一瀑布的三神
 
-在 Elephantine 島的宗教傳統中，Anuket 與其父母 Satis、Khnum 構成「尼羅河三神體系」（Elephantine Triad）：Khnum 在地下維繫源頭，Satis 以水壺釋放水源，Anuket 則在地表引導河水流向三角洲。此三神分工反映了古代努比亞對水文循環的精細理解——尼羅河的水源（第一瀑布）、流向（急流區）與灌溉（三角洲）被視為三位一體的神聖功能。在庫什王國的灌溉神學中，Anuket 的角色最為關鍵：她是水與土地之間的中介者，她的祝福決定了農田的收成。每年尼羅河泛濫季開始時，Elephantine 島的祭司會舉行「迎水儀式」（Festival of the Inundation），將 Anuket 的神像從神廟中請出，放置於河岸接受河水的洗禮——此儀式象徵 Anuket 與尼羅河的合一，保證河水帶來肥沃的淤泥而非毀滅性的洪水。
+阿努凱特原屬圍繞瀑布之神庫努姆的一組神祇。親屬關係有不同說法：她常被說成庫努姆與薩蒂斯的女兒，也有人認為她是薩蒂斯的姊妹或庫努姆的次要配偶（維基百科轉述 Pinch 2004；本頁未讀該書）。麥卡丹（Macadam II, p. 86）則直接稱薩蒂斯與阿努凱特為庫努姆的配偶。
 
-### 河神的盛宴
+塞赫勒島的「飢荒石碑」刻於托勒密時期，文字卻繫於第三王朝國王左塞（Djoser）第 18 年。碑頂浮雕中，左塞向瀑布地區的三位神獻祭：庫努姆、薩蒂斯與阿努凱特。阿努凱特頭戴羽飾，題記稱她為「塞赫勒的女主人，統領努比亞者」。碑文也把她列在庫努姆神廟的諸神名單中。
 
-在 Elephantine 島出土的石碑銘文中，記錄了 Anuket 崇拜中最盛大的儀式——「河神的盛宴」（Feast of Anuket）。在此儀式中，祭司與信徒聚集於河岸，將牛奶、蜂蜜、穀物與魚類傾倒入河中，作為對 Anuket 的獻祭。此「傾倒入河」的獻祭方式在全球水神信仰中極為罕見——多數文明的水神獻祭是將祭品放置於河岸或漂浮於水面，而非將其沉入水中。努比亞的此種實踐可能反映了 Anuket 的核心屬性：她「擁抱」河水，所有被投入河中的祭品都成為她的一部分。在希羅多德的《歷史》中，他描述了 Elephantine 島居民「以牛奶傾入河中」的習俗——此描述可能指的正是 Anuket 的祭祀。
+### 努比亞的阿努凱特
 
-### 與河馬的神聖連結
+庫什王朝在卡瓦（Kawa）的阿蒙神廟留下相當多她的形象。發掘者麥卡丹（Macadam）指出，阿努凱特在卡瓦至少出現八次；國王夏巴卡（Shabako）曾為她建過石造建築，位置可能在後來的 B 神廟一帶。在卡瓦，若薩蒂斯與阿努凱特只畫其中一位，被選上的總是阿努凱特，而且她陪伴的是卡瓦當地的阿蒙—拉，不是底比斯或納帕塔的阿蒙。麥卡丹因此推測她與此地可能有特殊淵源。
 
-Anuket 與河馬的關係在努比亞宗教中具有特殊意義。在 Nubian 岩壁繪畫中，Anuket 經常以河馬的形象出現，或被描繪為站在河馬背上。河馬在努比亞文化中具有雙重象徵——牠既是尼羅河的守護者（保護河流不受鱷魚侵害），也是危險的化身（河馬的攻擊性）。此雙重性恰好反映了尼羅河本身對努比亞人的意義：它是生命的源頭，同時也是毀滅的力量。在庫什王國的皇家藝術中，河馬形象被廣泛用於護身符與印章——這些護身符的功能可能是尋求 Anuket 的保護，確保佩戴者在河上航行或渡河時免受災禍。
+塔哈爾卡（Taharqa）神龕的浮雕更把她分成兩位，題作 Anukis Nty 與 Anukis Bꜣ。麥卡丹說他不知道別處有類似例子，也沒有令人滿意的解釋。塔哈爾卡第 6 年的卡瓦第 IV 號石碑，碑頂同樣刻著國王在卡瓦的阿蒙—拉與阿努凱特面前獻祭。
 
-## 跨文化對應
+埃及一方也把她和南方連在一起。卡什塔（Kashta）在象島立的殘碑保存了庫努姆與薩蒂斯之名，第三位神推定是阿努凱特。後來普薩美提克二世紀念遠征努比亞的謝拉勒（Shellal）石碑，則稱她為「弓地（努比亞）之首的阿努凱特」。
 
-| 努比亞 Anuket | 對應神祇 | 文化 |
-|---|---|---|
-| 河流引導者 | Nanshe（水之女神） | 蘇美 |
-| 灌溉守護者 | Demeter（豐饒） | 希臘 |
-| 水與生育 | Tiamat（原水） | 美索不達米亞 |
-| 河馬守護 | Taweret（河馬女神） | 埃及 |
-| 水之擁抱 | Varuṇa（水之守護者） | 吠陀印度 |
-| 河流盛宴 | Ganges 河祭（Ganga Puja） | 印度 |
+### 麥羅埃時期
+
+依霍夫曼（Hofmann）的整理，薩蒂斯與阿努凱特在納帕塔時期的蘇丹受到崇拜，但阿努凱特幾乎不見於麥羅埃的圖像。她舉出的例外是加斯坦（John Garstang）在麥羅埃城發掘的釉陶柱鼓殘件，上面有薩蒂斯與阿努凱特兩位帶翼、奠酒的女神；霍夫曼認為那種翅膀姿勢並非麥羅埃本土風格。
+
+### 阿努凱特與瞪羚
+
+阿努凱特常被說以瞪羚為聖獸。研究瞪羚圖像的斯特蘭德貝里（Strandberg）檢視後認為，兩者的關聯只見於有限的材料，多屬新王國時期、集中在底比斯西岸，並不如以往認為的普遍。最明確的是兩件代爾麥地那出土的陶片，其中一件把走出山間的瞪羚直接題作阿努凱特。把她稱為「瞪羚女主人」的銘文則晚到西元一世紀的埃斯納神廟。
 
 ## 相關神祇
 
-- **Satis：** 母親，掌管水源釋放
-- **Khnum：** 配偶，陶輪造人之神
-- **Apedemak：** 同時代的努比亞戰神
-- **Amun-of-Napata：** 努比亞版阿蒙，與 Anuket 共同維繫尼羅河秩序
+- **Satis（薩蒂斯）：** 瀑布地區女神，常與她並列
+- **Khnum（庫努姆）：** 公羊首神，瀑布地區的主神
+- **Amun-Re（阿蒙—拉）：** 在卡瓦由她陪伴
 
 ## 參考文獻
 
-- J. Leclant, *Recherches sur les monuments thébains de la XXVe dynastie dite éthiopienne*, 1965
-- S. Aufrère, *L'univers minéral dans la pensée égyptienne*, 1991
-- T. Kendall, *Kush: Lost Kingdom of the Nile*, 1982
-- W. B. Emery, *Egypt in Nubia*, 1965
-- Herodotus, *Histories*, Book II (描述 Elephantine 島習俗)
+- Macadam, M. F. Laming. *The Temples of Kawa*, II: *History and Archaeology of the Site*. London: Oxford University Press, 1955, pp. 14, 16, 86–87.
+- Eide, Tormod, Tomas Hägg, Richard Holton Pierce and László Török, eds. *Fontes Historiae Nubiorum*, vol. I. Bergen, 1994, nos. 4, 21, 41.
+- Barguet, Paul. *La Stèle de la Famine à Séhel*. Le Caire: Institut français d'archéologie orientale, 1953.
+- Hofmann, Inge. "Die meroitische Religion. Staatskult und Volksfrömmigkeit." *Aufstieg und Niedergang der römischen Welt* II.18.5. Berlin–New York: de Gruyter, 1995, pp. 2816–2817.
+- Strandberg, Åsa. *The Gazelle in Ancient Egyptian Art: Image and Meaning*. Uppsala Studies in Egyptology 6. Uppsala, 2009, pp. 173–180.

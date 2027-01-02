@@ -2,61 +2,51 @@
 type: god
 culture: nubian
 layer: sourced
-verification: suspect
+verification: partial
+verified_on: 2027-01-02
 ---
 # Osiris in Nubia — 努比亞語境下的歐西里斯
 
 - **文化：** 努比亞／庫什神話 (Nubian/Kushite Mythology)
-- **職掌：** 冥界、死後審判、復活、豐收、王權延續
+- **職掌：** 冥界、死後復活、喪葬
 
 ## 概述
 
-歐西里斯（Osiris）在努比亞宗教中扮演了與埃及既相似又獨特的角色。做為冥界之王與復活之神，歐西里斯在庫什王國的信仰體系中被賦予了更強烈的「王權合法性」功能——努比亞法老將自己視為歐西里斯在人間的化身，死後透過「歐西里斯化」儀式確保靈魂（Ba）順利通過冥界審判。與埃及不同的是，努比亞版本的歐西里斯崇拜與本土的 Dedun（香料與冥界之神）深度融合，形成了獨特的「雙重冥界體系」——歐西里斯負責道德審判，Dedun 負責香料供應與靈魂供養。考古證據顯示，在納帕塔與麥羅埃的努比亞金字塔墓室中，歐西里斯的陪葬雕像與埃及版本存在顯著差異——努比亞版本的歐西里斯手持的不是彎鉤權杖（heka），而是一把獅頭權杖，象徵與 Apedemak 的戰神功能融合。
+歐西里斯是埃及的冥界之王：妻子伊西斯（Isis）與她的姊妹奈芙蒂斯（Nephthys）、阿努比斯（Anubis）保存他的遺體、使他復活，讓他在地下世界得到永生、為王。亡者仿照他的葬儀下葬，期望同樣獲得來世。庫什與麥羅埃的王室和地方菁英接受了這套信仰，同時加入自己的做法。
 
-## 神話事蹟
+## 神話與崇拜
 
-### 冥界審判與麥羅埃
+### 傑貝勒巴爾卡爾的 B 700 神廟
 
-歐西里斯在努比亞冥界信仰中的核心功能是主持「心臟稱量」儀式——死者的心臟被置於瑪亞特（Ma'at）的羽毛旁邊稱量，若心臟輕於羽毛則靈魂進入永恆的蘆葦原（Aaru），若重於羽毛則被阿米特（Ammit）吞噬。努比亞版本增加了本土元素：在心臟稱量前，死者需先接受 Dedun 的香料薰淨——只有被乳香與沒藥淨化過的靈魂才能接近歐西里斯的審判大廳。麥羅埃時期的墓室壁畫描繪了努比亞特有的「歐西里斯農業」場景——冥界之王手持麥穗站在尼羅河畔，象徵死後復活與豐收的雙重承諾。努比亞人相信，法老死後在歐西里斯的王座旁邊獲得一個位置，協助統治冥界的秩序。
+國王阿特拉內薩（Atlanersa）與繼任者森卡瑪尼斯肯（Senkamanisken）約在西元前七世紀中後期建造 B 700 神廟。肯德爾（Kendall）等人的導覽以「阿特拉內薩的歐西里斯—德敦（Osiris-Dedwen）神廟」稱呼它，正文則說神廟獻給阿蒙，而聖所刻有一篇給歐西里斯的長頌詩。兩位神在這裡關係密切。
 
-### 歐西里斯與 Apedemak 的融合
+聖所中央原有花崗岩聖舟座，在重要場合承接從大神廟抬來的阿蒙聖舟。肯德爾的解釋是：阿蒙如同夜行的太陽，進入歐西里斯所在的土丘、與他合一後重生；儀式可能配合舊王去世、新王選出。這是作者依埃及神話文獻所作的推論。神廟後牆有一道假門，彷彿通往山中，後來改成小室，地板下埋有歐西里斯小像。
 
-在庫什王國的宗教融合（syncretism）過程中，歐西里斯與本土的獅戰神 Apedemak 發生了獨特的神格融合。努比亞神廟浮雕中出現了「歐西里斯-阿佩德馬克」（Osiris-Apedemak）的混合形象——歐西里斯的木乃伊姿態配上獅頭，手持戰弓而非傳統的彎鉤。此融合象徵「死後的戰士力量」——戰死者透過歐西里斯的復活功能與 Apedemak 的戰神力量雙重加持，獲得更強大的來世力量。此融合在埃及本土從未出現，是努比亞宗教創新的典型案例。
+德敦（Dedun／Dedwen）是與努比亞相連的神，霍夫曼（Hofmann）指出他到西元前七世紀中葉仍在傑貝勒巴爾卡爾受祀。
 
-### 與 Isis 的努比亞關係
+### 節慶與「麥羅埃的歐西里斯」
 
-歐西里斯的妻子伊西斯（Isis）在努比亞的菲萊島（Philae）神廟中受到極為隆重的崇拜——此神廟在努比亞被視為歐西里斯復活神話的聖地。努比亞版本的歐西里斯-伊西斯神話強調伊西斯為歐西里斯復仇的堅毅——她獨自前往努比亞尋找丈夫散落的身體碎片，並在菲萊島的蘆葦叢中找到最後一塊遺骸。此版本將菲萊島定位為歐西里斯真正安息之地，使努比亞成為復活神話的地理中心。
+納帕塔時期的國王哈爾西奧特夫（Harsiyotef）在銘文中記有歐西里斯與阿蒙合祭的節日，另有一個「麥羅埃的歐西里斯」的節日。霍夫曼說這個節日對象除此之外沒有佐證，不過埃及的魔法紙草提過「麥羅埃的歐西里斯」。
 
-## 跨文化對應
+### 麥羅埃的王室墓葬
 
-| 文化 | 對應神祇 | 共通點 |
-|------|----------|--------|
-| 埃及神話 | Osiris（歐西里斯） | 冥界之王、復活、心臟稱量 |
-| 希臘神話 | Dionysus（狄奧尼索斯） | 死而復生、豐收、神秘儀式 |
-| 美索不達米亞 | Dumuzid/Tammuz（杜姆茲） | 死後復活、季節循環、伊南娜/伊西斯的配偶 |
-| 迦南神話 | Baal-Mot（巴力-摩特） | 死亡與復活的季節性神話 |
-| 基督教 | Jesus Christ（耶穌基督） | 死後三日復活、永生承諾 |
-| 泰國／高棉 | Preah Thong（帕通） | 南亞復活神話的印度化版本 |
+麥羅埃王室的金字塔東側附有祭堂。依耶林（Yellin）的研究，祭堂浮雕、葬俗與隨葬品清楚顯示王室的喪葬宗教以歐西里斯信仰為中心。較晚的祭堂在西牆龕中放石碑或歐西里斯正面像。諸神不只向歐西里斯獻祭，也向牆上端坐的墓主獻祭，這與埃及做法不同；耶林認為墓主本人可能被視同歐西里斯。
+
+葬俗也有明顯差異。王室死者大概沒有製成木乃伊；納帕塔時期常見的夏勃替（shabti）僕役小像，麥羅埃王墓中不再放置；部分墓葬另有獻祭的動物與殉葬者。
+
+### 喪葬銘文
+
+麥羅埃文的喪葬銘文出現在較富裕墓葬的石碑與供桌上，格式固定：先呼告伊西斯與歐西里斯，再列死者與父母之名、頭銜，最後祈求供品。霍夫曼特別指出，這些銘文總是把伊西斯排在歐西里斯之前。信仰不限於王室，卡拉諾格（Karanog）、塞代因加（Sedeinga）、法拉斯（Faras）等地的菁英墓葬也有同類器物；下層民眾的想法則因墓葬簡樸而所知甚少。
 
 ## 相關神祇
 
-- **Isis（伊西斯）**——歐西里斯之妻，菲萊島的主神
-- **Horus（荷魯斯）**——歐西里斯之子，王權象徵
-- **Dedun（德敦）**——努比亞本土冥界/香料之神，與歐西里斯融合
-- **Anubis（阿努比斯）**——木乃伊製作者，引導靈魂至審判大廳
-- **Apedemak（阿佩德馬克）**——獅戰神，與歐西里斯發生神格融合
-
-## 出現在
-
-- 麥羅埃神廟浮雕（歐西里斯-阿佩德馬克混合形象）
-- 納帕塔努比亞金字塔墓室壁畫
-- 菲萊島伊西斯神廟努比亞銘文
-- Derek Welsby《庫什王國》(The Kingdom of Kush)
-- Derek Welsby & Julie Anderson《Sudan: Ancient Treasures》
+- **伊西斯（Isis）：** 歐西里斯之妻，麥羅埃喪葬呼告中排在前面
+- **阿努比斯（Anubis）與奈芙蒂斯（Nephthys）：** 冥界與喪葬的主要神祇
+- **阿蒙（Amun）：** 在 B 700 的儀式解釋與部分節慶中與歐西里斯相連
+- **德敦（Dedun）：** 與 B 700 神廟名稱相連的努比亞神
 
 ## 參考文獻
 
-- Welsby, Derek. *The Kingdom of Kush: The Napatan and Meroitic Empires*. London: British Museum Press, 1996.
-- Kendall, Timothy. "Nubian Religion." In *The Oxford Encyclopedia of Ancient Egypt*, edited by Donald B. Redford, vol. 2, 540-543. Oxford: Oxford University Press, 2001.
-- Morkot, Robert. *The Black Pharaohs: Egypt's Rulers of the Kushite Dynasty*. London: Reaction Books, 2000.
-- Emberling, Geoff & Helen Morrison. *Sudan: Ancient Treasures*. London: British Museum Press, 2010.
+- Yellin, Janice W. "Meroitic Funerary Religion." *Aufstieg und Niedergang der römischen Welt* II.18.5. Berlin–New York: de Gruyter, 1995, pp. 2869–2892.（本頁只讀到公開試閱的前段，至 p. 2876 左右）
+- Kendall, Timothy and El-Hassan Ahmed Mohamed. *Sudan's Holy Mountain: Jebel Barkal and Its Temples. A Visitor's Guide*. 2022, pp. 77–80.
+- Hofmann, Inge. "Die meroitische Religion. Staatskult und Volksfrömmigkeit." *Aufstieg und Niedergang der römischen Welt* II.18.5. Berlin–New York: de Gruyter, 1995, pp. 2805, 2813, 2831.
