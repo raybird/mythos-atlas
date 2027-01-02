@@ -5,7 +5,6 @@
 |------|------|------|
 | [Atagutaaluk](Atagutaaluk.md) | Atagutaaluk — 大饑荒的孑遺（Queen of Igloolik） | 未查證 |
 | [Qivittoq-棄土流浪者](Qivittoq-棄土流浪者.md) | Qivittoq — 走入荒野的棄土流浪者 | 未查證 |
-| [Sedna完整起源](Sedna完整起源.md) | Sedna 的完整起源 | 未查證 |
 | [aakuluujjusi-garment-creation](aakuluujjusi-garment-creation.md) | 衣物化獸：女子以靴與褲造出海象和馴鹿 | 部分查證 |
 | [aningan-malina-sun-moon](aningan-malina-sun-moon.md) | Aningan 追逐 Malina：因紐特的日月傳說 | 未查證 |
 | [aqsarniit-northern-lights](aqsarniit-northern-lights.md) | 天空中的足球賽——因紐特北極光傳說 (Aqsarniit) | 未查證 |

@@ -19521,7 +19521,7 @@
  {
   "file": "cultures/inuit/gods/Sedna.md",
   "verdict": "fixed",
-  "reason": "依 Boas 記錄改寫起源故事",
+  "reason": "依 Boas 記錄改寫起源故事　2027-01-02 版本差異補史密斯海峽與格陵蘭的說法。",
   "replacement": "",
   "errors_found": [
    "手指化為海象與鯨的次序錯誤",
@@ -19544,6 +19544,11 @@
     "ref": "Laugrand, Frédéric B., and Jarich G. Oosten. *Inuit Shamanism and Christianity: Transitions and Transformations in the Twentieth Century*. McGill-Queen's University Press, 2010.",
     "status": "added",
     "url": "https://www.jstor.org/stable/j.cttq4857"
+   },
+   {
+    "ref": "Kroeber, A. L. \"The Eskimo of Smith Sound.\" Bulletin AMNH 12 (1899), 317–318",
+    "status": "開頁確認內容",
+    "url": ""
    }
   ],
   "unsure": [
@@ -49359,6 +49364,22 @@
     "url": ""
    }
   ],
+  "unsure": [],
+  "batch": "AH-inuit-2027-01-02"
+ },
+ {
+  "file": "cultures/inuit/stories/Sedna完整起源.md",
+  "verdict": "withdraw",
+  "reason": "與已查證的 gods/Sedna.md 重複，且情節多處與原文不符；各地版本不同，沒有「完整起源」定本。",
+  "replacement": "cultures/inuit/gods/Sedna.md",
+  "errors_found": [
+   "父親寫成寡婦",
+   "丈夫寫成烏鴉／海燕（應為暴風鸌）",
+   "趁丈夫外出偷逃（原文父親先殺暴風鸌）",
+   "格陵蘭版本稱 Nuliajuk",
+   "父親被逐凍死與跨文化對應查無出處"
+  ],
+  "refs": [],
   "unsure": [],
   "batch": "AH-inuit-2027-01-02"
  }
