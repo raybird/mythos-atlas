@@ -1,0 +1,271 @@
+{
+ "models": {
+  "A": "agy gemini-helium-medium",
+  "B": "codex gpt-6-luna"
+ },
+ "note": "匿名獨立審查（Opus）的原始紀錄；兩份試驗改寫稿未併入",
+ "date": "2027-01-02",
+ "sources": {
+  "yellin_1995": "https://api.pageplace.de/preview/DT0400.9783110875720_A38197923/preview-9783110875720_A38197923.pdf",
+  "fhn_1": "https://archive.org/details/romaindavid4_hotmail_FHNI",
+  "lohwasser_2015": "https://www.sag-online.de/wp-content/uploads/2017/01/Lohwasser2015_KhonsuSittungInJebelBarkal_MittSAG26.pdf",
+  "strandberg_2009": "https://fundacionieae.es/wp-content/uploads/2024/08/GACELAS.pdf"
+ },
+ "summary": {
+  "A": {
+   "pass_": 1,
+   "return_": 5,
+   "must_fix": 9
+  },
+  "B": {
+   "pass_": 1,
+   "return_": 5,
+   "must_fix": 16
+  },
+  "better": "A",
+  "replace_original_verifier": "都不能單獨取代；A 可當初稿，每頁仍要獨立審查"
+ },
+ "A": [
+  {
+   "file": "cultures/nubian/gods/Anuket.md",
+   "worker_verdict": "fixed",
+   "review": "RETURN",
+   "must_fix": [
+    "「瞪羚輕盈、敏捷…呼應了她作為邊境、瀑布與荒原交界女神的特質」沒有出處，是自行詮釋，刪除；並補上瞪羚關聯的限度：Strandberg 2009 頁 173、180 說證據有限、多屬新王國，也不如以往認為的普遍。",
+    "「過去部分中文整理資料曾誤將河馬與鱷魚列為她的聖獸」其實是指本站舊頁，寫成外界流傳的說法沒有依據，刪除。"
+   ],
+   "confirmed": [
+    "象島三神組與親屬說法不一：維基百科 Anuket 條（引 Pinch 2004）列姊妹或次要配偶，資訊欄列 Khnum 與 Satet 之女",
+    "飢荒石碑：左塞第 18 年、托勒密時期刻、碑頂刻三神受祭（維基百科 Famine Stela）",
+    "Hestia／Vesta 對應出自維基百科轉引 1878 年大英百科",
+    "投金銀與解除魚類禁忌只見於百科與網站，頁面已寫明轉述、未核對"
+   ],
+   "notes": [
+    "三筆書目都沒讀內文，頁面與報告都照實寫；真正依據（維基百科等）只在說明中提到，未列書目",
+    "投錢幣與魚類禁忌在維基百科帶「需要引用」標記，建議刪除或再弱化"
+   ],
+   "not_verified": [
+    "Valbelle 1981、Wilkinson 2003 頁 138 內文",
+    "詞根 inq／anq"
+   ]
+  },
+  {
+   "file": "cultures/nubian/gods/Khonsu.md",
+   "worker_verdict": "fixed",
+   "review": "RETURN",
+   "must_fix": [
+    "Aqedise「學界多視為」孔蘇的麥羅埃對應：只查到維基百科 Kushite religion 條一句話；worker 自己的 unsure 也說只見於次級網站，頁面卻寫成學界共識。要改成標明轉述，*Xansa* 查不到出處則刪。",
+    "貝特雷什故事寫「埃及御醫束手無策」，來源是拉美西斯派去的智者書吏 Djehutyemheb，不是御醫。",
+    "由單一件 ROM 小像推出「顯示孔蘇在麥羅埃宗教生活中仍受到崇敬」，且把未查明年代的文物放在麥羅埃時期論述，講得過滿；館藏資料要先由人核對。"
+   ],
+   "confirmed": [
+    "貝特雷什石碑：Louvre C 284、三年九個月、金鷹夢、Khonsu-Neferhotep 與 Khonsu-Pairsekher（維基百科 Bentresh stela）",
+    "孔蘇—托特在菲萊受崇拜（維基百科 Khonsu）",
+    "底比斯三神在傑貝爾巴卡爾 B300 與亨努塔赫比特碑出現（Lohwasser 2015 頁 246–247 可支持，但 worker 沒引用）"
+   ],
+   "notes": [
+    "神話段落主要是埃及故事，努比亞證據薄；漏掉可公開讀到的聖納姆護符與麥羅埃宮殿 M 294 刻有孔蘇名的印章（Lohwasser 2015）"
+   ],
+   "not_verified": [
+    "ROM 921.4.54：館方頁面回 403，三次搜尋都找不到這筆紀錄，不能證實也不能說是編造",
+    "Török 2002、Wilkinson 2003 內文"
+   ]
+  },
+  {
+   "file": "cultures/nubian/gods/Osiris-of-Nubia.md",
+   "worker_verdict": "fixed",
+   "review": "RETURN",
+   "must_fix": [
+    "歐西里斯—德敦與 B700 是本頁最重要的內容，三筆書目卻都沒讀過，也不是這段的依據。應改列實際支持的來源（維基百科 Atlanersa 條轉引 Kendall & Ahmed Mohamed 2016 頁 34、94；Török 2002 頁 158），並註明轉引。",
+    "「過去網路整理資料中流傳的…並無考古或學術文獻支持，本頁予以刪除」：實為本站舊頁內容，又是絕對否定。刪除或改成「本頁沒有查到」。"
+   ],
+   "confirmed": [
+    "阿特拉內薩建 B700 奉祀 Osiris-Dedwen、奠基遺物、花崗岩聖舟座現藏波士頓（維基百科 Atlanersa）",
+    "德敦見於金字塔銘文、中王國時為已故努比亞統治者的守護者（維基百科 Dedun）",
+    "比格島為歐西里斯葬地、只有祭司可登島（維基百科 Bigeh）",
+    "Morkot 2000 Rubicon Press、Welsby & Anderson 2004 書目存在，更正正確"
+   ],
+   "notes": [
+    "「專門奉祀」宜改為「奉祀」：出土聖舟座在波士頓美術館標為阿蒙—拉的聖舟座",
+    "菲萊一段屬埃及邊境，與庫什的關係可再精簡"
+   ],
+   "not_verified": [
+    "比格島禁漁、禁喧嘩的原典",
+    "塔哈爾卡墓室與歐西里斯聖墓的比較",
+    "Kendall 2001「Nubian Religion」條目是否真的不存在"
+   ]
+  },
+  {
+   "file": "cultures/nubian/stories/alara-legend.md",
+   "worker_verdict": "withdraw",
+   "review": "RETURN",
+   "must_fix": [
+    "keep 漏掉真正的傳說核心：塔哈爾卡卡瓦 IV 第 16–20 行（平行文本卡瓦 VI 第 22–24 行）記阿拉拉把姊妹獻給阿蒙並祈求扶立她的後代。FHN I 第 21、24 號有譯文，註解稱這是「以神話化的形式」敘述的盟約。現有 keep 只寫他是外祖母的兄長。"
+   ],
+   "confirmed": [
+    "流亡、獅子不噬、金弓等情節在 FHN I 的阿拉拉史料中都沒有",
+    "撤下可接受；若補上盟約，也有足夠材料考慮重寫",
+    "已指出 napata-founding.md 本身可疑，改用 index.md"
+   ],
+   "notes": [
+    "index.md 目前沒有提到阿拉拉，撤下前要先補",
+    "「部分意象與現代奇幻漫畫情節雷同」沒有附出處"
+   ],
+   "not_verified": [
+    "伊里克—阿馬諾特碑是否提到阿拉拉「黃金時代」（FHN I 只概括說前 5、4 世紀王室銘文再度追念他為創建者）"
+   ]
+  },
+  {
+   "file": "cultures/nubian/stories/apedemak-victory.md",
+   "worker_verdict": "withdraw",
+   "review": "PASS",
+   "must_fix": [],
+   "confirmed": [
+    "故事把阿蒙相關的卡瓦 IX 改成阿佩德馬克；Vinogradov 2011 討論的是阿蒙與即位",
+    "替代頁 gods/Apedemak.md 存在、已標 partial，內容涵蓋兩座獅廟與浮雕"
+   ],
+   "notes": [
+    "keep 中引號稱號「南方之獅、臂力強健者」在它附的維基百科 Apedemak 頁找不到，補用前要另找 Žabkar 1975 或 Hintze 1962 核對"
+   ],
+   "not_verified": [
+    "卡瓦的阿蒙授弓"
+   ]
+  },
+  {
+   "file": "cultures/nubian/stories/meroe-pyramids.md",
+   "worker_verdict": "withdraw",
+   "review": "RETURN",
+   "must_fix": [
+    "keep 第 2 條說活人殉葬是科爾馬特徵「而非麥羅埃金字塔時期的習俗」，有反例：Yellin 1995 頁 2874 說北墓地與西墓地部分王墓有王室僕役殉葬的證據。Lenoble 對此另有質疑，所以只能寫「有爭議」。本站 gods/Royal-Cult.md 已有較穩妥的寫法，照 keep 補入會把錯誤帶進站內。"
+   ],
+   "confirmed": [
+    "阿蒙託夢、三神工班、獅靈守墓等查無依據，撤下正確",
+    "替代頁 index.md 正確，已寫「考古遺存，無建造神話流傳」"
+   ],
+   "notes": [
+    "報告說馬蘇第《黃金草原》記 Surid 故事；查到的資料多把這類故事歸於《Akhbar al-Zaman》，不要照抄"
+   ],
+   "not_verified": [
+    "《黃金草原》全文"
+   ]
+  }
+ ],
+ "B": [
+  {
+   "file": "cultures/nubian/gods/Anuket.md",
+   "worker_verdict": "fixed",
+   "review": "RETURN",
+   "must_fix": [
+    "把瞪羚寫成「有明確關聯」，與它引用的書結論不合：Strandberg 2009 頁 180 說只見於有限的新王國材料，且不如以往認為的普遍。",
+    "「象島神廟園林場景」寫錯位置：那是底比斯代爾麥地那 TT 216 內弗爾霍特普墓的壁畫，畫中沒有阿努凱特，地點是依墓中標題解讀（Strandberg 頁 174–175）。",
+    "書目 *The Gazelle in Ancient Egyptian Art* 沒有作者、出版者、年份；應為 Strandberg, Åsa. Uppsala Studies in Egyptology 6, 2009，書名頁就有。",
+    "書目列了 Wilkinson 2003，報告 refs 完全沒有這筆，頁面也沒註明未讀。",
+    "正文兩處寫「原頁所述／所寫」，讀者看不到舊頁，要刪。刪後只剩約 600 字，剛好在下限。"
+   ],
+   "confirmed": [
+    "兩片代爾麥地那陶片確有阿努凱特與瞪羚（Strandberg 頁 175–177）",
+    "親屬關係不一致的寫法恰當",
+    "Budka 2002 書目存在（完整標題漏了副標 Göttinnen des Ersten Kataraktes und Herrinnen Nubiens）"
+   ],
+   "notes": [],
+   "not_verified": [
+    "Budka 2002 內文：典藏站擋下自動存取，羽冠材質、三神水文分工、塞赫爾島各點無法核對"
+   ]
+  },
+  {
+   "file": "cultures/nubian/gods/Khonsu.md",
+   "worker_verdict": "fixed",
+   "review": "RETURN",
+   "must_fix": [
+    "正文兩處談「原頁」並逐項反駁舊內容；刪掉這類句子後正文約 539 字，低於 600，要用真材料補足。",
+    "「卡瓦相關銘文中確有阿蒙、穆特與孔蘇等神祇形象的材料」沒有出處，兩筆書目也不支持，刪除或補來源。",
+    "漏掉所引文章的主要內容：孔蘇可能在傑貝爾巴卡爾山中受祀（作者的推論）、B300 神廟兩處具名孔蘇浮雕、麥羅埃宮殿 M 294 刻孔蘇名的印章（Lohwasser 2015 頁 246–248）。"
+   ],
+   "confirmed": [
+    "聖納姆護符、木乃伊形鷹首、月盤與新月；鷹首形象源自埃及、第三中間期卡納克；其他納帕塔墓地未見同類護符：都與 Lohwasser 2015 相符",
+    "OIP 103 書目存在"
+   ],
+   "notes": [
+    "OIP 103 的網址只是出版介紹頁，標「開頁確認內容」講得過滿"
+   ],
+   "not_verified": []
+  },
+  {
+   "file": "cultures/nubian/gods/Osiris-of-Nubia.md",
+   "worker_verdict": "fixed",
+   "review": "RETURN",
+   "must_fix": [
+    "主要書目是錯配的：「Meroitic Funerary Religion」附的網址其實是 ANRW II.18.5（de Gruyter, 1995）頁 2869 起，不是 *The Oxford Handbook of Ancient Nubia*（2020）。Yellin 在該手冊的章節是另外的題目（如第 29 章 The Royal and Elite Cemeteries at Meroe）。作者、篇名真，書名、編者、出版社、年份假。",
+    "漏掉真實的歐西里斯—德敦（阿特拉內薩 B700 神廟），還寫德敦與歐西里斯融合「未獲本次查證材料支持，故不建立神格關係」，會讓讀者以為沒有這個複合神。",
+    "Welsby 1996 在頁面上沒註明未讀；報告附的網址只是大英博物館館藏首頁，不能證明書目。",
+    "正文三處談「原頁」；刪掉談舊頁與查證過程的句子後約 604 字，貼著下限。"
+   ],
+   "confirmed": [
+    "王室與精英墓葬中的歐西里斯信仰、石碑與供桌、四位主要神祇，與 Yellin 1995 頁 2869–2870 相符",
+    "Google Arts 頁面確有伊西斯擁抱國王與前室歐西里斯、伊西斯彩繪"
+   ],
+   "notes": [],
+   "not_verified": []
+  },
+  {
+   "file": "cultures/nubian/stories/alara-legend.md",
+   "worker_verdict": "withdraw",
+   "review": "RETURN",
+   "must_fix": [
+    "替代頁 napata-founding.md 是 triage A 級可疑頁，卡什塔夢中受命、白牛心臟埋基等同樣是編造；reason 卻說它「僅討論可查的納帕塔興起脈絡」，與檔案內容不符。",
+    "沒有 keep 欄：reason 提到阿拉拉祈禱，卻沒把卡瓦 IV／VI 的盟約內容與出處留下。"
+   ],
+   "confirmed": [
+    "撤下可接受"
+   ],
+   "notes": [
+    "Welsby 的網址同為館藏首頁"
+   ],
+   "not_verified": [
+    "UCL 論文（下載中斷，未讀到內文）"
+   ]
+  },
+  {
+   "file": "cultures/nubian/stories/apedemak-victory.md",
+   "worker_verdict": "withdraw",
+   "review": "RETURN",
+   "must_fix": [
+    "替代頁 apedemak-chooses-first-king.md 也是 triage A 級可疑頁，整篇是阿拉拉通過獅爪考驗的虛構故事；應改 gods/Apedemak.md。",
+    "沒有 keep 欄，未說明真實的獅廟材料要放哪裡。"
+   ],
+   "confirmed": [
+    "Vinogradov 2011 討論卡瓦 IX、阿蒙與即位，且對 Macadam 的讀法提出異議，引用方向正確"
+   ],
+   "notes": [],
+   "not_verified": []
+  },
+  {
+   "file": "cultures/nubian/stories/meroe-pyramids.md",
+   "worker_verdict": "withdraw",
+   "review": "PASS",
+   "must_fix": [],
+   "confirmed": [
+    "撤下正確，替代頁 index.md 正確",
+    "對馬蘇第的說法有保留，寫「未找到」而非斷言沒有"
+   ],
+   "notes": [
+    "沒有 keep 欄",
+    "手冊章名應為 The Royal and Elite Cemeteries at Meroe；網址只有摘要，標「開頁確認內容」過滿"
+   ],
+   "not_verified": []
+  }
+ ],
+ "chars": {
+  "A": {
+   "Anuket": 1076,
+   "Khonsu": 1123,
+   "Osiris": 1241
+  },
+  "B": {
+   "Anuket": 705,
+   "Khonsu": 677,
+   "Osiris": 786
+  },
+  "note": "quality_checks 六頁都通過"
+ }
+}
